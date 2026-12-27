@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "What is the approximate mean radius of the Earth?",
+    "options": [
+      "6,371 km",
+      "8,420 km",
+      "12,742 km",
+      "3,959 km"
+    ],
+    "correctIndex": 0,
+    "explanation": "Earth has a mean radius of about 6,371 km (its mean diameter is roughly 12,742 km)."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which compositional layer of the Earth makes up the largest share of its total volume (~84%)?",
+    "options": [
+      "Inner core",
+      "Mantle",
+      "Outer core",
+      "Crust"
+    ],
+    "correctIndex": 1,
+    "explanation": "Extending from the Moho down to roughly 2,900 km, the mantle accounts for about 84% of Earth's volume and roughly 67–68% of its mass."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "The acronym SIAL, traditionally used to describe continental crust, stands for which two dominant elements?",
+    "options": [
+      "Sodium and Iron",
+      "Silicon and Aluminium",
+      "Silicon and Argon",
+      "Sulfur and Aluminium"
+    ],
+    "correctIndex": 1,
+    "explanation": "Continental crust is predominantly granitic and rich in silica (Si) and alumina (Al), giving it the classic label SIAL."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "The acronym SIMA, traditionally used for oceanic crust, represents which two dominant elements?",
+    "options": [
+      "Silicon and Mercury",
+      "Silver and Manganese",
+      "Silicon and Magnesium",
+      "Sodium and Magnesium"
+    ],
+    "correctIndex": 2,
+    "explanation": "Oceanic crust consists mostly of dense basaltic rocks rich in silica (Si) and magnesium (Mg), abbreviated as SIMA."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which type of Earth's crust is denser and geologically younger on average?",
+    "options": [
+      "Granitic shield crust",
+      "Oceanic crust",
+      "Continental crust",
+      "Orogenic root crust"
+    ],
+    "correctIndex": 1,
+    "explanation": "Basaltic oceanic crust has a density of ~2.9–3.0 g/cm³ and is continuously recycled at subduction zones, rarely exceeding 200 million years in age."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Earth's global magnetic field is generated primarily by convective motion within which layer?",
+    "options": [
+      "Asthenosphere",
+      "Lower crust",
+      "Solid inner core",
+      "Liquid outer core"
+    ],
+    "correctIndex": 3,
+    "explanation": "Convection of electrically conducting molten iron-nickel alloy in the outer core drives the geodynamo that sustains Earth's magnetosphere."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which chemical element is the most abundant by mass in the Earth's crust?",
+    "options": [
+      "Iron",
+      "Oxygen",
+      "Aluminium",
+      "Silicon"
+    ],
+    "correctIndex": 1,
+    "explanation": "Oxygen makes up roughly 46.6% of Earth's crust by mass, mostly bound inside silicate and oxide minerals."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which chemical element is the most abundant by mass in the Earth as a whole?",
+    "options": [
+      "Iron",
+      "Silicon",
+      "Oxygen",
+      "Magnesium"
+    ],
+    "correctIndex": 0,
+    "explanation": "Although oxygen dominates the crust, iron forms roughly 32–35% of the whole planet by mass because it is concentrated in the dense core."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which seismic discontinuity separates the upper granitic crust from the lower basaltic crust?",
+    "options": [
+      "Conrad discontinuity",
+      "Repetti discontinuity",
+      "Lehmann discontinuity",
+      "Gutenberg discontinuity"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Conrad discontinuity is a velocity boundary detected within continental crust separating the upper SIAL layer from the denser lower crust."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which seismic discontinuity marks the boundary between Earth's mantle and its liquid outer core?",
+    "options": [
+      "Conrad discontinuity",
+      "Mohorovičić discontinuity",
+      "Repetti discontinuity",
+      "Gutenberg discontinuity"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located at a depth of about 2,900 km, the Gutenberg discontinuity marks a sharp drop in P-wave velocity and the complete disappearance of S-waves."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "In classical seismic layering, the Repetti discontinuity separates which two regions of Earth's interior?",
+    "options": [
+      "Upper crust and lower crust",
+      "Upper mantle and lower mantle",
+      "Outer core and inner core",
+      "Crust and upper mantle"
+    ],
+    "correctIndex": 1,
+    "explanation": "Situated near 660–700 km depth, the Repetti discontinuity marks the transition between the upper and lower mantle."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Earth's rigid outer mechanical shell consisting of the crust and the uppermost solid mantle is called the:",
+    "options": [
+      "Lithosphere",
+      "Barysphere",
+      "Asthenosphere",
+      "Mesosphere"
+    ],
+    "correctIndex": 0,
+    "explanation": "The lithosphere is typically 70–150 km thick and is broken into tectonic plates that glide over the ductile asthenosphere beneath."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which ductile, partially molten zone of the upper mantle allows the overlying tectonic plates to move?",
+    "options": [
+      "Outer core",
+      "D-double-prime layer",
+      "Asthenosphere",
+      "Continental shelf"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lying roughly between 100 and 250–400 km depth, the asthenosphere behaves plastically over geological timescales and slows seismic waves."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "What is the approximate average density of the Earth as a whole?",
+    "options": [
+      "3.3 g/cm³",
+      "5.5 g/cm³",
+      "2.7 g/cm³",
+      "10.2 g/cm³"
+    ],
+    "correctIndex": 1,
+    "explanation": "While crustal rocks average ~2.7–3.0 g/cm³, the dense iron-nickel core raises Earth's overall mean density to about 5.51 g/cm³."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "What is the approximate average geothermal gradient in the upper continental crust?",
+    "options": [
+      "2–3 °C per km depth",
+      "25–30 °C per km depth",
+      "200–250 °C per km depth",
+      "80–100 °C per km depth"
+    ],
+    "correctIndex": 1,
+    "explanation": "Temperature increases downward at roughly 25–30 °C per kilometre (about 1 °C every 32–40 m) in typical stable continental crust."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "What is the typical thickness of Earth's oceanic crust compared with average continental crust?",
+    "options": [
+      "5–10 km (oceanic) vs. 30–70 km (continental)",
+      "30–40 km (oceanic) vs. 5–10 km (continental)",
+      "1–2 km (oceanic) vs. 10–15 km (continental)",
+      "100–150 km (oceanic) vs. 20–30 km (continental)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oceanic crust averages roughly 7 km thick, whereas continental crust averages ~35–40 km and reaches ~70 km beneath high mountain belts like the Himalayas."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Why does Earth's inner core remain solid despite temperatures exceeding 5,000 °C?",
+    "options": [
+      "Immense confining pressure raises iron's melting point",
+      "Heat flows outward instantly into the crust",
+      "Radioactive decay stops inside the inner core",
+      "The inner core consists primarily of solid granite"
+    ],
+    "correctIndex": 0,
+    "explanation": "At pressures exceeding 330 GPa (over 3 million atmospheres), the melting point of the iron-nickel alloy exceeds the ambient temperature, keeping it solid."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which element is the second most abundant by mass in the Earth's crust?",
+    "options": [
+      "Iron",
+      "Calcium",
+      "Potassium",
+      "Silicon"
+    ],
+    "correctIndex": 3,
+    "explanation": "Silicon accounts for roughly 27.7% of the crust by mass, pairing with oxygen (46.6%) to form the dominant silicate minerals."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which dense, dark ultramafic rock makes up most of Earth's upper mantle?",
+    "options": [
+      "Rhyolite",
+      "Diorite",
+      "Peridotite",
+      "Andesite"
+    ],
+    "correctIndex": 2,
+    "explanation": "Peridotite is rich in olivine and pyroxene minerals and dominates the upper mantle beneath the Mohorovičić discontinuity."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Between approximately which depths does the Mantle Transition Zone lie, bounded by olivine phase changes?",
+    "options": [
+      "1,200 km to 1,800 km",
+      "410 km to 660 km",
+      "50 km to 150 km",
+      "2,500 km to 2,900 km"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sharp seismic velocity jumps at 410 km and 660 km reflect pressure-induced mineral transformations from olivine to wadsleyite, ringwoodite, and bridgmanite."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "The heterogeneous D″ (D-double-prime) seismic layer lies directly above which boundary inside Earth?",
+    "options": [
+      "Upper–lower crust boundary (Conrad discontinuity)",
+      "Core–mantle boundary (Gutenberg discontinuity)",
+      "Outer–inner core boundary (Lehmann discontinuity)",
+      "Crust–mantle boundary (Moho)"
+    ],
+    "correctIndex": 1,
+    "explanation": "About 200–300 km thick, the D″ layer sits at the base of the lower mantle directly above the liquid outer core and is linked to deep mantle plumes."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which high-pressure silicate mineral (magnesium-iron perovskite) is the most abundant mineral in Earth's lower mantle?",
+    "options": [
+      "Muscovite",
+      "Bridgmanite",
+      "Feldspar",
+      "Calcite"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bridgmanite dominates Earth's lower mantle between 660 km and 2,900 km depth, making it the single most abundant mineral by volume inside the planet."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "What is the approximate density of Earth's solid inner core?",
+    "options": [
+      "8.2–8.6 g/cm³",
+      "18.5–19.3 g/cm³",
+      "5.5–6.0 g/cm³",
+      "12.8–13.1 g/cm³"
+    ],
+    "correctIndex": 3,
+    "explanation": "Extreme compression forces the iron-nickel inner core to reach densities near 13 g/cm³, more than twice the density of uncompressed steel."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which trio of long-lived radioactive isotopes supplies most of the radiogenic heat generated in Earth's interior?",
+    "options": [
+      "Carbon-14, Cobalt-60, and Strontium-90",
+      "Tritium, Radium-226, and Radon-222",
+      "Uranium-238/235, Thorium-232, and Potassium-40",
+      "Plutonium-239, Iodine-131, and Cesium-137"
+    ],
+    "correctIndex": 2,
+    "explanation": "Slow decay of U-238, U-235, Th-232, and K-40 continuously warms Earth's crust and mantle alongside primordial heat left from planetary accretion."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "At approximately what depth below Earth's surface does the Gutenberg discontinuity occur?",
+    "options": [
+      "5,150 km",
+      "660 km",
+      "4,100 km",
+      "2,900 km"
+    ],
+    "correctIndex": 3,
+    "explanation": "The mantle–core boundary (Gutenberg discontinuity) sits at roughly 2,891–2,900 km depth; the inner core boundary (Lehmann) sits deeper near 5,150 km."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "In seismology, the Low-Velocity Zone (LVZ) where seismic waves abruptly slow down corresponds closely to the:",
+    "options": [
+      "Lower mantle base",
+      "Asthenosphere",
+      "Upper continental granite layer",
+      "Solid inner core"
+    ],
+    "correctIndex": 1,
+    "explanation": "Small fractions of partial melt and elevated temperature near the lithosphere–asthenosphere transition reduce rock rigidity, lowering seismic speeds."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Rocks formed directly by the cooling and solidification of molten magma or lava are called:",
+    "options": [
+      "Sedimentary rocks",
+      "Evaporite rocks",
+      "Metamorphic rocks",
+      "Igneous rocks"
+    ],
+    "correctIndex": 3,
+    "explanation": "Igneous rocks are also called primary rocks because all other rock types ultimately derive from them through the rock cycle."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which rock type forms through the deposition, compaction, and cementation of mineral and organic particles?",
+    "options": [
+      "Volcanic rocks",
+      "Sedimentary rocks",
+      "Foliated metamorphic rocks",
+      "Intrusive igneous rocks"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sedimentary rocks form at or near Earth's surface in distinct horizontal beds called strata."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "What is the geological process by which loose sediments harden into solid sedimentary rock?",
+    "options": [
+      "Vitrification",
+      "Exfoliation",
+      "Subduction",
+      "Lithification"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lithification encompasses compaction (squeezing out water and pore space) and cementation (minerals precipitating between grains)."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which mineral occupies position 1 (the softest) on the Mohs scale of mineral hardness?",
+    "options": [
+      "Talc",
+      "Fluorite",
+      "Calcite",
+      "Gypsum"
+    ],
+    "correctIndex": 0,
+    "explanation": "Talc sits at 1 on the Mohs hardness scale and can easily be scratched with a fingernail."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which naturally occurring mineral sits at position 10 (the hardest) on the Mohs hardness scale?",
+    "options": [
+      "Diamond",
+      "Quartz",
+      "Topaz",
+      "Corundum"
+    ],
+    "correctIndex": 0,
+    "explanation": "Diamond is pure carbon in a tetrahedral crystal lattice, giving it the highest rating (10) on the Mohs scratch hardness scale."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which fine-grained extrusive volcanic rock has the same felsic chemical composition as granite?",
+    "options": [
+      "Gabbro",
+      "Andesite",
+      "Rhyolite",
+      "Basalt"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rhyolite forms when silica-rich magma erupts and cools rapidly at the surface, producing tiny crystals instead of granite's coarse grains."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which coarse-grained intrusive igneous rock is chemically equivalent to basalt?",
+    "options": [
+      "Gabbro",
+      "Diorite",
+      "Rhyolite",
+      "Pumice"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gabbro forms when mafic magma cools slowly deep beneath oceanic crust, allowing visible dark crystals of pyroxene and plagioclase to grow."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which dark volcanic glass forms when lava cools so rapidly that mineral crystals have no time to grow?",
+    "options": [
+      "Diorite",
+      "Basalt",
+      "Obsidian",
+      "Pegmatite"
+    ],
+    "correctIndex": 2,
+    "explanation": "Obsidian is an extrusive amorphous glass exhibiting conchoidal (shell-like) fracture and razor-sharp edges."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which light, highly vesicular volcanic rock contains so many trapped gas bubbles that it can float on water?",
+    "options": [
+      "Pumice",
+      "Basalt",
+      "Obsidian",
+      "Granite"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pumice forms during explosive silica-rich eruptions when frothy lava rapidly depressurizes and solidifies around gas vesicles."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Almost all fossil fuels such as coal, petroleum, and natural gas occur primarily within which class of rocks?",
+    "options": [
+      "Sedimentary rocks",
+      "High-grade metamorphic rocks",
+      "Extrusive volcanic rocks",
+      "Plutonic igneous rocks"
+    ],
+    "correctIndex": 0,
+    "explanation": "Organic matter gets buried and preserved without extreme melting inside sedimentary basins, where heat and pressure gradually convert it to hydrocarbons and coal."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which coarse-grained banded metamorphic rock commonly forms from the high-grade metamorphism of granite?",
+    "options": [
+      "Marble",
+      "Gneiss",
+      "Slate",
+      "Quartzite"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gneiss displays characteristic alternating light (quartz/feldspar) and dark (biotite/amphibole) mineral bands created under intense heat and pressure."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which hardest, highest-rank variety of coal forms through low-to-medium-grade metamorphism of bituminous coal?",
+    "options": [
+      "Lignite",
+      "Sub-bituminous coal",
+      "Peat",
+      "Anthracite"
+    ],
+    "correctIndex": 3,
+    "explanation": "Anthracite contains roughly 86–97% carbon and burns with minimal smoke and high heat output."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A large saucer- or basin-shaped concordant intrusive igneous body that sags downward in the middle is called a:",
+    "options": [
+      "Batholith",
+      "Laccolith",
+      "Lopolith",
+      "Dike"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lopoliths are massive, lens-shaped layered intrusions (such as South Africa's Bushveld Complex) whose weight depresses the underlying rock strata."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A sheet-like intrusive igneous body that cuts vertically or steeply across existing rock strata is called a:",
+    "options": [
+      "Laccolith",
+      "Lopolith",
+      "Sill",
+      "Dike (Dyke)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because dikes cut across older bedding planes, they are classified as discordant intrusions; they commonly feed surface volcanic eruptions."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A horizontal sheet of igneous rock intruded parallel to existing sedimentary bedding planes is called a:",
+    "options": [
+      "Dike",
+      "Volcanic neck",
+      "Stock",
+      "Sill"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sills are concordant intrusions sandwiched between older rock layers, such as the Palisades Sill along the Hudson River."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "What is the largest type of discordant plutonic igneous body, with a surface exposure exceeding 100 km²?",
+    "options": [
+      "Stock",
+      "Sill",
+      "Phacolith",
+      "Batholith"
+    ],
+    "correctIndex": 3,
+    "explanation": "Batholiths form the granitic cores of major mountain ranges; smaller discordant plutons under 100 km² are called stocks."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Rock salt (halite) and gypsum belong to which specific subgroup of chemical sedimentary rocks?",
+    "options": [
+      "Evaporites",
+      "Foliates",
+      "Clastics",
+      "Pyroclastics"
+    ],
+    "correctIndex": 0,
+    "explanation": "Evaporites precipitate directly from mineral-saturated water bodies as evaporation concentrates dissolved ions past saturation."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which mineral group makes up roughly 90% of the Earth's crust by volume?",
+    "options": [
+      "Silicates",
+      "Halides",
+      "Carbonates",
+      "Sulfides"
+    ],
+    "correctIndex": 0,
+    "explanation": "Silicate minerals such as feldspar, quartz, mica, pyroxene, and olivine share the silicon-oxygen tetrahedron (SiO₄) building block."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which coarse-grained clastic sedimentary rock is composed predominantly of cemented ANGULAR gravel fragments?",
+    "options": [
+      "Breccia",
+      "Conglomerate",
+      "Arkose",
+      "Shale"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular clasts indicate short transport distance; by contrast, conglomerate consists of smooth, rounded pebbles shaped by longer water transport."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which type of metamorphism is driven chiefly by heat from an adjacent magma intrusion with little directional pressure?",
+    "options": [
+      "Contact (thermal) metamorphism",
+      "Regional metamorphism",
+      "Hydrothermal weathering",
+      "Dynamic metamorphism"
+    ],
+    "correctIndex": 0,
+    "explanation": "Contact metamorphism bakes surrounding country rock into a zone called a metamorphic aureole, typically forming non-foliated rocks like hornfels or marble."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "In geology, what distinguishes a rock from a mineral?",
+    "options": [
+      "A mineral is always formed by biological processes",
+      "A rock always has a fixed chemical formula",
+      "A rock is an aggregate of one or more minerals (or mineraloids)",
+      "A mineral is always harder than diamond"
+    ],
+    "correctIndex": 2,
+    "explanation": "Minerals are naturally occurring inorganic solids with ordered atomic structures and definite compositions; rocks are natural mixtures of them."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "In Bowen's Reaction Series, which silicate mineral crystallizes FIRST at the highest temperature on the discontinuous branch?",
+    "options": [
+      "Quartz",
+      "Olivine",
+      "Biotite mica",
+      "Potassium feldspar"
+    ],
+    "correctIndex": 1,
+    "explanation": "As mafic magma cools around 1,200–1,300 °C, olivine crystallizes first, followed sequentially by pyroxene, amphibole, and biotite."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which silicate mineral is the LAST to crystallize at the lowest temperature in Bowen's Reaction Series?",
+    "options": [
+      "Quartz",
+      "Calcium-rich plagioclase",
+      "Pyroxene",
+      "Olivine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Quartz forms last (~650–700 °C) from residual silica-rich melt, making it also the most resistant common silicate to chemical weathering at the surface."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which sequence correctly shows the increasing grade of foliated regional metamorphism starting from shale?",
+    "options": [
+      "Slate → Phyllite → Schist → Gneiss",
+      "Phyllite → Slate → Gneiss → Schist",
+      "Gneiss → Schist → Slate → Phyllite",
+      "Slate → Marble → Schist → Quartzite"
+    ],
+    "correctIndex": 0,
+    "explanation": "Increasing temperature and directed pressure progressively coarsen clay minerals into fine slate, glossy phyllite, mica-rich schist, and banded gneiss."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which hard, dark, non-foliated metamorphic rock forms when shale or mudstone undergoes contact metamorphism near a magma body?",
+    "options": [
+      "Slate",
+      "Soapstone",
+      "Marble",
+      "Hornfels"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because heat dominates over directed stress during contact metamorphism, clay minerals recrystallize into randomly oriented grains producing tough hornfels."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which intermediate volcanic rock, containing ~52–63% silica and named after a South American mountain chain, dominates subduction-zone stratovolcanoes?",
+    "options": [
+      "Pegmatite",
+      "Dunite",
+      "Andesite",
+      "Komatiite"
+    ],
+    "correctIndex": 2,
+    "explanation": "Andesite erupts commonly along continental volcanic arcs like the Andes, forming viscous lavas that contribute to steep explosive cones."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which reference mineral defines hardness 7 on the Mohs scale, easily scratching ordinary window glass?",
+    "options": [
+      "Orthoclase feldspar",
+      "Apatite",
+      "Quartz",
+      "Topaz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Window glass has a Mohs hardness around 5.5, so quartz (hardness 7) readily leaves a scratch on it."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which high-pressure, low-temperature metamorphic rock forms in subduction zones and takes its name from a blue amphibole mineral (glaucophane)?",
+    "options": [
+      "Blueschist",
+      "Granulite",
+      "Migmatite",
+      "Amphibolite"
+    ],
+    "correctIndex": 0,
+    "explanation": "Blueschist forms when cold oceanic basalt is rapidly subducted to great depths before it has time to heat up substantially."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "A lens-shaped concordant igneous intrusion occupying the crests of anticlines or troughs of synclines in folded strata is called a:",
+    "options": [
+      "Volcanic pipe",
+      "Lopolith",
+      "Batholith",
+      "Phacolith"
+    ],
+    "correctIndex": 3,
+    "explanation": "Phacoliths are injected into low-pressure zones created during active folding of sedimentary rocks."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Chalk is a soft, white, porous biochemical sedimentary rock composed predominantly of microscopic calcareous plates (coccoliths) made of:",
+    "options": [
+      "Amorphous silica",
+      "Sodium chloride",
+      "Magnesium sulfate",
+      "Calcium carbonate (calcite)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Famous formations such as the White Cliffs of Dover accumulated slowly from marine planktonic algae skeletons made of calcite."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which German meteorologist and geophysicist formally proposed the Continental Drift hypothesis in 1912?",
+    "options": [
+      "Alfred Wegener",
+      "Charles Lyell",
+      "James Hutton",
+      "Harry Hess"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wegener compiled fossil, glacial, geological, and coastline evidence in his landmark work proposing the supercontinent Pangaea."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "What was the name of the single vast global ocean that surrounded the supercontinent Pangaea?",
+    "options": [
+      "Tethys",
+      "Iapetus",
+      "Rheic",
+      "Panthalassa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Panthalassa encircled Pangaea before the breakup of the supercontinent opened the modern Atlantic and Indian Oceans."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "When Pangaea began splitting apart during the Mesozoic Era, what was its NORTHERN landmass called?",
+    "options": [
+      "Laurentia",
+      "Gondwana",
+      "Rodinia",
+      "Laurasia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Laurasia comprised modern North America, Europe, and most of Asia, separated from southern Gondwana by the Tethys Sea."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which ancient southern supercontinent once united South America, Africa, India, Australia, and Antarctica?",
+    "options": [
+      "Siberia",
+      "Baltica",
+      "Gondwana (Gondwanaland)",
+      "Laurasia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gondwana broke apart mainly during the Jurassic and Cretaceous periods, sending the Indian plate drifting northward toward Eurasia."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "What is the longest continuous mountain chain on Earth, stretching over 65,000 km beneath the global oceans?",
+    "options": [
+      "Andes Mountains",
+      "Rocky Mountains",
+      "Mid-Ocean Ridge system",
+      "Himalayas"
+    ],
+    "correctIndex": 2,
+    "explanation": "Driven by divergent plate motion and seafloor spreading, the global mid-ocean ridge wraps through the Atlantic, Indian, Southern, and Pacific Oceans."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which is the longest continental mountain range on Earth, built by the subduction of the Nazca Plate beneath South America?",
+    "options": [
+      "Alps",
+      "Andes",
+      "Appalachians",
+      "Ural Mountains"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stretching roughly 7,000 km along South America's western edge, the Andes are a classic continental volcanic arc formed by oceanic–continental convergence."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which oceanic trench is the deepest point in the Indian Ocean?",
+    "options": [
+      "Atacama Trench",
+      "Sunda (Java) Trench",
+      "Puerto Rico Trench",
+      "Tonga Trench"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located south of Sumatra and Java where the Indo-Australian Plate subducts under the Eurasian Plate, the Sunda Trench reaches depths over 7,200 m."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "A broad, gently sloping volcano constructed mainly by fluid, low-viscosity basaltic lava flows (such as Mauna Loa) is called a:",
+    "options": [
+      "Lava dome",
+      "Shield volcano",
+      "Cinder cone",
+      "Stratovolcano"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fluid basalt travels long distances before solidifying, producing wide profiles that resemble a warrior's shield laid flat."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "A tall, steep-sided volcano built of alternating layers of viscous lava flows, volcanic ash, and pyroclastic material (such as Mount Fuji) is a:",
+    "options": [
+      "Submarine guyot",
+      "Shield volcano",
+      "Fissure plateau",
+      "Composite volcano (Stratovolcano)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Stratovolcanoes dominate subduction zones and erupt explosively because silica-rich magma traps dissolved gases."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "An upward-arched fold in rock strata whose oldest rock layers lie in the center is known as an:",
+    "options": [
+      "Anticline",
+      "Syncline",
+      "Graben",
+      "Monocline"
+    ],
+    "correctIndex": 0,
+    "explanation": "Compressional stress bends layered rocks into arches (anticlines) and troughs (synclines); erosion of an anticline exposes the oldest beds at its core."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A downward trough-shaped fold in rock layers in which the YOUNGEST strata lie at the center is called a:",
+    "options": [
+      "Overthrust",
+      "Anticline",
+      "Syncline",
+      "Horst"
+    ],
+    "correctIndex": 2,
+    "explanation": "Synclines dip inward toward their axial plane, placing the youngest sedimentary layers inside the folded trough."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "In which type of fault, caused primarily by tensional (pulling) stress, does the hanging wall move DOWNWARD relative to the footwall?",
+    "options": [
+      "Reverse fault",
+      "Strike-slip fault",
+      "Normal fault",
+      "Thrust fault"
+    ],
+    "correctIndex": 2,
+    "explanation": "Normal faults accommodate crustal extension, creating rift valleys and fault-block landscapes."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "In a reverse fault caused by compressional stress, how does the hanging wall move relative to the footwall?",
+    "options": [
+      "Upward over the footwall",
+      "Downward below the footwall",
+      "Purely horizontally to the left",
+      "Purely horizontally to the right"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shortening of the crust forces the hanging-wall block up and over the footwall block along a steeply dipping fault plane."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A low-angle reverse fault (typically dipping less than 45°) common in mountain belts like the Himalayas is called a:",
+    "options": [
+      "Transform fault",
+      "Rift fault",
+      "Thrust fault",
+      "Normal fault"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thrust faults stack massive sheets of older rock horizontally atop younger strata, thickening the crust during continental collision."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A vast circular depression created when the summit of a volcano collapses inward after emptying its underlying magma chamber is a:",
+    "options": [
+      "Batholith",
+      "Crater",
+      "Caldera",
+      "Diatreme"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unlike smaller explosion craters, calderas (such as Yellowstone or Crater Lake) often span several kilometres across due to structural collapse."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which tectonic plate lies in the southeastern Pacific and subducts eastward beneath the South American Plate?",
+    "options": [
+      "Caribbean Plate",
+      "Scotia Plate",
+      "Cocos Plate",
+      "Nazca Plate"
+    ],
+    "correctIndex": 3,
+    "explanation": "Subduction of the Nazca Plate fuels both Andean mountain building and frequent megathrust earthquakes along Chile and Peru."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which small oceanic plate subducts beneath the Pacific Northwest of North America, driving Cascade Range volcanism?",
+    "options": [
+      "Somali Plate",
+      "Juan de Fuca Plate",
+      "Arabian Plate",
+      "Philippine Sea Plate"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Juan de Fuca Plate is a remnant of the ancient Farallon Plate sinking beneath the North American Plate at the Cascadia Subduction Zone."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "The geological principle explaining how lighter continental crust stands higher in gravitational balance atop the denser mantle is called:",
+    "options": [
+      "Diagenesis",
+      "Epeirogeny",
+      "Isostasy",
+      "Orogeny"
+    ],
+    "correctIndex": 2,
+    "explanation": "Like icebergs floating in water, thicker mountain roots extend deeper into the mantle so that mass columns balance at a compensation depth."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Linear chains of volcanic islands such as the Hawaiian Archipelago form when a tectonic plate migrates slowly over a stationary:",
+    "options": [
+      "Mid-ocean transform fault",
+      "Oceanic trench",
+      "Mantle hotspot (plume)",
+      "Continental rift margin"
+    ],
+    "correctIndex": 2,
+    "explanation": "As the Pacific Plate moves northwest over a fixed thermal plume, older volcanoes are carried away, cool, erode, and sink into seamounts."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "An elongated block of Earth's crust uplifted between two roughly parallel normal faults to form a block mountain is known as a:",
+    "options": [
+      "Horst",
+      "Recumbent fold",
+      "Monocline",
+      "Graben"
+    ],
+    "correctIndex": 0,
+    "explanation": "Classic horst-and-graben topography occurs in extensional regimes such as the Vosges and Black Forest flanking the Rhine Valley."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A down-dropped crustal valley bounded by parallel normal faults, exemplified by the Rhine Valley and East African Rift, is called a:",
+    "options": [
+      "Horst",
+      "Escarpment",
+      "Anticlinorium",
+      "Graben"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rifting pulls the crust apart so the central wedge drops down along inward-dipping normal faults, forming a rift valley or graben."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A deadly, superheated avalanche of volcanic gas, ash, and rock fragments racing swiftly down a volcano's flanks is called a:",
+    "options": [
+      "Lahar",
+      "Pyroclastic flow",
+      "Pahoehoe flow",
+      "Tephra fall"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pyroclastic flows (nuées ardentes) can exceed 100 km/h and several hundred degrees Celsius, destroying everything in their path."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which two forces did Alfred Wegener originally propose as the driving mechanisms behind continental drift?",
+    "options": [
+      "Mantle convection and slab pull",
+      "Pole-fleeing force and tidal force",
+      "Ridge push and core magnetism",
+      "Solar wind and atmospheric drag"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wegener's theory was initially rejected largely because physicists demonstrated that Earth's rotational (pole-fleeing) and lunar tidal forces were far too weak to move continents."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Fossils of which extinct Permian seed fern found across India, South America, Africa, Australia, and Antarctica supported Continental Drift?",
+    "options": [
+      "Archaeopteryx",
+      "Ammonite",
+      "Trilobite",
+      "Glossopteris"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because Glossopteris produced heavy seeds unable to cross wide oceans, its distribution indicated those landmasses were once joined in Gondwana."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which crucial paleomagnetic observation provided definitive proof of Harry Hess's seafloor spreading hypothesis in 1963?",
+    "options": [
+      "Progressive weakening of gravity toward continents",
+      "Symmetric alternating normal and reversed magnetic stripes flanking mid-ocean ridges",
+      "Uniform absence of magnetism in all oceanic basalt",
+      "Random magnetic poles oriented only along coastlines"
+    ],
+    "correctIndex": 1,
+    "explanation": "Formulated by Vine, Matthews, and Morley, the mirror-image zebra stripes record Earth's magnetic polarity reversals frozen into newly formed ocean floor."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "The inclined planar zone of earthquake foci tracing a cold oceanic plate descending into the mantle is called the:",
+    "options": [
+      "Wadati–Benioff zone",
+      "Conrad belt",
+      "Coriolis zone",
+      "Mohorovičić discontinuity"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dipping beneath ocean trenches down to ~660–700 km, Wadati–Benioff seismicity directly maps the geometry of subducting slabs."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which massive flood-basalt province in western and central India erupted roughly 66 million years ago as India passed over the Réunion hotspot?",
+    "options": [
+      "Siberian Traps",
+      "Deccan Traps",
+      "Karoo Traps",
+      "Columbia River Basalts"
+    ],
+    "correctIndex": 1,
+    "explanation": "Layered basalt lava flows over 2 km thick in places formed the Deccan Plateau and contributed to India's fertile black regur soils."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "In the Wilson Cycle of ocean basin evolution, which modern water body represents the narrow juvenile/embryonic opening stage?",
+    "options": [
+      "Red Sea",
+      "Black Sea",
+      "Mediterranean Sea",
+      "Pacific Ocean"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Red Sea opened as the Arabian Plate diverged from the African Plate, creating a young seafloor-spreading basin."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which is the single largest tectonic plate on Earth by surface area?",
+    "options": [
+      "Pacific Plate",
+      "North American Plate",
+      "African Plate",
+      "Eurasian Plate"
+    ],
+    "correctIndex": 0,
+    "explanation": "Covering over 103 million km², the Pacific Plate is composed almost entirely of oceanic lithosphere and borders the Ring of Fire."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which tectonic boundary separates the Arabian Plate from the African Plate as they slowly drift apart?",
+    "options": [
+      "Alpine Fault",
+      "San Andreas Fault",
+      "Red Sea Rift",
+      "Mariana Trench"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rifting along the Red Sea and Gulf of Aden forms a divergent boundary connected to the East African Rift at the Afar Triple Junction."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which of the following mountain ranges is classified as an OLD fold mountain system rather than a young Alpine-era range?",
+    "options": [
+      "Himalayas",
+      "Alps",
+      "Aravalli Range",
+      "Andes"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Aravallis (like the Urals and Appalachians) formed hundreds of millions of years ago and have since been deeply worn down by erosion."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Among modern plate-tectonic driving mechanisms, which force is generally regarded as the single strongest driver of plate motion?",
+    "options": [
+      "Slab pull",
+      "Coriolis deflection",
+      "Solar radiation pressure",
+      "Tidal drag"
+    ],
+    "correctIndex": 0,
+    "explanation": "The negative buoyancy of cold, dense oceanic lithosphere sinking into the mantle at subduction zones exerts a strong pulling force on the trailing plate."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "The exact underground point inside the Earth where fault rupture begins and earthquake energy is first released is called the:",
+    "options": [
+      "Focus (Hypocenter)",
+      "Isoseismal node",
+      "Seismic crest",
+      "Epicenter"
+    ],
+    "correctIndex": 0,
+    "explanation": "The focus lies at depth inside Earth's crust or upper mantle; the epicenter is the point on the surface directly above it."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which type of seismic wave travels the fastest and is therefore always the FIRST to reach a seismograph station?",
+    "options": [
+      "Rayleigh wave",
+      "Love wave",
+      "P-wave (Primary wave)",
+      "S-wave (Secondary wave)"
+    ],
+    "correctIndex": 2,
+    "explanation": "P-waves are compressional body waves traveling at ~6–8 km/s in crust and upper mantle, ahead of slower S-waves and surface waves."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which seismic wave compresses and dilates rock particles back and forth parallel to the direction the wave travels?",
+    "options": [
+      "Rayleigh wave",
+      "S-wave",
+      "P-wave",
+      "Love wave"
+    ],
+    "correctIndex": 2,
+    "explanation": "Acting like sound waves in solid rock or fluids, P-waves are longitudinal waves that pass through solids, liquids, and gases."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which seismic wave displaces rock particles perpendicular to the direction of wave travel and moves only through solids?",
+    "options": [
+      "Acoustic wave",
+      "P-wave (Primary wave)",
+      "Longitudinal wave",
+      "S-wave (Secondary wave)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because liquids and gases cannot sustain shear stress, transverse S-waves cannot pass through Earth's liquid outer core."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which modern earthquake scale measures total released seismic energy based on fault rupture area, slip distance, and rock rigidity?",
+    "options": [
+      "Modified Mercalli Scale",
+      "Fujita Scale",
+      "Moment Magnitude Scale (Mw)",
+      "Beaufort Scale"
+    ],
+    "correctIndex": 2,
+    "explanation": "Adopted worldwide by seismologists, Mw replaced the classic Richter scale for large earthquakes because it does not saturate above magnitude ~8."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "A series of long-wavelength ocean waves generated chiefly by sudden vertical seafloor displacement during a submarine earthquake is a:",
+    "options": [
+      "Tsunami",
+      "Storm surge",
+      "Spring tide",
+      "Rip current"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tsunamis travel at jet-airliner speeds across deep oceans with low height, then shoal into towering, destructive waves approaching shallow coastlines."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which category of seismic waves travels slowest along Earth's outer boundary yet typically causes the GREATEST structural damage?",
+    "options": [
+      "P-waves",
+      "Deep body waves",
+      "Core-refracted PKP waves",
+      "Surface waves (L-waves)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trapped near the surface where buildings sit, Love and Rayleigh waves produce large-amplitude shaking that persists longer than body waves."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "What is the printed or digital graphical record of ground motion produced by a seismograph called?",
+    "options": [
+      "Seismogram",
+      "Hyetograph",
+      "Barogram",
+      "Isobar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Seismologists analyze arrival-time gaps between P- and S-waves on a seismogram to calculate distance to the epicenter."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Measured as angular distance from an earthquake's epicenter, the S-wave shadow zone spans approximately:",
+    "options": [
+      "45° to 90°",
+      "103° to 180°",
+      "0° to 45°",
+      "103° to 142° only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because the liquid outer core blocks shear waves completely, direct S-waves never arrive anywhere beyond roughly 103°–105° from the epicenter."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which surface seismic wave moves the ground horizontally side-to-side, perpendicular to the wave's direction of propagation?",
+    "options": [
+      "Rayleigh wave",
+      "Tsunami wave",
+      "Love wave",
+      "P-wave"
+    ],
+    "correctIndex": 2,
+    "explanation": "Named after A.E.H. Love, Love waves have no vertical motion and are especially destructive to horizontal structural foundations."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which surface seismic wave rolls along the ground with an elliptical motion similar to ocean swells?",
+    "options": [
+      "S-wave",
+      "Love wave",
+      "P-wave",
+      "Rayleigh wave"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rayleigh waves move particles both vertically and horizontally in a retrograde elliptical path, often carrying much of the energy felt during a quake."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Approximately how much more seismic energy does a magnitude 7.0 earthquake release compared with a magnitude 6.0 earthquake?",
+    "options": [
+      "About 32 times more energy",
+      "About 2 times more energy",
+      "About 10 times more energy",
+      "About 1,000 times more energy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because moment magnitude is logarithmic, each +1.0 step multiplies released energy by roughly 10^1.5 ≈ 31.6 (two full units multiply energy by 1,000)."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "On a standard Richter seismogram, each whole-number increase of +1.0 represents how large an increase in maximum wave amplitude?",
+    "options": [
+      "2 times greater",
+      "100 times greater",
+      "32 times greater",
+      "10 times greater"
+    ],
+    "correctIndex": 3,
+    "explanation": "Charles Richter defined his magnitude scale using base-10 logarithms of recorded wave amplitude corrected for epicentral distance."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which theory, formulated by Harry Fielding Reid after the 1906 San Francisco earthquake, explains how built-up strain snaps to produce quakes?",
+    "options": [
+      "Continental Drift Theory",
+      "Geosyncline Theory",
+      "Elastic Rebound Theory",
+      "Isostatic Compensation Theory"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rocks bend elastically on either side of a locked fault until stress exceeds rock friction, causing sudden rupture and snap-back release of energy."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A line drawn on a map joining places where earthquake waves arrive at the EXACT same instant is called a:",
+    "options": [
+      "Isogonic line",
+      "Isohaline",
+      "Homoseismal line",
+      "Isoseismal line"
+    ],
+    "correctIndex": 2,
+    "explanation": "Homoseismal lines show equal arrival times (wavefronts), whereas isoseismal lines join places of equal shaking intensity."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "During strong seismic shaking, the process in which water-saturated loose sandy soil loses shear strength and behaves like a liquid is called:",
+    "options": [
+      "Solifluction",
+      "Soil liquefaction",
+      "Laterization",
+      "Karstification"
+    ],
+    "correctIndex": 1,
+    "explanation": "Liquefaction causes buildings to tilt or sink and buried pipes to float upward, as famously seen during the 1964 Niigata and 2001 Bhuj earthquakes."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Under the Bureau of Indian Standards (IS 1893) seismic zoning map, which zone represents the highest seismic hazard risk in India?",
+    "options": [
+      "Zone I",
+      "Zone V",
+      "Zone IV",
+      "Zone II"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zone V covers areas like Northeast India, parts of Jammu & Kashmir, Himachal Pradesh, Uttarakhand, the Rann of Kutch, and the Andaman & Nicobar Islands."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "After the Circum-Pacific Belt, which is the second most active global earthquake belt, spanning from the Mediterranean through Iran to the Himalayas?",
+    "options": [
+      "East African Rift Belt",
+      "Alpine–Himalayan Belt",
+      "Ural–Siberian Belt",
+      "Mid-Atlantic Ridge Belt"
+    ],
+    "correctIndex": 1,
+    "explanation": "Driven by the collision of the African, Arabian, and Indian plates with Eurasia, the Alpine–Himalayan Belt releases roughly 15–20% of global seismic energy."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "What is the minimum number of seismograph stations required to uniquely locate an earthquake's epicenter by triangulation?",
+    "options": [
+      "Three",
+      "Six",
+      "Two",
+      "Four"
+    ],
+    "correctIndex": 0,
+    "explanation": "One station yields a circle of possible distances and two intersect at two points; a third station uniquely resolves the epicenter."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "In a typical isotropic crustal rock (ideal Poisson solid), what is the approximate ratio of P-wave velocity to S-wave velocity?",
+    "options": [
+      "2.50",
+      "1.00 (equal speed)",
+      "3.14",
+      "√3 (about 1.73)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because bulk compressibility adds stiffness to longitudinal waves, P-waves travel roughly 1.7 times faster than shear S-waves in common crustal rocks."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "In standard seismological classification, shallow-focus earthquakes are defined as having focal depths between the surface and:",
+    "options": [
+      "150 km",
+      "15 km",
+      "300 km",
+      "70 km"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shallow quakes (0–70 km) cause the majority of surface damage; intermediate quakes occur at 70–300 km and deep quakes at 300–700 km."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Deep-focus earthquakes (originating between 300 km and ~700 km depth) occur almost exclusively along which tectonic setting?",
+    "options": [
+      "Mid-ocean divergent ridges",
+      "Subduction zones",
+      "Continental transform faults",
+      "Passive continental margins"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cold, brittle oceanic slabs remain rigid enough to fracture at mantle depths where surrounding rock normally deforms plastically."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "What is the highest intensity grade on the Modified Mercalli Intensity (MMI) scale, indicating total destruction?",
+    "options": [
+      "XV (15)",
+      "VIII (8)",
+      "X (10)",
+      "XII (12)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Written in Roman numerals from I (not felt) to XII (total damage with visible waves on ground surfaces), MMI quantifies observed shaking effects."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "What physical change at the Gutenberg discontinuity (~2,900 km depth) refracts P-waves inward and creates the P-wave shadow zone?",
+    "options": [
+      "An abrupt drop in P-wave velocity entering the liquid outer core",
+      "Transition from iron to granite",
+      "Complete absorption of all seismic energy",
+      "Sudden doubling of rock rigidity"
+    ],
+    "correctIndex": 0,
+    "explanation": "Refraction occurs because P-waves slow down dramatically on entering the molten outer core, bending steeply inward away from the ~103°–142° surface belt."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "The in-situ breakdown and decay of rocks at or near Earth's surface without large-scale transport of debris is called:",
+    "options": [
+      "Compaction",
+      "Erosion",
+      "Weathering",
+      "Deposition"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unlike erosion, which involves active removal and transport by water, wind, ice, or waves, weathering disintegrates rock in place."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Mechanical rock disintegration caused by repeated freezing and expansion of water inside cracks is known as:",
+    "options": [
+      "Hydrolysis",
+      "Carbonation",
+      "Frost wedging (freeze–thaw)",
+      "Solution"
+    ],
+    "correctIndex": 2,
+    "explanation": "Water expands by roughly 9% upon freezing, exerting immense pressure that pries apart rock joints in cold and high-altitude environments."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which chemical weathering process occurs when iron-bearing minerals react with dissolved oxygen to form reddish oxides?",
+    "options": [
+      "Abrasion",
+      "Oxidation",
+      "Frost shattering",
+      "Exfoliation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Oxidation gives weathered soils and rocks in warm humid regions their distinctive rust-red or yellowish coloration."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Rainwater absorbing carbon dioxide forms weak carbonic acid that dissolves limestone through which chemical weathering process?",
+    "options": [
+      "Salt crystallization",
+      "Carbonation",
+      "Thermal expansion",
+      "Oxidation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Carbonation dissolves calcium carbonate into soluble calcium bicarbonate, creating classic caves, sinkholes, and karst landscapes."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "What crescent-shaped lake forms when a river cuts across the narrow neck of a pronounced meander loop?",
+    "options": [
+      "Cirque lake (tarn)",
+      "Oxbow lake",
+      "Lagoon",
+      "Playa lake"
+    ],
+    "correctIndex": 1,
+    "explanation": "After cutoff, silt seals both ends of the abandoned bend, isolating a curved oxbow lake (called a billabong in Australia)."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "A triangular or fan-shaped deposit of sediment laid down where a river enters a slow-moving sea or lake is called a:",
+    "options": [
+      "Moraine",
+      "Delta",
+      "Alluvial fan",
+      "Estuary"
+    ],
+    "correctIndex": 1,
+    "explanation": "A sharp drop in stream velocity upon meeting standing water forces suspended sand and silt to settle out across branching distributary channels."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "A fan- or cone-shaped deposit of coarse gravel and sand formed where a steep mountain stream emerges onto a flat plain is an:",
+    "options": [
+      "Natural levee",
+      "Delta",
+      "Alluvial fan",
+      "Point bar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Alluvial fans occur on land (often at arid mountain fronts) rather than underwater, distinguishing them from coastal deltas."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "A deep, narrow, steep-sided glacial U-shaped valley submerged by rising post-glacial sea level is called a:",
+    "options": [
+      "Ria",
+      "Estuary",
+      "Fjord",
+      "Lagoon"
+    ],
+    "correctIndex": 2,
+    "explanation": "Classic fjords carve dramatic coastlines in Norway, Chile, New Zealand, and Alaska; drowned river valleys are called rias instead."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "An isolated column of rock left standing offshore after coastal wave erosion causes a sea arch to collapse is a:",
+    "options": [
+      "Sea cave",
+      "Spit",
+      "Sea stack",
+      "Tombolo"
+    ],
+    "correctIndex": 2,
+    "explanation": "Continued wave attack undercuts the base of a sea stack until it eventually wears down into a low submerged sea stump."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "An unsorted ridge or accumulation of angular rock debris, sand, and clay deposited directly by glacial ice is called a:",
+    "options": [
+      "Moraine",
+      "Barchan",
+      "Esker",
+      "Drumlin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Moraines are classified by position relative to the glacier—lateral, medial, ground, and terminal (end) moraines."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Thick wind-deposited blankets of pale, porous, fertile silt—famously covering China's Loess Plateau—are known as:",
+    "options": [
+      "Scree",
+      "Loess",
+      "Alluvium",
+      "Till"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fine dust blown outward from deserts or glacial outwash plains settles across downwind regions to form vertically cleaving loess."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "A narrow ridge of sand or shingle deposited by longshore drift that links an offshore island directly to the mainland is called a:",
+    "options": [
+      "Sea arch",
+      "Tombolo",
+      "Lagoon",
+      "Barrier reef"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wave refraction in the sheltered shadow behind an island slows currents enough for sand to accumulate into a connecting tombolo."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A large, flat-floored, enclosed basin in karst limestone terrain formed by prolonged dissolution and merging of smaller depressions is a:",
+    "options": [
+      "Doline",
+      "Cuesta",
+      "Stalactite",
+      "Polje"
+    ],
+    "correctIndex": 3,
+    "explanation": "Poljes often span several kilometres across, hold fertile residual soils, and drain underground through sink openings called ponors."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A funnel-shaped surface depression in limestone regions caused by chemical dissolution or collapse of an underlying cave roof is a:",
+    "options": [
+      "Tarn",
+      "Kame",
+      "Yardang",
+      "Doline (Sinkhole)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dolines are among the most diagnostic surface features of karst landscapes worldwide."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "In karst geomorphology, a compound depression formed when two or more adjacent sinkholes (dolines) expand and merge is called a:",
+    "options": [
+      "Hum",
+      "Polje",
+      "Uvala",
+      "Lapies"
+    ],
+    "correctIndex": 2,
+    "explanation": "Uvalas represent an intermediate stage between single dolines and broad, flat-bottomed poljes."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A sharp, serrated, knife-edged rock ridge separating two adjacent glacial cirques is known as an:",
+    "options": [
+      "Roche moutonnée",
+      "Drumlin",
+      "Esker",
+      "Arête"
+    ],
+    "correctIndex": 3,
+    "explanation": "As glaciers erode backward on opposite sides of a divide, the remaining rock wall narrows into a jagged arête."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A steep pyramidal mountain peak sculpted when three or more glacial cirques erode headward toward a common summit (like the Matterhorn) is a:",
+    "options": [
+      "Bornhardt",
+      "Arête",
+      "Monadnock",
+      "Horn"
+    ],
+    "correctIndex": 3,
+    "explanation": "Classic glacial horns have sharp triangular faces framed by radiating arêtes."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A smooth, teardrop-shaped oval hill of glacial till aligned parallel to ice movement—often grouped in \"basket-of-eggs\" terrain—is a:",
+    "options": [
+      "Esker",
+      "Drumlin",
+      "Kame",
+      "Kettle"
+    ],
+    "correctIndex": 1,
+    "explanation": "A drumlin's blunt, steeper end faces upstream toward the advancing glacier, while its gently tapered tail points downstream."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A long, sinuous ridge of sorted sand and gravel deposited by meltwater streams flowing inside or beneath a decaying glacier is called an:",
+    "options": [
+      "Esker",
+      "Yardang",
+      "Drumlin",
+      "Terminal moraine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike unsorted morainic till, esker deposits are water-sorted and stratified because they accumulated inside subglacial ice tunnels."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A bowl-shaped depression in a glacial outwash plain formed when a buried block of stagnant ice melts away is called a:",
+    "options": [
+      "Kettle hole",
+      "Doline",
+      "Cirque",
+      "Playa"
+    ],
+    "correctIndex": 0,
+    "explanation": "When a kettle hole intersects the groundwater table, it fills with water to become a kettle lake."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A long, narrow sand dune aligned parallel to the prevailing wind direction—often forming where wind blows from two slightly diverging angles—is a:",
+    "options": [
+      "Parabolic dune",
+      "Star dune",
+      "Seif (longitudinal dune)",
+      "Barchan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Seif dunes can stretch tens of kilometres in length across hyper-arid deserts such as the Sahara and Arabian deserts."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Streamlined, wind-abraded ridges sculpted in soft arid rock and oriented parallel to the dominant wind are known as:",
+    "options": [
+      "Drumlins",
+      "Yardangs",
+      "Barchans",
+      "Lapies"
+    ],
+    "correctIndex": 1,
+    "explanation": "Often likened to upturned boat hulls, yardangs form mainly by sandblasting (abrasion) and deflation of weaker sedimentary beds."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "An isolated, steep-sided residual rock hill rising abruptly above a flat desert erosional plain (pediment) is called an:",
+    "options": [
+      "Spit",
+      "Inselberg",
+      "Peneplain",
+      "Drumlin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Meaning \"island mountain,\" inselbergs such as Uluru (Ayers Rock) survive prolonged arid weathering and slope retreat."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A flat, dry, salt-encrusted lake bed on the floor of an enclosed desert basin that fills briefly after rare downpours is called a:",
+    "options": [
+      "Playa",
+      "Lagoon",
+      "Wadi",
+      "Estuary"
+    ],
+    "correctIndex": 0,
+    "explanation": "Evaporation leaves behind bright crusts of halite, gypsum, and sodium carbonate across the flat playa surface."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "The mechanical weathering process in which curved outer slabs of rock peel off like onion layers due to pressure release (unloading) is:",
+    "options": [
+      "Saltation",
+      "Attrition",
+      "Carbonation",
+      "Exfoliation"
+    ],
+    "correctIndex": 3,
+    "explanation": "When overlying rock is stripped away by erosion, buried plutons such as granite expand outward and fracture along curved sheeting joints."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "The extremely slow, almost imperceptible downhill migration of soil and regolith driven by freeze–thaw and wet–dry cycles is known as:",
+    "options": [
+      "Rockfall",
+      "Landslide",
+      "Soil creep",
+      "Debris avalanche"
+    ],
+    "correctIndex": 2,
+    "explanation": "Though advancing only millimetres per year, soil creep bends tree trunks downslope and gradually tilts utility poles and stone walls."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "An asymmetric glaciated bedrock knob with a gently sloped, striated upstream side and a steep, rough, plucked downstream face is a:",
+    "options": [
+      "Horn",
+      "Esker",
+      "Drumlin",
+      "Roche moutonnée"
+    ],
+    "correctIndex": 3,
+    "explanation": "Abrasion smooths the glacier-facing (stoss) slope while meltwater refreezing plucks blocks from the leeward downstream face."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which river delta is the classic textbook example of a \"bird's-foot\" (digitate) delta dominated by river deposition over wave action?",
+    "options": [
+      "Nile River Delta",
+      "Amazon River Delta",
+      "Tiber River Delta",
+      "Mississippi River Delta"
+    ],
+    "correctIndex": 3,
+    "explanation": "Natural levees extend narrow distributary channels far out into the calm Gulf of Mexico, creating the bird's-foot branching outline."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which river delta is widely cited in geomorphology as a classic cuspate (tooth-shaped) delta formed by strong opposing wave action?",
+    "options": [
+      "Mississippi River Delta (USA)",
+      "Ganga–Brahmaputra Delta (India/Bangladesh)",
+      "Mekong River Delta (Vietnam)",
+      "Tiber River Delta (Italy)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Strong coastal waves redistribute sediment symmetrically along the mouth of the Tiber, producing a pointed cuspate outline."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which geomorphologist proposed the \"Pediplain\" concept based on parallel slope retreat in arid and semi-arid landscapes?",
+    "options": [
+      "John Tuzo Wilson",
+      "Alfred Wegener",
+      "William Morris Davis",
+      "Lester C. King"
+    ],
+    "correctIndex": 3,
+    "explanation": "King argued that hillslopes retreat parallel to themselves (scarp retreat), coalescing pediments into broad low-relief pediplains rather than Davis's down-wasting peneplains."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Walther Penck's morphological model of landform evolution linked slope shape primarily to the balance between:",
+    "options": [
+      "Volcanic acidity and rainfall pH",
+      "Rate of tectonic uplift and rate of denudation (erosion)",
+      "Wind speed and solar radiation",
+      "Ocean salinity and latitude"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike W.M. Davis's rapid-uplift assumption, Penck proposed that uplift and erosion operate simultaneously, yielding convex, straight, or concave slopes."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "In limestone caves, what depositional feature forms when a hanging stalactite grows downward and fuses with a rising stalagmite?",
+    "options": [
+      "Travertine terrace",
+      "Doline",
+      "Polje",
+      "Column (pillar)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Calcite precipitated from dripping groundwater gradually bridges ceiling and floor to construct a continuous dripstone column."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "A dry desert valley or stream channel that remains waterless most of the year except for brief flash floods after rare storms is called a:",
+    "options": [
+      "Wadi (arroyo)",
+      "Ria",
+      "Playa",
+      "Fjord"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wadis in North Africa and Arabia (arroyos in the American Southwest) are carved by episodic high-energy runoff."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "In W.M. Davis's Cycle of Erosion, what name is given to the nearly flat erosional plain dotted with residual monadnocks at the old-age stage?",
+    "options": [
+      "Bajada",
+      "Outwash plain",
+      "Pediplain",
+      "Peneplain"
+    ],
+    "correctIndex": 3,
+    "explanation": "Davis described prolonged fluvial down-wasting reducing mountains near base level to a gently undulating \"almost-plain\" called a peneplain."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "A nearly horizontal rocky bench beveled at the base of a retreating sea cliff by wave abrasion at or near sea level is called a:",
+    "options": [
+      "Tombolo",
+      "Barrier island",
+      "Wave-cut platform",
+      "Offshore bar"
+    ],
+    "correctIndex": 2,
+    "explanation": "As waves carve a notch and undercut the cliff face, the cliff retreats landward, widening the smooth wave-cut platform in front of it."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "A fast-moving, destructive mudflow composed of volcanic ash, debris, and water racing down river valleys from a volcano is known as a:",
+    "options": [
+      "Lahar",
+      "Bajada",
+      "Solifluction lobe",
+      "Talus cone"
+    ],
+    "correctIndex": 0,
+    "explanation": "Triggered by heavy monsoon rain or melted summit snow/ice (as on Mount Pinatubo in 1991), lahars can bury entire valleys in concrete-like deposits."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "At what approximate latitude in the Southern Hemisphere does the Tropic of Capricorn lie?",
+    "options": [
+      "23°30'S (~23.5°S)",
+      "33°30'S (~33.5°S)",
+      "23°30'N (~23.5°N)",
+      "66°30'S (~66.5°S)"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Tropic of Capricorn marks the southernmost latitude at which the Sun can appear directly overhead at noon, occurring on the December solstice."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "At what approximate latitude in the Northern Hemisphere does the Arctic Circle lie?",
+    "options": [
+      "66°30'N (~66.5°N)",
+      "75°00'N",
+      "23°30'N (~23.5°N)",
+      "60°00'N"
+    ],
+    "correctIndex": 0,
+    "explanation": "Defined as 90° minus Earth's axial tilt (23.5°), the Arctic Circle marks the southern limit of the 24-hour polar day and polar night."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "On which date does the Winter Solstice occur in the Northern Hemisphere, bringing its shortest day of the year?",
+    "options": [
+      "June 21",
+      "March 20 or 21",
+      "September 22 or 23",
+      "December 21 or 22"
+    ],
+    "correctIndex": 3,
+    "explanation": "On this date, the North Pole tilts farthest away from the Sun while the noon Sun stands directly overhead at the Tropic of Capricorn."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "On which date does the Vernal (Spring) Equinox occur in the Northern Hemisphere?",
+    "options": [
+      "September 22 or 23",
+      "June 21",
+      "December 21 or 22",
+      "March 20 or 21"
+    ],
+    "correctIndex": 3,
+    "explanation": "At the March equinox, Earth's tilt is sideways relative to the Sun, making day and night nearly equal across all latitudes."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "On which date does the Autumnal Equinox occur in the Northern Hemisphere?",
+    "options": [
+      "March 20 or 21",
+      "October 31",
+      "June 21",
+      "September 22 or 23"
+    ],
+    "correctIndex": 3,
+    "explanation": "During the September equinox, the Sun crosses the celestial equator heading south, giving roughly 12 hours of daylight everywhere."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "In which direction does the Earth rotate on its axis when viewed from above the North Pole?",
+    "options": [
+      "Counterclockwise (west to east)",
+      "Clockwise (east to west)",
+      "North to south",
+      "South to north"
+    ],
+    "correctIndex": 0,
+    "explanation": "Earth's west-to-east rotation causes the Sun, Moon, and stars to appear to rise in the east and set in the west."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "How many degrees of longitude correspond to an exact 1-hour difference in local solar time?",
+    "options": [
+      "30°",
+      "15°",
+      "10°",
+      "4°"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rotating 360° in 24 hours yields an angular rotation rate of 360 ÷ 24 = 15° per hour (or 1° every 4 minutes)."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "What is the point in Earth's elliptical orbit when it lies FARTHEST from the Sun (occurring around July 4)?",
+    "options": [
+      "Perihelion",
+      "Aphelion",
+      "Apogee",
+      "Perigee"
+    ],
+    "correctIndex": 1,
+    "explanation": "At aphelion Earth is roughly 152.1 million km from the Sun; the terms apogee and perigee refer specifically to the Moon orbiting Earth."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "The phenomenon of 24-hour continuous daylight experienced north of the Arctic Circle around June is called the:",
+    "options": [
+      "Subsolar Point",
+      "Aurora Borealis",
+      "Midnight Sun",
+      "Polar Twilight"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because the Northern Hemisphere tilts toward the Sun in June, high-latitude locations stay inside the sunlit hemisphere throughout a full rotation."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "What is the approximate duration of one sidereal day (Earth's true 360° rotation relative to distant stars)?",
+    "options": [
+      "24 hours, 3 minutes, 56 seconds",
+      "23 hours, 56 minutes, 4 seconds",
+      "23 hours, 30 minutes exactly",
+      "24 hours exactly"
+    ],
+    "correctIndex": 1,
+    "explanation": "Earth completes one full rotation relative to fixed background stars nearly 4 minutes faster than the 24-hour mean solar day."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Why is a mean solar day (~24 hours) roughly 4 minutes longer than a sidereal day?",
+    "options": [
+      "The Moon pulls Earth backward during the afternoon",
+      "Earth's core spins backward relative to the crust",
+      "Earth also advances ~1° along its orbit each day, requiring extra rotation to face the Sun again",
+      "Gravity slows Earth's spin every night"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because Earth orbits eastward while spinning eastward, it must turn about 361° for the Sun to return to the same meridian."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "What term denotes the point on Earth's surface located diametrically opposite to another point?",
+    "options": [
+      "Aphelion",
+      "Zenith",
+      "Antipode",
+      "Subsolar point"
+    ],
+    "correctIndex": 2,
+    "explanation": "For a point at latitude φ and longitude λ, its antipode sits at opposite latitude −φ and longitude λ ± 180°."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "What is the maximum longitude coordinate east or west of the Prime Meridian?",
+    "options": [
+      "360°",
+      "120°",
+      "180°",
+      "90°"
+    ],
+    "correctIndex": 2,
+    "explanation": "Longitude runs from 0° at Greenwich eastward to 180°E and westward to 180°W, where both meet on the opposite side of the globe."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Through which three European countries does the Prime Meridian (0° longitude) pass?",
+    "options": [
+      "Germany, France, and Spain",
+      "United Kingdom, France, and Spain",
+      "Ireland, Belgium, and Portugal",
+      "United Kingdom, Portugal, and Italy"
+    ],
+    "correctIndex": 1,
+    "explanation": "South of Greenwich in the UK, the Prime Meridian crosses western France and eastern Spain before entering the Mediterranean Sea."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "On the June Solstice (~June 21), at which latitude does the Sun stand directly overhead (90° altitude) at local solar noon?",
+    "options": [
+      "Equator (0°)",
+      "Tropic of Capricorn (23.5°S)",
+      "Tropic of Cancer (23.5°N)",
+      "Arctic Circle (66.5°N)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The subsolar point reaches its northernmost limit of 23.5°N on the June Solstice before migrating southward again."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Approximately how many hours of daylight does a location directly on the Equator receive every single day of the year?",
+    "options": [
+      "About 16 hours year-round",
+      "Between 6 and 18 hours depending on season",
+      "About 12 hours",
+      "About 14 hours in summer and 10 in winter"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Circle of Illumination always bisects the Equator into two equal halves, yielding roughly 12 hours of day and 12 hours of night year-round."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "What is the approximate linear tangential speed of a point on Earth's surface at the Equator due to axial rotation?",
+    "options": [
+      "420 km/h (~117 m/s)",
+      "10,800 km/h (~3,000 m/s)",
+      "1,670 km/h (~465 m/s)",
+      "5,400 km/h (~1,500 m/s)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rotational speed is greatest at the Equator (~40,075 km ÷ 23.93 h ≈ 1,674 km/h) and decreases toward zero at the poles (proportional to cosine of latitude)."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "What is the imaginary great circle that continuously separates Earth's sunlit day hemisphere from its dark night hemisphere?",
+    "options": [
+      "Circle of Illumination",
+      "Ecliptic Plane",
+      "Great Circle Meridian",
+      "International Date Line"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Circle of Illumination does not align with the Earth's rotational axis except on the two equinoxes."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "What is the name of the figure-eight-shaped curve traced by the Sun's position in the sky when photographed at the same clock time every day for a year?",
+    "options": [
+      "Ecliptic",
+      "Terminator",
+      "Analemma",
+      "Solstitial colure"
+    ],
+    "correctIndex": 2,
+    "explanation": "An analemma encodes the combined effects of Earth's 23.5° axial tilt and its slightly elliptical orbit."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "The difference between apparent solar time (read on a sundial) and mean solar time (read on a standard clock) is called the:",
+    "options": [
+      "Equation of Time",
+      "Coriolis Shift",
+      "Sidereal Drift",
+      "Precession of Equinoxes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Varying between roughly −14 and +16 minutes across the year, the Equation of Time arises from orbital eccentricity and obliquity of the ecliptic."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "What is the approximate length of one tropical year (the cycle of seasons from one vernal equinox to the next)?",
+    "options": [
+      "365 days, 12 hours exactly",
+      "365 days exactly",
+      "365 days, 5 hours, 48 minutes, 46 seconds",
+      "366 days, 6 hours, 9 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation": "The extra ~5.8 hours per year accumulate to almost one full day every four years, which is why our Gregorian calendar adds leap days."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "The latitude of the Arctic and Antarctic Circles (~66.5°N/S) is mathematically equal to:",
+    "options": [
+      "90° minus Earth's axial tilt (23.5°)",
+      "Twice Earth's axial tilt",
+      "90° plus Earth's axial tilt",
+      "Half of Earth's orbital eccentricity"
+    ],
+    "correctIndex": 0,
+    "explanation": "If Earth's axial tilt were larger, the polar circles would move closer to the Equator and the tropics would shift poleward."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "What is the exact solar altitude angle of the Sun above the horizon as seen from the North Pole on the June Solstice?",
+    "options": [
+      "0° (on the horizon)",
+      "23.5°",
+      "90° (directly overhead)",
+      "66.5°"
+    ],
+    "correctIndex": 1,
+    "explanation": "On June 21 the Sun circles parallel to the horizon all day at a constant elevation equal to Earth's axial tilt (23.5°)."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "What is the local solar time difference between India's Standard Meridian (82°30'E) and Bangladesh's Standard Meridian (90°E)?",
+    "options": [
+      "15 minutes (India ahead)",
+      "30 minutes (Bangladesh ahead)",
+      "45 minutes (Bangladesh ahead)",
+      "1 hour (Bangladesh ahead)"
+    ],
+    "correctIndex": 1,
+    "explanation": "The longitudinal gap is 7.5°; multiplying 7.5° × 4 minutes per degree yields exactly 30 minutes, so BST (UTC+6:00) sits 30 minutes ahead of IST (UTC+5:30)."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "According to Kepler's Second Law (equal areas in equal times), Earth moves FASTEST along its orbit around which point?",
+    "options": [
+      "Perihelion (~January 3)",
+      "Aphelion (~July 4)",
+      "Autumnal Equinox (~September 22)",
+      "Vernal Equinox (~March 21)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stronger solar gravitational pull near perihelion accelerates Earth to ~30.3 km/s, slightly faster than ~29.3 km/s at aphelion."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which category of twilight occurs when the Sun sits between 0° and 6° below the horizon, still bright enough for most outdoor activities without lights?",
+    "options": [
+      "Astronomical twilight",
+      "Polar night",
+      "Nautical twilight",
+      "Civil twilight"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nautical twilight runs from 6° to 12° below the horizon (horizon visible at sea), and astronomical twilight extends from 12° to 18° below the horizon."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "An imaginary line on a weather or climatic map joining places that record equal temperature is called an:",
+    "options": [
+      "Isohyet",
+      "Isobar",
+      "Isobath",
+      "Isotherm"
+    ],
+    "correctIndex": 3,
+    "explanation": "Isotherms are commonly plotted reduced to sea level to compare horizontal temperature patterns across continents and oceans."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "On oceanographic or bathymetric charts, an imaginary line connecting points of equal ocean depth below sea level is called an:",
+    "options": [
+      "Isohaline",
+      "Isohel",
+      "Isotherm",
+      "Isobath"
+    ],
+    "correctIndex": 3,
+    "explanation": "Isobaths serve underwater terrain the same way contour lines depict dry-land elevation above sea level."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "A numerical ratio (such as 1:50,000) comparing distance on a map to the corresponding true ground distance is known as the:",
+    "options": [
+      "Representative Fraction (RF)",
+      "Contour interval",
+      "Magnetic declination",
+      "Horizontal equivalent"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because an RF is unitless, 1:50,000 means 1 cm on the map equals 50,000 cm (500 m) on the ground, or 1 inch equals 50,000 inches."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "What is the science, art, and practice of designing, compiling, and producing maps called?",
+    "options": [
+      "Stratigraphy",
+      "Toponymy",
+      "Lithography",
+      "Cartography"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cartography integrates geodesy, map projections, visual hierarchy, and spatial statistics to communicate geographic reality accurately."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "Which type of map focuses primarily on natural landforms such as mountains, plateaus, plains, and drainage networks?",
+    "options": [
+      "Political map",
+      "Physical map",
+      "Cadastral map",
+      "Choropleth map"
+    ],
+    "correctIndex": 1,
+    "explanation": "Physical maps emphasize relief through hypsometric tints, contours, or hill shading rather than administrative borders."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "A map specifically designed to illustrate a single statistical or geographical subject such as literacy, rainfall, or crop zones is a:",
+    "options": [
+      "Nautical chart",
+      "Cadastral map",
+      "Thematic map",
+      "Reference atlas"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thematic maps pair base geography with data layers like dot density, choropleth shading, or graduated symbols."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "On a topographic contour map, contour lines spaced VERY close together signify what kind of terrain?",
+    "options": [
+      "Flat coastal plain",
+      "Steep slope",
+      "Gentle slope",
+      "Submerged basin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Closely packed contours mean elevation changes rapidly over a short horizontal distance, indicating steep cliffs or mountain faces."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "easy",
+    "questionText": "The constant vertical difference in elevation between any two successive contour lines on a topographic sheet is called the:",
+    "options": [
+      "Gradient ratio",
+      "Contour interval (Vertical interval)",
+      "Horizontal equivalent",
+      "Representative fraction"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike horizontal equivalent (which varies with slope steepness), the contour interval stays fixed across a given topographic map sheet."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A line on a geomagnetic map connecting points of EQUAL magnetic declination (angular difference between true north and magnetic north) is an:",
+    "options": [
+      "Agonic line",
+      "Isallobar",
+      "Isoclinic line",
+      "Isogonic line"
+    ],
+    "correctIndex": 3,
+    "explanation": "Compass navigators use isogonic charts to correct magnetic bearings to true geographic north."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A line on a map passing through places where magnetic declination is ZERO (magnetic north aligns directly with true north) is called an:",
+    "options": [
+      "Isogonic line",
+      "Isoclinic line",
+      "Agonic line",
+      "Isoseismal line"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unlike isogonic lines of nonzero value, an agonic line shifts slowly westward over decades as Earth's magnetic field drifts."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A line drawn on a geomagnetic chart joining points that share equal magnetic dip (inclination angle) is called an:",
+    "options": [
+      "Isogonic line",
+      "Isobath",
+      "Isohel",
+      "Isoclinic line"
+    ],
+    "correctIndex": 3,
+    "explanation": "Magnetic dip is 0° near the magnetic equator (aclinic line) and reaches 90° vertically at the magnetic poles."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A map projection that faithfully preserves local shapes and angular relationships everywhere (at the cost of distorting area) is called:",
+    "options": [
+      "Equidistant",
+      "Conformal (orthomorphic)",
+      "Equal-area (equivalent)",
+      "Pseudocylindrical"
+    ],
+    "correctIndex": 1,
+    "explanation": "Conformal projections such as Mercator allow meridians and parallels to intersect at 90° and preserve bearings accurately for navigation."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A map projection engineered to preserve relative surface AREA proportions faithfully across the entire globe is called:",
+    "options": [
+      "Stereographic",
+      "Gnomonic",
+      "Equal-area (equivalent)",
+      "Conformal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Equal-area projections are ideal for world thematic maps comparing deforestation, population density, or land area, though shapes stretch near edges."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which widely used compromise world-atlas projection intentionally balances both shape and area distortion without preserving either strictly?",
+    "options": [
+      "Gnomonic projection",
+      "Robinson projection",
+      "Gall–Peters projection",
+      "Mercator projection"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adopted by National Geographic in the late 20th century, the Robinson projection renders curved meridians for a visually pleasing global view."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which family of map projections places a flat plane tangent to the globe and is best suited for mapping the North or South Polar regions?",
+    "options": [
+      "Transverse Mercator projection",
+      "Azimuthal (Zenithal) projection",
+      "Sinusoidal projection",
+      "Cylindrical projection"
+    ],
+    "correctIndex": 1,
+    "explanation": "Polar azimuthal projections show parallels as concentric circles centered on the pole and meridians as straight radiating spokes."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which equal-area cylindrical projection gained wide attention for portraying tropical landmasses like Africa and South America at true relative sizes?",
+    "options": [
+      "Gall–Peters projection",
+      "Classic Mercator projection",
+      "Polar Stereographic",
+      "Lambert Conformal Conic"
+    ],
+    "correctIndex": 0,
+    "explanation": "Though it visually stretches equatorial countries vertically and compresses polar regions east–west, Gall–Peters preserves true relative areas."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "Which integrated system of hardware, software, and georeferenced data captures, stores, analyzes, and displays spatial layers on maps?",
+    "options": [
+      "Inertial Navigation Array",
+      "Remote Photogrammetry Unit",
+      "Geographic Information System (GIS)",
+      "Global Positioning System (GPS)"
+    ],
+    "correctIndex": 2,
+    "explanation": "While GPS/GNSS supplies precise location coordinates, GIS combines layered spatial datasets for mapping, overlay modeling, and decision-making."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "medium",
+    "questionText": "A thematic map that shades defined administrative areas (like states or districts) according to statistical data ranges is called a:",
+    "options": [
+      "Choropleth map",
+      "Dot-distribution map",
+      "Cartogram",
+      "Isopleth map"
+    ],
+    "correctIndex": 0,
+    "explanation": "Choropleth maps are effective for normalized rates such as population density or literacy percentage rather than raw unnormalized counts."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "In cartography and urban planning, a map line connecting points accessible within the EXACT same travel time from a given center is called an:",
+    "options": [
+      "Isohaline",
+      "Isodapane",
+      "Isoneph",
+      "Isochrone"
+    ],
+    "correctIndex": 3,
+    "explanation": "Isochrone maps help evaluate public transit reach, ambulance response times, and urban commuter catchments."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which climatological map line connects places experiencing the same mean SUMMER temperature?",
+    "options": [
+      "Isotach",
+      "Isothere",
+      "Isohel",
+      "Isocheim"
+    ],
+    "correctIndex": 1,
+    "explanation": "Isotheres highlight peak summer heat patterns (for example, marking the 10 °C July isotherm that roughly defines the Arctic tree line)."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which climatological map line connects places experiencing the same mean WINTER temperature?",
+    "options": [
+      "Isothere",
+      "Isotherm",
+      "Isocheim",
+      "Isodapane"
+    ],
+    "correctIndex": 2,
+    "explanation": "Isocheims reveal winter moderation by oceans—for instance, dipping sharply poleward along Gulf Stream-warmed Western Europe."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which conic projection with two standard parallels preserves local shapes and is standard for mapping mid-latitude countries spanning wide east–west belts?",
+    "options": [
+      "Classic Cylindrical Mercator",
+      "Polar Gnomonic projection",
+      "Sinusoidal Equal-Area",
+      "Lambert Conformal Conic projection"
+    ],
+    "correctIndex": 3,
+    "explanation": "With low distortion between its two chosen standard parallels, Lambert Conformal Conic is widely used for aeronautical charts and national topographic series."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "What graphical device—consisting of tiny identical circles projected from the globe onto a map—visually measures local area and angular distortion?",
+    "options": [
+      "Hypsometric rose",
+      "Beaufort lattice",
+      "Tissot's indicatrix",
+      "Mercator grid"
+    ],
+    "correctIndex": 2,
+    "explanation": "Circles turning into larger circles indicate pure area expansion (conformal projection), whereas ellipses of equal area signify shape distortion (equal-area projection)."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "The cartographic technique of applying graduated bands of color (green lowlands to brown mountains and white peaks) to depict elevation zones is called:",
+    "options": [
+      "Hypsometric tinting (layer tinting)",
+      "Choropleth shading",
+      "Hachuring",
+      "Isogonic contouring"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hypsometric tints let readers grasp regional relief patterns at a glance on small- and medium-scale physical maps."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "On synoptic weather maps, what does an \"isallobar\" connect?",
+    "options": [
+      "Points receiving equal annual snowfall",
+      "Points sharing identical barometric altitude",
+      "Points of equal average wind direction",
+      "Points experiencing equal change in atmospheric pressure over a given time interval"
+    ],
+    "correctIndex": 3,
+    "explanation": "Isallobars help meteorologists track rapidly deepening cyclones and advancing high-pressure ridges."
+  },
+  {
+    "topicId": "geo-earth-tectonics",
+    "difficulty": "hard",
+    "questionText": "Which equal-area pseudocylindrical world projection uses elliptical outer meridians and is frequently used for global thematic distributions?",
+    "options": [
+      "Mollweide projection",
+      "Transverse Mercator",
+      "Azimuthal Equidistant",
+      "Mercator projection"
+    ],
+    "correctIndex": 0,
+    "explanation": "In the Mollweide projection (also called Babinet's projection), the entire globe fits neatly within a 2:1 ellipse preserving true area proportions."
+  }
+]

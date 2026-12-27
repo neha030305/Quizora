@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "In which city were the first modern Olympic Games held in 1896?",
+    "options": [
+      "Athens",
+      "London",
+      "Rome",
+      "Paris"
+    ],
+    "correctIndex": 0,
+    "explanation": "The first modern Summer Olympic Games took place in Athens, Greece, in April 1896."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "What are the five colors of the interlocking Olympic rings?",
+    "options": [
+      "Orange, Yellow, Black, Green, and Blue",
+      "Blue, Yellow, Black, Green, and Red",
+      "Blue, Yellow, Purple, Green, and Red",
+      "Blue, White, Black, Green, and Red"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Olympic symbol consists of five interlocking rings in blue, yellow, black, green, and red on a white background."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the International Olympic Committee (IOC) located?",
+    "options": [
+      "Geneva, Switzerland",
+      "Lausanne, Switzerland",
+      "Paris, France",
+      "Zurich, Switzerland"
+    ],
+    "correctIndex": 1,
+    "explanation": "The IOC has been headquartered in Lausanne, Switzerland, since 1915."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Who was the first Indian woman to win an Olympic medal?",
+    "options": [
+      "Saina Nehwal",
+      "Mary Kom",
+      "Karnam Malleswari",
+      "P. V. Sindhu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Weightlifter Karnam Malleswari won a bronze medal in the women's 69 kg category at the 2000 Sydney Olympics."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "In which sport did Neeraj Chopra win India's first Olympic gold medal in track and field at Tokyo 2020?",
+    "options": [
+      "Discus throw",
+      "Javelin throw",
+      "Shot put",
+      "Hammer throw"
+    ],
+    "correctIndex": 1,
+    "explanation": "Neeraj Chopra won gold in the men's javelin throw at Tokyo 2020 with a best throw of 87.58 meters."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "How many total gold medals has the Indian men's field hockey team won at the Olympic Games?",
+    "options": [
+      "7",
+      "9",
+      "6",
+      "8"
+    ],
+    "correctIndex": 3,
+    "explanation": "India won 8 Olympic gold medals in men's field hockey: 1928, 1932, 1936, 1948, 1952, 1956, 1964, and 1980."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which city is scheduled to host the 2028 Summer Olympic Games?",
+    "options": [
+      "Brisbane",
+      "Los Angeles",
+      "Tokyo",
+      "London"
+    ],
+    "correctIndex": 1,
+    "explanation": "Los Angeles, USA, will host the 2028 Summer Olympics, marking its third time after 1932 and 1984."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which country hosted the 2026 Winter Olympic Games?",
+    "options": [
+      "Italy",
+      "Austria",
+      "France",
+      "Switzerland"
+    ],
+    "correctIndex": 0,
+    "explanation": "Italy hosted the 2026 Winter Olympics, co-hosted by the cities of Milan and Cortina d'Ampezzo."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who is known as the founder of the modern Olympic Games?",
+    "options": [
+      "Pierre de Coubertin",
+      "Demetrios Vikelas",
+      "Avery Brundage",
+      "Juan Antonio Samaranch"
+    ],
+    "correctIndex": 0,
+    "explanation": "French educator Baron Pierre de Coubertin founded the International Olympic Committee in 1894 and revived the modern Games."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which Latin word was added to the Olympic motto in 2021 to make it \"Citius, Altius, Fortius – Communiter\"?",
+    "options": [
+      "Unus (One)",
+      "Semper (Always)",
+      "Pax (Peace)",
+      "Communiter (Together)"
+    ],
+    "correctIndex": 3,
+    "explanation": "In July 2021, the IOC added \"Communiter\" (Together) to the traditional motto \"Faster, Higher, Stronger\"."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who won independent India's first individual Olympic medal at the 1952 Helsinki Games?",
+    "options": [
+      "Milkha Singh",
+      "K. D. Jadhav",
+      "Balbir Singh Sr.",
+      "Dhyan Chand"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wrestler Khashaba Dadasaheb Jadhav won a bronze medal in men's freestyle bantamweight wrestling at Helsinki 1952."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which Indian athlete became the first from independent India to win two medals at a single edition of the Olympic Games in 2024?",
+    "options": [
+      "Manu Bhaker",
+      "Sushil Kumar",
+      "P. V. Sindhu",
+      "Neeraj Chopra"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shooter Manu Bhaker won two bronze medals at Paris 2024: in the women's 10m air pistol and the mixed team 10m air pistol."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "How many total medals did India win at the 2024 Paris Paralympic Games?",
+    "options": [
+      "19",
+      "33",
+      "29",
+      "24"
+    ],
+    "correctIndex": 2,
+    "explanation": "India recorded its highest-ever Paralympic tally at Paris 2024 with 29 medals: 7 gold, 9 silver, and 13 bronze."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who was the first Indian woman to win a Paralympic gold medal?",
+    "options": [
+      "Deepa Malik",
+      "Avani Lekhara",
+      "Bhavina Patel",
+      "Ekta Bhyan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shooter Avani Lekhara won gold in the R2 women's 10m air rifle standing SH1 event at the Tokyo 2020 Paralympics."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which city hosted the first official Winter Olympic Games in 1924?",
+    "options": [
+      "St. Moritz, Switzerland",
+      "Chamonix, France",
+      "Oslo, Norway",
+      "Lake Placid, USA"
+    ],
+    "correctIndex": 1,
+    "explanation": "The inaugural Winter Olympic Games were held in Chamonix, France, in January 1924."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which Asian city became the first to host the Summer Olympic Games in 1964?",
+    "options": [
+      "Tokyo",
+      "Seoul",
+      "Sapporo",
+      "Beijing"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tokyo hosted the 1964 Summer Olympics, becoming the first city in Asia to stage the Summer Games."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which city has been selected to host the 2032 Summer Olympic Games?",
+    "options": [
+      "Brisbane, Australia",
+      "Mumbai, India",
+      "Melbourne, Australia",
+      "Doha, Qatar"
+    ],
+    "correctIndex": 0,
+    "explanation": "The IOC awarded the 2032 Summer Olympic Games to Brisbane, Australia, making it Australia's third Summer Games host."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who won India's first-ever Paralympic gold medal at the 1972 Heidelberg Games?",
+    "options": [
+      "Devendra Jhajharia",
+      "Mariyappan Thangavelu",
+      "Joginder Singh Bedi",
+      "Murlikant Petkar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Swimmer Murlikant Petkar won India's first Paralympic gold in the 50m freestyle 3 event at the 1972 Heidelberg Games."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "At which Olympic Games did the Olympic rings flag first fly?",
+    "options": [
+      "1912 Stockholm Games",
+      "1924 Paris Games",
+      "1920 Antwerp Games",
+      "1928 Amsterdam Games"
+    ],
+    "correctIndex": 2,
+    "explanation": "Designed by Pierre de Coubertin in 1913, the Olympic flag debuted at the 1920 Summer Olympics in Antwerp, Belgium."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "In which year and city were the first official Paralympic Games held?",
+    "options": [
+      "1956, Melbourne",
+      "1960, Rome",
+      "1948, London",
+      "1964, Tokyo"
+    ],
+    "correctIndex": 1,
+    "explanation": "The first official Paralympic Games took place in Rome, Italy, in 1960, featuring 400 athletes from 23 countries."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which city hosted the first Winter Olympic Games ever held in Asia in 1972?",
+    "options": [
+      "Beijing, China",
+      "Sapporo, Japan",
+      "PyeongChang, South Korea",
+      "Nagano, Japan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sapporo, Japan, hosted the 1972 Winter Olympics, becoming the first Asian city to stage the Winter Games."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who was the first athlete representing India to win two Olympic medals in a single Games, doing so in 1900?",
+    "options": [
+      "Balbir Singh Sr.",
+      "Norman Pritchard",
+      "K. D. Jadhav",
+      "Dhyan Chand"
+    ],
+    "correctIndex": 1,
+    "explanation": "Norman Pritchard won two silver medals (200m and 200m hurdles) at the 1900 Paris Olympics representing British India."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who is the only Indian athlete to have won two Paralympic gold medals in athletics before Paris 2024?",
+    "options": [
+      "Praveen Kumar",
+      "Mariyappan Thangavelu",
+      "Sumit Antil",
+      "Devendra Jhajharia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Javelin thrower Devendra Jhajharia won Paralympic gold medals in 2004 (Athens) and 2016 (Rio), along with silver in Tokyo 2020."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "In which Olympic Games did India win its last men's field hockey gold medal?",
+    "options": [
+      "1964 Tokyo",
+      "1972 Munich",
+      "1980 Moscow",
+      "1984 Los Angeles"
+    ],
+    "correctIndex": 2,
+    "explanation": "India defeated Spain 4–3 in the final of the 1980 Moscow Olympics to claim its eighth and most recent hockey gold medal."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which country won the very first ICC Men's Cricket World Cup in 1975?",
+    "options": [
+      "India",
+      "Australia",
+      "England",
+      "West Indies"
+    ],
+    "correctIndex": 3,
+    "explanation": "West Indies defeated Australia by 17 runs at Lord's to win the inaugural 1975 Cricket World Cup."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which country has won the most ICC Men's ODI Cricket World Cup titles?",
+    "options": [
+      "England",
+      "Australia",
+      "West Indies",
+      "India"
+    ],
+    "correctIndex": 1,
+    "explanation": "Australia has won six Men's ODI World Cup titles (1987, 1999, 2003, 2007, 2015, and 2023)."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Who captained India to its first Cricket World Cup victory in 1983?",
+    "options": [
+      "Sunil Gavaskar",
+      "Sourav Ganguly",
+      "Mohinder Amarnath",
+      "Kapil Dev"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kapil Dev led India to a 43-run victory over the defending champions West Indies in the 1983 final at Lord's."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which team won the inaugural Indian Premier League (IPL) title in 2008?",
+    "options": [
+      "Mumbai Indians",
+      "Rajasthan Royals",
+      "Deccan Chargers",
+      "Chennai Super Kings"
+    ],
+    "correctIndex": 1,
+    "explanation": "Captained by Shane Warne, Rajasthan Royals defeated Chennai Super Kings to win the first IPL season in 2008."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Between which two countries is the historic Test cricket series called \"The Ashes\" played?",
+    "options": [
+      "England and South Africa",
+      "India and Pakistan",
+      "Australia and New Zealand",
+      "England and Australia"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Ashes is a biennial Test cricket series contested between England and Australia since 1882–83."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Who holds the record for the most international centuries in cricket?",
+    "options": [
+      "Sachin Tendulkar",
+      "Kumar Sangakkara",
+      "Ricky Ponting",
+      "Virat Kohli"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sachin Tendulkar scored 100 international centuries—51 in Tests and 49 in One Day Internationals."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which team won the ICC Men's T20 World Cup 2024?",
+    "options": [
+      "India",
+      "England",
+      "Australia",
+      "South Africa"
+    ],
+    "correctIndex": 0,
+    "explanation": "India defeated South Africa by 7 runs in the final at Bridgetown, Barbados, to win the 2024 Men's T20 World Cup."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which domestic first-class cricket championship in India is named after Ranjitsinhji?",
+    "options": [
+      "Deodhar Trophy",
+      "Irani Cup",
+      "Ranji Trophy",
+      "Duleep Trophy"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Ranji Trophy, launched in 1934–35, is India's premier domestic first-class cricket championship."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which team won the ICC Champions Trophy 2025?",
+    "options": [
+      "India",
+      "Australia",
+      "New Zealand",
+      "Pakistan"
+    ],
+    "correctIndex": 0,
+    "explanation": "India beat New Zealand by 4 wickets in the final to clinch the ICC Champions Trophy 2025 title."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which country won the inaugural ICC World Test Championship (2019–2021)?",
+    "options": [
+      "Australia",
+      "India",
+      "New Zealand",
+      "England"
+    ],
+    "correctIndex": 2,
+    "explanation": "New Zealand defeated India by 8 wickets in the 2021 final in Southampton to win the inaugural WTC title."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which team won the ICC World Test Championship (2023–2025) final at Lord's in 2025?",
+    "options": [
+      "South Africa",
+      "New Zealand",
+      "India",
+      "Australia"
+    ],
+    "correctIndex": 0,
+    "explanation": "South Africa defeated defending champions Australia by 5 wickets at Lord's to claim the 2025 WTC mace."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which team won the ICC Women's ODI Cricket World Cup 2025?",
+    "options": [
+      "India",
+      "England",
+      "South Africa",
+      "Australia"
+    ],
+    "correctIndex": 0,
+    "explanation": "India defeated South Africa in the final to win their maiden ICC Women's Cricket World Cup title in 2025."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which team defeated New Zealand in the final to win the ICC Men's T20 World Cup 2026?",
+    "options": [
+      "Australia",
+      "India",
+      "England",
+      "South Africa"
+    ],
+    "correctIndex": 1,
+    "explanation": "India beat New Zealand by 96 runs at Ahmedabad to become the first men's team to win three T20 World Cup titles."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "In cricket, which trophy is contested annually between the reigning Ranji Trophy champions and the Rest of India team?",
+    "options": [
+      "Duleep Trophy",
+      "Syed Mushtaq Ali Trophy",
+      "Vijay Hazare Trophy",
+      "Irani Cup"
+    ],
+    "correctIndex": 3,
+    "explanation": "Instituted in 1959–60, the Irani Cup pits the latest Ranji Trophy winners against a Rest of India XI."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who holds the record for the highest individual score in Test cricket (400 not out)?",
+    "options": [
+      "Virender Sehwag",
+      "Matthew Hayden",
+      "Brian Lara",
+      "Mahela Jayawardene"
+    ],
+    "correctIndex": 2,
+    "explanation": "West Indies batter Brian Lara scored an unbeaten 400 against England in Antigua in April 2004."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who is the only bowler to have taken all 10 wickets in a Test innings for India?",
+    "options": [
+      "Ravichandran Ashwin",
+      "Jasprit Bumrah",
+      "Harbhajan Singh",
+      "Anil Kumble"
+    ],
+    "correctIndex": 3,
+    "explanation": "Anil Kumble took 10/74 against Pakistan at Feroz Shah Kotla (now Arun Jaitley Stadium), Delhi, in February 1999."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "What does the acronym DLS stand for in cricket rules?",
+    "options": [
+      "Dynamic Limit System",
+      "Direct Line Scoring",
+      "Day-Light Standard",
+      "Duckworth-Lewis-Stern"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Duckworth-Lewis-Stern method calculates revised target scores in rain-affected limited-overs cricket matches."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which team won the IPL 2025 season by defeating Punjab Kings in the final?",
+    "options": [
+      "Kolkata Knight Riders",
+      "Mumbai Indians",
+      "Sunrisers Hyderabad",
+      "Royal Challengers Bengaluru"
+    ],
+    "correctIndex": 3,
+    "explanation": "Royal Challengers Bengaluru won their maiden IPL title in 2025 by beating Punjab Kings by 6 runs in the final."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Where is the headquarters of the International Cricket Council (ICC) located?",
+    "options": [
+      "Dubai, UAE",
+      "Mumbai, India",
+      "London, England",
+      "Melbourne, Australia"
+    ],
+    "correctIndex": 0,
+    "explanation": "The ICC relocated its headquarters from Lord's, London, to Dubai, United Arab Emirates, in 2005."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which cricketer holds the record for the highest individual score in Men's One Day Internationals (264)?",
+    "options": [
+      "Rohit Sharma",
+      "Chris Gayle",
+      "Martin Guptill",
+      "Virender Sehwag"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rohit Sharma scored 264 runs against Sri Lanka at Eden Gardens, Kolkata, in November 2014."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who became the first bowler in cricket history to take 800 wickets in Test matches?",
+    "options": [
+      "Muttiah Muralitharan",
+      "Shane Warne",
+      "Anil Kumble",
+      "James Anderson"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sri Lankan off-spinner Muttiah Muralitharan finished his Test career with 800 wickets in 133 matches."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which team won the inaugural ICC Men's T20 World Cup in 2007 in South Africa?",
+    "options": [
+      "India",
+      "Pakistan",
+      "Sri Lanka",
+      "Australia"
+    ],
+    "correctIndex": 0,
+    "explanation": "India defeated Pakistan by 5 runs in Johannesburg to win the first Men's T20 World Cup in 2007."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "In which year was the Board of Control for Cricket in India (BCCI) founded?",
+    "options": [
+      "1932",
+      "1924",
+      "1928",
+      "1947"
+    ],
+    "correctIndex": 2,
+    "explanation": "The BCCI was formed in December 1928 as a consortium of cricket associations and is headquartered in Mumbai."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who scored the first-ever double century in Men's One Day International cricket?",
+    "options": [
+      "Virender Sehwag",
+      "Sachin Tendulkar",
+      "Belinda Clark",
+      "Chris Gayle"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sachin Tendulkar scored 200* against South Africa in Gwalior in February 2010; Belinda Clark achieved the first overall ODI 200 in women's cricket in 1997."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which Australian cricketer became the first woman to score a double century in ODI cricket in 1997?",
+    "options": [
+      "Belinda Clark",
+      "Ellyse Perry",
+      "Karen Rolton",
+      "Meg Lanning"
+    ],
+    "correctIndex": 0,
+    "explanation": "Belinda Clark scored an unbeaten 229 against Denmark in Mumbai during the 1997 Women's Cricket World Cup."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which bowler holds the record for the fastest ball officially recorded in international cricket (161.3 km/h)?",
+    "options": [
+      "Shoaib Akhtar",
+      "Shaun Tait",
+      "Brett Lee",
+      "Mitchell Starc"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pakistani fast bowler Shoaib Akhtar bowled a delivery clocked at 161.3 km/h (100.2 mph) against England in the 2003 World Cup."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which country has won the most FIFA Men's World Cup titles?",
+    "options": [
+      "Germany",
+      "Argentina",
+      "Italy",
+      "Brazil"
+    ],
+    "correctIndex": 3,
+    "explanation": "Brazil has won the FIFA Men's World Cup five times: 1958, 1962, 1970, 1994, and 2002."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of FIFA located?",
+    "options": [
+      "Nyon, Switzerland",
+      "Paris, France",
+      "Zurich, Switzerland",
+      "Lausanne, Switzerland"
+    ],
+    "correctIndex": 2,
+    "explanation": "FIFA (Fédération Internationale de Football Association) is headquartered in Zurich, Switzerland."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which country won the inaugural FIFA World Cup held in 1930?",
+    "options": [
+      "Argentina",
+      "Brazil",
+      "Uruguay",
+      "Italy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Uruguay hosted and won the first FIFA World Cup in 1930, defeating Argentina 4–2 in the final."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which player has won the most Men's Ballon d'Or awards?",
+    "options": [
+      "Lionel Messi",
+      "Michel Platini",
+      "Johan Cruyff",
+      "Cristiano Ronaldo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Argentine forward Lionel Messi has won a record 8 Ballon d'Or awards."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which country won the 2022 FIFA Men's World Cup in Qatar?",
+    "options": [
+      "Croatia",
+      "Brazil",
+      "France",
+      "Argentina"
+    ],
+    "correctIndex": 3,
+    "explanation": "Argentina beat France on penalties (4–2 after a 3–3 draw) to win their third World Cup title in 2022."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which football tournament is considered the oldest in Asia and one of the oldest in the world, started in 1888?",
+    "options": [
+      "Santosh Trophy",
+      "IFA Shield",
+      "Rovers Cup",
+      "Durand Cup"
+    ],
+    "correctIndex": 3,
+    "explanation": "Started in Shimla in 1888, the Durand Cup is Asia's oldest active football tournament."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which three countries jointly hosted the 2026 FIFA World Cup?",
+    "options": [
+      "Canada, Mexico, and the United States",
+      "Argentina, Uruguay, and Paraguay",
+      "USA, Brazil, and Mexico",
+      "Spain, Portugal, and Morocco"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 2026 FIFA World Cup was the first tournament to be hosted by three nations: Canada, Mexico, and the USA."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which country defeated Argentina 1–0 to win the 2026 FIFA World Cup final?",
+    "options": [
+      "France",
+      "England",
+      "Germany",
+      "Spain"
+    ],
+    "correctIndex": 3,
+    "explanation": "Spain defeated Argentina 1–0 in the final of the 2026 FIFA World Cup to lift their second World Cup trophy."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which country won UEFA Euro 2024 by defeating England 2–1 in the final?",
+    "options": [
+      "Netherlands",
+      "France",
+      "Germany",
+      "Spain"
+    ],
+    "correctIndex": 3,
+    "explanation": "Spain won a record fourth European Championship title at Euro 2024 in Germany."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who won the Men's Ballon d'Or award in 2024?",
+    "options": [
+      "Kylian Mbappé",
+      "Jude Bellingham",
+      "Rodri",
+      "Vinícius Júnior"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spanish midfielder Rodri (Manchester City) won the 2024 Ballon d'Or after Euro 2024 and Premier League triumphs."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which team won the Copa América 2024 title?",
+    "options": [
+      "Colombia",
+      "Uruguay",
+      "Argentina",
+      "Brazil"
+    ],
+    "correctIndex": 2,
+    "explanation": "Argentina defeated Colombia 1–0 after extra time to win a record 16th Copa América title in 2024."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "What is India's premier domestic football tournament contested between state associations and government institutions?",
+    "options": [
+      "Subroto Cup",
+      "Santosh Trophy",
+      "Super Cup",
+      "Federation Cup"
+    ],
+    "correctIndex": 1,
+    "explanation": "Instituted in 1941, the Santosh Trophy is India's national inter-state senior men's football championship."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "In which year was the Indian Super League (ISL) inaugurated?",
+    "options": [
+      "2012",
+      "2014",
+      "2008",
+      "2016"
+    ],
+    "correctIndex": 1,
+    "explanation": "The inaugural season of the Indian Super League kicked off in October 2014."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who won the 2025 Men's Ballon d'Or award?",
+    "options": [
+      "Erling Haaland",
+      "Ousmane Dembélé",
+      "Kylian Mbappé",
+      "Lamine Yamal"
+    ],
+    "correctIndex": 1,
+    "explanation": "French forward Ousmane Dembélé (Paris Saint-Germain) won the 2025 Men's Ballon d'Or."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who holds the all-time record for the most goals scored in FIFA Men's World Cup tournaments (16 goals)?",
+    "options": [
+      "Pelé",
+      "Ronaldo Nazário",
+      "Gerd Müller",
+      "Miroslav Klose"
+    ],
+    "correctIndex": 3,
+    "explanation": "German striker Miroslav Klose scored 16 goals across four World Cups from 2002 to 2014."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which Indian footballer is nicknamed \"Sikkimese Sniper\"?",
+    "options": [
+      "Bhaichung Bhutia",
+      "Sunil Chhetri",
+      "P. K. Banerjee",
+      "I. M. Vijayan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Former India captain Bhaichung Bhutia earned the nickname \"Sikkimese Sniper\" for his clinical finishing."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "What is the maximum age limit for players competing in the men's Olympic football tournament (excluding three over-age players)?",
+    "options": [
+      "25 years",
+      "21 years",
+      "23 years",
+      "24 years"
+    ],
+    "correctIndex": 2,
+    "explanation": "Men's Olympic football squads are restricted to players aged 23 or under, with up to three over-age players allowed."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which women's footballer won both the 2024 and 2025 Ballon d'Or Féminin awards?",
+    "options": [
+      "Alexia Putellas",
+      "Caroline Graham Hansen",
+      "Aitana Bonmatí",
+      "Sophia Smith"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spain and Barcelona midfielder Aitana Bonmatí won three consecutive Ballon d'Or Féminin titles (2023, 2024, and 2025)."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which Grand Slam tennis tournament is the oldest and is played on grass courts?",
+    "options": [
+      "Wimbledon",
+      "US Open",
+      "Australian Open",
+      "French Open"
+    ],
+    "correctIndex": 0,
+    "explanation": "First held in 1877 in London, Wimbledon is the oldest tennis tournament in the world and is played on grass."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "In tennis scoring, what term represents a score of zero?",
+    "options": [
+      "Duck",
+      "Nil",
+      "Love",
+      "Zero"
+    ],
+    "correctIndex": 2,
+    "explanation": "In tennis, \"love\" denotes zero points, commonly believed to derive from the French word \"l'oeuf\" (egg)."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which Grand Slam tournament is traditionally the first to be played each calendar year?",
+    "options": [
+      "US Open",
+      "French Open",
+      "Australian Open",
+      "Wimbledon"
+    ],
+    "correctIndex": 2,
+    "explanation": "Held every January in Melbourne, the Australian Open opens the annual Grand Slam calendar."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "What is the premier international team event in men's tennis?",
+    "options": [
+      "Laver Cup",
+      "Hopman Cup",
+      "Billie Jean King Cup",
+      "Davis Cup"
+    ],
+    "correctIndex": 3,
+    "explanation": "Founded in 1900, the Davis Cup is the premier international team competition in men's tennis."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "On which type of court surface is the US Open played?",
+    "options": [
+      "Carpet court",
+      "Hard court",
+      "Clay court",
+      "Grass court"
+    ],
+    "correctIndex": 1,
+    "explanation": "Since moving to Flushing Meadows in 1978, the US Open has been played on acrylic hard courts."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "In tennis, what is the score called when both players reach 40–40 in a game?",
+    "options": [
+      "Set point",
+      "Break point",
+      "Deuce",
+      "Advantage"
+    ],
+    "correctIndex": 2,
+    "explanation": "A 40–40 tie is called deuce, after which a player must win two consecutive points to take the game."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which Indian tennis player won a record 18 Grand Slam titles (doubles and mixed doubles) and an Olympic bronze medal in 1996?",
+    "options": [
+      "Mahesh Bhupathi",
+      "Vijay Amritraj",
+      "Leander Paes",
+      "Rohan Bopanna"
+    ],
+    "correctIndex": 2,
+    "explanation": "Leander Paes won 8 men's doubles and 10 mixed doubles Grand Slam titles, plus singles bronze at Atlanta 1996."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "What is the former name of the premier international women's team tennis tournament now called the Billie Jean King Cup?",
+    "options": [
+      "Fed Cup",
+      "Sears Cup",
+      "Virginia Slims Cup",
+      "Wightman Cup"
+    ],
+    "correctIndex": 0,
+    "explanation": "Originally launched as the Federation Cup in 1963 and later Fed Cup, it was renamed the Billie Jean King Cup in 2020."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who was the first Indian player to win a Grand Slam title (1997 French Open mixed doubles)?",
+    "options": [
+      "Leander Paes",
+      "Sania Mirza",
+      "Ramanathan Krishnan",
+      "Mahesh Bhupathi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mahesh Bhupathi won the 1997 French Open mixed doubles alongside Rika Hiraki of Japan."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which men's player holds the record for the most French Open singles titles (14)?",
+    "options": [
+      "Novak Djokovic",
+      "Rafael Nadal",
+      "Roger Federer",
+      "Björn Borg"
+    ],
+    "correctIndex": 1,
+    "explanation": "Known as the \"King of Clay,\" Rafael Nadal won 14 singles titles at Roland Garros between 2005 and 2022."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who is the only tennis player in history to achieve a \"Golden Slam\" (all four Grand Slams and Olympic singles gold) in a single calendar year?",
+    "options": [
+      "Serena Williams",
+      "Steffi Graf",
+      "Novak Djokovic",
+      "Margaret Court"
+    ],
+    "correctIndex": 1,
+    "explanation": "Steffi Graf won all four Grand Slam singles titles plus the Olympic gold medal in Seoul in 1988."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "In January 2024, who became the oldest man in the Open Era to win a Grand Slam title (Australian Open men's doubles)?",
+    "options": [
+      "Leander Paes",
+      "Jean-Julien Rojer",
+      "Mike Bryan",
+      "Rohan Bopanna"
+    ],
+    "correctIndex": 3,
+    "explanation": "At age 43, India's Rohan Bopanna won the 2024 Australian Open men's doubles title partnering Matthew Ebden."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "What is the name of the trophy awarded to the men's singles champion at the French Open (Roland Garros)?",
+    "options": [
+      "Suzanne Lenglen Cup",
+      "Coupe des Mousquetaires",
+      "Norman Brookes Challenge Cup",
+      "Challenge Cup"
+    ],
+    "correctIndex": 1,
+    "explanation": "The French Open men's singles trophy is the Coupe des Mousquetaires (Musketeers' Cup), named after four French tennis legends."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "What is the term used in tennis when a serve clips the top of the net and lands in the correct service box?",
+    "options": [
+      "Let",
+      "Ace",
+      "Double fault",
+      "Fault"
+    ],
+    "correctIndex": 0,
+    "explanation": "A \"let\" requires the point to be replayed, as the serve hits the net cord but still lands inside the service box."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Who became the youngest undisputed World Chess Champion in history in December 2024?",
+    "options": [
+      "R. Praggnanandhaa",
+      "Gukesh D",
+      "Viswanathan Anand",
+      "Magnus Carlsen"
+    ],
+    "correctIndex": 1,
+    "explanation": "At 18 years and 195 days, India's Gukesh Dommaraju defeated Ding Liren in Singapore to break Garry Kasparov's record."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Whose birthday on August 29 is celebrated in India as National Sports Day?",
+    "options": [
+      "Major Dhyan Chand",
+      "Balbir Singh Sr.",
+      "K. D. Jadhav",
+      "Milkha Singh"
+    ],
+    "correctIndex": 0,
+    "explanation": "India observes National Sports Day every year on August 29 to honor hockey legend Major Dhyan Chand."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Who was the first Indian to win the All England Open Badminton Championship in 1980?",
+    "options": [
+      "Prakash Padukone",
+      "Kidambi Srikanth",
+      "Nandu Natekar",
+      "Pullela Gopichand"
+    ],
+    "correctIndex": 0,
+    "explanation": "Prakash Padukone won the 1980 All England Open men's singles title, becoming the first Indian to do so."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "What is the official length of a standard Olympic marathon race?",
+    "options": [
+      "41.500 km",
+      "40.000 km",
+      "42.195 km",
+      "44.250 km"
+    ],
+    "correctIndex": 2,
+    "explanation": "The standardized marathon distance is 42.195 km (26 miles 385 yards), fixed after the 1908 London Olympics."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which Indian boxer won six World Championship gold medals and an Olympic bronze medal in 2012?",
+    "options": [
+      "Nikhat Zareen",
+      "Lovlina Borgohain",
+      "M. C. Mary Kom",
+      "Sarita Devi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mary Kom is the only female boxer to win six AIBA Women's World Championship titles and also won bronze at London 2012."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "How many players from one team are on the court at a time during a standard Kabaddi match?",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "5"
+    ],
+    "correctIndex": 0,
+    "explanation": "In standard Kabaddi, each team has 7 players on the court and up to 5 substitutes."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Who is the first Indian Grandmaster in chess?",
+    "options": [
+      "Viswanathan Anand",
+      "Dibyendu Barua",
+      "Pentala Harikrishna",
+      "Koneru Humpy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Viswanathan Anand became India's first chess Grandmaster in 1988 and later won five World Chess Championships."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which sport uses terms like \"par\", \"birdie\", \"bogey\", and \"eagle\"?",
+    "options": [
+      "Badminton",
+      "Snooker",
+      "Golf",
+      "Polo"
+    ],
+    "correctIndex": 2,
+    "explanation": "In golf, birdie is one under par, eagle is two under par, and bogey is one over par."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which international governing body regulates the sport of chess?",
+    "options": [
+      "FIG",
+      "FIS",
+      "FIDE",
+      "FINA"
+    ],
+    "correctIndex": 2,
+    "explanation": "FIDE (Fédération Internationale des Échecs), founded in 1924, is the world governing body for chess."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which Indian women's badminton player became the first Indian to win the BWF World Championships gold medal in 2019?",
+    "options": [
+      "Jwala Gutta",
+      "Saina Nehwal",
+      "Ashwini Ponnappa",
+      "P. V. Sindhu"
+    ],
+    "correctIndex": 3,
+    "explanation": "P. V. Sindhu defeated Nozomi Okuhara in Basel in 2019 to become India's first badminton world champion."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which Indian badminton team won its historic maiden Thomas Cup title in 2022?",
+    "options": [
+      "India women's team",
+      "India junior team",
+      "India men's team",
+      "India mixed team"
+    ],
+    "correctIndex": 2,
+    "explanation": "India's men's badminton team defeated 14-time champions Indonesia 3–0 in Bangkok to win its first Thomas Cup in 2022."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "How many events are included in a men's Olympic decathlon?",
+    "options": [
+      "10",
+      "8",
+      "7",
+      "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "The decathlon consists of 10 track and field events held over two days; the women's heptathlon has 7 events."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which Indian woman was the first to earn the chess Grandmaster title?",
+    "options": [
+      "Harika Dronavalli",
+      "Tania Sachdev",
+      "R. Vaishali",
+      "Koneru Humpy"
+    ],
+    "correctIndex": 3,
+    "explanation": "Koneru Humpy became India's first female chess Grandmaster in 2002 at the age of 15."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "In which country is the annual Sultan Azlan Shah Cup field hockey tournament held?",
+    "options": [
+      "Malaysia",
+      "Australia",
+      "Pakistan",
+      "India"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Sultan Azlan Shah Cup is an annual invitational men's field hockey tournament held in Ipoh, Malaysia."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which Formula 1 driver shares the all-time record of 7 World Drivers' Championships with Michael Schumacher?",
+    "options": [
+      "Sebastian Vettel",
+      "Lewis Hamilton",
+      "Max Verstappen",
+      "Ayrton Senna"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lewis Hamilton and Michael Schumacher have each won seven Formula 1 World Drivers' Championship titles."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "What is the maximum number of points required to win a standard game of badminton under rally scoring (without deuce)?",
+    "options": [
+      "15",
+      "25",
+      "21",
+      "11"
+    ],
+    "correctIndex": 2,
+    "explanation": "A standard badminton game is played to 21 points, though at 20–20 a side must lead by 2 points (capped at 30)."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who was the first Indian athlete to win an individual medal at the World Athletics Championships (long jump bronze, 2003)?",
+    "options": [
+      "Neeraj Chopra",
+      "Milkha Singh",
+      "P. T. Usha",
+      "Anju Bobby George"
+    ],
+    "correctIndex": 3,
+    "explanation": "Anju Bobby George won bronze in the women's long jump at the 2003 Paris World Athletics Championships."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which Indian shooter became the first to win an individual ISSF World Championship gold medal (2006)?",
+    "options": [
+      "Abhinav Bindra",
+      "Gagan Narang",
+      "Rajyavardhan Singh Rathore",
+      "Jitu Rai"
+    ],
+    "correctIndex": 0,
+    "explanation": "Abhinav Bindra won gold in the men's 10m air rifle at the 2006 ISSF World Championships in Zagreb."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which Indian table tennis player became the first Indian woman to break into the top 25 of the ITTF women's singles rankings in 2024?",
+    "options": [
+      "Sreeja Akula",
+      "Mouma Das",
+      "Archana Kamath",
+      "Manika Batra"
+    ],
+    "correctIndex": 3,
+    "explanation": "In May 2024, Manika Batra surged to World No. 24 after reaching the Saudi Smash quarterfinals, becoming the first Indian woman in the top 25."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "In chess, what is the rating system used by FIDE to calculate the relative skill levels of players?",
+    "options": [
+      "Swiss rating system",
+      "Fischer index",
+      "Elo rating system",
+      "Glicko-3 system"
+    ],
+    "correctIndex": 2,
+    "explanation": "Named after physicist Arpad Elo, the Elo system is used worldwide to calculate chess players' relative strengths."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "What is the total duration of a standard senior international field hockey match?",
+    "options": [
+      "50 minutes (two 25-minute halves)",
+      "80 minutes (four 20-minute quarters)",
+      "60 minutes (four 15-minute quarters)",
+      "70 minutes (two 35-minute halves)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Since 2014, international field hockey matches consist of four quarters of 15 minutes each, totaling 60 minutes."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which Indian badminton player won the 2001 All England Open title, becoming the second Indian after Prakash Padukone?",
+    "options": [
+      "Lakshya Sen",
+      "Pullela Gopichand",
+      "Parupalli Kashyap",
+      "H. S. Prannoy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pullela Gopichand defeated Chen Hong of China to win the 2001 All England Open men's singles crown."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which weightlifter won India's first medal at the 2020 Tokyo Olympics (silver in 49 kg)?",
+    "options": [
+      "Karnam Malleswari",
+      "Saikhom Mirabai Chanu",
+      "Jeremy Lalrinnunga",
+      "Kunjarani Devi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mirabai Chanu lifted a total of 202 kg to win silver in the women's 49 kg category on the opening day of Tokyo 2020."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "What is the term for the special pawn capture move in chess where a pawn captures an opponent's pawn immediately after it moves two squares forward from its starting position?",
+    "options": [
+      "Zugzwang",
+      "En passant",
+      "Fianchetto",
+      "Castling"
+    ],
+    "correctIndex": 1,
+    "explanation": "En passant (\"in passing\") allows a pawn on the fifth rank to capture an adjacent enemy pawn that just advanced two squares."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who was the first Indian wrestler to win two Olympic medals?",
+    "options": [
+      "Sushil Kumar",
+      "Ravi Kumar Dahiya",
+      "Bajrang Punia",
+      "Yogeshwar Dutt"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sushil Kumar won a bronze medal at Beijing 2008 and a silver medal at London 2012 in freestyle wrestling."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which country won the Men's FIH Hockey World Cup 2023 hosted in Odisha, India?",
+    "options": [
+      "Australia",
+      "Belgium",
+      "Netherlands",
+      "Germany"
+    ],
+    "correctIndex": 3,
+    "explanation": "Germany defeated defending champions Belgium in a penalty shootout in Bhubaneswar to win the 2023 World Cup."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "What is the name of the international mixed team badminton championship held every two years?",
+    "options": [
+      "Thomas Cup",
+      "Uber Cup",
+      "BWF World Cup",
+      "Sudirman Cup"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Sudirman Cup, inaugurated in 1989, is the biennial world mixed team championship in badminton."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which Indian golfer became the first Indian woman to qualify for the US Women's Open and finish in the top 5 at the Olympics (4th in Tokyo 2020)?",
+    "options": [
+      "Diksha Dagar",
+      "Aditi Ashok",
+      "Tvesa Malik",
+      "Sharmila Nicollet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Aditi Ashok narrowly missed a medal, finishing fourth in the women's golf event at the Tokyo 2020 Olympics."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "The Uber Cup is associated with which sport?",
+    "options": [
+      "Table Tennis",
+      "Women's Tennis",
+      "Women's Hockey",
+      "Women's Badminton"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Uber Cup is the world women's team championship in badminton, held every two years alongside the Thomas Cup."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "The Ryder Cup is a famous biennial competition in which sport?",
+    "options": [
+      "Golf",
+      "Sailing",
+      "Lawn Tennis",
+      "Polo"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Ryder Cup is contested every two years between men's golf teams from Europe and the United States."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "The Aga Khan Cup is traditionally associated with which sport in India?",
+    "options": [
+      "Horse Racing",
+      "Cricket",
+      "Field Hockey",
+      "Football"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Aga Khan Cup is one of India's oldest and most prestigious field hockey tournaments."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "The Vijay Hazare Trophy in India is a domestic championship in which format of cricket?",
+    "options": [
+      "T20 cricket",
+      "Test/First-class cricket",
+      "One-day (50-over) cricket",
+      "Women's T20 cricket"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Vijay Hazare Trophy is India's premier domestic List A (50-over) cricket tournament."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "The Stanley Cup is awarded to the champion of which sport?",
+    "options": [
+      "American Football",
+      "Ice Hockey",
+      "Basketball",
+      "Baseball"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Stanley Cup is the oldest existing trophy awarded to a professional sports franchise in North America, for NHL ice hockey."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "The Syed Mushtaq Ali Trophy is India's domestic championship in which cricket format?",
+    "options": [
+      "One-day (50-over)",
+      "Twenty20 (T20)",
+      "Under-19 Test",
+      "First-class (4-day)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Organized by the BCCI, the Syed Mushtaq Ali Trophy is India's premier domestic men's T20 tournament."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "The Nehru Trophy Boat Race in Kerala is held on which lake?",
+    "options": [
+      "Periyar Lake",
+      "Punnamada Lake",
+      "Sasthamcotta Lake",
+      "Ashtamudi Lake"
+    ],
+    "correctIndex": 1,
+    "explanation": "Held annually in Alappuzha on Punnamada Lake, the Nehru Trophy Boat Race features iconic snake boats (Chundan Vallams)."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "The America's Cup is the oldest active trophy in international sport, associated with which sport?",
+    "options": [
+      "Polo",
+      "Sailing (Yacht racing)",
+      "Rowing",
+      "Lawn Tennis"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dating back to 1851, the America's Cup is the most prestigious match-race sailing competition in the world."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "The Beighton Cup is one of the oldest tournaments in the world in which sport?",
+    "options": [
+      "Rugby",
+      "Football",
+      "Field Hockey",
+      "Badminton"
+    ],
+    "correctIndex": 2,
+    "explanation": "Instituted in 1895 in Kolkata, the Beighton Cup is one of the world's oldest field hockey tournaments."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "The Subroto Cup in India is a famous inter-school tournament in which sport?",
+    "options": [
+      "Hockey",
+      "Cricket",
+      "Football",
+      "Volleyball"
+    ],
+    "correctIndex": 2,
+    "explanation": "Started in 1960 by Air Marshal Subroto Mukerjee, the Subroto Cup is a renowned international inter-school football tournament."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "The Ezra Cup is India's oldest tournament associated with which sport?",
+    "options": [
+      "Horse Racing",
+      "Cricket",
+      "Polo",
+      "Golf"
+    ],
+    "correctIndex": 2,
+    "explanation": "First played in 1880 in Kolkata, the Ezra Cup is one of the world's oldest polo tournaments."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "The Duleep Trophy is a domestic cricket competition contested in which format?",
+    "options": [
+      "First-class (red-ball) cricket",
+      "Women's ODI cricket",
+      "T20 cricket",
+      "50-over List A cricket"
+    ],
+    "correctIndex": 0,
+    "explanation": "Named after Kumar Shri Duleepsinhji, the Duleep Trophy is a domestic first-class tournament in India."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "The Swaythling Cup is awarded to the winning men's team in the world championship of which sport?",
+    "options": [
+      "Squash",
+      "Table Tennis",
+      "Lawn Tennis",
+      "Badminton"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Swaythling Cup goes to the men's team world champions in table tennis; the Corbillon Cup goes to the women's team champions."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "The Walker Cup is a biennial amateur team competition in which sport?",
+    "options": [
+      "Rowing",
+      "Golf",
+      "Tennis",
+      "Fencing"
+    ],
+    "correctIndex": 1,
+    "explanation": "First played in 1922, the Walker Cup pits top amateur men's golfers from the USA against Great Britain and Ireland."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "The Wellington Trophy is associated with which sport in India?",
+    "options": [
+      "Yachting",
+      "Shooting",
+      "Weightlifting",
+      "Rowing"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Wellington Trophy is a premier Indian trophy awarded in the sport of rowing."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "The Narang Cup in India is associated with which sport?",
+    "options": [
+      "Squash",
+      "Hockey",
+      "Table Tennis",
+      "Badminton"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Narang Cup is the national junior team badminton championship trophy in India."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "The Rovers Cup, historically held in Mumbai, was a famous tournament in which sport?",
+    "options": [
+      "Boxing",
+      "Hockey",
+      "Football",
+      "Cricket"
+    ],
+    "correctIndex": 2,
+    "explanation": "Started in 1891, the Rovers Cup was India's second-oldest football tournament after the Durand Cup until 2001."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "The Corbillon Cup is awarded to the world champion women's team in which sport?",
+    "options": [
+      "Fencing",
+      "Badminton",
+      "Volleyball",
+      "Table Tennis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Donated by Marcel Corbillon in 1933, the Corbillon Cup is the women's team trophy at the World Table Tennis Championships."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which is the largest cricket stadium in the world by seating capacity?",
+    "options": [
+      "Wankhede Stadium, Mumbai",
+      "Melbourne Cricket Ground, Melbourne",
+      "Eden Gardens, Kolkata",
+      "Narendra Modi Stadium, Ahmedabad"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located in Motera, Ahmedabad, the Narendra Modi Stadium has a seating capacity of 132,000 spectators."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which historic London stadium is famously called the \"Home of Cricket\"?",
+    "options": [
+      "The Oval",
+      "Lord's Cricket Ground",
+      "Old Trafford",
+      "Edgbaston"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located in St John's Wood, London, Lord's Cricket Ground is owned by the Marylebone Cricket Club (MCC)."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "In which Indian city is the iconic Eden Gardens cricket stadium located?",
+    "options": [
+      "Kolkata",
+      "Bengaluru",
+      "Mumbai",
+      "Chennai"
+    ],
+    "correctIndex": 0,
+    "explanation": "Established in 1864, Eden Gardens is India's oldest cricket stadium and is located in Kolkata, West Bengal."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which city is home to the historic Maracanã Stadium?",
+    "options": [
+      "Rio de Janeiro, Brazil",
+      "Buenos Aires, Argentina",
+      "São Paulo, Brazil",
+      "Lisbon, Portugal"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Estádio do Maracanã in Rio de Janeiro hosted the 1950 and 2014 FIFA World Cup finals."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which famous stadium in London is considered the \"Home of Football\" in England?",
+    "options": [
+      "Stamford Bridge",
+      "Old Trafford",
+      "Wembley Stadium",
+      "Anfield"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wembley Stadium hosts England national team matches, FA Cup finals, and major European finals."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "In which Indian city is the Birsa Munda International Hockey Stadium, recognized as the world's largest fully seated hockey stadium, located?",
+    "options": [
+      "Ranchi, Jharkhand",
+      "Rourkela, Odisha",
+      "Bhubaneswar, Odisha",
+      "Jamshedpur, Jharkhand"
+    ],
+    "correctIndex": 1,
+    "explanation": "Built in Rourkela for the 2023 Hockey World Cup, the stadium holds approximately 21,800 permanent seats."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which stadium in Chennai is officially known as M. A. Chidambaram Stadium?",
+    "options": [
+      "Barabati Stadium",
+      "Chepauk Stadium",
+      "Brabourne Stadium",
+      "Green Park Stadium"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located in the Chepauk area of Chennai, M. A. Chidambaram Stadium is one of India's oldest cricket venues."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "In which city is the famous Kalinga Stadium multi-sport complex located?",
+    "options": [
+      "Bhubaneswar, Odisha",
+      "Guwahati, Assam",
+      "Cuttack, Odisha",
+      "Pune, Maharashtra"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kalinga Stadium in Bhubaneswar regularly hosts major international hockey, football, and athletics events."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "What is the official name of Salt Lake Stadium in Kolkata, one of India's largest football stadiums?",
+    "options": [
+      "East Bengal Ground",
+      "Kishore Bharati Krirangan",
+      "Rabindra Sarobar Stadium",
+      "Vivekananda Yuba Bharati Krirangan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vivekananda Yuba Bharati Krirangan (Salt Lake Stadium) is a landmark multi-purpose stadium in Bidhannagar, Kolkata."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which city hosts the US Open tennis tournament at the USTA Billie Jean King National Tennis Center in Flushing Meadows?",
+    "options": [
+      "Miami",
+      "Los Angeles",
+      "New York City",
+      "Chicago"
+    ],
+    "correctIndex": 2,
+    "explanation": "Flushing Meadows–Corona Park in Queens, New York City, has hosted the US Open since 1978."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "The iconic Camp Nou football stadium is the home ground of which club?",
+    "options": [
+      "Atlético Madrid",
+      "AC Milan",
+      "Real Madrid",
+      "FC Barcelona"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located in Barcelona, Spain, Camp Nou is the home stadium of FC Barcelona and the largest football stadium in Europe."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "In 2019, Delhi's historic Feroz Shah Kotla cricket stadium was renamed after which former Union Minister?",
+    "options": [
+      "Atal Bihari Vajpayee",
+      "Sheila Dikshit",
+      "Sushma Swaraj",
+      "Arun Jaitley"
+    ],
+    "correctIndex": 3,
+    "explanation": "Established in 1883, Delhi's Feroz Shah Kotla stadium was renamed Arun Jaitley Stadium in September 2019."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "In which city is the historic Brabourne Stadium, owned by the Cricket Club of India (CCI), located?",
+    "options": [
+      "Pune",
+      "Ahmedabad",
+      "Nagpur",
+      "Mumbai"
+    ],
+    "correctIndex": 3,
+    "explanation": "Opened in 1937 near Marine Drive in South Mumbai, Brabourne Stadium was a prominent venue for Test cricket."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which stadium in Saint-Denis near Paris hosted the athletics events and closing ceremony of the 2024 Summer Olympics?",
+    "options": [
+      "Accor Arena",
+      "Roland-Garros",
+      "Parc des Princes",
+      "Stade de France"
+    ],
+    "correctIndex": 3,
+    "explanation": "Stade de France, built for the 1998 FIFA World Cup, served as the main athletics stadium for Paris 2024."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "What is the official length of a standard cricket pitch from stumps to stumps?",
+    "options": [
+      "18 yards (16.46 m)",
+      "22 yards (20.12 m)",
+      "20 yards (18.29 m)",
+      "24 yards (21.95 m)"
+    ],
+    "correctIndex": 1,
+    "explanation": "A regulation cricket pitch measures 22 yards (66 feet or 20.12 meters) between the two sets of stumps."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "What is the height of a regulation basketball rim above the playing floor?",
+    "options": [
+      "12 feet (3.66 m)",
+      "9 feet (2.74 m)",
+      "11 feet (3.35 m)",
+      "10 feet (3.05 m)"
+    ],
+    "correctIndex": 3,
+    "explanation": "In FIBA and NBA rules, the basketball hoop rim is mounted exactly 10 feet (3.05 meters) above the court."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "The terms \"butterfly\", \"breaststroke\", and \"backstroke\" belong to which sport?",
+    "options": [
+      "Swimming",
+      "Water Polo",
+      "Rowing",
+      "Diving"
+    ],
+    "correctIndex": 0,
+    "explanation": "The four competitive swimming strokes are freestyle, backstroke, breaststroke, and butterfly."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "What is the standard length of an Olympic-size swimming pool?",
+    "options": [
+      "40 meters",
+      "75 meters",
+      "25 meters",
+      "50 meters"
+    ],
+    "correctIndex": 3,
+    "explanation": "An Olympic-size swimming pool is 50 meters long, 25 meters wide, and holds 8 competition lanes (10 total lanes)."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "In volleyball, what is the name of the defensive specialist who wears a different colored jersey and cannot spike above net height?",
+    "options": [
+      "Setter",
+      "Blocker",
+      "Libero",
+      "Spiker"
+    ],
+    "correctIndex": 2,
+    "explanation": "Introduced in 1998, the libero specializes in back-row defense and reception and wears a contrasting jersey."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "What are the official dimensions of a standard volleyball court?",
+    "options": [
+      "18 m × 9 m",
+      "22 m × 11 m",
+      "20 m × 10 m",
+      "16 m × 8 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "A standard indoor volleyball court is 18 meters long and 9 meters wide, divided into two 9 m × 9 m halves."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "What is the width and height of a standard FIFA football goal?",
+    "options": [
+      "7.32 m wide × 2.44 m high",
+      "7.00 m wide × 2.00 m high",
+      "6.50 m wide × 2.20 m high",
+      "8.00 m wide × 2.50 m high"
+    ],
+    "correctIndex": 0,
+    "explanation": "A regulation football goal measures 8 yards (7.32 m) wide between posts and 8 feet (2.44 m) high under the crossbar."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "What is the length and doubles width of a regulation badminton court?",
+    "options": [
+      "13.40 m × 6.10 m",
+      "15.00 m × 6.80 m",
+      "12.00 m × 5.50 m",
+      "13.40 m × 5.18 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "A badminton court is 13.40 m (44 ft) long; doubles width is 6.10 m (20 ft), while singles width is 5.18 m (17 ft)."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "In cricket, what does the term \"chinaman\" refer to?",
+    "options": [
+      "A fast yorker aimed at the toes",
+      "A fielding position behind square leg",
+      "A bouncer delivered around the wicket",
+      "Left-arm unorthodox wrist-spin bowling"
+    ],
+    "correctIndex": 3,
+    "explanation": "A chinaman bowler is a left-arm wrist spinner whose stock delivery turns from off to leg for a right-handed batter."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "The terms \"uppercut\", \"jab\", and \"knockout\" are used in which sport?",
+    "options": [
+      "Judo",
+      "Wrestling",
+      "Fencing",
+      "Boxing"
+    ],
+    "correctIndex": 3,
+    "explanation": "Boxing terminology includes punches like jab, cross, hook, and uppercut, and outcomes like knockout (KO)."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "What is the height of the cricket stumps above the ground (excluding bails)?",
+    "options": [
+      "24 inches (61.0 cm)",
+      "32 inches (81.3 cm)",
+      "30 inches (76.2 cm)",
+      "28 inches (71.1 cm)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under the Laws of Cricket, each set of three stumps stands 28 inches (71.1 cm) tall above the playing surface."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "What is the standard height of a badminton net at the center of the court?",
+    "options": [
+      "1.524 m (5 feet)",
+      "1.55 m (5 ft 1 in)",
+      "1.40 m (4 ft 7 in)",
+      "1.60 m (5 ft 3 in)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under BWF rules, the badminton net stands 1.524 m (5 ft) high at the center and 1.55 m (5 ft 1 in) at the posts."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "What are the official dimensions of a standard men's Kabaddi court (mat)?",
+    "options": [
+      "15 m × 11 m",
+      "13 m × 10 m",
+      "10 m × 8 m",
+      "12 m × 8 m"
+    ],
+    "correctIndex": 1,
+    "explanation": "A senior men's Kabaddi court measures 13 m × 10 m, whereas a women's Kabaddi court measures 12 m × 8 m."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "The term \"gambit\" is most famously associated with which game?",
+    "options": [
+      "Bridge",
+      "Chess",
+      "Golf",
+      "Billiards"
+    ],
+    "correctIndex": 1,
+    "explanation": "In chess, a gambit is an opening move in which a player sacrifices material (usually a pawn) for positional advantage."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "In athletics, what is the standard distance of the men's and women's steeplechase event?",
+    "options": [
+      "2,000 meters",
+      "5,000 meters",
+      "3,000 meters",
+      "1,500 meters"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Olympic steeplechase is a 3,000-meter obstacle race featuring 28 barrier jumps and 7 water jumps."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "The terms \"bully\", \"scoop\", and \"penalty corner\" belong to which sport?",
+    "options": [
+      "Football",
+      "Field Hockey",
+      "Rugby",
+      "Handball"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bully (restarting play), scoop (lifting the ball), and penalty corner (short corner) are classic field hockey terms."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which is India's highest wartime gallantry award?",
+    "options": [
+      "Ashoka Chakra",
+      "Maha Vir Chakra",
+      "Param Vir Chakra",
+      "Shaurya Chakra"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Param Vir Chakra is India's highest military decoration awarded for conspicuous bravery in the presence of the enemy."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which is India's highest peacetime gallantry award?",
+    "options": [
+      "Param Vir Chakra",
+      "Kirti Chakra",
+      "Ashoka Chakra",
+      "Vir Chakra"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Ashoka Chakra is the peacetime equivalent of the Param Vir Chakra, honoring extraordinary courage away from the battlefield."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which is India's highest award in the field of cinema?",
+    "options": [
+      "Filmfare Lifetime Award",
+      "Kalidas Samman",
+      "Dadasaheb Phalke Award",
+      "National Film Award for Best Film"
+    ],
+    "correctIndex": 2,
+    "explanation": "Instituted in 1969, the Dadasaheb Phalke Award is presented annually by the Government of India for lifetime contribution to Indian cinema."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which is the highest literary honor in India, awarded for works in any language listed in the Eighth Schedule (plus English)?",
+    "options": [
+      "Saraswati Samman",
+      "Jnanpith Award",
+      "Vyas Samman",
+      "Sahitya Akademi Award"
+    ],
+    "correctIndex": 1,
+    "explanation": "First presented in 1965, the Jnanpith Award is India's oldest and highest literary award."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which Indian award honors coaches for producing medal winners at prestigious international sports events?",
+    "options": [
+      "Arjuna Award",
+      "Dhyan Chand Award",
+      "Dronacharya Award",
+      "Rashtriya Khel Protsahan Puraskar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Instituted in 1985, the Dronacharya Award recognizes outstanding sports coaching in India."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "What is the second-highest civilian award in India after the Bharat Ratna?",
+    "options": [
+      "Padma Shri",
+      "Param Vir Chakra",
+      "Padma Vibhushan",
+      "Padma Bhushan"
+    ],
+    "correctIndex": 2,
+    "explanation": "The hierarchy of India's civilian awards is Bharat Ratna, Padma Vibhushan, Padma Bhushan, and Padma Shri."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Who was the first sportsperson to receive the Bharat Ratna?",
+    "options": [
+      "Major Dhyan Chand",
+      "Sunil Gavaskar",
+      "Sachin Tendulkar",
+      "Viswanathan Anand"
+    ],
+    "correctIndex": 2,
+    "explanation": "In 2014, cricketer Sachin Tendulkar became both the first sportsperson and the youngest recipient of the Bharat Ratna."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who was the first recipient of the Param Vir Chakra?",
+    "options": [
+      "Major Somnath Sharma",
+      "Second Lieutenant Arun Khetarpal",
+      "Major Shaitan Singh",
+      "Captain Vikram Batra"
+    ],
+    "correctIndex": 0,
+    "explanation": "Major Somnath Sharma of the 4th Battalion, Kumaon Regiment, was posthumously awarded the first PVC for his valor in Kashmir in 1947."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who was the very first recipient of the Dadasaheb Phalke Award in 1969?",
+    "options": [
+      "Prithviraj Kapoor",
+      "Satyajit Ray",
+      "Devika Rani",
+      "Nargis Dutt"
+    ],
+    "correctIndex": 2,
+    "explanation": "Actress Devika Rani, often called the \"First Lady of Indian Cinema,\" received the inaugural Dadasaheb Phalke Award in 1969."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who was the first recipient of the Rajiv Gandhi Khel Ratna (now Major Dhyan Chand Khel Ratna) Award in 1991–92?",
+    "options": [
+      "Viswanathan Anand",
+      "Leander Paes",
+      "Sachin Tendulkar",
+      "Geet Sethi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chess grandmaster Viswanathan Anand became the inaugural recipient of India's highest sporting honor in 1991–92."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who was the first recipient of the Jnanpith Award in 1965?",
+    "options": [
+      "Mahadevi Varma",
+      "Sumitranandan Pant",
+      "G. Sankara Kurup",
+      "Tarashankar Bandyopadhyay"
+    ],
+    "correctIndex": 2,
+    "explanation": "Malayalam poet G. Sankara Kurup won the inaugural Jnanpith Award in 1965 for his collection \"Odakkuzhal\"."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "How many personalities were conferred the Bharat Ratna in 2024?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Departing from the usual annual limit of three, India awarded five Bharat Ratnas in 2024: Karpoori Thakur, L. K. Advani, P. V. Narasimha Rao, Charan Singh, and M. S. Swaminathan."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which unified national science award framework introduced in 2024 subsumed the standalone Shanti Swarup Bhatnagar Prize?",
+    "options": [
+      "Vigyan Bhushan Samman",
+      "Rashtriya Vigyan Puraskar",
+      "CSIR Excellence Award",
+      "Pradhan Mantri Vigyan Ratna"
+    ],
+    "correctIndex": 1,
+    "explanation": "Introduced in 2024, the Rashtriya Vigyan Puraskar has four tiers: Vigyan Ratna, Vigyan Shri, Vigyan Yuva–Shanti Swarup Bhatnagar, and Vigyan Team."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which four athletes won the Major Dhyan Chand Khel Ratna Award for 2024?",
+    "options": [
+      "Neeraj Chopra, P. V. Sindhu, Rohit Sharma, and Avani Lekhara",
+      "Manu Bhaker, Gukesh D, Harmanpreet Singh, and Praveen Kumar",
+      "Gukesh D, R. Praggnanandhaa, Harmanpreet Singh, and Lakshya Sen",
+      "Manu Bhaker, Sarabjot Singh, Aman Sehrawat, and Sumit Antil"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shooting star Manu Bhaker, chess champion Gukesh D, hockey captain Harmanpreet Singh, and para-athlete Praveen Kumar received the 2024 Khel Ratna."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "In which year was the Arjuna Award instituted by the Government of India?",
+    "options": [
+      "1961",
+      "1954",
+      "1985",
+      "1972"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Arjuna Award was established in 1961 to recognize consistent outstanding performance in sports and games."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who were the three first-ever recipients of the Bharat Ratna in 1954?",
+    "options": [
+      "C. Rajagopalachari, Jawaharlal Nehru, and C. V. Raman",
+      "S. Radhakrishnan, Rabindranath Tagore, and M. Visvesvaraya",
+      "Jawaharlal Nehru, Rajendra Prasad, and Sardar Patel",
+      "C. Rajagopalachari, S. Radhakrishnan, and C. V. Raman"
+    ],
+    "correctIndex": 3,
+    "explanation": "Politician C. Rajagopalachari, philosopher S. Radhakrishnan, and physicist C. V. Raman received the inaugural Bharat Ratna honors in 1954."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who won the 59th Jnanpith Award (for 2024) in Hindi literature?",
+    "options": [
+      "Damodar Mauzo",
+      "Gulzar",
+      "Jagadguru Rambhadracharya",
+      "Vinod Kumar Shukla"
+    ],
+    "correctIndex": 3,
+    "explanation": "Acclaimed Hindi poet and novelist Vinod Kumar Shukla received the 59th Jnanpith Award, becoming the first recipient from Chhattisgarh."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who was the recipient of the 54th Dadasaheb Phalke Award (for 2022, presented at the 70th National Film Awards)?",
+    "options": [
+      "Waheeda Rehman",
+      "Rajinikanth",
+      "Asha Parekh",
+      "Mithun Chakraborty"
+    ],
+    "correctIndex": 3,
+    "explanation": "Veteran actor Mithun Chakraborty received the 54th Dadasaheb Phalke Award for his lifetime contribution to Indian cinema."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "What is the maximum age limit for scientists to receive the Vigyan Yuva–Shanti Swarup Bhatnagar Award?",
+    "options": [
+      "45 years",
+      "35 years",
+      "40 years",
+      "50 years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Like the legacy Shanti Swarup Bhatnagar Prize, the Vigyan Yuva–SSB award honors exceptional scientists up to age 45."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "What is the correct descending order of India's peacetime gallantry awards?",
+    "options": [
+      "Kirti Chakra, Ashoka Chakra, Shaurya Chakra",
+      "Param Vir Chakra, Kirti Chakra, Shaurya Chakra",
+      "Ashoka Chakra, Shaurya Chakra, Kirti Chakra",
+      "Ashoka Chakra, Kirti Chakra, Shaurya Chakra"
+    ],
+    "correctIndex": 3,
+    "explanation": "India's peacetime gallantry awards rank from highest to lowest as Ashoka Chakra, Kirti Chakra, and Shaurya Chakra."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who was the second non-Indian citizen, after Khan Abdul Ghaffar Khan, to be awarded the Bharat Ratna (in 1990)?",
+    "options": [
+      "Aung San Suu Kyi",
+      "Nelson Mandela",
+      "Dalai Lama",
+      "Martin Luther King Jr."
+    ],
+    "correctIndex": 1,
+    "explanation": "Khan Abdul Ghaffar Khan (1987) and Nelson Mandela (1990) are the two non-Indians to have been awarded the Bharat Ratna."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "The Saraswati Samman, instituted by the K. K. Birla Foundation in 1991, is awarded in which field?",
+    "options": [
+      "Environmental Conservation",
+      "Scientific Research",
+      "Literature",
+      "Classical Music"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Saraswati Samman honors outstanding prose or poetry works in any of the 22 languages in the Eighth Schedule of the Indian Constitution."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "In which city is the Nobel Peace Prize presented annually?",
+    "options": [
+      "Geneva, Switzerland",
+      "Oslo, Norway",
+      "Stockholm, Sweden",
+      "Copenhagen, Denmark"
+    ],
+    "correctIndex": 1,
+    "explanation": "While the other five Nobel Prizes are presented in Stockholm, Sweden, the Nobel Peace Prize is awarded in Oslo, Norway."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Who was the first Indian woman to win a Nobel Prize (Peace Prize, 1979)?",
+    "options": [
+      "Amrita Pritam",
+      "Mother Teresa",
+      "Indira Gandhi",
+      "Sarojini Naidu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mother Teresa received the 1979 Nobel Peace Prize for her humanitarian work with the Missionaries of Charity."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "Which prestigious prize is commonly referred to as the \"Nobel Prize of Asia\"?",
+    "options": [
+      "Templeton Prize",
+      "Kyoto Prize",
+      "Tang Prize",
+      "Ramon Magsaysay Award"
+    ],
+    "correctIndex": 3,
+    "explanation": "Established in 1957 in the Philippines, the Ramon Magsaysay Award is widely called Asia's Nobel Prize."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "The Pulitzer Prize is awarded primarily for achievements in journalism, literature, and musical composition in which country?",
+    "options": [
+      "United Kingdom",
+      "France",
+      "United States",
+      "Canada"
+    ],
+    "correctIndex": 2,
+    "explanation": "Administered by Columbia University in New York, the Pulitzer Prize honors American excellence in journalism, letters, and music."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "The Grammy Awards are presented annually to honor outstanding achievements in which field?",
+    "options": [
+      "Cinema",
+      "Television",
+      "Literature",
+      "Music"
+    ],
+    "correctIndex": 3,
+    "explanation": "Presented by the Recording Academy in the United States, the Grammy Awards celebrate excellence in the music industry."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "easy",
+    "questionText": "The Turing Award, named after Alan Turing, is often called the \"Nobel Prize\" of which field?",
+    "options": [
+      "Architecture",
+      "Computer Science",
+      "Mathematics",
+      "Economics"
+    ],
+    "correctIndex": 1,
+    "explanation": "Established by the ACM in 1966, the A. M. Turing Award is the highest distinction in computer science."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who was the first Indian to win an Academy Award (Oscar), winning Best Costume Design for the film \"Gandhi\" (1982)?",
+    "options": [
+      "Resul Pookutty",
+      "A. R. Rahman",
+      "Bhanu Athaiya",
+      "Satyajit Ray"
+    ],
+    "correctIndex": 2,
+    "explanation": "Costume designer Bhanu Athaiya became India's first Oscar winner in 1983 for her work on Richard Attenborough's \"Gandhi\"."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who was the first Indian citizen to win the Booker Prize (1997) for \"The God of Small Things\"?",
+    "options": [
+      "Aravind Adiga",
+      "Arundhati Roy",
+      "Kiran Desai",
+      "Salman Rushdie"
+    ],
+    "correctIndex": 1,
+    "explanation": "Arundhati Roy won the 1997 Booker Prize for her debut novel, \"The God of Small Things\"."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Who was the first Indian to win the Ramon Magsaysay Award in 1958?",
+    "options": [
+      "Verghese Kurien",
+      "Acharya Vinoba Bhave",
+      "C. D. Deshmukh",
+      "Mother Teresa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Social reformer Vinoba Bhave received the inaugural 1958 Ramon Magsaysay Award for Community Leadership for the Bhoodan Movement."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "The Pritzker Prize is widely considered the highest international honor in which discipline?",
+    "options": [
+      "Architecture",
+      "Civil Engineering",
+      "Sculpture",
+      "Urban Economics"
+    ],
+    "correctIndex": 0,
+    "explanation": "Founded in 1979 by the Hyatt Foundation, the Pritzker Architecture Prize honors living architects for significant achievements."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which prestigious mathematics prize, awarded every four years, is restricted to mathematicians under the age of 40?",
+    "options": [
+      "Shaw Prize",
+      "Wolf Prize",
+      "Fields Medal",
+      "Abel Prize"
+    ],
+    "correctIndex": 2,
+    "explanation": "Awarded by the International Mathematical Union every four years, the Fields Medal has a strict age limit of 40."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which Indian scientist won the 1930 Nobel Prize in Physics for the discovery of the scattering of light?",
+    "options": [
+      "C. V. Raman",
+      "Homi J. Bhabha",
+      "Satyendra Nath Bose",
+      "Subrahmanyan Chandrasekhar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sir C. V. Raman won the 1930 Nobel Prize in Physics for discovering the Raman effect, becoming Asia's first science Nobel laureate."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which South Korean author won the 2024 Nobel Prize in Literature?",
+    "options": [
+      "Mo Yan",
+      "Haruki Murakami",
+      "Jon Fosse",
+      "Han Kang"
+    ],
+    "correctIndex": 3,
+    "explanation": "Han Kang became the first South Korean and first Asian woman to win the Nobel Prize in Literature in 2024."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "medium",
+    "questionText": "Which Indian author's short story collection \"Heart Lamp\" (translated from Kannada by Deepa Bhasthi) won the 2025 International Booker Prize?",
+    "options": [
+      "Sudha Murty",
+      "Banu Mushtaq",
+      "Perumal Murugan",
+      "Geetanjali Shree"
+    ],
+    "correctIndex": 1,
+    "explanation": "Banu Mushtaq's \"Heart Lamp,\" translated by Deepa Bhasthi, became the first Kannada work to win the International Booker Prize."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who was the first Indian to win the Pulitzer Prize (1937) for science journalism?",
+    "options": [
+      "Jhumpa Lahiri",
+      "Siddhartha Mukherjee",
+      "Gobind Behari Lal",
+      "Geeta Anand"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gobind Behari Lal, a journalist and independence activist, shared the 1937 Pulitzer Prize for Reporting."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which institution established the Nobel Memorial Prize in Economic Sciences in 1968?",
+    "options": [
+      "Norwegian Parliament",
+      "Royal Swedish Academy of Sciences",
+      "Bank for International Settlements",
+      "Sveriges Riksbank (Sweden's central bank)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sweden's central bank, Sveriges Riksbank, created the economics prize in 1968; it was first awarded in 1969."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which country's academy awards the annual Abel Prize in Mathematics, established in 2002?",
+    "options": [
+      "Germany",
+      "Switzerland",
+      "Norway",
+      "Sweden"
+    ],
+    "correctIndex": 2,
+    "explanation": "Named after Niels Henrik Abel, the Abel Prize is awarded annually by the King of Norway on the recommendation of the Norwegian Academy of Science and Letters."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who became the first Indian musician to win a Grammy Award (1968) for the album \"West Meets East\"?",
+    "options": [
+      "Pt. Ravi Shankar",
+      "A. R. Rahman",
+      "Zakir Hussain",
+      "Zubin Mehta"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sitar maestro Ravi Shankar won India's first Grammy Award in 1968 alongside violinist Yehudi Menuhin."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Which organization received the 2024 Nobel Peace Prize for its grassroots efforts toward a nuclear-free world?",
+    "options": [
+      "World Food Programme",
+      "Médecins Sans Frontières",
+      "ICAN",
+      "Nihon Hidankyo"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nihon Hidankyo, the Japanese confederation of atomic bomb survivors (Hibakusha), won the 2024 Nobel Peace Prize."
+  },
+  {
+    "topicId": "sports-awards",
+    "difficulty": "hard",
+    "questionText": "Who won the 2024 ACM A. M. Turing Award for developing the foundations of reinforcement learning?",
+    "options": [
+      "Andrew Barto and Richard Sutton",
+      "Bob Metcalfe",
+      "Geoffrey Hinton and Yann LeCun",
+      "Avi Wigderson"
+    ],
+    "correctIndex": 0,
+    "explanation": "Andrew Barto and Richard Sutton jointly won the 2024 Turing Award for their foundational work on reinforcement learning."
+  }
+]

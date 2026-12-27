@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which gas constitutes roughly 0.93% of dry air, making it the third most abundant gas in Earth's atmosphere?",
+    "options": [
+      "Argon",
+      "Neon",
+      "Methane",
+      "Carbon dioxide"
+    ],
+    "correctIndex": 0,
+    "explanation": "Argon is a noble gas making up about 0.93% of dry air, behind nitrogen (~78%) and oxygen (~21%)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "In which atmospheric layer do the aurora borealis and aurora australis primarily occur?",
+    "options": [
+      "Mesosphere",
+      "Thermosphere",
+      "Stratosphere",
+      "Troposphere"
+    ],
+    "correctIndex": 1,
+    "explanation": "Auroras occur in the thermosphere (ionosphere region), typically 90–300 km up, when charged solar particles excite atmospheric gases."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Approximately what percentage of Earth's dry atmosphere is composed of oxygen?",
+    "options": [
+      "14%",
+      "21%",
+      "36%",
+      "29%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Oxygen (O2) accounts for about 20.95%, usually rounded to 21%, of dry atmospheric air by volume."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which outermost layer of Earth's atmosphere gradually merges into interplanetary space?",
+    "options": [
+      "Stratopause",
+      "Mesopause",
+      "Exosphere",
+      "Ozonosphere"
+    ],
+    "correctIndex": 2,
+    "explanation": "The exosphere is the outermost atmospheric layer where gas densities are extremely low and light atoms like hydrogen can escape to space."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which variable atmospheric gas is responsible for almost all clouds and precipitation and is also the most abundant greenhouse gas?",
+    "options": [
+      "Carbon monoxide",
+      "Water vapour",
+      "Ozone",
+      "Nitrous oxide"
+    ],
+    "correctIndex": 1,
+    "explanation": "Water vapour ranges from near 0% to about 4% by volume and drives both hydrological weather processes and the natural greenhouse effect."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "How does the altitude of the tropopause vary between the Equator and the Poles?",
+    "options": [
+      "It remains constant at 12 km globally",
+      "It disappears entirely over the Equator",
+      "It is higher over the Poles than over the Equator",
+      "It is higher over the Equator than over the Poles"
+    ],
+    "correctIndex": 3,
+    "explanation": "Strong convective heating expands the tropical troposphere, pushing the tropopause to ~16–18 km near the Equator versus ~8–9 km at the Poles."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which unit is used to measure the total column thickness of atmospheric ozone above a point on Earth's surface?",
+    "options": [
+      "Beaufort unit",
+      "Dobson unit",
+      "Fujita unit",
+      "Saffir unit"
+    ],
+    "correctIndex": 1,
+    "explanation": "One Dobson Unit (DU) equals a 0.01 mm thick layer of pure ozone compressed to standard temperature and pressure; the global average is ~300 DU."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which international treaty signed in 1987 phased out chlorofluorocarbons (CFCs) to protect the stratospheric ozone layer?",
+    "options": [
+      "Montreal Protocol",
+      "Basel Convention",
+      "Kyoto Protocol",
+      "Stockholm Convention"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Montreal Protocol successfully mandated the global phase-out of ozone-depleting substances like CFCs and halons."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Roughly what altitude marks the Kármán line, the widely recognized boundary between Earth's atmosphere and outer space?",
+    "options": [
+      "100 km",
+      "50 km",
+      "160 km",
+      "85 km"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Fédération Aéronautique Internationale defines the Kármán line at 100 km above mean sea level, inside the lower thermosphere."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Approximately half of the total mass of Earth's atmosphere lies below which altitude?",
+    "options": [
+      "12 km",
+      "1.5 km",
+      "30 km",
+      "5.6 km"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because air is compressible under gravity, atmospheric pressure halves roughly every 5.6 km; about 50% of its mass lies below that height."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Why does temperature increase with altitude in the stratosphere?",
+    "options": [
+      "Friction from incoming meteors",
+      "Absorption of ultraviolet radiation by ozone",
+      "Strong upward convective currents from the ocean",
+      "Heat radiated from commercial jet engines"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stratospheric ozone absorbs solar UV-B and UV-C radiation, releasing heat and creating a permanent temperature inversion."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What is the approximate dry adiabatic lapse rate (DALR) for unsaturated rising air?",
+    "options": [
+      "9.8°C per km",
+      "14.5°C per km",
+      "3.5°C per km",
+      "6.5°C per km"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unsaturated air cools by roughly 9.8°C (often rounded to 10°C) per kilometre of ascent due to adiabatic expansion."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which permanent gas makes up roughly 0.0018% of dry air and is widely used in bright red-orange electric signs?",
+    "options": [
+      "Krypton",
+      "Xenon",
+      "Neon",
+      "Helium"
+    ],
+    "correctIndex": 2,
+    "explanation": "Neon is the fifth most abundant gas in dry air (~18 ppm) after nitrogen, oxygen, argon, and carbon dioxide."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What is the boundary layer near 80–100 km altitude separating the well-mixed homosphere below from the heterosphere above?",
+    "options": [
+      "Stratopause",
+      "Turbopause",
+      "Tropopause",
+      "Exobase"
+    ],
+    "correctIndex": 1,
+    "explanation": "Above the turbopause, turbulent mixing gives way to molecular diffusion, causing heavier gases to settle below lighter gases in the heterosphere."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Noctilucent (night-shining) clouds, the highest clouds in Earth's atmosphere, form in which layer?",
+    "options": [
+      "Upper troposphere",
+      "Mesosphere",
+      "Exosphere",
+      "Lower stratosphere"
+    ],
+    "correctIndex": 1,
+    "explanation": "Noctilucent clouds form at 76–85 km in the summer polar mesosphere where temperatures drop below −120°C and water ice coats meteoric dust."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Why is the Antarctic ozone hole far more severe each austral spring than the Arctic ozone depletion?",
+    "options": [
+      "The Antarctic polar vortex is colder and more stable, forming polar stratospheric clouds",
+      "Antarctica receives stronger CFC emissions locally",
+      "Ozone cannot naturally form south of 60°S",
+      "Antarctic sunlight contains more gamma rays"
+    ],
+    "correctIndex": 0,
+    "explanation": "The isolated, intensely cold Antarctic vortex allows polar stratospheric clouds (nacreous clouds) to form, catalyzing rapid chlorine-driven ozone destruction once sunlight returns."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "In the heterosphere above ~1,000 km, which two light gases dominate the atmospheric composition?",
+    "options": [
+      "Helium and hydrogen",
+      "Methane and ozone",
+      "Nitrogen and oxygen",
+      "Argon and neon"
+    ],
+    "correctIndex": 0,
+    "explanation": "By diffusive separation, heavier nitrogen and oxygen dominate lower heterospheric bands, whereas helium and atomic hydrogen dominate the highest layers."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Why is the saturated (moist) adiabatic lapse rate lower than the dry adiabatic lapse rate?",
+    "options": [
+      "Water vapour is heavier than dry air",
+      "Saturated air stops expanding as it rises",
+      "Clouds block incoming infrared radiation from below",
+      "Condensation releases latent heat that offsets adiabatic cooling"
+    ],
+    "correctIndex": 3,
+    "explanation": "As rising moist air condenses, latent heat of vaporization is released into the parcel, slowing its cooling rate to roughly 4–6°C/km."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which ionospheric sub-layer disappears almost completely at night because it depends directly on solar X-ray and Lyman-alpha radiation?",
+    "options": [
+      "F2-layer",
+      "G-layer",
+      "D-layer",
+      "Tropospheric layer"
+    ],
+    "correctIndex": 2,
+    "explanation": "The lowest ionospheric region, the D-layer (~60–90 km), rapidly recombines after sunset, allowing medium-wave AM radio signals to travel much farther at night."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What percentage of the atmosphere's total mass is concentrated within the lowest 30 km above sea level?",
+    "options": [
+      "About 75%",
+      "About 99%",
+      "About 50%",
+      "About 84%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Roughly 99% of Earth's atmospheric mass lies below ~30–32 km altitude, encompassing the troposphere and the lower half of the stratosphere."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What is Earth's average planetary albedo (fraction of incoming solar radiation reflected back to space)?",
+    "options": [
+      "About 75%",
+      "About 30%",
+      "About 55%",
+      "About 10%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Clouds, aerosols, snow, ice, and land reflect roughly 30% (albedo ≈ 0.30) of incoming shortwave solar radiation back into space."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "In what wavelength form does Earth radiate most of its absorbed heat energy back toward space?",
+    "options": [
+      "Ultraviolet radiation",
+      "Longwave infrared radiation",
+      "Gamma rays",
+      "Visible violet light"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because Earth is much cooler (~288 K) than the Sun (~5,778 K), terrestrial radiation peaks in the longwave thermal infrared band."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "During a clear day, why is the highest daily air temperature typically recorded around 2:00–3:00 PM rather than at solar noon?",
+    "options": [
+      "The Coriolis force reverses after midday",
+      "Clouds always clear precisely at 2:00 PM",
+      "Solar radiation is strongest at 3:00 PM",
+      "Incoming radiation exceeds outgoing heat loss for hours after noon"
+    ],
+    "correctIndex": 3,
+    "explanation": "Even though insolation peaks at solar noon, the ground continues absorbing more energy than it radiates until mid-afternoon, creating a thermal lag."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which process transfers heat horizontally across the Earth's surface by the movement of air masses?",
+    "options": [
+      "Conduction",
+      "Albedo",
+      "Advection",
+      "Sublimation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Advection refers to horizontal heat transport by wind or ocean currents, whereas convection refers mainly to vertical mixing."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which of these natural surfaces typically has the LOWEST albedo, absorbing the most incoming sunlight?",
+    "options": [
+      "Thick cumulus clouds",
+      "Fresh snow",
+      "Desert sand",
+      "Deep open ocean water"
+    ],
+    "correctIndex": 3,
+    "explanation": "Open ocean water under a high sun reflects only about 6–10% of incoming solar radiation, far less than sand, clouds, or snow."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Why do coastal cities experience a smaller annual temperature range than inland cities at the same latitude?",
+    "options": [
+      "Air pressure is lower over oceans year-round",
+      "Water has a much higher specific heat capacity than land",
+      "Mountains block all sunlight along coastlines",
+      "Coastal areas receive zero insolation in summer"
+    ],
+    "correctIndex": 1,
+    "explanation": "Oceans heat up and cool down slowly due to water's high specific heat, vertical mixing, and evaporation, moderating nearby coastal temperatures."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What is the approximate value of the solar constant received at the top of Earth's atmosphere perpendicular to the Sun's rays?",
+    "options": [
+      "540 W/m²",
+      "2,400 W/m²",
+      "920 W/m²",
+      "1,361 W/m²"
+    ],
+    "correctIndex": 3,
+    "explanation": "Satellite measurements place the total solar irradiance (solar constant) at about 1,361 W/m² at 1 astronomical unit."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "At roughly what latitude does Earth's annual radiation budget switch from a net surplus to a net deficit?",
+    "options": [
+      "23.5°N and 23.5°S",
+      "38°N and 38°S",
+      "66.5°N and 66.5°S",
+      "15°N and 15°S"
+    ],
+    "correctIndex": 1,
+    "explanation": "Between about 38°N and 38°S, absorbed solar radiation exceeds outgoing terrestrial radiation; winds and ocean currents carry this surplus poleward."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "On which orbital date does Earth reach perihelion and receive about 7% more solar radiation globally than at aphelion?",
+    "options": [
+      "Around September 23",
+      "Around March 21",
+      "Around July 4",
+      "Around January 3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Earth is closest to the Sun (~147 million km) in early January, slightly increasing total insolation—though axial tilt still controls the seasons."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which phenomenon explains why large cities are often 2–5°C warmer at night than surrounding rural areas?",
+    "options": [
+      "Urban heat island effect",
+      "Albedo amplification",
+      "Foehn effect",
+      "Coriolis deflection"
+    ],
+    "correctIndex": 0,
+    "explanation": "Asphalt and concrete absorb daytime heat and re-radiate it at night, while reduced vegetation, waste heat, and tall canyons trap warmth."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "When a molecule of greenhouse gas absorbs outgoing infrared radiation, what does it subsequently do?",
+    "options": [
+      "Re-emits infrared radiation in all directions, including back to the surface",
+      "Reflects it solely upward into the exosphere",
+      "Converts it into sound waves",
+      "Destroys the energy permanently"
+    ],
+    "correctIndex": 0,
+    "explanation": "Re-emission occurs isotropically; the downward portion warms Earth's lower atmosphere and surface, creating the greenhouse effect."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "In which process is energy stored inside water vapour during evaporation without changing the air's temperature?",
+    "options": [
+      "Radiative forcing",
+      "Conduction",
+      "Latent heat flux",
+      "Sensible heat flux"
+    ],
+    "correctIndex": 2,
+    "explanation": "Latent heat of vaporization absorbs energy (~2.26 MJ/kg at 100°C, ~2.5 MJ/kg at 0°C) during evaporation and releases it when vapour condenses."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Roughly what proportion of Earth's total incoming solar radiation at the top of the atmosphere is absorbed directly by the Earth's land and ocean surface?",
+    "options": [
+      "About 48–51%",
+      "About 30%",
+      "About 15%",
+      "About 85%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Out of 100 units of incoming solar radiation, ~30 are reflected, ~19–22 are absorbed by the atmosphere, and ~48–51 reach and are absorbed by the surface."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which infrared wavelength band is called the 'atmospheric window' because outgoing terrestrial radiation escapes directly to space through it with minimal greenhouse absorption?",
+    "options": [
+      "2–3 micrometres",
+      "0.4–0.7 micrometres",
+      "8–12 micrometres",
+      "25–40 micrometres"
+    ],
+    "correctIndex": 2,
+    "explanation": "Between 8 and 12 µm, water vapour and CO2 absorb weakly, letting Earth's surface radiate heat directly to space under clear skies."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "According to the ice-albedo feedback loop, what happens as warming melts bright Arctic sea ice?",
+    "options": [
+      "Dark ocean water is exposed, lowering albedo and accelerating warming",
+      "Earth reflects more solar radiation and rapidly cools",
+      "Cloud cover drops to zero permanently",
+      "Ocean salinity rises and freezes faster"
+    ],
+    "correctIndex": 0,
+    "explanation": "Replacing reflective ice (albedo ~0.6–0.8) with dark seawater (~0.06–0.1) boosts solar absorption, amplifying Arctic warming as a positive feedback."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which radiation law states that the peak wavelength of emission is inversely proportional to an object's absolute temperature, explaining why the Sun emits visible light while Earth emits infrared?",
+    "options": [
+      "Wien's displacement law",
+      "Ferrel's law",
+      "Buys Ballot's law",
+      "Beer-Lambert law"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wien's displacement law (λ_max = b/T) places solar emission near 0.5 µm (visible) and Earth's thermal emission near 10 µm (infrared)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What is the approximate global mean surface temperature of Earth if it had NO natural greenhouse effect (purely radiative equilibrium at albedo 0.30)?",
+    "options": [
+      "About +15°C",
+      "About −18°C",
+      "About 0°C",
+      "About −55°C"
+    ],
+    "correctIndex": 1,
+    "explanation": "Without greenhouse gases trapping outgoing infrared, Earth's effective radiating temperature would be about −18°C (255 K), roughly 33°C colder than today's ~15°C."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Approximately what percentage of Earth's poleward heat transport is carried by the atmosphere rather than ocean currents in the mid-latitudes?",
+    "options": [
+      "About 15%",
+      "Over 98%",
+      "About 35%",
+      "About 65–75%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mid-latitude storms and planetary waves in the atmosphere carry roughly two-thirds to three-quarters of poleward heat flux; oceans dominate transport closer to the Equator."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What is the standard mean sea-level atmospheric pressure expressed in hectopascals (millibars)?",
+    "options": [
+      "1000.00 hPa",
+      "913.25 hPa",
+      "1013.25 hPa",
+      "1050.75 hPa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard sea-level pressure is 1013.25 hPa (equivalent to 1013.25 mb, 760 mmHg, or 29.92 inHg)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which global wind belt blows steadily from east to west between the subtropical highs (~30°) and the equatorial low?",
+    "options": [
+      "Polar easterlies",
+      "Roaring Forties",
+      "Westerlies",
+      "Trade winds"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trade winds blow equatorward and westward (Northeast Trades in the NH, Southeast Trades in the SH) across tropical latitudes."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Why does a cool sea breeze blow from the ocean toward the land during a sunny afternoon?",
+    "options": [
+      "Land cools faster than the ocean during daytime",
+      "Tides push surface air inland",
+      "The Coriolis force reverses every afternoon",
+      "Land heats up faster, creating lower air pressure onshore"
+    ],
+    "correctIndex": 3,
+    "explanation": "Daytime heating raises warm air over land, lowering surface pressure so denser, cooler marine air flows inland."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "The calm, high-pressure subtropical belts located around 30°N and 30°S are historically called the:",
+    "options": [
+      "Doldrums",
+      "Screaming Sixties",
+      "Polar Front",
+      "Horse Latitudes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sinking dry air in the descending branch of the Hadley cell creates calm, arid conditions near 30° latitude known as the Horse Latitudes."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which cold, strong northwesterly local wind funnels down the Rhône Valley of southern France toward the Mediterranean Sea?",
+    "options": [
+      "Mistral",
+      "Zonda",
+      "Sirocco",
+      "Foehn"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Mistral is a chilly, dry, gusty wind channeled down the Rhône Valley into the Gulf of Lion, often lowering temperatures sharply."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which warm, dry downslope wind descends the northern side of the European Alps, rapidly melting snow?",
+    "options": [
+      "Foehn",
+      "Buran",
+      "Bora",
+      "Mistral"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Foehn warms adiabatically as air descends the leeward Alpine slopes after shedding moisture on the windward side."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "The belt where the Northeast and Southeast Trade Winds meet near the Equator is called the:",
+    "options": [
+      "ITCZ (Inter-Tropical Convergence Zone)",
+      "Polar Front",
+      "Horse Latitudes",
+      "Subtropical High"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Inter-Tropical Convergence Zone (ITCZ) is a shifting equatorial trough of rising moist air, clouds, and frequent heavy rainfall."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which hot, dry, dusty wind blows northward from the Sahara Desert across the Mediterranean into Sicily and southern Italy?",
+    "options": [
+      "Sirocco",
+      "Pampero",
+      "Blizzard",
+      "Berg"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Sirocco draws hot Sahara dust northward; it can bring humid, muggy 'blood rain' to southern Europe after crossing the Mediterranean."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which thermally direct atmospheric circulation cell operates between the Equator and approximately 30° latitude?",
+    "options": [
+      "Polar cell",
+      "Ferrel cell",
+      "Hadley cell",
+      "Walker cell"
+    ],
+    "correctIndex": 2,
+    "explanation": "Air rises vigorously at the equatorial ITCZ, flows poleward aloft, sinks around 30° latitude, and returns equatorward as the trade winds."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which cold, dry katabatic wind pours down from the inland plateaus across the Dinaric Alps onto the Adriatic coast of Croatia and Slovenia?",
+    "options": [
+      "Khamsin",
+      "Bora",
+      "Santa Ana",
+      "Loo"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Bora plunges downslope from cold continental interiors toward the warm Adriatic Sea, reaching violent gusts exceeding 150 km/h."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which hot, dry autumn-and-winter offshore winds descend from the Great Basin across Southern California, frequently fanning wildfires?",
+    "options": [
+      "Santa Ana winds",
+      "Chinook winds",
+      "Levanter winds",
+      "Nor'easters"
+    ],
+    "correctIndex": 0,
+    "explanation": "Driven by high pressure over the Great Basin, Santa Ana winds compress and heat up while pouring through coastal canyons toward the Pacific."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What causes a katabatic wind to flow down a glacier or mountain slope at night?",
+    "options": [
+      "Dense, radiatively cooled air sinks downhill under gravity",
+      "Tidal attraction from the Moon",
+      "Solar heating pushes warm air downward",
+      "Deep ocean upwelling near mountains"
+    ],
+    "correctIndex": 0,
+    "explanation": "At night, slopes lose heat rapidly by radiation, chilling adjacent air so it becomes denser than valley air and drains downhill."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What is the 'Khamsin' wind that affects Egypt and the eastern Mediterranean in spring?",
+    "options": [
+      "A freezing polar wind from Russia",
+      "An upslope breeze on Mount Sinai",
+      "A moist monsoon wind off the Red Sea",
+      "A hot, dry, sand-laden southerly desert wind lasting intermittently for ~50 days"
+    ],
+    "correctIndex": 3,
+    "explanation": "Named after the Arabic word for 'fifty', the Khamsin blows hot dusty air northward ahead of Mediterranean depressions during spring."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "In the Southern Hemisphere, which strong westerly wind belts blow between 50°S–60°S and south of 60°S, respectively?",
+    "options": [
+      "Horse Fifties and Calming Sixties",
+      "Trade Fifties and Polar Sixties",
+      "Furious Fifties and Shrieking Sixties",
+      "Roaring Fifties and Doldrum Sixties"
+    ],
+    "correctIndex": 2,
+    "explanation": "With almost no landmasses to slow friction in the Southern Ocean, westerlies escalate from the Roaring Forties to the Furious Fifties and Shrieking Sixties."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which cold polar air outbreaks sweep northward across the Pampas of Argentina and Uruguay, bringing sudden drops in temperature?",
+    "options": [
+      "Zonda",
+      "Brickfielder",
+      "Pampero",
+      "Simoom"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Pampero is a brisk southwesterly cold front blast sweeping off the Andes and Patagonia across the Pampas plains."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Why is the subtropical high-pressure belt near 30° latitude classified as dynamically induced rather than thermally induced?",
+    "options": [
+      "It forms due to upper-air convergence and forced subsidence from the Hadley and Ferrel cells",
+      "It results from ice caps reflecting sunlight",
+      "Ocean currents freeze the air into place",
+      "It is colder there than at the Poles"
+    ],
+    "correctIndex": 0,
+    "explanation": "Although surface temperatures are high near 30° latitude, poleward air aloft piles up and sinks downward, generating high surface pressure."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "In the upper troposphere where surface friction is negligible, a geostrophic wind blows:",
+    "options": [
+      "In tight inward spirals toward high pressure",
+      "Straight from the Equator to the Poles",
+      "Straight from high pressure to low pressure",
+      "Parallel to straight isobars"
+    ],
+    "correctIndex": 3,
+    "explanation": "Geostrophic balance occurs when the pressure gradient force equals the Coriolis force, steering air strictly parallel to the isobars."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "According to Buys Ballot's Law, if you stand in the Northern Hemisphere with your back to the wind, where is the lower atmospheric pressure located?",
+    "options": [
+      "Directly ahead of you",
+      "To your right",
+      "Directly behind you",
+      "To your left"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because wind circles low-pressure centers counter-clockwise in the Northern Hemisphere, low pressure lies to the observer's left when facing downwind."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which massive, towering wall of dust storm driven by thunderstorm downdrafts is called a 'haboob' in Sudan and the southwestern United States?",
+    "options": [
+      "A convective outflow dust storm",
+      "A persistent winter blizzard",
+      "A sea-fog bank",
+      "A nocturnal frost mist"
+    ],
+    "correctIndex": 0,
+    "explanation": "Haboobs form when collapsing cumulonimbus downdrafts slam into dry ground and push a dense, kilometre-high curtain of dust outward."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Why is the mid-latitude Ferrel cell described as 'thermally indirect'?",
+    "options": [
+      "It contains no water vapour",
+      "It blows exclusively from east to west at all altitudes",
+      "It only operates during night-time hours",
+      "Warmer air sinks around 30° while cooler air rises around 60°"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike the Hadley and Polar cells, the Ferrel cell is mechanically driven by eddies from adjacent cells, forcing cold air up near 60° and warm air down near 30°."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which hot, dry local wind in South Africa descends from the interior plateau toward the coast in winter, raising coastal temperatures dramatically?",
+    "options": [
+      "Purga",
+      "Harmattan",
+      "Karaburan",
+      "Berg wind"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Berg ('mountain') wind blows seaward off southern Africa's escarpment, undergoing adiabatic warming as it drops toward the coast."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What happens to the angle at which surface winds cross isobars when friction acts on them in the atmospheric boundary layer?",
+    "options": [
+      "Friction directs air strictly out of low-pressure centers",
+      "Friction reverses the pressure gradient force completely",
+      "Friction slows wind speed, weakening the Coriolis force so air deflects toward low pressure",
+      "Friction speeds them up so they flow parallel to isobars"
+    ],
+    "correctIndex": 2,
+    "explanation": "Reduced speed lowers the Coriolis deflection, causing the pressure gradient force to pull surface winds slightly inward toward low pressure at ~15–35° angles."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "In which general direction do major mid-latitude jet streams blow in both the Northern and Southern Hemispheres?",
+    "options": [
+      "North to south",
+      "South to north",
+      "West to east",
+      "East to west"
+    ],
+    "correctIndex": 2,
+    "explanation": "Driven by Earth's rotation and poleward temperature gradients, both subtropical and polar front jet streams flow predominantly west to east."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Where in the atmosphere are jet streams typically located?",
+    "options": [
+      "Surface boundary layer below 1 km",
+      "Upper troposphere near the tropopause (9–14 km)",
+      "Lower exosphere (600 km)",
+      "Middle mesosphere (60–70 km)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jet streams are fast, narrow ribbons of air flowing just beneath the tropopause, strongest where horizontal temperature contrasts peak."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "How does a strong westerly jet stream affect commercial jetliners flying from North America to Europe compared to the return trip?",
+    "options": [
+      "It has no effect at cruising altitude",
+      "It provides a tailwind eastbound, shortening flight times",
+      "It slows eastbound flights and speeds westbound flights",
+      "It forces planes to fly exclusively over the Equator"
+    ],
+    "correctIndex": 1,
+    "explanation": "Eastbound transatlantic flights harness the westerly jet stream as a tailwind, saving fuel and often arriving an hour earlier than westbound trips."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which summer upper-air jet stream forms over peninsular India around 14°N–15°N and reinforces the Southwest Monsoon?",
+    "options": [
+      "Arctic Night Jet",
+      "Tropical Easterly Jet (TEJ)",
+      "Subtropical Westerly Jet",
+      "Polar Front Jet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Intense heating over the Tibetan Plateau establishes an upper-level anticyclone whose southern outflow forms the east-to-west Tropical Easterly Jet over India."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What happens to the Subtropical Westerly Jet (STJ) over South Asia just before the onset of the Indian Southwest Monsoon?",
+    "options": [
+      "It splits southward over Australia",
+      "It descends to ground level over Kerala",
+      "It reverses permanently into a polar blizzard",
+      "It shifts northward past the Himalayas toward Central Asia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Withdrawal of the STJ north of the Himalayas in late May allows the monsoon trough, ITCZ, and Tropical Easterly Jet to surge into India."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Why are the Polar Front and Subtropical Westerly jet streams strongest during each hemisphere's winter?",
+    "options": [
+      "The north-south temperature gradient is steepest in winter",
+      "Oceans evaporate less in winter",
+      "Ozone absorbs less radiation in the troposphere",
+      "Earth stops rotating slightly slower in winter"
+    ],
+    "correctIndex": 0,
+    "explanation": "By the thermal wind relationship, sharper horizontal temperature contrasts between polar and tropical air during winter accelerate upper-air westerly winds."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What are the giant, planetary-scale horizontal meanders in the mid-latitude jet stream called?",
+    "options": [
+      "Tsunami waves",
+      "Kelvin waves",
+      "Rossby waves",
+      "Seiche waves"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rossby waves arise from conservation of potential vorticity as air moves across latitudes, steering mid-latitude cyclones and extreme cold snaps."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which low-level cross-equatorial jet stream flows near 1.5 km altitude along East Africa and across the Arabian Sea during the Indian summer monsoon?",
+    "options": [
+      "Humboldt Jet",
+      "Mediterranean Jet",
+      "Somali (Findlater) Jet",
+      "Bering Jet"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Somali or Findlater Jet transports massive volumes of moisture northward from the Mascarene High across the Arabian Sea into western India."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which pattern occurs when the polar jet stream breaks into amplified, persistent waves that trap warm highs and cold lows in place for weeks?",
+    "options": [
+      "Blocking pattern (e.g., Omega block)",
+      "Monsoon trough break",
+      "Geostrophic inversion",
+      "Walker reversal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Atmospheric blocking (such as an Omega block) stalls normal eastward storm tracks, triggering prolonged heatwaves, droughts, or persistent flooding."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which physical law mathematically links the vertical increase of geostrophic wind speed (jet stream formation) to horizontal temperature gradients?",
+    "options": [
+      "Clausius-Clapeyron equation",
+      "Dalton's law of partial pressures",
+      "Thermal wind equation",
+      "Hydrostatic equilibrium alone"
+    ],
+    "correctIndex": 2,
+    "explanation": "The thermal wind relation shows that vertical wind shear in geostrophic flow is proportional to the horizontal temperature gradient—cold poleward means stronger westerlies aloft."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What happens during a 'Sudden Stratospheric Warming' (SSW) event above the Arctic in winter?",
+    "options": [
+      "The troposphere vanishes over the Arctic Circle",
+      "The stratosphere cools below −150°C within hours",
+      "Stratospheric temperatures jump by 30–50°C in days, weakening or splitting the polar vortex",
+      "Tropical cyclones form over Greenland"
+    ],
+    "correctIndex": 2,
+    "explanation": "Upward-propagating planetary waves disrupt the stratospheric polar vortex, causing rapid warming aloft and often triggering severe mid-latitude cold outbreaks weeks later."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Under which quadrant of an eastward-moving straight 'jet streak' (region of maximum wind speed inside a jet stream) is upper-level divergence strongest, favoring surface cyclogenesis?",
+    "options": [
+      "Directly beneath the exact center only",
+      "Ahead of the ridge axis only",
+      "Left entrance and right exit regions",
+      "Right entrance and left exit regions"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ageostrophic accelerations around a jet streak produce rising motion and surface low-pressure deepening primarily in the right-entrance and left-exit quadrants."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "The word 'monsoon' is derived from the Arabic word 'mausim', meaning:",
+    "options": [
+      "Thunderstorm",
+      "Season",
+      "Ocean current",
+      "Torrential rain"
+    ],
+    "correctIndex": 1,
+    "explanation": "Arab sailors used 'mausim' to describe the seasonal reversal of winds across the Arabian Sea between summer and winter."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which Indian state is normally the first mainland state to experience the onset of the Southwest Monsoon around June 1?",
+    "options": [
+      "Tamil Nadu",
+      "Odisha",
+      "Kerala",
+      "Maharashtra"
+    ],
+    "correctIndex": 2,
+    "explanation": "The IMD tracks the mainland onset of the Southwest Monsoon at Thiruvananthapuram/Kerala, with a normal date of June 1."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What is the oppressive combination of high temperature and high humidity experienced across northern India after the withdrawal of the Southwest Monsoon called?",
+    "options": [
+      "Kal Baisakhi",
+      "Loo",
+      "October Heat",
+      "Western Disturbance"
+    ],
+    "correctIndex": 2,
+    "explanation": "Clear skies after the monsoon retreats raise daytime temperatures while soil remains moist, creating sultry 'October Heat'."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Into which two main branches does the Indian Southwest Monsoon split upon hitting the southern tip of peninsular India?",
+    "options": [
+      "Arabian Sea and Bay of Bengal branches",
+      "Deccan and Konkan branches",
+      "Himalayan and Vindhya branches",
+      "Malabar and Coromandel branches"
+    ],
+    "correctIndex": 0,
+    "explanation": "The wedge-shaped Indian peninsula divides the moisture-laden SW Monsoon into the Arabian Sea branch and the Bay of Bengal branch."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "During which months does northern Australia experience its wet monsoon season?",
+    "options": [
+      "June to August",
+      "September to November",
+      "March to May",
+      "December to February"
+    ],
+    "correctIndex": 3,
+    "explanation": "Australia's wet season aligns with the Southern Hemisphere summer (roughly December–March), when northwesterly winds pull tropical moisture southward."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "In which direction does monsoon rainfall generally decrease across the Indo-Gangetic Plain during summer?",
+    "options": [
+      "From west to east",
+      "From east to west",
+      "Equally everywhere",
+      "From north to south"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Bay of Bengal branch moves westward up the Ganga Plain, steadily losing moisture from Kolkata (~1,600 mm) to Delhi (~700 mm) and Rajasthan."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What are the violent, localized evening thunderstorms occurring in West Bengal, Jharkhand, and Assam during April–May known as?",
+    "options": [
+      "Mango showers",
+      "Kal Baisakhi (Nor'westers)",
+      "Mahawat",
+      "Loo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kal Baisakhi ('calamity of Baisakh') brings sharp squalls and rain beneficial for tea, jute, and early rice crops in eastern India."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which semi-permanent high-pressure center in the southern Indian Ocean east of Madagascar drives the Southeast Trades that recurve into India's SW Monsoon?",
+    "options": [
+      "Azores High",
+      "Bermuda High",
+      "Siberian High",
+      "Mascarene High"
+    ],
+    "correctIndex": 3,
+    "explanation": "The intensity and position of the Mascarene High (~25–35°S) control the strength of cross-equatorial flow feeding the Indian monsoon."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Why do the Southeast Trade Winds turn into Southwest Monsoon winds after crossing the Equator into the Northern Hemisphere?",
+    "options": [
+      "Gravity from the Himalayas",
+      "Coriolis force deflecting winds to the right in the Northern Hemisphere",
+      "Reflection off Sri Lanka",
+      "Cooling by the Arabian Desert"
+    ],
+    "correctIndex": 1,
+    "explanation": "Upon crossing 0° latitude into the NH, the Coriolis force deflects the southeasterly trades rightward, turning them into southwesterlies."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which elevated landmass acts as an intense summer 'heat engine' that strengthens upper-level divergence and anchors the Asian monsoon?",
+    "options": [
+      "Tibetan Plateau",
+      "Iranian Plateau",
+      "Anatolian Plateau",
+      "Deccan Plateau"
+    ],
+    "correctIndex": 0,
+    "explanation": "At ~4,500 m average elevation, the Tibetan Plateau warms the mid-troposphere directly, generating the Tibetan High aloft and enhancing monsoon suction."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Pre-monsoon showers in Karnataka and Kerala that encourage coffee flowering are popularly called:",
+    "options": [
+      "Bardoli Chheerha",
+      "Blossom (Cherry Blossom) showers",
+      "Trade showers",
+      "October Heat"
+    ],
+    "correctIndex": 1,
+    "explanation": "Late-spring convection in coastal Karnataka and Kerala triggers 'Blossom showers' critical for opening coffee blossoms."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which hill range in Meghalaya traps and funnels the Bay of Bengal monsoon branch to produce extreme orographic rainfall around Mawsynram and Cherrapunji?",
+    "options": [
+      "Khasi Hills",
+      "Patkai Bum",
+      "Lushai (Mizo) Hills",
+      "Naga Hills"
+    ],
+    "correctIndex": 0,
+    "explanation": "The funnel-shaped southern slopes of the East Khasi Hills force warm, saturated Bay of Bengal air upward almost vertically."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What are the periods lasting several days to two weeks during the Indian summer monsoon when rainfall abruptly halts over the central plains called?",
+    "options": [
+      "Breaks in the monsoon",
+      "October retreat",
+      "Ekman pause",
+      "Monsoon onset"
+    ],
+    "correctIndex": 0,
+    "explanation": "During a 'break' spell, the monsoon trough shifts northward to the Himalayan foothills, drying central India while causing heavy rain in the foothills and Northeast."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What is the East Asian early-summer persistent monsoon rainband called in China and Japan, respectively?",
+    "options": [
+      "Harmattan and Haboob",
+      "Bora and Foehn",
+      "Meiyu and Baiu",
+      "Loo and Kal Baisakhi"
+    ],
+    "correctIndex": 2,
+    "explanation": "The stationary monsoon front stalls over eastern China (Meiyu / 'plum rain'), Korea (Changma), and Japan (Baiu / Tsuyu) in June–July."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Why does the Thar Desert remain arid despite being near the path of the Arabian Sea monsoon branch?",
+    "options": [
+      "The Indus River absorbs all atmospheric moisture",
+      "Sub-zero glaciers cool the air",
+      "The Aravalli Range runs parallel to the monsoon winds, failing to force air upward",
+      "Trade winds blow straight north from Sri Lanka"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because the Aravallis are aligned SW–NE parallel to the incoming winds, there is little orographic lifting, and dry upper-level continental air suppresses convection."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which German meteorologist proposed the 'Dynamic Theory' arguing that the monsoon is driven primarily by the seasonal migration of the ITCZ and planetary wind belts rather than mere land-sea heating?",
+    "options": [
+      "Hermann Flohn",
+      "Edmund Halley",
+      "Wladimir Köppen",
+      "Alfred Wegener"
+    ],
+    "correctIndex": 0,
+    "explanation": "In the 1950s, Hermann Flohn replaced Halley's purely thermal sea-breeze model by linking the monsoon to the northward seasonal shift of the equatorial trough (ITCZ)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What is the regional name for strong Nor'wester thunderstorms in Assam during pre-monsoon months?",
+    "options": [
+      "Bardoli Chheerha",
+      "Mango shower",
+      "Andhi",
+      "Mahawat"
+    ],
+    "correctIndex": 0,
+    "explanation": "Assam calls its fierce pre-monsoon squalls 'Bardoli Chheerha' (or Bordoichila), whereas West Bengal calls them 'Kal Baisakhi'."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Roughly what share of India's total annual rainfall is delivered during the four-month Southwest Monsoon season (June–September)?",
+    "options": [
+      "About 95%",
+      "About 50%",
+      "About 75%",
+      "About 35%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Approximately 70–75% of India's total annual precipitation falls between June and September, making the Kharif agricultural cycle heavily monsoon-dependent."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "In which North American region does a distinct summer monsoon bring sudden July–September thunderstorms fueled by moisture from the Gulf of California and Gulf of Mexico?",
+    "options": [
+      "Upper Midwest (Minnesota)",
+      "Pacific Northwest (Washington)",
+      "American Southwest (Arizona and New Mexico)",
+      "New England coast"
+    ],
+    "correctIndex": 2,
+    "explanation": "The North American Monsoon reverses wind flow over northwestern Mexico, Arizona, and New Mexico each summer, supplying up to half of local annual rain."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Who formulated the earliest scientific hypothesis (1686) explaining the Indian monsoon as a giant seasonal land-sea breeze caused by differential thermal heating?",
+    "options": [
+      "Vilhelm Bjerknes",
+      "Isaac Newton",
+      "Galileo Galilei",
+      "Edmund Halley"
+    ],
+    "correctIndex": 3,
+    "explanation": "Astronomer Edmund Halley proposed the classic thermal concept of the monsoon in 1686 based on differential heating of Asian landmass versus the Indian Ocean."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What are intense tropical cyclones in the western North Pacific Ocean (affecting East and Southeast Asia) called?",
+    "options": [
+      "Hurricanes",
+      "Derechos",
+      "Typhoons",
+      "Tornadoes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mature tropical cyclones in the NW Pacific west of 180° are called typhoons; in the Atlantic and NE Pacific they are hurricanes."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which part of a mature tropical cyclone is characterized by calm winds, sinking air, and often clear skies?",
+    "options": [
+      "Eye",
+      "Eyewall",
+      "Rainband",
+      "Outflow shield"
+    ],
+    "correctIndex": 0,
+    "explanation": "The central eye (typically 20–60 km wide) experiences subsiding air, light winds, and the lowest atmospheric pressure."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which scale classifies hurricanes from Category 1 to Category 5 based on 1-minute sustained wind speeds?",
+    "options": [
+      "Richter scale",
+      "Mercalli scale",
+      "Mohs scale",
+      "Saffir-Simpson scale"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Saffir-Simpson Hurricane Wind Scale rates storms from Cat 1 (74–95 mph) up to Cat 5 (≥157 mph / 252 km/h)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which scale is used in the United States and several other countries to rate tornado intensity based on structural damage?",
+    "options": [
+      "Enhanced Fujita (EF) scale",
+      "Torino scale",
+      "Saffir-Simpson scale",
+      "Beaufort scale"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Enhanced Fujita scale ranges from EF0 (light damage) to EF5 (incredible damage, estimated winds >200 mph)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which zone of a tropical cyclone produces the strongest winds and heaviest torrential rainfall?",
+    "options": [
+      "The outer fringe 500 km away",
+      "The eyewall",
+      "The center of the eye",
+      "The upper stratospheric anvil"
+    ],
+    "correctIndex": 1,
+    "explanation": "The ring of towering cumulonimbus clouds encircling the eye—the eyewall—contains the steepest pressure gradient and deadliest winds."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "In which direction do surface winds spiral around the center of a tropical cyclone in the Southern Hemisphere?",
+    "options": [
+      "Counter-clockwise",
+      "Alternating daily",
+      "Clockwise",
+      "Straight outward"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because the Coriolis force deflects winds to the left in the Southern Hemisphere, air spirals clockwise inward around low-pressure cyclones."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What is the minimum sea surface temperature generally required for tropical cyclone formation?",
+    "options": [
+      "35°C",
+      "20°C",
+      "15°C",
+      "26.5°C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Warm ocean water of at least ~26.5°C (80°F) down to ~50 m depth supplies the massive latent heat needed to fuel a tropical cyclone."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What is a rapidly rotating column of air extending from a thunderstorm cloud down to the surface of a lake or ocean called?",
+    "options": [
+      "Waterspout",
+      "Haboob",
+      "Seiche",
+      "Derecho"
+    ],
+    "correctIndex": 0,
+    "explanation": "A waterspout is a tornado-like vortex over water; fair-weather waterspouts form over warm seas without supercells, while tornadic ones descend from severe storms."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Why do tropical cyclones rarely form within 5° latitude north or south of the Equator?",
+    "options": [
+      "Sea surface temperatures are below 15°C",
+      "Trade winds blow straight upward into the stratosphere",
+      "There is no atmospheric pressure near the Equator",
+      "The Coriolis force is too weak to initiate cyclonic rotation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Coriolis deflection equals zero at the Equator; a minimum latitude of ~5° is needed to spin converging air into a rotating vortex."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "In the Philippines, what local name is traditionally given to a tropical cyclone (typhoon)?",
+    "options": [
+      "Taifu",
+      "Chubasco",
+      "Baguio",
+      "Willy-Willy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tropical cyclones affecting the Philippines are locally referred to as 'baguio' (or bagyo), while Japan uses 'taifu'."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which phenomenon occurs when two nearby tropical cyclones begin orbiting around a common center and may eventually merge?",
+    "options": [
+      "Bernoulli coupling",
+      "Ekman spiral",
+      "Fujiwhara effect",
+      "Coriolis lock"
+    ],
+    "correctIndex": 2,
+    "explanation": "Described by Japanese meteorologist Sakuhei Fujiwhara in 1921, two cyclones within ~1,400 km interact cyclonically around a midpoint between them."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "In which season(s) does the North Indian Ocean (Bay of Bengal and Arabian Sea) experience its two distinct peaks in tropical cyclone activity?",
+    "options": [
+      "Mid-summer (July–August) only",
+      "Pre-monsoon (April–May) and post-monsoon (October–December)",
+      "Equally every month of the year",
+      "Mid-winter (January–February) only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Strong vertical wind shear during the peak summer monsoon suppresses cyclones; low shear and warm waters before and after the monsoon drive bimodal peaks."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which region of the central United States, stretching from Texas north through Oklahoma, Kansas, and Nebraska, experiences the highest frequency of severe tornadoes?",
+    "options": [
+      "Sun Belt",
+      "Tornado Alley",
+      "Corn Fringe",
+      "Dust Bowl"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tornado Alley experiences frequent clashes between warm, moist Gulf of Mexico air, dry southwestern air, and cold polar air aloft."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which usually causes the greatest loss of life and coastal destruction when a powerful tropical cyclone makes landfall?",
+    "options": [
+      "Hailstones",
+      "Storm surge",
+      "High barometric pressure",
+      "Lightning strikes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Onshore winds and low central pressure push a massive wall of ocean water inland—storm surge—flooding low-lying coastal plains."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Under the India Meteorological Department (IMD) classification, what is the maximum sustained 3-minute wind speed threshold for a 'Super Cyclonic Storm'?",
+    "options": [
+      "120 knots (~222 km/h)",
+      "155 knots (~287 km/h)",
+      "62 knots (~115 km/h)",
+      "90 knots (~167 km/h)"
+    ],
+    "correctIndex": 0,
+    "explanation": "IMD classifies a system as a Super Cyclonic Storm (SuCS) when 3-minute sustained surface winds reach 120 knots (≥222 km/h) or higher."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What is the key energy difference between a tropical cyclone and an extratropical (temperate) cyclone?",
+    "options": [
+      "Extratropical cyclones only form inside the eye of hurricanes",
+      "Tropical cyclones run on cold fronts; extratropical run on ocean heat",
+      "Tropical cyclones never contain water vapour",
+      "Tropical cyclones are warm-core fueled by latent heat; extratropical are cold-core fueled by horizontal temperature contrasts (baroclinic instability)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tropical cyclones lack fronts and extract latent heat from warm oceans, whereas mid-latitude cyclones have fronts driven by warm/cold air mass boundaries."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What defines a 'bomb cyclone' (explosive cyclogenesis) in mid-latitude meteorology?",
+    "options": [
+      "A tornado stronger than EF5",
+      "A cyclone carrying volcanic ash",
+      "A cyclone that strikes exclusively in August",
+      "A mid-latitude storm whose central pressure drops by at least 24 hPa within 24 hours (adjusted for latitude)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bombogenesis refers to rapid deepening of ≥24 hPa in 24 hours at 60° latitude, producing fierce hurricane-force winter gales."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which school of meteorologists led by Vilhelm Bjerknes developed the classic polar front theory and life-cycle model of extratropical cyclones in the early 20th century?",
+    "options": [
+      "Chicago School",
+      "Bergen (Norwegian) School",
+      "Vienna School",
+      "Oxford School"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Bergen School introduced warm, cold, and occluded fronts along the polar front to explain how mid-latitude depressions form and decay."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Why does the Bay of Bengal historically produce roughly four times as many tropical cyclones as the Arabian Sea?",
+    "options": [
+      "The Western Ghats blow all Arabian Sea air eastward into the Atlantic",
+      "The Bay of Bengal is closer to the South Pole",
+      "The Arabian Sea has zero Coriolis force",
+      "It has warmer sea surface temperatures, lower salinity layering, and receives remnants of NW Pacific typhoons"
+    ],
+    "correctIndex": 3,
+    "explanation": "Freshwater discharge from major rivers stratifies warm surface water in the Bay of Bengal, and low-pressure remnants frequently enter from the South China Sea."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "In an extratropical cyclone life cycle, what is the boundary called when a faster-moving cold front catches up to and lifts a warm front completely off the ground?",
+    "options": [
+      "Occluded front",
+      "Squall line",
+      "Dryline",
+      "Stationary front"
+    ],
+    "correctIndex": 0,
+    "explanation": "Occlusion cuts off the warm air supply at the surface, marking the peak maturity and eventual dissipation stage of a temperate cyclone."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What does the Spanish term 'El Niño' literally translate to, referring to its usual peak timing near December along Peru?",
+    "options": [
+      "The Dry Season",
+      "The Angry Sea",
+      "The Little Boy (Christ Child)",
+      "The Warm Wind"
+    ],
+    "correctIndex": 2,
+    "explanation": "Peruvian fishermen named the periodic warm coastal current around Christmas 'El Niño' after the Christ Child."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "During a La Niña event, how do sea surface temperatures in the central and eastern equatorial Pacific change compared to normal?",
+    "options": [
+      "They freeze into pack ice",
+      "They become unusually warm",
+      "They become unusually cool",
+      "They remain unchanged"
+    ],
+    "correctIndex": 2,
+    "explanation": "La Niña represents the cold phase of ENSO, featuring stronger easterly trade winds and enhanced upwelling of chilly water along South America."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What is the typical impact of a strong El Niño event on the Indian Southwest Monsoon?",
+    "options": [
+      "It freezes the Arabian Sea",
+      "It tends to weaken the monsoon and increase drought risk",
+      "It always produces record floods",
+      "It shifts the monsoon to January"
+    ],
+    "correctIndex": 1,
+    "explanation": "Warming in the central/eastern Pacific alters the Walker Circulation, causing anomalous subsidence over South Asia that frequently suppresses Indian monsoon rainfall."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What is the typical effect of a La Niña event on rainfall across northern Australia and India?",
+    "options": [
+      "Total absence of clouds",
+      "Enhanced, above-normal rainfall",
+      "Permanent winter frost",
+      "Severe prolonged drought"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stronger trade winds pile warm water into the western Pacific and strengthen rising convective motion over India, Indonesia, and northern Australia."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which east-west zonal atmospheric circulation cell spans the equatorial Pacific, rising over Indonesia and sinking near Peru under normal conditions?",
+    "options": [
+      "Hadley cell",
+      "Walker cell",
+      "Polar cell",
+      "Ferrel cell"
+    ],
+    "correctIndex": 1,
+    "explanation": "Named after Sir Gilbert Walker, the Pacific Walker Circulation weakens or even reverses direction during El Niño events."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which two Pacific stations' sea-level pressure difference is used to calculate the Southern Oscillation Index (SOI)?",
+    "options": [
+      "Lima and Sydney",
+      "Tahiti and Darwin",
+      "Honolulu and Tokyo",
+      "Manila and Auckland"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sustained negative SOI values (lower pressure at Tahiti relative to Darwin) signal El Niño, while strongly positive values indicate La Niña."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Why do anchovy fisheries off the coast of Peru collapse dramatically during strong El Niño years?",
+    "options": [
+      "Salinity drops to pure freshwater",
+      "Volcanic eruptions poison the water",
+      "Weakened trade winds halt nutrient-rich cold upwelling",
+      "Hurricanes freeze the coastal lagoons"
+    ],
+    "correctIndex": 2,
+    "explanation": "A deepened thermocline prevents cold, nutrient-rich Humboldt Current water from rising to the surface, starving phytoplankton and anchovies."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What happens during a 'Negative' phase of the Indian Ocean Dipole (IOD)?",
+    "options": [
+      "Western Indian Ocean warms while eastern Indian Ocean cools",
+      "Both sides of the Indian Ocean freeze over",
+      "Eastern Indian Ocean near Sumatra warms while western Indian Ocean cools, weakening the Indian monsoon",
+      "The Bay of Bengal completely reverses into the Red Sea"
+    ],
+    "correctIndex": 2,
+    "explanation": "A negative IOD favors convection over Indonesia and Australia while reducing moisture flow into India and East Africa."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What is the Madden-Julian Oscillation (MJO)?",
+    "options": [
+      "A 100-year glacial cycle",
+      "A permanent ocean current near Greenland",
+      "An eastward-moving pulse of tropical clouds and rainfall circling the globe every 30–60 days",
+      "A stationary desert high over the Sahara"
+    ],
+    "correctIndex": 2,
+    "explanation": "The MJO is the largest intraseasonal fluctuation in the tropical atmosphere, modulating Indian monsoon active/break spells and tropical cyclone genesis."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which equatorial Pacific region is monitored to compute NOAA's Oceanic Niño Index (ONI), using a 3-month running mean threshold of ±0.5°C?",
+    "options": [
+      "Niño 3.4",
+      "Coral Sea Box",
+      "Niño 1+2",
+      "Niño 5"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Niño 3.4 box (5°N–5°S, 170°W–120°W) best represents coupled ocean-atmosphere ENSO variability across the central-east Pacific."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What is 'El Niño Modoki' (also known as Central Pacific El Niño)?",
+    "options": [
+      "A permanent La Niña state lasting 20 years",
+      "Unusual warming focused in the central equatorial Pacific flanked by cooler waters to the east and west",
+      "An El Niño driven solely by Arctic sea-ice melt",
+      "An El Niño occurring solely in the Atlantic Ocean"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike canonical Eastern Pacific El Niño, Modoki ('similar but different') peaks near the Date Line and can still sharply suppress Indian monsoon rainfall."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which long-lived climate pattern (shifting phases roughly every 20–30 years) tracks sea surface temperature anomalies across the North Pacific poleward of 20°N?",
+    "options": [
+      "Southern Annular Mode (SAM)",
+      "Pacific Decadal Oscillation (PDO)",
+      "Quasi-Biennial Oscillation (QBO)",
+      "Indian Ocean Dipole (IOD)"
+    ],
+    "correctIndex": 1,
+    "explanation": "The PDO modulates the intensity of ENSO teleconnections on multidecadal timescales, influencing Pacific fisheries and North American rainfall."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "During a POSITIVE phase of the North Atlantic Oscillation (NAO), what winter weather pattern typically prevails across northern Europe?",
+    "options": [
+      "Severe freezing droughts and weak winds",
+      "Summer monsoon rains over Iceland",
+      "Persistent Arctic blizzards over Spain",
+      "Stronger westerlies bringing milder, wetter winters"
+    ],
+    "correctIndex": 3,
+    "explanation": "A stronger pressure contrast between the Azores High and Icelandic Low drives storm tracks northward, yielding mild, stormy winters in northern Europe."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What is the Quasi-Biennial Oscillation (QBO), a major tropical atmospheric mode affecting stratosphere-troposphere coupling?",
+    "options": [
+      "A 28-day lunar tidal swing in the deep Indian Ocean",
+      "An annual reversal of polar surface winds over Greenland",
+      "A decadal warming cycle of the Mediterranean Sea",
+      "A 28-month average alternation between easterly and westerly winds in the equatorial stratosphere"
+    ],
+    "correctIndex": 3,
+    "explanation": "The QBO is a ~28-month cycle in which equatorial stratospheric winds alternate downward between easterlies and westerlies, influencing polar vortex strength and tropical cyclones."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What is the temperature to which air must be cooled (at constant pressure and moisture content) for water vapour to begin condensing into dew?",
+    "options": [
+      "Triple point",
+      "Wet-bulb limit",
+      "Dew point",
+      "Boiling point"
+    ],
+    "correctIndex": 2,
+    "explanation": "At the dew point, relative humidity reaches 100% and condensation begins on cool surfaces or airborne nuclei."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which thin, wispy, high-altitude clouds composed entirely of ice crystals are often nicknamed 'mares' tails'?",
+    "options": [
+      "Nimbostratus",
+      "Stratus",
+      "Cumulus",
+      "Cirrus"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cirrus clouds form above ~6 km altitude from ice crystals drawn into delicate streaks by upper-tropospheric winds."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which dark, featureless low-to-middle layer cloud produces continuous, steady rain or snow without thunder?",
+    "options": [
+      "Fair-weather cumulus",
+      "Cirrocumulus",
+      "Altocumulus",
+      "Nimbostratus"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nimbostratus forms thick, gray stratiform decks delivering persistent widespread precipitation ('nimbus' means rain-bearing)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which meteorological instrument uses a wet-bulb and a dry-bulb thermometer to measure relative humidity?",
+    "options": [
+      "Barometer",
+      "Psychrometer",
+      "Pyranometer",
+      "Ceilometer"
+    ],
+    "correctIndex": 1,
+    "explanation": "Evaporative cooling lowers the wet-bulb reading; the temperature difference between the two bulbs quantifies atmospheric humidity."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which type of rainfall occurs almost every afternoon ('4 o'clock rain') in equatorial regions due to intense daytime heating and rising moist air?",
+    "options": [
+      "Convectional rainfall",
+      "Advectional drizzle",
+      "Orographic rainfall",
+      "Frontal rainfall"
+    ],
+    "correctIndex": 0,
+    "explanation": "Surface heating triggers buoyant updrafts that cool adiabatically into tall cumulonimbus clouds, unleashing heavy afternoon downpours."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What are raindrops that evaporate completely in dry air before ever hitting the ground called?",
+    "options": [
+      "Virga",
+      "Graupel",
+      "Sleet",
+      "Rime"
+    ],
+    "correctIndex": 0,
+    "explanation": "Virga appears as trailing dark streaks hanging beneath mid-level clouds over arid deserts and dry plains."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What happens to the relative humidity of an air parcel if its temperature rises while its actual water vapour content remains constant?",
+    "options": [
+      "It immediately produces hail",
+      "It remains constant at 100%",
+      "It decreases",
+      "It increases"
+    ],
+    "correctIndex": 2,
+    "explanation": "Warmer air has a higher saturation vapour capacity, so holding the same moisture lowers the percentage of saturation (relative humidity)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which humidity measurement expresses the mass of water vapour per unit mass of moist air (g/kg) and stays unchanged when air expands or compresses without condensation?",
+    "options": [
+      "Dew point depression",
+      "Specific humidity",
+      "Relative humidity",
+      "Heat index"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike absolute or relative humidity, specific humidity does not fluctuate with air temperature or volume changes."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which type of fog forms on clear, calm nights when Earth's surface rapidly radiates heat away, chilling the air right above it to the dew point?",
+    "options": [
+      "Frontal fog",
+      "Radiation fog",
+      "Advection fog",
+      "Steam fog"
+    ],
+    "correctIndex": 1,
+    "explanation": "Radiation (ground) fog is common in river valleys and winters across northern India, dissipating shortly after sunrise warms the surface."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which famous lens-shaped cloud forms stationary over mountain crests in strong stratified airflow and is often mistaken for a UFO?",
+    "options": [
+      "Lenticular cloud",
+      "Cirrostratus",
+      "Mammatus cloud",
+      "Arcus cloud"
+    ],
+    "correctIndex": 0,
+    "explanation": "Altocumulus lenticularis condenses at the cold crests of standing atmospheric mountain waves while evaporating on the downward trough side."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which chemical compound is most commonly dispersed into supercooled clouds during artificial cloud seeding to trigger ice crystal formation?",
+    "options": [
+      "Sulfuric acid",
+      "Carbon monoxide",
+      "Sodium chloride only",
+      "Silver iodide"
+    ],
+    "correctIndex": 3,
+    "explanation": "Silver iodide has a hexagonal crystal structure closely resembling natural ice, acting as an effective ice-nucleating agent."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What is the official international meteorological visibility threshold that distinguishes 'fog' from 'mist'?",
+    "options": [
+      "Less than 100 m is fog; 100 m or more is mist",
+      "Less than 5 km is fog; 5 km or more is mist",
+      "Less than 1 km is fog; 1 km or more is mist",
+      "Fog contains zero water droplets"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both are suspended liquid water droplets near ground level, but the WMO classifies visibility below 1 km as fog and ≥1 km as mist."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What is the India Meteorological Department (IMD) threshold defining a localized 'cloudburst'?",
+    "options": [
+      "500 mm spread over 7 days",
+      "Any rainfall accompanied by thunder",
+      "25 mm/hr across an entire state",
+      "≥100 mm of rainfall in 1 hour over a small area (~20–30 km²)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cloudbursts dump extreme rain rates (≥10 cm/hr) within confined mountain valleys or basins, frequently causing devastating flash floods."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "How is 'freezing rain' formed compared to 'sleet' (ice pellets)?",
+    "options": [
+      "Sleet hits the ground as boiling water",
+      "Sleet never passes through a warm air layer",
+      "Freezing rain falls only during summer heatwaves",
+      "Freezing rain remains liquid through a shallow sub-freezing surface layer and freezes on contact with objects"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sleet refreezes into ice pellets while falling through a deep cold layer; freezing rain stays supercooled liquid until impacting cold surfaces, coating them in glaze ice."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which precipitation process dominates in mixed-phase cold clouds (containing both supercooled liquid water and ice crystals) in the mid-latitudes?",
+    "options": [
+      "Collision-coalescence process",
+      "Radiative sublimation",
+      "Dry convection",
+      "Bergeron-Findeisen (ice-crystal) process"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because saturation vapour pressure over ice is lower than over supercooled water, ice crystals grow rapidly at the expense of evaporating water droplets."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which optical phenomenon of a bright 22° halo around the Sun or Moon is produced by light refracting through hexagonal ice crystals inside thin cirrostratus clouds?",
+    "options": [
+      "Mirage",
+      "Brocken spectre",
+      "Glories",
+      "22° halo"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cirrostratus sheets frequently signal an approaching warm front and bend light by 22° through randomly oriented hexagonal ice prisms."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What key pollutant mix distinguishes classical 'London smog' from modern 'photochemical (Los Angeles) smog'?",
+    "options": [
+      "London smog occurs only at temperatures above 40°C",
+      "London smog is sulfur dioxide and smoke/soot (reducing); LA smog is NOx, VOCs, and sunlight forming ground-level ozone (oxidizing)",
+      "London smog is ozone and PAN; LA smog is sulfur dioxide and soot",
+      "Both contain purely volcanic ash"
+    ],
+    "correctIndex": 1,
+    "explanation": "Classical sulfurous smog comes from coal burning in cool, foggy air, whereas photochemical smog requires bright sunlight reacting with vehicle exhaust."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "According to the Clausius-Clapeyron relation, approximately how much more water vapour can the atmosphere hold for every 1°C rise in air temperature?",
+    "options": [
+      "About 25%",
+      "About 0.5%",
+      "About 2%",
+      "About 7%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Saturation vapour pressure rises exponentially at roughly 7% per °C near Earth's surface temperatures, driving heavier extreme rainfall events in a warming climate."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What are soft, white, porous ice pellets formed when supercooled droplets freeze onto falling snow crystals ('riming') called?",
+    "options": [
+      "Graupel (soft hail)",
+      "Hoarfrost",
+      "Glaze ice",
+      "Dew frost"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike hard, layered hailstones formed by repeated thunderstorm updrafts, graupel is fragile and crumbly, often collapsing between fingers."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which dramatic pouch-like cloud formations hang beneath the anvil of severe cumulonimbus clouds due to sinking cold, moisture-laden air pockets?",
+    "options": [
+      "Kelvin-Helmholtz clouds",
+      "Nacreous clouds",
+      "Noctilucent clouds",
+      "Mammatus clouds"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mammatus lobes form when negatively buoyant, evaporating cloudy air sinks downward into drier air beneath the thunderstorm anvil."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "In the Köppen climate classification system, what do the five primary capital letters A, B, C, D, and E represent respectively?",
+    "options": [
+      "Arctic, Boreal, Continental, Desert, Equatorial",
+      "Alpine, Beach, Coastal, Delta, Estuary",
+      "Tropical, Dry, Temperate, Continental, Polar",
+      "Arid, Breezy, Cloudy, Damp, Extreme"
+    ],
+    "correctIndex": 2,
+    "explanation": "Köppen grouped world climates into A (Tropical), B (Dry/Arid), C (Temperate/Mesothermal), D (Continental/Microthermal), and E (Polar)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which Köppen climate code designates a tropical rainforest climate with heavy year-round rainfall and no dry season?",
+    "options": [
+      "Af",
+      "ET",
+      "Aw",
+      "BSk"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 'Af', 'A' indicates tropical (coldest month ≥18°C) and 'f' (German feucht = moist) indicates every month receives ≥60 mm of rain."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which two Polar (E) climate subtypes represent Tundra and permanent Ice Cap climates, respectively?",
+    "options": [
+      "ET and EF",
+      "EH and EK",
+      "EC and ED",
+      "EA and EB"
+    ],
+    "correctIndex": 0,
+    "explanation": "ET (Tundra) has a warmest month averaging 0–10°C, whereas EF (Ice Cap) has every month averaging below 0°C."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which German-Russian climatologist published the first widely adopted quantitative climate classification scheme based largely on natural vegetation?",
+    "options": [
+      "Wladimir Köppen",
+      "Alfred Wegener",
+      "Alexander von Humboldt",
+      "Carl Ritter"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wladimir Köppen introduced his classification in 1884/1900, later refined with Rudolf Geiger as the Köppen-Geiger system."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Under the Köppen system, what does the code 'Aw' represent?",
+    "options": [
+      "Hot desert climate",
+      "Polar tundra climate",
+      "Humid continental climate",
+      "Tropical wet-and-dry (savanna) climate"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Aw' indicates a tropical climate with a distinct dry winter season, covering much of peninsular India, East Africa, and the Brazilian Cerrado."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which Köppen classification characterizes western Europe's oceanic climate (e.g., London, Dublin) with cool summers, mild winters, and year-round rain?",
+    "options": [
+      "BWh",
+      "Cfa",
+      "Dfc",
+      "Cfb"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cfb denotes a temperate marine west coast climate: no dry season ('f') and warm—not hot—summers ('b', warmest month <22°C)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What distinguishes a 'BWh' climate from a 'BWk' climate in the Köppen classification?",
+    "options": [
+      "BWh is wet in winter; BWk is wet in summer",
+      "BWh is grassland; BWk is mountain ice cap",
+      "BWh is coastal; BWk is tropical rainforest",
+      "BWh is a hot desert; BWk is a cold desert"
+    ],
+    "correctIndex": 3,
+    "explanation": "'W' (Wüste) means true desert; third letter 'h' (heiss) indicates mean annual temp ≥18°C (e.g., Sahara), while 'k' (kalt) indicates <18°C (e.g., Gobi)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which Köppen code describes the humid subtropical climate typical of the southeastern United States, eastern China, and Uruguay?",
+    "options": [
+      "Cfa",
+      "BSk",
+      "Dwd",
+      "Am"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cfa has mild winters, hot humid summers (warmest month ≥22°C), and rainfall distributed throughout the year."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which Köppen code represents India's Coromandel Coast (Tamil Nadu), which is unique in India for experiencing a dry summer and peak rain in autumn/winter?",
+    "options": [
+      "Dfc",
+      "As",
+      "EF",
+      "BWhw"
+    ],
+    "correctIndex": 1,
+    "explanation": "In Köppen's Indian map, 'As' stands for a tropical climate with a dry summer (s = dry summer), reflecting Tamil Nadu's NE monsoon dominance."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Under Köppen's scheme, which major climate group is applied uniquely to India's vast Northern (Indo-Gangetic) Plains from Punjab to Bihar?",
+    "options": [
+      "Dfa (Humid continental)",
+      "Cwg (Monsoon-type with dry winter)",
+      "Cfb (Marine west coast)",
+      "Aw (Tropical savanna)"
+    ],
+    "correctIndex": 1,
+    "explanation": "In India's standard Köppen map, 'Cwg' describes the Ganga Plain's mild dry winters, hot summers, and heavy monsoon rains ('g' indicates hottest month before the summer solstice)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "In the updated Köppen-Geiger classification, what mean temperature threshold of the coldest month separates Group C (Temperate) from Group D (Continental)?",
+    "options": [
+      "−18°C",
+      "18°C",
+      "0°C (or −3°C in the original scheme)",
+      "10°C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Modern maps use 0°C for the coldest month (original Köppen used −3°C) to separate mild-winter temperate (C) from snowy-winter continental (D) climates."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What is the unique third-letter meaning of 'd' in extreme Siberian climates such as 'Dfd' and 'Dwd' (e.g., Verkhoyansk, Oymyakon)?",
+    "options": [
+      "Driest month has zero clouds",
+      "Coldest month averages below −38°C",
+      "Dew forms every morning",
+      "Daylight exceeds 20 hours in winter"
+    ],
+    "correctIndex": 1,
+    "explanation": "Letter 'd' flags hyper-continental subarctic climates whose coldest month averages colder than −38°C."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which single major letter was added later by Glenn Trewartha to modify the Köppen system for high-elevation mountain regions?",
+    "options": [
+      "M (Montane)",
+      "V (Vertical)",
+      "H (Highland)",
+      "G (Glacial)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Group H groups complex, rapidly changing altitudinal climates found in ranges like the Himalayas, Andes, and Rockies."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Unlike the other four main Köppen groups (A, C, D, E), Group B (Dry climates) is defined primarily by:",
+    "options": [
+      "Mean annual temperature alone",
+      "Distance from the Prime Meridian",
+      "Precipitation relative to potential evapotranspiration (aridity index)",
+      "Average daily wind velocity"
+    ],
+    "correctIndex": 2,
+    "explanation": "Group B is determined by whether annual precipitation falls below a temperature- and season-adjusted evapotranspiration threshold."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "By strict precipitation criteria (<250 mm/year), which is the LARGEST desert on Earth overall?",
+    "options": [
+      "Gobi Desert",
+      "Arabian Desert",
+      "Antarctic Desert",
+      "Sahara Desert"
+    ],
+    "correctIndex": 2,
+    "explanation": "Antarctica is a polar cold desert spanning ~14.2 million km², larger than the Sahara (~9.2 million km²), because frigid air holds minimal moisture."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "In which desert is Death Valley—one of the hottest places recorded on Earth—located?",
+    "options": [
+      "Chihuahuan Desert",
+      "Mojave Desert",
+      "Atacama Desert",
+      "Sonoran Desert"
+    ],
+    "correctIndex": 1,
+    "explanation": "Death Valley lies inside California's rain-shadowed Mojave Desert, where Furnace Creek recorded 56.7°C (134°F) in 1913."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What is the vast continuous sand desert occupying the southern third of the Arabian Peninsula nicknamed the 'Empty Quarter'?",
+    "options": [
+      "Dasht-e Kavir",
+      "Karakum",
+      "Rub' al Khali",
+      "Negev"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Rub' al Khali spans Saudi Arabia, Oman, Yemen, and the UAE, forming the world's largest uninterrupted expanse of sand dunes (erg)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which is the largest desert in Australia?",
+    "options": [
+      "Tanami Desert",
+      "Gibson Desert",
+      "Great Victoria Desert",
+      "Simpson Desert"
+    ],
+    "correctIndex": 2,
+    "explanation": "Located across Western Australia and South Australia, the Great Victoria Desert covers roughly 348,750 km²."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "The Thar Desert (Great Indian Desert) lies primarily in the Indian state of Rajasthan and extends westward into which country?",
+    "options": [
+      "Afghanistan",
+      "Oman",
+      "Pakistan",
+      "Iran"
+    ],
+    "correctIndex": 2,
+    "explanation": "About 85% of the Thar lies in India (mainly Rajasthan) and ~15% extends into Pakistan's Sindh and Punjab provinces (Cholistan)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which cold desert in southern Argentina owes its aridity mainly to the rain-shadow barrier of the Andes Mountains?",
+    "options": [
+      "Patagonian Desert",
+      "Kalahari Desert",
+      "Sonoran Desert",
+      "Atacama Desert"
+    ],
+    "correctIndex": 0,
+    "explanation": "Moist Pacific westerlies shed rain on the Chilean Andes, leaving Argentina's Patagonian steppe dry, windy, and cool."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which iconic giant ribbed cactus is native exclusively to the Sonoran Desert of Arizona, California, and northwestern Mexico?",
+    "options": [
+      "Prickly pear",
+      "Barrel cactus",
+      "Saguaro",
+      "Welwitschia"
+    ],
+    "correctIndex": 2,
+    "explanation": "The saguaro cactus (Carnegiea gigantea) can grow over 12 m tall, store tonnes of water, and live more than 150 years."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "In which Central Asian country does the vast Karakum ('Black Sand') Desert occupy roughly 70% of the national landmass?",
+    "options": [
+      "Turkmenistan",
+      "Tajikistan",
+      "Kazakhstan",
+      "Kyrgyzstan"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Karakum Desert covers most of Turkmenistan between the Caspian Sea and the Amu Darya River."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What is a temporary shallow lake bed in an enclosed desert basin that evaporates to leave a flat crust of salt and clay called?",
+    "options": [
+      "Fjord",
+      "Drumlin",
+      "Playa (salt pan)",
+      "Moraine"
+    ],
+    "correctIndex": 2,
+    "explanation": "Playas (known as salars in South America, chotts in North Africa, and dhands/ranns in India) fill briefly after rare desert cloudbursts."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which two vast interior deserts—one famed for extreme ground heat (Lut) and the other a great salt desert—dominate eastern and central Iran?",
+    "options": [
+      "Dasht-e Lut and Dasht-e Kavir",
+      "Negev and Sinai",
+      "Kyzylkum and Taklamakan",
+      "Rub' al Khali and An Nafud"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dasht-e Lut holds satellite-measured land-surface temperature records (>70°C), while Dasht-e Kavir is Iran's largest salt marsh desert."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "In Saharan geomorphology, what distinguishes an 'erg', a 'reg', and a 'hamada'?",
+    "options": [
+      "Erg = rocky peak; reg = oasis; hamada = glacier",
+      "Erg = sand sea; reg = gravel/pebble plain; hamada = barren rocky plateau",
+      "Erg = oasis; reg = sand dune; hamada = forest",
+      "Erg = salt pan; reg = river delta; hamada = canyon"
+    ],
+    "correctIndex": 1,
+    "explanation": "Contrary to popular belief, sand seas (ergs) cover only ~20–25% of the Sahara; gravel pavements (regs) and stone plateaus (hamadas) dominate."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which specialized photosynthetic pathway allows cacti, agaves, and desert succulents to open their stomata only at night to minimize water loss?",
+    "options": [
+      "C3 photosynthesis",
+      "CAM (Crassulacean Acid Metabolism)",
+      "Fermentation",
+      "Chemosynthesis"
+    ],
+    "correctIndex": 1,
+    "explanation": "CAM plants absorb CO2 during cool nights, store it as malic acid, and complete photosynthesis during daylight with closed stomata."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which bizarre, long-lived gymnosperm with only two ribbon-like continuously growing leaves survives on coastal fog in the Namib Desert?",
+    "options": [
+      "Welwitschia mirabilis",
+      "Baobab",
+      "Quiver tree",
+      "Joshua tree"
+    ],
+    "correctIndex": 0,
+    "explanation": "Endemic to the Namib of Namibia and Angola, Welwitschia can live over 1,000 years by harvesting fog droplets condensed from the Benguela Current."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which cold ocean current flowing north along western Australia contributes to the aridity of Western Australia's coastal deserts?",
+    "options": [
+      "Kuroshio Current",
+      "Agulhas Current",
+      "East Australian Current",
+      "West Australian Current"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cold subtropical currents (like the West Australian, Humboldt, Benguela, and Canary currents) stabilize coastal air and inhibit rain-producing convection."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which vast, treeless temperate grassland stretches from Eastern Europe across Ukraine and Russia to Central Asia?",
+    "options": [
+      "Llanos",
+      "Savanna",
+      "Selvas",
+      "Steppe"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Eurasian Steppe forms the world's largest continuous temperate grassland belt, stretching over 8,000 km."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What are the tropical grasslands of Africa characterized by tall grasses, scattered acacia and baobab trees, and large herds of herbivores called?",
+    "options": [
+      "Taiga",
+      "Chaparral",
+      "Steppe",
+      "Savanna"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tropical savannas experience sharply seasonal wet and dry periods that favor deep-rooted grasses and fire-adapted scattered trees."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What are the tropical grasslands of Brazil known as?",
+    "options": [
+      "Campos (and Cerrado)",
+      "Pampas",
+      "Downs",
+      "Veld"
+    ],
+    "correctIndex": 0,
+    "explanation": "South America's tropical savanna in central Brazil is termed Campos/Cerrado, contrasting with the temperate Pampas farther south."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What are the fertile temperate grasslands on New Zealand's South Island called?",
+    "options": [
+      "Puszta",
+      "Cerrado",
+      "Manchurian Plains",
+      "Canterbury Plains"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Canterbury Plains lie east of the Southern Alps and serve as New Zealand's premier pastoral and arable region."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What are the high-altitude alpine summer grazing meadows in the Garhwal and Kumaon Himalayas of Uttarakhand locally called?",
+    "options": [
+      "Bangar",
+      "Bugyals",
+      "Bhabar",
+      "Terai"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bugyals (such as Dayara Bugyal and Bedni Bugyal) are lush sub-alpine meadows blooming with wildflowers once winter snows melt."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What are the famous alpine meadow valleys of Jammu & Kashmir—giving names to towns like Gulmarg and Sonamarg—called?",
+    "options": [
+      "Sholas",
+      "Karewas",
+      "Margs",
+      "Doabs"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Marg' means alpine meadow in Kashmiri; Gulmarg translates to 'Meadow of Flowers' and Sonamarg to 'Meadow of Gold'."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which ecologically vital tropical grassland ecosystem—home to the Indian wild ass nearby and migratory birds—sprawls along the southern edge of the Rann of Kutch in Gujarat?",
+    "options": [
+      "Manas wetlands",
+      "Banni grasslands",
+      "Kangra meadows",
+      "Sundarbans"
+    ],
+    "correctIndex": 1,
+    "explanation": "Banni is one of Asia's largest tropical grasslands, prized for salt-tolerant grasses and traditional Maldhari pastoralism."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which temperate grasslands of northeastern China support major wheat, maize, and soybean agriculture?",
+    "options": [
+      "Savanna",
+      "Manchurian grasslands",
+      "Llanos",
+      "Caatinga"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located on the Northeast China Plain, Manchurian grasslands represent the eastern temperate equivalent of Eurasia's steppes."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Why are temperate grasslands often referred to as the 'Granaries of the World'?",
+    "options": [
+      "They receive over 4,000 mm of annual rain",
+      "They are completely immune to droughts",
+      "They remain permanently frozen beneath permafrost",
+      "They combine flat terrain, moderate climate, and deep humus-rich soils ideal for mechanized grain farming"
+    ],
+    "correctIndex": 3,
+    "explanation": "Deep, nutrient-rich mollisols/chernozems in the Prairies, Pampas, and Steppe support vast global wheat and maize production."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which natural disturbance prevents tropical savannas from gradually succeeding into dense closed-canopy woodlands?",
+    "options": [
+      "Annual volcanic eruptions",
+      "Constant freezing temperatures",
+      "Regular dry-season wildfires and intensive grazing/browsing",
+      "Tidal flooding every six hours"
+    ],
+    "correctIndex": 2,
+    "explanation": "Savannas are often maintained as a 'pyro-climax' or grazed ecosystem; fire and megafauna kill tree saplings while grasses resprout from underground roots."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which belt of tall, damp elephant-grass savannas mixed with marshes stretches south of the Siwalik foothills across Uttarakhand, Uttar Pradesh, and Nepal?",
+    "options": [
+      "Bhabar",
+      "Rann",
+      "Veld",
+      "Terai"
+    ],
+    "correctIndex": 3,
+    "explanation": "Streams that disappear into coarse Bhabar pebbles re-emerge in the marshy Terai belt, supporting dense tall grasses and wildlife like the one-horned rhinoceros."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which thorny, drought-adapted tropical scrubland and dry savanna biome occupies the semi-arid interior of northeastern Brazil?",
+    "options": [
+      "Taiga",
+      "Caatinga",
+      "Pantanal",
+      "Fynbos"
+    ],
+    "correctIndex": 1,
+    "explanation": "Caatinga (Tupi for 'white forest') drops its leaves during prolonged droughts, exposing pale gray branches alongside cacti and bromeliads."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "In a tropical rainforest, which vertical vegetation layer receives the most direct sunlight and consists of giant trees rising above the continuous roof?",
+    "options": [
+      "Shrub layer",
+      "Understory",
+      "Emergent layer",
+      "Forest floor"
+    ],
+    "correctIndex": 2,
+    "explanation": "The four rainforest tiers from bottom to top are forest floor, understory, canopy, and emergent layer (trees reaching 45–60 m+)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which forest type covers the largest area in India and includes commercially valuable trees such as teak, sal, and sandalwood?",
+    "options": [
+      "Mangrove swamp",
+      "Tropical deciduous (monsoon) forest",
+      "Boreal coniferous forest",
+      "Alpine tundra"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tropical deciduous forests (moist and dry) dominate India's plains and peninsular interior, shedding leaves for 6–8 weeks during the dry season."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "What specialized aerial breathing roots enable mangrove trees to absorb oxygen from the air in waterlogged, anaerobic mud?",
+    "options": [
+      "Buttress stalks",
+      "Pneumatophores",
+      "Rhizomes",
+      "Taproots"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pneumatophores project vertically above tidal mud like snorkels, covered in pores (lenticels) that allow gas exchange."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Which plants grow harmlessly on the trunks and branches of taller trees in rainforests to gain sunlight, absorbing water and nutrients from air and rain?",
+    "options": [
+      "Epiphytes (e.g., orchids, bromeliads)",
+      "Decomposers",
+      "Hydrophytes",
+      "Xerophytes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Epiphytes use host trees only for structural support (commensalism) rather than parasitizing their vascular sap."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "easy",
+    "questionText": "Why do broad-leaved trees in temperate deciduous forests (such as oak, maple, and beech) shed their leaves every autumn?",
+    "options": [
+      "Because wind stops blowing in winter",
+      "To block sunlight from reaching squirrels",
+      "To conserve water and prevent frost damage when soil water freezes in winter",
+      "To survive insect infestations only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Shedding broad leaves halts transpiration when winter soil freezes, preventing desiccation and heavy snow-load branch breakage."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Why are tropical rainforest soils (oxisols/laterites) paradoxically poor in nutrients despite supporting the world's lushest vegetation?",
+    "options": [
+      "Heavy year-round rain rapidly leaches minerals while warm microbes recycle organic matter almost instantly into living biomass",
+      "Sunlight destroys all nitrogen in the air",
+      "Volcanoes sterilize the Amazon monthly",
+      "Trees never drop leaves"
+    ],
+    "correctIndex": 0,
+    "explanation": "Most nutrients in rainforests are locked inside living plants rather than stored in the soil; cleared rainforest soil exhausts quickly."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which unusual conifer genus in the Siberian taiga is DECIDUOUS, dropping all its golden needles each autumn to endure extreme −60°C winters?",
+    "options": [
+      "Cedar (Cedrus)",
+      "Redwood (Sequoia)",
+      "Hemlock (Tsuga)",
+      "Larch (Larix)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Larches dominate permafrost zones of eastern Siberia because dropping needles avoids winter drought damage from frozen soils."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "What are the Mediterranean scrubland biomes locally called in California, South Africa, and Chile, respectively?",
+    "options": [
+      "Mallee, Downs, and Pampas",
+      "Chaparral, Fynbos, and Matorral",
+      "Maquis, Selvas, and Llanos",
+      "Taiga, Tundra, and Steppe"
+    ],
+    "correctIndex": 1,
+    "explanation": "All five Mediterranean-climate regions host fire-adapted evergreen shrubs: chaparral (California), maquis (Mediterranean), fynbos (South Africa), matorral (Chile), and mallee (Australia)."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "medium",
+    "questionText": "Which narrow coastal strip of North America hosts some of the tallest trees on Earth—coast redwoods and Sitka spruce—in a temperate rainforest biome?",
+    "options": [
+      "Gulf Coast of Texas",
+      "Florida Everglades",
+      "Pacific Northwest (northern California to British Columbia)",
+      "Hudson Bay shoreline"
+    ],
+    "correctIndex": 2,
+    "explanation": "Abundant orographic rainfall (>2,000 mm/yr) and mild ocean temperatures sustain towering temperate rainforests along the Pacific Northwest."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What is the transitional zone between two distinct biological communities (such as forest meeting grassland) that often exhibits higher species richness known as?",
+    "options": [
+      "Permafrost",
+      "Biome cap",
+      "Climax barrier",
+      "Ecotone (exhibiting the edge effect)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ecotones blend traits of adjacent habitats—examples include mangroves and estuaries—creating elevated biodiversity termed the edge effect."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which acidic, nutrient-poor, ash-gray soil type characteristically develops beneath boreal coniferous (taiga) forests?",
+    "options": [
+      "Alluvial soil",
+      "Regur (Vertisol)",
+      "Podzol (Spodosol)",
+      "Chernozem"
+    ],
+    "correctIndex": 2,
+    "explanation": "Slowly decomposing acidic pine needles leach iron and humus from the upper horizon, leaving a bleached gray layer characteristic of podzols."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What reproductive adaptation allows mangrove seeds (such as Rhizophora) to begin germinating while still attached to the parent tree before dropping into tidal mud?",
+    "options": [
+      "Vivipary",
+      "Pollination drift",
+      "Apomixis",
+      "Aestivation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Viviparous propagules anchor rapidly in soft intertidal silt or float salt-tolerantly on ocean currents until reaching suitable shorelines."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "Which two environmental variables serve as the two axes on Robert Whittaker's classic diagram classifying Earth's major terrestrial biomes?",
+    "options": [
+      "Soil pH and wind speed",
+      "Solar flares and salinity",
+      "Altitude and longitude",
+      "Mean annual temperature and mean annual precipitation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Whittaker's biome diagram plots temperature against precipitation to map deserts, grasslands, tundra, taiga, and tropical forests."
+  },
+  {
+    "topicId": "geo-climate-biomes",
+    "difficulty": "hard",
+    "questionText": "What is the botanical term for the hard, leathery, waxy, small-leafed evergreen shrubs adapted to survive dry Mediterranean summers?",
+    "options": [
+      "Sclerophyllous vegetation",
+      "Bryophytic vegetation",
+      "Halophytic vegetation",
+      "Hydrophytic vegetation"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Sclerophyll' (hard leaf) minimizes water loss through thick cuticles, sunken stomata, and drought-resistant woody tissues."
+  }
+]

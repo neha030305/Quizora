@@ -1,0 +1,1602 @@
+[
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which law of motion is also known as the law of inertia?",
+    "options": ["Newton's First Law", "Newton's Second Law", "Newton's Third Law", "Law of Gravitation"],
+    "correctIndex": 0,
+    "explanation": "Newton's First Law states that an object remains at rest or in uniform motion unless acted upon by a net external force, which defines inertia."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the approximate value of acceleration due to gravity on Earth's surface?",
+    "options": ["8.9 m/s²", "9.8 m/s²", "10.8 m/s²", "11.2 m/s²"],
+    "correctIndex": 1,
+    "explanation": "Standard acceleration due to gravity at Earth's surface is approximately 9.81 m/s², commonly rounded to 9.8 m/s²."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which instrument is used to measure atmospheric pressure?",
+    "options": ["Hygrometer", "Anemometer", "Barometer", "Thermometer"],
+    "correctIndex": 2,
+    "explanation": "A barometer measures atmospheric pressure; hygrometers measure humidity and anemometers measure wind speed."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of force?",
+    "options": ["Joule", "Watt", "Pascal", "Newton"],
+    "correctIndex": 3,
+    "explanation": "The Newton (N) is the SI unit of force, equal to 1 kg·m/s²."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which type of mirror is commonly used as a rear-view mirror in vehicles?",
+    "options": ["Convex mirror", "Concave mirror", "Plane mirror", "Cylindrical mirror"],
+    "correctIndex": 0,
+    "explanation": "Convex mirrors curve outward and produce upright, diminished images, giving drivers a wider field of view."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Sound waves CANNOT travel through which of the following media?",
+    "options": ["Water", "Vacuum", "Steel", "Air"],
+    "correctIndex": 1,
+    "explanation": "Sound is a mechanical wave that requires a material medium to propagate, so it cannot travel through a vacuum."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of power?",
+    "options": ["Joule", "Newton", "Watt", "Coulomb"],
+    "correctIndex": 2,
+    "explanation": "Power is the rate of doing work or transferring energy, measured in watts (1 W = 1 J/s)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which color of visible light has the longest wavelength?",
+    "options": ["Violet", "Blue", "Green", "Red"],
+    "correctIndex": 3,
+    "explanation": "Red light has the longest wavelength (about 620–750 nm) and lowest frequency in the visible spectrum."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of electrical resistance?",
+    "options": ["Ohm", "Volt", "Farad", "Tesla"],
+    "correctIndex": 0,
+    "explanation": "Electrical resistance is measured in ohms (Ω), where 1 ohm equals 1 volt per ampere."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which temperature scale has absolute zero at 0 degrees with no negative values?",
+    "options": ["Celsius", "Kelvin", "Fahrenheit", "Réaumur"],
+    "correctIndex": 1,
+    "explanation": "The Kelvin scale is an absolute thermodynamic temperature scale starting at 0 K (−273.15°C)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which simple machine is exemplified by a seesaw?",
+    "options": ["Inclined plane", "Pulley", "First-class lever", "Wheel and axle"],
+    "correctIndex": 2,
+    "explanation": "In a first-class lever like a seesaw, the fulcrum sits between the effort and the load."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of frequency?",
+    "options": ["Decibel", "Meter", "Second", "Hertz"],
+    "correctIndex": 3,
+    "explanation": "Frequency measures cycles per second and is expressed in hertz (Hz)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which lens is used to correct myopia (nearsightedness)?",
+    "options": ["Concave lens", "Convex lens", "Bifocal lens", "Cylindrical lens"],
+    "correctIndex": 0,
+    "explanation": "A concave (diverging) lens spreads incoming light rays so they focus farther back onto the retina."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "At what temperature are the Celsius and Fahrenheit scales equal?",
+    "options": ["0°", "−40°", "−32°", "32°"],
+    "correctIndex": 1,
+    "explanation": "Solving C = (5/9)(F − 32) with C = F yields −40°C = −40°F."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the speed of light in a vacuum?",
+    "options": ["3 × 10⁶ m/s", "3 × 10⁷ m/s", "3 × 10⁸ m/s", "3 × 10⁹ m/s"],
+    "correctIndex": 2,
+    "explanation": "Light travels in a vacuum at approximately 2.998 × 10⁸ m/s, commonly rounded to 3 × 10⁸ m/s."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which device converts mechanical energy into electrical energy?",
+    "options": ["Electric motor", "Transformer", "Battery", "Electric generator"],
+    "correctIndex": 3,
+    "explanation": "An electric generator uses electromagnetic induction to convert mechanical energy into electrical energy."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of pressure?",
+    "options": ["Pascal", "Joule", "Bar", "Newton"],
+    "correctIndex": 0,
+    "explanation": "Pressure is force per unit area, and its SI unit is the pascal (1 Pa = 1 N/m²)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which energy does a stretched rubber band primarily store?",
+    "options": ["Kinetic energy", "Elastic potential energy", "Thermal energy", "Nuclear energy"],
+    "correctIndex": 1,
+    "explanation": "Deforming an elastic object stores elastic potential energy that is released when it snaps back."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What type of waves are sound waves in air?",
+    "options": ["Transverse waves", "Electromagnetic waves", "Longitudinal waves", "Matter waves"],
+    "correctIndex": 2,
+    "explanation": "In air, sound waves propagate as compressions and rarefactions parallel to the direction of travel, making them longitudinal."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which physical quantity is measured by a lactometer?",
+    "options": ["Humidity of air", "Blood pressure", "Purity of gold", "Density of milk"],
+    "correctIndex": 3,
+    "explanation": "A lactometer is a hydrometer calibrated to measure the specific gravity (density) of milk to check purity."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which mode of heat transfer does NOT require a material medium?",
+    "options": ["Radiation", "Conduction", "Convection", "Advection"],
+    "correctIndex": 0,
+    "explanation": "Thermal radiation transfers energy via electromagnetic waves, allowing solar heat to cross the vacuum of space."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the commercial unit of electrical energy consumed in households?",
+    "options": ["Watt", "Kilowatt-hour", "Volt-ampere", "Joule per second"],
+    "correctIndex": 1,
+    "explanation": "One kilowatt-hour (kWh) equals 3.6 × 10⁶ joules and is the standard unit billed by electricity utilities."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which safety device in household circuits melts to stop excessive current?",
+    "options": ["Transformer", "Ammeter", "Fuse", "Rheostat"],
+    "correctIndex": 2,
+    "explanation": "A fuse contains a thin wire with a low melting point that breaks the circuit when current exceeds safe limits."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the escape velocity from Earth's surface?",
+    "options": ["7.9 km/s", "9.8 km/s", "10.4 km/s", "11.2 km/s"],
+    "correctIndex": 3,
+    "explanation": "Earth's escape velocity is approximately 11.2 km/s, the minimum speed needed to break free of Earth's gravity without further propulsion."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which principle explains the buoyant force acting on an object submerged in a fluid?",
+    "options": ["Archimedes' principle", "Pascal's law", "Bernoulli's principle", "Boyle's law"],
+    "correctIndex": 0,
+    "explanation": "Archimedes' principle states that the upward buoyant force equals the weight of the fluid displaced by the object."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which phenomenon allows optical fibers to transmit light over long distances?",
+    "options": ["Diffraction", "Total internal reflection", "Polarization", "Interference"],
+    "correctIndex": 1,
+    "explanation": "Light stays trapped inside the higher-refractive-index core of an optical fiber by repeatedly undergoing total internal reflection."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the SI unit of work and energy?",
+    "options": ["Watt", "Newton", "Joule", "Erg"],
+    "correctIndex": 2,
+    "explanation": "One joule (J) equals the work done when a force of 1 newton moves an object through a distance of 1 meter."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which physicist discovered electromagnetic induction?",
+    "options": ["James Clerk Maxwell", "André-Marie Ampère", "Georg Ohm", "Michael Faraday"],
+    "correctIndex": 3,
+    "explanation": "Michael Faraday discovered electromagnetic induction in 1831, showing that a changing magnetic field induces an electric current."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "According to Ohm's Law, at constant temperature, current through a conductor is directly proportional to:",
+    "options": ["Potential difference", "Resistance", "Length of conductor", "Cross-sectional area"],
+    "correctIndex": 0,
+    "explanation": "Ohm's Law states V = IR, so for a constant resistance R, current I increases linearly with voltage V."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the minimum distance required between a source and a reflecting surface to hear a distinct echo in air at 20°C?",
+    "options": ["8.6 m", "17.2 m", "34.3 m", "50.0 m"],
+    "correctIndex": 1,
+    "explanation": "Because human persistence of hearing is ~0.1 s and sound travels at ~343 m/s, the round-trip distance is 34.3 m, giving ~17.2 m one way."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which instrument measures electric current directly in a circuit when connected in series?",
+    "options": ["Voltmeter", "Ohmmeter", "Ammeter", "Potentiometer"],
+    "correctIndex": 2,
+    "explanation": "An ammeter has very low resistance and is wired in series so all the circuit's current flows through it."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which defect of human vision is corrected using a cylindrical lens?",
+    "options": ["Myopia", "Hypermetropia", "Presbyopia", "Astigmatism"],
+    "correctIndex": 3,
+    "explanation": "Astigmatism results from an irregularly curved cornea or lens, and cylindrical lenses compensate along the affected meridian."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "At what temperature does water reach its maximum density?",
+    "options": ["4°C", "0°C", "−4°C", "10°C"],
+    "correctIndex": 0,
+    "explanation": "Due to anomalous expansion caused by hydrogen bonding, liquid water is densest at about 4°C (1 g/cm³)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which quantity is defined as the product of mass and velocity?",
+    "options": ["Impulse", "Linear momentum", "Angular momentum", "Kinetic energy"],
+    "correctIndex": 1,
+    "explanation": "Linear momentum is p = mv, a vector quantity conserved in isolated systems with no net external force."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which device is used to step up or step down alternating current (AC) voltage?",
+    "options": ["Rectifier", "Diode", "Transformer", "Capacitor"],
+    "correctIndex": 2,
+    "explanation": "Transformers use mutual induction between primary and secondary coils to change AC voltage levels."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the SI unit of magnetic flux density?",
+    "options": ["Weber", "Henry", "Gauss", "Tesla"],
+    "correctIndex": 3,
+    "explanation": "Magnetic flux density (magnetic field strength B) is measured in tesla (T), equal to 1 weber per square meter."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the orbital period of a geostationary satellite around Earth?",
+    "options": ["24 hours", "12 hours", "6 hours", "48 hours"],
+    "correctIndex": 0,
+    "explanation": "A geostationary satellite orbits above the equator with a period matching Earth's rotation (~24 hours), appearing fixed in the sky."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which law states that the pressure applied to an enclosed fluid is transmitted undiminished to all parts of the fluid?",
+    "options": ["Boyle's law", "Pascal's law", "Charles's law", "Hooke's law"],
+    "correctIndex": 1,
+    "explanation": "Pascal's law is the operating principle behind hydraulic brakes, presses, and lifts."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the SI unit of luminous intensity?",
+    "options": ["Lumen", "Lux", "Candela", "Steradian"],
+    "correctIndex": 2,
+    "explanation": "The candela (cd) is one of the seven SI base units and measures luminous intensity in a given direction."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What happens to the frequency of a sound wave as heard by an observer when the source moves rapidly toward them?",
+    "options": ["It decreases", "It remains unchanged", "It drops to zero", "It increases"],
+    "correctIndex": 3,
+    "explanation": "By the Doppler effect, motion of the source toward the observer compresses wave crests, raising the perceived frequency (pitch)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which component converts alternating current (AC) into direct current (DC)?",
+    "options": ["Rectifier", "Inverter", "Inductor", "Oscillator"],
+    "correctIndex": 0,
+    "explanation": "A rectifier (typically built with diodes) allows current to flow in only one direction, converting AC to DC."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "If the distance between two point masses is doubled, the gravitational force between them becomes:",
+    "options": ["Half as large", "One-fourth as large", "Twice as large", "Four times as large"],
+    "correctIndex": 1,
+    "explanation": "Newton's law of gravitation follows an inverse-square relation (F ∝ 1/r²), so doubling r reduces F by a factor of 4."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the audible frequency range for a typical young human ear?",
+    "options": ["2 Hz to 2,000 Hz", "50 Hz to 50,000 Hz", "20 Hz to 20,000 Hz", "100 Hz to 10,000 Hz"],
+    "correctIndex": 2,
+    "explanation": "Human hearing normally spans 20 Hz to 20 kHz; below 20 Hz is infrasound and above 20 kHz is ultrasound."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which type of mirror is used by dentists to obtain an enlarged image of teeth?",
+    "options": ["Convex mirror", "Plane mirror", "Parabolic convex mirror", "Concave mirror"],
+    "correctIndex": 3,
+    "explanation": "When an object is placed between the pole and focal point of a concave mirror, it forms a magnified, upright virtual image."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What does the slope of a velocity-time graph represent?",
+    "options": ["Acceleration", "Displacement", "Speed", "Distance"],
+    "correctIndex": 0,
+    "explanation": "Acceleration is the rate of change of velocity with respect to time (dv/dt), which is the slope of a v-t graph."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the unit of refractive power of a lens?",
+    "options": ["Candela", "Diopter", "Lumen", "Hertz"],
+    "correctIndex": 1,
+    "explanation": "Optical power is the reciprocal of focal length in meters (P = 1/f), measured in diopters (D)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which metal is typically used as the filament in traditional incandescent light bulbs?",
+    "options": ["Copper", "Nichrome", "Tungsten", "Aluminum"],
+    "correctIndex": 2,
+    "explanation": "Tungsten has a very high melting point (~3422°C) and high resistivity, allowing it to glow white-hot without melting."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which phenomenon splits white light into its constituent spectrum when passing through a glass prism?",
+    "options": ["Polarization", "Diffraction", "Scattering", "Dispersion"],
+    "correctIndex": 3,
+    "explanation": "Glass has a slightly different refractive index for each wavelength, causing dispersion into red through violet."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which property of a sound wave determines its loudness?",
+    "options": ["Amplitude", "Frequency", "Wavelength", "Speed"],
+    "correctIndex": 0,
+    "explanation": "Loudness depends on the wave's energy and intensity, which increase with the square of its amplitude."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the approximate critical angle for a diamond-air interface (refractive index of diamond ≈ 2.42)?",
+    "options": ["14.2°", "24.4°", "41.8°", "48.6°"],
+    "correctIndex": 1,
+    "explanation": "Using sin(C) = 1/n = 1/2.42 gives a critical angle of about 24.4°, enabling intense total internal reflection."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which law of thermodynamics defines the concept of entropy and states that total entropy of an isolated system cannot decrease?",
+    "options": ["Zeroth Law", "First Law", "Second Law", "Third Law"],
+    "correctIndex": 2,
+    "explanation": "The Second Law of Thermodynamics introduces entropy and dictates the natural direction of spontaneous heat flow and irreversibility."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the SI unit of electrical capacitance?",
+    "options": ["Henry", "Weber", "Siemens", "Farad"],
+    "correctIndex": 3,
+    "explanation": "One farad (F) is the capacitance of a device that stores 1 coulomb of charge at a potential difference of 1 volt."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which phenomenon demonstrates the particle nature of light by ejecting electrons from a metal surface?",
+    "options": ["Photoelectric effect", "Doppler effect", "Tyndall effect", "Hall effect"],
+    "correctIndex": 0,
+    "explanation": "Einstein explained the photoelectric effect by showing light delivers energy in discrete packets (photons) with energy E = hν."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the SI unit of radioactivity (disintegrations per second)?",
+    "options": ["Curie", "Becquerel", "Gray", "Sievert"],
+    "correctIndex": 1,
+    "explanation": "The becquerel (Bq) is the SI derived unit for radioactive activity, equal to one nuclear decay per second."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "According to Kepler's Third Law, the square of a planet's orbital period is proportional to:",
+    "options": ["The semi-major axis", "The square of the semi-major axis", "The cube of the semi-major axis", "The inverse square of the radius"],
+    "correctIndex": 2,
+    "explanation": "Kepler's Third Law states T² ∝ a³, linking a planet's orbital period T to the semi-major axis a of its orbit."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which type of waves are the ONLY waves that can be polarized?",
+    "options": ["Longitudinal waves", "Sound waves in gases", "Ultrasound waves", "Transverse waves"],
+    "correctIndex": 3,
+    "explanation": "Polarization restricts oscillation directions perpendicular to propagation, so only transverse waves (like light) can be polarized."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the triple point of water on the Kelvin scale?",
+    "options": ["273.16 K", "273.15 K", "273.00 K", "373.15 K"],
+    "correctIndex": 0,
+    "explanation": "The triple point of pure water, where solid, liquid, and vapor coexist in equilibrium, occurs at 273.16 K (0.01°C)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which principle explains why an airplane wing generates upward lift when air flows faster over its top surface?",
+    "options": ["Archimedes' principle", "Bernoulli's principle", "Snell's law", "Stefan-Boltzmann law"],
+    "correctIndex": 1,
+    "explanation": "Bernoulli's principle states that in steady, inviscid flow, increased fluid speed corresponds to decreased static pressure."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which rule determines the direction of an induced current so that it opposes the change in magnetic flux producing it?",
+    "options": ["Coulomb's law", "Biot-Savart law", "Lenz's law", "Gauss's law"],
+    "correctIndex": 2,
+    "explanation": "Lenz's law reflects conservation of energy: the induced current creates a magnetic field opposing the flux change."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "If a planet has the same mass as Earth but twice Earth's radius, how does surface gravity compare to Earth's g?",
+    "options": ["2g", "g/2", "g/3", "g/4"],
+    "correctIndex": 3,
+    "explanation": "Surface gravity is g = GM/R². Doubling R while keeping M constant reduces g by a factor of 2² = 4."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the SI unit of self-inductance?",
+    "options": ["Henry", "Farad", "Tesla", "Weber"],
+    "correctIndex": 0,
+    "explanation": "One henry (H) is the inductance when a current change of 1 ampere per second induces an electromotive force of 1 volt."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which nuclear particle carries a negative electric charge and is emitted during beta-minus decay?",
+    "options": ["Proton", "Electron", "Alpha particle", "Positron"],
+    "correctIndex": 1,
+    "explanation": "In beta-minus decay, a neutron converts into a proton, emitting an electron (beta particle) and an antineutrino."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the SI unit of dynamic viscosity?",
+    "options": ["Newton-meter", "Joule-second", "Pascal-second", "Watt per meter"],
+    "correctIndex": 2,
+    "explanation": "Dynamic viscosity is measured in pascal-seconds (Pa·s), equivalent to kg/(m·s)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which subatomic particle is used as the projectile to initiate controlled uranium-235 nuclear fission in reactors?",
+    "options": ["Fast proton", "Alpha particle", "Beta particle", "Thermal (slow) neutron"],
+    "correctIndex": 3,
+    "explanation": "Thermal neutrons are electrically neutral and slowed by a moderator, making them much more likely to be captured by U-235."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the approximate numerical value of Planck's constant (h)?",
+    "options": ["6.626 × 10⁻³⁴ J·s", "6.022 × 10²³ J·s", "1.602 × 10⁻¹⁹ J·s", "9.109 × 10⁻³¹ J·s"],
+    "correctIndex": 0,
+    "explanation": "Planck's constant relates a photon's energy to its frequency (E = hν) and equals 6.626 × 10⁻³⁴ J·s."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which law states that the total radiant heat energy emitted from a blackbody surface is proportional to the fourth power of its absolute temperature?",
+    "options": ["Wien's displacement law", "Stefan-Boltzmann law", "Kirchhoff's law", "Planck's law"],
+    "correctIndex": 1,
+    "explanation": "The Stefan-Boltzmann law is P = σAT⁴, showing emitted power rises dramatically with absolute temperature."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the dimensional formula of force?",
+    "options": ["[M¹L¹T⁻¹]", "[M¹L²T⁻²]", "[M¹L¹T⁻²]", "[M¹L⁻¹T⁻²]"],
+    "correctIndex": 2,
+    "explanation": "Force equals mass times acceleration (kg·m/s²), giving the dimensional formula [M¹L¹T⁻²]."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What happens to the time period of a simple pendulum if its effective length is increased to four times the original length?",
+    "options": ["It halves", "It stays the same", "It quadruples", "It doubles"],
+    "correctIndex": 3,
+    "explanation": "Since T = 2π√(L/g), multiplying length L by 4 multiplies the period T by √4 = 2."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which instrument is used to measure very high temperatures such as those inside industrial furnaces?",
+    "options": ["Pyrometer", "Calorimeter", "Manometer", "Altimeter"],
+    "correctIndex": 0,
+    "explanation": "Pyrometers measure high temperatures remotely by analyzing the thermal radiation emitted by an object."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which phenomenon explains why a rainbow displays colored arcs after rain?",
+    "options": ["Diffraction and polarization", "Refraction, dispersion, and internal reflection", "Scattering and interference", "Polarization and absorption"],
+    "correctIndex": 1,
+    "explanation": "Sunlight enters raindrops, refracts and disperses into colors, reflects off the back surface, and refracts again as it exits."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the chemical symbol for the element Gold?",
+    "options": ["Ag", "Gd", "Au", "Go"],
+    "correctIndex": 2,
+    "explanation": "Gold's symbol Au comes from its Latin name, 'aurum', meaning shining dawn."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which metal is liquid at standard room temperature?",
+    "options": ["Gallium", "Sodium", "Lead", "Mercury"],
+    "correctIndex": 3,
+    "explanation": "Mercury (Hg) has a melting point of −38.83°C, making it the only metallic element liquid at standard room temperature."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is commonly known as 'dry ice'?",
+    "options": ["Solid carbon dioxide", "Solid nitrogen", "Frozen water vapor", "Liquid oxygen"],
+    "correctIndex": 0,
+    "explanation": "Dry ice is solid CO₂, which sublimates directly into gas at −78.5°C under atmospheric pressure without forming liquid."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which gas is primarily responsible for the fizz in carbonated soft drinks?",
+    "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"],
+    "correctIndex": 1,
+    "explanation": "Carbon dioxide is dissolved under pressure in beverages and escapes as bubbles when pressure is released."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the chemical formula of table salt?",
+    "options": ["KCl", "CaCl₂", "NaCl", "MgCl₂"],
+    "correctIndex": 2,
+    "explanation": "Common table salt is sodium chloride (NaCl), formed from sodium cations and chloride anions."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which acid is present in vinegar?",
+    "options": ["Citric acid", "Tartaric acid", "Lactic acid", "Acetic acid"],
+    "correctIndex": 3,
+    "explanation": "Vinegar is typically an aqueous solution containing about 5%–8% acetic acid (CH₃COOH)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the atomic number of Carbon?",
+    "options": ["6", "8", "12", "14"],
+    "correctIndex": 0,
+    "explanation": "Carbon has 6 protons in its nucleus, giving it an atomic number of 6."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which subatomic particle carries no electric charge?",
+    "options": ["Proton", "Neutron", "Electron", "Positron"],
+    "correctIndex": 1,
+    "explanation": "Neutrons reside in the atomic nucleus and are electrically neutral, contributing to atomic mass."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Brass is an alloy mainly composed of copper and which other metal?",
+    "options": ["Tin", "Nickel", "Zinc", "Aluminum"],
+    "correctIndex": 2,
+    "explanation": "Brass is primarily an alloy of copper (Cu) and zinc (Zn), whereas bronze combines copper and tin."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which gas is popularly called 'laughing gas'?",
+    "options": ["Nitric oxide (NO)", "Nitrogen dioxide (NO₂)", "Ammonia (NH₃)", "Nitrous oxide (N₂O)"],
+    "correctIndex": 3,
+    "explanation": "Nitrous oxide (N₂O) acts as a mild anesthetic and analgesic and can induce euphoria."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What color does blue litmus paper turn when dipped in an acidic solution?",
+    "options": ["Red", "Green", "Yellow", "Colorless"],
+    "correctIndex": 0,
+    "explanation": "Acids turn blue litmus paper red, while bases turn red litmus paper blue."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which is the lightest element in the periodic table?",
+    "options": ["Helium", "Hydrogen", "Lithium", "Neon"],
+    "correctIndex": 1,
+    "explanation": "Hydrogen has atomic number 1 and the lowest atomic mass (~1.008 u) of all chemical elements."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which gas turns lime water milky when bubbled through it?",
+    "options": ["Oxygen", "Hydrogen", "Carbon dioxide", "Methane"],
+    "correctIndex": 2,
+    "explanation": "Carbon dioxide reacts with calcium hydroxide in lime water to form insoluble white calcium carbonate (CaCO₃)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which non-metal is a good conductor of electricity in its graphite form?",
+    "options": ["Sulfur", "Phosphorus", "Iodine", "Carbon"],
+    "correctIndex": 3,
+    "explanation": "In graphite, each carbon atom forms three bonds leaving delocalized electrons that move freely between layers to conduct electricity."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which acid is found naturally in lemons and oranges?",
+    "options": ["Citric acid", "Malic acid", "Formic acid", "Oxalic acid"],
+    "correctIndex": 0,
+    "explanation": "Citrus fruits like lemons, limes, and oranges are rich in citric acid, which gives them their sour taste."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the hardest naturally occurring mineral?",
+    "options": ["Quartz", "Diamond", "Corundum", "Topaz"],
+    "correctIndex": 1,
+    "explanation": "Diamond ranks 10 on the Mohs hardness scale because each carbon atom is covalently bonded in a rigid tetrahedral lattice."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which noble gas is commonly used in bright red-orange advertising signs?",
+    "options": ["Argon", "Helium", "Neon", "Radon"],
+    "correctIndex": 2,
+    "explanation": "When electricity passes through low-pressure neon gas, it emits a distinctive reddish-orange glow."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the chemical formula of 'heavy water'?",
+    "options": ["H₂O₂", "T₂O", "H₃O⁺", "D₂O"],
+    "correctIndex": 3,
+    "explanation": "Heavy water (deuterium oxide, D₂O) contains deuterium, the hydrogen isotope with one proton and one neutron."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which process coats iron or steel with a thin layer of zinc to prevent rusting?",
+    "options": ["Galvanization", "Annealing", "Smelting", "Distillation"],
+    "correctIndex": 0,
+    "explanation": "Galvanization protects iron both as a physical barrier and through sacrificial cathodic protection by zinc."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the most abundant metal in Earth's crust?",
+    "options": ["Iron", "Aluminum", "Calcium", "Magnesium"],
+    "correctIndex": 1,
+    "explanation": "Aluminum makes up roughly 8% of Earth's crust by mass, making it the most abundant metal (iron is second)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which element is essential in pencils as the 'lead' mixed with clay?",
+    "options": ["Lead", "Tin", "Carbon (graphite)", "Zinc"],
+    "correctIndex": 2,
+    "explanation": "Pencil cores contain no lead metal; they are made of graphite, a soft crystalline allotrope of carbon, blended with clay."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which acid is injected by an ant sting, causing a burning sensation?",
+    "options": ["Acetic acid", "Lactic acid", "Oxalic acid", "Formic acid"],
+    "correctIndex": 3,
+    "explanation": "Ant stings contain formic acid (methanoic acid, HCOOH), which can be neutralized with a mild base like baking soda."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the chemical formula of Plaster of Paris?",
+    "options": ["CaSO₄·½H₂O", "CaSO₄·2H₂O", "CaCO₃", "Ca(OH)₂"],
+    "correctIndex": 0,
+    "explanation": "Plaster of Paris is calcium sulfate hemihydrate (CaSO₄·½H₂O), made by heating gypsum (CaSO₄·2H₂O)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which mixture of concentrated acids can dissolve gold and platinum?",
+    "options": ["HCl and H₂SO₄ (1:3)", "HCl and HNO₃ (3:1)", "HNO₃ and H₂SO₄ (3:1)", "HCl and CH₃COOH (3:1)"],
+    "correctIndex": 1,
+    "explanation": "Aqua regia is a 3:1 molar mixture of concentrated hydrochloric acid and nitric acid capable of dissolving noble metals like gold."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which metal is NOT actually present in the alloy called 'German silver'?",
+    "options": ["Copper", "Zinc", "Silver", "Nickel"],
+    "correctIndex": 2,
+    "explanation": "German silver (nickel silver) consists of copper, zinc, and nickel—it gets its name from its silvery appearance, not silver content."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which law states that at constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure?",
+    "options": ["Charles's law", "Avogadro's law", "Gay-Lussac's law", "Boyle's law"],
+    "correctIndex": 3,
+    "explanation": "Boyle's law expresses this relationship as PV = constant at fixed temperature and number of moles."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What are isotopes of the same element?",
+    "options": ["Atoms with same atomic number but different mass numbers", "Atoms with same mass number but different atomic numbers", "Atoms with equal numbers of neutrons", "Atoms with identical electron counts only"],
+    "correctIndex": 0,
+    "explanation": "Isotopes share the same number of protons (atomic number) but differ in their number of neutrons."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the chemical name of 'washing soda'?",
+    "options": ["Sodium bicarbonate", "Sodium carbonate decahydrate", "Sodium hydroxide", "Calcium carbonate"],
+    "correctIndex": 1,
+    "explanation": "Washing soda is Na₂CO₃·10H₂O (sodium carbonate decahydrate), commonly used to soften hard water."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which industrial process is used to synthesize ammonia (NH₃) from nitrogen and hydrogen?",
+    "options": ["Contact process", "Ostwald process", "Haber-Bosch process", "Solvay process"],
+    "correctIndex": 2,
+    "explanation": "The Haber-Bosch process reacts N₂ and H₂ at high pressure and temperature over an iron catalyst to make ammonia."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Solder is primarily an alloy of which two metals?",
+    "options": ["Copper and zinc", "Copper and tin", "Iron and chromium", "Lead and tin"],
+    "correctIndex": 3,
+    "explanation": "Traditional soft solder is an alloy of lead and tin valued for its low melting point in joining electrical components."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the approximate value of Avogadro's constant?",
+    "options": ["6.022 × 10²³ mol⁻¹", "6.626 × 10⁻³⁴ mol⁻¹", "3.00 × 10⁸ mol⁻¹", "9.648 × 10⁴ mol⁻¹"],
+    "correctIndex": 0,
+    "explanation": "One mole of any substance contains exactly 6.02214076 × 10²³ elementary entities."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which element is added to natural rubber during vulcanization to make it harder and more elastic?",
+    "options": ["Carbon", "Sulfur", "Chlorine", "Silicon"],
+    "correctIndex": 1,
+    "explanation": "Heating rubber with sulfur forms cross-links between polymer chains, dramatically improving strength and temperature resistance."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which chemical compound is added to LPG (liquefied petroleum gas) cylinders so leaks can be smelled?",
+    "options": ["Methanol", "Chloroform", "Ethyl mercaptan (ethanethiol)", "Formaldehyde"],
+    "correctIndex": 2,
+    "explanation": "LPG is naturally odorless, so trace amounts of pungent ethanethiol (ethyl mercaptan) are added for leak detection."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which scientist arranged the elements in the modern periodic table by increasing atomic number?",
+    "options": ["Dmitri Mendeleev", "John Newlands", "Johann Döbereiner", "Henry Moseley"],
+    "correctIndex": 3,
+    "explanation": "Henry Moseley showed through X-ray spectroscopy in 1913 that atomic number, not atomic mass, governs periodic properties."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which acid is present in car lead-acid storage batteries?",
+    "options": ["Sulfuric acid", "Hydrochloric acid", "Nitric acid", "Phosphoric acid"],
+    "correctIndex": 0,
+    "explanation": "Lead-acid batteries use dilute sulfuric acid (H₂SO₄) as the electrolyte between lead and lead dioxide plates."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the main constituent gas of biogas and compressed natural gas (CNG)?",
+    "options": ["Ethane", "Methane", "Propane", "Butane"],
+    "correctIndex": 1,
+    "explanation": "Methane (CH₄) typically makes up 50%–75% of biogas and over 85% of natural gas/CNG."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which chemical bond is formed by the mutual sharing of electron pairs between atoms?",
+    "options": ["Ionic bond", "Metallic bond", "Covalent bond", "Hydrogen bond"],
+    "correctIndex": 2,
+    "explanation": "Covalent bonds occur when non-metal atoms share one or more pairs of valence electrons to achieve stable octets."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Bronze is an alloy mainly composed of copper and:",
+    "options": ["Zinc", "Lead", "Nickel", "Tin"],
+    "correctIndex": 3,
+    "explanation": "Bronze is traditionally made by alloying copper with roughly 12% tin, making it harder than pure copper."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which substance is known as 'blue vitriol'?",
+    "options": ["Copper(II) sulfate pentahydrate", "Iron(II) sulfate heptahydrate", "Zinc sulfate heptahydrate", "Magnesium sulfate heptahydrate"],
+    "correctIndex": 0,
+    "explanation": "Copper(II) sulfate pentahydrate (CuSO₄·5H₂O) forms vivid blue crystals historically called blue vitriol."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What happens during oxidation in terms of electron transfer?",
+    "options": ["Gain of electrons", "Loss of electrons", "Gain of protons", "Loss of neutrons"],
+    "correctIndex": 1,
+    "explanation": "By the mnemonic OIL RIG (Oxidation Is Loss, Reduction Is Gain), oxidation is the loss of electrons."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which process converts liquid vegetable oil into solid fat (margarine) using hydrogen and a nickel catalyst?",
+    "options": ["Saponification", "Esterification", "Hydrogenation", "Fermentation"],
+    "correctIndex": 2,
+    "explanation": "Hydrogenation adds hydrogen atoms across unsaturated double bonds in fatty acids, raising the oil's melting point."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which group of elements in the periodic table is known as the halogens?",
+    "options": ["Group 1", "Group 2", "Group 16", "Group 17"],
+    "correctIndex": 3,
+    "explanation": "Group 17 elements (F, Cl, Br, I, At) are halogens ('salt-formers') with seven valence electrons."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which non-metal is liquid at standard room temperature?",
+    "options": ["Bromine", "Iodine", "Chlorine", "Sulfur"],
+    "correctIndex": 0,
+    "explanation": "Bromine (Br₂) is a reddish-brown liquid at room temperature, unique among non-metallic elements."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the main chemical component of limestone, marble, and chalk?",
+    "options": ["Calcium oxide", "Calcium carbonate", "Calcium sulfate", "Calcium chloride"],
+    "correctIndex": 1,
+    "explanation": "Limestone, marble, and chalk are all naturally occurring forms of calcium carbonate (CaCO₃)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which metal is stored under kerosene oil to prevent vigorous reaction with air and moisture?",
+    "options": ["Magnesium", "Aluminum", "Sodium", "Zinc"],
+    "correctIndex": 2,
+    "explanation": "Alkali metals like sodium and potassium oxidize rapidly in air and react violently with water, so they are kept under mineral oil or kerosene."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which polymer is used to make non-stick coatings on cookware?",
+    "options": ["PVC", "Bakelite", "Polystyrene", "PTFE (Teflon)"],
+    "correctIndex": 3,
+    "explanation": "Polytetrafluoroethylene (PTFE), known as Teflon, has strong C–F bonds giving it an extremely low coefficient of friction."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which element has the highest electronegativity on the Pauling scale?",
+    "options": ["Fluorine", "Oxygen", "Chlorine", "Nitrogen"],
+    "correctIndex": 0,
+    "explanation": "Fluorine has an electronegativity of 3.98 on the Pauling scale, the highest of all elements due to its small size and high nuclear charge."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the composition of 'water gas'?",
+    "options": ["CO + N₂", "CO + H₂", "CO₂ + H₂", "CH₄ + H₂"],
+    "correctIndex": 1,
+    "explanation": "Water gas (syngas) is a mixture of carbon monoxide (CO) and hydrogen (H₂) produced by passing steam over red-hot coke."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which type of isomerism occurs in compounds with the same molecular formula but different functional groups, such as ethanol and dimethyl ether?",
+    "options": ["Chain isomerism", "Position isomerism", "Functional isomerism", "Geometric isomerism"],
+    "correctIndex": 2,
+    "explanation": "Ethanol (C₂H₅OH) and dimethyl ether (CH₃OCH₃) share formula C₂H₆O but have alcohol and ether functional groups respectively."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which industrial process manufactures sulfuric acid using a vanadium pentoxide (V₂O₅) catalyst?",
+    "options": ["Haber process", "Solvay process", "Hall-Héroult process", "Contact process"],
+    "correctIndex": 3,
+    "explanation": "In the Contact process, SO₂ is oxidized to SO₃ over V₂O₅ catalyst and converted into sulfuric acid via oleum."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the molecular geometry of a methane (CH₄) molecule according to VSEPR theory?",
+    "options": ["Tetrahedral", "Trigonal planar", "Linear", "Trigonal pyramidal"],
+    "correctIndex": 0,
+    "explanation": "Carbon in CH₄ has four bonding pairs and no lone pairs, arranging symmetrically at 109.5° bond angles in a tetrahedron."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which radioactive isotope is most commonly used to estimate the age of ancient organic archaeological specimens?",
+    "options": ["Uranium-238", "Carbon-14", "Cobalt-60", "Iodine-131"],
+    "correctIndex": 1,
+    "explanation": "Radiocarbon dating measures the decay of Carbon-14 (half-life ~5,730 years) remaining in once-living organic material."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Permanent hardness of water is primarily caused by dissolved chlorides and sulfates of which two metals?",
+    "options": ["Sodium and potassium", "Iron and copper", "Calcium and magnesium", "Aluminum and zinc"],
+    "correctIndex": 2,
+    "explanation": "Unlike temporary hardness (bicarbonates), permanent hardness from Ca²⁺ and Mg²⁺ chlorides/sulfates cannot be removed by boiling."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which element in the periodic table has the highest electron affinity?",
+    "options": ["Fluorine", "Oxygen", "Bromine", "Chlorine"],
+    "correctIndex": 3,
+    "explanation": "Chlorine releases slightly more energy when gaining an electron than fluorine because fluorine's tiny 2p shell causes strong electron repulsion."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the main chemical ore from which aluminum is extracted?",
+    "options": ["Bauxite", "Hematite", "Galena", "Cinnabar"],
+    "correctIndex": 0,
+    "explanation": "Aluminum is refined from bauxite (hydrated aluminum oxide) via the Bayer process and Hall-Héroult electrolysis."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which principle states that when a system at equilibrium is disturbed by a change in concentration, temperature, or pressure, it shifts to counteract the change?",
+    "options": ["Hess's law", "Le Chatelier's principle", "Raoult's law", "Faraday's law"],
+    "correctIndex": 1,
+    "explanation": "Le Chatelier's principle predicts the direction an equilibrium reaction shifts to relieve an imposed stress."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which allotrope of carbon forms a hollow spherical cage of 60 carbon atoms resembling a soccer ball?",
+    "options": ["Diamond", "Graphite", "Buckminsterfullerene (C₆₀)", "Graphene"],
+    "correctIndex": 2,
+    "explanation": "Buckminsterfullerene (C₆₀) consists of 20 hexagons and 12 pentagons fused into a closed truncated icosahedron."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which indicator turns pink in a basic solution and remains colorless in an acidic solution?",
+    "options": ["Methyl orange", "Bromothymol blue", "Turmeric", "Phenolphthalein"],
+    "correctIndex": 3,
+    "explanation": "Phenolphthalein is colorless below pH ~8.2 and turns magenta-pink in alkaline solutions."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which chemical compound is responsible for the 'greenhouse' effect as the largest human-emitted contributor by total radiative forcing?",
+    "options": ["Carbon dioxide (CO₂)", "Chlorofluorocarbons (CFCs)", "Sulfur dioxide (SO₂)", "Carbon monoxide (CO)"],
+    "correctIndex": 0,
+    "explanation": "Although methane and CFCs are more potent per molecule, CO₂ dominates total anthropogenic radiative forcing due to its high volume and persistence."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which chemical is known as 'quicklime'?",
+    "options": ["Ca(OH)₂", "CaO", "CaCO₃", "CaSO₄"],
+    "correctIndex": 1,
+    "explanation": "Quicklime is calcium oxide (CaO), produced by heating limestone; adding water yields slaked lime, Ca(OH)₂."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the oxidation state of chromium in potassium dichromate (K₂Cr₂O₇)?",
+    "options": ["+3", "+4", "+6", "+7"],
+    "correctIndex": 2,
+    "explanation": "With K = +1 and O = −2: 2(+1) + 2x + 7(−2) = 0, giving 2x = +12, so x = +6."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which metal ore is called 'cinnabar'?",
+    "options": ["Lead", "Copper", "Tin", "Mercury"],
+    "correctIndex": 3,
+    "explanation": "Cinnabar is mercury(II) sulfide (HgS), the principal bright-red ore used to extract metallic mercury."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the general formula of saturated acyclic hydrocarbons (alkanes)?",
+    "options": ["CₙH₂ₙ₊₂", "CₙH₂ₙ", "CₙH₂ₙ₋₂", "CₙH₂ₙ₊₁"],
+    "correctIndex": 0,
+    "explanation": "Alkanes contain only single C–C bonds, giving them the maximum ratio of hydrogen atoms: CₙH₂ₙ₊₂."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which principle states that no two electrons in the same atom can have identical values for all four quantum numbers?",
+    "options": ["Hund's rule", "Pauli exclusion principle", "Aufbau principle", "Heisenberg uncertainty principle"],
+    "correctIndex": 1,
+    "explanation": "Formulated by Wolfgang Pauli, this principle limits each atomic orbital to at most two electrons with opposite spins."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which noble gas is absent from ordinary unpolluted air in significant quantities because it is radioactive and decays quickly?",
+    "options": ["Argon", "Neon", "Radon", "Krypton"],
+    "correctIndex": 2,
+    "explanation": "Radon is produced by radioactive decay of uranium/thorium in rock and soil and is not stably retained in Earth's atmosphere."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which organ in the human body produces bile?",
+    "options": ["Pancreas", "Gallbladder", "Stomach", "Liver"],
+    "correctIndex": 3,
+    "explanation": "The liver synthesizes bile to emulsify fats, while the gallbladder stores and concentrates it before releasing it into the small intestine."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "How many chambers are present in a normal human heart?",
+    "options": ["Four", "Two", "Three", "Five"],
+    "correctIndex": 0,
+    "explanation": "The human heart has four chambers—two upper atria and two lower ventricles—keeping oxygenated and deoxygenated blood separate."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which pigment gives green leaves their color and absorbs sunlight for photosynthesis?",
+    "options": ["Melanin", "Chlorophyll", "Hemoglobin", "Carotene"],
+    "correctIndex": 1,
+    "explanation": "Chlorophyll strongly absorbs red and blue light while reflecting green light, powering the light-dependent reactions of photosynthesis."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the longest bone in the adult human body?",
+    "options": ["Humerus", "Tibia", "Femur", "Fibula"],
+    "correctIndex": 2,
+    "explanation": "The femur (thigh bone) is the longest, heaviest, and strongest bone in the human skeleton."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Deficiency of which vitamin causes scurvy?",
+    "options": ["Vitamin A", "Vitamin B1", "Vitamin D", "Vitamin C"],
+    "correctIndex": 3,
+    "explanation": "Vitamin C (ascorbic acid) is essential for collagen synthesis; prolonged deficiency leads to scurvy with bleeding gums and poor wound healing."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which organelle is responsible for protein synthesis inside a cell?",
+    "options": ["Ribosome", "Lysosome", "Vacuole", "Centrosome"],
+    "correctIndex": 0,
+    "explanation": "Ribosomes translate messenger RNA (mRNA) sequences into polypeptide chains to build proteins."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "How many bones are in a typical adult human skeleton?",
+    "options": ["196", "206", "216", "226"],
+    "correctIndex": 1,
+    "explanation": "Infants are born with around 270–300 bones, many of which fuse during growth to leave 206 bones in adulthood."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which mineral deficiency causes goiter (enlargement of the thyroid gland)?",
+    "options": ["Iron", "Calcium", "Iodine", "Zinc"],
+    "correctIndex": 2,
+    "explanation": "The thyroid requires iodine to synthesize thyroxine; insufficient iodine causes the gland to enlarge in compensation."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which type of blood vessel carries blood away from the heart?",
+    "options": ["Veins", "Capillaries", "Venules", "Arteries"],
+    "correctIndex": 3,
+    "explanation": "Arteries have thick, muscular walls designed to carry blood away from the heart under high pressure."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which gas is released as a byproduct during photosynthesis?",
+    "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Methane"],
+    "correctIndex": 0,
+    "explanation": "During photosynthesis, plants split water molecules using light energy and release oxygen (O₂) into the atmosphere."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the basic structural and functional unit of the kidney?",
+    "options": ["Neuron", "Nephron", "Alveolus", "Hepatocyte"],
+    "correctIndex": 1,
+    "explanation": "Each human kidney contains roughly one million nephrons that filter blood plasma and form urine."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which scientist is called the 'Father of Genetics' for his work on pea plants?",
+    "options": ["Charles Darwin", "Louis Pasteur", "Gregor Mendel", "Robert Hooke"],
+    "correctIndex": 2,
+    "explanation": "Gregor Mendel discovered the fundamental laws of segregation and independent assortment through pea plant breeding experiments."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which disease is transmitted by the female Anopheles mosquito?",
+    "options": ["Dengue", "Chikungunya", "Yellow fever", "Malaria"],
+    "correctIndex": 3,
+    "explanation": "Female Anopheles mosquitoes transmit Plasmodium parasites that cause malaria; Aedes mosquitoes spread dengue and yellow fever."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the smallest bone in the human body?",
+    "options": ["Stapes", "Malleus", "Incus", "Phalanx"],
+    "correctIndex": 0,
+    "explanation": "The stapes (stirrup bone) in the middle ear measures only about 3 mm long."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which hormone lowers blood glucose levels by promoting cellular uptake of sugar?",
+    "options": ["Glucagon", "Insulin", "Adrenaline", "Thyroxine"],
+    "correctIndex": 1,
+    "explanation": "Secreted by beta cells of the pancreas, insulin moves glucose from the blood into liver, muscle, and fat cells."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "How many pairs of chromosomes are found in a normal human somatic (body) cell?",
+    "options": ["21 pairs", "22 pairs", "23 pairs", "24 pairs"],
+    "correctIndex": 2,
+    "explanation": "Human somatic cells are diploid with 46 chromosomes arranged in 23 pairs (22 pairs of autosomes and 1 pair of sex chromosomes)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which part of the human eye controls the amount of light entering the pupil?",
+    "options": ["Cornea", "Retina", "Lens", "Iris"],
+    "correctIndex": 3,
+    "explanation": "The iris is the pigmented muscular ring that widens or constricts the pupil in response to light intensity."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which deficiency disease is caused by a lack of Vitamin A?",
+    "options": ["Night blindness", "Rickets", "Beriberi", "Pellagra"],
+    "correctIndex": 0,
+    "explanation": "Vitamin A (retinol) is needed to form rhodopsin in retinal rod cells; deficiency impairs vision in dim light."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which plant tissue transports water and dissolved minerals upward from roots to leaves?",
+    "options": ["Phloem", "Xylem", "Cambium", "Cortex"],
+    "correctIndex": 1,
+    "explanation": "Xylem vessels transport water and minerals from roots to shoots, whereas phloem transports sugars."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "Which is the largest organ of the human body by surface area and mass?",
+    "options": ["Liver", "Brain", "Skin", "Lungs"],
+    "correctIndex": 2,
+    "explanation": "The skin (integumentary system) is the body's largest external organ, providing protection and temperature regulation."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "easy",
+    "questionText": "What is the hardest substance produced by the human body?",
+    "options": ["Femur bone", "Cartilage", "Dentin", "Tooth enamel"],
+    "correctIndex": 3,
+    "explanation": "Tooth enamel is roughly 96% mineral (hydroxyapatite), making it harder than bone."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which organelle is commonly called the 'suicide bag' of the cell due to its digestive enzymes?",
+    "options": ["Lysosome", "Peroxisome", "Ribosome", "Golgi apparatus"],
+    "correctIndex": 0,
+    "explanation": "Lysosomes contain hydrolytic enzymes that break down worn-out organelles and can digest the cell itself if ruptured."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the normal pH range of human arterial blood?",
+    "options": ["6.80 to 7.00", "7.35 to 7.45", "7.80 to 8.00", "7.00 to 7.10"],
+    "correctIndex": 1,
+    "explanation": "Human blood is slightly alkaline and tightly buffered around pH 7.4 (7.35–7.45)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which part of the human brain primarily regulates balance, posture, and muscle coordination?",
+    "options": ["Cerebrum", "Medulla oblongata", "Cerebellum", "Thalamus"],
+    "correctIndex": 2,
+    "explanation": "Located at the back of the brain, the cerebellum fine-tunes motor commands to maintain balance and smooth movement."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which nitrogenous base is present in RNA but NOT in DNA?",
+    "options": ["Adenine", "Guanine", "Cytosine", "Uracil"],
+    "correctIndex": 3,
+    "explanation": "RNA uses uracil (U) in place of DNA's thymine (T) to pair with adenine."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Deficiency of Vitamin B1 (thiamine) causes which disease?",
+    "options": ["Beriberi", "Pellagra", "Scurvy", "Rickets"],
+    "correctIndex": 0,
+    "explanation": "Thiamine deficiency leads to beriberi, affecting the cardiovascular system or peripheral nerves."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which scientist discovered the first widely used antibiotic, penicillin, in 1928?",
+    "options": ["Louis Pasteur", "Alexander Fleming", "Edward Jenner", "Robert Koch"],
+    "correctIndex": 1,
+    "explanation": "Alexander Fleming noticed that the mold Penicillium notatum inhibited bacterial growth on a petri dish."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the approximate average lifespan of human red blood cells (erythrocytes) in circulation?",
+    "options": ["30 days", "60 days", "120 days", "240 days"],
+    "correctIndex": 2,
+    "explanation": "Mature erythrocytes lack nuclei and survive roughly 120 days before being recycled by the spleen and liver."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which blood vessel carries oxygenated blood from the lungs back to the left atrium of the heart?",
+    "options": ["Pulmonary artery", "Aorta", "Superior vena cava", "Pulmonary vein"],
+    "correctIndex": 3,
+    "explanation": "Pulmonary veins are unusual among veins because they transport oxygen-rich blood directly from the lungs to the heart."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which type of cell division produces four genetically non-identical haploid gametes?",
+    "options": ["Meiosis", "Mitosis", "Binary fission", "Budding"],
+    "correctIndex": 0,
+    "explanation": "Meiosis consists of two successive divisions that halve the chromosome number and introduce variation via crossing over."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which vitamin is essential for synthesizing clotting factors required for normal blood coagulation?",
+    "options": ["Vitamin E", "Vitamin K", "Vitamin B6", "Vitamin C"],
+    "correctIndex": 1,
+    "explanation": "Vitamin K (phylloquinone) is required for hepatic synthesis of prothrombin and other clotting proteins."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which reptile is an exception among reptiles for having a four-chambered heart?",
+    "options": ["Cobra", "Tortoise", "Crocodile", "Chameleon"],
+    "correctIndex": 2,
+    "explanation": "While most reptiles have a three-chambered heart, crocodilians possess a complete septum creating four chambers."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Who developed the first successful vaccine, which protected against smallpox?",
+    "options": ["Jonas Salk", "Albert Sabin", "Louis Pasteur", "Edward Jenner"],
+    "correctIndex": 3,
+    "explanation": "In 1796, Edward Jenner used cowpox material to immunize patients against smallpox, pioneering vaccination."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which element sits at the center of the chlorophyll molecule?",
+    "options": ["Magnesium", "Iron", "Copper", "Calcium"],
+    "correctIndex": 0,
+    "explanation": "Chlorophyll's porphyrin ring coordinates a central magnesium (Mg²⁺) ion, analogous to iron in hemoglobin."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which small pores on the underside of plant leaves regulate gas exchange and transpiration?",
+    "options": ["Lenticels", "Stomata", "Hydathodes", "Xylem pits"],
+    "correctIndex": 1,
+    "explanation": "Stomata are flanked by guard cells that open and close to balance CO₂ uptake with water loss."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which gland is often called the 'master gland' because its hormones regulate several other endocrine glands?",
+    "options": ["Thyroid gland", "Adrenal gland", "Pituitary gland", "Pineal gland"],
+    "correctIndex": 2,
+    "explanation": "Under control of the hypothalamus, the pituitary releases trophic hormones regulating the thyroid, adrenals, and gonads."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which infectious disease is caused by the bacterium Mycobacterium tuberculosis?",
+    "options": ["Typhoid", "Cholera", "Tetanus", "Tuberculosis"],
+    "correctIndex": 3,
+    "explanation": "Robert Koch identified Mycobacterium tuberculosis in 1882 as the causative agent of TB, which primarily affects the lungs."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "In which organ does the majority of chemical digestion and nutrient absorption take place?",
+    "options": ["Small intestine", "Stomach", "Large intestine", "Esophagus"],
+    "correctIndex": 0,
+    "explanation": "The small intestine's vast surface area of villi and microvilli completes digestion and absorbs most nutrients into the bloodstream."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which type of white blood cells produce antibodies as part of the adaptive immune response?",
+    "options": ["Neutrophils", "B-lymphocytes", "Eosinophils", "Basophils"],
+    "correctIndex": 1,
+    "explanation": "Activated B-lymphocytes differentiate into plasma cells that secrete specific antibodies (immunoglobulins)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Deficiency of Vitamin B3 (niacin) causes which condition characterized by dermatitis, diarrhea, and dementia?",
+    "options": ["Beriberi", "Pernicious anemia", "Pellagra", "Osteomalacia"],
+    "correctIndex": 2,
+    "explanation": "Severe niacin deficiency leads to pellagra, historically common where untreated maize was the staple diet."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the largest artery in the human body?",
+    "options": ["Pulmonary artery", "Carotid artery", "Femoral artery", "Aorta"],
+    "correctIndex": 3,
+    "explanation": "The aorta exits the left ventricle and distributes oxygenated blood throughout the systemic circulation."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which plant hormone promotes cell elongation and causes phototropism (bending toward light)?",
+    "options": ["Auxin", "Abscisic acid", "Ethylene", "Gibberellin"],
+    "correctIndex": 0,
+    "explanation": "Auxin accumulates on the shaded side of a stem, stimulating greater cell elongation there and bending the tip toward light."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which layer of Earth's atmosphere contains the protective ozone layer that absorbs most UV-B radiation?",
+    "options": ["Troposphere", "Stratosphere", "Mesosphere", "Thermosphere"],
+    "correctIndex": 1,
+    "explanation": "About 90% of atmospheric ozone resides in the stratosphere roughly 15–35 km above Earth's surface."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "What is the primary structural polysaccharide found in plant cell walls?",
+    "options": ["Chitin", "Starch", "Cellulose", "Glycogen"],
+    "correctIndex": 2,
+    "explanation": "Cellulose is a linear polymer of β-glucose units that gives plant cell walls rigidity and tensile strength."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "medium",
+    "questionText": "Which term describes the enrichment of a water body with excess nutrients causing algal blooms and oxygen depletion?",
+    "options": ["Biomagnification", "Desertification", "Salinization", "Eutrophication"],
+    "correctIndex": 3,
+    "explanation": "Excess nitrates and phosphates trigger algal blooms; their subsequent bacterial decomposition depletes dissolved oxygen."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which part of the human brain regulates involuntary vital functions such as breathing and heart rate?",
+    "options": ["Medulla oblongata", "Cerebral cortex", "Hippocampus", "Amygdala"],
+    "correctIndex": 0,
+    "explanation": "Located in the brainstem, the medulla oblongata houses respiratory and cardiovascular reflex centers."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "In DNA double-helix pairing, Chargaff's rule states that the amount of adenine always equals the amount of:",
+    "options": ["Guanine", "Thymine", "Cytosine", "Uracil"],
+    "correctIndex": 1,
+    "explanation": "Adenine pairs exclusively with thymine via two hydrogen bonds, while guanine pairs with cytosine via three."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which vitamin contains cobalt at the center of its corrin ring structure?",
+    "options": ["Vitamin B6", "Vitamin B9", "Vitamin B12", "Vitamin B2"],
+    "correctIndex": 2,
+    "explanation": "Vitamin B12 (cobalamin) is the only vitamin containing a metal atom—cobalt—and its deficiency causes pernicious anemia."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which scientist developed the inactivated polio vaccine (IPV) in the 1950s?",
+    "options": ["Albert Sabin", "Louis Pasteur", "Edward Jenner", "Jonas Salk"],
+    "correctIndex": 3,
+    "explanation": "Jonas Salk developed the injectable inactivated polio vaccine (IPV) in 1955; Albert Sabin later introduced the oral live-attenuated vaccine."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "During which stage of mitosis do sister chromatids separate and move toward opposite poles of the cell?",
+    "options": ["Anaphase", "Prophase", "Metaphase", "Telophase"],
+    "correctIndex": 0,
+    "explanation": "In anaphase, spindle fibers shorten and pull separated sister chromatids apart to opposite poles."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which symbiotic association exists between a fungus and a photosynthetic alga or cyanobacterium?",
+    "options": ["Mycorrhiza", "Lichen", "Rhizobium nodule", "Epiphyte"],
+    "correctIndex": 1,
+    "explanation": "Lichens combine a fungal partner (providing structure and moisture) with an algal or cyanobacterial partner (providing sugars)."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which enzyme unwinds the DNA double helix at the replication fork before new strands are synthesized?",
+    "options": ["DNA ligase", "DNA polymerase", "Helicase", "RNA primase"],
+    "correctIndex": 2,
+    "explanation": "Helicase breaks hydrogen bonds between complementary base pairs to separate the two parental DNA strands."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which heavy metal poisoning causes Minamata disease, affecting the central nervous system?",
+    "options": ["Cadmium", "Lead", "Arsenic", "Mercury"],
+    "correctIndex": 3,
+    "explanation": "Minamata disease in Japan resulted from industrial discharge of methylmercury that biomagnified in seafood."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which gaseous plant hormone triggers fruit ripening?",
+    "options": ["Ethylene", "Auxin", "Cytokinin", "Gibberellin"],
+    "correctIndex": 0,
+    "explanation": "Ethylene (C₂H₄) is the only gaseous plant hormone, stimulating fruit ripening and leaf abscission."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "In which part of the cell does the citric acid cycle (Krebs cycle) occur in eukaryotes?",
+    "options": ["Cytoplasm", "Mitochondrial matrix", "Ribosome", "Endoplasmic reticulum"],
+    "correctIndex": 1,
+    "explanation": "Glycolysis takes place in the cytosol, whereas the Krebs cycle operates inside the mitochondrial matrix."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the term for the increasing concentration of persistent toxins (such as DDT) at higher trophic levels in a food chain?",
+    "options": ["Bioleaching", "Eutrophication", "Biomagnification", "Bioremediation"],
+    "correctIndex": 2,
+    "explanation": "Because fat-soluble pollutants resist breakdown and excretion, they accumulate in greater concentrations from producers to apex predators."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which disease is caused by chronic cadmium toxicity, originally documented in Japan?",
+    "options": ["Minamata disease", "Blackfoot disease", "Blue baby syndrome", "Itai-itai disease"],
+    "correctIndex": 3,
+    "explanation": "Itai-itai ('it hurts-it hurts') disease causes severe bone softening and kidney damage due to cadmium contamination."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which pancreatic hormone raises blood glucose levels by stimulating glycogen breakdown in the liver?",
+    "options": ["Glucagon", "Insulin", "Calcitonin", "Aldosterone"],
+    "correctIndex": 0,
+    "explanation": "Glucagon, secreted by alpha cells of the islets of Langerhans, counteracts insulin by triggering glycogenolysis."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which bacterium lives symbiotically inside root nodules of leguminous plants to fix atmospheric nitrogen?",
+    "options": ["Nitrosomonas", "Rhizobium", "Clostridium", "Escherichia coli"],
+    "correctIndex": 1,
+    "explanation": "Rhizobium bacteria convert atmospheric N₂ into ammonia usable by legumes in exchange for carbohydrates."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which structure in the human heart acts as the natural pacemaker?",
+    "options": ["AV node", "Bundle of His", "SA node", "Purkinje fibers"],
+    "correctIndex": 2,
+    "explanation": "The sinoatrial (SA) node in the right atrium generates spontaneous electrical impulses that set the heart's rhythm."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which protein forms the primary structural component of human hair, nails, and outer skin?",
+    "options": ["Collagen", "Elastin", "Actin", "Keratin"],
+    "correctIndex": 3,
+    "explanation": "Keratin is a tough, fibrous protein rich in disulfide bonds that provides mechanical protection."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Which genetic disorder is caused by an extra copy of chromosome 21 (trisomy 21)?",
+    "options": ["Down syndrome", "Turner syndrome", "Klinefelter syndrome", "Sickle cell anemia"],
+    "correctIndex": 0,
+    "explanation": "Down syndrome arises from nondisjunction resulting in three copies of chromosome 21 instead of the usual two."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "Who coined the term 'cell' in 1665 after observing cork slices under a microscope?",
+    "options": ["Antonie van Leeuwenhoek", "Robert Hooke", "Matthias Schleiden", "Rudolf Virchow"],
+    "correctIndex": 1,
+    "explanation": "Robert Hooke described the box-like chambers of dead cork bark as 'cells' in his book Micrographia."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "In which part of a chloroplast do the light-independent reactions (Calvin cycle) occur?",
+    "options": ["Thylakoid membrane", "Grana lumen", "Stroma", "Outer membrane"],
+    "correctIndex": 2,
+    "explanation": "The fluid-filled stroma surrounding the thylakoids houses enzymes such as RuBisCO that fix CO₂ into sugars."
+  },
+  {
+    "topicId": "general-science",
+    "difficulty": "hard",
+    "questionText": "What is the main component of fungal cell walls, distinguishing them from plants?",
+    "options": ["Cellulose", "Peptidoglycan", "Lignin", "Chitin"],
+    "correctIndex": 3,
+    "explanation": "Fungal cell walls are reinforced with chitin, a nitrogen-containing polysaccharide also found in arthropod exoskeletons."
+  }
+]

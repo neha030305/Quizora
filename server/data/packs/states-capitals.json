@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of Gujarat?",
+    "options": [
+      "Surat",
+      "Gandhinagar",
+      "Ahmedabad",
+      "Vadodara"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gandhinagar is the capital of Gujarat, planned as a green city near Ahmedabad along the Sabarmati River."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Kerala?",
+    "options": [
+      "Kozhikode",
+      "Kochi",
+      "Thiruvananthapuram",
+      "Thrissur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thiruvananthapuram (formerly Trivandrum) serves as the capital of Kerala and lies near India's southern tip."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city serves as the capital of Madhya Pradesh?",
+    "options": [
+      "Jabalpur",
+      "Gwalior",
+      "Bhopal",
+      "Indore"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bhopal is the capital of Madhya Pradesh and is known as the 'City of Lakes' for its natural and artificial lakes."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Jharkhand?",
+    "options": [
+      "Bokaro",
+      "Ranchi",
+      "Dhanbad",
+      "Jamshedpur"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ranchi became the capital of Jharkhand when the state was carved out of southern Bihar in 2000."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Chhattisgarh?",
+    "options": [
+      "Bilaspur",
+      "Bhilai",
+      "Raipur",
+      "Korba"
+    ],
+    "correctIndex": 2,
+    "explanation": "Raipur is the capital and largest city of Chhattisgarh, located in the fertile Mahanadi river plain."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Odisha?",
+    "options": [
+      "Rourkela",
+      "Cuttack",
+      "Bhubaneswar",
+      "Puri"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bhubaneswar replaced Cuttack as the capital of Odisha in 1948 and is known as the 'Temple City of India'."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Bihar?",
+    "options": [
+      "Gaya",
+      "Patna",
+      "Muzaffarpur",
+      "Bhagalpur"
+    ],
+    "correctIndex": 1,
+    "explanation": "Patna, situated along the southern bank of the Ganga, is the capital of Bihar and stands near ancient Pataliputra."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of Goa?",
+    "options": [
+      "Panaji",
+      "Margao",
+      "Mapusa",
+      "Vasco da Gama"
+    ],
+    "correctIndex": 0,
+    "explanation": "Panaji (Panjim), located on the banks of the Mandovi River, is the capital of Goa."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Meghalaya?",
+    "options": [
+      "Jowai",
+      "Shillong",
+      "Cherrapunji",
+      "Tura"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shillong is the capital of Meghalaya, nestled in the East Khasi Hills."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Tripura?",
+    "options": [
+      "Agartala",
+      "Ambassa",
+      "Dharmanagar",
+      "Udaipur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Agartala is the capital of Tripura, located near the international border with Bangladesh."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Manipur?",
+    "options": [
+      "Aizawl",
+      "Agartala",
+      "Kohima",
+      "Imphal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Imphal is the capital of Manipur and sits in a fertile valley surrounded by hills."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Mizoram?",
+    "options": [
+      "Champhai",
+      "Imphal",
+      "Aizawl",
+      "Lunglei"
+    ],
+    "correctIndex": 2,
+    "explanation": "Aizawl is the capital and largest city of Mizoram, perched on a ridge north of the Tropic of Cancer."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city serves as the capital of Nagaland?",
+    "options": [
+      "Dimapur",
+      "Wokha",
+      "Mokokchung",
+      "Kohima"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kohima is the hill capital of Nagaland, while Dimapur is the state's largest commercial hub."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Sikkim?",
+    "options": [
+      "Gangtok",
+      "Darjeeling",
+      "Pelling",
+      "Namchi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gangtok is the capital of Sikkim, located in the eastern Himalayan range overlooking Mount Kanchenjunga."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which town is the capital of the Union Territory of Lakshadweep?",
+    "options": [
+      "Minicoy",
+      "Agatti",
+      "Kavaratti",
+      "Amini"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kavaratti serves as the administrative capital of the coral-atoll Union Territory of Lakshadweep."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the administrative capital of the Union Territory of Ladakh?",
+    "options": [
+      "Dras",
+      "Leh",
+      "Skardu",
+      "Kargil"
+    ],
+    "correctIndex": 1,
+    "explanation": "Leh is the capital and largest town of the Union Territory of Ladakh, formed in October 2019."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the sole official capital of Andhra Pradesh?",
+    "options": [
+      "Amaravati",
+      "Vijayawada",
+      "Kurnool",
+      "Visakhapatnam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amaravati is the sole official capital of Andhra Pradesh, formally and permanently affirmed by the Andhra Pradesh Reorganisation (Amendment) Act, 2026."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of the merged Union Territory of Dadra and Nagar Haveli and Daman and Diu?",
+    "options": [
+      "Vapi",
+      "Daman",
+      "Diu",
+      "Silvassa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Following the merger of the two Union Territories in January 2020, Daman was designated as the common capital."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which town was officially declared the summer capital of Uttarakhand in 2020?",
+    "options": [
+      "Mussoorie",
+      "Nainital",
+      "Almora",
+      "Gairsain"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gairsain (Bhararisain) in Chamoli district was notified as Uttarakhand's summer capital in 2020, while Dehradun serves as the winter capital."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city serves as the winter capital of Himachal Pradesh?",
+    "options": [
+      "Dharamshala",
+      "Manali",
+      "Kullu",
+      "Mandi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dharamshala (Tapovan) was officially designated the second/winter capital of Himachal Pradesh in 2017 alongside Shimla."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the winter capital of Maharashtra?",
+    "options": [
+      "Nagpur",
+      "Pune",
+      "Nashik",
+      "Chhatrapati Sambhajinagar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nagpur serves as the winter capital of Maharashtra and hosts the winter session of the state legislature under the Nagpur Pact."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city serves as the summer capital of the Union Territory of Jammu and Kashmir?",
+    "options": [
+      "Srinagar",
+      "Baramulla",
+      "Jammu",
+      "Anantnag"
+    ],
+    "correctIndex": 0,
+    "explanation": "Srinagar is the summer capital of Jammu and Kashmir (May to October), while Jammu serves as the winter capital."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "In September 2024, Port Blair—the capital of the Andaman and Nicobar Islands—was officially renamed as what?",
+    "options": [
+      "Swaraj Dweep",
+      "Netaji Nagar",
+      "Sri Vijaya Puram",
+      "Shaheed Nagar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Port Blair was renamed Sri Vijaya Puram in September 2024 to honor India's freedom struggle and Chola-era maritime history."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Chandigarh serves as the shared capital city of which pair of Indian states?",
+    "options": [
+      "Punjab and Himachal Pradesh",
+      "Punjab and Haryana",
+      "Punjab and Rajasthan",
+      "Haryana and Uttarakhand"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chandigarh is a Union Territory that serves as the joint capital of both Punjab and Haryana."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "In which year did the States Reorganisation Act take effect, reorganizing India into 14 states and 6 Union Territories?",
+    "options": [
+      "1956",
+      "1953",
+      "1950",
+      "1960"
+    ],
+    "correctIndex": 0,
+    "explanation": "The States Reorganisation Act came into force on November 1, 1956, redrawing state boundaries largely along linguistic lines."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "In which year was Telangana carved out of Andhra Pradesh as a separate state?",
+    "options": [
+      "2012",
+      "2016",
+      "2014",
+      "2011"
+    ],
+    "correctIndex": 2,
+    "explanation": "Telangana officially became a separate state on June 2, 2014, following the Andhra Pradesh Reorganisation Act."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Chhattisgarh, Uttarakhand, and Jharkhand were all created in which year?",
+    "options": [
+      "2002",
+      "2004",
+      "2000",
+      "1998"
+    ],
+    "correctIndex": 2,
+    "explanation": "All three states were formed in November 2000: Chhattisgarh (Nov 1), Uttarakhand (Nov 9), and Jharkhand (Nov 15)."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which was the first Indian state created on a linguistic basis in 1953?",
+    "options": [
+      "Tamil Nadu",
+      "Maharashtra",
+      "Andhra State",
+      "Karnataka"
+    ],
+    "correctIndex": 2,
+    "explanation": "Andhra State was carved out of Madras State on October 1, 1953, for Telugu-speaking people following Potti Sriramulu's agitation."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "In which year was Bombay State bifurcated into Maharashtra and Gujarat?",
+    "options": [
+      "1966",
+      "1962",
+      "1960",
+      "1956"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under the Bombay Reorganisation Act, Maharashtra and Gujarat were formed as separate states on May 1, 1960."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "In which year was Haryana carved out of the erstwhile state of Punjab?",
+    "options": [
+      "1962",
+      "1971",
+      "1966",
+      "1958"
+    ],
+    "correctIndex": 2,
+    "explanation": "Haryana was established on November 1, 1966, under the Punjab Reorganisation Act following the Shah Commission recommendations."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "In which year did Goa attain full statehood to become India's 25th state?",
+    "options": [
+      "1991",
+      "1975",
+      "1961",
+      "1987"
+    ],
+    "correctIndex": 3,
+    "explanation": "Although liberated from Portuguese rule in 1961, Goa became a full-fledged state on May 30, 1987."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "In which year did Sikkim become the 22nd full-fledged state of the Indian Union?",
+    "options": [
+      "1972",
+      "1975",
+      "1971",
+      "1979"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sikkim joined India as its 22nd state on May 16, 1975, via the 36th Constitutional Amendment Act."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "When did the reorganization bifurcating Jammu & Kashmir into the two UTs of J&K and Ladakh take effect?",
+    "options": [
+      "November 1, 2019",
+      "January 26, 2020",
+      "October 31, 2019",
+      "August 5, 2019"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Jammu and Kashmir Reorganisation Act, 2019 came into effect on October 31, 2019 (National Unity Day)."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which three northeastern states attained full statehood together on January 21, 1972?",
+    "options": [
+      "Assam, Nagaland, and Manipur",
+      "Manipur, Meghalaya, and Tripura",
+      "Meghalaya, Mizoram, and Arunachal Pradesh",
+      "Mizoram, Tripura, and Sikkim"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under the North-Eastern Areas (Reorganisation) Act, 1971, Manipur, Meghalaya, and Tripura became full states on January 21, 1972."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "In which year was Nagaland inaugurated as the 16th state of India?",
+    "options": [
+      "1960",
+      "1957",
+      "1968",
+      "1963"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nagaland was formally inaugurated as India's 16th state on December 1, 1963, by President S. Radhakrishnan."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "On which date did the merger of Dadra and Nagar Haveli with Daman and Diu into a single Union Territory take effect?",
+    "options": [
+      "March 1, 2020",
+      "January 26, 2020",
+      "August 15, 2019",
+      "October 31, 2019"
+    ],
+    "correctIndex": 1,
+    "explanation": "The merger Act of 2019 took effect on January 26, 2020, reducing the number of Union Territories in India from nine to eight."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which state was carved out of Madhya Pradesh on November 1, 2000?",
+    "options": [
+      "Chhattisgarh",
+      "Uttarakhand",
+      "Jharkhand",
+      "Telangana"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chhattisgarh was formed on November 1, 2000, by separating 16 Chhattisgarhi-speaking southeastern districts from Madhya Pradesh."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which state was formed on November 15, 2000, coinciding with the birth anniversary of tribal leader Birsa Munda?",
+    "options": [
+      "Jharkhand",
+      "Chhattisgarh",
+      "Uttarakhand",
+      "Manipur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jharkhand was created from the southern districts of Bihar on November 15, 2000, honoring Birsa Munda's birth anniversary."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "In which year was Himachal Pradesh elevated from a Union Territory to a full-fledged state of India?",
+    "options": [
+      "1971",
+      "1966",
+      "1969",
+      "1973"
+    ],
+    "correctIndex": 0,
+    "explanation": "Himachal Pradesh became the 18th state of India on January 25, 1971."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment Act granted full statehood to Goa in 1987?",
+    "options": [
+      "56th Amendment Act",
+      "61st Amendment Act",
+      "52nd Amendment Act",
+      "42nd Amendment Act"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 56th Constitutional Amendment Act, 1987 conferred statehood on Goa while retaining Daman and Diu as a Union Territory."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which two northeastern Union Territories attained full statehood on February 20, 1987?",
+    "options": [
+      "Mizoram and Arunachal Pradesh",
+      "Tripura and Meghalaya",
+      "Nagaland and Mizoram",
+      "Manipur and Arunachal Pradesh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mizoram (23rd state) and Arunachal Pradesh (24th state) both became full-fledged states on February 20, 1987."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "What was the official name of Uttarakhand when it was carved out of Uttar Pradesh in November 2000?",
+    "options": [
+      "Garhwal Pradesh",
+      "Devbhoomi Pradesh",
+      "Uttaranchal",
+      "Kumaon-Garhwal"
+    ],
+    "correctIndex": 2,
+    "explanation": "The state was originally named Uttaranchal in 2000 and was officially renamed Uttarakhand on January 1, 2007."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "How many High Courts currently function in India?",
+    "options": [
+      "25",
+      "24",
+      "21",
+      "28"
+    ],
+    "correctIndex": 0,
+    "explanation": "India has 25 High Courts, with the Andhra Pradesh High Court at Amaravati (2019) being the newest."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the sole official language of Nagaland?",
+    "options": [
+      "Hindi",
+      "English",
+      "Nagamese",
+      "Assamese"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nagaland adopted English as its sole official language in 1967 to bridge its diverse Naga linguistic communities."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Where is the principal seat of the High Court of Uttar Pradesh located?",
+    "options": [
+      "Lucknow",
+      "Varanasi",
+      "Prayagraj",
+      "Kanpur"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Allahabad High Court has its principal seat in Prayagraj (formerly Allahabad) and a permanent bench in Lucknow."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the primary official language of Kerala?",
+    "options": [
+      "Kannada",
+      "Tamil",
+      "Konkani",
+      "Malayalam"
+    ],
+    "correctIndex": 3,
+    "explanation": "Malayalam is the official and most widely spoken language of Kerala, as well as a designated Classical Language of India."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Where is the principal seat of the Rajasthan High Court?",
+    "options": [
+      "Jaipur",
+      "Ajmer",
+      "Jodhpur",
+      "Udaipur"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Rajasthan High Court has its principal seat at Jodhpur and a bench at Jaipur."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "In which city is the principal seat of the Madhya Pradesh High Court located?",
+    "options": [
+      "Jabalpur",
+      "Bhopal",
+      "Indore",
+      "Gwalior"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Madhya Pradesh High Court sits principally at Jabalpur, with permanent benches at Indore and Gwalior."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Where is the High Court of Chhattisgarh situated?",
+    "options": [
+      "Korba",
+      "Durg",
+      "Raipur",
+      "Bilaspur"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Chhattisgarh High Court is located in Bilaspur rather than the state capital Raipur."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city hosts the principal seat of the Orissa High Court?",
+    "options": [
+      "Sambalpur",
+      "Bhubaneswar",
+      "Puri",
+      "Cuttack"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Orissa High Court has its seat in Cuttack, the historic judicial and commercial capital of Odisha."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Where is the High Court of Uttarakhand located?",
+    "options": [
+      "Dehradun",
+      "Nainital",
+      "Haldwani",
+      "Haridwar"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Uttarakhand High Court has been seated in the hill town of Nainital since the state's creation in 2000."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "In which city is the Kerala High Court located?",
+    "options": [
+      "Kollam",
+      "Ernakulam (Kochi)",
+      "Kozhikode",
+      "Thiruvananthapuram"
+    ],
+    "correctIndex": 1,
+    "explanation": "The High Court of Kerala is located at Ernakulam in Kochi and holds jurisdiction over both Kerala and Lakshadweep."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official language of Goa?",
+    "options": [
+      "Kannada",
+      "Marathi",
+      "Portuguese",
+      "Konkani"
+    ],
+    "correctIndex": 3,
+    "explanation": "Konkani (written in Devanagari script) is the sole official language of Goa under the Official Language Act of 1987."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Under the Jammu and Kashmir Official Languages Act, 2020, which set lists all five official languages of J&K UT?",
+    "options": [
+      "Kashmiri, Ladakhi, Dogri, Urdu, and Hindi",
+      "Kashmiri, Dogri, Urdu, Hindi, and English",
+      "Kashmiri, Punjabi, Urdu, Hindi, and English",
+      "Dogri, Pahari, Urdu, Sanskrit, and English"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 2020 Act added Kashmiri, Dogri, and Hindi to the existing official languages of Urdu and English."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "How many Indian states fall under the territorial jurisdiction of the Gauhati High Court?",
+    "options": [
+      "Three",
+      "Five",
+      "Two",
+      "Four"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Gauhati High Court has jurisdiction over four states: Assam, Nagaland, Mizoram, and Arunachal Pradesh."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which Union Territory comes under the jurisdiction of the Madras High Court?",
+    "options": [
+      "Andaman and Nicobar Islands",
+      "Daman and Diu",
+      "Lakshadweep",
+      "Puducherry"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Madras High Court in Chennai exercises jurisdiction over both Tamil Nadu and the Union Territory of Puducherry."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which Union Territory falls under the jurisdiction of the Calcutta High Court?",
+    "options": [
+      "Ladakh",
+      "Puducherry",
+      "Andaman and Nicobar Islands",
+      "Lakshadweep"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Calcutta High Court covers West Bengal and the Andaman and Nicobar Islands via a circuit bench at Sri Vijaya Puram."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which is the oldest High Court in India, established in July 1862?",
+    "options": [
+      "Allahabad High Court",
+      "Bombay High Court",
+      "Calcutta High Court",
+      "Madras High Court"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Calcutta High Court was formally inaugurated on July 1, 1862, making it the oldest High Court in India."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which Indian Union Territory recognizes French among its official languages due to its colonial heritage?",
+    "options": [
+      "Chandigarh",
+      "Goa",
+      "Puducherry",
+      "Lakshadweep"
+    ],
+    "correctIndex": 2,
+    "explanation": "Puducherry, a former French colony, retains French alongside Tamil, Telugu, Malayalam, and English for official purposes."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which High Court exercises jurisdiction over Dadra and Nagar Haveli and Daman and Diu?",
+    "options": [
+      "Kerala High Court",
+      "Bombay High Court",
+      "Madhya Pradesh High Court",
+      "Gujarat High Court"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Bombay High Court covers Maharashtra, Goa, and the merged UT of Dadra and Nagar Haveli and Daman and Diu."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which Indian city is famously known as the 'Pink City'?",
+    "options": [
+      "Jaipur",
+      "Bikaner",
+      "Jodhpur",
+      "Udaipur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jaipur earned the nickname 'Pink City' in 1876 when its buildings were painted terracotta pink to welcome the Prince of Wales."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city in Rajasthan is nicknamed the 'City of Lakes' and the 'White City'?",
+    "options": [
+      "Mount Abu",
+      "Pushkar",
+      "Udaipur",
+      "Ajmer"
+    ],
+    "correctIndex": 2,
+    "explanation": "Udaipur is called the 'City of Lakes' for its interconnected lakes like Pichola and Fateh Sagar, and 'White City' for its marble palaces."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city in Maharashtra is known as the 'Orange City' of India?",
+    "options": [
+      "Amravati",
+      "Pune",
+      "Nashik",
+      "Nagpur"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nagpur is famous for its GI-tagged mandarin oranges grown extensively in the surrounding Vidarbha region."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which Indian metropolis is popularly called the 'City of Joy'?",
+    "options": [
+      "Chennai",
+      "Mumbai",
+      "Delhi",
+      "Kolkata"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kolkata is called the 'City of Joy', popularized globally by Dominique Lapierre's 1985 novel of the same name."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which desert city in Rajasthan is known as the 'Golden City' of India?",
+    "options": [
+      "Barmer",
+      "Jaisalmer",
+      "Alwar",
+      "Bikaner"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jaisalmer is called the 'Golden City' because its fort and havelis are built from honey-colored yellow sandstone."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which Indian city is known as both the 'Blue City' and the 'Sun City'?",
+    "options": [
+      "Udaipur",
+      "Jaipur",
+      "Jodhpur",
+      "Kota"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jodhpur gets 'Blue City' from its indigo-painted houses around Mehrangarh Fort and 'Sun City' for its bright year-round sunshine."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which Indian city is nicknamed the 'City of Pearls'?",
+    "options": [
+      "Kochi",
+      "Visakhapatnam",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hyderabad earned the title 'City of Pearls' for its centuries-old global pearl and diamond trading heritage."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city in Jharkhand is known as the 'Steel City of India'?",
+    "options": [
+      "Dhanbad",
+      "Rourkela",
+      "Jamshedpur",
+      "Ranchi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jamshedpur, founded by Jamsetji Tata, houses Tata Steel—India's first private integrated iron and steel plant."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which Indian state is marketed and known as 'God's Own Country'?",
+    "options": [
+      "Kerala",
+      "Uttarakhand",
+      "Himachal Pradesh",
+      "Goa"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kerala adopted the iconic tourism slogan 'God's Own Country' in the late 1980s, celebrating its backwaters and greenery."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is historically known as the 'Manchester of India' due to its textile industry?",
+    "options": [
+      "Mumbai",
+      "Ludhiana",
+      "Surat",
+      "Ahmedabad"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ahmedabad earned the title 'Manchester of India' for its booming cotton textile mills along the Sabarmati River."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which Indian city is nicknamed the 'Detroit of India' for its massive automobile manufacturing base?",
+    "options": [
+      "Chennai",
+      "Hosur",
+      "Pune",
+      "Gurugram"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chennai accounts for a major share of India's automobile production and exports, earning it the nickname 'Detroit of India'."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city in Gujarat is known as the 'Diamond City of India'?",
+    "options": [
+      "Vadodara",
+      "Bhavnagar",
+      "Rajkot",
+      "Surat"
+    ],
+    "correctIndex": 3,
+    "explanation": "Surat processes and polishes the vast majority of the world's rough diamonds, making it India's 'Diamond City'."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city in Tamil Nadu is called the 'Manchester of South India'?",
+    "options": [
+      "Salem",
+      "Coimbatore",
+      "Tiruchirappalli",
+      "Madurai"
+    ],
+    "correctIndex": 1,
+    "explanation": "Coimbatore is famed for its cotton textile mills and spinning industry, earning the title 'Manchester of South India'."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city in Uttar Pradesh is known as the 'City of Nawabs'?",
+    "options": [
+      "Agra",
+      "Lucknow",
+      "Aligarh",
+      "Varanasi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lucknow, the former seat of the Nawabs of Awadh, is renowned for its tehzeeb, architecture, and Awadhi cuisine."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which northeastern city is nicknamed the 'Scotland of the East'?",
+    "options": [
+      "Guwahati",
+      "Kohima",
+      "Gangtok",
+      "Shillong"
+    ],
+    "correctIndex": 3,
+    "explanation": "British officials nicknamed Shillong the 'Scotland of the East' because its rolling hills and climate reminded them of Scotland."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city in Uttar Pradesh is known as the 'Manchester of North India'?",
+    "options": [
+      "Noida",
+      "Prayagraj",
+      "Meerut",
+      "Kanpur"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kanpur emerged during British rule as a major cotton textile and leather manufacturing center in northern India."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which port city in Kerala is famously titled the 'Queen of the Arabian Sea'?",
+    "options": [
+      "Kochi",
+      "Alappuzha",
+      "Kozhikode",
+      "Kannur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kochi has been a historic spice-trading harbor on the Malabar Coast for centuries, earning the name 'Queen of the Arabian Sea'."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city in Maharashtra is popularly known as the 'Wine Capital of India'?",
+    "options": [
+      "Nashik",
+      "Satara",
+      "Kolhapur",
+      "Pune"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nashik produces the majority of India's wine and hosts numerous vineyards in the Godavari valley."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the smallest Indian state by land area?",
+    "options": [
+      "Sikkim",
+      "Nagaland",
+      "Tripura",
+      "Goa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Goa covers an area of just 3,702 sq km, making it the smallest state in India by geographical area."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the most populous state in India according to the 2011 Census?",
+    "options": [
+      "Bihar",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "West Bengal"
+    ],
+    "correctIndex": 1,
+    "explanation": "With nearly 200 million residents in the 2011 Census, Uttar Pradesh is India's most populous state."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the least populous state in India according to the 2011 Census?",
+    "options": [
+      "Goa",
+      "Mizoram",
+      "Sikkim",
+      "Arunachal Pradesh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sikkim recorded a population of about 6.1 lakh in the 2011 Census, the lowest among all Indian states."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which Indian state is the second-largest by geographical area?",
+    "options": [
+      "Maharashtra",
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Gujarat"
+    ],
+    "correctIndex": 2,
+    "explanation": "Covering 308,252 sq km, Madhya Pradesh is India's second-largest state by area after Rajasthan, followed by Maharashtra."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "How many Indian states have a coastline?",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "10"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nine Indian states touch the sea: Gujarat, Maharashtra, Goa, Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, Odisha, and West Bengal."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which Indian state is surrounded by Bangladesh on three sides?",
+    "options": [
+      "Assam",
+      "Mizoram",
+      "Meghalaya",
+      "Tripura"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tripura is bordered by Bangladesh to its north, west, and south, sharing roughly 856 km of international boundary."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the only Indian state that shares a land border with Sikkim?",
+    "options": [
+      "Arunachal Pradesh",
+      "West Bengal",
+      "Bihar",
+      "Assam"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sikkim borders only West Bengal to its south; its other three sides touch Nepal, China (Tibet), and Bhutan."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which Indian state recorded the highest literacy rate in the 2011 Census?",
+    "options": [
+      "Kerala",
+      "Goa",
+      "Mizoram",
+      "Tripura"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kerala topped all Indian states in the 2011 Census with a literacy rate of 94.0%."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which Indian state recorded the highest population density in the 2011 Census?",
+    "options": [
+      "Kerala",
+      "Uttar Pradesh",
+      "West Bengal",
+      "Bihar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bihar had a population density of 1,106 persons per sq km in 2011, overtaking West Bengal (1,028)."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "What is India's revised total coastline length promulgated by the Ministry of Ports, Shipping and Waterways (replacing the 1970s figure of 7,516.6 km)?",
+    "options": [
+      "8,942.50 km",
+      "9,815.20 km",
+      "10,412.60 km",
+      "11,098.81 km"
+    ],
+    "correctIndex": 3,
+    "explanation": "Modern GIS high-water-line reassessment by NHO and Survey of India revised India's coastline length to 11,098.81 km."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which Indian state had the lowest population density (17 persons/sq km) in the 2011 Census?",
+    "options": [
+      "Arunachal Pradesh",
+      "Sikkim",
+      "Nagaland",
+      "Mizoram"
+    ],
+    "correctIndex": 0,
+    "explanation": "Due to its rugged Himalayan terrain and dense forest cover, Arunachal Pradesh recorded just 17 persons per sq km in 2011."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which Indian state shares the longest international border with Bangladesh?",
+    "options": [
+      "Assam",
+      "West Bengal",
+      "Tripura",
+      "Meghalaya"
+    ],
+    "correctIndex": 1,
+    "explanation": "West Bengal shares approximately 2,217 km of international border with Bangladesh—over half of the India-Bangladesh border."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "The Siliguri Corridor—popularly called India's 'Chicken's Neck'—lies in which state?",
+    "options": [
+      "Sikkim",
+      "Assam",
+      "Bihar",
+      "West Bengal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located in northern West Bengal, the narrow Siliguri Corridor connects mainland India to the seven northeastern states."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which Indian state recorded the lowest sex ratio (879 females per 1,000 males) in the 2011 Census?",
+    "options": [
+      "Punjab",
+      "Haryana",
+      "Rajasthan",
+      "Uttar Pradesh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Haryana recorded the lowest sex ratio among Indian states in the 2011 Census at 879 females per 1,000 males."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Kaziranga National Park, renowned for the Indian one-horned rhinoceros, is located in which state?",
+    "options": [
+      "West Bengal",
+      "Assam",
+      "Arunachal Pradesh",
+      "Manipur"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kaziranga National Park in Assam is a UNESCO World Heritage Site sheltering the world's largest population of greater one-horned rhinos."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Gir National Park, the only wild habitat of the Asiatic lion, is located in which state?",
+    "options": [
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Gujarat",
+      "Rajasthan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gir National Park in Gujarat's Saurashtra region is the sole remaining natural habitat of wild Asiatic lions."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Jim Corbett National Park, India's oldest national park (established 1936), is in which state?",
+    "options": [
+      "Himachal Pradesh",
+      "Assam",
+      "Uttarakhand",
+      "Uttar Pradesh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Established in 1936 as Hailey National Park in present-day Uttarakhand, it was renamed Jim Corbett National Park in 1957."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Ranthambore National Park is located in which Indian state?",
+    "options": [
+      "Rajasthan",
+      "Gujarat",
+      "Haryana",
+      "Madhya Pradesh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ranthambore National Park in Sawai Madhopur district of Rajasthan is one of northern India's premier tiger reserves."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Sundarbans National Park, the world's largest mangrove forest and a UNESCO site, is in which state?",
+    "options": [
+      "Andhra Pradesh",
+      "West Bengal",
+      "Assam",
+      "Odisha"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sundarbans National Park lies in the Ganga-Brahmaputra delta of southern West Bengal and is famed for its Royal Bengal tigers."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Periyar National Park and Wildlife Sanctuary is located in which state?",
+    "options": [
+      "Karnataka",
+      "Kerala",
+      "Tamil Nadu",
+      "Goa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located in the Cardamom and Pandalam Hills of Kerala, Periyar is celebrated for its elephant and tiger populations."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Keibul Lamjao National Park, the world's only floating national park, is situated in which state?",
+    "options": [
+      "Manipur",
+      "Tripura",
+      "Assam",
+      "Meghalaya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Keibul Lamjao floats on biomass mats called phumdis in Loktak Lake, Manipur, and protects the endangered Sangai deer."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Bandipur National Park is situated in which southern Indian state?",
+    "options": [
+      "Kerala",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Karnataka"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bandipur National Park in Karnataka forms part of the Nilgiri Biosphere Reserve alongside Nagarhole, Mudumalai, and Wayanad."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Kanha National Park, which inspired Rudyard Kipling's 'The Jungle Book', is located in which state?",
+    "options": [
+      "Madhya Pradesh",
+      "Chhattisgarh",
+      "Odisha",
+      "Maharashtra"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kanha Tiger Reserve in Madhya Pradesh is credited with reviving the hard-ground swamp deer (barasingha) population."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Dachigam National Park, the prime habitat of the Kashmir stag (Hangul), is located in which Union Territory?",
+    "options": [
+      "Jammu and Kashmir",
+      "Himachal Pradesh",
+      "Ladakh",
+      "Uttarakhand"
+    ],
+    "correctIndex": 0,
+    "explanation": "Situated near Srinagar in Jammu and Kashmir, Dachigam is the primary stronghold of the critically endangered Hangul."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Hemis National Park, the largest national park in India by area, is located in which Union Territory?",
+    "options": [
+      "Jammu and Kashmir",
+      "Ladakh",
+      "Uttarakhand",
+      "Himachal Pradesh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hemis National Park in Ladakh spans about 4,400 sq km and is famous for its snow leopard population."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Keoladeo Ghana National Park, a UNESCO World Heritage bird sanctuary, is located in which state?",
+    "options": [
+      "Haryana",
+      "Rajasthan",
+      "Gujarat",
+      "Uttar Pradesh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located in Bharatpur, Rajasthan, Keoladeo Ghana National Park is a vital wintering ground for migratory waterfowl."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Namdapha National Park, home to all four big cat species (tiger, leopard, snow leopard, clouded leopard), is in which state?",
+    "options": [
+      "Arunachal Pradesh",
+      "Sikkim",
+      "Nagaland",
+      "Assam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Namdapha National Park lies in the Changlang district of Arunachal Pradesh and is India's easternmost biodiversity hotspot park."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which reserve in Odisha was notified as India's 107th National Park in April 2025?",
+    "options": [
+      "Similipal",
+      "Debrigarh",
+      "Satkosia",
+      "Bhitarkanika"
+    ],
+    "correctIndex": 0,
+    "explanation": "An 845.70 sq km core area of Similipal Tiger Reserve in Mayurbhanj, Odisha—famed for melanistic tigers—became India's 107th National Park in April 2025."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which site in Madhya Pradesh was officially notified as India's 58th Tiger Reserve in March 2025?",
+    "options": [
+      "Veerangana Durgavati Tiger Reserve",
+      "Panna Tiger Reserve",
+      "Ratapani Tiger Reserve",
+      "Madhav Tiger Reserve"
+    ],
+    "correctIndex": 3,
+    "explanation": "Madhav National Park in Shivpuri district, Madhya Pradesh, was notified as India's 58th Tiger Reserve in March 2025."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which Indian state has the highest number of tiger reserves (9 reserves as of 2025–26)?",
+    "options": [
+      "Karnataka",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Uttarakhand"
+    ],
+    "correctIndex": 1,
+    "explanation": "With the additions of Ratapani (57th) and Madhav (58th), Madhya Pradesh leads India with 9 notified tiger reserves."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which is the largest tiger reserve in India by total area?",
+    "options": [
+      "Sundarbans",
+      "Nagarjunsagar-Srisailam",
+      "Namdapha",
+      "Manas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Spanning across Andhra Pradesh and Telangana in the Nallamala Hills, Nagarjunsagar-Srisailam is India's largest tiger reserve."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which is the smallest tiger reserve in India by core/total area?",
+    "options": [
+      "Pilibhit Tiger Reserve",
+      "Bor Tiger Reserve",
+      "Orang Tiger Reserve",
+      "Valmiki Tiger Reserve"
+    ],
+    "correctIndex": 2,
+    "explanation": "Orang Tiger Reserve in Assam, often called 'Mini Kaziranga', is widely recognized as India's smallest tiger reserve."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "South Button Island National Park, India's smallest national park, lies in which Union Territory?",
+    "options": [
+      "Puducherry",
+      "Lakshadweep",
+      "Daman and Diu",
+      "Andaman and Nicobar Islands"
+    ],
+    "correctIndex": 3,
+    "explanation": "Covering only 0.03 sq km in the Ritchie's Archipelago, South Button Island is India's smallest national park."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Dudhwa National Park is located in which Indian state?",
+    "options": [
+      "Bihar",
+      "Uttarakhand",
+      "Madhya Pradesh",
+      "Uttar Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located in the Terai belt of Lakhimpur Kheri district along the Nepal border, Dudhwa is Uttar Pradesh's only national park."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Deendayal Port (formerly Kandla Port) is located in which Indian state?",
+    "options": [
+      "Gujarat",
+      "Maharashtra",
+      "Kerala",
+      "Goa"
+    ],
+    "correctIndex": 0,
+    "explanation": "Situated in the Gulf of Kutch, Gujarat, Deendayal Port is a major tidal port handling large cargo volumes."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Paradip Port, a major deep-water port on the Bay of Bengal, is located in which state?",
+    "options": [
+      "West Bengal",
+      "Odisha",
+      "Tamil Nadu",
+      "Andhra Pradesh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Paradip Port is situated in Jagatsinghpur district of Odisha at the confluence of the Mahanadi River and the Bay of Bengal."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Kempegowda International Airport serves which Indian city?",
+    "options": [
+      "Pune",
+      "Bengaluru",
+      "Chennai",
+      "Hyderabad"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located at Devanahalli, Kempegowda International Airport serves Bengaluru, Karnataka."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Tarapur Atomic Power Station, India's first commercial nuclear power plant (1969), is in which state?",
+    "options": [
+      "Rajasthan",
+      "Gujarat",
+      "Tamil Nadu",
+      "Maharashtra"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tarapur Atomic Power Station is situated in Palghar district, Maharashtra, and began commercial operations in 1969."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Bhilai Steel Plant, established with Soviet collaboration, is located in which state?",
+    "options": [
+      "Jharkhand",
+      "West Bengal",
+      "Chhattisgarh",
+      "Odisha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bhilai Steel Plant in Chhattisgarh is a flagship SAIL facility known for producing long steel rails for Indian Railways."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the Indian Space Research Organisation (ISRO) located?",
+    "options": [
+      "Sriharikota",
+      "Thiruvananthapuram",
+      "Bengaluru",
+      "Hyderabad"
+    ],
+    "correctIndex": 2,
+    "explanation": "ISRO is headquartered at Antariksh Bhavan in Bengaluru, Karnataka, while its main launch center is at Sriharikota."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Rourkela Steel Plant, set up in collaboration with West Germany, is in which state?",
+    "options": [
+      "Odisha",
+      "West Bengal",
+      "Jharkhand",
+      "Chhattisgarh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Located in Sundargarh district, Odisha, Rourkela Steel Plant was India's first integrated steel plant in the public sector."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Durgapur Steel Plant, built with British assistance, is situated in which state?",
+    "options": [
+      "Jharkhand",
+      "West Bengal",
+      "Bihar",
+      "Odisha"
+    ],
+    "correctIndex": 1,
+    "explanation": "Durgapur Steel Plant sits in Paschim Bardhaman district, West Bengal, along the Damodar Valley industrial belt."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Bokaro Steel Plant is located in which Indian state?",
+    "options": [
+      "Jharkhand",
+      "Chhattisgarh",
+      "West Bengal",
+      "Bihar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bokaro Steel Plant in Jharkhand was built with Soviet assistance and began production in the 1970s."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Kudankulam Nuclear Power Plant is located in which state?",
+    "options": [
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Karnataka",
+      "Kerala"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kudankulam in Tirunelveli district, Tamil Nadu, is India's largest nuclear power station, developed with Russian collaboration."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Kaiga Generating Station (nuclear power plant) is located in which state?",
+    "options": [
+      "Maharashtra",
+      "Karnataka",
+      "Kerala",
+      "Goa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kaiga Atomic Power Station sits near the Kali River in Uttara Kannada district, Karnataka."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Kakrapar Atomic Power Station is situated in which Indian state?",
+    "options": [
+      "Maharashtra",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Gujarat"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kakrapar Atomic Power Station is located near Vyara on the Tapi River in Gujarat."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Narora Atomic Power Station is located in which state?",
+    "options": [
+      "Uttarakhand",
+      "Rajasthan",
+      "Haryana",
+      "Uttar Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Narora Atomic Power Station sits on the banks of the Ganga in Bulandshahr district, Uttar Pradesh."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Rawatbhata Nuclear Power Plant is located in which Indian state?",
+    "options": [
+      "Rajasthan",
+      "Gujarat",
+      "Punjab",
+      "Madhya Pradesh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Also called the Rajasthan Atomic Power Station, Rawatbhata sits near Kota along the Chambal River."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Mormugao Port, historically a major iron-ore exporting port on the Arabian Sea, is in which state?",
+    "options": [
+      "Maharashtra",
+      "Karnataka",
+      "Goa",
+      "Gujarat"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mormugao Port lies at the mouth of the Zuari River in Goa and is one of India's oldest natural harbors."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Netaji Subhas Chandra Bose International Airport serves which Indian metropolis?",
+    "options": [
+      "Guwahati",
+      "Bhubaneswar",
+      "Patna",
+      "Kolkata"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located at Dum Dum, Netaji Subhas Chandra Bose International Airport is the primary gateway to Kolkata and eastern India."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Vadhavan Port, approved by the Union Cabinet in June 2024 as India's 13th major port, is located in which state?",
+    "options": [
+      "Gujarat",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Andhra Pradesh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vadhavan is planned as a deep-draft all-weather greenfield major port in Palghar district, Maharashtra."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Kamarajar Port (formerly Ennore Port), India's first corporatized major port, is located in which state?",
+    "options": [
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Kerala",
+      "Odisha"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kamarajar Port lies along the Coromandel Coast north of Chennai in Tamil Nadu."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "V.O. Chidambaranar Port (formerly Tuticorin Port) is situated in which Indian state?",
+    "options": [
+      "Tamil Nadu",
+      "Kerala",
+      "Karnataka",
+      "Andhra Pradesh"
+    ],
+    "correctIndex": 0,
+    "explanation": "V.O. Chidambaranar Port is located at Thoothukudi on the Gulf of Mannar in southern Tamil Nadu."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Where is India's premier Forest Research Institute (FRI) located?",
+    "options": [
+      "Dehradun",
+      "Shimla",
+      "Nagpur",
+      "Jabalpur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Founded in 1906, the Forest Research Institute is located in Dehradun, Uttarakhand, and is famed for its Greco-Roman campus."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "In which city is the ICAR-National Rice Research Institute (formerly Central Rice Research Institute) located?",
+    "options": [
+      "Cuttack",
+      "Patna",
+      "Bhubaneswar",
+      "Hyderabad"
+    ],
+    "correctIndex": 0,
+    "explanation": "The National Rice Research Institute is situated at Bidyadharpur in Cuttack, Odisha."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Where is the National Dairy Research Institute (NDRI) of India headquartered?",
+    "options": [
+      "Ludhiana",
+      "Hisar",
+      "Karnal",
+      "Anand"
+    ],
+    "correctIndex": 2,
+    "explanation": "NDRI is located in Karnal, Haryana, and leads India's research in dairy science and livestock genetics."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Where is the ICAR-Central Potato Research Institute (CPRI) located?",
+    "options": [
+      "Darjeeling",
+      "Shimla",
+      "Ooty",
+      "Dehradun"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Central Potato Research Institute has its headquarters in Shimla, Himachal Pradesh."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Lokpriya Gopinath Bordoloi International Airport is located in which city?",
+    "options": [
+      "Agartala",
+      "Guwahati",
+      "Shillong",
+      "Imphal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located at Borjhar, it serves Guwahati in Assam and is the busiest airport in Northeast India."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official state animal of Gujarat?",
+    "options": [
+      "Asiatic Lion",
+      "Blackbuck",
+      "Chinkara",
+      "Indian Wild Ass"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Asiatic lion (Panthera leo persica) is the state animal of Gujarat, reflecting its stronghold in Gir Forest."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official state animal of Assam?",
+    "options": [
+      "Wild Water Buffalo",
+      "Indian Elephant",
+      "Hoolock Gibbon",
+      "Indian One-horned Rhinoceros"
+    ],
+    "correctIndex": 3,
+    "explanation": "The greater one-horned rhinoceros is the state animal of Assam, iconic to Kaziranga and Manas national parks."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official state animal of West Bengal?",
+    "options": [
+      "Spotted Deer",
+      "Royal Bengal Tiger",
+      "Fishing Cat",
+      "Indian Pangolin"
+    ],
+    "correctIndex": 2,
+    "explanation": "The wetland-dwelling fishing cat (Baghrol) was declared the official state animal of West Bengal in 2012."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official state tree of Kerala?",
+    "options": [
+      "Coconut Tree",
+      "Teak",
+      "Banyan",
+      "Sandalwood"
+    ],
+    "correctIndex": 0,
+    "explanation": "The coconut tree is Kerala's state tree and even lends the state its name ('land of coconut trees')."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official state bird of Rajasthan?",
+    "options": [
+      "Great Indian Bustard",
+      "Peacock",
+      "Sarus Crane",
+      "Flamingo"
+    ],
+    "correctIndex": 0,
+    "explanation": "The critically endangered Great Indian Bustard (locally called Godawan) is the state bird of Rajasthan."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which deer species, nicknamed the 'Dancing Deer', is the state animal of Manipur?",
+    "options": [
+      "Sambar",
+      "Barasingha",
+      "Sangai",
+      "Musk Deer"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Sangai (brow-antlered deer) is endemic to Manipur's Keibul Lamjao National Park and is the state's official animal."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which mountain ungulate is the official state animal of Tamil Nadu?",
+    "options": [
+      "Gaur",
+      "Snow Leopard",
+      "Serow",
+      "Nilgiri Tahr"
+    ],
+    "correctIndex": 3,
+    "explanation": "The endangered Nilgiri Tahr, endemic to the Western Ghats, serves as the official state animal of Tamil Nadu."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which mammal is the official state animal of Sikkim?",
+    "options": [
+      "Red Panda",
+      "Binturong",
+      "Clouded Leopard",
+      "Snow Leopard"
+    ],
+    "correctIndex": 0,
+    "explanation": "The arboreal red panda inhabits Sikkim's temperate bamboo forests and is the state's official animal."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official state bird of Uttar Pradesh?",
+    "options": [
+      "Black Francolin",
+      "Indian Roller",
+      "Sarus Crane",
+      "House Sparrow"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Sarus crane, the world's tallest flying bird, is the official state bird of Uttar Pradesh."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which rare alpine flower is the official state flower of Uttarakhand?",
+    "options": [
+      "Blue Poppy",
+      "Brahma Kamal",
+      "Palash",
+      "Siroi Lily"
+    ],
+    "correctIndex": 1,
+    "explanation": "Brahma Kamal (Saussurea obvallata), found in high Himalayan altitudes, is Uttarakhand's official state flower."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which mammal is the official state animal of Maharashtra?",
+    "options": [
+      "Indian Wolf",
+      "Blackbuck",
+      "Sloth Bear",
+      "Indian Giant Squirrel"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Indian giant squirrel (locally called Shekru) is the state animal of Maharashtra."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which big cat is the official state animal of Meghalaya?",
+    "options": [
+      "Leopard",
+      "Clouded Leopard",
+      "Golden Cat",
+      "Snow Leopard"
+    ],
+    "correctIndex": 1,
+    "explanation": "The elusive arboreal clouded leopard is the official state animal of Meghalaya."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which pheasant is the official state bird of Himachal Pradesh?",
+    "options": [
+      "Himalayan Monal",
+      "Blood Pheasant",
+      "Kalij Pheasant",
+      "Western Tragopan"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Western Tragopan (locally known as Jujurana) is Himachal Pradesh's state bird, distinct from Uttarakhand's Monal."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which deer species is the official animal of the Union Territory of Jammu and Kashmir?",
+    "options": [
+      "Hog Deer",
+      "Hangul",
+      "Sambar",
+      "Chinkara"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Hangul (Kashmir stag), a subspecies of red deer found primarily in Dachigam, is the UT animal of Jammu and Kashmir."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of Japan?",
+    "options": [
+      "Yokohama",
+      "Osaka",
+      "Kyoto",
+      "Tokyo"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tokyo is the capital and most populous metropolitan area of Japan, located on the island of Honshu."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Australia?",
+    "options": [
+      "Melbourne",
+      "Sydney",
+      "Brisbane",
+      "Canberra"
+    ],
+    "correctIndex": 3,
+    "explanation": "Canberra was purposefully built as Australia's capital in 1913 as a compromise between Sydney and Melbourne."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Canada?",
+    "options": [
+      "Ottawa",
+      "Toronto",
+      "Vancouver",
+      "Montreal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ottawa, situated in Ontario on the border with Quebec, is the federal capital of Canada."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city serves as the capital of Brazil?",
+    "options": [
+      "São Paulo",
+      "Brasília",
+      "Rio de Janeiro",
+      "Salvador"
+    ],
+    "correctIndex": 1,
+    "explanation": "Brasília replaced Rio de Janeiro as the capital of Brazil in 1960 and was planned by Lúcio Costa and Oscar Niemeyer."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of South Korea?",
+    "options": [
+      "Seoul",
+      "Daegu",
+      "Busan",
+      "Incheon"
+    ],
+    "correctIndex": 0,
+    "explanation": "Seoul, lying along the Han River, is the capital and largest city of South Korea."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Egypt?",
+    "options": [
+      "Giza",
+      "Cairo",
+      "Alexandria",
+      "Luxor"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cairo is the capital of Egypt and sits at the apex of the Nile River delta."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Germany?",
+    "options": [
+      "Frankfurt",
+      "Munich",
+      "Hamburg",
+      "Berlin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Berlin became the capital of reunified Germany in 1990, replacing Bonn."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Nepal?",
+    "options": [
+      "Lalitpur",
+      "Kathmandu",
+      "Pokhara",
+      "Biratnagar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kathmandu sits in a fertile Himalayan valley and is the capital and largest city of Nepal."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Bhutan?",
+    "options": [
+      "Paro",
+      "Thimphu",
+      "Punakha",
+      "Phuentsholing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thimphu replaced Punakha as the capital of Bhutan in 1955."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Bangladesh?",
+    "options": [
+      "Chattogram",
+      "Sylhet",
+      "Khulna",
+      "Dhaka"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dhaka, located on the Buriganga River, is the capital and economic center of Bangladesh."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the official currency of Japan?",
+    "options": [
+      "Won",
+      "Yen",
+      "Yuan",
+      "Ringgit"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Japanese yen (JPY) is the official currency of Japan and one of the world's major reserve currencies."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official currency of the United Kingdom?",
+    "options": [
+      "Krone",
+      "Pound Sterling",
+      "Euro",
+      "Franc"
+    ],
+    "correctIndex": 1,
+    "explanation": "The United Kingdom uses the pound sterling (GBP), the world's oldest currency still in continuous use."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the official currency of Russia?",
+    "options": [
+      "Złoty",
+      "Krona",
+      "Ruble",
+      "Hryvnia"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Russian ruble (RUB) is the official currency of the Russian Federation."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official currency of Bangladesh?",
+    "options": [
+      "Kyat",
+      "Ngultrum",
+      "Rupee",
+      "Taka"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Bangladeshi taka (BDT) has been the national currency of Bangladesh since 1972."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the official currency of Nepal?",
+    "options": [
+      "Nepalese Rupee",
+      "Rufiyaa",
+      "Ngultrum",
+      "Taka"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Nepalese rupee (NPR) is Nepal's official currency and is pegged to the Indian rupee."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official currency of Saudi Arabia?",
+    "options": [
+      "Rial",
+      "Dirham",
+      "Riyal",
+      "Dinar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Saudi Arabia's official currency is the Saudi riyal (SAR)."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the official currency of Switzerland?",
+    "options": [
+      "Lira",
+      "Euro",
+      "Swiss Franc",
+      "Krone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Switzerland is not part of the Eurozone and uses the Swiss franc (CHF)."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Thailand?",
+    "options": [
+      "Phuket",
+      "Pattaya",
+      "Bangkok",
+      "Chiang Mai"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bangkok (locally known as Krung Thep Maha Nakhon) is the capital and largest city of Thailand."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital city of Türkiye (Turkey)?",
+    "options": [
+      "Antalya",
+      "Istanbul",
+      "Izmir",
+      "Ankara"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ankara replaced Istanbul as the capital of the Republic of Turkey in October 1923."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city serves as the de facto federal capital of Switzerland?",
+    "options": [
+      "Bern",
+      "Zurich",
+      "Basel",
+      "Geneva"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bern is Switzerland's federal city (de facto capital), housing the parliament and executive council."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of New Zealand?",
+    "options": [
+      "Christchurch",
+      "Hamilton",
+      "Auckland",
+      "Wellington"
+    ],
+    "correctIndex": 3,
+    "explanation": "Wellington, on the southern tip of the North Island, is the world's southernmost capital of a sovereign state."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city serves as the administrative (executive) capital of South Africa?",
+    "options": [
+      "Johannesburg",
+      "Bloemfontein",
+      "Cape Town",
+      "Pretoria"
+    ],
+    "correctIndex": 3,
+    "explanation": "South Africa has three capitals: Pretoria (executive), Cape Town (legislative), and Bloemfontein (judicial)."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Argentina?",
+    "options": [
+      "Córdoba",
+      "Buenos Aires",
+      "Rosario",
+      "Mendoza"
+    ],
+    "correctIndex": 1,
+    "explanation": "Buenos Aires lies on the western shore of the Río de la Plata and is Argentina's capital."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Kenya?",
+    "options": [
+      "Kampala",
+      "Kisumu",
+      "Nairobi",
+      "Mombasa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nairobi is the capital of Kenya and a major financial and diplomatic hub in East Africa."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Vietnam?",
+    "options": [
+      "Da Nang",
+      "Hanoi",
+      "Ho Chi Minh City",
+      "Huế"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hanoi, situated on the Red River in northern Vietnam, is the nation's political capital."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city serves as the official capital of Myanmar?",
+    "options": [
+      "Naypyidaw",
+      "Yangon",
+      "Bagan",
+      "Mandalay"
+    ],
+    "correctIndex": 0,
+    "explanation": "Myanmar officially moved its administrative capital from Yangon to the purpose-built city of Naypyidaw in 2005–06."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the official legislative capital of Sri Lanka?",
+    "options": [
+      "Galle",
+      "Kandy",
+      "Colombo",
+      "Sri Jayawardenepura Kotte"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sri Jayawardenepura Kotte is Sri Lanka's official legislative capital, while Colombo is its executive and commercial capital."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the current capital of Kazakhstan (reverted from Nur-Sultan in 2022)?",
+    "options": [
+      "Shymkent",
+      "Karaganda",
+      "Almaty",
+      "Astana"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kazakhstan's capital was named Nur-Sultan from 2019 to September 2022, when it officially reverted to Astana."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Nigeria?",
+    "options": [
+      "Kano",
+      "Lagos",
+      "Abuja",
+      "Ibadan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Abuja officially replaced Lagos as the capital of Nigeria in December 1991 due to its central location."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of the United Arab Emirates (UAE)?",
+    "options": [
+      "Abu Dhabi",
+      "Sharjah",
+      "Ajman",
+      "Dubai"
+    ],
+    "correctIndex": 0,
+    "explanation": "Abu Dhabi is the capital and largest emirate of the UAE, while Dubai is the most populous city."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the official currency of South Korea?",
+    "options": [
+      "Peso",
+      "Yuan",
+      "Won",
+      "Yen"
+    ],
+    "correctIndex": 2,
+    "explanation": "South Korea's official currency is the South Korean won (KRW)."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the official currency of China?",
+    "options": [
+      "Baht",
+      "Rupiah",
+      "Renminbi (Yuan)",
+      "Won"
+    ],
+    "correctIndex": 2,
+    "explanation": "China's official currency is the Renminbi (RMB), whose basic unit is the yuan (CNY)."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official currency of Bhutan?",
+    "options": [
+      "Taka",
+      "Rufiyaa",
+      "Ngultrum",
+      "Kyat"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Bhutanese ngultrum (BTN) is pegged at par with the Indian rupee."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the official currency of Malaysia?",
+    "options": [
+      "Baht",
+      "Rupiah",
+      "Peso",
+      "Ringgit"
+    ],
+    "correctIndex": 3,
+    "explanation": "Malaysia uses the Malaysian ringgit (MYR) as its official currency."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official currency of Indonesia?",
+    "options": [
+      "Dong",
+      "Riel",
+      "Ringgit",
+      "Rupiah"
+    ],
+    "correctIndex": 3,
+    "explanation": "Indonesia's national currency is the Indonesian rupiah (IDR)."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the official currency of Vietnam?",
+    "options": [
+      "Dong",
+      "Ringgit",
+      "Baht",
+      "Kip"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Vietnamese dong (VND) has been Vietnam's unified national currency since 1978."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official currency of Israel?",
+    "options": [
+      "Lira",
+      "Dinar",
+      "Dirham",
+      "New Israeli Shekel"
+    ],
+    "correctIndex": 3,
+    "explanation": "The new Israeli shekel (ILS) serves as the official currency of Israel."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the official currency of Thailand?",
+    "options": [
+      "Dong",
+      "Kyat",
+      "Kip",
+      "Baht"
+    ],
+    "correctIndex": 3,
+    "explanation": "Thailand's official currency is the Thai baht (THB)."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which currency did Bulgaria officially adopt on January 1, 2026, replacing the lev?",
+    "options": [
+      "Polish Złoty",
+      "Swiss Franc",
+      "Euro",
+      "Romanian Leu"
+    ],
+    "correctIndex": 2,
+    "explanation": "On January 1, 2026, Bulgaria became the 21st member of the eurozone, adopting the euro in place of the Bulgarian lev."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the official capital city of Tanzania?",
+    "options": [
+      "Zanzibar City",
+      "Dar es Salaam",
+      "Dodoma",
+      "Arusha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dodoma is Tanzania's official capital, though Dar es Salaam remains the largest city and commercial hub."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the official political capital of Côte d'Ivoire (Ivory Coast)?",
+    "options": [
+      "Abidjan",
+      "Dakar",
+      "Yamoussoukro",
+      "Bouaké"
+    ],
+    "correctIndex": 2,
+    "explanation": "Yamoussoukro became the official political capital in 1983, while Abidjan continues as the economic capital."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city replaced Bujumbura as the political capital of Burundi in 2019?",
+    "options": [
+      "Kigali",
+      "Dodoma",
+      "Lilongwe",
+      "Gitega"
+    ],
+    "correctIndex": 3,
+    "explanation": "In January 2019, Burundi designated centrally located Gitega as its political capital, leaving Bujumbura as the economic capital."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the capital city of Azerbaijan, located on the Caspian Sea?",
+    "options": [
+      "Baku",
+      "Ashgabat",
+      "Tbilisi",
+      "Yerevan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Baku lies along the Absheron Peninsula on the Caspian Sea and is the capital of Azerbaijan."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the capital of Mongolia?",
+    "options": [
+      "Bishkek",
+      "Tashkent",
+      "Ulaanbaatar",
+      "Astana"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ulaanbaatar is Mongolia's capital and holds the distinction of being the coldest national capital city in the world."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the capital city of Peru?",
+    "options": [
+      "Lima",
+      "Santiago",
+      "Bogotá",
+      "Quito"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lima, founded along the Pacific coast in 1535, is the capital and largest city of Peru."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the capital of Morocco?",
+    "options": [
+      "Marrakesh",
+      "Casablanca",
+      "Rabat",
+      "Tangier"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rabat on the Atlantic coast is Morocco's capital, while Casablanca is its largest city and commercial center."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the official currency of Poland?",
+    "options": [
+      "Koruna",
+      "Złoty",
+      "Euro",
+      "Forint"
+    ],
+    "correctIndex": 1,
+    "explanation": "Poland uses the Polish złoty (PLN) as its official currency rather than the euro."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which is the official currency of Hungary?",
+    "options": [
+      "Forint",
+      "Krona",
+      "Leu",
+      "Złoty"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hungary's official currency is the Hungarian forint (HUF)."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the official currency of Brazil?",
+    "options": [
+      "Bolívar",
+      "Real",
+      "Sol",
+      "Peso"
+    ],
+    "correctIndex": 1,
+    "explanation": "Introduced in 1994 under the Plano Real, the Brazilian real (BRL) is Brazil's official currency."
+  },
+  {
+    "topicId": "states-capitals",
+    "difficulty": "hard",
+    "questionText": "Which is the official currency of South Africa?",
+    "options": [
+      "Shilling",
+      "Naira",
+      "Kwacha",
+      "Rand"
+    ],
+    "correctIndex": 3,
+    "explanation": "The South African rand (ZAR) is the official currency of South Africa."
+  }
+]

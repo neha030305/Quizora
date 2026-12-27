@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which is the oldest among the four Vedas?",
+    "options": [
+      "Rigveda",
+      "Samaveda",
+      "Yajurveda",
+      "Atharvaveda"
+    ],
+    "correctIndex": 0,
+    "explanation": "Composed in early Vedic Sanskrit, the Rigveda is the oldest of the four Vedas, containing 1,028 hymns (suktas)."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which Veda is primarily associated with musical chants and melodies?",
+    "options": [
+      "Rigveda",
+      "Samaveda",
+      "Yajurveda",
+      "Atharvaveda"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Samaveda consists largely of hymns from the Rigveda set to musical melodies for liturgical chanting."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which Veda mainly contains prose formulas and instructions for performing sacrificial rituals?",
+    "options": [
+      "Rigveda",
+      "Samaveda",
+      "Yajurveda",
+      "Atharvaveda"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Yajurveda is a compendium of ritual mantras and prose guides used by priests during Vedic sacrifices."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "From which Upanishad is India's national motto 'Satyameva Jayate' taken?",
+    "options": [
+      "Katha Upanishad",
+      "Chandogya Upanishad",
+      "Brihadaranyaka Upanishad",
+      "Mundaka Upanishad"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Satyameva Jayate' ('Truth alone triumphs') appears in the Mundaka Upanishad, part of the Atharvaveda."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which Upanishad narrates the famous philosophical dialogue between the boy Nachiketa and Yama, the god of death?",
+    "options": [
+      "Katha Upanishad",
+      "Kena Upanishad",
+      "Taittiriya Upanishad",
+      "Aitareya Upanishad"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Katha Upanishad recounts Nachiketa's questions to Yama about the nature of the self (Atman) and immortality."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "In which Upanishad does the celebrated mahavakya 'Tat Tvam Asi' ('Thou art That') appear?",
+    "options": [
+      "Isha Upanishad",
+      "Chandogya Upanishad",
+      "Mandukya Upanishad",
+      "Shvetashvatara Upanishad"
+    ],
+    "correctIndex": 1,
+    "explanation": "In the Chandogya Upanishad, the sage Uddalaka Aruni teaches his son Shvetaketu using the phrase 'Tat Tvam Asi'."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who is traditionally credited with composing the Sanskrit epic 'Ramayana'?",
+    "options": [
+      "Ved Vyasa",
+      "Tulsidas",
+      "Valmiki",
+      "Kalidasa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sage Valmiki is revered as the 'Adi Kavi' (first poet) for composing the Sanskrit Ramayana."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "How many major books (Parvas) are there in the Sanskrit epic 'Mahabharata'?",
+    "options": [
+      "7",
+      "12",
+      "16",
+      "18"
+    ],
+    "correctIndex": 3,
+    "explanation": "Traditionally composed by Ved Vyasa, the Mahabharata is organized into 18 Parvas (books)."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Within which Parva of the Mahabharata is the Bhagavad Gita situated?",
+    "options": [
+      "Bhishma Parva",
+      "Adi Parva",
+      "Udyoga Parva",
+      "Shanti Parva"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Bhagavad Gita comprises chapters 23 to 40 of the Bhishma Parva, delivered just before the Kurukshetra war."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the ancient Indian collection of animal fables 'Panchatantra'?",
+    "options": [
+      "Narayana Pandit",
+      "Vishnu Sharma",
+      "Banabhatta",
+      "Somadeva"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vishnu Sharma is credited with compiling the Panchatantra to teach statecraft and wisdom through fables."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which scholar composed the Sanskrit fable collection 'Hitopadesha'?",
+    "options": [
+      "Vishnu Sharma",
+      "Dandin",
+      "Narayana Pandit",
+      "Bhartrihari"
+    ],
+    "correctIndex": 2,
+    "explanation": "Narayana Pandit wrote the Hitopadesha in Bengal, drawing heavily on the earlier Panchatantra tradition."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who authored the revered Tamil ethical work 'Tirukkural'?",
+    "options": [
+      "Ilango Adigal",
+      "Kambar",
+      "Chithalai Chathanar",
+      "Thiruvalluvar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Thiruvalluvar wrote the Tirukkural, consisting of 1,330 couplets divided into virtue, wealth, and love."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who wrote the Tamil epic 'Silappadikaram' ('The Tale of the Anklet')?",
+    "options": [
+      "Ilango Adigal",
+      "Tolkappiyar",
+      "Tiruttakkadevar",
+      "Avvaiyar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ilango Adigal, a Jain prince-monk, composed Silappadikaram, telling the tragic story of Kannagi and Kovalan."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who authored the Tamil Buddhist epic 'Manimekalai', a sequel to Silappadikaram?",
+    "options": [
+      "Ilango Adigal",
+      "Chithalai Chathanar",
+      "Kambar",
+      "Nakkirar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chithalai Chathanar wrote Manimekalai, following the spiritual journey of Kovalan and Madhavi's daughter."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which is the earliest surviving work of Tamil grammar and poetics from the Sangam era?",
+    "options": [
+      "Ettuthokai",
+      "Pattuppattu",
+      "Tolkappiyam",
+      "Akananuru"
+    ],
+    "correctIndex": 2,
+    "explanation": "Attributed to Tolkappiyar, the Tolkappiyam codifies Tamil phonology, morphology, and classical poetic conventions."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who wrote 'Harshacharita', the biography of Emperor Harshavardhana?",
+    "options": [
+      "Kalhana",
+      "Ashvaghosha",
+      "Bhavabhuti",
+      "Banabhatta"
+    ],
+    "correctIndex": 3,
+    "explanation": "Banabhatta, the court poet of Harsha, composed Harshacharita as well as the prose romance Kadambari."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which chronicler authored 'Rajatarangini', a celebrated historical account of the kings of Kashmir?",
+    "options": [
+      "Kalhana",
+      "Bilhana",
+      "Sandhyakar Nandi",
+      "Vakpati"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kalhana completed the Sanskrit verse chronicle Rajatarangini ('River of Kings') in the 12th century CE."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who wrote the foundational Sanskrit grammar treatise 'Ashtadhyayi'?",
+    "options": [
+      "Patanjali",
+      "Panini",
+      "Katyayana",
+      "Amarasimha"
+    ],
+    "correctIndex": 1,
+    "explanation": "Panini composed the Ashtadhyayi ('Eight Chapters'), systematically formulating nearly 4,000 rules of Sanskrit grammar."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which scholar wrote 'Mahabhashya', the celebrated commentary on Panini's Ashtadhyayi?",
+    "options": [
+      "Panini",
+      "Bhartrihari",
+      "Patanjali",
+      "Hemachandra"
+    ],
+    "correctIndex": 2,
+    "explanation": "Patanjali wrote the Mahabhashya in the 2nd century BCE, expanding and defending Panini's grammatical rules."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which ancient Sanskrit treatise is regarded as the foundational text of Indian surgery?",
+    "options": [
+      "Charaka Samhita",
+      "Ashtanga Hridaya",
+      "Madhava Nidana",
+      "Sushruta Samhita"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Sushruta Samhita details hundreds of surgical procedures, including rhinoplasty, and surgical instruments."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored the Sanskrit political drama 'Mudrarakshasa' depicting the rise of Chandragupta Maurya?",
+    "options": [
+      "Vishakhadatta",
+      "Shudraka",
+      "Bhasa",
+      "Harshavardhana"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vishakhadatta wrote Mudrarakshasa, dramatizing Chanakya's diplomatic strategy to bring Rakshasa to Chandragupta's side."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the classic Sanskrit play 'Mrichchhakatika' ('The Little Clay Cart')?",
+    "options": [
+      "Kalidasa",
+      "Shudraka",
+      "Bhavabhuti",
+      "Banabhatta"
+    ],
+    "correctIndex": 1,
+    "explanation": "King Shudraka authored Mrichchhakatika, portraying the love between the merchant Charudatta and the courtesan Vasantasena."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who composed 'Buddhacharita', the earliest surviving poetic biography of Gautama Buddha?",
+    "options": [
+      "Nagarjuna",
+      "Vasubandhu",
+      "Ashvaghosha",
+      "Aryadeva"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ashvaghosha, a Buddhist poet-philosopher in Kanishka's court, composed Buddhacharita in classical Sanskrit."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which Kalidasa poem features an exiled Yaksha sending a message to his wife via a cloud?",
+    "options": [
+      "Raghuvamsha",
+      "Kumarasambhava",
+      "Ritusamhara",
+      "Meghaduta"
+    ],
+    "correctIndex": 3,
+    "explanation": "Meghaduta ('The Cloud Messenger') is a celebrated lyric poem by Kalidasa composed in the Mandakranta meter."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored 'Natyashastra', the ancient encyclopedic treatise on performing arts, drama, and dance?",
+    "options": [
+      "Bharata Muni",
+      "Abhinavagupta",
+      "Dandin",
+      "Vamana"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bharata Muni is traditionally credited with composing the Natyashastra, which outlines rasa theory and classical dramaturgy."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which Sanskrit poet wrote the devotional lyrical poem 'Gita Govinda' celebrating Radha and Krishna?",
+    "options": [
+      "Vidyapati",
+      "Jayadeva",
+      "Bilhana",
+      "Bhatti"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jayadeva, a 12th-century poet from Bengal/Odisha, composed the Gita Govinda in musical Sanskrit verse."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the ancient Sanskrit play 'Swapnavasavadatta'?",
+    "options": [
+      "Bhavabhuti",
+      "Shudraka",
+      "Bhasa",
+      "Kalidasa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bhasa, one of India's earliest known playwrights, composed Swapnavasavadatta ('The Dream of Vasavadatta')."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which 6th-century scholar composed the encyclopedic Sanskrit treatise 'Brihat Samhita'?",
+    "options": [
+      "Aryabhata",
+      "Brahmagupta",
+      "Bhaskara I",
+      "Varahamihira"
+    ],
+    "correctIndex": 3,
+    "explanation": "Varahamihira's Brihat Samhita covers astrology, astronomy, architecture, meteorology, and natural history."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who compiled the monumental 11th-century Sanskrit story collection 'Kathasaritsagara'?",
+    "options": [
+      "Somadeva",
+      "Gunadhya",
+      "Kshemendra",
+      "Dandin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Somadeva, a Kashmiri scholar, compiled Kathasaritsagara ('Ocean of the Streams of Stories') from older folk tales."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who authored the ancient Sanskrit lexicon 'Amarakosha'?",
+    "options": [
+      "Hemachandra",
+      "Amarasimha",
+      "Patanjali",
+      "Yaska"
+    ],
+    "correctIndex": 1,
+    "explanation": "Amarasimha, traditionally counted among the Navaratnas of Chandragupta II's court, compiled the Amarakosha thesaurus."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which of the following Sanskrit plays was written by Emperor Harshavardhana himself?",
+    "options": [
+      "Malavikagnimitram",
+      "Uttararamacharita",
+      "Ratnavali",
+      "Venisamhara"
+    ],
+    "correctIndex": 2,
+    "explanation": "Harshavardhana is traditionally credited with three Sanskrit plays: Ratnavali, Priyadarsika, and Nagananda."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the renowned Sanskrit drama 'Uttararamacharita' depicting the later life of Rama?",
+    "options": [
+      "Kalidasa",
+      "Bhasa",
+      "Magha",
+      "Bhavabhuti"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 8th-century playwright Bhavabhuti authored Uttararamacharita, admired for its deep portrayal of pathos (karuna rasa)."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "How many principal 'Mahapuranas' are recognized in Hindu tradition?",
+    "options": [
+      "18",
+      "12",
+      "16",
+      "24"
+    ],
+    "correctIndex": 0,
+    "explanation": "Traditional Sanskrit literature classifies 18 Mahapuranas, along with numerous Upapuranas."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored the 'Charaka Samhita', a foundational Sanskrit text on Ayurveda and internal medicine?",
+    "options": [
+      "Sushruta",
+      "Charaka",
+      "Vagbhata",
+      "Dhanvantari"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Charaka Samhita, revised by Charaka from Agnivesha's earlier work, is a pillar of classical Ayurvedic medicine."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which of the following belongs to the classical 'Five Great Epics' of Tamil literature?",
+    "options": [
+      "Kambaramayanam",
+      "Periyapuranam",
+      "Civaka Cintamani",
+      "Tiruvachakam"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Five Great Tamil Epics are Silappadikaram, Manimekalai, Civaka Cintamani, Valayapathi, and Kundalakesi."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote 'Akbarnama' and its third volume 'Ain-i-Akbari'?",
+    "options": [
+      "Faizi",
+      "Badauni",
+      "Firishta",
+      "Abul Fazl"
+    ],
+    "correctIndex": 3,
+    "explanation": "Abul Fazl, one of Akbar's Navaratnas, authored the official chronicle Akbarnama and its administrative survey Ain-i-Akbari."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "In which language did Mughal emperor Babur originally write his autobiography 'Baburnama'?",
+    "options": [
+      "Chagatai Turkic",
+      "Persian",
+      "Arabic",
+      "Urdu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Babur wrote his memoirs (Tuzuk-i-Baburi) in Chagatai Turkic; it was later translated into Persian during Akbar's reign."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored 'Humayun-nama', a vivid account of the reigns of Babur and Humayun?",
+    "options": [
+      "Hamida Banu Begum",
+      "Gulbadan Begum",
+      "Maham Anga",
+      "Jahanara Begum"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gulbadan Begum, Humayun's sister and Babur's daughter, wrote Humayun-nama at Emperor Akbar's request."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who wrote the Sufi epic poem 'Padmavat' in Awadhi in 1540?",
+    "options": [
+      "Tulsidas",
+      "Kabir",
+      "Malik Muhammad Jayasi",
+      "Raskhan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Malik Muhammad Jayasi composed Padmavat in Awadhi during the reign of Sher Shah Suri."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "In which language/dialect did Goswami Tulsidas compose 'Ramcharitmanas'?",
+    "options": [
+      "Braj Bhasha",
+      "Sanskrit",
+      "Maithili",
+      "Awadhi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tulsidas composed Ramcharitmanas in Awadhi in the 16th century, making the Ramayana widely accessible."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "What is the best-known compilation of the verses and dohas attributed to Sant Kabir?",
+    "options": [
+      "Bijak",
+      "Vinaya Patrika",
+      "Sursagar",
+      "Gyaneshwari"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Bijak is the principal anthology of Kabir's poems, compiled by his followers in the Kabirpanth tradition."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which medieval blind poet of the Bhakti movement composed the devotional work 'Sur Sagar'?",
+    "options": [
+      "Tulsidas",
+      "Surdas",
+      "Namdev",
+      "Ravidas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Surdas wrote Sur Sagar in Braj Bhasha, celebrating the childhood and deeds of Lord Krishna."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which medieval poet-musician of the Delhi Sultanate was famously called 'Tuti-e-Hind' ('Parrot of India')?",
+    "options": [
+      "Ziauddin Barani",
+      "Minhaj-i-Siraj",
+      "Amir Khusrau",
+      "Malik Muhammad Jayasi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Amir Khusrau served several Delhi Sultans and pioneered Hindavi verse, qawwali, and works like Tughlaqnama."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who composed the epic poem 'Prithviraj Raso' celebrating the Rajput king Prithviraj Chauhan?",
+    "options": [
+      "Jayanaka",
+      "Narpati Nalha",
+      "Sarangadeva",
+      "Chand Bardai"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chand Bardai, traditionally described as Prithviraj Chauhan's court poet, is credited with Prithviraj Raso."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the 11th-century Arabic treatise 'Kitab-ul-Hind' ('Tahqiq-i-Hind') on Indian culture and science?",
+    "options": [
+      "Al-Biruni",
+      "Ibn Battuta",
+      "Al-Masudi",
+      "Suleiman"
+    ],
+    "correctIndex": 0,
+    "explanation": "Al-Biruni traveled to India with Mahmud of Ghazni and wrote Kitab-ul-Hind after studying Sanskrit texts."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "What is the name of the famous travelogue written by the Moroccan traveler Ibn Battuta?",
+    "options": [
+      "Kitab-ul-Hind",
+      "Rihla",
+      "Muqaddimah",
+      "Tabaqat-i-Nasiri"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ibn Battuta's Rihla ('The Journey') vividly documents his travels through India during Muhammad bin Tughlaq's reign."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who authored the Persian historical chronicle 'Tarikh-i-Firoz Shahi' during the Delhi Sultanate?",
+    "options": [
+      "Amir Khusrau",
+      "Ibn Battuta",
+      "Ziauddin Barani",
+      "Abul Fazl"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ziauddin Barani wrote Tarikh-i-Firoz Shahi, chronicling the Delhi Sultanate from Balban through Firoz Shah Tughlaq."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which Persian poet wrote the epic 'Shahnama' ('Book of Kings')?",
+    "options": [
+      "Rumi",
+      "Omar Khayyam",
+      "Hafez",
+      "Firdausi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Firdausi composed the Shahnama, the monumental national epic of Greater Iran, completed around 1010 CE."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which Vijayanagara emperor personally authored the Telugu poetic masterpiece 'Amuktamalyada'?",
+    "options": [
+      "Krishnadevaraya",
+      "Devaraya II",
+      "Harihara I",
+      "Achyuta Deva Raya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Krishnadevaraya wrote Amuktamalyada in Telugu, narrating the story of the poet-saint Andal and Lord Ranganatha."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who composed the celebrated Tamil version of the Ramayana known as 'Ramavataram' (Kamba Ramayanam)?",
+    "options": [
+      "Ilango Adigal",
+      "Kambar",
+      "Pugazhendi",
+      "Ottakoothar"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 12th-century Chola-era poet Kambar composed Ramavataram, a landmark classic of Tamil literature."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the 'Padshahnama', the official illustrated chronicle of Shah Jahan's reign?",
+    "options": [
+      "Abul Fazl",
+      "Muhammad Salih",
+      "Abdul Hamid Lahori",
+      "Khafi Khan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Abdul Hamid Lahori, modeled on Abul Fazl, authored the Padshahnama documenting Shah Jahan's rule."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which 13th-century Marathi saint wrote 'Jnaneshwari', a famous commentary on the Bhagavad Gita?",
+    "options": [
+      "Tukaram",
+      "Eknath",
+      "Namdev",
+      "Sant Jnaneshwar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sant Jnaneshwar (Dnyaneshwar) composed the Bhavartha Dipika, popularly known as Jnaneshwari, in Marathi."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the Persian translation of the Mahabharata known as 'Razmnama' at Akbar's court?",
+    "options": [
+      "Naqib Khan and Badauni (team led under Akbar)",
+      "Abul Fazl alone",
+      "Amir Khusrau",
+      "Dara Shikoh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Akbar commissioned a translation bureau including Naqib Khan, Badauni, and Faizi to render the Mahabharata as the Razmnama."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which Mughal prince translated over fifty Upanishads into Persian under the title 'Sirr-i-Akbar'?",
+    "options": [
+      "Aurangzeb",
+      "Dara Shikoh",
+      "Murad Bakhsh",
+      "Shah Shuja"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dara Shikoh completed Sirr-i-Akbar ('The Great Secret') in 1657, introducing the Upanishads to Persian and later European readers."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which medieval Bhakti poetess from Rajasthan is celebrated for her passionate devotional songs dedicated to Lord Krishna?",
+    "options": [
+      "Andal",
+      "Akka Mahadevi",
+      "Mirabai",
+      "Lal Ded"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mirabai, a 16th-century Rajput princess, composed enduring bhajans expressing unwavering devotion to Krishna."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "For which collection of poems did Rabindranath Tagore win the 1913 Nobel Prize in Literature?",
+    "options": [
+      "Sonar Tori",
+      "Balaka",
+      "Chitra",
+      "Gitanjali"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tagore won the 1913 Nobel Prize in Literature for his profoundly sensitive English prose translation of Gitanjali ('Song Offerings')."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which Bankim Chandra Chatterjee novel contains India's national song 'Vande Mataram'?",
+    "options": [
+      "Anandamath",
+      "Kapalkundala",
+      "Durgeshnandini",
+      "Devi Chaudhurani"
+    ],
+    "correctIndex": 0,
+    "explanation": "Published in 1882, Anandamath depicts the Sannyasi Rebellion and introduced the hymn 'Vande Mataram'."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which Rabindranath Tagore novel is set against the backdrop of the Swadeshi movement in Bengal?",
+    "options": [
+      "Gora",
+      "Ghare-Baire",
+      "Chokher Bali",
+      "Char Adhyay"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ghare-Baire ('The Home and the World', 1916) explores nationalism and personal conflict through Bimala, Nikhilesh, and Sandip."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the classic Hindi-Urdu story 'Idgah' about young Hamid buying tongs (chimta) for his grandmother?",
+    "options": [
+      "Bhisham Sahni",
+      "Jaishankar Prasad",
+      "Munshi Premchand",
+      "Kamleshwar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Munshi Premchand's heartwarming short story 'Idgah' remains one of the best-loved works in Hindi literature."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the celebrated Bengali novel 'Devdas'?",
+    "options": [
+      "Bankim Chandra Chatterjee",
+      "Bibhutibhushan Bandyopadhyay",
+      "Rabindranath Tagore",
+      "Sarat Chandra Chattopadhyay"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sarat Chandra Chattopadhyay wrote Devdas in 1901 (published 1917), inspiring numerous Indian film adaptations."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored the iconic Bengali novel 'Pather Panchali', later adapted into a film by Satyajit Ray?",
+    "options": [
+      "Bibhutibhushan Bandyopadhyay",
+      "Tarashankar Bandyopadhyay",
+      "Manik Bandopadhyay",
+      "Sarat Chandra Chattopadhyay"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bibhutibhushan Bandyopadhyay published Pather Panchali in 1929, forming the first part of the Apu narrative."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "For which novel did R. K. Narayan win the first-ever Sahitya Akademi Award in English in 1960?",
+    "options": [
+      "Swami and Friends",
+      "The Guide",
+      "The Financial Expert",
+      "The Bachelor of Arts"
+    ],
+    "correctIndex": 1,
+    "explanation": "R. K. Narayan's 1958 novel The Guide, featuring Railway Raju, became the first English book to win the Sahitya Akademi Award."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who wrote the landmark 1935 social-realist novel 'Untouchable'?",
+    "options": [
+      "Raja Rao",
+      "R. K. Narayan",
+      "Mulk Raj Anand",
+      "Khushwant Singh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mulk Raj Anand's debut novel Untouchable depicts a single day in the life of Bakha, confronting caste oppression."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who authored 'Kanthapura' (1938), a pioneering Indian English novel about Gandhian nationalism in a South Indian village?",
+    "options": [
+      "Mulk Raj Anand",
+      "Bhabani Bhattacharya",
+      "G. V. Desani",
+      "Raja Rao"
+    ],
+    "correctIndex": 3,
+    "explanation": "Raja Rao wrote Kanthapura, narrated by an elderly village woman Achakka in a distinct Indianized English cadence."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which beloved Indian author wrote 'The Room on the Roof' and 'The Blue Umbrella'?",
+    "options": [
+      "Ruskin Bond",
+      "R. K. Narayan",
+      "Sudha Murty",
+      "Khushwant Singh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ruskin Bond wrote The Room on the Roof at age 17; many of his stories are set in the hills of Mussoorie and Dehradun."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who won the 1997 Booker Prize for her debut novel 'The God of Small Things'?",
+    "options": [
+      "Kiran Desai",
+      "Arundhati Roy",
+      "Anita Desai",
+      "Jhumpa Lahiri"
+    ],
+    "correctIndex": 1,
+    "explanation": "Arundhati Roy became the first Indian citizen to win the Booker Prize for her Kerala-set novel The God of Small Things."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote 'Midnight's Children', which won the Booker Prize in 1981?",
+    "options": [
+      "Vikram Seth",
+      "Rohinton Mistry",
+      "Salman Rushdie",
+      "Amitav Ghosh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Salman Rushdie's Midnight's Children later won both the 'Booker of Bookers' (1993) and 'Best of the Booker' (2008)."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who authored the sprawling 1993 Indian English novel 'A Suitable Boy'?",
+    "options": [
+      "Amitav Ghosh",
+      "Salman Rushdie",
+      "Upamanyu Chatterjee",
+      "Vikram Seth"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vikram Seth's A Suitable Boy follows four families in post-Independence India and is one of the longest single-volume English novels."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who wrote the historical 'Ibis Trilogy', beginning with the novel 'Sea of Poppies'?",
+    "options": [
+      "Amitav Ghosh",
+      "Vikram Chandra",
+      "Rohinton Mistry",
+      "Chitra Banerjee Divakaruni"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amitav Ghosh's Ibis Trilogy (Sea of Poppies, River of Smoke, Flood of Fire) traces the 19th-century opium trade."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which Indian-American author won the 2000 Pulitzer Prize for Fiction for 'Interpreter of Maladies'?",
+    "options": [
+      "Bharati Mukherjee",
+      "Jhumpa Lahiri",
+      "Kiran Desai",
+      "Chitra Banerjee Divakaruni"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jhumpa Lahiri won the Pulitzer Prize for her debut short-story collection Interpreter of Maladies (1999)."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored the acclaimed novel 'A Fine Balance', set in India during the 1975–77 Emergency?",
+    "options": [
+      "Bapsi Sidhwa",
+      "Vikram Seth",
+      "Rohinton Mistry",
+      "Nayantara Sahgal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rohinton Mistry's A Fine Balance (1995) was shortlisted for the Booker Prize and depicts four strangers in Mumbai."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the haunting 1956 Partition novel 'Train to Pakistan'?",
+    "options": [
+      "Bhisham Sahni",
+      "Saadat Hasan Manto",
+      "Amrita Pritam",
+      "Khushwant Singh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Khushwant Singh's Train to Pakistan is set in the fictional border village of Mano Majra during the 1947 Partition."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who authored the iconic Hindi poetry collection 'Madhushala' (1935)?",
+    "options": [
+      "Sumitranandan Pant",
+      "Harivansh Rai Bachchan",
+      "Ramdhari Singh Dinkar",
+      "Maithili Sharan Gupt"
+    ],
+    "correctIndex": 1,
+    "explanation": "Harivansh Rai Bachchan wrote Madhushala ('The House of Wine'), a hallmark of the Halavad movement in Hindi poetry."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "For which poetry collection did Mahadevi Verma win the 1982 Jnanpith Award?",
+    "options": [
+      "Nihar",
+      "Rashmi",
+      "Yama",
+      "Deep Shikha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mahadevi Verma, a pillar of Chhayavaad poetry, received the Jnanpith Award for Yama, which compiles four earlier collections."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who became the first Hindi writer to win the Jnanpith Award (1968) for 'Chidambara'?",
+    "options": [
+      "Ramdhari Singh Dinkar",
+      "Jaishankar Prasad",
+      "Suryakant Tripathi Nirala",
+      "Sumitranandan Pant"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sumitranandan Pant won the fourth Jnanpith Award in 1968 for his poetry anthology Chidambara."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who composed the celebrated Hindi epic poem 'Kamayani'?",
+    "options": [
+      "Jaishankar Prasad",
+      "Maithili Sharan Gupt",
+      "Sumitranandan Pant",
+      "Sohan Lal Dwivedi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jaishankar Prasad's Kamayani (1936) is considered a pinnacle of Chhayavaad Hindi poetry."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which Hindi poet authored the famous narrative epics 'Rashmirathi' and 'Urvashi'?",
+    "options": [
+      "Makhanlal Chaturvedi",
+      "Ramdhari Singh Dinkar",
+      "Subhadra Kumari Chauhan",
+      "Gopaldas Neeraj"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ramdhari Singh 'Dinkar' won the 1972 Jnanpith Award for Urvashi and is celebrated as a Rashtrakavi."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who wrote the iconic patriotic Hindi poem 'Jhansi Ki Rani'?",
+    "options": [
+      "Mahadevi Verma",
+      "Sarojini Naidu",
+      "Subhadra Kumari Chauhan",
+      "Amrita Pritam"
+    ],
+    "correctIndex": 2,
+    "explanation": "Subhadra Kumari Chauhan composed 'Jhansi Ki Rani' ('Khoob ladi mardani...'), honoring Rani Lakshmibai."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the Kannada epic 'Sri Ramayana Darshanam', which won the Jnanpith Award in 1967?",
+    "options": [
+      "D. R. Bendre",
+      "Shivaram Karanth",
+      "U. R. Ananthamurthy",
+      "Kuvempu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kuvempu (K. V. Puttappa) became the first Kannada author to receive the Jnanpith Award for Sri Ramayana Darshanam."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which Telugu writer won the 1970 Jnanpith Award for 'Ramayana Kalpavrikshamu'?",
+    "options": [
+      "Viswanatha Satyanarayana",
+      "C. Narayana Reddy",
+      "Ravuri Bharadwaja",
+      "Sri Sri"
+    ],
+    "correctIndex": 0,
+    "explanation": "Viswanatha Satyanarayana, known as 'Kavi Samrat', was the first Telugu recipient of the Jnanpith Award."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote 'The Great Indian Novel', which retells the Mahabharata as a satire of modern Indian politics?",
+    "options": [
+      "Pavan Varma",
+      "Shashi Tharoor",
+      "Ramachandra Guha",
+      "Gurcharan Das"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shashi Tharoor's 1989 debut novel recasts Mahabharata characters as figures from India's freedom struggle."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which Shashi Tharoor non-fiction book critiques the economic and institutional legacy of British rule in India?",
+    "options": [
+      "Pax Indica",
+      "Why I Am a Hindu",
+      "An Era of Darkness",
+      "India: From Midnight to the Millennium"
+    ],
+    "correctIndex": 2,
+    "explanation": "An Era of Darkness (2016) expanded on Tharoor's viral 2015 Oxford Union debate speech on British colonialism."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who authored the acclaimed book 'The Argumentative Indian'?",
+    "options": [
+      "Jagdish Bhagwati",
+      "Raghuram Rajan",
+      "Abhijit Banerjee",
+      "Amartya Sen"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nobel laureate economist Amartya Sen published The Argumentative Indian in 2005, examining India's tradition of public debate."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who won the 2008 Man Booker Prize for 'The White Tiger'?",
+    "options": [
+      "Aravind Adiga",
+      "Jeet Thayil",
+      "Rohinton Mistry",
+      "Vikram Chandra"
+    ],
+    "correctIndex": 0,
+    "explanation": "Aravind Adiga won the Booker Prize for his debut novel narrated by driver Balram Halwai."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who won the 2006 Man Booker Prize for 'The Inheritance of Loss'?",
+    "options": [
+      "Anita Desai",
+      "Kiran Desai",
+      "Arundhati Roy",
+      "Jhumpa Lahiri"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kiran Desai, daughter of novelist Anita Desai, won for her novel set partly in Kalimpong and New York."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which Indian-origin Nobel laureate wrote the classic novel 'A House for Mr Biswas'?",
+    "options": [
+      "Salman Rushdie",
+      "Amitav Ghosh",
+      "V. S. Naipaul",
+      "Vikram Seth"
+    ],
+    "correctIndex": 2,
+    "explanation": "V. S. Naipaul, who won the 1971 Booker Prize and 2001 Nobel Prize in Literature, drew on his father's life for the novel."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the pioneering Bengali play 'Nil Darpan' exposing the exploitation of indigo farmers?",
+    "options": [
+      "Girish Chandra Ghosh",
+      "Michael Madhusudan Dutt",
+      "Rabindranath Tagore",
+      "Dinabandhu Mitra"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dinabandhu Mitra's 1860 play Nil Darpan ('The Indigo Mirror') sparked widespread awareness of the Indigo Revolt."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who authored the Hindi regional (anchalik) masterpiece 'Maila Aanchal' (1954)?",
+    "options": [
+      "Phanishwar Nath Renu",
+      "Nagarjun",
+      "Shrilal Shukla",
+      "Rahi Masoom Raza"
+    ],
+    "correctIndex": 0,
+    "explanation": "Phanishwar Nath Renu set Maila Aanchal in the village of Maryganj in Purnia district, Bihar."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which Indian author wrote the biting political satire 'Raag Darbari' (1968)?",
+    "options": [
+      "Harishankar Parsai",
+      "Shrilal Shukla",
+      "Sharad Joshi",
+      "Mannu Bhandari"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shrilal Shukla won the Sahitya Akademi Award for Raag Darbari, satirizing rural politics in post-Independence India."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who wrote the celebrated Bengali novel 'Hajar Churashir Maa' ('Mother of 1084')?",
+    "options": [
+      "Ashapurna Devi",
+      "Nabaneeta Dev Sen",
+      "Mahasweta Devi",
+      "Ismat Chughtai"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mahasweta Devi, a 1996 Jnanpith laureate, wrote Mother of 1084 about a mother confronting her son's death in the Naxalite era."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who authored the landmark Malayalam novel 'Khasakkinte Itihasam' ('The Legends of Khasak')?",
+    "options": [
+      "Vaikom Muhammad Basheer",
+      "Thakazhi Sivasankara Pillai",
+      "M. T. Vasudevan Nair",
+      "O. V. Vijayan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Published in 1969, O. V. Vijayan's Khasakkinte Itihasam revolutionized modern Malayalam fiction."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the Marathi epic novel 'Mrityunjaya', retelling the Mahabharata from Karna's perspective?",
+    "options": [
+      "Shivaji Sawant",
+      "Ranjit Desai",
+      "V. S. Khandekar",
+      "P. L. Deshpande"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shivaji Sawant's Mrityunjaya (1967) is widely hailed as one of the finest character studies in Marathi literature."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which Indian poetess, nicknamed the 'Nightingale of India', published 'The Golden Threshold' in 1905?",
+    "options": [
+      "Toru Dutt",
+      "Sarojini Naidu",
+      "Kamala Das",
+      "Mahadevi Verma"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sarojini Naidu's debut poetry collection The Golden Threshold won international acclaim for its lyrical imagery."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the celebrated Bengali epic poem 'Meghnad Badh Kavya' in blank verse?",
+    "options": [
+      "Rabindranath Tagore",
+      "Kazi Nazrul Islam",
+      "Michael Madhusudan Dutt",
+      "Iswar Chandra Vidyasagar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Michael Madhusudan Dutt introduced blank verse (amitrakshar chhanda) to Bengali literature in Meghnad Badh Kavya (1861)."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored the famous Urdu/Punjabi Partition poem 'Ajj Aakhaan Waris Shah Nu'?",
+    "options": [
+      "Faiz Ahmed Faiz",
+      "Shiv Kumar Batalvi",
+      "Surjit Patar",
+      "Amrita Pritam"
+    ],
+    "correctIndex": 3,
+    "explanation": "Amrita Pritam composed this anguished elegy in 1947, invoking the Sufi poet Waris Shah over the horrors of Partition."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the poignant Urdu short story 'Toba Tek Singh', satirizing the Partition of India?",
+    "options": [
+      "Saadat Hasan Manto",
+      "Ismat Chughtai",
+      "Krishan Chander",
+      "Rajinder Singh Bedi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Saadat Hasan Manto's 1955 story follows asylum inmate Bishan Singh caught in the absurdity of redrawing borders."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored the classic novel 'In Custody', later adapted into a Merchant-Ivory film?",
+    "options": [
+      "Kiran Desai",
+      "Anita Desai",
+      "Shashi Deshpande",
+      "Bapsi Sidhwa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Anita Desai's 1984 Booker-shortlisted novel follows a Hindi lecturer who tries to interview an aging Urdu poet."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which revolutionary poet wrote 'Kuyil Pattu' and 'Panchali Sabatham' in modern Tamil?",
+    "options": [
+      "Bharathidasan",
+      "Namakkal Kavignar",
+      "Subramania Bharati",
+      "Kalki Krishnamurthy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Subramania Bharati ('Mahakavi') inspired the freedom struggle and revitalized modern Tamil poetry."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the classic Tamil historical novel 'Ponniyin Selvan'?",
+    "options": [
+      "Sandilyan",
+      "Akilan",
+      "Jayakanthan",
+      "Kalki Krishnamurthy"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kalki (R. Krishnamurthy) serialized Ponniyin Selvan in the early 1950s, depicting the Chola dynasty."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "What is the title of Mahatma Gandhi's autobiography?",
+    "options": [
+      "The Story of My Experiments with Truth",
+      "Hind Swaraj",
+      "My Early Life",
+      "Truth and Non-Violence"
+    ],
+    "correctIndex": 0,
+    "explanation": "Originally written in Gujarati (Satya Na Prayogo), it covers Gandhi's life from childhood up to 1921."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who wrote the autobiographical work 'Waiting for a Visa'?",
+    "options": [
+      "Jyotirao Phule",
+      "B. R. Ambedkar",
+      "Periyar",
+      "Kanshi Ram"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dr. B. R. Ambedkar wrote Waiting for a Visa around 1935–36, recounting his personal experiences with untouchability."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored the political book 'The Indian Struggle' (1935)?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Bhagat Singh",
+      "Subhas Chandra Bose",
+      "Dadabhai Naoroji"
+    ],
+    "correctIndex": 2,
+    "explanation": "Subhas Chandra Bose wrote The Indian Struggle while in Europe, analyzing the independence movement from 1920 to 1942."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the famous autobiographical account 'India Wins Freedom'?",
+    "options": [
+      "C. Rajagopalachari",
+      "Sardar Vallabhbhai Patel",
+      "J. B. Kripalani",
+      "Maulana Abul Kalam Azad"
+    ],
+    "correctIndex": 3,
+    "explanation": "Maulana Abul Kalam Azad, India's first Education Minister, dictated India Wins Freedom to Humayun Kabir."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Whose autobiography is titled 'Long Walk to Freedom'?",
+    "options": [
+      "Nelson Mandela",
+      "Desmond Tutu",
+      "Barack Obama",
+      "Martin Luther King Jr."
+    ],
+    "correctIndex": 0,
+    "explanation": "Published in 1994, Long Walk to Freedom chronicles Nelson Mandela's life, anti-apartheid struggle, and 27 years in prison."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who co-authored the memoir 'I Am Malala'?",
+    "options": [
+      "Greta Thunberg",
+      "Malala Yousafzai",
+      "Nadia Murad",
+      "Shirin Ebadi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Malala Yousafzai co-wrote I Am Malala with Christina Lamb, recounting her advocacy for girls' education."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "What is the title of Sachin Tendulkar's autobiography?",
+    "options": [
+      "Straight from the Heart",
+      "Sunny Days",
+      "Playing It My Way",
+      "A Century Is Not Enough"
+    ],
+    "correctIndex": 2,
+    "explanation": "Playing It My Way (2014) was co-authored by Sachin Tendulkar and Boria Majumdar."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Whose autobiography is titled 'The Race of My Life'?",
+    "options": [
+      "P. T. Usha",
+      "Neeraj Chopra",
+      "Abhinav Bindra",
+      "Milkha Singh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Milkha Singh, the 'Flying Sikh', co-wrote The Race of My Life with his daughter Sonia Sanwalka."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the autobiography 'Unbreakable'?",
+    "options": [
+      "Mary Kom",
+      "Saina Nehwal",
+      "P. V. Sindhu",
+      "Sakshi Malik"
+    ],
+    "correctIndex": 0,
+    "explanation": "Six-time world boxing champion M. C. Mary Kom authored Unbreakable (2013) with Dina Serto."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which former US President published the memoir 'A Promised Land' in 2020?",
+    "options": [
+      "Bill Clinton",
+      "Barack Obama",
+      "George W. Bush",
+      "Jimmy Carter"
+    ],
+    "correctIndex": 1,
+    "explanation": "Barack Obama's A Promised Land covers his early political career through the first term of his presidency."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who wrote the bestselling 2018 memoir 'Becoming'?",
+    "options": [
+      "Hillary Clinton",
+      "Kamala Harris",
+      "Michelle Obama",
+      "Condoleezza Rice"
+    ],
+    "correctIndex": 2,
+    "explanation": "Former US First Lady Michelle Obama chronicles her upbringing in Chicago and years in the White House in Becoming."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which Indian Olympic gold medalist authored the autobiography 'A Shot at History'?",
+    "options": [
+      "Abhinav Bindra",
+      "Neeraj Chopra",
+      "Gagan Narang",
+      "Rajyavardhan Singh Rathore"
+    ],
+    "correctIndex": 0,
+    "explanation": "Abhinav Bindra co-wrote A Shot at History (2011) with Rohit Brijnath after winning gold at Beijing 2008."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which renowned Indian ornithologist authored the autobiography 'The Fall of a Sparrow'?",
+    "options": [
+      "Jim Corbett",
+      "Kailash Sankhala",
+      "M. Krishnan",
+      "Salim Ali"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dr. Salim Ali, the 'Birdman of India', named his 1985 autobiography after the sparrow shooting that sparked his interest in birds."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the four-volume Hindi autobiography beginning with 'Kya Bhooloon Kya Yaad Karoon'?",
+    "options": [
+      "Harivansh Rai Bachchan",
+      "Premchand",
+      "Dharmavir Bharati",
+      "Nirmal Verma"
+    ],
+    "correctIndex": 0,
+    "explanation": "Harivansh Rai Bachchan's celebrated four-part autobiography won the first Saraswati Samman in 1991."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which Indian writer titled his candid 2002 autobiography 'Truth, Love and a Little Malice'?",
+    "options": [
+      "Khushwant Singh",
+      "R. K. Narayan",
+      "Nirad C. Chaudhuri",
+      "Dom Moraes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Khushwant Singh's witty autobiography reflects on journalism, literature, and post-Independence India."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which 1951 book by Nirad C. Chaudhuri is a famous autobiographical memoir of colonial Bengal?",
+    "options": [
+      "A Passage to England",
+      "The Autobiography of an Unknown Indian",
+      "Thy Hand, Great Anarch!",
+      "The Continent of Circe"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Autobiography of an Unknown Indian sparked controversy and acclaim for its intricate portrait of colonial India."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which Shakespearean tragedy features the Danish prince who declares 'To be, or not to be'?",
+    "options": [
+      "Macbeth",
+      "Othello",
+      "Hamlet",
+      "King Lear"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hamlet delivers the iconic soliloquy in Act 3, Scene 1 of William Shakespeare's Hamlet."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the novel 'A Tale of Two Cities', set in London and Paris during the French Revolution?",
+    "options": [
+      "Victor Hugo",
+      "William Thackeray",
+      "Thomas Hardy",
+      "Charles Dickens"
+    ],
+    "correctIndex": 3,
+    "explanation": "Charles Dickens serialized A Tale of Two Cities in 1859, opening with 'It was the best of times, it was the worst of times'."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who authored the classic novel 'Pride and Prejudice'?",
+    "options": [
+      "Jane Austen",
+      "Charlotte Brontë",
+      "Emily Brontë",
+      "Louisa May Alcott"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jane Austen published Pride and Prejudice in 1813, chronicling the evolving relationship between Elizabeth Bennet and Mr. Darcy."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the Gothic novel 'Wuthering Heights'?",
+    "options": [
+      "Charlotte Brontë",
+      "Emily Brontë",
+      "Anne Brontë",
+      "Mary Shelley"
+    ],
+    "correctIndex": 1,
+    "explanation": "Emily Brontë published her sole novel, Wuthering Heights, in 1847 under the pen name Ellis Bell."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who wrote the 1847 novel 'Jane Eyre'?",
+    "options": [
+      "Emily Brontë",
+      "Jane Austen",
+      "Charlotte Brontë",
+      "George Eliot"
+    ],
+    "correctIndex": 2,
+    "explanation": "Charlotte Brontë originally published Jane Eyre under the pseudonym Currer Bell."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which George Orwell novel portrays a totalitarian society watched over by 'Big Brother'?",
+    "options": [
+      "Animal Farm",
+      "Brave New World",
+      "Fahrenheit 451",
+      "Nineteen Eighty-Four"
+    ],
+    "correctIndex": 3,
+    "explanation": "Published in 1949, Orwell's Nineteen Eighty-Four introduced concepts like 'Newspeak', 'doublethink', and 'Big Brother'."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the satirical allegorical novella 'Animal Farm'?",
+    "options": [
+      "George Orwell",
+      "Aldous Huxley",
+      "William Golding",
+      "Kurt Vonnegut"
+    ],
+    "correctIndex": 0,
+    "explanation": "George Orwell's 1945 novella satirizes the Russian Revolution and the rise of Stalinism through farm animals."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored the 1932 dystopian novel 'Brave New World'?",
+    "options": [
+      "George Orwell",
+      "Aldous Huxley",
+      "H. G. Wells",
+      "Ray Bradbury"
+    ],
+    "correctIndex": 1,
+    "explanation": "Aldous Huxley imagined a futuristic World State conditioned through genetic engineering and the drug soma."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the monumental Russian novel 'War and Peace'?",
+    "options": [
+      "Fyodor Dostoevsky",
+      "Anton Chekhov",
+      "Leo Tolstoy",
+      "Ivan Turgenev"
+    ],
+    "correctIndex": 2,
+    "explanation": "Leo Tolstoy published War and Peace in full in 1869, depicting Russian society during the Napoleonic era."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored the psychological novel 'Crime and Punishment'?",
+    "options": [
+      "Leo Tolstoy",
+      "Nikolai Gogol",
+      "Maxim Gorky",
+      "Fyodor Dostoevsky"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fyodor Dostoevsky published Crime and Punishment in 1866, following the moral torment of student Rodion Raskolnikov."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the French classic 'Les Misérables'?",
+    "options": [
+      "Victor Hugo",
+      "Alexandre Dumas",
+      "Émile Zola",
+      "Gustave Flaubert"
+    ],
+    "correctIndex": 0,
+    "explanation": "Victor Hugo's 1862 epic follows former convict Jean Valjean in 19th-century France."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored 'The Count of Monte Cristo' and 'The Three Musketeers'?",
+    "options": [
+      "Victor Hugo",
+      "Alexandre Dumas",
+      "Jules Verne",
+      "Honoré de Balzac"
+    ],
+    "correctIndex": 1,
+    "explanation": "Alexandre Dumas père wrote both wildly popular French adventure classics in the 1840s."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote 'Moby-Dick', the epic tale of the white whale?",
+    "options": [
+      "Jack London",
+      "Nathaniel Hawthorne",
+      "Herman Melville",
+      "Edgar Allan Poe"
+    ],
+    "correctIndex": 2,
+    "explanation": "Herman Melville published Moby-Dick in 1851; it is narrated by Ishmael aboard Captain Ahab's whaling ship Pequod."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who authored 'Adventures of Huckleberry Finn'?",
+    "options": [
+      "Herman Melville",
+      "Ernest Hemingway",
+      "O. Henry",
+      "Mark Twain"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mark Twain published the novel in 1884, following Huck and Jim as they travel down the Mississippi River."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the Pulitzer Prize-winning novella 'The Old Man and the Sea'?",
+    "options": [
+      "Ernest Hemingway",
+      "John Steinbeck",
+      "William Faulkner",
+      "F. Scott Fitzgerald"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ernest Hemingway's 1952 novella about Cuban fisherman Santiago contributed directly to his 1954 Nobel Prize."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who wrote 'The Grapes of Wrath', chronicling the Joad family during the Great Depression?",
+    "options": [
+      "Sinclair Lewis",
+      "John Steinbeck",
+      "Theodore Dreiser",
+      "Upton Sinclair"
+    ],
+    "correctIndex": 1,
+    "explanation": "John Steinbeck won the 1940 Pulitzer Prize for Fiction for The Grapes of Wrath (1939)."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who authored the Jazz Age classic 'The Great Gatsby' (1925)?",
+    "options": [
+      "Ernest Hemingway",
+      "T. S. Eliot",
+      "F. Scott Fitzgerald",
+      "Edith Wharton"
+    ],
+    "correctIndex": 2,
+    "explanation": "F. Scott Fitzgerald narrated Jay Gatsby's pursuit of Daisy Buchanan through Nick Carraway."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "In which Franz Kafka novella does Gregor Samsa wake up transformed into a giant insect?",
+    "options": [
+      "The Trial",
+      "The Castle",
+      "Amerika",
+      "The Metamorphosis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Published in 1915, Kafka's The Metamorphosis explores alienation, guilt, and absurdity."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who wrote the magical-realist masterpiece 'One Hundred Years of Solitude'?",
+    "options": [
+      "Gabriel García Márquez",
+      "Jorge Luis Borges",
+      "Mario Vargas Llosa",
+      "Isabel Allende"
+    ],
+    "correctIndex": 0,
+    "explanation": "Colombian Nobel laureate Gabriel García Márquez chronicled seven generations of the Buendía family in Macondo."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who authored the Spanish classic 'Don Quixote'?",
+    "options": [
+      "Lope de Vega",
+      "Miguel de Cervantes",
+      "Federico García Lorca",
+      "Pablo Neruda"
+    ],
+    "correctIndex": 1,
+    "explanation": "Miguel de Cervantes published Part I in 1605; it is widely considered the first modern European novel."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which ancient Greek poet is traditionally credited with composing 'The Iliad' and 'The Odyssey'?",
+    "options": [
+      "Sophocles",
+      "Euripides",
+      "Homer",
+      "Hesiod"
+    ],
+    "correctIndex": 2,
+    "explanation": "Homer's two epics tell of the Trojan War and Odysseus's decade-long journey home to Ithaca."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which Italian poet wrote 'The Divine Comedy' ('Inferno', 'Purgatorio', 'Paradiso')?",
+    "options": [
+      "Petrarch",
+      "Boccaccio",
+      "Virgil",
+      "Dante Alighieri"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dante Alighieri completed The Divine Comedy in the early 14th century, shaping the literary Italian language."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the 1818 Gothic science-fiction novel 'Frankenstein; or, The Modern Prometheus'?",
+    "options": [
+      "Mary Shelley",
+      "Bram Stoker",
+      "Robert Louis Stevenson",
+      "Ann Radcliffe"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mary Shelley conceived Frankenstein at age 18 during a famous rainy summer at Lake Geneva."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who authored 'The Jungle Book' featuring Mowgli, Baloo, and Bagheera?",
+    "options": [
+      "Jim Corbett",
+      "Rudyard Kipling",
+      "Ruskin Bond",
+      "Roald Dahl"
+    ],
+    "correctIndex": 1,
+    "explanation": "Born in Bombay, Rudyard Kipling published The Jungle Book in 1894, drawing inspiration from Indian forests."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which British novelist wrote 'Murder on the Orient Express' and 'And Then There Were None'?",
+    "options": [
+      "Arthur Conan Doyle",
+      "Dorothy L. Sayers",
+      "Agatha Christie",
+      "P. D. James"
+    ],
+    "correctIndex": 2,
+    "explanation": "Agatha Christie is the best-selling fiction author of all time, famous for detectives Hercule Poirot and Miss Marple."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who created the fictional detective Sherlock Holmes?",
+    "options": [
+      "Agatha Christie",
+      "G. K. Chesterton",
+      "Edgar Allan Poe",
+      "Arthur Conan Doyle"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sir Arthur Conan Doyle introduced Sherlock Holmes and Dr. Watson in the 1887 novel A Study in Scarlet."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who authored 'The Hobbit' and 'The Lord of the Rings'?",
+    "options": [
+      "J. R. R. Tolkien",
+      "C. S. Lewis",
+      "George R. R. Martin",
+      "Ursula K. Le Guin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oxford professor J. R. R. Tolkien crafted Middle-earth, its lore, and constructed languages for these fantasy epics."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "What is the title of the first novel in J. K. Rowling's 'Harry Potter' series (UK title)?",
+    "options": [
+      "Harry Potter and the Chamber of Secrets",
+      "Harry Potter and the Philosopher's Stone",
+      "Harry Potter and the Prisoner of Azkaban",
+      "Harry Potter and the Goblet of Fire"
+    ],
+    "correctIndex": 1,
+    "explanation": "Published in the UK in 1997, it was retitled Harry Potter and the Sorcerer's Stone for the US market."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the Pulitzer Prize-winning novel 'To Kill a Mockingbird' (1960)?",
+    "options": [
+      "Truman Capote",
+      "Maya Angelou",
+      "Harper Lee",
+      "Toni Morrison"
+    ],
+    "correctIndex": 2,
+    "explanation": "Harper Lee's classic follows young Scout Finch and her father, lawyer Atticus Finch, in Maycomb, Alabama."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored the coming-of-age novel 'The Catcher in the Rye'?",
+    "options": [
+      "Jack Kerouac",
+      "John Updike",
+      "Richard Yates",
+      "J. D. Salinger"
+    ],
+    "correctIndex": 3,
+    "explanation": "J. D. Salinger published The Catcher in the Rye in 1951, narrated by the disillusioned teenager Holden Caulfield."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote 'Alice's Adventures in Wonderland'?",
+    "options": [
+      "Lewis Carroll",
+      "J. M. Barrie",
+      "Roald Dahl",
+      "A. A. Milne"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lewis Carroll (pen name of mathematician Charles Lutwidge Dodgson) published the whimsical classic in 1865."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored the 1726 satirical adventure novel 'Gulliver's Travels'?",
+    "options": [
+      "Daniel Defoe",
+      "Jonathan Swift",
+      "Henry Fielding",
+      "Samuel Richardson"
+    ],
+    "correctIndex": 1,
+    "explanation": "Anglo-Irish satirist Jonathan Swift wrote Gulliver's Travels, depicting voyages to Lilliput, Brobdingnag, Laputa, and more."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote 'Robinson Crusoe', often cited as one of the earliest English novels?",
+    "options": [
+      "Jonathan Swift",
+      "Robert Louis Stevenson",
+      "Daniel Defoe",
+      "Walter Scott"
+    ],
+    "correctIndex": 2,
+    "explanation": "Daniel Defoe published Robinson Crusoe in 1719, telling of a castaway marooned on a remote island for 28 years."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which is the only novel written by Irish playwright and wit Oscar Wilde?",
+    "options": [
+      "The Picture of Dorian Gray",
+      "The Importance of Being Earnest",
+      "The Canterville Ghost",
+      "Lady Windermere's Fan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Published in full in 1891, The Picture of Dorian Gray depicts a man who stays young while his portrait ages."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who wrote the landmark French realist novel 'Madame Bovary' (1856)?",
+    "options": [
+      "Émile Zola",
+      "Gustave Flaubert",
+      "Stendhal",
+      "Guy de Maupassant"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gustave Flaubert's Madame Bovary famously faced an obscenity trial before becoming a cornerstone of realist fiction."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who authored the acclaimed African classic 'Things Fall Apart' (1958)?",
+    "options": [
+      "Wole Soyinka",
+      "Ngũgĩ wa Thiong'o",
+      "Chinua Achebe",
+      "Nadine Gordimer"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nigerian novelist Chinua Achebe portrayed pre-colonial Igbo society and British colonialism through Okonkwo's story."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the 17th-century English epic poem 'Paradise Lost'?",
+    "options": [
+      "William Shakespeare",
+      "Alexander Pope",
+      "Geoffrey Chaucer",
+      "John Milton"
+    ],
+    "correctIndex": 3,
+    "explanation": "John Milton dictated Paradise Lost after losing his sight, recounting the Fall of Man in blank verse."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the beloved French novella 'The Little Prince'?",
+    "options": [
+      "Albert Camus",
+      "Antoine de Saint-Exupéry",
+      "Jean-Paul Sartre",
+      "Marcel Proust"
+    ],
+    "correctIndex": 1,
+    "explanation": "Aviator and writer Antoine de Saint-Exupéry published and illustrated Le Petit Prince in 1943."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which 1959 novel by German author Günter Grass centers on Oskar Matzerath, who stops growing at age three?",
+    "options": [
+      "The Tin Drum",
+      "All Quiet on the Western Front",
+      "The Magic Mountain",
+      "Siddhartha"
+    ],
+    "correctIndex": 0,
+    "explanation": "Günter Grass won the 1999 Nobel Prize in Literature; The Tin Drum is his most famous novel."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the famous 1859 scientific book 'On the Origin of Species'?",
+    "options": [
+      "Charles Darwin",
+      "Gregor Mendel",
+      "Alfred Russel Wallace",
+      "Isaac Newton"
+    ],
+    "correctIndex": 0,
+    "explanation": "Charles Darwin introduced the scientific theory of evolution by natural selection in this landmark work."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who created the iconic Bengali detective character 'Feluda' (Pradosh C. Mitter)?",
+    "options": [
+      "Sharadindu Bandyopadhyay",
+      "Sunil Gangopadhyay",
+      "Satyajit Ray",
+      "Samaresh Basu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Filmmaker and writer Satyajit Ray introduced Feluda in 1965 in the magazine Sandesh."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who created the fictional Bengali 'truth-seeker' detective Byomkesh Bakshi?",
+    "options": [
+      "Satyajit Ray",
+      "Nihar Ranjan Gupta",
+      "Hemendra Kumar Roy",
+      "Sharadindu Bandyopadhyay"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sharadindu Bandyopadhyay introduced Byomkesh Bakshi in 1932; he prefers the title 'Satyanweshi' (truth-seeker)."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which Victorian author used the pen name 'George Eliot'?",
+    "options": [
+      "Mary Ann Evans",
+      "Charlotte Brontë",
+      "Virginia Woolf",
+      "George Sand"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mary Ann Evans wrote Middlemarch and The Mill on the Floss under the male pen name George Eliot."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "What was the real name of the celebrated American author 'Mark Twain'?",
+    "options": [
+      "William Sydney Porter",
+      "Samuel Langhorne Clemens",
+      "Eric Arthur Blair",
+      "Charles Lutwidge Dodgson"
+    ],
+    "correctIndex": 1,
+    "explanation": "Samuel Clemens took his pen name from a Mississippi riverboat depth call meaning 'two fathoms deep'."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which British author wrote under the pen name 'George Orwell'?",
+    "options": [
+      "Aldous Huxley",
+      "Hector Hugh Munro",
+      "Eric Arthur Blair",
+      "Arthur Charles Clarke"
+    ],
+    "correctIndex": 2,
+    "explanation": "Born in Motihari, India, Eric Arthur Blair adopted the name George Orwell from the River Orwell in Suffolk."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "What was the real name of the short-story master 'O. Henry'?",
+    "options": [
+      "Samuel Clemens",
+      "Ambrose Bierce",
+      "Theodor Geisel",
+      "William Sydney Porter"
+    ],
+    "correctIndex": 3,
+    "explanation": "William Sydney Porter is famed for twist endings in stories like 'The Gift of the Magi' and 'The Last Leaf'."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "What was the original name of the Hindi-Urdu literary giant 'Munshi Premchand'?",
+    "options": [
+      "Dhanpat Rai Srivastava",
+      "Raghupati Sahay",
+      "Sachchidananda Vatsyayan",
+      "Asadullah Baig Khan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dhanpat Rai initially wrote in Urdu as 'Nawab Rai' before adopting the pen name 'Premchand'."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which Hindi writer and Jnanpith laureate used the pen name 'Agyeya'?",
+    "options": [
+      "Vaidyanath Mishra",
+      "Sachchidananda Hirananda Vatsyayan",
+      "Dhanpat Rai",
+      "Sudama Pandey"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sachchidananda Hirananda Vatsyayan 'Agyeya' pioneered the Prayogvaad movement and won the 1978 Jnanpith Award."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which famous Urdu poet's real name was Raghupati Sahay?",
+    "options": [
+      "Mirza Ghalib",
+      "Josh Malihabadi",
+      "Firaq Gorakhpuri",
+      "Jigar Moradabadi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Firaq Gorakhpuri won the 1969 Jnanpith Award for his Urdu poetry collection Gul-e-Naghma."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Under what pen name does J. K. Rowling write the Cormoran Strike detective novels?",
+    "options": [
+      "Richard Bachman",
+      "Currer Bell",
+      "Ellis Bell",
+      "Robert Galbraith"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rowling began publishing the Cormoran Strike crime series as Robert Galbraith in 2013."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which Dickens novel features the miserly Ebenezer Scrooge and the ghosts of Christmas?",
+    "options": [
+      "Oliver Twist",
+      "A Christmas Carol",
+      "Great Expectations",
+      "David Copperfield"
+    ],
+    "correctIndex": 1,
+    "explanation": "Charles Dickens published the novella A Christmas Carol in December 1843."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "In which Shakespeare play does the villainous character Iago appear?",
+    "options": [
+      "Hamlet",
+      "King Lear",
+      "Othello",
+      "The Tempest"
+    ],
+    "correctIndex": 2,
+    "explanation": "Iago manipulates Othello into jealous rage in Shakespeare's tragedy Othello."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who is the moneylender demanding a 'pound of flesh' in Shakespeare's 'The Merchant of Venice'?",
+    "options": [
+      "Bassanio",
+      "Antonio",
+      "Prospero",
+      "Shylock"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shylock demands a pound of Antonio's flesh as forfeiture on a bond, until Portia outwits him in court."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which poet penned the opening line 'I wandered lonely as a cloud' (about daffodils)?",
+    "options": [
+      "Samuel Taylor Coleridge",
+      "William Wordsworth",
+      "Robert Frost",
+      "John Keats"
+    ],
+    "correctIndex": 1,
+    "explanation": "William Wordsworth composed 'Daffodils' ('I Wandered Lonely as a Cloud') inspired by a walk in the Lake District."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which American poet wrote 'Stopping by Woods on a Snowy Evening' and 'The Road Not Taken'?",
+    "options": [
+      "Walt Whitman",
+      "Emily Dickinson",
+      "Robert Frost",
+      "Langston Hughes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Robert Frost won four Pulitzer Prizes for Poetry—the most ever awarded to a single poet."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who won the very first Nobel Prize in Literature in 1901?",
+    "options": [
+      "Leo Tolstoy",
+      "Rudyard Kipling",
+      "Henrik Ibsen",
+      "Sully Prudhomme"
+    ],
+    "correctIndex": 3,
+    "explanation": "French poet and essayist Sully Prudhomme received the inaugural 1901 Nobel Prize in Literature."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who became the first English-language writer to win the Nobel Prize in Literature (1907)?",
+    "options": [
+      "Rudyard Kipling",
+      "W. B. Yeats",
+      "George Bernard Shaw",
+      "T. S. Eliot"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rudyard Kipling won in 1907 at age 41, remaining the youngest-ever Nobel laureate in Literature."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which French philosopher and writer declined the 1964 Nobel Prize in Literature?",
+    "options": [
+      "Albert Camus",
+      "Jean-Paul Sartre",
+      "André Gide",
+      "Samuel Beckett"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jean-Paul Sartre refused the prize, stating a writer must not allow himself to be turned into an institution."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Which legendary singer-songwriter was awarded the 2016 Nobel Prize in Literature?",
+    "options": [
+      "Leonard Cohen",
+      "Paul Simon",
+      "Bob Dylan",
+      "Patti Smith"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bob Dylan won for 'having created new poetic expressions within the great American song tradition'."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who won the 2023 Nobel Prize in Literature?",
+    "options": [
+      "Annie Ernaux",
+      "Abdulrazak Gurnah",
+      "Louise Glück",
+      "Jon Fosse"
+    ],
+    "correctIndex": 3,
+    "explanation": "Norwegian author and playwright Jon Fosse won for his innovative plays and prose giving voice to the unsayable."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who became the first South Korean author to win the Nobel Prize in Literature (2024)?",
+    "options": [
+      "Han Kang",
+      "Shin Kyung-sook",
+      "Bae Suah",
+      "Hwang Sok-yong"
+    ],
+    "correctIndex": 0,
+    "explanation": "Han Kang, author of The Vegetarian, won the 2024 Nobel Prize for her intense poetic prose confronting historical traumas."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which Hungarian novelist won the 2025 Nobel Prize in Literature?",
+    "options": [
+      "Imre Kertész",
+      "László Krasznahorkai",
+      "Péter Nádas",
+      "Magda Szabó"
+    ],
+    "correctIndex": 1,
+    "explanation": "László Krasznahorkai, acclaimed for Satantango, was honored for his visionary oeuvre amid apocalyptic terror."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which Canadian poet, essayist, and translator won the 2026 Nobel Prize in Literature?",
+    "options": [
+      "Margaret Atwood",
+      "Michael Ondaatje",
+      "Anne Carson",
+      "Yann Martel"
+    ],
+    "correctIndex": 2,
+    "explanation": "Anne Carson won the 2026 Nobel Prize in Literature for her bold work in dialogue with the classical tradition."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which author won the 2023 Booker Prize for the dystopian novel 'Prophet Song'?",
+    "options": [
+      "Shehan Karunatilaka",
+      "Damon Galgut",
+      "Douglas Stuart",
+      "Paul Lynch"
+    ],
+    "correctIndex": 3,
+    "explanation": "Irish writer Paul Lynch's Prophet Song depicts a totalitarian shift in a fictionalized Ireland."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which novel by Samantha Harvey won the 2024 Booker Prize?",
+    "options": [
+      "Orbital",
+      "Creation Lake",
+      "James",
+      "The Safekeep"
+    ],
+    "correctIndex": 0,
+    "explanation": "Orbital follows six astronauts aboard the International Space Station across 16 orbits in a single day."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which novel by David Szalay won the 2025 Booker Prize?",
+    "options": [
+      "The Loneliness of Sonia and Sunny",
+      "Flesh",
+      "The Rest of Our Lives",
+      "Audition"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hungarian-British author David Szalay won the 2025 Booker Prize for his novel Flesh."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who won the 2026 Booker Prize for 'The End of Everything', becoming its oldest-ever winner?",
+    "options": [
+      "Ian McEwan",
+      "Julian Barnes",
+      "M. John Harrison",
+      "Kazuo Ishiguro"
+    ],
+    "correctIndex": 2,
+    "explanation": "British writer M. John Harrison won the 2026 Booker Prize at age 81, also becoming the first sci-fi author to win."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which Indian author won the 2025 International Booker Prize for 'Heart Lamp' (translated from Kannada by Deepa Bhasthi)?",
+    "options": [
+      "Perumal Murugan",
+      "Geetanjali Shree",
+      "Sarah Joseph",
+      "Banu Mushtaq"
+    ],
+    "correctIndex": 3,
+    "explanation": "Banu Mushtaq's Heart Lamp became the first Kannada work and first short-story collection to win the International Booker Prize."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which book translated from German by Michael Hofmann won the 2024 International Booker Prize?",
+    "options": [
+      "Kairos",
+      "Time Shelter",
+      "Boulder",
+      "Elena Knows"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jenny Erpenbeck's Kairos, set in East Berlin as the Wall falls, won the 2024 International Booker Prize."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which book by Yáng Shuāng-zǐ (translated by Lin King) won the 2026 International Booker Prize?",
+    "options": [
+      "The Vegetarian",
+      "Taiwan Travelogue",
+      "Tomb of Sand",
+      "Time Shelter"
+    ],
+    "correctIndex": 1,
+    "explanation": "Taiwan Travelogue became the first work translated from Taiwanese Mandarin to win the International Booker Prize."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which novelist won the 2025 Pulitzer Prize for Fiction for 'James', a reimagining of Huckleberry Finn?",
+    "options": [
+      "Jayne Anne Phillips",
+      "Barbara Kingsolver",
+      "Percival Everett",
+      "Hernan Diaz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Percival Everett's James retells Mark Twain's classic from the perspective of the enslaved man Jim."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who won the inaugural Jnanpith Award in 1965 for his Malayalam poetry collection 'Odakkuzhal'?",
+    "options": [
+      "Thakazhi Sivasankara Pillai",
+      "S. K. Pottekkatt",
+      "Vallathol Narayana Menon",
+      "G. Sankara Kurup"
+    ],
+    "correctIndex": 3,
+    "explanation": "G. Sankara Kurup became the first recipient of India's highest literary honor for Odakkuzhal ('The Bamboo Flute')."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who became the first woman to win the Jnanpith Award (1976) for her Bengali novel 'Pratham Pratishruti'?",
+    "options": [
+      "Ashapurna Devi",
+      "Mahadevi Verma",
+      "Mahasweta Devi",
+      "Amrita Pritam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bengali novelist Ashapurna Devi received the 1976 Jnanpith Award for Pratham Pratishruti ('The First Promise')."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Who became the first English-language writer to receive the Jnanpith Award (54th, 2018)?",
+    "options": [
+      "Ruskin Bond",
+      "Amitav Ghosh",
+      "Vikram Seth",
+      "Salman Rushdie"
+    ],
+    "correctIndex": 1,
+    "explanation": "Amitav Ghosh made history in 2018 as the first author writing in English to win the Jnanpith Award."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which Konkani writer received the 57th Jnanpith Award?",
+    "options": [
+      "Ravindra Kelekar",
+      "Pundalik Naik",
+      "Damodar Mauzo",
+      "Chandrakant Keni"
+    ],
+    "correctIndex": 2,
+    "explanation": "Goan novelist and short-story writer Damodar Mauzo became the second Konkani recipient of the Jnanpith Award."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which two literary figures were jointly awarded the 58th Jnanpith Award (2023)?",
+    "options": [
+      "Amitav Ghosh and Vinod Kumar Shukla",
+      "Damodar Mauzo and R. Vairamuthu",
+      "Javed Akhtar and Vishwanath Tripathi",
+      "Gulzar and Jagadguru Rambhadracharya"
+    ],
+    "correctIndex": 3,
+    "explanation": "Urdu poet Gulzar and Sanskrit scholar Jagadguru Rambhadracharya shared the 58th Jnanpith Award."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which acclaimed Hindi poet and novelist from Chhattisgarh won the 59th Jnanpith Award (2024)?",
+    "options": [
+      "Vinod Kumar Shukla",
+      "Kedarnath Singh",
+      "Kunwar Narain",
+      "Alok Dhanwa"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vinod Kumar Shukla, known for Naukar Ki Kameez, became the 59th Jnanpith laureate."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Which Tamil poet and lyricist won the 60th Jnanpith Award (2025)?",
+    "options": [
+      "Akilan",
+      "R. Vairamuthu",
+      "D. Jayakanthan",
+      "Perumal Murugan"
+    ],
+    "correctIndex": 1,
+    "explanation": "R. Vairamuthu became the third Tamil recipient of the Jnanpith Award and the first recognized specifically for Tamil poetry."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who won the very first Sahitya Akademi Award in Hindi in 1955 for 'Him Tarangini'?",
+    "options": [
+      "Ramdhari Singh Dinkar",
+      "Vasudev Sharan Agarwal",
+      "Makhanlal Chaturvedi",
+      "Narendra Sharma"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pandit Makhanlal Chaturvedi received the inaugural Hindi Sahitya Akademi Award for his poetry collection Him Tarangini."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who won the 2024 Sahitya Akademi Award in English for the novel 'Spirit Nights'?",
+    "options": [
+      "Neelum Saran Gour",
+      "Anuradha Roy",
+      "Namita Gokhale",
+      "Easterine Kire"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nagaland-based author Easterine Kire won the 2024 Sahitya Akademi Award in English for Spirit Nights."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who won the 2025 Sahitya Akademi Award in English for the novel 'Crimson Spring'?",
+    "options": [
+      "Navtej Sarna",
+      "Easterine Kire",
+      "Shashi Tharoor",
+      "Amitav Ghosh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Former diplomat Navtej Sarna won the 2025 English Sahitya Akademi Award for Crimson Spring."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who won the 2025 Sahitya Akademi Award in Hindi for the memoir 'Jeete Jee Allahabad'?",
+    "options": [
+      "Gagan Gill",
+      "Mamta Kalia",
+      "Geetanjali Shree",
+      "Alka Saraogi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Veteran Hindi writer Mamta Kalia won the 2025 Hindi Sahitya Akademi Award for Jeete Jee Allahabad."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "easy",
+    "questionText": "Who wrote the classic Gothic poem 'The Raven' (1845)?",
+    "options": [
+      "Walt Whitman",
+      "Lord Byron",
+      "Emily Dickinson",
+      "Edgar Allan Poe"
+    ],
+    "correctIndex": 3,
+    "explanation": "Edgar Allan Poe's haunting narrative poem is famous for its repeating refrain, 'Nevermore'."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "hard",
+    "questionText": "Who authored the classic medieval Sanskrit poetic anthology 'Subhashitaratnakosha'?",
+    "options": [
+      "Somadeva",
+      "Kshemendra",
+      "Vidyakara",
+      "Govardhana"
+    ],
+    "correctIndex": 2,
+    "explanation": "Compiled around 1100 CE by the Buddhist scholar Vidyakara, it preserves classical Sanskrit verses from many poets."
+  },
+  {
+    "topicId": "literature-books",
+    "difficulty": "medium",
+    "questionText": "Which British Prime Minister won the 1953 Nobel Prize in Literature?",
+    "options": [
+      "Clement Attlee",
+      "Benjamin Disraeli",
+      "Harold Macmillan",
+      "Winston Churchill"
+    ],
+    "correctIndex": 3,
+    "explanation": "Winston Churchill was honored for his mastery of historical and biographical description as well as brilliant oratory."
+  }
+]

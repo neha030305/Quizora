@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which ancient civilization in southern Mesopotamia developed the earliest known writing system, cuneiform?",
+    "options": [
+      "Sumerians",
+      "Phoenicians",
+      "Hittites",
+      "Assyrians"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Sumerians invented cuneiform around 3400–3200 BCE by pressing wedge-shaped reed styluses into wet clay tablets."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "The Code of Hammurabi, one of the oldest deciphered written law codes, originated in which ancient kingdom?",
+    "options": [
+      "Babylonia",
+      "Persia",
+      "Assyria",
+      "Egypt"
+    ],
+    "correctIndex": 0,
+    "explanation": "King Hammurabi of the First Babylonian Dynasty promulgated his comprehensive stele of 282 laws around 1750 BCE."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Who is traditionally credited with unifying Sumer and Akkad around 2334 BCE to create what historians often call the world’s first empire?",
+    "options": [
+      "Sargon of Akkad",
+      "Nebuchadnezzar II",
+      "Gilgamesh",
+      "Ashurbanipal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sargon of Akkad conquered the Sumerian city-states of southern Mesopotamia to establish the Akkadian Empire."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which Assyrian king assembled the famous royal library at Nineveh containing thousands of clay tablets, including the Epic of Gilgamesh?",
+    "options": [
+      "Ashurbanipal",
+      "Sennacherib",
+      "Tiglath-Pileser III",
+      "Shalmaneser V"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ashurbanipal (r. 669–631 BCE) gathered tens of thousands of cuneiform tablets at Nineveh, preserving much of Mesopotamian literature."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "The Rosetta Stone, which enabled Jean-François Champollion to decipher Egyptian hieroglyphs in 1822, features a royal decree written in three scripts: hieroglyphic, Demotic, and which other script?",
+    "options": [
+      "Aramaic",
+      "Latin",
+      "Cuneiform",
+      "Ancient Greek"
+    ],
+    "correctIndex": 3,
+    "explanation": "Carved in 196 BCE during the reign of Ptolemy V, the stone repeated the same decree in Ancient Greek alongside Egyptian scripts."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "The Great Pyramid of Giza was built as a tomb for which Old Kingdom pharaoh?",
+    "options": [
+      "Ramses II",
+      "Khufu",
+      "Amenhotep III",
+      "Khafre"
+    ],
+    "correctIndex": 1,
+    "explanation": "Constructed around 2580–2560 BCE, the Great Pyramid at Giza was commissioned by Pharaoh Khufu (Cheops) of the Fourth Dynasty."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which Egyptian pharaoh is known for introducing a short-lived monotheistic-style worship centered on the sun disk Aten and founding the capital at Amarna?",
+    "options": [
+      "Thutmose III",
+      "Akhenaten",
+      "Seti I",
+      "Sneferu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Born Amenhotep IV, Akhenaten elevated Aten above traditional Egyptian deities during the 18th Dynasty before later rulers restored Amun worship."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "The Battle of Kadesh (c. 1274 BCE), which led to the world’s earliest surviving recorded peace treaty, was fought between Ramses II of Egypt and which empire?",
+    "options": [
+      "Babylonian Empire",
+      "Hittite Empire",
+      "Assyrian Empire",
+      "Mitanni Kingdom"
+    ],
+    "correctIndex": 1,
+    "explanation": "After fighting the Hittites under King Muwatalli II to a stalemate near Kadesh, Ramses II later concluded the Treaty of Kadesh with Hattusili III."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which ancient Greek city-state is widely regarded as the birthplace of direct democracy in the late 6th century BCE?",
+    "options": [
+      "Sparta",
+      "Thebes",
+      "Corinth",
+      "Athens"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under reforms initiated by Cleisthenes around 508/507 BCE, Athenian citizens gained direct voting rights in the assembly (ekklesia)."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "The Peloponnesian War (431–404 BCE) was primarily fought between alliances led by which two Greek city-states?",
+    "options": [
+      "Athens and Corinth",
+      "Sparta and Thebes",
+      "Athens and Sparta",
+      "Macedon and Athens"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Delian League led by Athens clashed with the Peloponnesian League led by Sparta, ending with Athens’s defeat in 404 BCE."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "In which 490 BCE battle did an outnumbered Athenian-led force defeat the invading army of Persian King Darius I?",
+    "options": [
+      "Battle of Salamis",
+      "Battle of Plataea",
+      "Battle of Thermopylae",
+      "Battle of Marathon"
+    ],
+    "correctIndex": 3,
+    "explanation": "At Marathon, Athenian and Plataean hoplites commanded by Miltiades routed the first Persian invasion of mainland Greece."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which philosopher founded the Lyceum in Athens and tutored Alexander the Great?",
+    "options": [
+      "Epicurus",
+      "Plato",
+      "Aristotle",
+      "Socrates"
+    ],
+    "correctIndex": 2,
+    "explanation": "Aristotle taught young Alexander at Mieza in Macedon and later established the Peripatetic school at the Lyceum in Athens in 335 BCE."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "In which decisive 331 BCE battle did Alexander the Great crush the forces of Darius III, effectively ending the Achaemenid Persian Empire?",
+    "options": [
+      "Battle of Issus",
+      "Battle of Chaeronea",
+      "Battle of Gaugamela",
+      "Battle of Granicus"
+    ],
+    "correctIndex": 2,
+    "explanation": "Despite being heavily outnumbered, Alexander’s tactical breakthrough at Gaugamela near Arbela forced Darius III to flee and opened Babylon and Persepolis."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which Athenian statesman championed the construction of the Parthenon and transformed the Delian League treasury into funding for Athens’s golden age?",
+    "options": [
+      "Themistocles",
+      "Solon",
+      "Alcibiades",
+      "Pericles"
+    ],
+    "correctIndex": 3,
+    "explanation": "Leading Athens during the mid-5th century BCE, Pericles oversaw the Acropolis building program after the Delian League’s treasury moved to Athens in 454 BCE."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which Carthaginian general famously crossed the Alps with war elephants to invade Italy during the Second Punic War?",
+    "options": [
+      "Hamilcar Barca",
+      "Hannibal Barca",
+      "Hasdrubal",
+      "Scipio Africanus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hannibal led his army across the Alps in 218 BCE and inflicted devastating defeats on Rome, including the Battle of Cannae in 216 BCE."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Who became the first Roman Emperor in 27 BCE, initiating the long era of stability known as the Pax Romana?",
+    "options": [
+      "Julius Caesar",
+      "Nero",
+      "Augustus",
+      "Tiberius"
+    ],
+    "correctIndex": 2,
+    "explanation": "Born Octavian, Augustus consolidated power after defeating Mark Antony and Cleopatra at Actium (31 BCE) and established the Principate."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "What river did Julius Caesar illegally cross in 49 BCE, triggering the civil war that ended the Roman Republic?",
+    "options": [
+      "Arno",
+      "Rubicon",
+      "Tiber",
+      "Po"
+    ],
+    "correctIndex": 1,
+    "explanation": "Crossing the Rubicon with his legion defied the Roman Senate’s order to disband his army, making civil war inevitable."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which earliest codified body of Roman law was inscribed on bronze tablets around 451–450 BCE after plebeian demands for legal transparency?",
+    "options": [
+      "Justinian Code",
+      "Edict of Milan",
+      "Lex Hortensia",
+      "Twelve Tables"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Twelve Tables (Leges Duodecim Tabularum) displayed Rome’s foundational laws publicly in the Forum, limiting arbitrary patrician rulings."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which 313 CE imperial proclamation issued by Constantine I and Licinius granted religious toleration to Christians throughout the Roman Empire?",
+    "options": [
+      "Edict of Milan",
+      "Edict of Thessalonica",
+      "Council of Nicaea",
+      "Edict of Nantes"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Edict of Milan ended systematic state persecution of Christians and ordered the restitution of confiscated church property."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Who was the last Western Roman Emperor, deposed by the Germanic leader Odoacer in 476 CE?",
+    "options": [
+      "Romulus Augustulus",
+      "Valentinian III",
+      "Julius Nepos",
+      "Honorius"
+    ],
+    "correctIndex": 0,
+    "explanation": "Odoacer forced the young emperor Romulus Augustulus to abdicate in 476 CE, the traditional date marking the fall of the Western Roman Empire."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Achaemenid Persian Empire in the 6th century BCE and conquered Babylon in 539 BCE?",
+    "options": [
+      "Cambyses II",
+      "Cyrus the Great",
+      "Xerxes I",
+      "Darius I"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cyrus II (the Great) united the Medes and Persians and established an empire stretching from Anatolia to Central Asia."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "What name is given to the provincial governors who administered the vast satrapies of the Achaemenid Empire under Darius I?",
+    "options": [
+      "Consuls",
+      "Archons",
+      "Satraps",
+      "Eparchs"
+    ],
+    "correctIndex": 2,
+    "explanation": "Darius I divided the empire into around twenty satrapies governed by satraps, monitored by royal inspectors known as the “King’s Eyes and Ears.”"
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which clay artifact inscribed after Cyrus the Great’s capture of Babylon is celebrated by many historians as an early charter protecting local cults and allowing exiled peoples to return?",
+    "options": [
+      "Stele of Naram-Sin",
+      "Persepolis Fortification Tablets",
+      "Behistun Inscription",
+      "Cyrus Cylinder"
+    ],
+    "correctIndex": 3,
+    "explanation": "Written in Akkadian cuneiform around 539 BCE, the Cyrus Cylinder recounts Cyrus’s peaceful entry into Babylon and restoration of deported peoples."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which first Emperor of a unified China commissioned the famous Terracotta Army buried near Xi’an to guard his tomb?",
+    "options": [
+      "Emperor Wu of Han",
+      "Gaozu of Han",
+      "Qin Shi Huang",
+      "Kublai Khan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Qin Shi Huang (r. 221–210 BCE) unified the Warring States, standardized weights, measures, and script, and built his monumental mausoleum near modern Xi’an."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "During which Chinese dynasty is court official Cai Lun credited with significantly improving and standardizing the process of papermaking around 105 CE?",
+    "options": [
+      "Zhou Dynasty",
+      "Qin Dynasty",
+      "Tang Dynasty",
+      "Han Dynasty"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cai Lun refined papermaking using mulberry bark, hemp, old rags, and fishing nets during the Eastern Han Dynasty."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which political concept first articulated by the Zhou Dynasty held that heaven bestowed the right to rule on a just sovereign and withdrew it from corrupt rulers?",
+    "options": [
+      "Dynastic Cycle of Yin-Yang",
+      "Filial Piety",
+      "Legalism",
+      "Mandate of Heaven"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Mandate of Heaven (Tianming) justified the Zhou overthrow of the Shang Dynasty and shaped Chinese political legitimacy for millennia."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which ancient Chinese philosopher’s disciples compiled his sayings and dialogues into the text known as the Analects (Lunyu)?",
+    "options": [
+      "Confucius",
+      "Laozi",
+      "Han Feizi",
+      "Mozi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Following Confucius’s death in 479 BCE, his followers recorded his teachings on ethics, social harmony, and governance in the Analects."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "What was the island capital city of the Aztec Empire, located in Lake Texcoco beneath present-day Mexico City?",
+    "options": [
+      "Tikal",
+      "Palenque",
+      "Cusco",
+      "Tenochtitlan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Founded around 1325 CE, Tenochtitlan featured causeways, aqueducts, and chinampa floating gardens supporting a massive urban population."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which ancient citadel built high in the Andes Mountains of Peru was constructed by the Inca Empire in the 15th century?",
+    "options": [
+      "Tiwanaku",
+      "Machu Picchu",
+      "Teotihuacan",
+      "Chichen Itza"
+    ],
+    "correctIndex": 1,
+    "explanation": "Machu Picchu was built during the reign of Inca emperor Pachacuti around 1450 CE as a royal estate overlooking the Urubamba Valley."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "What record-keeping system of knotted, colored strings did the Inca Empire use to track censuses, taxes, and tribute without a written alphabet?",
+    "options": [
+      "Ayllu",
+      "Glyphs",
+      "Codex",
+      "Quipu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trained specialists called quipucamayocs encoded numerical and possibly narrative information in the color, twist, and knot placement of quipu cords."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which Mesoamerican civilization is famed as the “mother culture” of the region for carving colossal basalt stone heads at sites like San Lorenzo and La Venta?",
+    "options": [
+      "Toltec",
+      "Olmec",
+      "Zapotec",
+      "Maya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Flourishing roughly from 1200 to 400 BCE along the Gulf Coast of Mexico, the Olmec influenced later Mesoamerican art, calendars, and ritual ballgames."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which Han Dynasty imperial envoy’s westward expeditions in the 2nd century BCE opened direct trade and diplomatic routes that evolved into the Silk Road?",
+    "options": [
+      "Zhang Qian",
+      "Zheng He",
+      "Sima Qian",
+      "Ban Chao"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dispatched by Emperor Wu of Han around 138 BCE to forge an alliance against the Xiongnu, Zhang Qian brought back vital reports of Central Asia."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which ancient maritime trading civilization of the eastern Mediterranean created a widely adopted phonetic alphabet that became the ancestor of Greek and Latin scripts?",
+    "options": [
+      "Etruscans",
+      "Phoenicians",
+      "Minoans",
+      "Sumerians"
+    ],
+    "correctIndex": 1,
+    "explanation": "Around 1050 BCE, Phoenician merchants from cities like Tyre and Sidon spread their compact 22-consonant alphabet across the Mediterranean."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which ancient city in modern-day Tunisia was founded by Phoenician settlers from Tyre around 814 BCE and grew into Rome’s greatest rival in the western Mediterranean?",
+    "options": [
+      "Cyrene",
+      "Carthage",
+      "Alexandria",
+      "Syracuse"
+    ],
+    "correctIndex": 1,
+    "explanation": "Carthage dominated western Mediterranean maritime trade before clashing with Rome in the three Punic Wars, ending in its destruction in 146 BCE."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which monumental cathedral in Constantinople was completed in 537 CE under Byzantine Emperor Justinian I?",
+    "options": [
+      "Hagia Sophia",
+      "St. Mark’s Basilica",
+      "San Vitale",
+      "St. Peter’s Basilica"
+    ],
+    "correctIndex": 0,
+    "explanation": "Designed by Anthemius of Tralles and Isidore of Miletus, the Hagia Sophia stood for nearly a millennium as the largest cathedral in the world."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "What 6th-century codification of Roman law commissioned by Emperor Justinian I became the foundation of many modern European civil law systems?",
+    "options": [
+      "Lex Romana Visigothorum",
+      "Corpus Juris Civilis",
+      "Code of Hammurabi",
+      "Salic Law"
+    ],
+    "correctIndex": 1,
+    "explanation": "Compiled under jurist Tribonian between 529 and 534 CE, the Corpus Juris Civilis preserved and systematized centuries of Roman jurisprudence."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "In which year did the Great Schism formally split Christianity into the Roman Catholic Church and the Eastern Orthodox Church?",
+    "options": [
+      "1054",
+      "800",
+      "1204",
+      "1453"
+    ],
+    "correctIndex": 0,
+    "explanation": "Longstanding doctrinal and authority disputes culminated in mutual excommunications between papal legates and Patriarch Michael Cerularius in 1054."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which Ottoman sultan captured Constantinople in May 1453, bringing the Byzantine Empire to an end?",
+    "options": [
+      "Suleiman the Magnificent",
+      "Bayezid II",
+      "Selim I",
+      "Mehmed II"
+    ],
+    "correctIndex": 3,
+    "explanation": "Known as Mehmed the Conqueror, the 21-year-old sultan breached Constantinople’s formidable Theodosian Walls after a 53-day siege."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which 9th-century Persian mathematician at Baghdad’s House of Wisdom wrote a foundational treatise that gave algebra its name?",
+    "options": [
+      "Ibn al-Haytham",
+      "Omar Khayyam",
+      "Al-Razi",
+      "Al-Khwarizmi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Muhammad ibn Musa al-Khwarizmi’s book al-Kitab al-mukhtasar fi hisab al-jabr wal-muqabala introduced systematic solutions for linear and quadratic equations."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "What major center of translation, scholarship, and research was established in Abbasid Baghdad and flourished under Caliph al-Ma’mun?",
+    "options": [
+      "House of Wisdom",
+      "Madrasa of Sankore",
+      "Observatory of Samarkand",
+      "Library of Alexandria"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Bayt al-Hikma preserved Greek, Persian, and Indian scientific works by translating them into Arabic and advancing mathematics, medicine, and astronomy."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which Muslim polymath authored 'The Canon of Medicine' (Al-Qanun fi al-Tibb), a standard medical textbook in Europe and the Islamic world for centuries?",
+    "options": [
+      "Ibn Rushd (Averroes)",
+      "Al-Kindi",
+      "Ibn Sina (Avicenna)",
+      "Jabir ibn Hayyan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Completed around 1025 CE, Ibn Sina’s five-volume encyclopedia synthesized Greek and Islamic medical knowledge and was used in European universities until the 17th century."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "At which 732 CE battle did Frankish leader Charles Martel halt the northward expansion of the Umayyad Caliphate into Western Europe?",
+    "options": [
+      "Battle of Tours (Poitiers)",
+      "Battle of Manzikert",
+      "Battle of Yarmouk",
+      "Battle of Talas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Charles Martel’s victory near Tours secured Frankish dominance in Gaul and earned him the nickname “The Hammer.”"
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "On Christmas Day in 800 CE, Pope Leo III crowned which Frankish king as Emperor of the Romans in St. Peter’s Basilica?",
+    "options": [
+      "Otto I",
+      "Clovis I",
+      "Pepin the Short",
+      "Charlemagne"
+    ],
+    "correctIndex": 3,
+    "explanation": "Charlemagne united much of Western and Central Europe and sparked the Carolingian Renaissance, reviving literacy and administration."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "At which 1066 battle did William, Duke of Normandy, defeat King Harold Godwinson to conquer England?",
+    "options": [
+      "Battle of Bannockburn",
+      "Battle of Stamford Bridge",
+      "Battle of Bosworth Field",
+      "Battle of Hastings"
+    ],
+    "correctIndex": 3,
+    "explanation": "King Harold II was killed at Hastings on 14 October 1066, transforming England’s aristocracy, language, and feudal governance."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "What comprehensive survey of landholdings and livestock across England was commissioned by William the Conqueror in 1085–1086?",
+    "options": [
+      "Magna Carta",
+      "Provisions of Oxford",
+      "Domesday Book",
+      "Bayeux Tapestry"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Domesday Book enabled the Norman crown to accurately assess wealth, land tenure, and taxation across nearly every English shire."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which Pope delivered the 1095 speech at the Council of Clermont that launched the First Crusade?",
+    "options": [
+      "Pope Gregory VII",
+      "Pope Urban II",
+      "Pope Leo IX",
+      "Pope Innocent III"
+    ],
+    "correctIndex": 1,
+    "explanation": "Responding to a Byzantine request for military aid against the Seljuk Turks, Urban II urged Western knights to capture Jerusalem."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which Ayyubid Sultan defeated the Crusader army at the Battle of Hattin in 1187 and recaptured Jerusalem?",
+    "options": [
+      "Nur ad-Din",
+      "Baibars",
+      "Saladin",
+      "Alp Arslan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Saladin’s victory at Hattin ended 88 years of Crusader control over Jerusalem and triggered the launch of the Third Crusade."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which Crusade notoriously deviated from its target in Egypt and instead sacked the Christian city of Constantinople in 1204?",
+    "options": [
+      "Second Crusade",
+      "Fourth Crusade",
+      "Third Crusade",
+      "Fifth Crusade"
+    ],
+    "correctIndex": 1,
+    "explanation": "Entangled in debt to Venetian shipbuilders and Byzantine dynastic politics, Fourth Crusaders looted Constantinople and established the short-lived Latin Empire."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which English king was forced by rebellious barons to seal the Magna Carta at Runnymede in 1215?",
+    "options": [
+      "King John",
+      "King Richard I",
+      "King Edward I",
+      "King Henry II"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Magna Carta limited royal arbitrary power and established principles of due process and rule of law that influenced constitutional governance."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which English monarch summoned the “Model Parliament” of 1295, widely regarded as a prototype for representative bicameral assemblies?",
+    "options": [
+      "Edward III",
+      "Edward I",
+      "Henry III",
+      "John"
+    ],
+    "correctIndex": 1,
+    "explanation": "King Edward I summoned nobles, clergy, two knights from each shire, and two burgesses from each borough to raise taxes for his wars."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Born Temujin, which leader united the nomadic tribes of the Eurasian steppe in 1206 to found the Mongol Empire?",
+    "options": [
+      "Kublai Khan",
+      "Genghis Khan",
+      "Timur",
+      "Batu Khan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Proclaimed Genghis Khan (“universal ruler”) at a kurultai in 1206, he created the largest contiguous land empire in history."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which grandson of Genghis Khan established the Yuan Dynasty in China and hosted the Venetian traveler Marco Polo?",
+    "options": [
+      "Möngke Khan",
+      "Kublai Khan",
+      "Chagatai Khan",
+      "Hulagu Khan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kublai Khan moved the Mongol capital to Dadu (modern Beijing) and completed the conquest of the Southern Song Dynasty in 1279."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which Mongol commander sacked Baghdad in 1258, destroying the House of Wisdom and ending the Abbasid Caliphate?",
+    "options": [
+      "Subutai",
+      "Berke Khan",
+      "Hulagu Khan",
+      "Jochi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hulagu Khan, founder of the Ilkhanate in Persia, besieged and devastated Baghdad after Caliph al-Musta’sim refused to submit."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which 16th-century Ottoman sultan earned the titles “the Magnificent” in Europe and “the Lawgiver” (Kanuni) in the Islamic world?",
+    "options": [
+      "Suleiman I",
+      "Murad II",
+      "Ahmed I",
+      "Selim I"
+    ],
+    "correctIndex": 0,
+    "explanation": "During Suleiman’s reign (1520–1566), Ottoman power reached its zenith from Hungary to the Persian Gulf alongside a golden age of architecture and law."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 1571 naval battle saw the Christian Holy League inflict the first major defeat on the Ottoman fleet in the Mediterranean?",
+    "options": [
+      "Siege of Malta",
+      "Battle of Mohács",
+      "Battle of Preveza",
+      "Battle of Lepanto"
+    ],
+    "correctIndex": 3,
+    "explanation": "Off the coast of Greece, Don John of Austria led a Venetian, Spanish, and papal fleet to break Ottoman naval supremacy in the Mediterranean."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "What bacterium caused the bubonic plague pandemic known as the Black Death that devastated Europe between 1347 and 1351?",
+    "options": [
+      "Vibrio cholerae",
+      "Mycobacterium tuberculosis",
+      "Yersinia pestis",
+      "Bacillus anthracis"
+    ],
+    "correctIndex": 2,
+    "explanation": "Carried by fleas living on rodents and spread along maritime and overland trade routes, Yersinia pestis killed roughly one-third to one-half of Europe’s population."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "How did the severe labor shortage caused by the Black Death most directly affect Western European peasants in the late 14th century?",
+    "options": [
+      "It eliminated urban guilds throughout Italy and France",
+      "It ended long-distance grain trade in the Mediterranean",
+      "It permanently strengthened serfdom across Western Europe",
+      "It increased surviving laborers’ bargaining power and wages"
+    ],
+    "correctIndex": 3,
+    "explanation": "With fewer workers available, surviving peasants demanded higher wages and looser feudal obligations, contributing to the decline of serfdom in Western Europe."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which French peasant girl helped lift the Siege of Orléans in 1429, turning the tide of the Hundred Years’ War in favor of France?",
+    "options": [
+      "Joan of Arc",
+      "Eleanor of Aquitaine",
+      "Catherine de’ Medici",
+      "Christine de Pizan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Joan of Arc’s relief of Orléans allowed Charles VII to be crowned at Reims before she was captured by Burgundians and burned at the stake in 1431."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "At which 1415 battle did King Henry V’s outnumbered English army defeat French knights largely through the effective use of longbows?",
+    "options": [
+      "Battle of Patay",
+      "Battle of Poitiers",
+      "Battle of Agincourt",
+      "Battle of Castillon"
+    ],
+    "correctIndex": 2,
+    "explanation": "In muddy terrain at Agincourt, English and Welsh longbowmen devastated charging French cavalry and secured northern France for England."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which final battle of 1453 saw French artillery smash an English force in Gascony, effectively ending the Hundred Years’ War?",
+    "options": [
+      "Battle of Formigny",
+      "Battle of Verneuil",
+      "Battle of Castillon",
+      "Battle of Crécy"
+    ],
+    "correctIndex": 2,
+    "explanation": "At Castillon, Jean Bureau’s field cannons defeated John Talbot’s English army, leaving Calais as England’s sole remaining continental possession."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which wealthy banking family served as the foremost patrons of Renaissance art, architecture, and humanism in Florence?",
+    "options": [
+      "Borgia",
+      "Sforza",
+      "Habsburg",
+      "Medici"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cosimo and Lorenzo de’ Medici financed masters such as Michelangelo, Botticelli, Brunelleschi, and Leonardo da Vinci in 15th-century Florence."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which Italian Renaissance master painted the ceiling frescoes of the Sistine Chapel in Vatican City between 1508 and 1512?",
+    "options": [
+      "Raphael",
+      "Donatello",
+      "Michelangelo",
+      "Titian"
+    ],
+    "correctIndex": 2,
+    "explanation": "Commissioned by Pope Julius II, Michelangelo painted scenes from the Book of Genesis, including 'The Creation of Adam'."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Who authored the 1513 political treatise 'The Prince', arguing that rulers must prioritize political stability and pragmatism over conventional morality?",
+    "options": [
+      "Thomas More",
+      "Baldassare Castiglione",
+      "Niccolò Machiavelli",
+      "Francesco Petrarch"
+    ],
+    "correctIndex": 2,
+    "explanation": "Drawing from Italian city-state politics, Machiavelli wrote 'The Prince' as a candid guide to acquiring and preserving state power."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which Dutch Christian humanist wrote the satirical work 'In Praise of Folly' (1511), criticizing corruption and superstition in the Church?",
+    "options": [
+      "Pico della Mirandola",
+      "Marsilio Ficino",
+      "Desiderius Erasmus",
+      "Giovanni Boccaccio"
+    ],
+    "correctIndex": 2,
+    "explanation": "Erasmus remained Catholic while using sharp wit to call for moral reform and a return to early scriptural scholarship."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "At which 1521 imperial assembly did Martin Luther refuse to recant his teachings before Emperor Charles V, leading to his outlawing?",
+    "options": [
+      "Council of Trent",
+      "Diet of Worms",
+      "Diet of Speyer",
+      "Council of Constance"
+    ],
+    "correctIndex": 1,
+    "explanation": "After refusing to retract his writings at Worms, Luther was sheltered by Frederick the Wise at Wartburg Castle, where he translated the New Testament into German."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which English king broke with the Pope and passed the Act of Supremacy in 1534, making himself Supreme Head of the Church of England?",
+    "options": [
+      "Henry VII",
+      "Charles I",
+      "Henry VIII",
+      "Edward VI"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unable to obtain a papal annulment of his marriage to Catherine of Aragon, Henry VIII severed England’s ecclesiastical ties with Rome."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 1555 treaty in the Holy Roman Empire established the principle “cuius regio, eius religio” (whose realm, his religion)?",
+    "options": [
+      "Treaty of Tordesillas",
+      "Peace of Augsburg",
+      "Peace of Westphalia",
+      "Edict of Nantes"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Peace of Augsburg allowed Lutheran and Catholic German princes to choose the official religion of their respective territories."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which key Counter-Reformation council met intermittently between 1545 and 1563 to reaffirm Catholic doctrine and reform clerical abuses?",
+    "options": [
+      "Council of Nicaea",
+      "Council of Trent",
+      "Council of Pisa",
+      "Council of Chalcedon"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Council of Trent clarified salvation by faith and works, upheld seven sacraments, banned the sale of indulgences, and founded seminaries for priests."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which Polish astronomer published 'De revolutionibus orbium coelestium' in 1543, proposing a heliocentric model of the solar system?",
+    "options": [
+      "Tycho Brahe",
+      "Johannes Kepler",
+      "Nicolaus Copernicus",
+      "Ptolemy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Copernicus challenged the geocentric Ptolemaic view by placing the Sun near the center of the planetary system."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which English physicist published 'Philosophiæ Naturalis Principia Mathematica' in 1687, formulating the laws of motion and universal gravitation?",
+    "options": [
+      "Francis Bacon",
+      "Isaac Newton",
+      "Robert Boyle",
+      "Robert Hooke"
+    ],
+    "correctIndex": 1,
+    "explanation": "Newton’s 'Principia' unified terrestrial and celestial mechanics under mathematical laws that dominated physics until Einstein."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which Italian scientist improved the telescope, discovered Jupiter’s four largest moons, and was placed under house arrest by the Inquisition in 1633?",
+    "options": [
+      "Christiaan Huygens",
+      "Galileo Galilei",
+      "Giordano Bruno",
+      "Evangelista Torricelli"
+    ],
+    "correctIndex": 1,
+    "explanation": "Galileo’s observations of the phases of Venus and moons orbiting Jupiter provided strong empirical evidence for heliocentrism."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which German astronomer used Tycho Brahe’s data to prove that planets move in elliptical orbits rather than perfect circles?",
+    "options": [
+      "René Descartes",
+      "Blaise Pascal",
+      "Edmond Halley",
+      "Johannes Kepler"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kepler’s three laws of planetary motion (published 1609–1619) mathematically refined the Copernican system."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which English physician accurately described the systemic circulation of blood pumped by the heart in 'De Motu Cordis' (1628)?",
+    "options": [
+      "William Harvey",
+      "Antonie van Leeuwenhoek",
+      "Paracelsus",
+      "Andreas Vesalius"
+    ],
+    "correctIndex": 0,
+    "explanation": "Through dissections and experiments, Harvey overturned Galen’s ancient belief that the liver continuously produced fresh blood consumed by the body."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "In which German city did Johannes Gutenberg print his famous 42-line Bible around 1455?",
+    "options": [
+      "Augsburg",
+      "Wittenberg",
+      "Mainz",
+      "Nuremberg"
+    ],
+    "correctIndex": 2,
+    "explanation": "Working in Mainz, Gutenberg produced roughly 180 copies of the Latin Vulgate Bible, inaugurating large-scale book production in Europe."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which Portuguese explorer became the first European to reach India by sailing around the southern tip of Africa in 1498?",
+    "options": [
+      "Vasco da Gama",
+      "Bartolomeu Dias",
+      "Ferdinand Magellan",
+      "Pedro Álvares Cabral"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vasco da Gama rounded the Cape of Good Hope and landed at Calicut (Kozhikode) on India’s Malabar Coast in May 1498."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which 1494 treaty divided newly discovered lands outside Europe between Spain and Portugal along a meridian west of the Cape Verde Islands?",
+    "options": [
+      "Treaty of Ghent",
+      "Treaty of Utrecht",
+      "Treaty of Zaragoza",
+      "Treaty of Tordesillas"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mediated by papal arbitration, the treaty gave Spain lands to the west and Portugal territories to the east, including what became Brazil."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which Spanish navigator assumed command and completed the first circumnavigation of the Earth in 1522 after Ferdinand Magellan was killed in the Philippines?",
+    "options": [
+      "Juan Sebastián Elcano",
+      "Vasco Núñez de Balboa",
+      "Francisco Pizarro",
+      "Amerigo Vespucci"
+    ],
+    "correctIndex": 0,
+    "explanation": "Eighteen surviving crew members aboard the carrack 'Victoria', led by Elcano, returned to Spain in September 1522."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which Portuguese mariner first rounded the Cape of Good Hope in 1488, proving the Atlantic and Indian Oceans were connected?",
+    "options": [
+      "Bartolomeu Dias",
+      "Prince Henry the Navigator",
+      "Diogo Cão",
+      "Afonso de Albuquerque"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dias originally named the headland the “Cape of Storms,” but King John II renamed it the Cape of Good Hope for its promise of a route to Asia."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which Spanish conquistador toppled the Inca Empire in the 1530s after capturing Emperor Atahualpa at Cajamarca?",
+    "options": [
+      "Hernán Cortés",
+      "Hernando de Soto",
+      "Diego de Almagro",
+      "Francisco Pizarro"
+    ],
+    "correctIndex": 3,
+    "explanation": "Exploiting an Inca civil war and smallpox epidemics, Pizarro seized Cajamarca in 1532 and captured Cusco the following year."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which biological exchange beginning after 1492 transferred crops like potatoes, maize, and tomatoes from the Americas to Afro-Eurasia while bringing horses and smallpox to the Americas?",
+    "options": [
+      "Triangular Trade",
+      "Columbian Exchange",
+      "Silver Galleon Trade",
+      "Mercantilist Pact"
+    ],
+    "correctIndex": 1,
+    "explanation": "Coined by historian Alfred Crosby, the Columbian Exchange reshaped global demographics, diets, ecosystems, and economies."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 1648 series of treaties ended the Thirty Years’ War and helped establish the modern principle of sovereign nation-states?",
+    "options": [
+      "Peace of Westphalia",
+      "Treaty of Nijmegen",
+      "Treaty of Utrecht",
+      "Peace of Ryswick"
+    ],
+    "correctIndex": 0,
+    "explanation": "Signed in Münster and Osnabrück, Westphalia weakened the Holy Roman Emperor and curtailed external religious interference in domestic affairs."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Founded in 1602, which chartered company is widely recognized as the world’s first publicly traded joint-stock corporation?",
+    "options": [
+      "Dutch East India Company (VOC)",
+      "French East India Company",
+      "Muscovy Company",
+      "British East India Company"
+    ],
+    "correctIndex": 0,
+    "explanation": "Backed by shares traded on the Amsterdam Stock Exchange, the VOC dominated the lucrative 17th-century Asian spice trade."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "What isolationist foreign policy enforced by the Tokugawa Shogunate severely restricted foreign trade and banned Japanese citizens from traveling abroad from the 1630s until 1853?",
+    "options": [
+      "Sankin-kōtai",
+      "Bakufu",
+      "Bushido",
+      "Sakoku"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under sakoku (“closed country”), Japan expelled most Europeans and confined tightly controlled trade to Nagasaki’s artificial island of Dejima."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which Russian tsar founded St. Petersburg on the Baltic coast in 1703 as his “window to the West” to modernize Russia?",
+    "options": [
+      "Alexander I",
+      "Peter the Great",
+      "Catherine the Great",
+      "Ivan the Terrible"
+    ],
+    "correctIndex": 1,
+    "explanation": "After defeating Sweden in the Great Northern War, Peter I built a European-style capital and modernized Russia’s navy, army, and bureaucracy."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which French Enlightenment thinker argued for the separation of government powers into executive, legislative, and judicial branches in 'The Spirit of the Laws' (1748)?",
+    "options": [
+      "Montesquieu",
+      "Rousseau",
+      "Diderot",
+      "Voltaire"
+    ],
+    "correctIndex": 0,
+    "explanation": "Montesquieu’s doctrine of checks and balances profoundly influenced the framers of the United States Constitution."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which English philosopher asserted in his 'Two Treatises of Government' (1689) that all humans possess natural rights to life, liberty, and property?",
+    "options": [
+      "David Hume",
+      "John Locke",
+      "Thomas Hobbes",
+      "Edmund Burke"
+    ],
+    "correctIndex": 1,
+    "explanation": "Locke argued that governments exist by consent of the governed and may be justly overthrown if they violate natural rights."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Who wrote the 1762 treatise 'The Social Contract', famously opening with the line “Man is born free, and everywhere he is in chains”?",
+    "options": [
+      "François Quesnay",
+      "Denis Diderot",
+      "Jean-Jacques Rousseau",
+      "Marquis de Condorcet"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rousseau introduced the concept of the “general will,” asserting that legitimate political authority derives from collective popular sovereignty."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which joint monarchs ascended the English throne after the largely bloodless Glorious Revolution of 1688 deposed King James II?",
+    "options": [
+      "Anne and George",
+      "George I and Sophia",
+      "William III and Mary II",
+      "Charles II and Catherine"
+    ],
+    "correctIndex": 2,
+    "explanation": "Invited by English Parliamentarians wary of Catholic absolutism, William of Orange and his wife Mary displaced James II without a pitched battle in England."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which landmark 1689 English constitutional document prohibited monarchs from levying taxes or suspending laws without Parliamentary consent?",
+    "options": [
+      "English Bill of Rights",
+      "Act of Settlement",
+      "Habeas Corpus Act",
+      "Petition of Right"
+    ],
+    "correctIndex": 0,
+    "explanation": "Accepted by William and Mary, the Bill of Rights entrenched parliamentary supremacy and inspired later bills of rights worldwide."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Who was the primary author of the American Declaration of Independence, adopted on 4 July 1776?",
+    "options": [
+      "Alexander Hamilton",
+      "Thomas Jefferson",
+      "Benjamin Franklin",
+      "George Washington"
+    ],
+    "correctIndex": 1,
+    "explanation": "Drafted by Jefferson with minor edits from John Adams and Benjamin Franklin, the Declaration articulated Enlightenment justifications for independence."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which 1777 American victory in New York convinced France to formally ally with the United States against Britain?",
+    "options": [
+      "Battle of Cowpens",
+      "Battle of Trenton",
+      "Battle of Bunker Hill",
+      "Battle of Saratoga"
+    ],
+    "correctIndex": 3,
+    "explanation": "The surrender of British General John Burgoyne’s army at Saratoga demonstrated the Continental Army’s viability and brought vital French aid."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which 1781 siege ended major combat in the American Revolutionary War when British General Cornwallis surrendered to Washington and Rochambeau?",
+    "options": [
+      "Battle of Monmouth",
+      "Siege of Yorktown",
+      "Siege of Charleston",
+      "Battle of Brandywine"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trapped by combined American-French land forces and a French naval blockade in Chesapeake Bay, Cornwallis surrendered on 19 October 1781."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 1783 treaty formally ended the American Revolutionary War and recognized the independence of the United States?",
+    "options": [
+      "Treaty of Paris",
+      "Treaty of Ghent",
+      "Treaty of Jay",
+      "Treaty of Utrecht"
+    ],
+    "correctIndex": 0,
+    "explanation": "Signed on 3 September 1783, the Treaty of Paris recognized U.S. sovereignty and set its western boundary at the Mississippi River."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which foundational French Revolution document adopted in August 1789 proclaimed that “men are born and remain free and equal in rights”?",
+    "options": [
+      "Declaration of the Rights of Man and of the Citizen",
+      "August Decrees",
+      "Civil Constitution of the Clergy",
+      "Napoleonic Code"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inspired by Enlightenment ideals and the American Declaration, it established popular sovereignty, legal equality, and freedom of expression."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "What 1789 pledge saw representatives of the Third Estate vow not to disperse until they had drafted a written constitution for France?",
+    "options": [
+      "Tennis Court Oath",
+      "Oath of the Horatii",
+      "Brunswick Manifesto",
+      "Flight to Varennes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Locked out of their meeting hall in Versailles on 20 June 1789, deputies reconvened at a nearby indoor tennis court to form the National Assembly."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which comprehensive civil law code introduced by Napoleon Bonaparte in 1804 abolished feudal privileges and affirmed equality before the law for men?",
+    "options": [
+      "Code Noir",
+      "Edict of Nantes",
+      "Justinian Code",
+      "Napoleonic Code"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Code Civil streamlined French law across the empire and left a lasting imprint on legal systems in Europe, Latin America, and Louisiana."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "At which decisive 1805 naval battle off Spain did British Admiral Horatio Nelson defeat the combined Franco-Spanish fleet?",
+    "options": [
+      "Battle of Trafalgar",
+      "Battle of Copenhagen",
+      "Battle of the Nile",
+      "Battle of Jutland"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nelson’s victory on 21 October 1805 ended Napoleon’s hopes of invading Britain and ensured British naval mastery for a century."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 1805 victory—known as the “Battle of the Three Emperors”—is widely considered Napoleon Bonaparte’s tactical masterpiece?",
+    "options": [
+      "Battle of Jena",
+      "Battle of Austerlitz",
+      "Battle of Wagram",
+      "Battle of Borodino"
+    ],
+    "correctIndex": 1,
+    "explanation": "At Austerlitz in modern Czechia, Napoleon lured and shattered the combined Russian and Austrian armies, effectively dissolving the Holy Roman Empire shortly thereafter."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "What economic blockade policy imposed by Napoleon in 1806 sought to weaken Britain by forbidding European nations from trading with it?",
+    "options": [
+      "Edict of Fontainebleau",
+      "Continental System",
+      "Zollverein",
+      "Mercantile Decree"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Continental System failed to bankrupt Britain and instead sparked costly conflicts, including the Peninsular War and the disastrous 1812 invasion of Russia."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which Venezuelan leader earned the title “El Libertador” for liberating several South American nations from Spanish rule?",
+    "options": [
+      "José de San Martín",
+      "Simón Bolívar",
+      "Bernardo O’Higgins",
+      "Antonio José de Sucre"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bolívar spearheaded independence movements across present-day Venezuela, Colombia, Ecuador, Peru, and Bolivia (named in his honor)."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which former enslaved military leader directed the early stages of the Haitian Revolution against French colonial rule?",
+    "options": [
+      "Toussaint Louverture",
+      "Jean-Jacques Dessalines",
+      "François Mackandal",
+      "Henri Christophe"
+    ],
+    "correctIndex": 0,
+    "explanation": "Louverture built a disciplined army in Saint-Domingue; after his capture by Napoleon’s forces, Dessalines completed independence in 1804."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "In which year did Haiti declare independence, becoming the world’s first independent Black republic and the first nation in Latin America to throw off colonial rule?",
+    "options": [
+      "1791",
+      "1821",
+      "1804",
+      "1810"
+    ],
+    "correctIndex": 2,
+    "explanation": "On 1 January 1804, Haiti proclaimed sovereignty after the only fully successful large-scale slave revolt in history."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which Scottish inventor dramatically improved the efficiency of the steam engine with the separate condenser in the 1760s and 1770s?",
+    "options": [
+      "James Watt",
+      "George Stephenson",
+      "Richard Arkwright",
+      "Thomas Newcomen"
+    ],
+    "correctIndex": 0,
+    "explanation": "Partnering with manufacturer Matthew Boulton, Watt adapted steam engines to power rotary machinery in mills, mines, and factories."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Who invented the Spinning Jenny around 1764, dramatically accelerating yarn production in Britain’s textile industry?",
+    "options": [
+      "Edmund Cartwright",
+      "James Hargreaves",
+      "Eli Whitney",
+      "Samuel Crompton"
+    ],
+    "correctIndex": 1,
+    "explanation": "The hand-powered Spinning Jenny allowed a single worker to spin multiple spools of thread simultaneously, catalyzing factory mechanization."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which steam locomotive designed by George and Robert Stephenson won the 1829 Rainhill Trials for the Liverpool and Manchester Railway?",
+    "options": [
+      "Puffing Billy",
+      "Rocket",
+      "Locomotion No. 1",
+      "Flying Scotsman"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Rocket' established the basic engineering template used by nearly all steam locomotives for over a century."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "What name was given to the early 19th-century English textile artisans who smashed mechanized looms to protest wage cuts and job displacement?",
+    "options": [
+      "Levellers",
+      "Fabians",
+      "Chartists",
+      "Luddites"
+    ],
+    "correctIndex": 3,
+    "explanation": "Active mainly between 1811 and 1816, the Luddites targeted machinery that undermined skilled handloom weavers and faced harsh suppression by Parliament."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 19th-century innovation enabled the cheap, mass production of steel by blowing air through molten pig iron to remove impurities?",
+    "options": [
+      "Spinning mule",
+      "Open-hearth electrolysis",
+      "Bessemer process",
+      "Puddling furnace"
+    ],
+    "correctIndex": 2,
+    "explanation": "Patented by Henry Bessemer in 1856, the process drastically lowered steel costs and powered railway expansion, bridges, and skyscrapers."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which influential political pamphlet published in February 1848 was co-authored by Karl Marx and Friedrich Engels?",
+    "options": [
+      "The Wealth of Nations",
+      "Das Kapital",
+      "The Communist Manifesto",
+      "Common Sense"
+    ],
+    "correctIndex": 2,
+    "explanation": "Commissioned by the Communist League in London, it urged the working classes to unite against bourgeois capitalism."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "What nickname is commonly applied to the widespread wave of liberal and nationalist uprisings across Europe in 1848?",
+    "options": [
+      "Glorious Decade",
+      "Age of Metternich",
+      "Springtime of Nations",
+      "Concert of Europe"
+    ],
+    "correctIndex": 2,
+    "explanation": "Revolutions erupted simultaneously in France, the German states, the Austrian Empire, and Italy, demanding constitutions and national self-determination."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 1848–1849 assembly met in St. Paul’s Church to attempt the democratic unification of the German states before Prussian King Frederick William IV refused its crown?",
+    "options": [
+      "Diet of Regensburg",
+      "Frankfurt Parliament",
+      "Erfurt Union",
+      "Weimar Assembly"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rejecting the “crown from the gutter,” Prussia’s monarch doomed liberal efforts, leaving German unification to later conservative diplomacy under Bismarck."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which Italian nationalist military leader commanded the “Redshirts” during the 1860 Expedition of the Thousand to unite southern Italy?",
+    "options": [
+      "Victor Emmanuel II",
+      "Giuseppe Garibaldi",
+      "Camillo di Cavour",
+      "Giuseppe Mazzini"
+    ],
+    "correctIndex": 1,
+    "explanation": "Garibaldi conquered Sicily and Naples and voluntarily handed them over to King Victor Emmanuel II of Piedmont-Sardinia to forge a unified Italy."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which prime minister of Piedmont-Sardinia orchestrated the diplomatic alliances with France that paved the way for Italian unification?",
+    "options": [
+      "Giovanni Giolitti",
+      "Massimo d’Azeglio",
+      "Camillo di Cavour",
+      "Francesco Crispi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Through pragmatic diplomacy and economic modernization, Cavour isolated Austria and secured northern Italy in the 1859 war."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which secret nationalist society founded by Giuseppe Mazzini in 1831 promoted a democratic, republican unification of Italy?",
+    "options": [
+      "Risorgimento Guild",
+      "Young Italy",
+      "Carbonari",
+      "Black Hand"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mazzini’s 'Giovine Italia' inspired patriotic ideals across the peninsula even though unification eventually unfolded under a constitutional monarchy."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which Prussian Minister President masterminded the unification of Germany through pragmatic “Realpolitik” and a “blood and iron” policy?",
+    "options": [
+      "Otto von Bismarck",
+      "Klemens von Metternich",
+      "Helmuth von Moltke",
+      "Wilhelm II"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bismarck orchestrated wars against Denmark (1864), Austria (1866), and France (1870–1871) to unite the German states under Prussia."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Where was the German Empire formally proclaimed in January 1871 following Prussia’s victory over France?",
+    "options": [
+      "Hofburg Palace, Vienna",
+      "Hall of Mirrors, Palace of Versailles",
+      "Brandenburg Gate, Berlin",
+      "St. Paul’s Church, Frankfurt"
+    ],
+    "correctIndex": 1,
+    "explanation": "Crowning King Wilhelm I as German Emperor inside France’s royal palace deeply humiliated France and fueled decades of rivalry."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "What Prussian-led customs union formed in 1834 eliminated internal tariffs among most German states and laid the economic groundwork for unification?",
+    "options": [
+      "Kulturkampf",
+      "Bundesrat",
+      "Zollverein",
+      "Reichstag"
+    ],
+    "correctIndex": 2,
+    "explanation": "Excluding Austria, the Zollverein integrated German commerce and infrastructure decades before political unification in 1871."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which 1884–1885 conference chaired by Otto von Bismarck established European ground rules for partitioning Africa during the Scramble for Africa?",
+    "options": [
+      "Vienna Congress",
+      "London Conference",
+      "Berlin Conference",
+      "Paris Peace Conference"
+    ],
+    "correctIndex": 2,
+    "explanation": "With zero African representatives invited, fourteen nations—including major European powers and the United States—adopted the principle of “effective occupation” to claim African territories."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which strategic Egyptian waterway opened in 1869, dramatically shortening the maritime voyage between Europe and Asia?",
+    "options": [
+      "Kiel Canal",
+      "Panama Canal",
+      "Corinth Canal",
+      "Suez Canal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Constructed under French engineer Ferdinand de Lesseps, the Suez Canal became a vital imperial lifeline later secured by British forces in 1882."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which African nation led by Emperor Menelik II decisively defeated an invading Italian army at the Battle of Adwa in 1896, preserving its independence?",
+    "options": [
+      "Buganda",
+      "Liberia",
+      "Ashanti Empire",
+      "Ethiopia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Armed with modern rifles and unified leadership, Ethiopia humiliated Italy at Adwa and remained one of only two uncolonized African nations."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which European monarch ruled the Congo Free State as a personal private colony notorious for brutal forced-labor atrocities in rubber extraction?",
+    "options": [
+      "King Umberto I of Italy",
+      "Emperor Wilhelm II of Germany",
+      "King Carlos I of Portugal",
+      "King Leopold II of Belgium"
+    ],
+    "correctIndex": 3,
+    "explanation": "International outrage over widespread mutilations and millions of deaths forced the Belgian parliament to strip Leopold of personal control in 1908."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 1898 diplomatic standoff in southern Sudan nearly provoked a war between Britain and France before France backed down?",
+    "options": [
+      "Agadir Crisis",
+      "Tangier Crisis",
+      "Fashoda Incident",
+      "Jameson Raid"
+    ],
+    "correctIndex": 2,
+    "explanation": "British General Kitchener and French Captain Marchand faced off at Fashoda; its peaceful resolution paved the way for the 1904 Entente Cordiale."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "In which year did the Meiji Restoration overthrow the Tokugawa Shogunate and begin Japan’s rapid modernization and industrialization?",
+    "options": [
+      "1905",
+      "1868",
+      "1853",
+      "1895"
+    ],
+    "correctIndex": 1,
+    "explanation": "Restoring nominal imperial power under Emperor Meiji, reformers dismantled feudal domains, built railways, and adopted Western-style industry and education."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which U.S. naval officer sailed his “Black Ships” into Edo Bay in 1853, forcing Japan to open its ports to foreign trade?",
+    "options": [
+      "Admiral Chester Nimitz",
+      "Captain Robert Gray",
+      "Admiral George Dewey",
+      "Commodore Matthew Perry"
+    ],
+    "correctIndex": 3,
+    "explanation": "Perry’s gunboat diplomacy yielded the 1854 Convention of Kanagawa, ending over two centuries of Japanese sakoku isolation."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 1905 treaty brokered by U.S. President Theodore Roosevelt ended the Russo-Japanese War?",
+    "options": [
+      "Treaty of Kanagawa",
+      "Treaty of Shimonoseki",
+      "Treaty of Portsmouth",
+      "Treaty of Peking"
+    ],
+    "correctIndex": 2,
+    "explanation": "Signed in New Hampshire after Japan’s naval triumph at Tsushima, the treaty earned Roosevelt the Nobel Peace Prize and confirmed Japan as a great power."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which leader of the Chinese Communist Party proclaimed the founding of the People’s Republic of China in Beijing on 1 October 1949?",
+    "options": [
+      "Mao Zedong",
+      "Sun Yat-sen",
+      "Deng Xiaoping",
+      "Chiang Kai-shek"
+    ],
+    "correctIndex": 0,
+    "explanation": "After defeating Chiang Kai-shek’s Nationalist forces in the Chinese Civil War, Mao proclaimed the PRC from Tiananmen Gate."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which 1842 treaty ending the First Opium War forced Qing China to cede Hong Kong Island to Britain and open five treaty ports?",
+    "options": [
+      "Boxer Protocol",
+      "Treaty of Shimonoseki",
+      "Treaty of Tientsin",
+      "Treaty of Nanking"
+    ],
+    "correctIndex": 3,
+    "explanation": "Often labeled the first of the “unequal treaties,” the Treaty of Nanking inaugurated China’s “Century of Humiliation.”"
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Who led the revolutionary movement that sparked the 1911 Xinhai Revolution and became the first provisional president of the Republic of China?",
+    "options": [
+      "Sun Yat-sen",
+      "Kang Youwei",
+      "Yuan Shikai",
+      "Zhou Enlai"
+    ],
+    "correctIndex": 0,
+    "explanation": "Articulating the “Three Principles of the People” (nationalism, democracy, livelihood), Sun is revered as the “Father of Modern China.”"
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "What name is given to the devastating 1850–1864 civil war in Qing China led by Hong Xiuquan, who claimed to be the younger brother of Jesus Christ?",
+    "options": [
+      "Nian Rebellion",
+      "Boxer Rebellion",
+      "Taiping Rebellion",
+      "White Lotus Rebellion"
+    ],
+    "correctIndex": 2,
+    "explanation": "Establishing the Taiping Heavenly Kingdom with its capital at Nanjing, the rebellion claimed an estimated 20 to 30 million lives."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which three major powers formed the Triple Entente alliance prior to the outbreak of World War I?",
+    "options": [
+      "France, Italy, and the Ottoman Empire",
+      "Germany, Austria-Hungary, and Italy",
+      "Britain, Germany, and Russia",
+      "Britain, France, and Russia"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Triple Entente counterbalanced the Triple Alliance of Germany, Austria-Hungary, and Italy (though Italy switched sides in 1915)."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "On what exact date did the Armistice take effect, ending fighting on the Western Front in World War I?",
+    "options": [
+      "28 June 1919",
+      "18 January 1919",
+      "11 November 1918",
+      "4 August 1918"
+    ],
+    "correctIndex": 2,
+    "explanation": "Signed in a railway carriage in Compiègne Forest, the truce began at the eleventh hour of the eleventh day of the eleventh month."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "What was Germany’s pre-war strategic plan to swiftly defeat France by invading through neutral Belgium before turning east to fight Russia?",
+    "options": [
+      "Kaiserschlacht",
+      "Hindenburg Program",
+      "Schlieffen Plan",
+      "Operation Michael"
+    ],
+    "correctIndex": 2,
+    "explanation": "Violating Belgian neutrality brought Britain into the war, and the German advance was halted at the First Battle of the Marne in September 1914."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which brutal 1916 battle in northern France saw Britain introduce the first military tanks in warfare?",
+    "options": [
+      "Battle of Passchendaele",
+      "Battle of Verdun",
+      "Battle of the Somme",
+      "Battle of Ypres"
+    ],
+    "correctIndex": 2,
+    "explanation": "British Mark I tanks debuted on 15 September 1916 during the Somme offensive, which caused over a million total casualties."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which failed 1915 Allied amphibious campaign sought to knock the Ottoman Empire out of the war and open a sea route to Russia via the Dardanelles?",
+    "options": [
+      "Jutland Campaign",
+      "Sinai Campaign",
+      "Gallipoli Campaign",
+      "Mesopotamian Campaign"
+    ],
+    "correctIndex": 2,
+    "explanation": "Heavy losses suffered by Australian, New Zealand (ANZAC), British, and French troops forced an evacuation in early 1916."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which British ocean liner was torpedoed by a German U-boat off Ireland in May 1915, killing 1,198 people including 128 Americans?",
+    "options": [
+      "RMS Lusitania",
+      "SS Sussex",
+      "RMS Titanic",
+      "RMS Olympic"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sinking turned American public opinion sharply against Germany’s unrestricted submarine warfare."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which U.S. President outlined a blueprint for post-war peace known as the “Fourteen Points” in January 1918?",
+    "options": [
+      "Calvin Coolidge",
+      "Woodrow Wilson",
+      "Theodore Roosevelt",
+      "Warren G. Harding"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wilson’s points advocated open diplomacy, freedom of the seas, national self-determination, and a general association of nations."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "In which Swiss city was the headquarters of the League of Nations established following World War I?",
+    "options": [
+      "Geneva",
+      "Vienna",
+      "The Hague",
+      "Zurich"
+    ],
+    "correctIndex": 0,
+    "explanation": "Although championed by Woodrow Wilson, the United States Senate refused to ratify membership, severely weakening the Geneva-based organization."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which March 1918 treaty saw Bolshevik Russia exit World War I by ceding vast territories including Ukraine, the Baltic states, and Belarus to the Central Powers?",
+    "options": [
+      "Treaty of Trianon",
+      "Treaty of Saint-Germain",
+      "Treaty of Brest-Litovsk",
+      "Treaty of Rapallo"
+    ],
+    "correctIndex": 2,
+    "explanation": "Seeking peace to consolidate the revolution, Lenin accepted harsh territorial losses, which were annulled after Germany’s defeat in November 1918."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 1916 naval engagement between the British Grand Fleet and the German High Seas Fleet was the largest dreadnought battle of World War I?",
+    "options": [
+      "Battle of Coronel",
+      "Battle of Dogger Bank",
+      "Battle of the Falklands",
+      "Battle of Jutland"
+    ],
+    "correctIndex": 3,
+    "explanation": "Although Britain suffered heavier ship losses at Jutland, Germany’s fleet remained largely bottled up in port for the remainder of the war."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which last Tsar of Russia abdicated in March 1917 during the February Revolution, ending over 300 years of Romanov rule?",
+    "options": [
+      "Alexander II",
+      "Nicholas II",
+      "Nicholas I",
+      "Alexander III"
+    ],
+    "correctIndex": 1,
+    "explanation": "Widespread war exhaustion, food shortages, and mutinying troops in Petrograd forced Nicholas II to step down in favor of a Provisional Government."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "What 1905 incident in St. Petersburg saw Imperial Guards open fire on peaceful workers marching to petition Tsar Nicholas II?",
+    "options": [
+      "Bloody Sunday",
+      "Kronstadt Rebellion",
+      "Kornilov Affair",
+      "July Days"
+    ],
+    "correctIndex": 0,
+    "explanation": "Led by Father Georgy Gapon, the massacre shattered trust in the Tsar and sparked the 1905 Revolution, leading to the creation of the Duma."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "What market-oriented recovery policy did Lenin introduce in 1921 to replace War Communism and revive the devastated Soviet economy?",
+    "options": [
+      "First Five-Year Plan",
+      "Collectivization",
+      "New Economic Policy (NEP)",
+      "Great Purge"
+    ],
+    "correctIndex": 2,
+    "explanation": "The NEP permitted limited private trade and allowed peasants to sell surplus grain on the market until Stalin replaced it with centralized planning in 1928."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "In which year was the Union of Soviet Socialist Republics (USSR) formally established by treaty uniting Russia, Ukraine, Belarus, and the Transcaucasian SFSR?",
+    "options": [
+      "1924",
+      "1922",
+      "1918",
+      "1917"
+    ],
+    "correctIndex": 1,
+    "explanation": "Signed on 30 December 1922 following the Bolshevik victory in the Russian Civil War, the treaty created the federal Soviet state."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which event in October 1929 triggered the global economic downturn known as the Great Depression?",
+    "options": [
+      "Wall Street Stock Market Crash",
+      "Suez Crisis",
+      "Collapse of the Bank of England",
+      "Ruhr Crisis"
+    ],
+    "correctIndex": 0,
+    "explanation": "Panic selling peaking on “Black Tuesday” (29 October 1929) wiped out billions in wealth and triggered cascading bank failures worldwide."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "What name was given to U.S. President Franklin D. Roosevelt’s suite of relief, recovery, and reform programs introduced during the 1930s?",
+    "options": [
+      "Square Deal",
+      "Fair Deal",
+      "Great Society",
+      "New Deal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Programs such as the CCC, WPA, and Social Security expanded the federal government’s role to combat mass unemployment during the Depression."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which 1922 political demonstration saw Benito Mussolini’s Blackshirts pressure King Victor Emmanuel III to appoint him Prime Minister of Italy?",
+    "options": [
+      "Kristallnacht",
+      "March on Rome",
+      "Beer Hall Putsch",
+      "Night of the Long Knives"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fearing civil war, the king invited Mussolini to form a government, enabling the Fascist Party to dismantle Italian democracy over the next few years."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which 1933 legislative act passed after the Reichstag fire allowed Adolf Hitler’s cabinet to enact laws without parliamentary approval?",
+    "options": [
+      "Treaty of Locarno",
+      "Enabling Act",
+      "Dawes Plan",
+      "Nuremberg Laws"
+    ],
+    "correctIndex": 1,
+    "explanation": "Passed on 23 March 1933 under intense Nazi intimidation, the Enabling Act effectively legalized Hitler’s dictatorship within Weimar Germany."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "What 1935 Nazi statutes stripped German Jews of citizenship and prohibited marriages between Jews and non-Jewish Germans?",
+    "options": [
+      "Nuremberg Laws",
+      "Treaty of Rapallo",
+      "Aryan Paragraph",
+      "Wannsee Protocols"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Reich Citizenship Law and Law for the Protection of German Blood and Honor codified racial antisemitism into German state law."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which British Prime Minister championed the policy of “appeasement” at the 1938 Munich Conference, allowing Germany to annex the Sudetenland?",
+    "options": [
+      "Anthony Eden",
+      "Stanley Baldwin",
+      "Neville Chamberlain",
+      "Ramsay MacDonald"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chamberlain famously returned declaring “peace for our time,” only for Hitler to occupy the rest of Czechoslovakia six months later."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which Spanish town was brutally bombed in April 1937 by Germany’s Condor Legion during the Spanish Civil War, inspiring a famous Pablo Picasso painting?",
+    "options": [
+      "Zaragoza",
+      "Toledo",
+      "Bilbao",
+      "Guernica"
+    ],
+    "correctIndex": 3,
+    "explanation": "The aerial attack on the Basque market town became an enduring symbol of the horrors of modern total war against civilians."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which August 1939 non-aggression pact between Nazi Germany and the Soviet Union contained a secret protocol dividing Eastern Europe into spheres of influence?",
+    "options": [
+      "Molotov–Ribbentrop Pact",
+      "Pact of Steel",
+      "Anti-Comintern Pact",
+      "Kellogg–Briand Pact"
+    ],
+    "correctIndex": 0,
+    "explanation": "Signed just days before Germany invaded Poland, the pact freed Hitler from an immediate two-front war until Operation Barbarossa in 1941."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "What 1931 staged explosion near a Japanese-owned railway line served as the pretext for Japan’s invasion and occupation of Manchuria?",
+    "options": [
+      "Marco Polo Bridge Incident",
+      "Shanghai Incident",
+      "Mukden Incident",
+      "May Fourth Incident"
+    ],
+    "correctIndex": 2,
+    "explanation": "Following the Mukden Incident, Japan established the puppet state of Manchukuo, exposing the League of Nations’ inability to halt aggression."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 1924 American-brokered restructuring plan stabilized Weimar Germany’s hyperinflation crisis by reorganizing its World War I reparations payments?",
+    "options": [
+      "Dawes Plan",
+      "Schuman Plan",
+      "Kellogg–Briand Pact",
+      "Locarno Treaty"
+    ],
+    "correctIndex": 0,
+    "explanation": "Named after Charles G. Dawes, the plan reduced annual reparations and injected U.S. loans to revive Germany’s economy during the mid-1920s."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Germany’s invasion of which country on 1 September 1939 directly triggered Britain and France to declare war, beginning World War II in Europe?",
+    "options": [
+      "Czechoslovakia",
+      "France",
+      "Belgium",
+      "Poland"
+    ],
+    "correctIndex": 3,
+    "explanation": "Using rapid “Blitzkrieg” combined-arms tactics, Germany invaded Poland from the west while the Soviet Union entered from the east weeks later."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "What was the code name for the Allied amphibious invasion of Normandy, France, on D-Day (6 June 1944)?",
+    "options": [
+      "Operation Torch",
+      "Operation Overlord",
+      "Operation Market Garden",
+      "Operation Husky"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under General Dwight D. Eisenhower, over 150,000 Allied troops landed across five Normandy beaches to open the Western Front."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "From which French port city were over 338,000 Allied soldiers evacuated across the English Channel in May–June 1940 during Operation Dynamo?",
+    "options": [
+      "Dunkirk",
+      "Cherbourg",
+      "Brest",
+      "Calais"
+    ],
+    "correctIndex": 0,
+    "explanation": "A flotilla of naval vessels and civilian “little ships” rescued trapped British and French troops despite intense Luftwaffe attacks."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which 1940 aerial campaign saw the Royal Air Force successfully defend Britain against Germany’s Luftwaffe, preventing a Nazi invasion?",
+    "options": [
+      "Battle of the Atlantic",
+      "Battle of Crete",
+      "Battle of Britain",
+      "Battle of Arnhem"
+    ],
+    "correctIndex": 2,
+    "explanation": "Supported by radar networks and Fighter Command under Hugh Dowding, the RAF thwarted Hitler’s planned invasion, Operation Sea Lion."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "What code name was given to Nazi Germany’s massive invasion of the Soviet Union launched on 22 June 1941?",
+    "options": [
+      "Operation Uranus",
+      "Operation Typhoon",
+      "Operation Citadel",
+      "Operation Barbarossa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Breaking the Molotov–Ribbentrop Pact, over three million Axis troops opened the largest and deadliest front in military history."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which decisive 1942 North African battle saw British General Bernard Montgomery defeat Axis forces under Erwin Rommel in Egypt?",
+    "options": [
+      "Battle of Kasserine Pass",
+      "Operation Torch",
+      "Second Battle of El Alamein",
+      "Battle of Tobruk"
+    ],
+    "correctIndex": 2,
+    "explanation": "Halting the Axis push toward the Suez Canal, El Alamein marked a major turning point in the Mediterranean and North African campaign."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "What was the last major German offensive on the Western Front, launched through the Ardennes Forest in December 1944?",
+    "options": [
+      "Battle of the Bulge",
+      "Battle of Hurtgen Forest",
+      "Operation Nordwind",
+      "Battle of Metz"
+    ],
+    "correctIndex": 0,
+    "explanation": "Aiming to split Allied lines and capture Antwerp, the surprise winter attack created a bulge in the front before running short of fuel and momentum."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "At which February 1945 summit in Crimea did Roosevelt, Churchill, and Stalin agree on post-war occupation zones for Germany and the structure of the United Nations?",
+    "options": [
+      "Tehran Conference",
+      "Casablanca Conference",
+      "Potsdam Conference",
+      "Yalta Conference"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Big Three also agreed the USSR would enter the war against Japan after Germany’s surrender, though disputes over Poland’s future soon deepened Cold War tensions."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which landmark 1945–1946 international tribunal prosecuted surviving senior Nazi leaders for war crimes and crimes against humanity?",
+    "options": [
+      "Geneva Tribunal",
+      "Eichmann Trial",
+      "Tokyo Trials",
+      "Nuremberg Trials"
+    ],
+    "correctIndex": 3,
+    "explanation": "Established by the Allies, the trials set the enduring legal precedent that “following orders” does not absolve individuals of crimes against humanity."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "What notorious Nazi extermination and concentration camp complex in occupied Poland became the largest killing center during the Holocaust?",
+    "options": [
+      "Buchenwald",
+      "Auschwitz-Birkenau",
+      "Bergen-Belsen",
+      "Dachau"
+    ],
+    "correctIndex": 1,
+    "explanation": "Approximately 1.1 million people, overwhelmingly European Jews, were murdered at Auschwitz-Birkenau before Soviet troops liberated it in January 1945."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which January 1942 meeting of senior Nazi officials near Berlin coordinated the bureaucratic implementation of the “Final Solution” to murder Europe’s Jews?",
+    "options": [
+      "Nuremberg Rally",
+      "Wannsee Conference",
+      "Evian Conference",
+      "Stresa Front"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chaired by Reinhard Heydrich, the meeting integrated state ministries and the SS in organizing mass deportations across occupied Europe."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "On which Japanese city did the United States drop the first atomic bomb (“Little Boy”) on 6 August 1945?",
+    "options": [
+      "Kyoto",
+      "Tokyo",
+      "Hiroshima",
+      "Nagasaki"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dropped by the B-29 bomber 'Enola Gay', the uranium bomb destroyed much of Hiroshima and killed tens of thousands instantly."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "On which Japanese city was the second atomic bomb (“Fat Man”) dropped on 9 August 1945?",
+    "options": [
+      "Hiroshima",
+      "Nagasaki",
+      "Osaka",
+      "Yokohama"
+    ],
+    "correctIndex": 1,
+    "explanation": "Three days after Hiroshima, the plutonium bomb devastated Nagasaki; Emperor Hirohito announced Japan’s surrender on 15 August 1945."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which decisive June 1942 naval battle, in which the U.S. sank four Japanese aircraft carriers, marked the turning point of the Pacific War?",
+    "options": [
+      "Battle of Guadalcanal",
+      "Battle of Leyte Gulf",
+      "Battle of the Coral Sea",
+      "Battle of Midway"
+    ],
+    "correctIndex": 3,
+    "explanation": "Having broken Japan’s naval code, U.S. carrier forces ambushed Admiral Yamamoto’s fleet, permanently shifting naval initiative to the Allies."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Aboard which U.S. battleship in Tokyo Bay did Japan sign the formal Instrument of Surrender on 2 September 1945?",
+    "options": [
+      "USS Arizona",
+      "USS Enterprise",
+      "USS Yorktown",
+      "USS Missouri"
+    ],
+    "correctIndex": 3,
+    "explanation": "General Douglas MacArthur accepted Japan’s unconditional surrender on the deck of 'USS Missouri', officially ending World War II."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which grueling 1942 forced march of roughly 75,000 surrendered American and Filipino troops across Luzon became one of the most notorious atrocities of the Pacific War?",
+    "options": [
+      "Bataan Death March",
+      "Guadalcanal Retreat",
+      "Burma Railway March",
+      "Sandakan Death March"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thousands perished from starvation, heat, disease, and brutality during the march to Japanese prison camps."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "What was the largest naval battle in history by tonnage, fought in October 1944 during the Allied liberation of the Philippines?",
+    "options": [
+      "Battle of Leyte Gulf",
+      "Battle of the Philippine Sea",
+      "Battle of Midway",
+      "Battle of Iwo Jima"
+    ],
+    "correctIndex": 0,
+    "explanation": "Leyte Gulf shattered the Imperial Japanese Navy’s remaining surface power and saw the first organized kamikaze attacks."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "On what date did the United Nations Charter officially enter into force, now celebrated annually as United Nations Day?",
+    "options": [
+      "24 October 1945",
+      "26 June 1945",
+      "15 August 1945",
+      "10 December 1948"
+    ],
+    "correctIndex": 0,
+    "explanation": "Signed by 50 nations at San Francisco in June 1945, the Charter took effect on 24 October after ratification by the five permanent Security Council members and a majority of signatories."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which 1941 joint declaration by Franklin D. Roosevelt and Winston Churchill affirmed self-determination, free trade, and opposition to territorial aggrandizement?",
+    "options": [
+      "Atlantic Charter",
+      "Yalta Declaration",
+      "Dumbarton Oaks Proposal",
+      "Potsdam Declaration"
+    ],
+    "correctIndex": 0,
+    "explanation": "Issued before the U.S. even entered the war, the Atlantic Charter inspired the later Declaration by United Nations in 1942."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which July 1944 Allied monetary conference in New Hampshire established the International Monetary Fund (IMF) and the World Bank?",
+    "options": [
+      "San Francisco Conference",
+      "London Economic Conference",
+      "Bretton Woods Conference",
+      "Havana Conference"
+    ],
+    "correctIndex": 2,
+    "explanation": "Delegates from 44 Allied nations designed a post-war global financial system anchored to the U.S. dollar convertible into gold."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Who chaired the UN committee that drafted the Universal Declaration of Human Rights, adopted in Paris in December 1948?",
+    "options": [
+      "Eleanor Roosevelt",
+      "Margaret Chase Smith",
+      "Golda Meir",
+      "Vijaya Lakshmi Pandit"
+    ],
+    "correctIndex": 0,
+    "explanation": "The former U.S. First Lady guided diverse global delegates to adopt the landmark 30-article human rights declaration on 10 December 1948."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which July–August 1945 conference saw Truman, Attlee, and Stalin issue an ultimatum demanding Japan’s unconditional surrender and finalize plans for administering occupied Germany?",
+    "options": [
+      "Cairo Conference",
+      "Moscow Conference",
+      "Potsdam Conference",
+      "Yalta Conference"
+    ],
+    "correctIndex": 2,
+    "explanation": "Meeting outside Berlin after Germany’s defeat, the Allies established four occupation zones and demanded demilitarization, denazification, and democratization."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which former British Prime Minister popularized the phrase “Iron Curtain” in a March 1946 speech in Fulton, Missouri?",
+    "options": [
+      "Anthony Eden",
+      "Winston Churchill",
+      "Clement Attlee",
+      "Harold Macmillan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Churchill warned that an ideological curtain had descended across Europe from Stettin in the Baltic to Trieste in the Adriatic."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "What Western collective defense military alliance was founded in April 1949 with the signing of the Washington Treaty?",
+    "options": [
+      "SEATO",
+      "Warsaw Pact",
+      "NATO",
+      "CENTO"
+    ],
+    "correctIndex": 2,
+    "explanation": "Twelve founding North American and European nations pledged mutual defense, prompting the Soviet bloc to form the Warsaw Pact in 1955."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which 1947 U.S. foreign policy pledged economic and military assistance to Greece and Turkey to contain the spread of communism?",
+    "options": [
+      "Eisenhower Doctrine",
+      "Nixon Doctrine",
+      "Monroe Doctrine",
+      "Truman Doctrine"
+    ],
+    "correctIndex": 3,
+    "explanation": "Announced by President Harry Truman before Congress, it established containment as the cornerstone of American Cold War strategy."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "How did the Western Allies respond when the Soviet Union blockaded all road, rail, and canal access to West Berlin in June 1948?",
+    "options": [
+      "By building an armored corridor through East Germany",
+      "By launching the massive Berlin Airlift",
+      "By invading East Berlin with NATO forces",
+      "By withdrawing Western troops to Frankfurt"
+    ],
+    "correctIndex": 1,
+    "explanation": "Over eleven months, Allied cargo planes flew more than 270,000 sorties delivering food, coal, and medicine until Stalin lifted the blockade in May 1949."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Along which latitude line was Korea divided into Soviet and U.S. occupation zones in 1945, sparking the Korean War boundary dispute?",
+    "options": [
+      "49th parallel",
+      "17th parallel",
+      "38th parallel",
+      "20th parallel"
+    ],
+    "correctIndex": 2,
+    "explanation": "Following the 1953 Korean Armistice Agreement, a Demilitarized Zone roughly tracking the 38th parallel has separated North and South Korea."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which 1956 crisis unfolded after Egyptian President Gamal Abdel Nasser nationalized the Suez Canal, prompting an invasion by Israel, Britain, and France?",
+    "options": [
+      "Suez Crisis",
+      "Sinai Standoff",
+      "Yom Kippur War",
+      "Six-Day War"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under strong diplomatic and financial pressure from both the U.S. and the USSR, Britain and France withdrew, signaling the waning of European imperial power."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which 1968 coordinated military offensive by North Vietnamese and Viet Cong forces shattered American public confidence in quick victory during the Vietnam War?",
+    "options": [
+      "Operation Rolling Thunder",
+      "Tet Offensive",
+      "Battle of Khe Sanh",
+      "Gulf of Tonkin Incident"
+    ],
+    "correctIndex": 1,
+    "explanation": "Though militarily costly for the communists, striking major cities including Saigon during the Tet holiday reshaped U.S. domestic politics."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "What brief period of political liberalization in Czechoslovakia under Alexander Dubček was crushed by a Warsaw Pact invasion in August 1968?",
+    "options": [
+      "Charter 77",
+      "Velvet Revolution",
+      "Prague Spring",
+      "Hungarian Revolution"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dubček’s “socialism with a human face” prompted Moscow to articulate the Brezhnev Doctrine asserting the right to intervene in socialist states."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 1972 treaty between the U.S. and USSR froze strategic ballistic missile launchers at existing levels during the era of détente?",
+    "options": [
+      "SALT I",
+      "INF Treaty",
+      "Helsinki Accords",
+      "START I"
+    ],
+    "correctIndex": 0,
+    "explanation": "Signed by Richard Nixon and Leonid Brezhnev in Moscow alongside the ABM Treaty, SALT I represented the first major bilateral Cold War arms limitation pact."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which decade-long conflict beginning in December 1979 deeply drained Soviet finances, morale, and international standing prior to its 1989 withdrawal?",
+    "options": [
+      "Ogaden War",
+      "Angolan Civil War",
+      "Iran–Iraq War",
+      "Soviet–Afghan War"
+    ],
+    "correctIndex": 3,
+    "explanation": "Soviet forces fought U.S.- and regionally backed mujahideen guerrillas in rugged terrain, often described as the Soviet Union’s “Vietnam.”"
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which West African country led by Kwame Nkrumah became the first sub-Saharan African colony to achieve independence from Britain in 1957?",
+    "options": [
+      "Ghana",
+      "Nigeria",
+      "Kenya",
+      "Senegal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Formerly the Gold Coast, Ghana’s independence on 6 March 1957 galvanized pan-Africanism and decolonization movements across the continent."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "At which decisive 1954 battle did Viet Minh forces under Võ Nguyên Giáp defeat the French army, ending French colonial rule in Indochina?",
+    "options": [
+      "Battle of Saigon",
+      "Battle of Dien Bien Phu",
+      "Battle of Hanoi",
+      "Battle of Hue"
+    ],
+    "correctIndex": 1,
+    "explanation": "The French surrender paved the way for the 1954 Geneva Accords, temporarily dividing Vietnam along the 17th parallel."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 1962 accords ended the brutal eight-year war of independence between France and Algeria’s National Liberation Front (FLN)?",
+    "options": [
+      "Algiers Treaty",
+      "Tunis Agreements",
+      "Brazzaville Accords",
+      "Évian Accords"
+    ],
+    "correctIndex": 3,
+    "explanation": "Negotiated under French President Charles de Gaulle, the accords ended over 130 years of French colonial rule in Algeria."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Why is 1960 famously dubbed the “Year of Africa” by historians?",
+    "options": [
+      "The UN held its first General Assembly session in Addis Ababa",
+      "All African states ended colonial rule by December 1960",
+      "The African Union was formally established",
+      "Seventeen African nations gained independence that year"
+    ],
+    "correctIndex": 3,
+    "explanation": "During 1960, seventeen territories—fourteen from France, two from Britain, and one from Belgium—achieved sovereignty in rapid succession."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which anticolonial uprising in 1950s Kenya helped accelerate Britain’s eventual exit and the rise of Jomo Kenyatta as leader?",
+    "options": [
+      "Chimurenga War",
+      "Herero Uprising",
+      "Maji Maji Rebellion",
+      "Mau Mau Uprising"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rooted in Kikuyu land dispossession and colonial repression, the 1952–1960 revolt reshaped British policy toward East African independence."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "What was the name of the first artificial Earth satellite, launched by the Soviet Union on 4 October 1957?",
+    "options": [
+      "Vostok 1",
+      "Luna 1",
+      "Sputnik 1",
+      "Explorer 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sputnik 1’s orbital radio beeps stunned the Western world and directly ignited the Cold War Space Race."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which Soviet cosmonaut became the first human to journey into outer space aboard Vostok 1 on 12 April 1961?",
+    "options": [
+      "Sergey Korolev",
+      "Gherman Titov",
+      "Alexei Leonov",
+      "Yuri Gagarin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gagarin completed one full orbit of Earth in 108 minutes, prompting President Kennedy’s pledge to land an American on the Moon."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "Which Apollo mission achieved the first crewed Moon landing on 20 July 1969, carrying Neil Armstrong and Buzz Aldrin?",
+    "options": [
+      "Apollo 13",
+      "Apollo 17",
+      "Apollo 8",
+      "Apollo 11"
+    ],
+    "correctIndex": 3,
+    "explanation": "While Michael Collins orbited overhead, Armstrong stepped onto the Sea of Tranquility as hundreds of millions watched on television."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which Soviet cosmonaut became the first woman in space aboard Vostok 6 in June 1963?",
+    "options": [
+      "Svetlana Savitskaya",
+      "Sally Ride",
+      "Mae Jemison",
+      "Valentina Tereshkova"
+    ],
+    "correctIndex": 3,
+    "explanation": "Orbiting Earth 48 times over nearly three days, Tereshkova remains the only woman to have flown a solo space mission."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "On what exact date did crowds dismantle and cross the Berlin Wall, symbolizing the impending collapse of communist rule in Eastern Europe?",
+    "options": [
+      "9 November 1989",
+      "4 June 1989",
+      "26 December 1991",
+      "3 October 1990"
+    ],
+    "correctIndex": 0,
+    "explanation": "Following a mistaken announcement of new travel rules by East German official Günter Schabowski, joyful citizens breached the border checkpoints."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which Polish shipyard electrician co-founded the independent trade union Solidarity (Solidarność) and later became President of Poland?",
+    "options": [
+      "Wojciech Jaruzelski",
+      "Lech Wałęsa",
+      "Václav Havel",
+      "Imre Nagy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Launched in Gdańsk in 1980, Solidarity grew into the first independent mass labor movement in a Warsaw Pact nation."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which December 1991 agreement signed by the leaders of Russia, Ukraine, and Belarus declared that the Soviet Union had ceased to exist?",
+    "options": [
+      "Alma-Ata Charter",
+      "Minsk Memorandum",
+      "Helsinki Final Act",
+      "Belovezha Accords"
+    ],
+    "correctIndex": 3,
+    "explanation": "Signed by Boris Yeltsin, Leonid Kravchuk, and Stanislav Shushkevich on 8 December 1991, it paved the way for the Commonwealth of Independent States."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "easy",
+    "questionText": "After 27 years of imprisonment, which anti-apartheid icon was elected South Africa’s first Black President in 1994?",
+    "options": [
+      "Oliver Tambo",
+      "Steve Biko",
+      "Nelson Mandela",
+      "Desmond Tutu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Following negotiations with President F. W. de Klerk, Mandela won South Africa’s first fully democratic multiracial elections in April 1994."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which 1960 protest against South Africa’s pass laws turned deadly when police opened fire, killing 69 unarmed demonstrators?",
+    "options": [
+      "Langa March",
+      "Soweto Uprising",
+      "Rivonia Trial",
+      "Sharpeville Massacre"
+    ],
+    "correctIndex": 3,
+    "explanation": "The massacre drew intense international condemnation and drove the African National Congress and Pan Africanist Congress underground."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "medium",
+    "questionText": "Which 1979 revolution overthrew the Western-backed Shah Mohammad Reza Pahlavi and established an Islamic Republic led by Ayatollah Khomeini?",
+    "options": [
+      "Saffron Revolution",
+      "White Revolution",
+      "Cedar Revolution",
+      "Iranian Revolution"
+    ],
+    "correctIndex": 3,
+    "explanation": "The overthrow transformed Middle Eastern geopolitics and precipitated the 444-day U.S. Embassy hostage crisis in Tehran."
+  },
+  {
+    "topicId": "world-history",
+    "difficulty": "hard",
+    "questionText": "Which 1978 agreements brokered by U.S. President Jimmy Carter led to the first peace treaty between Israel and an Arab nation (Egypt)?",
+    "options": [
+      "Wye River Memorandum",
+      "Madrid Conference",
+      "Camp David Accords",
+      "Oslo Accords"
+    ],
+    "correctIndex": 2,
+    "explanation": "Signed by Egyptian President Anwar Sadat and Israeli Prime Minister Menachem Begin, the framework culminated in the 1979 Egypt–Israel peace treaty."
+  }
+]

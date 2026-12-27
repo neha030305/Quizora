@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Under Article 55, the population figure used to calculate the value of an MLA vote in the Presidential election is taken from which Census?",
+    "options": [
+      "1971 Census",
+      "2001 Census",
+      "2011 Census",
+      "1981 Census"
+    ],
+    "correctIndex": 0,
+    "explanation": "By the 84th Amendment Act, 2001, the 1971 Census population figure remains frozen for calculating Presidential vote values until the first census taken after 2026."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "In the formula for the value of the vote of an elected MLA under Article 55(2), the quotient of State population divided by the total number of elected MLAs is further divided by what number?",
+    "options": [
+      "500",
+      "1,000",
+      "10,000",
+      "100"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 55(2) specifies dividing the State population by the total elected MLAs and then dividing that quotient by 1,000, rounding up if the remainder is not less than 500."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "How is the electoral quota determined for winning the Presidential election in India?",
+    "options": [
+      "Two-thirds of valid votes polled",
+      "Half of valid votes polled plus one",
+      "Simple plurality of valid votes cast",
+      "Three-fourths of total electorate votes"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Presidential candidate must secure an absolute electoral quota equal to (total valid votes polled / 2) + 1 under the proportional representation by single transferable vote system."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "To be eligible for election as President of India under Article 58, a candidate must be qualified for election as a member of which House?",
+    "options": [
+      "Either House of Parliament",
+      "Rajya Sabha",
+      "Lok Sabha",
+      "Any State Legislative Assembly"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 58(1)(c) requires a Presidential candidate to be qualified for election as a member of the Lok Sabha, unlike the Vice-President who must qualify for the Rajya Sabha."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "What is the amount of the security deposit required to be made by a candidate contesting the Presidential election in India?",
+    "options": [
+      "₹10,000",
+      "₹15,000",
+      "₹25,000",
+      "₹50,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under the Presidential and Vice-Presidential Elections Act (as amended in 1997), every candidate must deposit ₹15,000 in the RBI, forfeited if the candidate polls less than one-sixth of valid votes."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Under the 1997 amendment to the Presidential and Vice-Presidential Elections Act, a Presidential candidate’s nomination must be subscribed by how many proposers and seconders?",
+    "options": [
+      "10 proposers and 10 seconders",
+      "100 proposers and 50 seconders",
+      "20 proposers and 20 seconders",
+      "50 proposers and 50 seconders"
+    ],
+    "correctIndex": 3,
+    "explanation": "Since 1997, nomination requires at least 50 electors as proposers and 50 electors as seconders, raised from 10 each to discourage non-serious candidates."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "In the absence of the Chief Justice of India, who administers the oath of office to the President of India under Article 60?",
+    "options": [
+      "Vice-President of India",
+      "Senior-most Judge of the Supreme Court available",
+      "Speaker of the Lok Sabha",
+      "Attorney General of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 60 mandates that the oath be administered by the Chief Justice of India, or in his absence, the senior-most Judge of the Supreme Court available."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which phrase is uniquely contained in the oath of office of the President of India under Article 60?",
+    "options": [
+      "Preserve, protect and defend the Constitution and the law",
+      "Maintain the dignity of the office without fear or favour",
+      "Bear true faith and allegiance to the Constitution",
+      "Do right to all manner of people in accordance with the Constitution"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike Ministers and MPs who swear true faith and allegiance, the President specifically swears to preserve, protect and defend the Constitution and the law."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "What is the sole ground specified in the Constitution for the impeachment of the President of India under Article 61?",
+    "options": [
+      "Violation of the Constitution",
+      "Proved misbehaviour or incapacity",
+      "Neglect of constitutional duties",
+      "Moral turpitude or insolvency"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 61(1) states that the President may be impeached only for \"violation of the Constitution,\" a phrase the Constitution itself does not define."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Before an impeachment resolution against the President is moved in either House under Article 61, how many days’ written notice must be given and by what minimum fraction of members?",
+    "options": [
+      "30 days’ notice signed by one-third of total members",
+      "14 days’ notice signed by one-tenth of total members",
+      "7 days’ notice signed by 50 members",
+      "14 days’ notice signed by one-fourth of total members"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 61(2)(a) mandates at least 14 days’ written notice signed by not less than one-fourth of the total number of members of the House proposing the charge."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which group participates in the impeachment of the President under Article 61 but does NOT participate in the Presidential election under Article 54?",
+    "options": [
+      "Elected members of State Legislative Assemblies",
+      "Nominated members of Parliament",
+      "Members of State Legislative Councils",
+      "Elected members of Delhi and Puducherry Assemblies"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nominated MPs of both Houses vote in Presidential impeachment though barred from voting in elections; conversely, elected MLAs vote in elections but play no role in impeachment."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "When a vacancy occurs in the office of the President due to resignation, removal, or death, within what period must the election to fill it be held under Article 62(2)?",
+    "options": [
+      "Within six months",
+      "Within one year",
+      "Within three months",
+      "Within sixty days"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 62(2) requires the election to be held as soon as possible and in no case later than six months from the date of occurrence of the vacancy."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who serves as the only President of India to have been elected unopposed?",
+    "options": [
+      "Dr. Rajendra Prasad",
+      "Fakhruddin Ali Ahmed",
+      "Neelam Sanjiva Reddy",
+      "Dr. Zakir Husain"
+    ],
+    "correctIndex": 2,
+    "explanation": "Neelam Sanjiva Reddy was elected unopposed as the sixth President of India in 1977 after all other nominations were found invalid or withdrawn."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Who is the only Chief Justice of India to have acted as President of India under the President (Discharge of Functions) Act, 1969?",
+    "options": [
+      "Justice K. Subba Rao",
+      "Justice M. Hidayatullah",
+      "Justice P.B. Gajendragadkar",
+      "Justice Y.V. Chandrachud"
+    ],
+    "correctIndex": 1,
+    "explanation": "In July 1969, following Dr. Zakir Husain’s death and V.V. Giri’s resignation as Vice-President, CJI M. Hidayatullah served as Acting President of India."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which Constitutional Amendment made it mandatory for the President to give assent to a Constitutional Amendment Bill presented under Article 368?",
+    "options": [
+      "42nd Amendment Act, 1976",
+      "24th Amendment Act, 1971",
+      "1st Amendment Act, 1951",
+      "44th Amendment Act, 1978"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 24th Amendment Act, 1971 amended Article 368 to state that the President \"shall give his assent\" to a Constitutional Amendment Bill, removing any veto option."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Under Article 111, what must the President do if an ordinary Bill returned for reconsideration is passed again by both Houses without amendments?",
+    "options": [
+      "Must give assent to the Bill",
+      "May withhold assent permanently",
+      "May return it a second time",
+      "Must reserve it for the Supreme Court"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 111 mandates that if a returned Bill is passed again by the Houses with or without amendment and presented again, the President shall not withhold assent therefrom."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which type of veto power is NOT available to the President of India?",
+    "options": [
+      "Qualified veto",
+      "Pocket veto",
+      "Absolute veto",
+      "Suspensive veto"
+    ],
+    "correctIndex": 0,
+    "explanation": "The qualified veto—which can be overridden by the legislature with a higher majority, as in the United States—does not exist in the Indian Constitution."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "In which 1987 judgment did the Supreme Court hold that successive re-promulgation of ordinances without attempting to pass them as Acts constitutes a \"fraud on the Constitution\"?",
+    "options": [
+      "R.C. Cooper v. Union of India",
+      "A.K. Roy v. Union of India",
+      "S.R. Bommai v. Union of India",
+      "D.C. Wadhwa v. State of Bihar"
+    ],
+    "correctIndex": 3,
+    "explanation": "In D.C. Wadhwa v. State of Bihar (1987), the Supreme Court condemned routine re-promulgation of ordinances as an abuse of the executive power under Articles 123 and 213."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment reversed the 38th Amendment to restore judicial review over the President’s satisfaction while promulgating an ordinance under Article 123?",
+    "options": [
+      "42nd Amendment Act, 1976",
+      "43rd Amendment Act, 1977",
+      "44th Amendment Act, 1978",
+      "52nd Amendment Act, 1985"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 38th Amendment (1975) made the President’s satisfaction final and non-justiciable; the 44th Amendment (1978) deleted that clause, making mala fide ordinances reviewable."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "In the Supreme Court’s 2017 ruling in Krishna Kumar Singh v. State of Bihar, what was held regarding the placing of an ordinance before the legislature?",
+    "options": [
+      "An ordinance automatically continues for one full year if not laid",
+      "Failure to lay an ordinance before the legislature is a serious constitutional infraction",
+      "Laying an ordinance before the legislature is merely directory, not mandatory",
+      "Re-promulgated ordinances remain valid if signed by the Cabinet"
+    ],
+    "correctIndex": 1,
+    "explanation": "A seven-judge bench held in Krishna Kumar Singh (2017) that laying an ordinance before the legislature is mandatory and re-promulgation subverts legislative supremacy."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Under the pardoning powers of Article 72, what does \"Commutation\" signify?",
+    "options": [
+      "Completely absolving the offender from conviction and sentence",
+      "Substituting one form of punishment for a lighter character",
+      "Reducing the period of sentence without changing its character",
+      "Temporarily staying the execution of a sentence"
+    ],
+    "correctIndex": 1,
+    "explanation": "Commutation changes the nature of punishment to a lighter form—for example, commuting a death sentence to rigorous imprisonment."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which pardoning term under Article 72 denotes awarding a lesser sentence due to a special fact such as pregnancy or physical disability of the convict?",
+    "options": [
+      "Remission",
+      "Respite",
+      "Reprieve",
+      "Commutation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Respite means reducing the original sentence because of a special mitigating circumstance like physical disability or pregnancy of a woman offender."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What does the pardoning term \"Reprieve\" imply under Article 72?",
+    "options": [
+      "Cutting down the duration of imprisonment",
+      "Converting rigorous imprisonment into simple imprisonment",
+      "Complete wiping out of guilt and punishment",
+      "Temporary stay on the execution of a sentence"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reprieve grants a temporary suspension or stay of execution (especially of a death sentence) to allow time to seek a pardon or commutation."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which pardoning power is exclusive to the President under Article 72 and unavailable to a State Governor under Article 161?",
+    "options": [
+      "Remitting a sentence under a State law",
+      "Granting a reprieve in a criminal appeal",
+      "Pardoning sentences inflicted by a Court Martial",
+      "Commuting a sentence of simple imprisonment"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 72(1)(a) exclusively empowers the President to grant pardons, reprieves, respites, or remissions for punishments inflicted by a Court Martial."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "On which two occasions does the President deliver a \"Special Address\" to both Houses of Parliament assembled together under Article 87?",
+    "options": [
+      "Before passing a Money Bill and before a joint sitting",
+      "Budget session and Winter session every year",
+      "Opening of every session and prorogation of the House",
+      "First session after each general election and first session of each year"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 87(1) requires the President to address both Houses assembled together at the commencement of the first session after each general election and the first session of each year."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which Article empowers the President to send messages to either House of Parliament with respect to a pending Bill or otherwise?",
+    "options": [
+      "Article 108",
+      "Article 86",
+      "Article 88",
+      "Article 85"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 86(2) enables the President to send messages to either House of Parliament, which the House must consider with convenient dispatch."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional provision bars any criminal proceedings against the President of India in any court during the term of office?",
+    "options": [
+      "Article 361(1)",
+      "Article 74(2)",
+      "Article 61(4)",
+      "Article 361(2)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 361(2) grants immunity from criminal proceedings and arrest during the term of office of the President or a Governor; civil proceedings require two months’ written notice."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who appoints the Prime Minister of India under Article 75(1)?",
+    "options": [
+      "The Chief Justice of India",
+      "The President of India",
+      "The outgoing Prime Minister",
+      "The Speaker of the Lok Sabha"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 75(1) specifies that the Prime Minister shall be appointed by the President, and the other Ministers on the advice of the Prime Minister."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "How does the Electoral College for the Vice-President of India differ from that of the President?",
+    "options": [
+      "Excludes Rajya Sabha members completely",
+      "Includes State MLAs and excludes nominated MPs",
+      "Includes State Legislative Council members and elected MPs",
+      "Includes nominated MPs and excludes State MLAs"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 66(1), the Vice-President is elected by all members (both elected and nominated) of both Houses of Parliament; State legislatures do not participate."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "What is the minimum age required to contest the election for Vice-President of India under Article 66(3)?",
+    "options": [
+      "35 years",
+      "40 years",
+      "25 years",
+      "30 years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 66(3) sets the minimum age at 35 years, alongside Indian citizenship and qualification for election as a member of the Rajya Sabha."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Unlike a Presidential candidate, a candidate for Vice-President must be qualified for election as a member of which House?",
+    "options": [
+      "Rajya Sabha",
+      "Any State Legislative Council",
+      "Either House of Parliament",
+      "Lok Sabha"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 66(3)(c) requires a Vice-Presidential candidate to be qualified for election as a member of the Rajya Sabha, reflecting the role as its ex-officio Chairman."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "How many proposers and seconders are required to subscribe the nomination paper of a Vice-Presidential candidate?",
+    "options": [
+      "10 proposers and 10 seconders",
+      "15 proposers and 15 seconders",
+      "20 proposers and 20 seconders",
+      "50 proposers and 50 seconders"
+    ],
+    "correctIndex": 2,
+    "explanation": "Since the 1997 amendment to the Presidential and Vice-Presidential Elections Act, a Vice-Presidential candidate needs at least 20 proposers and 20 seconders from Parliament."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "To whom does the Vice-President of India address a written letter of resignation under Article 67(a)?",
+    "options": [
+      "The President of India",
+      "The Deputy Chairman of the Rajya Sabha",
+      "The Chief Justice of India",
+      "The Prime Minister of India"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 67(a), the Vice-President resigns by writing under his hand addressed to the President of India."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What is the maximum period for which the Vice-President of India can act as President when a casual vacancy occurs in the President’s office?",
+    "options": [
+      "Three months",
+      "One year",
+      "Six months",
+      "Remainder of the President’s term"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because Article 62(2) mandates a fresh Presidential election within six months of a vacancy, the Vice-President can act as President for at most six months."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Under Article 64, what happens to the Vice-President’s role as Chairman of the Rajya Sabha while discharging the functions of the President?",
+    "options": [
+      "Does not perform duties of Chairman or draw Chairman’s salary",
+      "Appoints a temporary Vice-President to chair the House",
+      "Draws both the President’s and Chairman’s salaries",
+      "Continues presiding over the Rajya Sabha concurrently"
+    ],
+    "correctIndex": 0,
+    "explanation": "The proviso to Article 64 prohibits the Vice-President from performing the duties of Chairman of the Rajya Sabha or receiving Chairman’s salary during any period acting as President."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "How many days’ advance notice is mandatory before moving a resolution in the Rajya Sabha to remove the Vice-President under Article 67(b)?",
+    "options": [
+      "14 days",
+      "7 days",
+      "30 days",
+      "21 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "The proviso to Article 67(b) prohibits moving a removal resolution against the Vice-President unless at least 14 days’ notice has been given of the intention to move it."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which ground for the removal of the Vice-President is explicitly stated in Article 67(b) of the Constitution?",
+    "options": [
+      "Proved misbehaviour and incapacity",
+      "No specific ground is mentioned in the Constitution",
+      "Violation of the Constitution",
+      "Gross financial irregularity"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike Presidential impeachment (\"violation of the Constitution\"), the Constitution specifies no ground for removing the Vice-President."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which two Vice-Presidents of India served two full five-year terms in office?",
+    "options": [
+      "Dr. Zakir Husain and V.V. Giri",
+      "B.D. Jatti and Krishan Kant",
+      "R. Venkataraman and Dr. Shankar Dayal Sharma",
+      "Dr. S. Radhakrishnan and M. Hamid Ansari"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dr. Sarvepalli Radhakrishnan (1952–1962) and Mohammad Hamid Ansari (2007–2017) are the only two Vice-Presidents to complete two full terms."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who is the only Vice-President of India to have died while in office?",
+    "options": [
+      "Gopal Swarup Pathak",
+      "V.V. Giri",
+      "Krishan Kant",
+      "Bhairon Singh Shekhawat"
+    ],
+    "correctIndex": 2,
+    "explanation": "Krishan Kant, the tenth Vice-President of India, died in office on 27 July 2002 shortly before completing his five-year term."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Under Article 71(2), if the election of a President or Vice-President is declared void by the Supreme Court, what is the status of acts already done in the exercise of their office?",
+    "options": [
+      "They must be re-approved by Parliament within 30 days",
+      "They are suspended pending a fresh election",
+      "They stand void ab initio",
+      "They are NOT invalidated by the declaration"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 71(2) explicitly preserves acts performed by a President or Vice-President prior to the Supreme Court declaring their election void."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Under Article 74(2), can any court inquire into what advice was tendered by the Council of Ministers to the President?",
+    "options": [
+      "Yes, only the Supreme Court may inquire on a writ petition",
+      "Yes, during a Proclamation of Emergency",
+      "Yes, with the permission of the Speaker",
+      "No, courts are constitutionally barred from inquiring"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 74(2) bars every court from inquiring into the question whether any, and if so what, advice was tendered by Ministers to the President."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Under Article 75(2), Ministers of the Union hold office during the pleasure of whom?",
+    "options": [
+      "The Prime Minister of India",
+      "The Lok Sabha",
+      "Both Houses of Parliament",
+      "The President of India"
+    ],
+    "correctIndex": 3,
+    "explanation": "While collectively responsible to the Lok Sabha (individual dismissal occurs on the PM’s advice), Article 75(2) formally states Ministers hold office during the pleasure of the President."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which Schedule of the Constitution contains the forms of oaths of office and secrecy administered to Union Ministers?",
+    "options": [
+      "Third Schedule",
+      "First Schedule",
+      "Second Schedule",
+      "Fourth Schedule"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 75(4), the President administers the oaths of office and secrecy to Union Ministers according to the forms set out in the Third Schedule."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Does the 15% cap on the size of the Union Council of Ministers under Article 75(1A) include the Prime Minister?",
+    "options": [
+      "Yes, it includes the Prime Minister",
+      "No, Deputy Ministers are excluded",
+      "No, the Prime Minister is counted separately",
+      "No, Ministers of State with independent charge are excluded"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 75(1A) clearly states that the total number of Ministers, including the Prime Minister, shall not exceed 15% of the total number of members of the House of the People."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional provision inserted by the 91st Amendment Act, 2003 bars a member disqualified under the Tenth Schedule from being appointed as a Union Minister?",
+    "options": [
+      "Article 75(1B)",
+      "Article 75(1A)",
+      "Article 74(1)",
+      "Article 75(5)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 75(1B) disqualifies a member disqualified on grounds of defection from being appointed a Minister until re-elected or until the expiry of their term."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "In which case did the Supreme Court rule that a non-legislator cannot be repeatedly reappointed as a Minister for successive six-month spells without getting elected?",
+    "options": [
+      "S.R. Chaudhuri v. State of Punjab (2001)",
+      "U.N.R. Rao v. Indira Gandhi (1971)",
+      "Rameshwar Prasad v. Union of India (2006)",
+      "Kihoto Hollohan v. Zachillhu (1992)"
+    ],
+    "correctIndex": 0,
+    "explanation": "In S.R. Chaudhuri v. State of Punjab (2001), the Supreme Court held that reappointing a non-member Minister without facing election subverts Article 164(4) (analogous to Article 75(5))."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who determines the salaries and allowances of Union Ministers under Article 75(6)?",
+    "options": [
+      "The Finance Commission",
+      "The President in consultation with the CAG",
+      "Parliament by law",
+      "The Prime Minister and Cabinet Secretariat"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 75(6) empowers Parliament to determine the salaries and allowances of Ministers from time to time by law."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Under Article 77(1), all executive action of the Government of India is formally expressed to be taken in the name of whom?",
+    "options": [
+      "The Prime Minister of India",
+      "The President of India",
+      "The Union Cabinet",
+      "The Cabinet Secretary"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 77(1) stipulates that all executive action of the Government of India shall be expressed to be taken in the name of the President."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Under Article 78(c), if the President requires it, the Prime Minister must submit to the Council of Ministers a matter on which a decision was taken by whom?",
+    "options": [
+      "An individual Minister without Council consideration",
+      "A State Governor under Article 200",
+      "The Comptroller and Auditor General",
+      "The Supreme Court on an advisory reference"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 78(c) obligates the PM, when so required by the President, to submit for the Council’s consideration any decision taken by an individual Minister that has not been considered collectively."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "In U.N.R. Rao v. Indira Gandhi (1971), what did the Supreme Court hold regarding the Council of Ministers after the Lok Sabha is dissolved?",
+    "options": [
+      "A Council of Ministers must always exist to aid and advise the President",
+      "The President administers the Union directly through Secretaries",
+      "The Council stands automatically dissolved upon Lok Sabha dissolution",
+      "Only the Prime Minister continues without other Ministers"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Supreme Court ruled that Article 74(1) is mandatory even after Lok Sabha dissolution; the President cannot exercise executive power without a Council of Ministers."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "What happens to the entire Union Council of Ministers when a sitting Prime Minister resigns or dies in office?",
+    "options": [
+      "The senior-most Cabinet Minister automatically becomes PM",
+      "It continues normally until the next general election",
+      "The President takes over the ministries indefinitely",
+      "It automatically dissolves"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because the Prime Minister is the head of the Council of Ministers, the PM’s resignation or death automatically dissolves the Council, unlike the death or resignation of any other Minister."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which category of Union Ministers attends Cabinet meetings only when specifically invited to discuss matters concerning their department?",
+    "options": [
+      "Parliamentary Secretaries",
+      "Cabinet Ministers",
+      "Ministers of State",
+      "Deputy Ministers"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ministers of State (whether independent charge or attached) are not members of the Cabinet and attend Cabinet meetings only when specially invited."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "How is the office of the Deputy Prime Minister of India recognised in the Indian Constitution?",
+    "options": [
+      "It is established under Article 75A",
+      "It is mandatorily created after every coalition election",
+      "It is an extra-constitutional office not mentioned in the Constitution",
+      "It is listed in the First Schedule"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Constitution makes no mention of a Deputy Prime Minister; appointments such as Sardar Vallabhbhai Patel (the first) were made for political or administrative convenience."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who was the first Deputy Prime Minister of independent India?",
+    "options": [
+      "Sardar Vallabhbhai Patel",
+      "Jagjivan Ram",
+      "Charan Singh",
+      "Morarji Desai"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sardar Vallabhbhai Patel served as the first Deputy Prime Minister of India from 1947 to 1950 alongside Home Affairs and States portfolios."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "In which year was the concept of a separate \"Union Cabinet\" first incorporated into the text of Article 352 of the Constitution?",
+    "options": [
+      "1951 (1st Amendment Act)",
+      "1985 (52nd Amendment Act)",
+      "1976 (42nd Amendment Act)",
+      "1978 (44th Amendment Act)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 44th Amendment Act, 1978 inserted \"Cabinet\" into Article 352(3), requiring written advice of the Union Cabinet before proclaiming a National Emergency."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which permanent Cabinet Committee is traditionally NOT chaired by the Prime Minister?",
+    "options": [
+      "Cabinet Committee on Security",
+      "Cabinet Committee on Economic Affairs",
+      "Appointments Committee of the Cabinet",
+      "Cabinet Committee on Parliamentary Affairs"
+    ],
+    "correctIndex": 3,
+    "explanation": "Most Cabinet Committees are chaired by the PM, whereas the Cabinet Committee on Parliamentary Affairs and the Cabinet Committee on Accommodation are traditionally chaired by senior Cabinet Ministers (e.g., Defence or Home Minister)."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which Parliamentary system feature of \"legal responsibility of ministers\" (countersigning every official act of the monarch) is absent in India?",
+    "options": [
+      "Countersignature of the President’s orders by a Minister",
+      "Individual responsibility to the head of state",
+      "Mandatory membership in Parliament within six months",
+      "Collective responsibility to the lower House"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike Britain, India has no system of legal responsibility requiring a Minister to countersign the President’s orders, and courts cannot inquire into ministerial advice under Article 74(2)."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which Indian Prime Minister was a member of the Rajya Sabha when first appointed to the office in 1966?",
+    "options": [
+      "Lal Bahadur Shastri",
+      "Morarji Desai",
+      "Charan Singh",
+      "Indira Gandhi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Indira Gandhi (1966), H.D. Deve Gowda (1996), I.K. Gujral (1997), and Manmohan Singh (2004, 2009) were Rajya Sabha members when appointed Prime Minister."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who was the first non-Congress Prime Minister of India?",
+    "options": [
+      "Atal Bihari Vajpayee",
+      "Charan Singh",
+      "V.P. Singh",
+      "Morarji Desai"
+    ],
+    "correctIndex": 3,
+    "explanation": "Morarji Desai became India’s first non-Congress Prime Minister in March 1977, leading the Janata Party government after the Emergency."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which Prime Minister of India served the shortest single continuous term of 13 days in 1996?",
+    "options": [
+      "I.K. Gujral",
+      "Charan Singh",
+      "Atal Bihari Vajpayee",
+      "Chandra Shekhar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Atal Bihari Vajpayee’s first term in May 1996 lasted just 13 days before he resigned after failing to muster a majority in the Lok Sabha."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who is commonly referred to as the \"keystone of the Cabinet arch\" in British and Indian parliamentary theory?",
+    "options": [
+      "The Cabinet Secretary",
+      "The President",
+      "The Prime Minister",
+      "The Speaker of the Lok Sabha"
+    ],
+    "correctIndex": 2,
+    "explanation": "John Morley famously described the Prime Minister as \"primus inter pares\" (first among equals) and the \"keystone of the Cabinet arch.\""
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which principle distinguishes the Indian Union Cabinet from the British Shadow Cabinet?",
+    "options": [
+      "Indian Cabinet Ministers cannot belong to the Upper House",
+      "India has no institutionalised Shadow Cabinet formed by the Opposition",
+      "Indian Cabinet meetings are chaired by the President",
+      "British Cabinet decisions do not bind dissenting Ministers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike the UK—where the Opposition maintains a formal Shadow Cabinet to scrutinise ministries and prepare for governance—India has no institutionalised Shadow Cabinet."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "To be appointed as the Attorney General of India under Article 76(1), a person must be qualified to be appointed to which judicial office?",
+    "options": [
+      "Chief Justice of a High Court",
+      "Judge of the Supreme Court",
+      "Judge of a High Court",
+      "District and Sessions Judge"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 76(1) mandates that the Attorney General must be a person qualified to be appointed a Judge of the Supreme Court of India."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who determines the remuneration payable to the Attorney General of India under Article 76(4)?",
+    "options": [
+      "The Supreme Court collegium",
+      "The President of India",
+      "The Union Public Service Commission",
+      "Parliament by law"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 76(4) provides that the Attorney General holds office during the pleasure of the President and receives such remuneration as the President may determine."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Under Article 76(3), in which courts does the Attorney General of India have the right of audience?",
+    "options": [
+      "Only Constitutional benches",
+      "Only the Supreme Court of India",
+      "Only the Supreme Court and High Courts",
+      "All courts in the territory of India"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 76(3) grants the Attorney General the right of audience in all courts across the territory of India in the performance of official duties."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who was the first and longest-serving Attorney General of India (1950–1963)?",
+    "options": [
+      "M.C. Setalvad",
+      "C.K. Daphtary",
+      "Milon K. Banerji",
+      "Niren De"
+    ],
+    "correctIndex": 0,
+    "explanation": "M.C. Setalvad served as the first Attorney General of India from 1950 to 1963, holding the office for 13 years."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What is the constitutional status of the Solicitor General of India?",
+    "options": [
+      "Appointed by the Chief Justice of India",
+      "Created under Article 76(5) of the Constitution",
+      "A non-constitutional law officer assisting the Attorney General",
+      "Head of the Union Ministry of Law and Justice"
+    ],
+    "correctIndex": 2,
+    "explanation": "Only the Attorney General is mentioned in the Constitution (Article 76); the Solicitor General and Additional Solicitors General assist the AG under statutory/executive rules."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which restriction applies to the private legal practice of the Attorney General of India?",
+    "options": [
+      "Completely barred from any private legal practice",
+      "Barred from accepting directorships in any company even with permission",
+      "Cannot defend an accused in criminal cases without Government permission",
+      "Barred from appearing in civil matters before High Courts"
+    ],
+    "correctIndex": 2,
+    "explanation": "The AG is not debarred from private practice, but cannot advise or hold a brief against the Government of India or defend criminal accused without government permission."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which Article grants the Attorney General all the privileges and immunities enjoyed by a Member of Parliament while participating in parliamentary proceedings?",
+    "options": [
+      "Article 105(4)",
+      "Article 88",
+      "Article 76(3)",
+      "Article 122"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 105(4) extends all parliamentary privileges and immunities to any person entitled to speak and take part in proceedings of a House or its committees, including the Attorney General."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Is the Attorney General permitted to vote in a parliamentary committee of which he is named a member under Article 88?",
+    "options": [
+      "Yes, he holds a casting vote in select committees",
+      "Yes, only during joint sittings",
+      "No, he has no right to vote anywhere in Parliament or its committees",
+      "Yes, he can vote in committees though not in the House"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 88 explicitly qualifies that the Attorney General may speak and participate in either House, joint sittings, and committees he is named to, \"but shall not by virtue of this article be entitled to vote.\""
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "According to Article 79, the Parliament of India consists of which three components?",
+    "options": [
+      "Lok Sabha, Rajya Sabha, and Supreme Court",
+      "Prime Minister, Lok Sabha, and Rajya Sabha",
+      "President, Council of States, and House of the People",
+      "Speaker, Lok Sabha, and Rajya Sabha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 79 explicitly constitutes Parliament of the President and two Houses: the Council of States (Rajya Sabha) and the House of the People (Lok Sabha)."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Following the 104th Constitutional Amendment Act, 2019, what is the maximum permissible strength of the Lok Sabha under Article 81?",
+    "options": [
+      "545",
+      "543",
+      "552",
+      "550"
+    ],
+    "correctIndex": 3,
+    "explanation": "With the abolition of two nominated Anglo-Indian seats by the 104th Amendment Act (effective January 2020), the maximum strength of the Lok Sabha dropped from 552 to 550 (530 States + 20 UTs)."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Out of the current 245 seats in the Rajya Sabha, how many seats represent Union Territories following the Jammu and Kashmir Reorganisation Act, 2019?",
+    "options": [
+      "10 seats",
+      "8 seats",
+      "6 seats",
+      "4 seats"
+    ],
+    "correctIndex": 1,
+    "explanation": "Currently the Rajya Sabha has 225 elected members from States, 8 from Union Territories (Delhi 3, Puducherry 1, Jammu & Kashmir 4), and 12 nominated members."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which field is NOT among the four categories listed in Article 80(3) for nominating 12 members to the Rajya Sabha?",
+    "options": [
+      "Social Service",
+      "Science",
+      "Cooperative Movement",
+      "Literature"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 80(3) specifies Literature, Science, Art, and Social Service; \"Cooperative Movement\" is an extra category used only for State Legislative Councils under Article 171(5)."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which Constitutional Amendment enabled delimitation of Lok Sabha territorial constituencies based on the 2001 Census without changing the total seats allotted to each State?",
+    "options": [
+      "84th Amendment Act, 2001",
+      "42nd Amendment Act, 1976",
+      "87th Amendment Act, 2003",
+      "91st Amendment Act, 2003"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 84th Amendment froze total seat allocation until 2026 based on 1971 figures, while the 87th Amendment (2003) shifted internal constituency delimitation to the 2001 Census."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which major reform was introduced for Rajya Sabha elections by the 2003 amendment to the Representation of the People Act, 1951?",
+    "options": [
+      "Open ballot voting and removal of state domicile requirement",
+      "Elimination of proportional representation",
+      "Secret ballot voting and mandatory five-year state residency",
+      "Direct election by adult citizens"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 2003 amendment removed the requirement that a Rajya Sabha candidate be an elector in that State and replaced secret ballots with an open ballot to curb cross-voting."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Under Article 83(2), for what maximum period at a time can Parliament extend the normal five-year term of the Lok Sabha during a National Emergency?",
+    "options": [
+      "Six months at a time",
+      "Two years at a time",
+      "Indefinitely without renewal",
+      "One year at a time"
+    ],
+    "correctIndex": 3,
+    "explanation": "During a Proclamation of Emergency, Parliament may extend the Lok Sabha’s term by one year at a time, but not beyond six months after the Emergency ceases to operate."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "What is the minimum age required to contest a Lok Sabha election under Article 84(b)?",
+    "options": [
+      "21 years",
+      "25 years",
+      "35 years",
+      "30 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 84(b) sets the minimum age at 25 years for membership of the House of the People (Lok Sabha) and 30 years for the Council of States (Rajya Sabha)."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Under Article 103, whose opinion must the President obtain—and act in accordance with—when deciding a disqualification question under Article 102(1)?",
+    "options": [
+      "The Supreme Court of India",
+      "The Election Commission of India",
+      "The Speaker of the Lok Sabha",
+      "The Attorney General of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 103 mandates that any question of disqualification under Article 102(1) be referred to the Election Commission, and the President must decide according to its opinion."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which authority decides disputes regarding disqualification of a Member of Parliament on the ground of \"office of profit\" under Article 102(1)(a)?",
+    "options": [
+      "The Speaker or Chairman alone",
+      "The Joint Committee on Offices of Profit",
+      "The Supreme Court under original jurisdiction",
+      "The President on the opinion of the Election Commission"
+    ],
+    "correctIndex": 3,
+    "explanation": "Office-of-profit disqualification falls under Article 102(1)(a), so it is decided by the President in accordance with the Election Commission’s binding opinion under Article 103."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "If a person is elected to both Houses of Parliament and fails to intimate a choice within 10 days, which seat becomes vacant under the Representation of the People Act, 1951?",
+    "options": [
+      "Neither until the President decides",
+      "Rajya Sabha seat",
+      "Lok Sabha seat",
+      "Both seats"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Section 68 of the RPA 1951, a candidate elected to both Houses must choose within 10 days; failing that, their seat in the Rajya Sabha automatically falls vacant."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "If a person is elected simultaneously to Parliament and a State Legislature, within how many days must they resign the State seat to retain the Parliament seat?",
+    "options": [
+      "14 days",
+      "30 days",
+      "7 days",
+      "10 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under the Prohibition of Simultaneous Membership Rules, 1950 (made under Article 101(2)), if the person fails to resign the State seat within 14 days, the seat in Parliament becomes vacant."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What happens if a person is elected to two seats in the same House of Parliament and does not exercise an option within the prescribed time?",
+    "options": [
+      "The first seat declared won is retained",
+      "Both seats become vacant",
+      "The Election Commission picks the seat",
+      "The seat with higher vote share is retained"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Section 70 of the RPA 1951, failing to vacate one of two seats in the same House results in both seats becoming vacant."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "What is the monetary penalty prescribed under Article 104 for a person who sits or votes in Parliament without taking the oath or while knowing they are disqualified?",
+    "options": [
+      "₹500 per day",
+      "₹2,500 per day",
+      "₹5,000 per session",
+      "₹1,000 per day"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 104 imposes a penalty of ₹500 for each day a person sits or votes before complying with Article 99 or when disqualified, recoverable as a debt due to the Union."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Under parliamentary privileges, what is the duration of immunity from arrest in CIVIL cases enjoyed by a Member of Parliament?",
+    "options": [
+      "During the session and 40 days before and after",
+      "Throughout the entire five-year term",
+      "Only inside the precincts of Parliament",
+      "During the session and 14 days before and after"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Section 135A of the Civil Procedure Code, MPs enjoy freedom from arrest in civil cases during a session and 40 days before and after; this does not cover criminal cases or preventive detention."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Does parliamentary privilege under Article 105 protect a Member of Parliament from arrest in a criminal case during a session?",
+    "options": [
+      "Yes, except in capital offences",
+      "Yes, no MP can be arrested for any offence during a session",
+      "No, arrest immunity applies only to civil cases",
+      "Yes, unless a joint sitting approves the arrest"
+    ],
+    "correctIndex": 2,
+    "explanation": "Freedom from arrest covers only civil cases; MPs can be arrested for criminal offences or under preventive detention laws, though the Presiding Officer must be promptly informed."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which Constitutional Amendment extended the reservation of seats for Scheduled Castes and Scheduled Tribes in the Lok Sabha and State Assemblies until 2030?",
+    "options": [
+      "103rd Amendment Act, 2019",
+      "95th Amendment Act, 2009",
+      "104th Amendment Act, 2019",
+      "105th Amendment Act, 2021"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 104th Amendment Act, 2019 amended Article 334 to extend SC/ST seat reservations by ten years (until 25 January 2030) while discontinuing Anglo-Indian nominations."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which condition triggers the commencement of the 33% women’s reservation in the Lok Sabha introduced by the 106th Amendment Act, 2023 (Article 334A)?",
+    "options": [
+      "Delimitation exercise carried out after the first census taken after the Act’s commencement",
+      "Completion of a uniform civil code",
+      "Ratification by all 28 State Assemblies",
+      "Immediate effect from the 2024 general election"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 334A, women’s reservation comes into effect only after a delimitation exercise based on the first census published after the commencement of the 106th Amendment Act, 2023."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Under Article 81(2), the ratio between the number of seats allotted to each State in the Lok Sabha and its population should be the same as far as practicable, except for States with population not exceeding what limit?",
+    "options": [
+      "6 million",
+      "10 million",
+      "1 million",
+      "2 million"
+    ],
+    "correctIndex": 0,
+    "explanation": "The proviso to Article 81(2)(a) exempts States with a population not exceeding 6 million from the strict population-to-seat ratio rule."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which Union Territory currently elects the highest number of members to the Lok Sabha?",
+    "options": [
+      "Puducherry",
+      "Chandigarh",
+      "NCT of Delhi",
+      "Jammu and Kashmir"
+    ],
+    "correctIndex": 2,
+    "explanation": "The NCT of Delhi sends 7 elected members to the Lok Sabha, followed by Jammu and Kashmir with 5 members."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which Indian State elects the largest number of members to the Rajya Sabha?",
+    "options": [
+      "Bihar",
+      "Maharashtra",
+      "Uttar Pradesh",
+      "Tamil Nadu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Uttar Pradesh holds the largest representation in both Houses—31 seats in the Rajya Sabha and 80 seats in the Lok Sabha."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "According to the Supreme Court’s ruling in Lily Thomas v. Union of India (2013), what happens to a sitting MP immediately upon conviction for an offence carrying a sentence of two years or more?",
+    "options": [
+      "Only the Speaker may suspend the membership",
+      "Protection continues for three months to file an appeal",
+      "Disqualification occurs only after the Supreme Court upholds conviction",
+      "Immediate disqualification without a three-month protection window"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lily Thomas (2013) struck down Section 8(4) of the RPA 1951, holding that convicted legislators are disqualified immediately upon conviction and sentencing of two years or more."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who was the first Speaker of the Lok Sabha of independent India?",
+    "options": [
+      "M. Ananthasayanam Ayyangar",
+      "Neelam Sanjiva Reddy",
+      "G.V. Mavalankar",
+      "Sardar Hukam Singh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ganesh Vasudev Mavalankar served as the first Speaker of the Lok Sabha (1952–1956) and was also Speaker of the Provisional Parliament."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who fixes the date for the election of the Speaker of the Lok Sabha under Rule 7 of the Rules of Procedure?",
+    "options": [
+      "The President of India",
+      "The Prime Minister",
+      "The Speaker Pro Tem",
+      "The Election Commission of India"
+    ],
+    "correctIndex": 0,
+    "explanation": "The date of election of the Speaker is fixed by the President, whereas the date of election of the Deputy Speaker is fixed by the Speaker."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "When does the Speaker of the Lok Sabha vacate office following the dissolution of the House under the second proviso to Article 94?",
+    "options": [
+      "On the exact day the Lok Sabha is dissolved",
+      "On the day polling concludes",
+      "After the President issues a prorogation order",
+      "Immediately before the first meeting of the newly elected Lok Sabha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike other MPs, the Speaker does not vacate office on dissolution of the Lok Sabha and continues until immediately before the first meeting of the newly elected House."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "To whom does the Speaker of the Lok Sabha submit a letter of resignation under Article 94(b)?",
+    "options": [
+      "The Deputy Speaker of the Lok Sabha",
+      "The Chairman of the Rajya Sabha",
+      "The Prime Minister of India",
+      "The President of India"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 94(b), the Speaker addresses a resignation letter to the Deputy Speaker, and the Deputy Speaker addresses a resignation letter to the Speaker."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "While a resolution for the removal of the Speaker is under consideration in the Lok Sabha under Article 96, what voting right does the Speaker possess?",
+    "options": [
+      "Cannot vote at all",
+      "May vote only in the first instance, not a casting vote",
+      "May exercise only a casting vote in case of a tie",
+      "May vote both in the first instance and as a casting vote"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Article 96(2), while unable to preside during a removal resolution, the Speaker has the right to speak, participate, and vote only in the first instance—not a casting vote."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What minimum number of members must support a motion for the removal of the Speaker of the Lok Sabha for it to be admitted?",
+    "options": [
+      "25 members",
+      "One-fourth of total membership",
+      "50 members",
+      "100 members"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under the Rules of Procedure of the Lok Sabha, a resolution for the Speaker’s removal requires 14 days’ advance notice and the support of at least 50 members to be moved."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "What special automatic privilege does the Deputy Speaker of the Lok Sabha enjoy whenever appointed as a member of a parliamentary committee?",
+    "options": [
+      "Represents the Opposition by default",
+      "Can veto the committee’s final report",
+      "Receives double voting rights in the committee",
+      "Automatically becomes the Chairman of that committee"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Rule 258(3) of the Lok Sabha Rules, whenever the Deputy Speaker is appointed a member of a committee, he or she automatically becomes its Chairman."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who is NOT a member of the House over which he presides in the Indian Parliament?",
+    "options": [
+      "Chairman of the Rajya Sabha",
+      "Speaker of the Lok Sabha",
+      "Deputy Speaker of the Lok Sabha",
+      "Deputy Chairman of the Rajya Sabha"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Vice-President acts as ex-officio Chairman of the Rajya Sabha without being a member of the House; the Speaker, Deputy Speaker, and Deputy Chairman are all members of their Houses."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Under Article 100(1), when can the Speaker of the Lok Sabha or Chairman of the Rajya Sabha exercise a vote in ordinary proceedings?",
+    "options": [
+      "In every division before the result is announced",
+      "Never under any circumstances",
+      "Only on Money Bills",
+      "Only in the case of an equality of votes (casting vote)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 100(1) bars the presiding officer from voting in the first instance, granting only a casting vote to break a tie."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who was the first woman Speaker of the Lok Sabha?",
+    "options": [
+      "Sumitra Mahajan",
+      "Sarojini Naidu",
+      "Meira Kumar",
+      "Sucheta Kripalani"
+    ],
+    "correctIndex": 2,
+    "explanation": "Meira Kumar became the first woman Speaker of the Lok Sabha in June 2009, followed by Sumitra Mahajan in 2014."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which three prominent committees of the Lok Sabha are directly chaired by the Speaker?",
+    "options": [
+      "Subordinate Legislation, Assurances, and Absence Committees",
+      "Privileges, Petitions, and Ethics Committees",
+      "Business Advisory, Rules, and General Purposes Committees",
+      "PAC, Estimates, and CoPU Committees"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Speaker serves as the ex-officio Chairman of the Business Advisory Committee, the Rules Committee, and the General Purposes Committee of the Lok Sabha."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "How many members maximum can the Speaker nominate to the Panel of Chairpersons of the Lok Sabha?",
+    "options": [
+      "6 members",
+      "10 members",
+      "5 members",
+      "15 members"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Speaker nominates a panel of up to 10 Chairpersons in the Lok Sabha (compared to 6 Vice-Chairpersons in the Rajya Sabha) to preside in the absence of both Speaker and Deputy Speaker."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "If the offices of both Speaker and Deputy Speaker fall vacant, who presides over the Lok Sabha under Article 95(1)?",
+    "options": [
+      "The senior-most member from the Panel of Chairpersons",
+      "A member appointed by the President for the purpose",
+      "The Secretary-General of the Lok Sabha",
+      "The Chairman of the Rajya Sabha"
+    ],
+    "correctIndex": 1,
+    "explanation": "A member of the Panel of Chairpersons cannot preside when the offices of Speaker or Deputy Speaker are vacant; in that situation, the President appoints a Lok Sabha member under Article 95(1)."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Under which Article is each House of Parliament provided with a separate secretarial staff?",
+    "options": [
+      "Article 101",
+      "Article 98",
+      "Article 118",
+      "Article 94"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 98 guarantees a separate secretarial staff for each House of Parliament, with recruitment and service conditions regulated by parliamentary law."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "To whom does the Deputy Chairman of the Rajya Sabha submit a resignation letter under Article 90(b)?",
+    "options": [
+      "The Chairman of the Rajya Sabha",
+      "The Prime Minister of India",
+      "The President of India",
+      "The Speaker of the Lok Sabha"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 90(b), the Deputy Chairman of the Rajya Sabha resigns by writing under his hand addressed to the Chairman of the Rajya Sabha."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which statute gave formal statutory recognition and Cabinet-Minister-rank salary to the Leader of the Opposition in both Houses of Parliament?",
+    "options": [
+      "Article 93 of the Constitution",
+      "Representation of the People Act, 1951",
+      "Salaries and Allowances of Ministers Act, 1952",
+      "Salary and Allowances of Leaders of Opposition in Parliament Act, 1977"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 1977 Act formally recognised the Leader of the Opposition in each House and granted salary, allowances, and facilities equivalent to a Cabinet Minister."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Who became the first officially recognised Leader of the Opposition in the Lok Sabha in 1969?",
+    "options": [
+      "Y.B. Chavan",
+      "A.K. Gopalan",
+      "L.K. Advani",
+      "Ram Subhag Singh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Following the 1969 Congress split, Dr. Ram Subhag Singh of Congress (O) became the first formally recognised Leader of the Opposition in the Lok Sabha."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "What is the constitutional or statutory status of the office of a party \"Whip\" in the Indian Parliament?",
+    "options": [
+      "Explicitly established by Article 105",
+      "Based purely on parliamentary convention",
+      "Created by the Tenth Schedule definition clause",
+      "Mandated by the Representation of the People Act, 1951"
+    ],
+    "correctIndex": 1,
+    "explanation": "The office of the Whip is mentioned neither in the Constitution, nor in the Rules of Procedure, nor in any parliamentary statute; it rests on parliamentary convention."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which authority is empowered under Article 85(2) to prorogue either House of Parliament and dissolve the Lok Sabha?",
+    "options": [
+      "The Chief Justice of India",
+      "The Speaker of the Lok Sabha",
+      "The Prime Minister directly",
+      "The President of India"
+    ],
+    "correctIndex": 3,
+    "explanation": "The President summons, prorogues either House, and dissolves the Lok Sabha; the Presiding Officer only adjourns or adjourns sine die a sitting."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What is the difference between \"Adjournment\" and \"Prorogation\" in Parliament?",
+    "options": [
+      "Adjournment terminates only a sitting; prorogation terminates a session",
+      "Prorogation causes pending Bills to lapse; adjournment does not",
+      "Both mean the permanent end of the Lok Sabha",
+      "Adjournment is ordered by the President; prorogation by the Speaker"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Presiding Officer adjourns a sitting (temporarily or sine die), whereas the President prorogues an entire session; neither causes pending Bills to lapse."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What does the term \"lame-duck session\" refer to in Indian parliamentary practice?",
+    "options": [
+      "A sitting adjourned due to lack of quorum",
+      "First session after a mid-term election",
+      "Last session of an existing Lok Sabha after a new Lok Sabha is elected",
+      "A special joint sitting convened during an Emergency"
+    ],
+    "correctIndex": 2,
+    "explanation": "A lame-duck session is the final session of an outgoing Lok Sabha held after a new one has been elected; \"lame-ducks\" are sitting members who were not re-elected."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "During Question Hour, which category of question requires an oral answer and permits supplementary questions?",
+    "options": [
+      "Memorandum Question",
+      "Unstarred Question",
+      "Starred Question",
+      "Standing Question"
+    ],
+    "correctIndex": 2,
+    "explanation": "A Starred Question (marked with an asterisk, printed in green) receives an oral answer on the floor, allowing members to ask follow-up supplementary questions."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What is the colour of the paper on which a \"Short Notice Question\" is printed in the Indian Parliament?",
+    "options": [
+      "Yellow",
+      "Light pink",
+      "Green",
+      "White"
+    ],
+    "correctIndex": 1,
+    "explanation": "Parliamentary question lists are colour-coded: Starred (green), Unstarred (white), Short Notice Questions (light pink), and Questions to Private Members (yellow)."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "In which year did the Indian parliamentary innovation known as \"Zero Hour\" come into existence?",
+    "options": [
+      "1950",
+      "1962",
+      "1971",
+      "1954"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zero Hour—the informal period immediately after Question Hour for raising urgent matters without prior notice—has existed in India since 1962."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which parliamentary device, an Indian innovation introduced in 1954, is used to draw a Minister’s attention to a matter of urgent public importance for an authoritative statement?",
+    "options": [
+      "Adjournment Motion",
+      "Calling Attention Motion",
+      "Point of Order",
+      "Zero Hour"
+    ],
+    "correctIndex": 1,
+    "explanation": "Introduced in 1954 and codified in the Rules of Procedure, the Calling Attention Motion enables a member to elicit an authoritative ministerial statement on an urgent matter."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which statement accurately distinguishes an Adjournment Motion in the Lok Sabha?",
+    "options": [
+      "Is moved exclusively to thank the President for the special address",
+      "Requires 50 members’ support, lasts at least 2 hours 30 minutes, and is barred in Rajya Sabha",
+      "Requires 25 members’ support and is available in both Houses",
+      "Can discuss a sub-judice court matter if urgent"
+    ],
+    "correctIndex": 1,
+    "explanation": "An Adjournment Motion involves an element of censure, so it is permitted only in the Lok Sabha, needs 50 members’ support, and must be discussed for not less than 2.5 hours."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which feature differentiates a \"Censure Motion\" from a \"No-Confidence Motion\" in the Lok Sabha?",
+    "options": [
+      "No-Confidence Motion can be moved in the Rajya Sabha",
+      "No-Confidence Motion can be moved against an individual Minister",
+      "Censure Motion must state reasons and can target a single Minister",
+      "Censure Motion automatically forces the entire Council to resign"
+    ],
+    "correctIndex": 2,
+    "explanation": "A Censure Motion states specific charges/reasons and may target one or more Ministers without mandating resignation, whereas a No-Confidence Motion targets the entire Council without stating reasons."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Under Rule 198 of the Lok Sabha Rules, how many members must support a No-Confidence Motion for it to be admitted?",
+    "options": [
+      "25 members",
+      "100 members",
+      "50 members",
+      "10% of total strength"
+    ],
+    "correctIndex": 2,
+    "explanation": "A No-Confidence Motion needs the support of at least 50 members in the Lok Sabha to be admitted for discussion and voting."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What happens if the Motion of Thanks to the President’s Special Address (Article 87) is defeated in the Lok Sabha?",
+    "options": [
+      "The President must dissolve the Rajya Sabha",
+      "Only the Speaker is required to resign",
+      "It amounts to the defeat of the Government",
+      "The address is simply re-read the next day"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because the Motion of Thanks expresses confidence in the government’s policy outline, its defeat in the Lok Sabha is tantamount to a defeat of the government."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which type of Closure Motion groups clauses of a lengthy Bill into parts before debate, putting each entire part to vote as a unit?",
+    "options": [
+      "Closure by Compartments",
+      "Guillotine Closure",
+      "Simple Closure",
+      "Kangaroo Closure"
+    ],
+    "correctIndex": 0,
+    "explanation": "In Closure by Compartments, clauses are grouped into compartments prior to debate, and each compartment is debated and voted on as a whole."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "What is \"Kangaroo Closure\" in parliamentary legislative procedure?",
+    "options": [
+      "A debate ends immediately on the Speaker’s request",
+      "Only important clauses are debated and voted on; intervening clauses are skipped and taken as passed",
+      "Each clause is referred to a separate standing committee",
+      "Undiscussed clauses are voted on together at the end due to lack of time"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kangaroo Closure \"hops\" over less important intervening clauses—treating them as passed—to debate and vote strictly on key clauses, whereas Guillotine disposes of undiscussed clauses when time expires."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which procedural device allows a member to halt proceedings immediately when rules of procedure are being violated, without permitting debate?",
+    "options": [
+      "Special Mention",
+      "Point of Order",
+      "Short Duration Discussion",
+      "Privilege Motion"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Point of Order is raised (typically by the Opposition) to flag a breach of rules governing House business; the Speaker decides it without allowing a debate."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "What is the maximum period for which the Rajya Sabha can hold up an Ordinary Bill passed by the Lok Sabha before a deadlock arises?",
+    "options": [
+      "14 days",
+      "One year",
+      "Three months",
+      "Six months"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 108(1)(c), if more than six months elapse from the date an Ordinary Bill is received by the second House without its being passed, the President may summon a joint sitting."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What advance notice period is required to introduce a Private Member’s Bill in Parliament compared to a Government (Public) Bill?",
+    "options": [
+      "Two months for Private Member’s Bill; 15 days for Government Bill",
+      "14 days for both",
+      "Seven days for Private Member’s Bill; one month for Government Bill",
+      "One month for Private Member’s Bill; seven days for Government Bill"
+    ],
+    "correctIndex": 3,
+    "explanation": "Introducing a Private Member’s Bill requires one month’s notice and is drafted by the member concerned, whereas a Government Bill requires only seven days’ notice."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "When the Speaker is absent, who presides over a joint sitting of both Houses of Parliament under Article 118(4)?",
+    "options": [
+      "Attorney General of India",
+      "Chairman of the Rajya Sabha",
+      "Deputy Speaker of the Lok Sabha",
+      "Senior-most member of Parliament"
+    ],
+    "correctIndex": 2,
+    "explanation": "The order of precedence to preside over a joint sitting is: Speaker of LS, Deputy Speaker of LS, Deputy Chairman of RS, and failing all, a member chosen by those present. The Chairman of RS never presides."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which Rules of Procedure govern the conduct of a joint sitting of both Houses of Parliament under Article 118(3)?",
+    "options": [
+      "Combined rules issued by the Election Commission",
+      "Rules of Procedure of the Rajya Sabha",
+      "Special rules framed by the Cabinet Secretary",
+      "Rules of Procedure of the Lok Sabha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 118(3) empowers the President (in consultation with the Chairman and Speaker) to make rules for joint sittings, and these follow the Lok Sabha’s Rules of Procedure."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which of the following Bills was the subject of the FIRST joint sitting of Parliament held in 1961?",
+    "options": [
+      "Hindu Code Bill, 1955",
+      "Banking Service Commission (Repeal) Bill, 1978",
+      "Prevention of Terrorism Bill, 2002",
+      "Dowry Prohibition Bill, 1960"
+    ],
+    "correctIndex": 3,
+    "explanation": "Only three joint sittings have been held in independent India: Dowry Prohibition Bill (1961), Banking Service Commission (Repeal) Bill (1978), and POTA (2002)."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Under Article 108(5), what happens to a pending Bill if the President has already notified the intention to summon a joint sitting BEFORE the Lok Sabha is dissolved?",
+    "options": [
+      "The Bill lapses immediately upon dissolution",
+      "The Bill does NOT lapse and the joint sitting proceeds",
+      "The Bill is automatically converted into an Ordinance",
+      "The Bill restarts from First Reading in the new Lok Sabha"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 108(5) saves a Bill from lapsing upon dissolution of the Lok Sabha if the President had already notified the intention to summon a joint sitting beforehand."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which of the following is explicitly EXCLUDED from the definition of a Money Bill under Article 110(2)?",
+    "options": [
+      "Imposition of fines or fees for licences and services",
+      "Custody of the Consolidated Fund of India",
+      "Abolition or remission of any Central tax",
+      "Regulation of borrowing of money by the Government of India"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 110(2) states a Bill is NOT a Money Bill solely because it imposes fines/penalties, demands fees for licences or services, or authorises taxes by any local authority for local purposes."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which feature accurately distinguishes a Financial Bill (II) under Article 117(3) from a Financial Bill (I) under Article 117(1)?",
+    "options": [
+      "Financial Bill (II) can be introduced in either House and needs Presidential recommendation only for consideration",
+      "Financial Bill (II) cannot be referred to a joint sitting",
+      "Financial Bill (II) can only be introduced in the Lok Sabha",
+      "Rajya Sabha cannot amend a Financial Bill (II)"
+    ],
+    "correctIndex": 0,
+    "explanation": "A Financial Bill (II) involves Consolidated Fund expenditure without Article 110 matters; it can originate in either House, and Presidential recommendation is needed only before consideration—not introduction."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What happens to a Bill passed by the Lok Sabha and pending in the Rajya Sabha when the Lok Sabha is dissolved?",
+    "options": [
+      "It goes directly to the President for assent",
+      "It becomes law automatically after six months",
+      "It lapses",
+      "It does not lapse and awaits the new Lok Sabha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Article 107(5), a Bill passed by the Lok Sabha but pending in the Rajya Sabha lapses upon dissolution of the Lok Sabha."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Does a Bill passed by both Houses and returned by the President for reconsideration under Article 111 lapse if the Lok Sabha is dissolved?",
+    "options": [
+      "Only Money Bills are saved from lapsing",
+      "No, it does NOT lapse",
+      "Yes, it lapses immediately",
+      "It lapses unless re-approved within 14 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bills pending Presidential assent or returned by the President for reconsideration before dissolution do NOT lapse when the Lok Sabha is dissolved."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which House has the exclusive power under Article 249 to pass a resolution enabling Parliament to legislate on a State List subject in the national interest?",
+    "options": [
+      "Inter-State Council",
+      "Rajya Sabha",
+      "Lok Sabha",
+      "Joint sitting of Parliament"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Article 249, a Rajya Sabha resolution supported by two-thirds of members present and voting empowers Parliament to legislate on a State List matter for up to one year at a time."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "When a Proclamation of Emergency is issued while the Lok Sabha is dissolved, which body provides temporary parliamentary approval?",
+    "options": [
+      "Rajya Sabha alone (until 30 days after the new Lok Sabha meets)",
+      "Inter-State Council",
+      "Supreme Court Constitutional Bench",
+      "President’s Cabinet Secretariat"
+    ],
+    "correctIndex": 0,
+    "explanation": "If the Lok Sabha is dissolved or dissolves during the approval window, the Rajya Sabha can approve proclamations under Articles 352, 356, or 360, provided the newly elected Lok Sabha approves them within 30 days of first sitting."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which Article prohibits Indian courts from inquiring into the validity of parliamentary proceedings on the ground of alleged irregularity of procedure?",
+    "options": [
+      "Article 118",
+      "Article 105",
+      "Article 121",
+      "Article 122"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 122(1) shields parliamentary proceedings from judicial challenge on procedural irregularity grounds, preserving legislative autonomy."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Under Article 121, when is discussion permitted in Parliament on the conduct of a Judge of the Supreme Court or a High Court?",
+    "options": [
+      "During the annual debate on the Law Ministry grants",
+      "Whenever requested by the Attorney General",
+      "Only upon a motion for presenting an address for removal of the Judge",
+      "Never under any circumstance"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 121 bars discussion on the conduct of Supreme Court or High Court judges in the discharge of their duties except during impeachment proceedings under Articles 124(4) or 217."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "What was the Short Duration Discussion (Rule 193) also historically known as when introduced in the Indian Parliament in 1953?",
+    "options": [
+      "Zero Hour Debate",
+      "Guillotine Session",
+      "Half-an-Hour Discussion",
+      "Two-Hour Discussion"
+    ],
+    "correctIndex": 3,
+    "explanation": "Introduced in 1953, the Short Duration Discussion under Rule 193 is known as the Two-Hour Discussion, allowing urgent public issues to be debated without a formal motion or vote."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "In which year was the last Private Member’s Bill enacted into law by the Indian Parliament?",
+    "options": [
+      "1956",
+      "1999",
+      "1984",
+      "1970"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Supreme Court (Enlargement of Criminal Appellate Jurisdiction) Bill, introduced in 1968 and enacted in 1970, was the last Private Member’s Bill passed by Parliament (14 total in history)."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which committee’s recommendation led to the merger of the Railway Budget with the Union General Budget in 2017?",
+    "options": [
+      "Acworth Committee",
+      "Kelkar Committee",
+      "N.K. Singh Committee",
+      "Bibek Debroy Committee"
+    ],
+    "correctIndex": 3,
+    "explanation": "Following the Bibek Debroy Committee’s recommendation, the government merged the Railway Budget back into the General Budget from FY 2017–18, ending a 92-year separation."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "In which year was the Railway Budget originally separated from the General Budget on the recommendation of the Acworth Committee?",
+    "options": [
+      "1950",
+      "1935",
+      "1919",
+      "1924"
+    ],
+    "correctIndex": 3,
+    "explanation": "On the Acworth Committee’s (1921) recommendation, the Railway Budget was separated from the General Budget in 1924."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "From FY 2017–18 onward, on which date is the Union Budget generally presented in the Lok Sabha?",
+    "options": [
+      "1 April",
+      "1 February",
+      "28 February",
+      "15 March"
+    ],
+    "correctIndex": 1,
+    "explanation": "The presentation date was advanced from the last working day of February to 1 February so legislative approval concludes before the new financial year begins on 1 April."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which statement accurately describes \"charged expenditure\" upon the Consolidated Fund of India under Article 112(3)?",
+    "options": [
+      "It requires an Ordinance before disbursement",
+      "It is neither discussed nor voted upon by Parliament",
+      "It is voted upon exclusively by the Rajya Sabha",
+      "It is non-votable, though Parliament can discuss it"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 113(1), expenditure charged on the Consolidated Fund of India is not submitted to the vote of Parliament, though either House may discuss any estimate."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Regarding High Court judges, which component is charged on the Consolidated Fund of India rather than the Consolidated Fund of the State?",
+    "options": [
+      "Pensions only",
+      "Neither salaries nor pensions",
+      "Salaries and allowances only",
+      "Both salaries and pensions"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 112(3)(d)(iii), only the pensions of High Court judges are charged on the Consolidated Fund of India; their salaries and allowances are charged on the respective State’s Consolidated Fund."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which of the following expenses is NOT charged upon the Consolidated Fund of India under Article 112(3)?",
+    "options": [
+      "Salaries and pensions of the CAG",
+      "Emoluments and allowances of the President",
+      "Debt charges for which the Government of India is liable",
+      "Salaries of Cabinet Ministers"
+    ],
+    "correctIndex": 3,
+    "explanation": "Salaries of Ministers and MPs are voted by Parliament, whereas those of the President, Presiding Officers, SC judges, CAG, UPSC, and debt charges are charged expenditure."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which Cut Motion proposes that the amount of a Demand for Grant be reduced to Re. 1 to express disapproval of the underlying policy?",
+    "options": [
+      "Economy Cut Motion",
+      "Token Cut Motion",
+      "Policy Cut Motion",
+      "Guillotine Cut Motion"
+    ],
+    "correctIndex": 2,
+    "explanation": "A Policy Cut Motion moves \"that the amount of the demand be reduced to Re. 1,\" enabling members to advocate an alternative policy."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What does an \"Economy Cut Motion\" propose during the voting on Demands for Grants?",
+    "options": [
+      "Reducing the demand by a specified sum to reflect economy",
+      "Transferring the grant to the Contingency Fund",
+      "Reducing the demand to Re. 1",
+      "Reducing the demand by ₹100"
+    ],
+    "correctIndex": 0,
+    "explanation": "An Economy Cut Motion proposes cutting a demand by a specified lump sum or omitting/reducing an item to highlight wasteful or excessive spending."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What limitation applies to amendments proposed to an Appropriation Bill under Article 114(2)?",
+    "options": [
+      "No amendment may vary the amount or alter the destination of any grant",
+      "Amendments can only increase charged expenditure",
+      "Only Rajya Sabha may amend the schedule",
+      "Amendments require a two-thirds majority"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 114(2) bars any amendment in either House that would vary the amount or alter the destination of any grant, or vary any charged expenditure."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Under the Provisional Collection of Taxes Act, 1931, within how many days of its introduction must the Finance Bill be enacted by Parliament?",
+    "options": [
+      "75 days",
+      "90 days",
+      "60 days",
+      "30 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Finance Bill (legalising taxation proposals of the Budget) must be passed by Parliament and assented to within 75 days of its introduction."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What fraction of the total estimated expenditure is ordinarily granted under a \"Vote on Account\" under Article 116?",
+    "options": [
+      "One-fourth (for three months)",
+      "One-twelfth (for one month)",
+      "One-half (for six months)",
+      "One-sixth (for two months)"
+    ],
+    "correctIndex": 3,
+    "explanation": "A Vote on Account is normally passed for two months—equal to one-sixth of the total budget estimate—to cover government expenses pending full enactment of the Budget."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which grant under Article 116 is famously described as a \"blank cheque\" given by the Lok Sabha to the Executive for unexpected demands of indefinite magnitude?",
+    "options": [
+      "Token Grant",
+      "Exceptional Grant",
+      "Supplementary Grant",
+      "Vote of Credit"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 116(1)(b) provides for a Vote of Credit when an unexpected demand on India’s resources cannot be stated with details ordinarily given in a budget (e.g., sudden crisis)."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which grant under Article 115 is voted by the Lok Sabha AFTER the financial year ends and requires prior approval by the Public Accounts Committee?",
+    "options": [
+      "Supplementary Grant",
+      "Exceptional Grant",
+      "Additional Grant",
+      "Excess Grant"
+    ],
+    "correctIndex": 3,
+    "explanation": "When actual expenditure in a financial year exceeds the grant, an Excess Grant must be examined by the Public Accounts Committee before being submitted to the Lok Sabha for retrospective approval."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "What is the purpose of a \"Token Grant\" in Indian budgetary procedure?",
+    "options": [
+      "Seeking approval for a new service funded by reappropriation of savings",
+      "Replacing a rejected Policy Cut Motion",
+      "Funding election expenses of the Election Commission",
+      "Releasing funds from the Public Account"
+    ],
+    "correctIndex": 0,
+    "explanation": "A Token Grant submits a nominal demand of Re. 1 to the Lok Sabha when money for a proposed \"new service\" can be met entirely through reappropriation from existing grants."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which grant under Article 115 is sought when a need arises during the current financial year for expenditure on a \"new service\" not contemplated in the original Budget?",
+    "options": [
+      "Vote on Account",
+      "Additional Grant",
+      "Vote of Credit",
+      "Excess Grant"
+    ],
+    "correctIndex": 1,
+    "explanation": "An Additional Grant covers a new service arising mid-year, whereas a Supplementary Grant tops up an existing service whose authorised amount proves insufficient."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which Fund established under Article 266(2) holds provident funds, judicial deposits, and small savings bank deposits?",
+    "options": [
+      "Consolidated Fund of India",
+      "Public Account of India",
+      "Contingency Fund of India",
+      "National Investment Fund"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 266(2) creates the Public Account of India for moneys received by the government as a banker/trustee, distinct from revenue receipts in the Consolidated Fund."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Payments out of which constitutional fund do NOT require prior parliamentary appropriation?",
+    "options": [
+      "Sovereign Revenue Account",
+      "Consolidated Fund of a State",
+      "Public Account of India",
+      "Consolidated Fund of India"
+    ],
+    "correctIndex": 2,
+    "explanation": "Withdrawals from the Public Account of India are operated purely by executive action because the money does not belong to the government and must be repaid to depositors."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Who holds the Contingency Fund of India on behalf of the President under the Contingency Fund of India Act, 1950?",
+    "options": [
+      "Comptroller and Auditor General of India",
+      "Secretary to the Government of India, Ministry of Finance (Department of Economic Affairs)",
+      "Prime Minister’s Principal Secretary",
+      "Governor of the Reserve Bank of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Finance Secretary administers the Contingency Fund of India on behalf of the President to meet urgent unforeseen expenditure pending parliamentary authorisation."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "By the Finance Act, 2021, the corpus of the Contingency Fund of India was raised from ₹500 crore to what amount?",
+    "options": [
+      "₹10,000 crore",
+      "₹50,000 crore",
+      "₹30,000 crore",
+      "₹5,000 crore"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Finance Act, 2021 enhanced the corpus of the Contingency Fund of India sixty-fold from ₹500 crore to ₹30,000 crore, with 40% reserved for the Secretary, Department of Expenditure."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which government division prepares the annual Economic Survey tabled in Parliament just before the Union Budget?",
+    "options": [
+      "NITI Aayog",
+      "Department of Revenue, Ministry of Finance",
+      "Department of Economic Affairs, Ministry of Finance",
+      "Reserve Bank of India"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Economic Survey is prepared by the Economic Division of the Department of Economic Affairs under the guidance of the Chief Economic Adviser."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "In which budget year was Zero-Based Budgeting formally adopted across central government departments in India?",
+    "options": [
+      "1991–92",
+      "2005–06",
+      "1987–88",
+      "1979–80"
+    ],
+    "correctIndex": 2,
+    "explanation": "First piloted in the Department of Science & Technology in 1986, Zero-Based Budgeting was adopted across all central ministries from the 1987–88 Union Budget."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "In which financial year was the first Gender Budget Statement introduced in the Union Budget of India?",
+    "options": [
+      "2010–11",
+      "2005–06",
+      "1998–99",
+      "2001–02"
+    ],
+    "correctIndex": 1,
+    "explanation": "The first Gender Budget Statement was presented with the 2005–06 Union Budget to track allocations specifically targeting women’s empowerment and welfare."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "According to Article 112(2), the estimates of expenditure in the Annual Financial Statement must distinguish between expenditure on revenue account and what else?",
+    "options": [
+      "State transfers and Central grants",
+      "Foreign debt and domestic debt",
+      "Other expenditure (capital expenditure)",
+      "Civilian and defence salaries"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 112(2) mandates distinguishing expenditure on revenue account from \"other expenditure\" (capital account), forming the basis for Revenue vs Capital budgeting."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which body is often termed the \"watchdog of public purse\" whose audit reports assist the Public Accounts Committee?",
+    "options": [
+      "Central Vigilance Commission",
+      "Estimates Committee",
+      "Comptroller and Auditor General of India (CAG)",
+      "Finance Commission"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Article 151, CAG audit reports are laid before Parliament and examined in detail by the Public Accounts Committee."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "In which year was the Public Accounts Committee (PAC) first set up in India under the provisions of the Government of India Act, 1919?",
+    "options": [
+      "1919",
+      "1950",
+      "1921",
+      "1935"
+    ],
+    "correctIndex": 2,
+    "explanation": "The PAC was first constituted in 1921 under the Government of India Act, 1919, making it the oldest financial committee of the Indian Parliament."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Since 1967, what parliamentary convention governs the appointment of the Chairman of the Public Accounts Committee (PAC)?",
+    "options": [
+      "Appointed from the Opposition",
+      "Alternates yearly between LS and RS",
+      "Always the Deputy Speaker of Lok Sabha",
+      "Appointed from the ruling party"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Speaker appoints the PAC Chairman from its members; since 1967, convention dictates choosing a member from the Opposition to ensure objective financial scrutiny."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "On whose recommendation was the Estimates Committee constituted in its present form in 1950?",
+    "options": [
+      "Krishna Menon",
+      "Morarji Desai",
+      "John Mathai",
+      "G.V. Mavalankar"
+    ],
+    "correctIndex": 2,
+    "explanation": "The first Estimates Committee of independent India was set up in 1950 on the recommendation of then Finance Minister John Mathai."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which financial committee is popularly known as the \"continuous economy committee\" of Parliament?",
+    "options": [
+      "Estimates Committee",
+      "Departmentally Related Standing Committee on Finance",
+      "Public Accounts Committee",
+      "Committee on Public Undertakings"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Estimates Committee scrutinises budgetary estimates throughout the year to suggest economies and administrative improvements, earning it the title \"continuous economy committee.\""
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "On which committee’s recommendation was the Committee on Public Undertakings (CoPU) established in 1964?",
+    "options": [
+      "Sarkaria Commission",
+      "Swaran Singh Committee",
+      "Krishna Menon Committee",
+      "John Mathai Committee"
+    ],
+    "correctIndex": 2,
+    "explanation": "CoPU was created in 1964 on the recommendation of the Krishna Menon Committee to examine reports and accounts of public sector undertakings."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "What is the composition of the Committee on Public Undertakings (CoPU)?",
+    "options": [
+      "22 members (15 Lok Sabha + 7 Rajya Sabha)",
+      "30 members (20 Lok Sabha + 10 Rajya Sabha)",
+      "30 members (all from Lok Sabha)",
+      "15 members (10 Lok Sabha + 5 Rajya Sabha)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Like the PAC, CoPU consists of 22 members—15 from the Lok Sabha and 7 from the Rajya Sabha—elected annually by proportional representation by single transferable vote."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which rule governs the appointment of the Chairman of the Committee on Public Undertakings (CoPU)?",
+    "options": [
+      "Must be drawn from the Rajya Sabha members only",
+      "Must be drawn from the Lok Sabha members only",
+      "Always chosen from the Opposition",
+      "Must be a Minister of State for Heavy Industries"
+    ],
+    "correctIndex": 1,
+    "explanation": "Although CoPU includes 7 Rajya Sabha members, the Speaker can appoint its Chairman only from among its Lok Sabha members."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "How many Departmentally Related Standing Committees (DRSCs) currently function in the Indian Parliament, and how are they split between the two Houses?",
+    "options": [
+      "17 committees (11 Lok Sabha + 6 Rajya Sabha)",
+      "24 committees (16 Lok Sabha + 8 Rajya Sabha)",
+      "30 committees (20 Lok Sabha + 10 Rajya Sabha)",
+      "22 committees (15 Lok Sabha + 7 Rajya Sabha)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Created in 1993 with 17 committees, the DRSC system was expanded in 2004 to 24 committees—16 under the Speaker (LS) and 8 under the Chairman (RS)."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "How many members serve on each Departmentally Related Standing Committee (DRSC)?",
+    "options": [
+      "31 members (21 Lok Sabha + 10 Rajya Sabha)",
+      "22 members (15 Lok Sabha + 7 Rajya Sabha)",
+      "45 members (30 Lok Sabha + 15 Rajya Sabha)",
+      "30 members (20 Lok Sabha + 10 Rajya Sabha)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each of the 24 DRSCs comprises 31 members: 21 nominated by the Speaker from the Lok Sabha and 10 nominated by the Chairman from the Rajya Sabha, serving a one-year term."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Can a sitting Union Minister serve as a member of the PAC, Estimates Committee, CoPU, or any DRSC?",
+    "options": [
+      "Yes, in DRSCs related to their ministry",
+      "Yes, only as non-voting observers",
+      "Yes, only in the Estimates Committee",
+      "No, Ministers are ineligible for all of them"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ministers are barred from membership in all three financial committees and all 24 DRSCs; if a member becomes a Minister, they cease to be a member of that committee."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which parliamentary committee functions exclusively in the Lok Sabha and examines applications from members for leave of absence?",
+    "options": [
+      "Ethics Committee",
+      "Committee on Petitions",
+      "Committee on Government Assurances",
+      "Committee on Absence of Members from Sittings of the House"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Committee on Absence of Members (15 members) exists only in the Lok Sabha; in the Rajya Sabha, the House itself deals with leave applications."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Who chairs the Committee on Private Members’ Bills and Resolutions in the Lok Sabha?",
+    "options": [
+      "Speaker of the Lok Sabha",
+      "Leader of the Opposition",
+      "Minister of Parliamentary Affairs",
+      "Deputy Speaker of the Lok Sabha"
+    ],
+    "correctIndex": 3,
+    "explanation": "This 15-member Lok Sabha-only committee classifies Private Members’ Bills and allocates time; it is chaired by the Deputy Speaker."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "What is the membership strength of the Committee of Privileges in the Lok Sabha and the Rajya Sabha, respectively?",
+    "options": [
+      "15 in Lok Sabha and 10 in Rajya Sabha",
+      "10 in Lok Sabha and 15 in Rajya Sabha",
+      "22 in Lok Sabha and 11 in Rajya Sabha",
+      "30 in Lok Sabha and 15 in Rajya Sabha"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Committee of Privileges acts in a semi-judicial capacity to examine breach-of-privilege cases, comprising 15 members in the Lok Sabha and 10 in the Rajya Sabha."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "In which years were the Ethics Committees first constituted in the Rajya Sabha and the Lok Sabha, respectively?",
+    "options": [
+      "2000 in Rajya Sabha; 2004 in Lok Sabha",
+      "1985 in Rajya Sabha; 1991 in Lok Sabha",
+      "1993 in Rajya Sabha; 1998 in Lok Sabha",
+      "1997 in Rajya Sabha; 2000 in Lok Sabha"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Rajya Sabha set up its Ethics Committee in 1997 to oversee moral and ethical conduct of members; the Lok Sabha followed in 2000."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which parliamentary committee scrutinises whether the executive’s delegated rules and regulations stay within the powers conferred by the Constitution or Parliament?",
+    "options": [
+      "Business Advisory Committee",
+      "Committee on Subordinate Legislation",
+      "Committee on Government Assurances",
+      "Rules Committee"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both Houses have a 15-member Committee on Subordinate Legislation to check against executive overreach in delegated law-making."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "What is the composition of the Committee on Empowerment of Women, constituted in 1997?",
+    "options": [
+      "31 members (21 Lok Sabha + 10 Rajya Sabha)",
+      "15 members (all from Lok Sabha)",
+      "30 members (20 Lok Sabha + 10 Rajya Sabha)",
+      "22 members (15 Lok Sabha + 7 Rajya Sabha)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Set up in 1997, the Committee on Empowerment of Women consists of 30 members—20 from the Lok Sabha and 10 from the Rajya Sabha."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which committee has 15 members in the Lok Sabha and 10 in the Rajya Sabha, and tracks promises and undertakings made by Ministers on the floor of the House?",
+    "options": [
+      "Committee on Petitions",
+      "Committee on Government Assurances",
+      "Committee on Papers Laid on the Table",
+      "Joint Committee on Offices of Profit"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Committee on Government Assurances (15 in LS, 10 in RS) monitors the implementation and timeliness of assurances given by Ministers during parliamentary proceedings."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "How many members serve on the Joint Committee on Offices of Profit?",
+    "options": [
+      "12 members (8 Lok Sabha + 4 Rajya Sabha)",
+      "15 members (10 Lok Sabha + 5 Rajya Sabha)",
+      "22 members (15 Lok Sabha + 7 Rajya Sabha)",
+      "30 members (20 Lok Sabha + 10 Rajya Sabha)"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Joint Committee on Offices of Profit evaluates whether various statutory and non-statutory bodies attract disqualification under Articles 102 and 191, with 10 LS and 5 RS members."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which Parliamentary Forum is unique in having the Chairman of the Rajya Sabha as its ex-officio President rather than the Speaker of the Lok Sabha?",
+    "options": [
+      "Parliamentary Forum on Water Conservation and Management",
+      "Parliamentary Forum on Global Warming and Climate Change",
+      "Parliamentary Forum on Youth",
+      "Parliamentary Forum on Population and Public Health"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Speaker is ex-officio President of all Parliamentary Forums except Population and Public Health, where the Rajya Sabha Chairman is President and the Speaker is Co-President."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "What is the maximum number of members (excluding ex-officio President, Co-President, and Vice-Presidents) allowed in a Parliamentary Forum?",
+    "options": [
+      "22 members (15 Lok Sabha + 7 Rajya Sabha)",
+      "15 members (10 Lok Sabha + 5 Rajya Sabha)",
+      "31 members (21 Lok Sabha + 10 Rajya Sabha)",
+      "45 members (30 Lok Sabha + 15 Rajya Sabha)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Initiated in 2005 with Water Conservation and Management, each Parliamentary Forum consists of up to 31 members: 21 from Lok Sabha and 10 from Rajya Sabha."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Which Constitutional Amendment Act originally added the Tenth Schedule (Anti-Defection Law) to the Constitution of India?",
+    "options": [
+      "44th Amendment Act, 1978",
+      "61st Amendment Act, 1988",
+      "91st Amendment Act, 2003",
+      "52nd Amendment Act, 1985"
+    ],
+    "correctIndex": 3,
+    "explanation": "Enacted during Rajiv Gandhi’s premiership, the 52nd Amendment Act, 1985 added the Tenth Schedule and amended Articles 101, 102, 190, and 191."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Which major exemption from disqualification was omitted from the Tenth Schedule by the 91st Constitutional Amendment Act, 2003?",
+    "options": [
+      "Exemption for Presiding Officers voluntarily leaving their party",
+      "Exemption for a split involving one-third of a legislature party",
+      "Exemption for a merger involving two-thirds of a legislature party",
+      "Exemption for independent members supporting a coalition"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 91st Amendment Act, 2003 deleted Paragraph 3, eliminating the one-third split defence while retaining the two-thirds merger exception."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Under Paragraph 4 of the Tenth Schedule, what minimum fraction of members of a legislature party must agree for a merger with another political party to be exempt from disqualification?",
+    "options": [
+      "Simple majority",
+      "Three-fourths",
+      "Two-thirds",
+      "One-third"
+    ],
+    "correctIndex": 2,
+    "explanation": "Paragraph 4 protects members from defection disqualification only when at least two-thirds of the legislature party’s members agree to merge with another party."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Within how many days must a political party condone a member’s vote or abstention contrary to its whip to prevent disqualification under Paragraph 2(1)(b)?",
+    "options": [
+      "60 days",
+      "15 days",
+      "7 days",
+      "30 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Paragraph 2(1)(b), voting or abstaining against party direction without prior permission triggers disqualification unless condoned by the party within 15 days."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Under Paragraph 2(3) of the Tenth Schedule, after what period from taking their seat does a NOMINATED member incur disqualification for joining any political party?",
+    "options": [
+      "Never—nominated members are exempt",
+      "After the expiry of six months",
+      "After the expiry of one year",
+      "Immediately after taking the oath"
+    ],
+    "correctIndex": 1,
+    "explanation": "A nominated MP/MLA may join a political party within six months of taking their seat without penalty; joining any party after six months leads to disqualification."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "What happens under Paragraph 2(2) of the Tenth Schedule if an elected INDEPENDENT member joins a political party after the election?",
+    "options": [
+      "Becomes disqualified from membership of the House",
+      "May join freely within six months",
+      "Only loses ministerial eligibility",
+      "Faces no penalty if supporting the ruling party"
+    ],
+    "correctIndex": 0,
+    "explanation": "An independently elected member is disqualified immediately under Paragraph 2(2) upon joining any political party after the election."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Under Paragraph 5 of the Tenth Schedule, which office-holder is permitted to voluntarily give up party membership upon election and rejoin later without attracting disqualification?",
+    "options": [
+      "Chief Whip of the ruling party",
+      "Leader of the Opposition",
+      "Speaker, Deputy Speaker, Chairman, or Deputy Chairman",
+      "Prime Minister and Deputy Prime Minister"
+    ],
+    "correctIndex": 2,
+    "explanation": "Paragraph 5 exempts Presiding Officers (and their Deputies) who resign from their party to maintain impartiality and may rejoin after leaving office."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which Supreme Court ruling established that \"voluntarily giving up membership\" under Paragraph 2(1)(a) can be inferred from conduct even without a formal resignation?",
+    "options": [
+      "Ravi S. Naik v. Union of India (1994)",
+      "Keisham Meghachandra Singh v. Speaker (2020)",
+      "Shreya Singhal v. Union of India (2015)",
+      "Kihoto Hollohan v. Zachillhu (1992)"
+    ],
+    "correctIndex": 0,
+    "explanation": "In Ravi S. Naik (1994), the Supreme Court held that \"voluntarily giving up membership\" is wider than formal resignation and can be inferred from a member’s conduct."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "In Keisham Meghachandra Singh v. Hon’ble Speaker Manipur Legislative Assembly (2020), what outer time limit did the Supreme Court suggest for deciding disqualification petitions under the Tenth Schedule?",
+    "options": [
+      "Six months",
+      "One month",
+      "One year",
+      "Three months"
+    ],
+    "correctIndex": 3,
+    "explanation": "Observing that the Tenth Schedule sets no statutory deadline, the Supreme Court held that Speakers should ordinarily decide defection petitions within three months barring exceptional circumstances."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which Article inserted by the 91st Amendment Act, 2003 disqualifies a defector from holding any \"remunerative political post\" (such as chairing a government corporation)?",
+    "options": [
+      "Article 323B",
+      "Article 361B",
+      "Article 102(2)",
+      "Article 75(1A)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 361B bars a legislator disqualified under the Tenth Schedule from holding any remunerative political post until the term expires or the member is re-elected."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "In which case did the Supreme Court rule that an expelled member continues to be deemed to belong to the original political party for Tenth Schedule purposes, and cannot join another party without facing disqualification?",
+    "options": [
+      "Lily Thomas v. Union of India (2013)",
+      "Rameshwar Prasad v. Union of India (2006)",
+      "G. Viswanathan v. Speaker, Tamil Nadu Legislative Assembly (1996)",
+      "Indira Nehru Gandhi v. Raj Narain (1975)"
+    ],
+    "correctIndex": 2,
+    "explanation": "In G. Viswanathan (1996), the Supreme Court clarified that an expelled member stays \"unattached\" and risks disqualification if they subsequently join another political party."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "medium",
+    "questionText": "Under Paragraph 8 of the Tenth Schedule, who is empowered to make rules for giving effect to the Anti-Defection provisions in a House of Parliament?",
+    "options": [
+      "The Election Commission of India",
+      "The President of India",
+      "The Ministry of Law and Justice",
+      "The Presiding Officer (Chairman or Speaker)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Paragraph 8 vests rule-making power in the Chairman (RS) or Speaker (LS); draft rules must be laid before the House for 30 days and are subject to modification or disapproval."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "In Kihoto Hollohan (1992), how did the Supreme Court classify the role of the Speaker or Chairman while adjudicating a defection petition under Paragraph 6?",
+    "options": [
+      "Acting in an executive administrative capacity",
+      "Acting as a delegate of the Election Commission",
+      "Acting as a Tribunal subject to judicial review",
+      "Acting as an absolute sovereign immune from courts"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Court held that the Speaker functions as a Tribunal under Paragraph 6, making the decision amenable to judicial review for jurisdictional errors, mala fide, or breach of natural justice."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "Which committee’s 1990 report on electoral reforms recommended shifting Tenth Schedule disqualification decisions from the Presiding Officer to the President or Governor acting on Election Commission advice?",
+    "options": [
+      "Dinesh Goswami Committee",
+      "Sarkaria Commission",
+      "Swaran Singh Committee",
+      "Balwant Rai Mehta Committee"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Dinesh Goswami Committee (1990), the Halim Committee (1998), and the Law Commission’s 170th Report (1999) all advocated removing adjudicatory bias by transferring decisions to the President/Governor on EC advice."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "easy",
+    "questionText": "Does the Anti-Defection Law apply to elections held for the offices of President and Vice-President of India?",
+    "options": [
+      "Yes, only for the Rajya Sabha members",
+      "Only if the party wins fewer than 50 seats",
+      "Yes, voting against party candidate causes disqualification",
+      "No, political parties cannot issue binding whips for Presidential or Vice-Presidential elections"
+    ],
+    "correctIndex": 3,
+    "explanation": "Electors vote independently in Presidential and Vice-Presidential elections; political parties cannot issue binding whips attracting Tenth Schedule disqualification."
+  },
+  {
+    "topicId": "polity-parliament-exec",
+    "difficulty": "hard",
+    "questionText": "How many days must rules framed by the Speaker under Paragraph 8 of the Tenth Schedule be laid before the House to allow modification or disapproval?",
+    "options": [
+      "30 days",
+      "15 days",
+      "60 days",
+      "14 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "Paragraph 8(2) mandates that rules made by the Chairman or Speaker be laid before the House for a total period of 30 days, during which the House may approve, modify, or disapprove them."
+  }
+]

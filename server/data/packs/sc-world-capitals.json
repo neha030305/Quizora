@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Albania?",
+    "options": [
+      "Shkodër",
+      "Vlorë",
+      "Durrës",
+      "Tirana"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tirana became the capital of Albania in 1920 and is its largest city."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Uganda?",
+    "options": [
+      "Kampala",
+      "Entebbe",
+      "Gulu",
+      "Jinja"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kampala is Uganda's capital and largest city, located near the northern shore of Lake Victoria."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which is the official currency of Armenia?",
+    "options": [
+      "Lari",
+      "Tenge",
+      "Dram",
+      "Manat"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Armenian dram (AMD) became legal tender in November 1993; its name is linked to the Greek drachma."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Fiji?",
+    "options": [
+      "Nadi",
+      "Levuka",
+      "Lautoka",
+      "Suva"
+    ],
+    "correctIndex": 3,
+    "explanation": "Suva replaced Levuka as Fiji's capital in 1882 and lies on the island of Viti Levu."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city serves as the capital of Slovakia?",
+    "options": [
+      "Košice",
+      "Žilina",
+      "Nitra",
+      "Bratislava"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bratislava lies on the Danube and borders both Austria and Hungary, making it a uniquely situated capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Russia?",
+    "options": [
+      "Saint Petersburg",
+      "Kazan",
+      "Novosibirsk",
+      "Moscow"
+    ],
+    "correctIndex": 3,
+    "explanation": "Moscow is the capital of Russia and the most populous city situated entirely in Europe."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Panama?",
+    "options": [
+      "Boquete",
+      "Panama City",
+      "David",
+      "Colón"
+    ],
+    "correctIndex": 1,
+    "explanation": "Panama City is the capital of Panama, located near the Pacific entrance of the Panama Canal."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Norway?",
+    "options": [
+      "Bergen",
+      "Stavanger",
+      "Trondheim",
+      "Oslo"
+    ],
+    "correctIndex": 3,
+    "explanation": "Oslo sits at the northern end of the Oslofjord and is Norway's capital and largest city."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Afghanistan?",
+    "options": [
+      "Mazar-i-Sharif",
+      "Herat",
+      "Kabul",
+      "Kandahar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kabul is the capital and largest city of Afghanistan, lying in a high valley of the Hindu Kush."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Zambia?",
+    "options": [
+      "Ndola",
+      "Lusaka",
+      "Livingstone",
+      "Kitwe"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lusaka became the capital of Northern Rhodesia (now Zambia) in 1935, replacing Livingstone."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the capital city of Liechtenstein?",
+    "options": [
+      "Vaduz",
+      "Balzers",
+      "Triesen",
+      "Schaan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vaduz is the capital of Liechtenstein and home to Vaduz Castle, though Schaan is slightly more populous."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Cuba?",
+    "options": [
+      "Camagüey",
+      "Havana",
+      "Varadero",
+      "Santiago de Cuba"
+    ],
+    "correctIndex": 1,
+    "explanation": "Havana is the capital and largest city of Cuba, located on the island's northwest coast."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official currency of Türkiye (Turkey)?",
+    "options": [
+      "Turkish dinar",
+      "Turkish manat",
+      "Turkish ruble",
+      "Turkish lira"
+    ],
+    "correctIndex": 3,
+    "explanation": "Türkiye uses the Turkish lira (TRY), which was redenominated in 2005 by dropping six zeros."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Ecuador?",
+    "options": [
+      "Quito",
+      "Guayaquil",
+      "Cuenca",
+      "Manta"
+    ],
+    "correctIndex": 0,
+    "explanation": "Quito is Ecuador's capital and lies in the Andes just south of the Equator."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the official currency of Chile?",
+    "options": [
+      "Chilean peso",
+      "Chilean sucre",
+      "Chilean real",
+      "Chilean sol"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chile uses the Chilean peso (CLP), originally introduced in 1817 and re-established in 1975."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which two countries' currencies are the only two circulating non-decimal currencies in the world, each divided into five subunits?",
+    "options": [
+      "Bhutan and Nepal",
+      "Madagascar and Mauritania",
+      "Myanmar and Laos",
+      "Panama and Ecuador"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Malagasy ariary (divided into 5 iraimbilanja) and the Mauritanian ouguiya (divided into 5 khoums) are the only non-decimal currencies still used."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of Qatar?",
+    "options": [
+      "Lusail",
+      "Doha",
+      "Al Khor",
+      "Al Wakrah"
+    ],
+    "correctIndex": 1,
+    "explanation": "Doha, located on the Persian Gulf coast, is the capital and primary economic center of Qatar."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Cameroon?",
+    "options": [
+      "Bamenda",
+      "Douala",
+      "Garoua",
+      "Yaoundé"
+    ],
+    "correctIndex": 3,
+    "explanation": "Yaoundé is the political capital of Cameroon, while Douala is its largest port and economic hub."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which historic city is designated the \"Old Royal Capital\" of Montenegro alongside its official capital Podgorica?",
+    "options": [
+      "Cetinje",
+      "Kotor",
+      "Budva",
+      "Nikšić"
+    ],
+    "correctIndex": 0,
+    "explanation": "Podgorica is Montenegro's official capital, while Cetinje serves as the Old Royal Capital and official residence of the President."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Bosnia and Herzegovina?",
+    "options": [
+      "Tuzla",
+      "Mostar",
+      "Sarajevo",
+      "Banja Luka"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sarajevo lies along the Miljacka River in the Dinaric Alps and is the capital of Bosnia and Herzegovina."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Sudan?",
+    "options": [
+      "Omdurman",
+      "Port Sudan",
+      "Kassala",
+      "Khartoum"
+    ],
+    "correctIndex": 3,
+    "explanation": "Khartoum stands at the confluence of the White Nile and Blue Nile rivers."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of the Philippines?",
+    "options": [
+      "Cebu City",
+      "Manila",
+      "Davao City",
+      "Quezon City"
+    ],
+    "correctIndex": 1,
+    "explanation": "Manila has served as the official capital of the Philippines since 1976, succeeding Quezon City."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital city of Madagascar?",
+    "options": [
+      "Toamasina",
+      "Mahajanga",
+      "Fianarantsoa",
+      "Antananarivo"
+    ],
+    "correctIndex": 3,
+    "explanation": "Antananarivo sits in the central highlands of Madagascar and is its capital and largest city."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Singapore?",
+    "options": [
+      "Singapore",
+      "Woodlands",
+      "Tampines",
+      "Jurong"
+    ],
+    "correctIndex": 0,
+    "explanation": "Singapore is a sovereign city-state in Southeast Asia whose capital is the city of Singapore itself."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city served as Kazakhstan's capital name from 2019 until it reverted to Astana in 2022?",
+    "options": [
+      "Karaganda",
+      "Almaty",
+      "Nur-Sultan",
+      "Shymkent"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kazakhstan renamed Astana to Nur-Sultan in 2019 before restoring the name Astana in September 2022."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official currency of Singapore?",
+    "options": [
+      "Singapore rupee",
+      "Singapore yen",
+      "Singapore dollar",
+      "Singapore ringgit"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Singapore dollar (SGD) has been issued by Singapore since 1967 and is interchangeable at par with the Brunei dollar."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the official currency of Canada?",
+    "options": [
+      "Canadian peso",
+      "Canadian dollar",
+      "Canadian pound",
+      "Canadian franc"
+    ],
+    "correctIndex": 1,
+    "explanation": "Canada uses the Canadian dollar (CAD), which replaced the Canadian pound in 1858."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Jamaica?",
+    "options": [
+      "Kingston",
+      "Montego Bay",
+      "Spanish Town",
+      "Ocho Rios"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kingston, on the southeastern coast of Jamaica, became the island's capital in 1872."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital city of Syria?",
+    "options": [
+      "Latakia",
+      "Damascus",
+      "Homs",
+      "Aleppo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Damascus is the capital of Syria and is widely regarded as one of the oldest continuously inhabited cities."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the official currency of Kenya?",
+    "options": [
+      "Kenyan rand",
+      "Kenyan naira",
+      "Kenyan kwacha",
+      "Kenyan shilling"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kenya uses the Kenyan shilling (KES), subdivided into 100 cents."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Kuwait?",
+    "options": [
+      "Hawalli",
+      "Al Ahmadi",
+      "Kuwait City",
+      "Al Jahra"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kuwait City sits on Kuwait Bay and is the political and economic capital of Kuwait."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Algeria?",
+    "options": [
+      "Oran",
+      "Annaba",
+      "Algiers",
+      "Constantine"
+    ],
+    "correctIndex": 2,
+    "explanation": "Algiers is Algeria's Mediterranean capital, known for its historic hillside Casbah."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Libya?",
+    "options": [
+      "Benghazi",
+      "Sabha",
+      "Misrata",
+      "Tripoli"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tripoli is the capital and largest city of Libya, located in the northwest on the Mediterranean coast."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the official currency of Ghana?",
+    "options": [
+      "Ghanaian naira",
+      "Ghanaian shilling",
+      "Ghanaian cedi",
+      "Ghanaian dalasi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ghana's cedi (GHS) derives its name from the Akan word for cowrie shell, once used as money."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which is the official currency of Paraguay?",
+    "options": [
+      "Guaraní",
+      "Sol",
+      "Peso",
+      "Boliviano"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Paraguayan guaraní (PYG), introduced in 1944, is named after the Indigenous Guaraní people."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the constitutional capital of Honduras alongside its sister municipality Comayagüela?",
+    "options": [
+      "San Pedro Sula",
+      "Tegucigalpa",
+      "La Ceiba",
+      "Choluteca"
+    ],
+    "correctIndex": 1,
+    "explanation": "Honduras's constitution designates both Tegucigalpa and Comayagüela together as the capital of the republic."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city serves as the capital of Bahrain?",
+    "options": [
+      "Riffa",
+      "Manama",
+      "Muharraq",
+      "Isa Town"
+    ],
+    "correctIndex": 1,
+    "explanation": "Manama is the capital and largest city of the island kingdom of Bahrain."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city serves as the capital of Malaysia?",
+    "options": [
+      "Kota Kinabalu",
+      "George Town",
+      "Kuala Lumpur",
+      "Johor Bahru"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kuala Lumpur is Malaysia's official and royal capital, while Putrajaya serves as its administrative center."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Austria?",
+    "options": [
+      "Salzburg",
+      "Innsbruck",
+      "Vienna",
+      "Graz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vienna lies on the Danube River and is the capital and largest city of Austria."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital city of Somalia?",
+    "options": [
+      "Hargeisa",
+      "Kismayo",
+      "Mogadishu",
+      "Berbera"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mogadishu is a historic port city on the Indian Ocean and the capital of Somalia."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which is the official currency of Azerbaijan?",
+    "options": [
+      "Dram",
+      "Somoni",
+      "Manat",
+      "Lari"
+    ],
+    "correctIndex": 2,
+    "explanation": "Azerbaijan uses the manat (AZN), which was redenominated in 2006 at 5,000 old manats to 1 new manat."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which is the official currency of Angola?",
+    "options": [
+      "Metical",
+      "Naira",
+      "Escudo",
+      "Kwanza"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Angolan kwanza (AOA) is named after the Cuanza River, one of Angola's major rivers."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Mexico?",
+    "options": [
+      "Guadalajara",
+      "Monterrey",
+      "Cancún",
+      "Mexico City"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mexico City sits in the high Valley of Mexico on the former site of the Aztec capital Tenochtitlan."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which pair of cities serves as the administrative capital and the royal/legislative capital of Eswatini, respectively?",
+    "options": [
+      "Manzini and Mbabane",
+      "Siteki and Manzini",
+      "Mbabane and Lobamba",
+      "Lobamba and Piggs Peak"
+    ],
+    "correctIndex": 2,
+    "explanation": "Eswatini has two capitals: Mbabane serves as the administrative capital and Lobamba as the royal and legislative capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital city of Costa Rica?",
+    "options": [
+      "San José",
+      "Liberia",
+      "Limón",
+      "Alajuela"
+    ],
+    "correctIndex": 0,
+    "explanation": "San José sits in Costa Rica's Central Valley and replaced Cartago as the capital in 1823."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official currency of Argentina?",
+    "options": [
+      "Argentine peso",
+      "Argentine real",
+      "Argentine austral",
+      "Argentine sol"
+    ],
+    "correctIndex": 0,
+    "explanation": "Argentina uses the Argentine peso (ARS), which replaced the austral in 1992."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Chile?",
+    "options": [
+      "Valparaíso",
+      "Concepción",
+      "Antofagasta",
+      "Santiago"
+    ],
+    "correctIndex": 3,
+    "explanation": "Santiago is the official capital of Chile, though the National Congress meets in Valparaíso."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital city of Slovenia?",
+    "options": [
+      "Celje",
+      "Koper",
+      "Maribor",
+      "Ljubljana"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ljubljana is the capital of Slovenia, symbolized by the green dragon on its coat of arms."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the commercial, executive, and judicial capital of Sri Lanka?",
+    "options": [
+      "Colombo",
+      "Kandy",
+      "Jaffna",
+      "Galle"
+    ],
+    "correctIndex": 0,
+    "explanation": "While Sri Jayawardenepura Kotte is Sri Lanka's official legislative capital, Colombo remains its commercial, executive, and judicial hub."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the capital of Tajikistan?",
+    "options": [
+      "Kulob",
+      "Bokhtar",
+      "Khujand",
+      "Dushanbe"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dushanbe means \"Monday\" in Tajik, reflecting the village's historic Monday market before it became the capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Brunei?",
+    "options": [
+      "Tutong",
+      "Bandar Seri Begawan",
+      "Seria",
+      "Kuala Belait"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bandar Seri Begawan is the capital of Brunei and is home to the historic water village Kampong Ayer."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Belarus?",
+    "options": [
+      "Grodno",
+      "Gomel",
+      "Brest",
+      "Minsk"
+    ],
+    "correctIndex": 3,
+    "explanation": "Minsk is the capital and largest city of Belarus, rebuilt extensively after World War II."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the capital of Moldova?",
+    "options": [
+      "Cahul",
+      "Chișinău",
+      "Bălți",
+      "Tiraspol"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chișinău is the capital and largest city of Moldova, situated along the Bîc River."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Samoa?",
+    "options": [
+      "Apia",
+      "Vaitele",
+      "Salelologa",
+      "Faleula"
+    ],
+    "correctIndex": 0,
+    "explanation": "Apia is the capital of Samoa, situated on the northern coast of the island of Upolu."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official currency of Egypt?",
+    "options": [
+      "Egyptian dirham",
+      "Egyptian riyal",
+      "Egyptian dinar",
+      "Egyptian pound"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Egyptian pound (EGP) is the official currency of Egypt and is subdivided into 100 piastres."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the official currency of Nigeria?",
+    "options": [
+      "Nigerian shilling",
+      "Nigerian rand",
+      "Nigerian naira",
+      "Nigerian cedi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nigeria introduced the naira (NGN) in 1973 to replace the Nigerian pound."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which is the official currency of Cambodia?",
+    "options": [
+      "Dong",
+      "Kyat",
+      "Riel",
+      "Kip"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cambodia's official currency is the riel (KHR), though U.S. dollars also circulate widely in the economy."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital city of Cambodia?",
+    "options": [
+      "Sihanoukville",
+      "Phnom Penh",
+      "Battambang",
+      "Siem Reap"
+    ],
+    "correctIndex": 1,
+    "explanation": "Phnom Penh sits at the junction of the Mekong, Tonlé Sap, and Bassac rivers."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Indonesia?",
+    "options": [
+      "Surabaya",
+      "Bandung",
+      "Jakarta",
+      "Denpasar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jakarta on Java serves as Indonesia's administrative and economic hub while the planned capital Nusantara is built in East Kalimantan."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Serbia?",
+    "options": [
+      "Niš",
+      "Kragujevac",
+      "Novi Sad",
+      "Belgrade"
+    ],
+    "correctIndex": 3,
+    "explanation": "Belgrade sits at the confluence of the Sava and Danube rivers and is Serbia's capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Pakistan?",
+    "options": [
+      "Rawalpindi",
+      "Karachi",
+      "Islamabad",
+      "Lahore"
+    ],
+    "correctIndex": 2,
+    "explanation": "Islamabad replaced Karachi as Pakistan's permanent capital in the 1960s as a planned city."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Yemen?",
+    "options": [
+      "Sanaa",
+      "Taiz",
+      "Aden",
+      "Al Hudaydah"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sanaa is the constitutional capital of Yemen, known for its ancient mud-brick tower houses in the Old City."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Spain?",
+    "options": [
+      "Valencia",
+      "Seville",
+      "Madrid",
+      "Barcelona"
+    ],
+    "correctIndex": 2,
+    "explanation": "Madrid is the centrally located capital and most populous city of Spain."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital city of Malta?",
+    "options": [
+      "Valletta",
+      "Birkirkara",
+      "Mdina",
+      "Sliema"
+    ],
+    "correctIndex": 0,
+    "explanation": "Valletta is Malta's tiny fortified capital and the smallest national capital by area in the European Union."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Lithuania?",
+    "options": [
+      "Kaunas",
+      "Vilnius",
+      "Klaipėda",
+      "Šiauliai"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vilnius is Lithuania's capital; Kaunas served as the temporary capital during the interwar period."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of the Dominican Republic?",
+    "options": [
+      "Punta Cana",
+      "Santiago",
+      "La Romana",
+      "Santo Domingo"
+    ],
+    "correctIndex": 3,
+    "explanation": "Santo Domingo is the oldest continuously inhabited European settlement in the Americas."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of Finland?",
+    "options": [
+      "Helsinki",
+      "Tampere",
+      "Oulu",
+      "Turku"
+    ],
+    "correctIndex": 0,
+    "explanation": "Helsinki is Finland's capital, located on the southern coast along the Gulf of Finland."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the official currency of Mozambique?",
+    "options": [
+      "Kwacha",
+      "Rand",
+      "Metical",
+      "Kwanza"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mozambique uses the metical (MZN), whose name comes from the Arabic word \"mithqal,\" a traditional unit of weight."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the constitutional capital of the Netherlands?",
+    "options": [
+      "Utrecht",
+      "Rotterdam",
+      "The Hague",
+      "Amsterdam"
+    ],
+    "correctIndex": 3,
+    "explanation": "Amsterdam is the constitutional capital of the Netherlands, while The Hague is the seat of government and parliament."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official currency of Qatar?",
+    "options": [
+      "Qatari pound",
+      "Qatari riyal",
+      "Qatari dinar",
+      "Qatari dirham"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Qatari riyal (QAR) has been pegged to the U.S. dollar at 3.64 QAR per USD since 2001."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Namibia?",
+    "options": [
+      "Walvis Bay",
+      "Windhoek",
+      "Swakopmund",
+      "Lüderitz"
+    ],
+    "correctIndex": 1,
+    "explanation": "Windhoek sits in the central highlands and is the capital and largest city of Namibia."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city did Brasília replace as the capital of Brazil in 1960?",
+    "options": [
+      "Rio de Janeiro",
+      "Salvador",
+      "Belo Horizonte",
+      "São Paulo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Brazil inaugurated the planned city of Brasília in 1960, moving the capital inland from Rio de Janeiro."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the official currency of Ukraine?",
+    "options": [
+      "Ruble",
+      "Lev",
+      "Hryvnia",
+      "Złoty"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ukraine introduced the hryvnia (UAH) in 1996, named after a medieval weight and currency unit of Kyivan Rus'."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the official currency of Laos?",
+    "options": [
+      "Baht",
+      "Riel",
+      "Kip",
+      "Kyat"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Lao kip (LAK) has been the official currency of Laos since 1952."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Croatia?",
+    "options": [
+      "Split",
+      "Rijeka",
+      "Zagreb",
+      "Dubrovnik"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zagreb is the inland capital and largest city of Croatia, lying near the Sava River."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Hungary?",
+    "options": [
+      "Szeged",
+      "Budapest",
+      "Pécs",
+      "Debrecen"
+    ],
+    "correctIndex": 1,
+    "explanation": "Budapest was formed in 1873 by uniting Buda, Óbuda, and Pest across the Danube River."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of France?",
+    "options": [
+      "Nice",
+      "Paris",
+      "Marseille",
+      "Lyon"
+    ],
+    "correctIndex": 1,
+    "explanation": "Paris is the capital and largest city of France, situated on the Seine River."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of the United States?",
+    "options": [
+      "Philadelphia",
+      "Washington, D.C.",
+      "Boston",
+      "New York City"
+    ],
+    "correctIndex": 1,
+    "explanation": "Washington, D.C. is the federal capital district of the United States, established in 1790."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the official currency of Denmark?",
+    "options": [
+      "Euro",
+      "Danish krona",
+      "Danish guilder",
+      "Danish krone"
+    ],
+    "correctIndex": 3,
+    "explanation": "Denmark holds an opt-out from adopting the euro and continues to use the Danish krone (DKK)."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official currency of Kazakhstan?",
+    "options": [
+      "Kazakhstani ruble",
+      "Kazakhstani som",
+      "Kazakhstani tenge",
+      "Kazakhstani manat"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kazakhstan introduced the tenge (KZT) in November 1993 to replace the Soviet ruble."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the official currency of Georgia (the country)?",
+    "options": [
+      "Manat",
+      "Leu",
+      "Dram",
+      "Lari"
+    ],
+    "correctIndex": 3,
+    "explanation": "Georgia introduced the lari (GEL) in 1995 to replace the temporary kuponi."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the capital of Malawi?",
+    "options": [
+      "Lilongwe",
+      "Mzuzu",
+      "Blantyre",
+      "Zomba"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lilongwe replaced Zomba as Malawi's capital in 1975 to stimulate development in the central region."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official currency of Romania?",
+    "options": [
+      "Romanian dinar",
+      "Euro",
+      "Romanian forint",
+      "Romanian leu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Romania uses the leu (RON), whose name literally translates to \"lion.\""
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital city of Senegal?",
+    "options": [
+      "Saint-Louis",
+      "Touba",
+      "Thiès",
+      "Dakar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dakar sits on the Cap-Vert peninsula, the westernmost point of mainland Africa."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Guatemala?",
+    "options": [
+      "Escuintla",
+      "Guatemala City",
+      "Antigua Guatemala",
+      "Quetzaltenango"
+    ],
+    "correctIndex": 1,
+    "explanation": "Guatemala City became the capital in 1776 after earthquakes devastated Antigua Guatemala."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Venezuela?",
+    "options": [
+      "Barquisimeto",
+      "Maracaibo",
+      "Valencia",
+      "Caracas"
+    ],
+    "correctIndex": 3,
+    "explanation": "Caracas lies in a valley just inland from the Caribbean Sea and is Venezuela's capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Poland?",
+    "options": [
+      "Warsaw",
+      "Kraków",
+      "Wrocław",
+      "Gdańsk"
+    ],
+    "correctIndex": 0,
+    "explanation": "Warsaw became Poland's capital in 1596, replacing Kraków, and lies along the Vistula River."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which small Pacific island nation has no official capital, with Yaren serving as its de facto administrative center?",
+    "options": [
+      "Tuvalu",
+      "Kiribati",
+      "Palau",
+      "Nauru"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nauru lacks an official legally designated capital city; most government buildings stand in the district of Yaren."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Estonia?",
+    "options": [
+      "Tartu",
+      "Tallinn",
+      "Narva",
+      "Pärnu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tallinn lies on the Gulf of Finland across from Helsinki and is Estonia's capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Kyrgyzstan?",
+    "options": [
+      "Jalal-Abad",
+      "Bishkek",
+      "Osh",
+      "Karakol"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bishkek, known as Frunze during the Soviet era, is the capital of Kyrgyzstan."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official currency of Colombia?",
+    "options": [
+      "Colombian peso",
+      "Colombian balboa",
+      "Colombian boliviano",
+      "Colombian real"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Colombian peso (COP) is the official currency of Colombia, issued by the Banco de la República and subdivided into 100 centavos."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the capital of Turkmenistan?",
+    "options": [
+      "Mary",
+      "Türkmenabat",
+      "Daşoguz",
+      "Ashgabat"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ashgabat, known for its extensive white marble architecture, is the capital of Turkmenistan."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of El Salvador?",
+    "options": [
+      "La Libertad",
+      "San Salvador",
+      "San Miguel",
+      "Santa Ana"
+    ],
+    "correctIndex": 1,
+    "explanation": "San Salvador is the capital of El Salvador, lying in a valley surrounded by volcanic peaks."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city serves as the judicial capital of South Africa?",
+    "options": [
+      "Johannesburg",
+      "Pretoria",
+      "Cape Town",
+      "Bloemfontein"
+    ],
+    "correctIndex": 3,
+    "explanation": "South Africa splits its capital functions among Pretoria (executive), Cape Town (legislative), and Bloemfontein (judicial)."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Georgia (the country)?",
+    "options": [
+      "Batumi",
+      "Tbilisi",
+      "Kutaisi",
+      "Rustavi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tbilisi sits along the Kura (Mtkvari) River in the Caucasus and is Georgia's capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which country redenominated its national pound at a 100-to-1 ratio (dropping two zeros) effective January 1, 2026?",
+    "options": [
+      "Venezuela",
+      "Lebanon",
+      "Syria",
+      "Sudan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Decree No. 293 of 2025, Syria redenominated the Syrian pound 100-to-1 effective January 1, 2026."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Nicaragua?",
+    "options": [
+      "Granada",
+      "Managua",
+      "León",
+      "Masaya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Managua sits on the southern shore of Lake Managua and became Nicaragua's capital in 1852."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Mozambique?",
+    "options": [
+      "Nampula",
+      "Pemba",
+      "Beira",
+      "Maputo"
+    ],
+    "correctIndex": 3,
+    "explanation": "Maputo, known as Lourenço Marques before independence in 1975, is Mozambique's capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Oman?",
+    "options": [
+      "Nizwa",
+      "Salalah",
+      "Sohar",
+      "Muscat"
+    ],
+    "correctIndex": 3,
+    "explanation": "Muscat is the capital of Oman, situated on the coast of the Gulf of Oman."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the capital of Seychelles?",
+    "options": [
+      "Beau Vallon",
+      "Victoria",
+      "Praslin",
+      "Anse Boileau"
+    ],
+    "correctIndex": 1,
+    "explanation": "Victoria, on the island of Mahé, is the capital of Seychelles and one of the smallest capitals in Africa."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital city of Romania?",
+    "options": [
+      "Timișoara",
+      "Iași",
+      "Cluj-Napoca",
+      "Bucharest"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bucharest is the capital and largest city of Romania, situated in the southeastern Wallachia region."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the official currency of Botswana, whose name translates to \"rain\" in Setswana?",
+    "options": [
+      "Pula",
+      "Loti",
+      "Kwacha",
+      "Lilangeni"
+    ],
+    "correctIndex": 0,
+    "explanation": "Botswana's pula (BWP) is named after the Setswana word for rain, reflecting its vital value in the arid Kalahari region."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital city of Armenia?",
+    "options": [
+      "Vagharshapat",
+      "Gyumri",
+      "Vanadzor",
+      "Yerevan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Yerevan is the capital of Armenia, often called the \"Pink City\" for its volcanic tuff stone buildings."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the capital of Kiribati?",
+    "options": [
+      "Betio",
+      "Bairiki",
+      "Tarawa",
+      "Kiritimati"
+    ],
+    "correctIndex": 2,
+    "explanation": "South Tarawa is the official capital of the Pacific island nation of Kiribati, straddling the Equator and International Date Line area."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Tunisia?",
+    "options": [
+      "Sousse",
+      "Kairouan",
+      "Tunis",
+      "Sfax"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tunis is the capital of Tunisia, situated near the ancient ruins of Carthage."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the official currency of Mongolia?",
+    "options": [
+      "Tenge",
+      "Som",
+      "Tögrög",
+      "Manat"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Mongolian tögrög (MNT), also spelled tugrik, has been Mongolia's official currency since 1925."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of China?",
+    "options": [
+      "Shanghai",
+      "Guangzhou",
+      "Beijing",
+      "Shenzhen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Beijing is the political capital of China, while Shanghai is its largest financial center."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of North Macedonia?",
+    "options": [
+      "Skopje",
+      "Tetovo",
+      "Bitola",
+      "Ohrid"
+    ],
+    "correctIndex": 0,
+    "explanation": "Skopje sits on the Vardar River and is the capital of North Macedonia."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which is the official currency of Haiti?",
+    "options": [
+      "Peso",
+      "Franc",
+      "Dollar",
+      "Gourde"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Haitian gourde (HTG) was first introduced in 1813 and derives from the Spanish word \"gordo.\""
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the official currency of Mexico?",
+    "options": [
+      "Mexican colón",
+      "Mexican real",
+      "Mexican peso",
+      "Mexican dollar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mexico uses the Mexican peso (MXN), whose symbol \"$\" originated from the Spanish piece of eight."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of Czechia (Czech Republic)?",
+    "options": [
+      "Brno",
+      "Plzeň",
+      "Prague",
+      "Ostrava"
+    ],
+    "correctIndex": 2,
+    "explanation": "Prague, nicknamed the \"City of a Hundred Spires,\" is the capital of Czechia on the Vltava River."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the constitutional and judicial capital of Bolivia?",
+    "options": [
+      "Sucre",
+      "Santa Cruz de la Sierra",
+      "La Paz",
+      "Cochabamba"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sucre is Bolivia's constitutional capital and home to the Supreme Court, while La Paz is the seat of government."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Uzbekistan?",
+    "options": [
+      "Tashkent",
+      "Samarkand",
+      "Khiva",
+      "Bukhara"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tashkent is the capital of Uzbekistan and the largest city in Central Asia."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Ireland?",
+    "options": [
+      "Galway",
+      "Dublin",
+      "Limerick",
+      "Cork"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dublin is the capital of the Republic of Ireland, lying on the east coast at the mouth of the River Liffey."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of Ethiopia?",
+    "options": [
+      "Addis Ababa",
+      "Dire Dawa",
+      "Mekelle",
+      "Gondar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Addis Ababa, meaning \"New Flower\" in Amharic, is Ethiopia's capital and hosts the African Union headquarters."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official currency of Norway?",
+    "options": [
+      "Euro",
+      "Norwegian daler",
+      "Norwegian krona",
+      "Norwegian krone"
+    ],
+    "correctIndex": 3,
+    "explanation": "Norway uses the Norwegian krone (NOK); \"krone\" translates to \"crown.\""
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Ghana?",
+    "options": [
+      "Tamale",
+      "Accra",
+      "Kumasi",
+      "Takoradi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Accra lies on the Gulf of Guinea and has been Ghana's capital since 1877."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Guyana?",
+    "options": [
+      "New Amsterdam",
+      "Linden",
+      "Georgetown",
+      "Bartica"
+    ],
+    "correctIndex": 2,
+    "explanation": "Georgetown sits on the Atlantic coast at the mouth of the Demerara River and is Guyana's capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which two sovereign national capitals sit closest to each other across a major river (the Congo River)?",
+    "options": [
+      "Dakar and Banjul",
+      "Vienna and Bratislava",
+      "Brazzaville and Kinshasa",
+      "Asunción and Formosa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Brazzaville (Republic of the Congo) and Kinshasa (DRC) face each other directly across the Congo River, separated by only a few kilometers."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Saudi Arabia?",
+    "options": [
+      "Riyadh",
+      "Dammam",
+      "Jeddah",
+      "Mecca"
+    ],
+    "correctIndex": 0,
+    "explanation": "Riyadh is the capital and largest city of Saudi Arabia, located in the central Najd plateau."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of South Sudan?",
+    "options": [
+      "Juba",
+      "Bor",
+      "Wau",
+      "Malakal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Juba sits on the White Nile and became the capital of South Sudan when it gained independence in 2011."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Ukraine?",
+    "options": [
+      "Odesa",
+      "Kharkiv",
+      "Lviv",
+      "Kyiv"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kyiv, straddling the Dnieper River, is the capital and largest city of Ukraine."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of the Democratic Republic of the Congo (DRC)?",
+    "options": [
+      "Lubumbashi",
+      "Kinshasa",
+      "Mbuji-Mayi",
+      "Kisangani"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kinshasa faces Brazzaville directly across the Congo River and is the DRC's capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which Central American country repealed Bitcoin's mandatory legal tender status in 2025 following an IMF agreement?",
+    "options": [
+      "Guatemala",
+      "Honduras",
+      "Costa Rica",
+      "El Salvador"
+    ],
+    "correctIndex": 3,
+    "explanation": "After adopting Bitcoin as legal tender in 2021, El Salvador enacted reforms in 2025 removing its legal tender status and making acceptance voluntary."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official currency of Sri Lanka?",
+    "options": [
+      "Sri Lankan rupee",
+      "Sri Lankan riel",
+      "Sri Lankan dollar",
+      "Sri Lankan taka"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sri Lanka uses the Sri Lankan rupee (LKR), issued by the Central Bank of Sri Lanka."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Vanuatu?",
+    "options": [
+      "Isangel",
+      "Lakatoro",
+      "Port Vila",
+      "Luganville"
+    ],
+    "correctIndex": 2,
+    "explanation": "Port Vila is located on the island of Efate and serves as the capital and economic hub of Vanuatu."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of North Korea?",
+    "options": [
+      "Pyongyang",
+      "Nampo",
+      "Kaesong",
+      "Wonsan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pyongyang lies along the Taedong River and is the capital of North Korea."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city serves as the legislative capital of South Africa?",
+    "options": [
+      "Durban",
+      "Pretoria",
+      "Bloemfontein",
+      "Cape Town"
+    ],
+    "correctIndex": 3,
+    "explanation": "South Africa's Parliament meets in Cape Town, making it the country's legislative capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Latvia?",
+    "options": [
+      "Liepāja",
+      "Jūrmala",
+      "Daugavpils",
+      "Riga"
+    ],
+    "correctIndex": 3,
+    "explanation": "Riga, located at the mouth of the Daugava River on the Baltic Sea, is the capital of Latvia."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city served as the capital of Nigeria before Abuja officially replaced it in December 1991?",
+    "options": [
+      "Lagos",
+      "Ibadan",
+      "Kano",
+      "Port Harcourt"
+    ],
+    "correctIndex": 0,
+    "explanation": "Abuja replaced coastal Lagos as Nigeria's capital in 1991 due to its more central location and lower congestion."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Sweden?",
+    "options": [
+      "Malmö",
+      "Gothenburg",
+      "Uppsala",
+      "Stockholm"
+    ],
+    "correctIndex": 3,
+    "explanation": "Stockholm, built across 14 islands connected by over 50 bridges, is the capital of Sweden."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the capital city of Gabon?",
+    "options": [
+      "Port-Gentil",
+      "Libreville",
+      "Oyem",
+      "Franceville"
+    ],
+    "correctIndex": 1,
+    "explanation": "Libreville lies on the Atlantic coast of Gabon and was founded in 1849 by freed enslaved people."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the official currency of Kuwait?",
+    "options": [
+      "Kuwaiti riyal",
+      "Kuwaiti dinar",
+      "Kuwaiti dirham",
+      "Kuwaiti pound"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Kuwaiti dinar (KWD) is the highest-valued circulating currency unit per face value in the world."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Botswana?",
+    "options": [
+      "Maun",
+      "Gaborone",
+      "Serowe",
+      "Francistown"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gaborone was built as Botswana's capital in the 1960s, replacing Mafeking, which lay in South Africa."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which new currency officially replaced the Netherlands Antillean guilder in Curaçao and Sint Maarten on March 31, 2025?",
+    "options": [
+      "Antillean euro",
+      "Caribbean guilder (XCG)",
+      "Dutch Caribbean dollar",
+      "East Caribbean guilder"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Caribbean guilder (XCG) launched on March 31, 2025, pegged at 1.79 XCG per U.S. dollar."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the capital of Andorra?",
+    "options": [
+      "La Massana",
+      "Escaldes-Engordany",
+      "Encamp",
+      "Andorra la Vella"
+    ],
+    "correctIndex": 3,
+    "explanation": "Andorra la Vella lies high in the Pyrenees and is Europe's highest sovereign capital by elevation (about 1,023 m)."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the capital city of Mauritania?",
+    "options": [
+      "Nouadhibou",
+      "Atar",
+      "Nouakchott",
+      "Rosso"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nouakchott was transformed from a tiny fishing village into Mauritania's planned capital in the late 1950s."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which planned city in East Kalimantan is under construction to succeed Jakarta as Indonesia's future capital?",
+    "options": [
+      "Balikpapan",
+      "Palangka Raya",
+      "Nusantara",
+      "Samarinda"
+    ],
+    "correctIndex": 2,
+    "explanation": "Indonesia legally designated Nusantara as its future capital, though Jakarta retains de facto administrative functions during the transition."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Iraq?",
+    "options": [
+      "Erbil",
+      "Baghdad",
+      "Mosul",
+      "Basra"
+    ],
+    "correctIndex": 1,
+    "explanation": "Baghdad sits on the Tigris River and has been the capital of Iraq since 1921."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the official capital of Benin, even though Cotonou is its largest city and de facto seat of government?",
+    "options": [
+      "Porto-Novo",
+      "Abomey",
+      "Ouidah",
+      "Parakou"
+    ],
+    "correctIndex": 0,
+    "explanation": "Porto-Novo is Benin's official constitutional capital, while most government ministries and embassies operate in Cotonou."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Belgium?",
+    "options": [
+      "Ghent",
+      "Brussels",
+      "Antwerp",
+      "Bruges"
+    ],
+    "correctIndex": 1,
+    "explanation": "Brussels is the capital of Belgium and serves as the de facto seat of major European Union institutions."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city became the capital of Belize after Hurricane Hattie devastated Belize City in 1961?",
+    "options": [
+      "San Ignacio",
+      "Orange Walk",
+      "Belmopan",
+      "Dangriga"
+    ],
+    "correctIndex": 2,
+    "explanation": "Inland Belmopan was inaugurated as Belize's new capital in 1970 to reduce vulnerability to coastal hurricanes."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the capital of the Federated States of Micronesia?",
+    "options": [
+      "Palikir",
+      "Weno",
+      "Tofol",
+      "Kolonia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Palikir, located on the island of Pohnpei, replaced Kolonia as the capital of Micronesia in 1989."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the official currency of Papua New Guinea?",
+    "options": [
+      "Kina",
+      "Tālā",
+      "Paʻanga",
+      "Vatu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Papua New Guinea introduced the kina (PGK) in 1975, named after a traditional pearl shell used as trade currency."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the capital of the Marshall Islands?",
+    "options": [
+      "Ebeye",
+      "Majuro",
+      "Kwajalein",
+      "Jaluit"
+    ],
+    "correctIndex": 1,
+    "explanation": "Majuro is a coral atoll that serves as the capital and largest urban area of the Marshall Islands."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official currency of Czechia (Czech Republic)?",
+    "options": [
+      "Czech złoty",
+      "Czech forint",
+      "Czech koruna",
+      "Euro"
+    ],
+    "correctIndex": 2,
+    "explanation": "Czechia uses the Czech koruna (CZK), which replaced the Czechoslovak koruna in 1993."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city serves as the capital of Portugal?",
+    "options": [
+      "Lisbon",
+      "Braga",
+      "Porto",
+      "Coimbra"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lisbon, located along the Tagus River estuary, is the westernmost capital of mainland Europe."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Iceland?",
+    "options": [
+      "Kópavogur",
+      "Hafnarfjörður",
+      "Akureyri",
+      "Reykjavík"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reykjavík is Iceland's capital and the northernmost capital of any sovereign state."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the capital of Cabo Verde (Cape Verde)?",
+    "options": [
+      "Mindelo",
+      "Praia",
+      "Assomada",
+      "Espargos"
+    ],
+    "correctIndex": 1,
+    "explanation": "Praia, located on Santiago Island, is the capital and largest city of Cabo Verde."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which currency named after a brightly colored national bird is used in Guatemala?",
+    "options": [
+      "Colón",
+      "Córdoba",
+      "Quetzal",
+      "Lempira"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Guatemalan quetzal (GTQ) honors the resplendent quetzal, whose tail feathers were prized currency in Maya culture."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which island city is the only divided national capital in the world today, split by a UN buffer zone?",
+    "options": [
+      "Nicosia",
+      "Valletta",
+      "Beirut",
+      "Sarajevo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nicosia, capital of Cyprus, has been divided by the UN-patrolled Green Line since 1974."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Lebanon?",
+    "options": [
+      "Sidon",
+      "Beirut",
+      "Tripoli",
+      "Byblos"
+    ],
+    "correctIndex": 1,
+    "explanation": "Beirut is the coastal capital of Lebanon, located on a peninsula in the Mediterranean Sea."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the official currency of Sweden?",
+    "options": [
+      "Swedish krone",
+      "Swedish krona",
+      "Swedish mark",
+      "Euro"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sweden is an EU member but uses the Swedish krona (SEK) rather than the euro."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of the Maldives?",
+    "options": [
+      "Fuvahmulah",
+      "Addu City",
+      "Malé",
+      "Kulhudhuffushi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Malé is the densely populated island capital of the Maldives in the Indian Ocean."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Paraguay?",
+    "options": [
+      "Luque",
+      "Asunción",
+      "Encarnación",
+      "Ciudad del Este"
+    ],
+    "correctIndex": 1,
+    "explanation": "Asunción, founded in 1537 on the Paraguay River, is one of the oldest cities in South America."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the capital of Tuvalu?",
+    "options": [
+      "Funafuti",
+      "Nanumea",
+      "Nukufetau",
+      "Vaitupu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Funafuti is an atoll serving as the capital of Tuvalu, one of the smallest sovereign nations in the world."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the official currency of New Zealand?",
+    "options": [
+      "Kiwi franc",
+      "New Zealand dollar",
+      "New Zealand pound",
+      "Oceania dollar"
+    ],
+    "correctIndex": 1,
+    "explanation": "New Zealand introduced the decimal New Zealand dollar (NZD) in 1967."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the capital of the Solomon Islands?",
+    "options": [
+      "Gizo",
+      "Honiara",
+      "Auki",
+      "Tulagi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Honiara on Guadalcanal replaced Tulagi as the Solomon Islands' capital after World War II."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Jordan?",
+    "options": [
+      "Aqaba",
+      "Amman",
+      "Zarqa",
+      "Irbid"
+    ],
+    "correctIndex": 1,
+    "explanation": "Amman is the capital of Jordan, built across a series of hills in the northwest of the country."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital city of Papua New Guinea?",
+    "options": [
+      "Port Moresby",
+      "Mount Hagen",
+      "Lae",
+      "Rabaul"
+    ],
+    "correctIndex": 0,
+    "explanation": "Port Moresby lies on the Gulf of Papua and is the capital of Papua New Guinea."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Tonga?",
+    "options": [
+      "Neiafu",
+      "Haveluloto",
+      "Pangai",
+      "Nukuʻalofa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nukuʻalofa sits on the northern coast of Tongatapu and is the capital of the Kingdom of Tonga."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city did Ngerulmud replace as the capital of Palau in 2006?",
+    "options": [
+      "Koror",
+      "Babeldaob",
+      "Airai",
+      "Melekeok"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 2006, Palau moved its capital from Koror to Ngerulmud, making Ngerulmud the world's least populous sovereign capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the capital of Lesotho?",
+    "options": [
+      "Teyateyaneng",
+      "Leribe",
+      "Mafeteng",
+      "Maseru"
+    ],
+    "correctIndex": 3,
+    "explanation": "Maseru lies along the Caledon River on the South African border and is Lesotho's capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city serves as the capital of Denmark?",
+    "options": [
+      "Odense",
+      "Aarhus",
+      "Copenhagen",
+      "Aalborg"
+    ],
+    "correctIndex": 2,
+    "explanation": "Copenhagen, situated primarily on the island of Zealand, is the capital of Denmark."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital city of Timor-Leste (East Timor)?",
+    "options": [
+      "Baucau",
+      "Suai",
+      "Dili",
+      "Maliana"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dili is the coastal capital of Timor-Leste, which gained independence in 2002."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the capital of Burkina Faso?",
+    "options": [
+      "Koudougou",
+      "Bobo-Dioulasso",
+      "Banfora",
+      "Ouagadougou"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ouagadougou is the capital and cultural center of landlocked Burkina Faso."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the highest administrative seat of government in the world at roughly 3,650 meters above sea level?",
+    "options": [
+      "La Paz",
+      "Bogotá",
+      "Thimphu",
+      "Quito"
+    ],
+    "correctIndex": 0,
+    "explanation": "La Paz, Bolivia's seat of government, sits near 3,650 m, higher than Quito (roughly 2,850 m), which is the highest constitutional capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the official currency of Myanmar?",
+    "options": [
+      "Kyat",
+      "Kip",
+      "Riel",
+      "Baht"
+    ],
+    "correctIndex": 0,
+    "explanation": "Myanmar uses the kyat (MMK), issued by the Central Bank of Myanmar."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the official currency of France, Germany, and Spain?",
+    "options": [
+      "Mark",
+      "Franc",
+      "ECU",
+      "Euro"
+    ],
+    "correctIndex": 3,
+    "explanation": "All three are founding Eurozone members that replaced their national currencies with the euro (EUR)."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the official currency of Pakistan?",
+    "options": [
+      "Pakistani rupee",
+      "Pakistani taka",
+      "Pakistani dinar",
+      "Pakistani riyal"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Pakistani rupee (PKR) is issued by the State Bank of Pakistan and became legal tender in 1948."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "With Bulgaria adopting the euro on January 1, 2026, how many member states belong to the Eurozone?",
+    "options": [
+      "21",
+      "22",
+      "19",
+      "20"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bulgaria became the 21st member of the Eurozone on January 1, 2026, following Croatia (20th) in 2023."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which European country adopted the euro on January 1, 2023, becoming the 20th Eurozone member and replacing the kuna?",
+    "options": [
+      "Croatia",
+      "Hungary",
+      "Romania",
+      "Bulgaria"
+    ],
+    "correctIndex": 0,
+    "explanation": "Croatia joined the Eurozone on January 1, 2023, fixing the conversion rate at 7.53450 kuna per euro."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official currency of Australia?",
+    "options": [
+      "Australian dollar",
+      "Australian franc",
+      "Australian shilling",
+      "Australian pound"
+    ],
+    "correctIndex": 0,
+    "explanation": "Australia adopted the decimal Australian dollar (AUD) in 1966, replacing the Australian pound."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the capital of Eritrea?",
+    "options": [
+      "Keren",
+      "Massawa",
+      "Asmara",
+      "Assab"
+    ],
+    "correctIndex": 2,
+    "explanation": "Asmara sits on the Eritrean Highlands and is a UNESCO World Heritage site renowned for its modernist architecture."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city serves as the administrative capital of Malaysia?",
+    "options": [
+      "Malacca",
+      "Kuala Lumpur",
+      "Putrajaya",
+      "Shah Alam"
+    ],
+    "correctIndex": 2,
+    "explanation": "Malaysia shifted its federal administrative center and judiciary to the planned city of Putrajaya beginning in 1999."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the name of the gold- and asset-backed currency introduced by Zimbabwe in April 2024?",
+    "options": [
+      "Zimbabwe Gold (ZiG)",
+      "Afro Gold",
+      "Zimbabwean Rand",
+      "New Zim Dollar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Zimbabwe replaced the heavily depreciated Zimbabwean dollar with the ZiG (ISO code ZWG) in April 2024."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Mauritius?",
+    "options": [
+      "Mahébourg",
+      "Port Louis",
+      "Curepipe",
+      "Beau Bassin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Port Louis, founded in 1735 as a French naval port, is the capital of Mauritius."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Iran?",
+    "options": [
+      "Tabriz",
+      "Tehran",
+      "Isfahan",
+      "Shiraz"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tehran lies at the foot of the Alborz Mountains and is the capital and largest city of Iran."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the official currency of Iran?",
+    "options": [
+      "Iranian dirham",
+      "Iranian lira",
+      "Iranian dinar",
+      "Iranian rial"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Iranian rial (IRR) is the official legal currency of Iran, though prices are often quoted colloquially in tomans."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Laos?",
+    "options": [
+      "Pakse",
+      "Vientiane",
+      "Luang Prabang",
+      "Savannakhet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vientiane lies along the Mekong River on the border with Thailand and is the capital of Laos."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the official currency of Suriname?",
+    "options": [
+      "Surinamese dollar",
+      "Surinamese euro",
+      "Surinamese guilder",
+      "Surinamese real"
+    ],
+    "correctIndex": 0,
+    "explanation": "Suriname replaced the Surinamese guilder with the Surinamese dollar (SRD) in 2004."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city did Naypyidaw replace as the capital of Myanmar in November 2005?",
+    "options": [
+      "Yangon",
+      "Bago",
+      "Mawlamyine",
+      "Mandalay"
+    ],
+    "correctIndex": 0,
+    "explanation": "Myanmar shifted its administrative capital north from Yangon (formerly Rangoon) to the purpose-built city of Naypyidaw in 2005."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Italy?",
+    "options": [
+      "Naples",
+      "Rome",
+      "Milan",
+      "Venice"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rome is the capital of Italy and surrounds the independent enclave of Vatican City."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Rwanda?",
+    "options": [
+      "Gisenyi",
+      "Ruhengeri",
+      "Kigali",
+      "Butare"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kigali is Rwanda's centrally located capital, founded in 1907 and made capital at independence in 1962."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official currency of Morocco?",
+    "options": [
+      "Moroccan dirham",
+      "Moroccan franc",
+      "Moroccan dinar",
+      "Moroccan riyal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Morocco uses the Moroccan dirham (MAD), issued by Bank Al-Maghrib."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the capital of Suriname?",
+    "options": [
+      "Paramaribo",
+      "Nieuw Nickerie",
+      "Moengo",
+      "Lelydorp"
+    ],
+    "correctIndex": 0,
+    "explanation": "Paramaribo lies on the Suriname River and is known for its Dutch colonial wooden architecture."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which city is the capital of Angola?",
+    "options": [
+      "Lobito",
+      "Benguela",
+      "Huambo",
+      "Luanda"
+    ],
+    "correctIndex": 3,
+    "explanation": "Luanda is Angola's Atlantic port capital and one of the largest Portuguese-speaking cities in the world."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "In January 2026, a presidential decree officially replaced Malabo with Ciudad de la Paz as the capital of which country?",
+    "options": [
+      "Equatorial Guinea",
+      "São Tomé and Príncipe",
+      "Cameroon",
+      "Gabon"
+    ],
+    "correctIndex": 0,
+    "explanation": "On January 2, 2026, Equatorial Guinea decreed Ciudad de la Paz (formerly Oyala) on the mainland as its official capital, replacing island-based Malabo."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which is the official currency of the Philippines?",
+    "options": [
+      "Philippine ringgit",
+      "Philippine rupiah",
+      "Philippine baht",
+      "Philippine peso"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Philippine peso (PHP), locally called piso, is the official currency of the Philippines."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the official currency of the United Arab Emirates?",
+    "options": [
+      "UAE riyal",
+      "UAE dinar",
+      "UAE pound",
+      "UAE dirham"
+    ],
+    "correctIndex": 3,
+    "explanation": "The UAE dirham (AED) has been pegged to the U.S. dollar since 1997."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Haiti?",
+    "options": [
+      "Jacmel",
+      "Gonaïves",
+      "Port-au-Prince",
+      "Cap-Haïtien"
+    ],
+    "correctIndex": 2,
+    "explanation": "Port-au-Prince lies on the Gulf of Gonâve and is Haiti's capital and largest city."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Uruguay?",
+    "options": [
+      "Paysandú",
+      "Punta del Este",
+      "Montevideo",
+      "Salto"
+    ],
+    "correctIndex": 2,
+    "explanation": "Montevideo sits on the northern shore of the Río de la Plata and is Uruguay's capital."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "What is the ceremonial local name of Bangkok, famous for being the world's longest city name?",
+    "options": [
+      "Krung Thep Maha Nakhon",
+      "Chiang Mai Nakhon",
+      "Sukhothai Ratchathani",
+      "Ayutthaya Si Ram"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bangkok's full Thai ceremonial name begins with \"Krung Thep Maha Nakhon\" and is recognized as the world's longest place name."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Zimbabwe?",
+    "options": [
+      "Mutare",
+      "Harare",
+      "Gweru",
+      "Bulawayo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Harare, formerly known as Salisbury until 1982, is the capital of Zimbabwe."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of Greece?",
+    "options": [
+      "Heraklion",
+      "Athens",
+      "Patras",
+      "Thessaloniki"
+    ],
+    "correctIndex": 1,
+    "explanation": "Athens is the capital of Greece and one of the world's oldest continuously inhabited cities."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "Which city is the capital of Saint Lucia?",
+    "options": [
+      "Vieux Fort",
+      "Gros Islet",
+      "Castries",
+      "Soufrière"
+    ],
+    "correctIndex": 2,
+    "explanation": "Castries is the sheltered harbor capital and largest city of the Caribbean island nation of Saint Lucia."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "What is the capital of Barbados?",
+    "options": [
+      "Speightstown",
+      "Holetown",
+      "Bridgetown",
+      "Oistins"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bridgetown is the capital of Barbados and its historic core is a UNESCO World Heritage site."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Colombia?",
+    "options": [
+      "Cali",
+      "Bogotá",
+      "Cartagena",
+      "Medellín"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bogotá sits on a high plateau in the Andes Mountains and is the capital of Colombia."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "hard",
+    "questionText": "In which coastal city does the National Congress of Chile convene, while Santiago remains the official capital?",
+    "options": [
+      "Viña del Mar",
+      "Valdivia",
+      "Valparaíso",
+      "Iquique"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chile moved its National Congress from Santiago to Valparaíso in 1990 to promote regional decentralization."
+  },
+  {
+    "topicId": "sc-world-capitals",
+    "difficulty": "medium",
+    "questionText": "Which is the official currency of Ethiopia?",
+    "options": [
+      "Ethiopian pound",
+      "Ethiopian shilling",
+      "Ethiopian birr",
+      "Ethiopian franc"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Ethiopian birr (ETB) is Ethiopia's currency; its name originates from the Amharic word for \"silver.\""
+  }
+]

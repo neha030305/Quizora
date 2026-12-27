@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "According to the Law of Demand, other things remaining constant, what happens to quantity demanded when the price of a normal good rises?",
+    "options": [
+      "It decreases",
+      "It remains constant",
+      "It becomes perfectly elastic",
+      "It increases"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Law of Demand states an inverse relationship between price and quantity demanded, ceteris paribus."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "In microeconomics, what does 'opportunity cost' refer to?",
+    "options": [
+      "Government subsidy given to producers",
+      "The value of the next best alternative forgone",
+      "Sunk costs already incurred in the past",
+      "Total accounting expenses of a firm"
+    ],
+    "correctIndex": 1,
+    "explanation": "Opportunity cost measures the benefit missed by choosing one option over the next best alternative."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "A market structure characterized by a single seller with no close substitutes is called:",
+    "options": [
+      "Oligopoly",
+      "Monopoly",
+      "Monopolistic competition",
+      "Perfect competition"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a monopoly, one firm dominates supply and acts as a price maker due to high entry barriers."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Two goods are considered 'substitutes' if an increase in the price of one causes:",
+    "options": [
+      "No change in demand for either good",
+      "A decrease in demand for the other",
+      "An increase in demand for the other",
+      "A fall in the supply of both goods"
+    ],
+    "correctIndex": 2,
+    "explanation": "Positive cross-price elasticity indicates substitutes, such as tea and coffee."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "What is a 'free good' in economics?",
+    "options": [
+      "A sample product given free for marketing",
+      "A good available in abundance with zero opportunity cost",
+      "Any good distributed by the government without tax",
+      "An inferior good consumed by low-income households"
+    ],
+    "correctIndex": 1,
+    "explanation": "Free goods like sunlight and fresh air are not scarce and therefore command no market price."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "The Law of Diminishing Marginal Utility states that as a consumer consumes more units of a good:",
+    "options": [
+      "Market price of the good rises continuously",
+      "Demand for complementary goods disappears",
+      "Total utility decreases from the very first unit",
+      "Additional satisfaction from each extra unit falls"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each successive unit of consumption yields less extra utility than the previous one, keeping other factors constant."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "A 'Giffen good' is a rare type of good for which:",
+    "options": [
+      "Demand is unaffected by consumer income",
+      "Quantity demanded rises as its price rises",
+      "Cross-price elasticity is always zero",
+      "Marginal utility rises with every unit consumed"
+    ],
+    "correctIndex": 1,
+    "explanation": "For Giffen goods, the negative income effect of a price rise is strong enough to outweigh the substitution effect."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "If the price elasticity of demand for a product is 0.4, the demand is classified as:",
+    "options": [
+      "Inelastic",
+      "Unitary elastic",
+      "Elastic",
+      "Perfectly inelastic"
+    ],
+    "correctIndex": 0,
+    "explanation": "When the absolute value of price elasticity of demand lies between 0 and 1, demand is relatively inelastic."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Under perfect competition, a firm maximizes profit by producing at the output level where:",
+    "options": [
+      "Marginal revenue equals marginal cost",
+      "Average total cost is at its maximum",
+      "Price equals average fixed cost",
+      "Total revenue equals total fixed cost"
+    ],
+    "correctIndex": 0,
+    "explanation": "The profit-maximizing rule MR = MC holds across market structures, and under perfect competition MR equals market price."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which concept explains why a producer cannot exit a firm without ignoring expenses that cannot be recovered?",
+    "options": [
+      "Variable cost",
+      "Marginal cost",
+      "Implicit cost",
+      "Sunk cost"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sunk costs are past, irrecoverable expenditures and should not affect rational forward-looking decisions."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Goods whose demand falls as consumer income rises are known as:",
+    "options": [
+      "Normal goods",
+      "Inferior goods",
+      "Public goods",
+      "Luxury goods"
+    ],
+    "correctIndex": 1,
+    "explanation": "Inferior goods have negative income elasticity of demand, meaning consumers switch away from them as income grows."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "A good that is both non-excludable and non-rivalrous in consumption is classified as a:",
+    "options": [
+      "Public good",
+      "Private good",
+      "Club good",
+      "Common resource"
+    ],
+    "correctIndex": 0,
+    "explanation": "Public goods like national defense cannot exclude non-payers and one person's use does not reduce availability to others."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "The 'kinked demand curve' model is used to explain price rigidity in which market structure?",
+    "options": [
+      "Monopoly",
+      "Monopsony",
+      "Oligopoly",
+      "Perfect competition"
+    ],
+    "correctIndex": 2,
+    "explanation": "Paul Sweezy's kinked demand curve illustrates why oligopolists hesitate to change prices independently."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "On a standard indifference curve, the absolute value of the slope at any point equals the:",
+    "options": [
+      "Price Elasticity of Supply",
+      "Marginal Rate of Substitution",
+      "Marginal Propensity to Consume",
+      "Marginal Physical Product"
+    ],
+    "correctIndex": 1,
+    "explanation": "The MRS measures how much of one good a consumer willingly gives up for an extra unit of another while keeping utility constant."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "According to the Coase Theorem, private bargaining can resolve externalities efficiently when:",
+    "options": [
+      "The government imposes a Pigouvian tax on both parties",
+      "Property rights are well-defined and transaction costs are zero",
+      "The affected market operates as a pure monopoly",
+      "Marginal social cost equals average fixed cost"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ronald Coase showed that with clear property rights and negligible bargaining costs, parties negotiate an efficient outcome regardless of initial allocation."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "In game theory, a 'Nash equilibrium' occurs when:",
+    "options": [
+      "No player can improve their payoff by unilaterally changing strategy",
+      "Every player chooses the socially optimal cooperative outcome",
+      "Players randomize strategies to ensure zero total payoff",
+      "Only one dominant firm sets the price for the industry"
+    ],
+    "correctIndex": 0,
+    "explanation": "At a Nash equilibrium, each player's strategy is the best response to the strategies chosen by all other players."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "When a monopolist charges each consumer the exact maximum price they are willing to pay, it is practicing:",
+    "options": [
+      "First-degree price discrimination",
+      "Limit pricing",
+      "Second-degree price discrimination",
+      "Third-degree price discrimination"
+    ],
+    "correctIndex": 0,
+    "explanation": "First-degree (perfect) price discrimination captures the entire consumer surplus and eliminates deadweight loss."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "In the short-run production function, the stage of diminishing returns sets in immediately after which point?",
+    "options": [
+      "Where average product becomes zero",
+      "Where total product starts declining",
+      "Where fixed cost equals variable cost",
+      "Where marginal product reaches its maximum"
+    ],
+    "correctIndex": 3,
+    "explanation": "Total product continues rising but at a decreasing rate once marginal product begins to fall."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which macroeconomic indicator equals GDP plus net factor income from abroad?",
+    "options": [
+      "Net Domestic Product (NDP)",
+      "Personal Disposable Income",
+      "Gross National Product (GNP)",
+      "Gross Value Added (GVA)"
+    ],
+    "correctIndex": 2,
+    "explanation": "GNP measures the income earned by a country's normal residents, both domestically and abroad."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "How is Net Domestic Product (NDP) derived from Gross Domestic Product (GDP)?",
+    "options": [
+      "By adding remittances from abroad",
+      "By subtracting depreciation",
+      "By adding net indirect taxes",
+      "By subtracting direct taxes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Depreciation (consumption of fixed capital) accounts for wear and tear of capital assets used in production."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which phase of the business cycle is marked by two consecutive quarters of declining real GDP?",
+    "options": [
+      "Recovery",
+      "Recession",
+      "Peak",
+      "Expansion"
+    ],
+    "correctIndex": 1,
+    "explanation": "A technical recession is commonly defined as two successive quarters of negative real GDP growth."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "In India, which organization officially compiles and releases GDP estimates?",
+    "options": [
+      "Securities and Exchange Board of India (SEBI)",
+      "National Statistical Office (NSO)",
+      "Reserve Bank of India (RBI)",
+      "NITI Aayog"
+    ],
+    "correctIndex": 1,
+    "explanation": "The NSO under the Ministry of Statistics and Programme Implementation (MoSPI) releases national accounts data."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Personal Disposable Income is equal to Personal Income minus:",
+    "options": [
+      "Export revenues",
+      "Subsidies on essential goods",
+      "Corporate retained earnings",
+      "Personal direct taxes and fees"
+    ],
+    "correctIndex": 3,
+    "explanation": "It represents the actual income households have available to spend or save after paying personal taxes."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which of the following is excluded from GDP calculation to avoid double counting?",
+    "options": [
+      "Value of final consumer services",
+      "New residential construction",
+      "Value of intermediate goods",
+      "Government defense expenditure"
+    ],
+    "correctIndex": 2,
+    "explanation": "Only final goods and services are counted in GDP because intermediate inputs are already embedded in final prices."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "In the expenditure method of calculating GDP, the standard formula is:",
+    "options": [
+      "GNP - Depreciation + Subsidies",
+      "C + S + T + (X + M)",
+      "W + R + I + P",
+      "C + I + G + (X - M)"
+    ],
+    "correctIndex": 3,
+    "explanation": "GDP equals private consumption (C), investment (I), government spending (G), and net exports (X - M)."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "If the Marginal Propensity to Consume (MPC) is 0.75, what is the value of the simple Keynesian spending multiplier?",
+    "options": [
+      "0.25",
+      "4",
+      "1.33",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "The spending multiplier is 1 / (1 - MPC) = 1 / (1 - 0.75) = 4."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What is the relationship between Nominal GDP and Real GDP?",
+    "options": [
+      "Nominal GDP removes indirect taxes whereas Real GDP keeps them",
+      "Nominal GDP excludes government consumption expenditure",
+      "Real GDP includes only agricultural and industrial output",
+      "Real GDP adjusts Nominal GDP for inflation using base-year prices"
+    ],
+    "correctIndex": 3,
+    "explanation": "Real GDP measures volume growth at constant prices, stripping out the effect of price changes."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "How is Gross Value Added (GVA) at basic prices converted to GDP at market prices?",
+    "options": [
+      "GVA at basic prices + Income taxes - Corporate taxes",
+      "GVA at basic prices + Product taxes - Product subsidies",
+      "GVA at basic prices + Net factor income from abroad",
+      "GVA at basic prices - Depreciation + Net exports"
+    ],
+    "correctIndex": 1,
+    "explanation": "GDP at market prices adds net product taxes (taxes minus subsidies on products) to GVA at basic prices."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which concept describes the paradox that if everyone tries to save more during a downturn, total aggregate demand and savings may fall?",
+    "options": [
+      "Fiscal Drag",
+      "Paradox of Value",
+      "Liquidity Trap",
+      "Paradox of Thrift"
+    ],
+    "correctIndex": 3,
+    "explanation": "Popularized by Keynes, the Paradox of Thrift highlights how higher individual saving reduces spending and overall income."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "India's revised GDP base year, rolled out by MoSPI in 2026 to replace 2011-12, is:",
+    "options": [
+      "2022-23",
+      "2024-25",
+      "2020-21",
+      "2019-20"
+    ],
+    "correctIndex": 0,
+    "explanation": "In February 2026, MoSPI updated India's national accounts base year from 2011-12 to 2022-23."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Net National Product (NNP) at factor cost is traditionally referred to as:",
+    "options": [
+      "National Income",
+      "Primary Surplus",
+      "Gross National Expenditure",
+      "Real Domestic Product"
+    ],
+    "correctIndex": 0,
+    "explanation": "NNP at factor cost measures total factor payments earned by residents net of depreciation and indirect taxes."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "In the IS-LM model, an expansionary monetary policy shifts which curve and in what direction?",
+    "options": [
+      "LM curve to the left",
+      "IS curve to the left",
+      "LM curve to the right",
+      "IS curve to the right"
+    ],
+    "correctIndex": 2,
+    "explanation": "Increasing the money supply lowers interest rates for any given income level, shifting the LM curve rightward."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "In a 'liquidity trap', monetary policy becomes largely ineffective because:",
+    "options": [
+      "Nominal interest rates are near zero and money demand is nearly horizontal",
+      "Inflation automatically exceeds real GDP growth by a wide margin",
+      "Central banks cannot print physical currency during recessions",
+      "Commercial banks are legally barred from holding government bonds"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a liquidity trap, people prefer holding cash over bonds since yields are near zero, making extra liquidity fail to spur borrowing."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "The 'balanced budget multiplier' in a simple Keynesian closed economy without induced taxes equals:",
+    "options": [
+      "0.5",
+      "0",
+      "1",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Increasing both government spending and lump-sum taxes by the same amount raises equilibrium output by that exact amount."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "The 'Incremental Capital-Output Ratio' (ICOR) measures:",
+    "options": [
+      "Extra capital investment needed to generate one extra unit of output",
+      "Share of depreciation in gross domestic savings",
+      "Percentage of GDP saved by the household sector annually",
+      "Ratio of total exports to total capital imports"
+    ],
+    "correctIndex": 0,
+    "explanation": "A lower ICOR indicates higher capital productivity and greater efficiency of investment in an economy."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "According to the Permanent Income Hypothesis developed by Milton Friedman, household consumption mainly depends on:",
+    "options": [
+      "Long-term expected average income",
+      "Short-term central bank policy rates",
+      "Previous year's inflation rate",
+      "Current monthly disposable income alone"
+    ],
+    "correctIndex": 0,
+    "explanation": "Consumers smooth their spending based on expected lifetime earnings rather than transitory income fluctuations."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "On which day and year was the Reserve Bank of India nationalized?",
+    "options": [
+      "15 August 1947",
+      "1 January 1949",
+      "1 April 1935",
+      "19 July 1969"
+    ],
+    "correctIndex": 1,
+    "explanation": "Established in 1935 as a private shareholders' bank, the RBI was nationalized on 1 January 1949."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which commission's recommendation led to the establishment of the Reserve Bank of India?",
+    "options": [
+      "Narasimham Committee",
+      "Sarkaria Commission",
+      "Rangarajan Committee",
+      "Hilton Young Commission"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Royal Commission on Indian Currency and Finance (Hilton Young Commission, 1926) recommended setting up the RBI."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "How many members comprise India's Monetary Policy Committee (MPC)?",
+    "options": [
+      "5 members",
+      "4 members",
+      "6 members",
+      "8 members"
+    ],
+    "correctIndex": 2,
+    "explanation": "The MPC has 3 RBI officials (including the Governor) and 3 external members appointed by the Central Government."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "What is the RBI's mandated flexible inflation target band based on headline CPI inflation?",
+    "options": [
+      "6% with a +/- 2% tolerance band",
+      "5% with a +/- 1% tolerance band",
+      "2% with a +/- 1% tolerance band",
+      "4% with a +/- 2% tolerance band"
+    ],
+    "correctIndex": 3,
+    "explanation": "The flexible inflation targeting framework sets a 4% target with upper limit 6% and lower limit 2%."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Who chairs India's Monetary Policy Committee (ex officio)?",
+    "options": [
+      "Union Finance Minister",
+      "Chief Economic Adviser",
+      "Secretary, Department of Economic Affairs",
+      "Governor of the RBI"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Section 45ZB of the RBI Act, the RBI Governor serves as the ex officio Chairperson of the MPC."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "What does SLR stand for in Indian banking regulation?",
+    "options": [
+      "Standard Lending Rate",
+      "Sovereign Liquidity Reserve",
+      "Special Loan Requirement",
+      "Statutory Liquidity Ratio"
+    ],
+    "correctIndex": 3,
+    "explanation": "SLR is the share of net demand and time liabilities banks must maintain in liquid assets like cash, gold, or approved securities."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Where are the headquarters of the Reserve Bank of India permanently located?",
+    "options": [
+      "Mumbai",
+      "Chennai",
+      "New Delhi",
+      "Kolkata"
+    ],
+    "correctIndex": 0,
+    "explanation": "The RBI's central office began in Kolkata in 1935 and moved permanently to Mumbai in 1937."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which monetary policy tool allows banks to borrow overnight from the RBI against approved government securities above the Repo Rate?",
+    "options": [
+      "Marginal Standing Facility (MSF)",
+      "Standing Deposit Facility (SDF)",
+      "Cash Reserve Ratio (CRR)",
+      "Open Market Operations (OMO)"
+    ],
+    "correctIndex": 0,
+    "explanation": "MSF acts as a safety valve for scheduled commercial banks facing acute overnight liquidity shortages."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Unlike the Reverse Repo Rate, what distinguishes the Standing Deposit Facility (SDF) introduced by the RBI in 2022?",
+    "options": [
+      "It absorbs liquidity without requiring collateral from the RBI",
+      "It is available only to foreign institutional investors",
+      "It is fixed independently by the Union Finance Ministry",
+      "It allows unlimited borrowing below the Repo Rate"
+    ],
+    "correctIndex": 0,
+    "explanation": "SDF lets the RBI absorb excess liquidity without providing government securities as collateral."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "When the RBI sells government securities in the open market, what is the immediate effect on money supply?",
+    "options": [
+      "It decreases liquidity in the banking system",
+      "It increases liquidity in the banking system",
+      "It has no effect on commercial bank reserves",
+      "It automatically raises the SLR requirement"
+    ],
+    "correctIndex": 0,
+    "explanation": "Selling bonds pulls cash out of commercial banks and the public into the RBI, tightening liquidity."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which monetary aggregate in India is popularly termed 'Broad Money'?",
+    "options": [
+      "M1",
+      "M0",
+      "M3",
+      "M2"
+    ],
+    "correctIndex": 2,
+    "explanation": "M3 equals M1 (currency + demand deposits + other RBI deposits) plus time deposits with the banking system."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What is the quorum required to conduct a valid meeting of India's Monetary Policy Committee?",
+    "options": [
+      "3 members",
+      "4 members",
+      "5 members",
+      "6 members"
+    ],
+    "correctIndex": 1,
+    "explanation": "At least four of the six MPC members must be present to hold a meeting, and the Governor holds a casting vote in a tie."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "The 'Bank Rate' differs from the 'Repo Rate' primarily because the Bank Rate applies to:",
+    "options": [
+      "Long-term lending without collateral repurchase agreement",
+      "Deposits placed by foreign central banks with RBI",
+      "Loans given directly by RBI to retail borrowers",
+      "Overnight lending exclusively to cooperative banks"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bank Rate is the rate for rediscounting bills of exchange or providing long-term funds without a collateral repurchase contract."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Do commercial banks earn any interest from the RBI on balances maintained to meet the Cash Reserve Ratio (CRR)?",
+    "options": [
+      "No, CRR balances earn zero interest",
+      "Yes, at half of the prevailing Repo Rate",
+      "Yes, at the prevailing Reverse Repo Rate",
+      "Yes, at the 91-day Treasury Bill yield"
+    ],
+    "correctIndex": 0,
+    "explanation": "Since 2007, following amendments to the RBI Act, no interest is paid on mandatory CRR balances."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Under which section of the Reserve Bank of India Act, 1934 is the Monetary Policy Committee constituted?",
+    "options": [
+      "Section 17",
+      "Section 42",
+      "Section 24",
+      "Section 45ZB"
+    ],
+    "correctIndex": 3,
+    "explanation": "Inserted by the Finance Act, 2016, Section 45ZB provides the statutory basis for the Monetary Policy Committee."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What is the 'money multiplier' when the reserve ratio (c + r) falls in an economy?",
+    "options": [
+      "It turns negative",
+      "It remains unchanged",
+      "It increases",
+      "It decreases"
+    ],
+    "correctIndex": 2,
+    "explanation": "A lower cash reserve ratio lets banks lend out a larger fraction of each deposit, expanding secondary deposit creation."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What constitutes 'High-Powered Money' (Reserve Money or M0)?",
+    "options": [
+      "Demand deposits plus time deposits held by households",
+      "Total market value of all government bonds held by foreign banks",
+      "Currency in circulation plus bankers' deposits and other deposits with RBI",
+      "Corporate bonds plus commercial paper issued in a year"
+    ],
+    "correctIndex": 2,
+    "explanation": "M0 forms the monetary base created by the central bank upon which commercial banks expand credit."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What is 'Operation Twist' as conducted by the RBI?",
+    "options": [
+      "Simultaneously buying long-term bonds and selling short-term securities",
+      "Increasing CRR while lowering the Bank Rate to zero",
+      "Intervening in the forward forex market without spot trades",
+      "Replacing old currency notes with polymer notes of equal value"
+    ],
+    "correctIndex": 0,
+    "explanation": "Operation Twist aims to flatten the yield curve by lowering long-term interest rates to support investment."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "A failure to meet the RBI's inflation target is formally triggered when average CPI inflation remains outside 2%-6% for:",
+    "options": [
+      "Four consecutive weeks",
+      "Two consecutive financial years",
+      "Two consecutive months",
+      "Three consecutive quarters"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Section 45ZN of the RBI Act, three straight quarters outside the 2%-6% band require the RBI to submit a report to the government."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Which qualitative monetary policy instrument regulates the minimum percentage of collateral value a bank cannot lend against?",
+    "options": [
+      "Open market operations",
+      "Statutory liquidity ratio",
+      "Variable reserve ratio",
+      "Margin requirements"
+    ],
+    "correctIndex": 3,
+    "explanation": "Higher margin requirements reduce the maximum loan amount available against securities or commodities, curbing speculation."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which bank was created in 1955 by nationalizing the Imperial Bank of India?",
+    "options": [
+      "State Bank of India (SBI)",
+      "Bank of Baroda",
+      "Reserve Bank of India (RBI)",
+      "Punjab National Bank (PNB)"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Imperial Bank of India became the State Bank of India on 1 July 1955 under the SBI Act."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "In which year were 14 major Indian commercial banks first nationalized?",
+    "options": [
+      "1955",
+      "1980",
+      "1991",
+      "1969"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fourteen private banks with deposits above Rs 50 crore were nationalized on 19 July 1969; six more followed in 1980."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which organization developed and operates the Unified Payments Interface (UPI) in India?",
+    "options": [
+      "Indian Banks' Association (IBA)",
+      "Reserve Bank of India (RBI)",
+      "Securities and Exchange Board of India (SEBI)",
+      "National Payments Corporation of India (NPCI)"
+    ],
+    "correctIndex": 3,
+    "explanation": "NPCI, an umbrella retail payments body, launched UPI in 2016."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Where are the headquarters of NABARD located?",
+    "options": [
+      "Hyderabad",
+      "Lucknow",
+      "Mumbai",
+      "New Delhi"
+    ],
+    "correctIndex": 2,
+    "explanation": "NABARD (National Bank for Agriculture and Rural Development) was established in 1982 with its head office in Mumbai."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Where are the headquarters of SIDBI (Small Industries Development Bank of India) located?",
+    "options": [
+      "Mumbai",
+      "Pune",
+      "Lucknow",
+      "Bengaluru"
+    ],
+    "correctIndex": 2,
+    "explanation": "SIDBI was established on 2 April 1990 under the SIDBI Act, 1989 and is headquartered in Lucknow."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "What does NPA stand for in banking terminology?",
+    "options": [
+      "Net Profit Allocation",
+      "Non-Performing Asset",
+      "Non-Pledged Advance",
+      "National Payment Account"
+    ],
+    "correctIndex": 1,
+    "explanation": "An asset becomes non-performing when it stops generating interest or principal repayments for the bank."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which regulatory body oversees the insurance sector in India?",
+    "options": [
+      "SEBI",
+      "IRDAI",
+      "PFRDA",
+      "NHB"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Insurance Regulatory and Development Authority of India (IRDAI) regulates and develops India's insurance industry."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "On which committee's recommendation was NABARD established in 1982?",
+    "options": [
+      "Urjit Patel Committee",
+      "B. Sivaraman Committee",
+      "M. Narasimham Committee",
+      "C. Rangarajan Committee"
+    ],
+    "correctIndex": 1,
+    "explanation": "The B. Sivaraman Committee (CRAFICARD) recommended creating NABARD as an apex rural development finance body."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which apex institution regulates and refinances housing finance companies (alongside RBI supervision)?",
+    "options": [
+      "IFCI",
+      "SIDBI",
+      "EXIM Bank",
+      "National Housing Bank (NHB)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Set up on 9 July 1988 under the NHB Act, 1987, NHB is headquartered in New Delhi and supports housing finance."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "After how many days of overdue principal or interest payment is a standard term loan classified as an NPA in India?",
+    "options": [
+      "90 days",
+      "30 days",
+      "180 days",
+      "60 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "RBI norms classify a loan as a Non-Performing Asset when dues remain unpaid for more than 90 days."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which payment system in India settles interbank transactions individually on a continuous, real-time gross basis?",
+    "options": [
+      "CTS",
+      "NEFT",
+      "RTGS",
+      "ECS"
+    ],
+    "correctIndex": 2,
+    "explanation": "Real Time Gross Settlement (RTGS) processes high-value funds immediately on a transaction-by-transaction basis."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Under RBI Priority Sector Lending (PSL) norms, domestic commercial banks must allocate what percentage of ANBC to priority sectors?",
+    "options": [
+      "25%",
+      "33%",
+      "40%",
+      "50%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Domestic scheduled commercial banks have an overall PSL target of 40% of Adjusted Net Bank Credit (or CEOBE)."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which committee laid the blueprint for India's banking sector reforms in 1991 and 1998?",
+    "options": [
+      "Narasimham Committee",
+      "Nachiket Mor Committee",
+      "Raja Chelliah Committee",
+      "Kelkar Committee"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both Narasimham Committees recommended lower CRR/SLR, capital adequacy norms, asset reconstruction, and greater bank autonomy."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What is the key restriction placed on 'Payments Banks' in India?",
+    "options": [
+      "They cannot offer UPI or debit card facilities",
+      "They can operate only in rural villages",
+      "They cannot issue loans or credit cards directly",
+      "They cannot accept demand deposits from individuals"
+    ],
+    "correctIndex": 2,
+    "explanation": "Payments Banks can accept demand deposits (up to the statutory cap per customer) and facilitate payments, but cannot lend."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Under RBI's implementation of Basel III norms, what is the minimum Total CRAR including the 2.5% Capital Conservation Buffer (CCB)?",
+    "options": [
+      "10.5%",
+      "9.0%",
+      "11.5%",
+      "8.0%"
+    ],
+    "correctIndex": 2,
+    "explanation": "RBI mandates a minimum total CRAR of 9.0% plus a 2.5% CCB, bringing the effective requirement to 11.5% of risk-weighted assets."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Under RBI's Basel III guidelines, what is the standalone minimum Common Equity Tier 1 (CET1) ratio (excluding CCB)?",
+    "options": [
+      "7.0%",
+      "3.5%",
+      "4.5%",
+      "5.5%"
+    ],
+    "correctIndex": 3,
+    "explanation": "India enforces a stricter CET1 floor of 5.5% of RWAs (compared to the global Basel III minimum of 4.5%)."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Which three banks are designated by the RBI as Domestic Systemically Important Banks (D-SIBs)?",
+    "options": [
+      "HDFC Bank, ICICI Bank, and Canara Bank",
+      "SBI, HDFC Bank, and ICICI Bank",
+      "SBI, Punjab National Bank, and Kotak Mahindra Bank",
+      "SBI, Bank of Baroda, and Axis Bank"
+    ],
+    "correctIndex": 1,
+    "explanation": "D-SIBs carry additional CET1 capital surcharges due to their 'too big to fail' significance in India's financial system."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "When Regional Rural Banks (RRBs) are capitalized, what is the ownership share ratio between Centre, State Government, and Sponsor Bank?",
+    "options": [
+      "60 : 20 : 20",
+      "40 : 20 : 40",
+      "50 : 15 : 35",
+      "50 : 25 : 25"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under the RRB Act, 1976, the Central Government holds 50%, the State Government 15%, and the sponsor bank 35%."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Under the Insolvency and Bankruptcy Code (IBC), 2016, which adjudicating authority handles corporate insolvency resolution?",
+    "options": [
+      "Debt Recovery Tribunal (DRT)",
+      "Securities Appellate Tribunal (SAT)",
+      "National Company Law Tribunal (NCLT)",
+      "Supreme Court of India"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCLT adjudicates corporate insolvency cases, while DRTs handle insolvency for individuals and partnership firms."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What does the acronym 'SARFAESI' stand for in the context of Indian NPA recovery?",
+    "options": [
+      "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
+      "Supervisory Authority for Restructuring Failed Agricultural and Enterprise Sector Industries",
+      "Statutory Act for Regulation of Foreign Assets and Equity Securities in India",
+      "System for Asset Recovery and Financial Administration of Economic Sector Institutions"
+    ],
+    "correctIndex": 0,
+    "explanation": "The SARFAESI Act, 2002 allows banks to auction secured assets of defaulting borrowers without court intervention."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "A sustained fall in the general price level of goods and services is called:",
+    "options": [
+      "Disinflation",
+      "Reflation",
+      "Hyperinflation",
+      "Deflation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Deflation corresponds to a negative inflation rate, increasing the real burden of debt."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "A slowdown in the rate of inflation (e.g., from 8% to 4%) while prices are still rising is termed:",
+    "options": [
+      "Deflation",
+      "Disinflation",
+      "Devaluation",
+      "Stagflation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Disinflation means prices still increase, just more slowly than before."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which ministry publishes India's Consumer Price Index (CPI) Combined for retail inflation?",
+    "options": [
+      "Ministry of Commerce and Industry",
+      "Ministry of Statistics and Programme Implementation (MoSPI)",
+      "Ministry of Finance",
+      "Ministry of Labour and Employment"
+    ],
+    "correctIndex": 1,
+    "explanation": "The NSO under MoSPI compiles CPI Rural, Urban, and Combined indices."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which inflation index is released by the Office of the Economic Adviser under the Ministry of Commerce and Industry?",
+    "options": [
+      "CPI-Combined",
+      "CPI for Agricultural Labourers",
+      "GDP Deflator",
+      "Wholesale Price Index (WPI)"
+    ],
+    "correctIndex": 3,
+    "explanation": "WPI tracks bulk price movements at the wholesale level and excludes services."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Inflation caused by rising input costs such as crude oil, raw materials, or wages is known as:",
+    "options": [
+      "Built-in deflation",
+      "Cost-push inflation",
+      "Demand-pull inflation",
+      "Creeping inflation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Higher production costs shift the aggregate supply curve leftward, raising prices while lowering output."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What is India's revised base year for Consumer Price Index (CPI) rolled out in 2026 to replace 2012?",
+    "options": [
+      "2024",
+      "2018",
+      "2022",
+      "2020"
+    ],
+    "correctIndex": 0,
+    "explanation": "MoSPI shifted CPI's base year from 2012 to 2024 starting with January 2026 data to reflect modern spending patterns."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which price index includes all domestically produced final goods AND services, making it the broadest measure of inflation?",
+    "options": [
+      "Wholesale Price Index (WPI)",
+      "GDP Deflator",
+      "Index of Industrial Production (IIP)",
+      "Consumer Price Index (CPI)"
+    ],
+    "correctIndex": 1,
+    "explanation": "The GDP Deflator equals (Nominal GDP / Real GDP) × 100 and covers every final domestic good and service."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What is excluded from 'Core Inflation' to gauge underlying long-term price trends?",
+    "options": [
+      "Volatile food and energy prices",
+      "Healthcare and insurance services",
+      "Manufactured industrial goods",
+      "Housing rents and education fees"
+    ],
+    "correctIndex": 0,
+    "explanation": "Excluding fuel and food strips out temporary supply shocks so central banks can read durable demand pressures."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Who benefits the most from unexpected high inflation?",
+    "options": [
+      "Debtors (borrowers) paying fixed interest rates",
+      "Fixed-income pensioners",
+      "Holders of idle cash balances",
+      "Creditors (lenders) receiving fixed repayments"
+    ],
+    "correctIndex": 0,
+    "explanation": "Borrowers repay fixed-nominal debts with currency that has lost real purchasing power."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What is 'Skewflation'?",
+    "options": [
+      "Price rise caused exclusively by currency depreciation",
+      "Simultaneous deflation across all commodities and services",
+      "Persistent price rise in one or a few specific sectors while others stay stable",
+      "Hyperinflation exceeding 50% per month"
+    ],
+    "correctIndex": 2,
+    "explanation": "Skewflation describes skewed inflation concentrated in select items (like onions or fuel) rather than across the whole basket."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "The original Phillips Curve depicts an inverse short-run trade-off between:",
+    "options": [
+      "Fiscal deficit and current account deficit",
+      "Tax rates and total tax revenue",
+      "Inflation (or wage growth) and unemployment",
+      "Interest rates and foreign direct investment"
+    ],
+    "correctIndex": 2,
+    "explanation": "A. W. Phillips observed lower unemployment tends to coincide with higher wage and price inflation in the short run."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "According to the 'Classical Dichotomy' and Quantity Theory of Money (MV = PT), a permanent rise in money supply in the long run affects:",
+    "options": [
+      "Only the price level (nominal variables), not real output",
+      "Only the natural rate of unemployment",
+      "Only foreign exchange reserves",
+      "Only real GDP and employment, not prices"
+    ],
+    "correctIndex": 0,
+    "explanation": "Neutrality of money suggests long-run real output depends on technology and resources, not the money stock."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What is the key conceptual difference between a Laspeyres price index and a Paasche price index?",
+    "options": [
+      "Laspeyres uses base-year quantities; Paasche uses current-year quantities",
+      "Laspeyres measures wholesale prices; Paasche measures retail wages",
+      "Laspeyres adjusts for quality changes; Paasche ignores prices",
+      "Laspeyres excludes services; Paasche includes only services"
+    ],
+    "correctIndex": 0,
+    "explanation": "CPI typically uses a Laspeyres-type fixed basket, while the GDP Deflator behaves like a Paasche index."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Which index tracks the volume of physical output across mining, manufacturing, and electricity in India?",
+    "options": [
+      "Wholesale Price Index (WPI)",
+      "Purchasing Managers' Index (PMI)",
+      "Index of Industrial Production (IIP)",
+      "Producer Price Index (PPI)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Compiled monthly by NSO (MoSPI), IIP's base year was revised from 2011-12 to 2022-23 in June 2026."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which Article of the Indian Constitution refers to the Union Budget as the 'Annual Financial Statement'?",
+    "options": [
+      "Article 265",
+      "Article 110",
+      "Article 112",
+      "Article 280"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Constitution never uses the word 'Budget'; Article 112 mandates presenting the Annual Financial Statement."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "What is the difference between Fiscal Deficit and interest payments on previous borrowings called?",
+    "options": [
+      "Capital Deficit",
+      "Revenue Deficit",
+      "Monetized Deficit",
+      "Primary Deficit"
+    ],
+    "correctIndex": 3,
+    "explanation": "Primary Deficit shows how much the government needs to borrow strictly for current expenses excluding past debt interest."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which type of government expenditure creates physical or financial assets or reduces liabilities?",
+    "options": [
+      "Revenue expenditure",
+      "Interest payment",
+      "Capital expenditure",
+      "Subsidy expenditure"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spending on highways, railways, or loan repayments falls under capital expenditure."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "What is the 'Revenue Deficit' formula?",
+    "options": [
+      "Revenue expenditure minus revenue receipts",
+      "Capital expenditure minus capital receipts",
+      "Total expenditure minus total receipts",
+      "Primary deficit plus interest payments"
+    ],
+    "correctIndex": 0,
+    "explanation": "A revenue deficit indicates the government is borrowing to cover recurring day-to-day running expenses."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "In which year was the Railway Budget merged back into India's General Union Budget?",
+    "options": [
+      "2014",
+      "2015",
+      "2019",
+      "2017"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ending a 92-year practice begun in 1924, the Union Budget 2017-18 merged the Railway Budget with the General Budget."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What does the FRBM Act, 2003 stand for?",
+    "options": [
+      "Fiscal Responsibility and Budget Management Act",
+      "Financial Regulation of Borrowing Markets Act",
+      "Federal Revenue and Budgetary Mandate Act",
+      "Foreign Reserve and Banking Monitoring Act"
+    ],
+    "correctIndex": 0,
+    "explanation": "Enacted in 2003, the FRBM Act institutionalizes fiscal discipline and transparency in India's public finances."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which committee reviewed the FRBM Act and recommended using Debt-to-GDP ratio (60% combined) as the primary fiscal anchor?",
+    "options": [
+      "Bimal Jalan Committee",
+      "N. K. Singh Committee",
+      "Vijay Kelkar Committee",
+      "C. Rangarajan Committee"
+    ],
+    "correctIndex": 1,
+    "explanation": "The N. K. Singh Committee suggested 40% central debt and 20% state debt targets with specific escape clauses."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What is 'Effective Revenue Deficit'?",
+    "options": [
+      "Fiscal deficit minus non-debt capital receipts",
+      "Total revenue receipts minus direct tax collections",
+      "Revenue deficit minus grants for creation of capital assets",
+      "Primary deficit minus defense expenditure"
+    ],
+    "correctIndex": 2,
+    "explanation": "Introduced in Budget 2011-12, it excludes revenue grants transferred to states used to build durable capital assets."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "When heavy government borrowing drives up interest rates and reduces private investment, the effect is called:",
+    "options": [
+      "Ricardian equivalence",
+      "Pump priming",
+      "Fiscal drag",
+      "Crowding out"
+    ],
+    "correctIndex": 3,
+    "explanation": "Crowding out occurs when public deficit financing competes with private firms for a limited pool of loanable funds."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which constitutional fund holds all revenues, loans raised, and loan repayments received by the Government of India?",
+    "options": [
+      "Consolidated Fund of India (Article 266)",
+      "Contingency Fund of India (Article 267)",
+      "Public Account of India",
+      "Sovereign Gold Reserve Fund"
+    ],
+    "correctIndex": 0,
+    "explanation": "No money can be withdrawn from the Consolidated Fund of India without Parliamentary appropriation."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "A 'Vote on Account' passed by Parliament allows the government to:",
+    "options": [
+      "Impose new direct taxes without Finance Bill approval",
+      "Transfer GST proceeds directly to municipal bodies",
+      "Write off corporate bank NPAs directly from RBI reserves",
+      "Withdraw funds for routine expenses until the full Budget is passed"
+    ],
+    "correctIndex": 3,
+    "explanation": "Normally granted for two months, Vote on Account ensures continuity of essential expenditure after the financial year starts."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What does 'Ricardian Equivalence' theorize about debt-financed government spending?",
+    "options": [
+      "Higher government debt always doubles the multiplier effect",
+      "Tariffs generate more welfare than domestic income taxes",
+      "Forward-looking taxpayers save more expecting higher future taxes, offsetting stimulus",
+      "Central banks must monetize fiscal deficits during wars"
+    ],
+    "correctIndex": 2,
+    "explanation": "Robert Barro revived Ricardo's insight that deficit financing may not lift aggregate demand if households anticipate future taxation."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Which of the following is an 'automatic stabilizer' in fiscal policy?",
+    "options": [
+      "Ad hoc export bans during food shortages",
+      "Central bank open market bond purchases",
+      "Progressive income taxes and unemployment benefits",
+      "Discretionary infrastructure stimulus packages"
+    ],
+    "correctIndex": 2,
+    "explanation": "Automatic stabilizers automatically dampen booms (collecting more tax) and cushion recessions (paying more benefits) without new legislation."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What is 'Fiscal Drag'?",
+    "options": [
+      "Delayed release of Parliamentary grants to ministries",
+      "Rising inflation pushing taxpayers into higher nominal tax brackets, slowing demand",
+      "Higher borrowing cost when sovereign credit ratings drop",
+      "A fall in customs duties caused by currency appreciation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Without bracket indexation, nominal wage growth increases average tax burdens and drags down consumption."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What is 'Zero-Based Budgeting' (ZBB)?",
+    "options": [
+      "Mandating that fiscal deficit must always equal exactly zero",
+      "Justifying every expenditure item from scratch rather than from prior-year baselines",
+      "Eliminating capital expenditure from annual budgets",
+      "Setting all corporate tax rates to zero for startups"
+    ],
+    "correctIndex": 1,
+    "explanation": "Peter Pyhrr pioneered ZBB to force departments to defend every rupee of planned spending anew each cycle."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Which term denotes the portion of the government's fiscal deficit financed directly by net RBI credit to the government?",
+    "options": [
+      "Cyclical Deficit",
+      "Monetized Deficit",
+      "Operational Deficit",
+      "Structural Deficit"
+    ],
+    "correctIndex": 1,
+    "explanation": "Monetizing deficits prints high-powered money and can stoke inflation; the FRBM Act generally restricts primary RBI bond purchases."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which Constitutional Amendment Act introduced the Goods and Services Tax (GST) in India?",
+    "options": [
+      "101st Amendment Act, 2016",
+      "102nd Amendment Act, 2018",
+      "100th Amendment Act, 2015",
+      "99th Amendment Act, 2014"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 101st Amendment enabled GST, which took effect nationwide on 1 July 2017."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Under which Article of the Constitution is the Finance Commission of India appointed every five years?",
+    "options": [
+      "Article 315",
+      "Article 279A",
+      "Article 324",
+      "Article 280"
+    ],
+    "correctIndex": 3,
+    "explanation": "The President constitutes the Finance Commission under Article 280 to recommend vertical and horizontal tax devolution."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Who chairs the GST Council of India?",
+    "options": [
+      "Governor of the RBI",
+      "Prime Minister of India",
+      "Chairman of the Finance Commission",
+      "Union Finance Minister"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 279A designates the Union Finance Minister as Chairperson of the GST Council."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "A tax where the effective tax rate increases as taxable income rises is called a:",
+    "options": [
+      "Regressive tax",
+      "Progressive tax",
+      "Proportional tax",
+      "Specific tax"
+    ],
+    "correctIndex": 1,
+    "explanation": "Personal income tax slabs are typically progressive, aiming to improve vertical equity."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "On which date did GST officially come into force across India?",
+    "options": [
+      "1 January 2018",
+      "1 April 2017",
+      "8 November 2016",
+      "1 July 2017"
+    ],
+    "correctIndex": 3,
+    "explanation": "GST was rolled out at midnight on 1 July 2017, replacing multiple central and state indirect taxes."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Who was appointed Chairman of the 16th Finance Commission of India (for the award period 2026-2031)?",
+    "options": [
+      "Dr. Arvind Panagariya",
+      "Dr. Y. V. Reddy",
+      "Dr. Vijay Kelkar",
+      "N. K. Singh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Former NITI Aayog Vice-Chairman Dr. Arvind Panagariya chairs the 16th Finance Commission."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What is the Central Government's vote weightage inside the GST Council under Article 279A?",
+    "options": [
+      "Two-thirds (66.67%)",
+      "One-half (50%)",
+      "One-third (33.33%)",
+      "One-fourth (25%)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Centre holds 1/3 and all States combined hold 2/3, with decisions requiring a 3/4 (75%) weighted majority."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What does the 'Laffer Curve' illustrate?",
+    "options": [
+      "Trade-off between inflation and unemployment",
+      "Relationship between income and consumption share",
+      "Relationship between tax rates and total government tax revenue",
+      "Relationship between inequality and per capita GDP"
+    ],
+    "correctIndex": 2,
+    "explanation": "Arthur Laffer showed that beyond an optimal tax rate, higher rates can actually reduce total tax revenue due to disincentives and evasion."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "A tax imposed specifically on negative externalities like carbon emissions or plastic waste is known as a:",
+    "options": [
+      "Windfall tax",
+      "Pigouvian tax",
+      "Tobin tax",
+      "Ad valorem tax"
+    ],
+    "correctIndex": 1,
+    "explanation": "Named after Arthur Pigou, it internalizes external social costs into market prices."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What is the difference between a 'cess' and a 'surcharge' in Indian taxation?",
+    "options": [
+      "A cess is shared with states, while a surcharge goes solely to municipalities",
+      "A cess is earmarked for a specific purpose, while a surcharge has no earmarked purpose",
+      "A surcharge is temporary, while a cess is permanently fixed in the Constitution",
+      "A cess applies only to companies, while a surcharge applies only to farmers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both are levied by the Centre and excluded from the divisible pool shared with states, though a cess must be spent on its stated goal."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which indirect tax is calculated as a fixed percentage of the assessed value of a good?",
+    "options": [
+      "Specific tax",
+      "Ad valorem tax",
+      "Lump-sum tax",
+      "Capitation tax"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ad valorem (Latin for 'according to value') taxes scale automatically with prices, unlike specific per-unit duties."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Who bears the greater economic burden (incidence) of an indirect excise tax on a good?",
+    "options": [
+      "Always the buyer regardless of demand elasticity",
+      "Whichever side (buyers or sellers) has more inelastic curve",
+      "Always the producer who legally remits the tax",
+      "Both sides always bear exactly 50% each"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tax incidence falls more heavily on the less price-sensitive side of the market."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What does 'Tax Buoyancy' measure?",
+    "options": [
+      "Share of taxpayers filing returns electronically",
+      "Difference between gross tax collection and cost of collection",
+      "Percentage change in tax revenue relative to percentage change in GDP (including rate changes)",
+      "Ratio of direct taxes to total indirect taxes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tax buoyancy reflects total revenue responsiveness including policy changes, whereas tax elasticity holds tax laws constant."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Which tax is proposed on short-term spot foreign exchange conversions to deter destabilizing currency speculation?",
+    "options": [
+      "Pigouvian tax",
+      "Minimum Alternate Tax (MAT)",
+      "Tobin tax",
+      "Securities Transaction Tax (STT)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nobel laureate James Tobin proposed a small levy on cross-border currency trades to reduce volatility."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Which major GST rate structure reform (sometimes called GST 2.0) replaced the 28% + compensation cess slab for luxury and sin goods?",
+    "options": [
+      "A 35% special surcharge slab",
+      "A 50% customs-linked tariff slab",
+      "A 40% demerit/luxury slab",
+      "A 20% flat federal excise slab"
+    ],
+    "correctIndex": 2,
+    "explanation": "India's rationalized GST framework streamlined rates into 0%, 5%, 18%, and a 40% luxury/demerit slab."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Which criterion carried the single largest horizontal devolution weight (45%) under the 15th Finance Commission formula?",
+    "options": [
+      "Income distance",
+      "Tax and fiscal efforts",
+      "Population (2011)",
+      "Forest and ecology"
+    ],
+    "correctIndex": 0,
+    "explanation": "Income distance rewards states with lower per capita GSDP to promote fiscal equalization across states."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "How many blue-chip companies make up the BSE Sensex benchmark index?",
+    "options": [
+      "100",
+      "30",
+      "25",
+      "50"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Bombay Stock Exchange's Sensex tracks 30 well-established, financially sound stocks."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "How many companies compose the NSE benchmark index Nifty 50?",
+    "options": [
+      "40",
+      "50",
+      "30",
+      "75"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nifty 50 represents the weighted average of 50 large Indian companies listed on the National Stock Exchange."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "When a private company sells its shares to the public for the very first time, the offering is called an:",
+    "options": [
+      "Follow-on Public Offer (FPO)",
+      "Bonus Issue",
+      "Rights Issue",
+      "Initial Public Offering (IPO)"
+    ],
+    "correctIndex": 3,
+    "explanation": "An IPO transitions a company from private ownership to a publicly listed stock exchange entity."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "In which year did SEBI receive statutory powers via the SEBI Act?",
+    "options": [
+      "1999",
+      "1995",
+      "1988",
+      "1992"
+    ],
+    "correctIndex": 3,
+    "explanation": "SEBI was initially formed in 1988 as a non-statutory body and gained statutory status in 1992."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "A prolonged market period characterized by falling share prices and investor pessimism is termed a:",
+    "options": [
+      "Grey market",
+      "Bull market",
+      "Bear market",
+      "Primary market"
+    ],
+    "correctIndex": 2,
+    "explanation": "In contrast, a bull market signifies rising asset prices and strong investor optimism."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which two depositories hold electronic dematerialized (Demat) securities in India?",
+    "options": [
+      "CRISIL and ICRA",
+      "BSE and NSE",
+      "CCIL and NPCI",
+      "NSDL and CDSL"
+    ],
+    "correctIndex": 3,
+    "explanation": "National Securities Depository Limited (NSDL) and Central Depository Services Limited (CDSL) maintain electronic share records."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What is the relationship between a fixed-rate bond's market price and its yield?",
+    "options": [
+      "Always equal to the inflation rate",
+      "Direct positive relationship",
+      "No relationship",
+      "Inverse relationship"
+    ],
+    "correctIndex": 3,
+    "explanation": "When market interest rates rise, existing bonds with lower coupons fall in price so their yield matches new rates."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which SEBI-introduced system blocks IPO application funds in the applicant's bank account until share allotment?",
+    "options": [
+      "NEFT-Direct",
+      "ASBA (Applications Supported by Blocked Amount)",
+      "DEMAT-Lock",
+      "RTGS-Escrow"
+    ],
+    "correctIndex": 1,
+    "explanation": "ASBA lets retail investors keep earning savings interest until allotted shares are actually debited."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What is a 'Zero-Coupon Bond'?",
+    "options": [
+      "A bond sold at a discount that pays no periodic interest and redeems at face value",
+      "A bond issued exclusively by non-profit organizations",
+      "A government bond with zero credit risk that pays quarterly dividends",
+      "A corporate debenture convertible into shares after one month"
+    ],
+    "correctIndex": 0,
+    "explanation": "The investor's entire return comes from the gap between the discounted purchase price and maturity par value."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What does the 'P/E Ratio' (Price-to-Earnings ratio) of a stock indicate?",
+    "options": [
+      "How much investors pay per unit of current annual earnings",
+      "Percentage of profits distributed as annual dividends",
+      "Ratio of total company debt to shareholder equity",
+      "Difference between market value and liquidation book value"
+    ],
+    "correctIndex": 0,
+    "explanation": "A high P/E often signals growth expectations, though it may also suggest relative overvaluation."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which of the following is a short-term 'Money Market' instrument rather than a Capital Market instrument?",
+    "options": [
+      "Preference share",
+      "10-year Corporate Debenture",
+      "Treasury Bill (T-Bill)",
+      "Equity share"
+    ],
+    "correctIndex": 2,
+    "explanation": "Money markets trade debt instruments with maturities of one year or less, such as T-Bills, CP, and CDs."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "In capital markets, what is a 'junk bond'?",
+    "options": [
+      "Has been delisted by the stock exchange due to insider trading",
+      "Is rated below investment grade with higher default risk and higher yield",
+      "Was issued by a foreign central bank before maturity",
+      "Is backed 100% by physical gold bullion reserves"
+    ],
+    "correctIndex": 1,
+    "explanation": "High-yield (non-investment grade) bonds pay steeper coupons to compensate investors for elevated credit risk."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "In options trading, buying a 'Put Option' gives the holder the:",
+    "options": [
+      "Obligation to deliver dividends to the option writer",
+      "Right, but not obligation, to sell an asset at a set strike price",
+      "Right, but not obligation, to buy an asset at a set strike price",
+      "Obligation to buy an asset regardless of market price"
+    ],
+    "correctIndex": 1,
+    "explanation": "Put buyers profit when the underlying asset falls below the strike price before expiration."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What are 'Commercial Papers' (CPs) in India's money market?",
+    "options": [
+      "Unsecured short-term promissory notes issued by high-rated corporates",
+      "Interbank overnight call money receipts issued only by RBI",
+      "Secured government bonds issued for rural infrastructure",
+      "Long-term mortgage-backed securities issued by housing trusts"
+    ],
+    "correctIndex": 0,
+    "explanation": "CPs are issued at a discount for maturities ranging from 7 days to 1 year to fund working capital."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What does a 'beta' greater than 1 indicate for an equity stock?",
+    "options": [
+      "The stock carries zero systematic market risk",
+      "The stock always rises when the benchmark index falls",
+      "The stock pays higher dividends than government bonds",
+      "The stock tends to be more volatile than the broader market benchmark"
+    ],
+    "correctIndex": 3,
+    "explanation": "Beta measures systematic risk relative to the market portfolio (market beta = 1)."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What does India's 'T+1' settlement cycle in equity markets mean?",
+    "options": [
+      "IPO allotments close strictly one hour after listing",
+      "Dividends must be paid within one trading week of announcement",
+      "Trades are settled with cash and shares transferred one business day after trade execution",
+      "Taxes on capital gains are deducted one day before trading"
+    ],
+    "correctIndex": 2,
+    "explanation": "India transitioned to T+1 settlement to boost capital efficiency, liquidity, and reduce counterparty risk."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "What is a country's Balance of Trade?",
+    "options": [
+      "Sum of all FDI and FPI inflows in a year",
+      "Net government external debt repaid annually",
+      "Total foreign exchange reserves held by the central bank",
+      "Difference between value of merchandise exports and imports"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trade balance covers visible goods only; adding services, income, and transfers yields the Current Account."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "When a country deliberately lowers its currency's fixed exchange rate under a pegged regime, it is called:",
+    "options": [
+      "Depreciation",
+      "Appreciation",
+      "Revaluation",
+      "Devaluation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Devaluation is a policy decision under fixed/pegged rates; depreciation happens via market supply and demand."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which international institution focuses primarily on resolving Balance of Payments crises with short-to-medium-term financing?",
+    "options": [
+      "World Trade Organization (WTO)",
+      "Asian Development Bank (ADB)",
+      "World Intellectual Property Organization (WIPO)",
+      "International Monetary Fund (IMF)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Established at Bretton Woods (1944), the IMF supports macroeconomic stability and BoP adjustment."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which major component makes up the largest share of India's foreign exchange reserves?",
+    "options": [
+      "Reserve Tranche Position with IMF",
+      "Special Drawing Rights (SDRs)",
+      "Gold reserves",
+      "Foreign Currency Assets (FCAs)"
+    ],
+    "correctIndex": 3,
+    "explanation": "FCAs dominate India's forex reserves, supplemented by gold, SDRs, and the IMF Reserve Tranche."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "What is the key difference between FDI and FPI?",
+    "options": [
+      "FDI is prohibited in India's service sector",
+      "FDI involves lasting management stake; FPI is short-term passive financial investment",
+      "FDI goes only into government bonds; FPI buys factories",
+      "FPI cannot be withdrawn quickly; FDI leaves daily"
+    ],
+    "correctIndex": 1,
+    "explanation": "Foreign Direct Investment brings long-term capital, technology, and management control, unlike volatile 'hot money' FPI."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "In which account of the Balance of Payments are workers' remittances and software service exports recorded?",
+    "options": [
+      "Official Reserve Account",
+      "Capital Account",
+      "Financial Errors & Omissions",
+      "Current Account"
+    ],
+    "correctIndex": 3,
+    "explanation": "Services (like IT exports) and secondary income (remittances) form invisible items in the Current Account."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which five currencies comprise the IMF's Special Drawing Rights (SDR) basket?",
+    "options": [
+      "US Dollar, Euro, Chinese Renminbi, Japanese Yen, British Pound",
+      "US Dollar, Chinese Renminbi, Russian Ruble, Euro, Gold",
+      "US Dollar, Euro, Swiss Franc, Indian Rupee, Japanese Yen",
+      "US Dollar, Euro, Canadian Dollar, Australian Dollar, British Pound"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Chinese Renminbi joined the SDR basket in October 2016 as its fifth currency."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "A country imposing a numerical limit on the physical quantity of a good that can be imported is using a:",
+    "options": [
+      "Export subsidy",
+      "Dumping duty",
+      "Ad valorem tariff",
+      "Import quota"
+    ],
+    "correctIndex": 3,
+    "explanation": "Quotas restrict import volume directly, whereas tariffs raise the price of imported goods."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What is 'Dumping' in international trade?",
+    "options": [
+      "Destroying excess agricultural produce to keep prices high",
+      "Re-exporting imported goods without value addition",
+      "Exporting goods below their domestic market price or cost of production",
+      "Banning technology exports to rival nations"
+    ],
+    "correctIndex": 2,
+    "explanation": "Countries can impose WTO-permitted anti-dumping duties when dumped imports injure domestic industry."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which exchange rate system best describes India's current rupee regime?",
+    "options": [
+      "Managed float (dirty float)",
+      "Pure laissez-faire free float with zero RBI intervention",
+      "Strict gold standard",
+      "Hard US dollar peg (currency board)"
+    ],
+    "correctIndex": 0,
+    "explanation": "The rupee is largely market-determined, but the RBI intervenes to curb excessive volatility."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Does India currently allow full convertibility on the Current Account and Capital Account?",
+    "options": [
+      "Full on Current Account, partial on Capital Account",
+      "Zero convertibility on either account",
+      "Full on both Current and Capital Accounts",
+      "Partial on Current Account, full on Capital Account"
+    ],
+    "correctIndex": 0,
+    "explanation": "India moved to full current account convertibility in 1994 while retaining calibrated controls on capital account flows."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What does the 'J-Curve effect' describe after a country depreciates or devalues its currency?",
+    "options": [
+      "Trade balance worsens initially before improving over time",
+      "Foreign debt instantly falls in domestic currency terms",
+      "Exports fall permanently while imports stay constant",
+      "Inflation drops sharply then spikes indefinitely"
+    ],
+    "correctIndex": 0,
+    "explanation": "Existing contracts keep import volumes sticky in the short run, raising import bills before cheaper exports lift volumes."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "According to the Marshall-Lerner condition, currency devaluation improves the trade balance (assuming balanced initial trade) if:",
+    "options": [
+      "Export supply elasticity equals zero",
+      "Nominal interest rates exceed the depreciation percentage",
+      "Domestic inflation exceeds foreign inflation by 5%",
+      "Sum of export and import demand elasticities exceeds 1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Quantity adjustments must outweigh the unfavorable price shift for a devaluation to narrow a trade deficit."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What does REER (Real Effective Exchange Rate) measure compared to NEER?",
+    "options": [
+      "Unofficial black-market exchange rate of a currency",
+      "Exchange rate purely against physical gold bullion",
+      "Average forward exchange rate for 10-year sovereign bonds",
+      "NEER adjusted for relative inflation differentials with trading partners"
+    ],
+    "correctIndex": 3,
+    "explanation": "A rising REER suggests domestic goods are becoming relatively less price-competitive internationally."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What is the 'Impossible Trinity' (Mundell-Fleming Trilemma) in international macroeconomics?",
+    "options": [
+      "A country cannot simultaneously achieve zero inflation, zero tax, and balanced trade",
+      "Central banks cannot manage CRR, SLR, and Repo Rate in the same year",
+      "No economy can export oil, manufacture cars, and grow services at once",
+      "A country cannot simultaneously have a fixed exchange rate, free capital flows, and independent monetary policy"
+    ],
+    "correctIndex": 3,
+    "explanation": "Policymakers may choose at most two of the three corners of the trilemma at any given time."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What is a 'Most-Favoured-Nation' (MFN) clause under WTO rules?",
+    "options": [
+      "Equal non-discriminatory tariff treatment extended to all WTO trading partners",
+      "Exclusive zero-tariff club limited to G7 countries",
+      "Right of developing countries to impose unlimited export bans",
+      "Mandate to buy at least 50% of imports from neighboring countries"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under MFN, any trade concession granted to one WTO member must generally be extended to all other members."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "On which date did NITI Aayog officially replace India's Planning Commission?",
+    "options": [
+      "15 August 2015",
+      "1 January 2015",
+      "1 April 2017",
+      "1 April 2014"
+    ],
+    "correctIndex": 1,
+    "explanation": "NITI Aayog (National Institution for Transforming India) serves as the apex public policy think tank."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which sector received the highest priority in India's First Five-Year Plan (1951-1956)?",
+    "options": [
+      "Heavy steel industries",
+      "Agriculture and irrigation",
+      "Information technology services",
+      "Atomic energy and space"
+    ],
+    "correctIndex": 1,
+    "explanation": "Based on the Harrod-Domar model, the First Plan focused on food security, dams, and agricultural recovery."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "What do the letters 'LPG' stand for in India's 1991 economic reforms?",
+    "options": [
+      "Localization, Production, Grants",
+      "Lending, Pricing, Growth",
+      "Liberalization, Privatization, Globalization",
+      "Liquefaction, Planning, Governance"
+    ],
+    "correctIndex": 2,
+    "explanation": "Facing a severe BoP crisis in 1991, India pivoted toward market-oriented LPG reforms."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Who serves as the ex officio Chairperson of NITI Aayog?",
+    "options": [
+      "Union Finance Minister",
+      "Prime Minister of India",
+      "President of India",
+      "Home Minister of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "Like the former Planning Commission, the Prime Minister chairs NITI Aayog."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which was the final Five-Year Plan implemented in India?",
+    "options": [
+      "Eleventh Five-Year Plan (2007-2012)",
+      "Thirteenth Five-Year Plan (2017-2022)",
+      "Twelfth Five-Year Plan (2012-2017)",
+      "Tenth Five-Year Plan (2002-2007)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 12th Plan focused on 'Faster, More Inclusive and Sustainable Growth' and concluded in 2017."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "India's Second Five-Year Plan (1956-1961) prioritizing heavy industrialization was based on which model?",
+    "options": [
+      "Harrod-Domar model",
+      "Solow-Swan model",
+      "Mahalanobis model",
+      "Lewis dual-sector model"
+    ],
+    "correctIndex": 2,
+    "explanation": "Prof. P. C. Mahalanobis designed a two-sector capital-goods strategy for rapid state-led industrialization."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which exact years comprised India's first 'Plan Holiday' featuring three Annual Plans?",
+    "options": [
+      "1990 to 1992",
+      "1962 to 1965",
+      "1966 to 1969",
+      "1978 to 1980"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wars, droughts, and resource strains after the Third Plan forced three consecutive Annual Plans during 1966-69."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "The 'Rolling Plan' in India (1978-1980) was introduced by which government?",
+    "options": [
+      "Indira Gandhi government",
+      "Janata Party government",
+      "Rajiv Gandhi government",
+      "First UPA government"
+    ],
+    "correctIndex": 1,
+    "explanation": "After terminating the Fifth Plan a year early, the Morarji Desai government adopted Gunnar Myrdal's rolling plan concept."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "During which Five-Year Plan was the slogan 'Garibi Hatao' (Eradicate Poverty) adopted as a core objective?",
+    "options": [
+      "Second Five-Year Plan (1956-1961)",
+      "First Five-Year Plan (1951-1956)",
+      "Fifth Five-Year Plan (1974-1978)",
+      "Tenth Five-Year Plan (2002-2007)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Fifth Plan emphasized poverty alleviation and self-reliance before being cut short in 1978."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which economic resolution is known as the 'Economic Constitution of India'?",
+    "options": [
+      "FEMA Act, 1999",
+      "MRTP Act, 1969",
+      "Industrial Policy Resolution, 1956",
+      "Industrial Policy Statement, 1977"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 1956 IPR classified industries into Schedules A, B, and C, expanding the public sector's commanding heights."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Who was the Union Finance Minister of India who presented the historic 1991 LPG reform budget?",
+    "options": [
+      "P. Chidambaram",
+      "Pranab Mukherjee",
+      "Dr. Manmohan Singh",
+      "Yashwant Sinha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under PM P. V. Narasimha Rao, Dr. Manmohan Singh dismantled much of the 'License Raj' in July 1991."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Which 1944 private-sector industrialists' blueprint advocated state support for basic infrastructure and investment?",
+    "options": [
+      "Bombay Plan",
+      "Sarvodaya Plan",
+      "Gandhian Plan",
+      "People's Plan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Leading industrialists including J. R. D. Tata and G. D. Birla co-authored the Bombay Plan ('A Plan of Economic Development for India')."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What was the 'Gadgil Formula' used in Indian planning?",
+    "options": [
+      "Formula for calculating RBI's surplus dividend to the Centre",
+      "Pricing rule for fertilizer subsidies paid to factories",
+      "Criteria for allocating central plan assistance among states",
+      "Method to index government employee dearness allowance"
+    ],
+    "correctIndex": 2,
+    "explanation": "Introduced during the Fourth Plan, it weighted population, per capita income, and tax effort for state transfers."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "The two Annual Plans of 1990-91 and 1991-92 delayed the launch of which Five-Year Plan?",
+    "options": [
+      "Eighth Five-Year Plan (1992-1997)",
+      "Sixth Five-Year Plan",
+      "Seventh Five-Year Plan",
+      "Ninth Five-Year Plan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Political instability and the 1991 BoP crisis pushed the Eighth Plan's start to 1992."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "What value of the Gini coefficient indicates perfect income equality?",
+    "options": [
+      "0.5",
+      "1",
+      "0",
+      "100"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gini ranges from 0 (everyone has identical income) to 1 (one individual holds all income)."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which three dimensions make up the UNDP's Human Development Index (HDI)?",
+    "options": [
+      "Health (life expectancy), Education, and Standard of Living (GNI per capita)",
+      "Employment, Inflation, and Fiscal Balance",
+      "Exports, Gold Reserves, and Literacy",
+      "Urbanization, Carbon Emissions, and GDP"
+    ],
+    "correctIndex": 0,
+    "explanation": "Introduced in 1990 by Mahbub ul Haq and Amartya Sen, HDI goes beyond income alone."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "When more workers are employed on a farm than needed, so removing some does not lower output, it is called:",
+    "options": [
+      "Frictional unemployment",
+      "Disguised unemployment",
+      "Seasonal unemployment",
+      "Cyclical unemployment"
+    ],
+    "correctIndex": 1,
+    "explanation": "Disguised unemployment means the marginal productivity of excess workers is zero or near zero."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Temporary joblessness occurring as workers transition between jobs or search for their first job is:",
+    "options": [
+      "Structural unemployment",
+      "Frictional unemployment",
+      "Seasonal unemployment",
+      "Chronic unemployment"
+    ],
+    "correctIndex": 1,
+    "explanation": "Frictional unemployment exists even in healthy full-employment economies due to normal job turnover."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which economist pioneered the development of the Human Development Index alongside Amartya Sen?",
+    "options": [
+      "Mahbub ul Haq",
+      "Muhammad Yunus",
+      "Jagdish Bhagwati",
+      "Ragnar Nurkse"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pakistani economist Mahbub ul Haq launched the first UNDP Human Development Report in 1990."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "What does the inverted U-shaped 'Kuznets Curve' hypothesize?",
+    "options": [
+      "Unemployment rises when taxes drop to zero",
+      "Farm output falls once cities exceed 50% population",
+      "Inflation falls then rises as GDP grows indefinitely",
+      "Inequality rises in early stages of growth and falls at higher income levels"
+    ],
+    "correctIndex": 3,
+    "explanation": "Simon Kuznets proposed that industrialization initially widens income gaps before broad gains narrow them."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which poverty estimation committee in India recommended updating the basket beyond calories to include health and education spending?",
+    "options": [
+      "Lakdawala Committee",
+      "Alagh Committee",
+      "Kelkar Committee",
+      "Suresh Tendulkar Committee"
+    ],
+    "correctIndex": 3,
+    "explanation": "Submitted in 2009, the Tendulkar methodology shifted away from pure calorie-anchored urban/rural baskets."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which Indian institution publishes the National Multidimensional Poverty Index (MPI)?",
+    "options": [
+      "Reserve Bank of India",
+      "Election Commission of India",
+      "Ministry of Finance",
+      "NITI Aayog"
+    ],
+    "correctIndex": 3,
+    "explanation": "NITI Aayog tracks deprivation across health, education, and standard of living using NFHS survey data."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Unemployment caused by a mismatch between workers' skills and the skills required by emerging industries is:",
+    "options": [
+      "Structural unemployment",
+      "Frictional unemployment",
+      "Cyclical unemployment",
+      "Underemployment"
+    ],
+    "correctIndex": 0,
+    "explanation": "Automation or industrial shifts often create structural unemployment needing retraining."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "According to Okun's Law, what happens when real GDP falls below potential GDP?",
+    "options": [
+      "Exchange rates appreciate sharply",
+      "Labor force participation always rises to 100%",
+      "Inflation automatically becomes negative",
+      "Unemployment rises above its natural rate"
+    ],
+    "correctIndex": 3,
+    "explanation": "Okun's Law empirically links roughly a 1% rise in cyclical unemployment to around a 2% shortfall in real GDP."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "What does the 'Poverty Gap Ratio' measure beyond the simple Headcount Ratio?",
+    "options": [
+      "Percentage of billionaires paying zero income tax",
+      "Average shortfall of the poor's income from the poverty line (depth of poverty)",
+      "Number of people migrating from villages to cities each year",
+      "Share of rural loans held by informal moneylenders"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike headcount ratio, the poverty gap distinguishes between those barely below the line and those in extreme deprivation."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Which unemployment metric in India's PLFS survey measures activity status based on the preceding 365 days?",
+    "options": [
+      "Quarterly Spot Status",
+      "Current Daily Status (CDS)",
+      "Usual Status (ps+ss)",
+      "Current Weekly Status (CWS)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Usual Status reflects chronic long-term employment patterns, while CWS uses a 7-day reference period."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which body in India recommends Minimum Support Prices (MSP) for mandated crops?",
+    "options": [
+      "NABARD",
+      "Commission for Agricultural Costs and Prices (CACP)",
+      "Food Corporation of India (FCI)",
+      "NITI Aayog"
+    ],
+    "correctIndex": 1,
+    "explanation": "CACP recommends MSPs based on production costs, demand-supply, and market trends; CCEA grants final approval."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Instead of MSP, which pricing mechanism applies specifically to sugarcane in India?",
+    "options": [
+      "Export Parity Price (EPP)",
+      "Fair and Remunerative Price (FRP)",
+      "Wholesale Issue Price (WIP)",
+      "Retail Ceiling Price (RCP)"
+    ],
+    "correctIndex": 1,
+    "explanation": "FRP is governed under the Sugarcane (Control) Order, 1966, though some states announce a higher State Advised Price (SAP)."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Who is celebrated as the 'Father of the Green Revolution in India'?",
+    "options": [
+      "Verghese Kurien",
+      "C. Subramaniam",
+      "Norman Borlaug",
+      "M. S. Swaminathan"
+    ],
+    "correctIndex": 3,
+    "explanation": "M. S. Swaminathan led the adoption of high-yielding wheat and rice varieties in India; Verghese Kurien led the White Revolution."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "How many mandated crops are officially covered by the Central Government's MSP announcements?",
+    "options": [
+      "10 mandated crops",
+      "15 mandated crops",
+      "22 mandated crops (plus FRP for sugarcane)",
+      "30 mandated crops"
+    ],
+    "correctIndex": 2,
+    "explanation": "They comprise 14 kharif crops, 6 rabi crops, and 2 commercial crops (jute and copra)."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Under WTO's Agreement on Agriculture, which subsidy box contains trade-distorting subsidies like price supports and fertilizer discounts?",
+    "options": [
+      "Green Box",
+      "Blue Box",
+      "White Box",
+      "Amber Box"
+    ],
+    "correctIndex": 3,
+    "explanation": "Amber Box support is subject to Aggregate Measurement of Support (AMS) caps and reduction commitments."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which WTO agricultural subsidy box covers non-trade-distorting support such as research, disaster relief, and decoupled income payments?",
+    "options": [
+      "Blue Box",
+      "Green Box",
+      "Amber Box",
+      "Red Box"
+    ],
+    "correctIndex": 1,
+    "explanation": "Green Box subsidies face no quantitative caps provided they cause zero or minimal trade distortion."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Under the National Food Security Act (NFSA), 2013, what share of India's population is legally covered for subsidized foodgrains?",
+    "options": [
+      "Up to 60% rural and 40% urban",
+      "100% of both rural and urban",
+      "Up to 75% rural and 50% urban",
+      "Up to 50% rural and 25% urban"
+    ],
+    "correctIndex": 2,
+    "explanation": "Covering roughly two-thirds of the population, NFSA guarantees subsidized rice, wheat, and coarse grains via PDS."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Under WTO rules, what is the 'de minimis' limit for product-specific Amber Box subsidies for developing countries like India?",
+    "options": [
+      "2% of total GDP",
+      "10% of the value of agricultural production",
+      "20% of the value of agricultural production",
+      "5% of the value of agricultural production"
+    ],
+    "correctIndex": 1,
+    "explanation": "Developed countries face a 5% de minimis ceiling, while developing nations have a 10% threshold."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Which WTO subsidy box permits otherwise distorting payments only when linked to production-limiting programs?",
+    "options": [
+      "S&D Box",
+      "Blue Box",
+      "Amber Box",
+      "Green Box"
+    ],
+    "correctIndex": 1,
+    "explanation": "Blue Box payments rely on fixed areas, yields, or livestock numbers with supply-control limits."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "In CACP cost concepts for MSP calculation, what does 'C2' include beyond 'A2+FL'?",
+    "options": [
+      "Imputed rent on owned land and interest on fixed capital",
+      "Export tariffs paid at foreign ports",
+      "Crop insurance premiums paid by the state",
+      "Direct cash transfers under PM-KISAN"
+    ],
+    "correctIndex": 0,
+    "explanation": "A2 covers paid-out costs; A2+FL adds unpaid family labor; C2 is the comprehensive cost including owned land/capital opportunity costs."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Who wrote the foundational 1776 treatise 'The Wealth of Nations'?",
+    "options": [
+      "Karl Marx",
+      "John Maynard Keynes",
+      "Adam Smith",
+      "David Ricardo"
+    ],
+    "correctIndex": 2,
+    "explanation": "Adam Smith introduced the 'invisible hand' and division of labor as foundations of modern economics."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Who authored 'The General Theory of Employment, Interest and Money' (1936)?",
+    "options": [
+      "John Maynard Keynes",
+      "Friedrich Hayek",
+      "Alfred Marshall",
+      "Milton Friedman"
+    ],
+    "correctIndex": 0,
+    "explanation": "Keynes revolutionized macroeconomics by advocating active fiscal policy to fight prolonged recessions."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Who wrote 'Das Kapital'?",
+    "options": [
+      "Joseph Schumpeter",
+      "Adam Smith",
+      "Thomas Malthus",
+      "Karl Marx"
+    ],
+    "correctIndex": 3,
+    "explanation": "Published starting in 1867, Das Kapital analyzed capitalism, labor exploitation, and surplus value."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "easy",
+    "questionText": "Which Indian economist won the Nobel Memorial Prize in Economic Sciences in 1998 for welfare economics?",
+    "options": [
+      "Jagdish Bhagwati",
+      "Amartya Sen",
+      "Raghuram Rajan",
+      "Abhijit Banerjee"
+    ],
+    "correctIndex": 1,
+    "explanation": "Amartya Sen was honored for contributions to social choice theory, poverty measurement, and famine analysis."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Who formulated the principle of 'Comparative Advantage' in international trade?",
+    "options": [
+      "Adam Smith",
+      "Paul Krugman",
+      "David Ricardo",
+      "Eli Heckscher"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ricardo showed nations gain from specializing in goods with lower opportunity cost, even without absolute advantage."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Which French economist coined the idea often summarized as 'supply creates its own demand'?",
+    "options": [
+      "Antoine Cournot",
+      "Léon Walras",
+      "François Quesnay",
+      "Jean-Baptiste Say"
+    ],
+    "correctIndex": 3,
+    "explanation": "Say's Law underpinned classical thinking until Keynes challenged it during the Great Depression."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "medium",
+    "questionText": "Who popularized the term 'creative destruction' to describe innovation replacing outdated industries?",
+    "options": [
+      "Gary Becker",
+      "Paul Samuelson",
+      "Joseph Schumpeter",
+      "John Kenneth Galbraith"
+    ],
+    "correctIndex": 2,
+    "explanation": "Schumpeter viewed entrepreneurs and disruptive innovation as the true engine of capitalist growth."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "According to Thomas Malthus's population theory, population grows ___ while food supply grows ___:",
+    "options": [
+      "Geometrically; arithmetically",
+      "Linearly; exponentially",
+      "Arithmetically; geometrically",
+      "Logarithmically; polynomially"
+    ],
+    "correctIndex": 0,
+    "explanation": "Malthus warned that unchecked population growth would inevitably outpace agricultural capacity."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Who won the 2019 Nobel Memorial Prize in Economics alongside Esther Duflo and Michael Kremer for RCT-based poverty research?",
+    "options": [
+      "Kaushik Basu",
+      "Arvind Subramanian",
+      "Amartya Sen",
+      "Abhijit Banerjee"
+    ],
+    "correctIndex": 3,
+    "explanation": "Their experimental approach transformed global development economics by testing interventions in the field."
+  },
+  {
+    "topicId": "economy",
+    "difficulty": "hard",
+    "questionText": "Which economist introduced 'Engel's Law' stating that as household income rises, the share spent on food falls?",
+    "options": [
+      "Ernst Engel",
+      "Vilfredo Pareto",
+      "Robert Solow",
+      "Friedrich Engels"
+    ],
+    "correctIndex": 0,
+    "explanation": "German statistician Ernst Engel established this robust empirical regularity from 19th-century household budgets."
+  }
+]

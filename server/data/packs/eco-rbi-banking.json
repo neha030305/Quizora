@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Who served as the first Governor of the Reserve Bank of India when it began operations in 1935?",
+    "options": [
+      "Sir Osborne Smith",
+      "Sir James Braid Taylor",
+      "Sir Benegal Rama Rau",
+      "Sir C. D. Deshmukh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sir Osborne Smith served as the first RBI Governor from April 1, 1935, to June 30, 1937, and did not sign any Indian currency notes."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Who was the first Indian to become the Governor of the Reserve Bank of India?",
+    "options": [
+      "L. K. Jha",
+      "Sir C. D. Deshmukh",
+      "H. V. R. Iengar",
+      "Sir Benegal Rama Rau"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chintaman Dwarkanath Deshmukh became the first Indian RBI Governor in August 1943 and later served as Union Finance Minister."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "In which city was the Reserve Bank of India initially headquartered before permanently shifting to Mumbai in 1937?",
+    "options": [
+      "New Delhi",
+      "Kolkata",
+      "Shimla",
+      "Chennai"
+    ],
+    "correctIndex": 1,
+    "explanation": "The RBI originally opened its Central Office in Calcutta (now Kolkata) in 1935 before moving permanently to Bombay (now Mumbai) in 1937."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Who signs the one-rupee currency note issued in India?",
+    "options": [
+      "The President of India",
+      "The Governor of the RBI",
+      "The Finance Secretary of India",
+      "The Comptroller and Auditor General"
+    ],
+    "correctIndex": 2,
+    "explanation": "The ₹1 note is issued by the Ministry of Finance under the Coinage Act rather than the RBI, so it bears the Finance Secretary’s signature."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the maximum number of Deputy Governors that the Reserve Bank of India can have at a time under the RBI Act, 1934?",
+    "options": [
+      "Three",
+      "Four",
+      "Two",
+      "Six"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Central Board of the RBI includes the Governor and up to four Deputy Governors who oversee key departments of the central bank."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which former Prime Minister of India also previously served as the Governor of the Reserve Bank of India?",
+    "options": [
+      "Atal Bihari Vajpayee",
+      "Indira Gandhi",
+      "P. V. Narasimha Rao",
+      "Dr. Manmohan Singh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dr. Manmohan Singh served as the 15th Governor of the RBI from 1982 to 1985 before becoming Finance Minister and later Prime Minister."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which role describes the RBI providing emergency liquidity to a solvent commercial bank facing temporary cash distress?",
+    "options": [
+      "Custodian of Foreign Exchange",
+      "Lender of Last Resort",
+      "Fiscal Agent",
+      "Controller of Capital Issues"
+    ],
+    "correctIndex": 1,
+    "explanation": "As Lender of Last Resort, the RBI supplies short-term liquidity to solvent banks when no other market source can prevent a run or panic."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "How often must India’s Monetary Policy Committee (MPC) meet in a year at minimum under law?",
+    "options": [
+      "Four times",
+      "Six times",
+      "Twice",
+      "Twelve times"
+    ],
+    "correctIndex": 0,
+    "explanation": "The RBI Act mandates that the MPC meet at least four times a year, though in practice it typically holds six bi-monthly policy meetings."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the maximum tenure of each external member appointed by the Government of India to the Monetary Policy Committee?",
+    "options": [
+      "Four years",
+      "Two years",
+      "Six years",
+      "Five years"
+    ],
+    "correctIndex": 0,
+    "explanation": "External MPC members hold office for four years or until further orders, and are not eligible for reappointment."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which two RBI-owned currency printing presses are operated by its wholly owned subsidiary BRBNMPL?",
+    "options": [
+      "Hyderabad and Noida",
+      "Nashik and Dewas",
+      "Kolkata and Mumbai",
+      "Mysuru and Salboni"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bharatiya Reserve Bank Note Mudran Private Limited (BRBNMPL) operates printing presses at Mysuru (Karnataka) and Salboni (West Bengal), while SPMCIL runs Nashik and Dewas."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What was the initial paid-up share capital of the Reserve Bank of India when it was established as a private shareholders’ bank in 1935?",
+    "options": [
+      "₹1 crore",
+      "₹5 crore",
+      "₹50 crore",
+      "₹10 crore"
+    ],
+    "correctIndex": 1,
+    "explanation": "The RBI started in 1935 with a paid-up capital of ₹5 crore, divided into 5 lakh fully paid shares of ₹100 each."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which four cities host the four Local Boards of the Reserve Bank of India?",
+    "options": [
+      "Mumbai, Kolkata, Chennai, and New Delhi",
+      "New Delhi, Jaipur, Bhopal, and Guwahati",
+      "Mumbai, Bengaluru, Hyderabad, and Ahmedabad",
+      "Kolkata, Pune, Kochi, and Lucknow"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each Local Board represents one regional zone—Western (Mumbai), Eastern (Kolkata), Southern (Chennai), and Northern (New Delhi)—advising the Central Board."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Under which section of the Reserve Bank of India Act, 1934 does the RBI hold the sole right to issue banknotes in India?",
+    "options": [
+      "Section 17",
+      "Section 42",
+      "Section 22",
+      "Section 35"
+    ],
+    "correctIndex": 2,
+    "explanation": "Section 22 grants the RBI the exclusive authority to issue banknotes in India, excluding the ₹1 note issued by the Central Government."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Who was the longest-serving Governor of the Reserve Bank of India?",
+    "options": [
+      "Sir C. D. Deshmukh",
+      "Sir Benegal Rama Rau",
+      "Dr. Y. V. Reddy",
+      "I. G. Patel"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sir Benegal Rama Rau served from July 1949 to January 1957 (over seven years), making him the longest-serving RBI Governor."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which committee’s 2014 report recommended adopting a flexible inflation-targeting framework and creating a Monetary Policy Committee in India?",
+    "options": [
+      "Rangarajan Committee",
+      "Urjit Patel Committee",
+      "Nachiket Mor Committee",
+      "Kelkar Committee"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Expert Committee to Revise and Strengthen the Monetary Policy Framework, chaired by Urjit Patel, proposed CPI Combined as the nominal anchor and an MPC."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "After how many days following a Monetary Policy Committee meeting must the RBI publish the minutes of the proceedings?",
+    "options": [
+      "14 days",
+      "7 days",
+      "30 days",
+      "21 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Section 45ZM of the RBI Act, the RBI publishes the minutes on the 14th day after each MPC meeting, recording each member’s vote and rationale."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What happens when there is a tied vote (3–3) inside India’s Monetary Policy Committee?",
+    "options": [
+      "The RBI Governor casts a second or casting vote",
+      "The proposal is deferred to the next quarter",
+      "The policy rate remains automatically unchanged",
+      "The Union Finance Minister breaks the tie"
+    ],
+    "correctIndex": 0,
+    "explanation": "The RBI Governor serves as ex-officio Chairperson and exercises a second or casting vote whenever votes are evenly divided."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What change did the RBI implement in 2020–21 regarding its accounting (financial) year on the recommendation of the Bimal Jalan Committee?",
+    "options": [
+      "It shifted from January–December to July–June",
+      "It shifted from April–March to October–September",
+      "It shifted to a biennial accounting cycle",
+      "It shifted from July–June to April–March"
+    ],
+    "correctIndex": 3,
+    "explanation": "To align with the Central Government’s fiscal year, the RBI transitioned from July–June to April–March via a nine-month accounting period (July 2020–March 2021)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which scheme launched by the RBI in November 2021 integrated the Banking, NBFC, and Digital Transactions Ombudsman schemes under \"One Nation, One Ombudsman\"?",
+    "options": [
+      "RBI Unified Grievance Charter, 2021",
+      "National Banking Redressal Mission",
+      "Reserve Bank–Integrated Ombudsman Scheme, 2021",
+      "Single Window Depositor Protection Act"
+    ],
+    "correctIndex": 2,
+    "explanation": "RB-IOS 2021 merged three erstwhile ombudsman schemes and adopted a deficiency-of-service approach with a Centralised Receipt and Processing Centre in Chandigarh."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What is the main purpose of Ways and Means Advances (WMA) extended by the RBI to the Central and State Governments?",
+    "options": [
+      "To bail out loss-making public sector undertakings",
+      "To bridge temporary mismatches between government receipts and expenditures",
+      "To finance long-term capital infrastructure projects over 20 years",
+      "To purchase foreign currency from exporters"
+    ],
+    "correctIndex": 1,
+    "explanation": "WMA is a temporary, short-term advance mechanism under Section 17(5) of the RBI Act, not a permanent source of deficit financing."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which four components together comprise India’s official Foreign Exchange Reserves held by the RBI?",
+    "options": [
+      "NRI Deposits, External Commercial Borrowings, Gold, and FCAs",
+      "Foreign Currency Assets, Gold, SDRs, and Reserve Tranche Position with the IMF",
+      "Gold, Bitcoins, Commercial Paper, and SDRs",
+      "Foreign Currency Assets, Sovereign Bonds, Overseas FDI, and Treasury Bills"
+    ],
+    "correctIndex": 1,
+    "explanation": "India’s official forex reserves consist of FCAs (largest share), gold reserves, IMF Special Drawing Rights (SDRs), and the Reserve Tranche Position (RTP)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Under Section 24 of the Reserve Bank of India Act, 1934, what is the maximum denomination for which the RBI is legally empowered to issue a single banknote?",
+    "options": [
+      "₹5,000",
+      "₹10,000",
+      "₹2,000",
+      "₹20,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Section 24 permits banknotes up to ₹10,000; higher denominations like ₹5,000 and ₹10,000 existed before being demonetized in 1946 and 1978."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Which Act enabled the formal transfer of the Reserve Bank of India’s ownership from private shareholders to the Government of India in 1949?",
+    "options": [
+      "Imperial Bank Acquisition Act, 1948",
+      "Reserve Bank Amendment Act, 1947",
+      "Banking Companies Nationalisation Act, 1949",
+      "Reserve Bank (Transfer to Public Ownership) Act, 1948"
+    ],
+    "correctIndex": 3,
+    "explanation": "Enacted in 1948, the Transfer to Public Ownership Act provided compensation to private shareholders and vested full ownership in the Central Government from January 1, 1949."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Which of the following is NOT one of the wholly owned subsidiaries of the Reserve Bank of India today?",
+    "options": [
+      "Deposit Insurance and Credit Guarantee Corporation (DICGC)",
+      "Reserve Bank Information Technology Pvt. Ltd. (ReBIT)",
+      "National Housing Bank (NHB)",
+      "Reserve Bank Innovation Hub (RBIH)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The RBI divested its entire stake in NHB (and NABARD) to the Government of India in 2019; DICGC, BRBNMPL, ReBIT, IFTAS, and RBIH remain its wholly owned subsidiaries."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Under Section 45ZN of the RBI Act, 1934, what must the RBI do if it fails to meet the mandated inflation target?",
+    "options": [
+      "Suspend Open Market Operations until inflation falls",
+      "Dissolve the Monetary Policy Committee immediately",
+      "Transfer its Contingency Risk Buffer to the Consolidated Fund",
+      "Submit a written report to the Central Government detailing reasons, remedial actions, and estimated timeline"
+    ],
+    "correctIndex": 3,
+    "explanation": "Section 45ZN enforces accountability by requiring the RBI to explain the breach, outline corrective steps, and estimate when inflation will return to target."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Under the RBI Act, 1934, what is the maximum total membership strength of the RBI’s Central Board of Directors?",
+    "options": [
+      "25 members",
+      "21 members",
+      "18 members",
+      "15 members"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Central Board comprises up to 21 members: 1 Governor, up to 4 Deputy Governors, 2 Government officials, 10 nominated directors, and 4 Local Board nominees."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Which committee chaired by Bimal Jalan in 2019 reviewed the RBI’s Economic Capital Framework (ECF) and recommended rules for surplus transfer to the government?",
+    "options": [
+      "Financial Sector Legislative Reforms Commission",
+      "High Level Committee on Financial Inclusion",
+      "Committee on Deepening Digital Payments",
+      "Expert Committee to Review the Extant Economic Capital Framework"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 2019 Jalan Committee separated RBI’s Realized Equity (Contingency Risk Buffer) from revaluation balances to establish a transparent surplus-transfer formula."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What is the maximum denomination of a coin that the Government of India can legally mint under the Coinage Act, 2011?",
+    "options": [
+      "₹500",
+      "₹1,000",
+      "₹2,000",
+      "₹100"
+    ],
+    "correctIndex": 1,
+    "explanation": "Section 6 of the Coinage Act, 2011 empowers the Central Government to mint coins of any denomination not higher than ₹1,000."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Which currency note security paper mill in Madhya Pradesh supplies paper for printing Indian banknotes?",
+    "options": [
+      "Currency Fibre Works, Gwalior",
+      "Bank Note Press, Indore",
+      "Mint Paper Unit, Bhopal",
+      "Security Paper Mill, Narmadapuram (formerly Hoshangabad)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Security Paper Mill at Narmadapuram (a unit of SPMCIL) manufactures specialized cotton-rag security paper used for printing Indian banknotes and non-judicial stamps."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Who served as the shortest-tenured Governor of the Reserve Bank of India, holding office for just 20 days in 1985?",
+    "options": [
+      "Amitav Ghosh",
+      "N. C. Sen Gupta",
+      "K. R. Puri",
+      "S. Jagannathan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amitav Ghosh, then a Deputy Governor, acted as the 16th RBI Governor for 20 days (January 15 to February 4, 1985) between Dr. Manmohan Singh and R. N. Malhotra."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What does the word \"Repo\" stand for in monetary policy terminology?",
+    "options": [
+      "Repurchase Option (or Repurchase Agreement)",
+      "Regional Provision",
+      "Retail Policy",
+      "Reserve Portfolio"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a repo transaction, a commercial bank sells government securities to the RBI with an agreement to repurchase them later at a predetermined price and date."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "When the RBI lowers the Cash Reserve Ratio (CRR), what is the immediate effect on banks’ lending capacity?",
+    "options": [
+      "It stops entirely",
+      "It becomes tied to gold prices",
+      "It increases",
+      "It decreases"
+    ],
+    "correctIndex": 2,
+    "explanation": "A lower CRR frees up cash that banks previously had to park interest-free with the RBI, enlarging loanable funds in the banking system."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Under which type of monetary policy stance does a central bank prioritize stimulating economic growth by keeping interest rates low or cutting them?",
+    "options": [
+      "Accommodative (Dovish) stance",
+      "Contractionary stance",
+      "Hawkish stance",
+      "Sterilized stance"
+    ],
+    "correctIndex": 0,
+    "explanation": "An accommodative or dovish stance injects liquidity and lowers borrowing costs to revive demand and investment during slowdowns."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which policy tool requires banks to hold a prescribed portion of their Net Demand and Time Liabilities in liquid assets like cash, gold, or approved government securities?",
+    "options": [
+      "Bank Rate",
+      "Cash Reserve Ratio (CRR)",
+      "Statutory Liquidity Ratio (SLR)",
+      "Marginal Standing Facility (MSF)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Banks hold SLR assets in their own vaults or approved government securities, ensuring liquidity buffers and creating a steady market for sovereign debt."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the immediate effect on market liquidity when the RBI buys government securities through Open Market Operations (OMO)?",
+    "options": [
+      "Liquidity increases",
+      "Bank credit freezes",
+      "Statutory reserves double",
+      "Liquidity decreases"
+    ],
+    "correctIndex": 0,
+    "explanation": "When the RBI buys securities from the market, it pays banks with newly created reserves, injecting liquidity into the economy."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "In India’s monetary policy jargon, what does the acronym LAF stand for?",
+    "options": [
+      "Liquidity Adjustment Facility",
+      "Legal Accounting Formula",
+      "Lending Allocation Framework",
+      "Long-term Asset Fund"
+    ],
+    "correctIndex": 0,
+    "explanation": "LAF allows banks to borrow money through repo agreements or park surplus funds with the RBI to manage day-to-day liquidity mismatches."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What does a \"hawkish\" monetary policy tone signal from a central bank?",
+    "options": [
+      "A decision to suspend currency printing",
+      "A preference for higher interest rates to curb inflation",
+      "A willingness to cut rates sharply to spur exports",
+      "A move to eliminate bank capital norms"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hawkish policymakers treat inflation control as their top priority and favour tighter liquidity and elevated policy rates."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the RBI’s primary policy tool of persuasion, involving informal meetings and appeals directing banks to restrict speculative lending?",
+    "options": [
+      "Open Market Operations",
+      "Market Stabilisation Scheme",
+      "Cash Reserve Ratio",
+      "Moral suasion"
+    ],
+    "correctIndex": 3,
+    "explanation": "Moral suasion relies on the central bank’s authority and credibility to steer bank behaviour without invoking formal statutory penalties."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which rate currently acts as the floor of the RBI’s Liquidity Adjustment Facility (LAF) corridor?",
+    "options": [
+      "Bank Rate",
+      "Marginal Standing Facility (MSF) rate",
+      "Standing Deposit Facility (SDF) rate",
+      "Call Money Rate"
+    ],
+    "correctIndex": 2,
+    "explanation": "Introduced in April 2022, the uncollateralized SDF rate serves as the lower bound (floor) of the LAF corridor, while the MSF rate forms the upper ceiling."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "How much below the Policy Repo Rate is the Standing Deposit Facility (SDF) rate structurally positioned under the RBI’s symmetric LAF corridor?",
+    "options": [
+      "100 basis points below the Repo Rate",
+      "10 basis points below the Repo Rate",
+      "50 basis points below the Repo Rate",
+      "25 basis points below the Repo Rate"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under the RBI’s symmetric corridor, the SDF sits 25 bps (0.25%) below the Repo Rate while the MSF and Bank Rate sit 25 bps above it."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which committee’s recommendation led the RBI to introduce the Liquidity Adjustment Facility (LAF) in June 2000?",
+    "options": [
+      "Chakravarty Committee (1985)",
+      "Sodhani Committee (1994)",
+      "Tandon Committee (1974)",
+      "Narasimham Committee II (1998)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Committee on Banking Sector Reforms (Narasimham Committee II) advocated transitioning to a full-fledged LAF to manage short-term liquidity via repo auctions."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What do the initials NDTL stand for when computing a bank’s CRR and SLR obligations?",
+    "options": [
+      "National Deposit and Transfer Limit",
+      "Nominal Debt to Total Liquidity",
+      "Non-Discretionary Treasury Loans",
+      "Net Demand and Time Liabilities"
+    ],
+    "correctIndex": 3,
+    "explanation": "NDTL measures a bank’s total deposits (demand + time) minus interbank deposits held with other banks, forming the statutory base for CRR and SLR."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Under Section 24 of the Banking Regulation Act, 1949, what is the maximum statutory ceiling up to which the RBI can raise the SLR?",
+    "options": [
+      "40% of NDTL",
+      "50% of NDTL",
+      "25% of NDTL",
+      "30% of NDTL"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Banking Regulation Act caps the SLR ceiling at 40%, while the 2007 amendment removed the earlier statutory floor of 25%."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What is the typical tenor of liquidity normally offered by the RBI under Long-Term Repo Operations (LTRO), first introduced in February 2020?",
+    "options": [
+      "1 to 3 years",
+      "10 to 15 years",
+      "7 to 14 days",
+      "1 to 3 months"
+    ],
+    "correctIndex": 0,
+    "explanation": "LTRO provides banks with durable liquidity of 1-year and 3-year maturities at the prevailing Policy Repo Rate to improve monetary transmission."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Why did the RBI introduce the Market Stabilisation Scheme (MSS) in 2004?",
+    "options": [
+      "To absorb excess domestic liquidity caused by large foreign exchange inflows",
+      "To provide concessional farm loans during droughts",
+      "To replace treasury bills issued for the fiscal deficit",
+      "To recapitalize weak regional rural banks"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under MSS, the RBI sells special government securities and parks the proceeds in a separate sterilized government account that cannot be used for budget spending."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What does EBLR stand for in India’s retail bank loan pricing framework introduced by the RBI in October 2019?",
+    "options": [
+      "External Benchmark Lending Rate",
+      "Effective Base Liquidity Rate",
+      "Extended Bank Lending Reserve",
+      "Equalized Borrowing Leverage Ratio"
+    ],
+    "correctIndex": 0,
+    "explanation": "To speed up monetary transmission, RBI mandated linking new floating-rate retail and MSME loans to an external benchmark such as the Policy Repo Rate or Treasury Bill yields."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which internal-benchmark lending rate system did the RBI introduce in April 2016 to succeed the Base Rate system?",
+    "options": [
+      "LIBOR (London Interbank Offered Rate)",
+      "BPLR (Benchmark Prime Lending Rate)",
+      "MCLR (Marginal Cost of Funds based Lending Rate)",
+      "PLR (Prime Lending Rate)"
+    ],
+    "correctIndex": 2,
+    "explanation": "MCLR replaced the Base Rate so that bank lending rates would respond more promptly to changes in the RBI’s Policy Repo Rate and incremental funding costs."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which monetary policy measure specifically allows scheduled banks to dip below their required SLR quota to borrow overnight funds from the RBI up to a prescribed percentage of NDTL?",
+    "options": [
+      "Standing Deposit Facility (SDF)",
+      "Marginal Standing Facility (MSF)",
+      "Term Repo",
+      "Market Stabilisation Scheme (MSS)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Launched in 2011, MSF acts as an emergency overnight window letting banks borrow penal-rate funds against government securities even from within their SLR holding."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which term describes central bank action that offsets the domestic money-supply impact of its own foreign exchange market interventions?",
+    "options": [
+      "Sterilization",
+      "Securitization",
+      "Indexation",
+      "Monetization"
+    ],
+    "correctIndex": 0,
+    "explanation": "When buying foreign currency injects rupees into the economy, the RBI sterilizes the inflow by selling government securities (OMO or MSS) to mop up surplus cash."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which of the following is classified as a qualitative (selective) credit control tool rather than a quantitative tool?",
+    "options": [
+      "Credit rationing across sectors",
+      "Statutory Liquidity Ratio (SLR)",
+      "Cash Reserve Ratio (CRR)",
+      "Open Market Operations (OMO)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Qualitative tools like credit rationing, consumer credit regulation, and moral suasion direct credit toward or away from specific sectors, unlike broad quantitative levers."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What statutory change did the RBI Act (Amendment) Act, 2006 enact regarding the Cash Reserve Ratio (CRR)?",
+    "options": [
+      "It fixed CRR permanently at 4%",
+      "It allowed banks to earn Repo Rate interest on CRR balances",
+      "It shifted CRR oversight to the Finance Ministry",
+      "It removed both the 3% statutory floor and the 15% statutory ceiling"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 2006 amendment granted the RBI full operational flexibility to set CRR at any percentage of NDTL without a statutory floor or cap."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Which section of the RBI Act, 1934 was amended via the Finance Act, 2018 to give statutory backing to the Standing Deposit Facility (SDF)?",
+    "options": [
+      "Section 45ZB",
+      "Section 34",
+      "Section 17",
+      "Section 22"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Finance Act, 2018 amended Section 17 of the RBI Act to authorize the RBI to accept uncollateralized deposits from banks under the SDF."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What distinguishes Targeted Long-Term Repo Operations (TLTRO) from standard LTRO conducted by the RBI?",
+    "options": [
+      "TLTRO is offered only to foreign banks operating in India",
+      "TLTRO carries a fixed 10-year maturity without collateral",
+      "Banks must invest the borrowed liquidity in specified corporate bonds, commercial papers, or NBFC securities",
+      "TLTRO bypasses commercial banks to lend directly to households"
+    ],
+    "correctIndex": 2,
+    "explanation": "TLTRO channels durable repo-rate funds strictly into investment-grade corporate debt and stressed sectors like NBFCs and MFIs to ease credit spreads."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "How is a bank’s CRR maintenance tested over a reporting fortnight by the RBI?",
+    "options": [
+      "The fortnightly average must be 100% of the required CRR, alongside a daily minimum floor prescribed by the RBI",
+      "Banks must hold 100% every single day with zero deviation",
+      "Average reserves are checked only once per financial year",
+      "Only the balance on the last Friday of the month is checked"
+    ],
+    "correctIndex": 0,
+    "explanation": "Scheduled banks must average 100% of required CRR over the reporting fortnight while ensuring daily balances never fall below the RBI’s announced daily minimum (such as 90% or 99%)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Under Section 42(3) of the RBI Act, 1934, how is the penal interest calculated for a scheduled bank’s CRR shortfall on the first day of default?",
+    "options": [
+      "Fixed 12% per annum",
+      "SDF Rate plus 2% per annum",
+      "Repo Rate plus 1% per annum",
+      "Bank Rate plus 3% per annum"
+    ],
+    "correctIndex": 3,
+    "explanation": "For a CRR shortfall, the penalty is Bank Rate + 3% on day one, rising to Bank Rate + 5% per annum for subsequent consecutive days of default."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What is the primary operational difference between a Fixed Rate Repo and a Variable Rate Repo (VRR) auction?",
+    "options": [
+      "VRR auctions are conducted without government securities as collateral",
+      "Fixed Rate Repos apply exclusively to retail borrowers",
+      "VRR auctions are held solely by SEBI",
+      "In a VRR auction, the interest rate is discovered competitively through bank bidding rather than set flat by the RBI"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under the revised liquidity management framework, VRR and VRRR auctions let market participants bid rates and amounts, making them the main tool for fine-tuning liquidity."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What is the \"transmission lag\" in monetary policy?",
+    "options": [
+      "The time delay between a central bank changing its policy rate and the full effect appearing in bank lending rates, demand, and inflation",
+      "The settlement gap in clearing an interbank cheque",
+      "The lag between tax collection and Union Budget presentation",
+      "The delay in publishing MPC meeting minutes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Empirical studies show monetary policy transmits with \"long and variable lags\", often taking several quarters to fully affect real output and consumer prices."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "In the Indian money market, what is the tenure of \"Call Money\" as opposed to \"Notice Money\"?",
+    "options": [
+      "Call Money is 1 to 7 days, while Notice Money is 30 to 90 days",
+      "Call Money is 15 to 90 days, while Notice Money is 1 year",
+      "Call Money is unsecured for 364 days, while Notice Money is 1 day",
+      "Call Money is overnight (1 day), while Notice Money is 2 to 14 days"
+    ],
+    "correctIndex": 3,
+    "explanation": "Interbank uncollateralized lending distinguishes Call (1 day), Notice (2–14 days), and Term Money (15 days to 1 year)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Which RBI committee chaired by Sukhamoy Chakravarty in 1985 pioneered monetary targeting with feedback in India before the multiple-indicator approach?",
+    "options": [
+      "Kapur Committee (1998)",
+      "Bimal Jalan Committee (2019)",
+      "Tandon Committee (1974)",
+      "Chakravarty Committee (1985)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Sukhamoy Chakravarty Committee recommended monetary targeting with feedback (using M3 growth), which guided RBI policy from the mid-1980s until 1998."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What is the \"Multiple Indicator Approach\" adopted by the RBI in 1998 under Governor Bimal Jalan?",
+    "options": [
+      "Eliminating CRR and SLR simultaneously",
+      "Replacing CPI with gold prices as the sole nominal anchor",
+      "Tracking a wide set of variables like credit, interest rates, inflation, exchange rates, and output instead of relying solely on M3 growth",
+      "Setting separate Repo Rates for each Indian state"
+    ],
+    "correctIndex": 2,
+    "explanation": "From 1998 until flexible inflation targeting was adopted in 2015–16, the RBI monitored high-frequency macroeconomic and financial indicators jointly to set policy."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which legislation is the primary statute governing the licensing, regulation, and supervision of banking companies in India?",
+    "options": [
+      "Companies Act, 2013",
+      "Foreign Exchange Management Act, 1999",
+      "Banking Regulation Act, 1949",
+      "Securities Contracts Regulation Act, 1956"
+    ],
+    "correctIndex": 2,
+    "explanation": "Originally enacted as the Banking Companies Act, 1949 and renamed the Banking Regulation Act in 1966, it empowers the RBI to regulate commercial and cooperative banks."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "In which year was the second wave of bank nationalization carried out in India, bringing 6 more private banks under government ownership?",
+    "options": [
+      "1972",
+      "1980",
+      "1991",
+      "1975"
+    ],
+    "correctIndex": 1,
+    "explanation": "Following the 1969 nationalization of 14 banks, 6 additional commercial banks with deposits of ₹200 crore or more were nationalized in April 1980."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which institution was the first Regional Rural Bank (RRB) established in India on October 2, 1975?",
+    "options": [
+      "Kerala Gramin Bank",
+      "Prathama Bank",
+      "Baroda UP Bank",
+      "Vidarbha Konkan Gramin Bank"
+    ],
+    "correctIndex": 1,
+    "explanation": "Prathama Bank was set up in Moradabad, Uttar Pradesh, with Syndicate Bank as its sponsor bank under the 1975 RRB ordinance."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which apex Indian financial institution was set up in 1982 specifically to finance and promote India’s foreign trade?",
+    "options": [
+      "NHB",
+      "EXIM Bank (Export-Import Bank of India)",
+      "NABARD",
+      "SIDBI"
+    ],
+    "correctIndex": 1,
+    "explanation": "Established under the EXIM Bank Act, 1981 and headquartered in Mumbai, EXIM Bank provides financial assistance to exporters and importers."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "In which city are the headquarters of the National Housing Bank (NHB) located?",
+    "options": [
+      "Hyderabad",
+      "Mumbai",
+      "Lucknow",
+      "New Delhi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Set up in July 1988 under the NHB Act, 1987, the National Housing Bank is headquartered in New Delhi and is fully owned by the Government of India."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Under the Pradhan Mantri MUDRA Yojana (PMMY), what is the loan amount range covered by the \"Shishu\" category?",
+    "options": [
+      "Up to ₹50,000",
+      "₹50,001 to ₹5 lakh",
+      "₹10 lakh to ₹20 lakh",
+      "₹5 lakh to ₹10 lakh"
+    ],
+    "correctIndex": 0,
+    "explanation": "MUDRA categorizes micro-enterprise loans by growth stage: Shishu (up to ₹50,000), Kishore (₹50,001–₹5 lakh), Tarun (₹5–₹10 lakh), and Tarun Plus (₹10–₹20 lakh)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the maximum deposit insured per depositor per bank by the Deposit Insurance and Credit Guarantee Corporation (DICGC)?",
+    "options": [
+      "₹10 lakh",
+      "₹1 lakh",
+      "₹5 lakh",
+      "₹2 lakh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Raised from ₹1 lakh in February 2020, DICGC insures both principal and interest up to ₹5 lakh per depositor per bank in the same right and capacity."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which of the following services can a Payments Bank in India NOT offer?",
+    "options": [
+      "Demand deposits",
+      "Domestic remittance services",
+      "Credit cards and loans",
+      "Debit/ATM cards"
+    ],
+    "correctIndex": 2,
+    "explanation": "Payments banks operate on a narrow banking model: they accept demand deposits and offer payment services, but cannot extend loans or issue credit cards."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the maximum end-of-day deposit balance that an individual customer can hold in a Payments Bank in India?",
+    "options": [
+      "₹2 lakh",
+      "₹50,000",
+      "₹1 lakh",
+      "₹5 lakh"
+    ],
+    "correctIndex": 0,
+    "explanation": "The RBI doubled the maximum end-of-day balance cap for Payments Banks from ₹1 lakh to ₹2 lakh per individual customer in April 2021."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which was the first Development Financial Institution (DFI) established in independent India in 1948?",
+    "options": [
+      "ICICI",
+      "NABARD",
+      "IFCI (Industrial Finance Corporation of India)",
+      "IDBI"
+    ],
+    "correctIndex": 2,
+    "explanation": "IFCI was created by statute in 1948 to provide medium- and long-term industrial credit, preceding ICICI (1955) and IDBI (1964)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which three Presidency Banks merged in 1921 to form the Imperial Bank of India?",
+    "options": [
+      "Syndicate Bank, Union Bank, and Central Bank",
+      "Punjab National Bank, Bank of India, and Allahabad Bank",
+      "Bank of Bengal, Bank of Bombay, and Bank of Madras",
+      "Bank of Baroda, Canara Bank, and Indian Bank"
+    ],
+    "correctIndex": 2,
+    "explanation": "The three British-era Presidency Banks amalgamated into the Imperial Bank of India in 1921, which was later nationalized in 1955 as SBI."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "How many Public Sector Banks (PSBs) currently operate in India following the mega-merger effective April 1, 2020?",
+    "options": [
+      "14",
+      "21",
+      "10",
+      "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 2020 consolidation merged 10 PSBs into 4 anchor banks, leaving 12 Public Sector Banks in total including SBI and Bank of Baroda."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which banking term refers to a bank’s low-cost deposits held in Current Accounts and Savings Accounts?",
+    "options": [
+      "ANBC",
+      "CASA",
+      "NDTL",
+      "CRAR"
+    ],
+    "correctIndex": 1,
+    "explanation": "A high CASA ratio reduces a bank’s average cost of funds because current accounts carry zero interest and savings accounts pay lower interest than term deposits."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Under the RBI’s Priority Sector Lending (PSL) guidelines, what is the specific sub-target for Agriculture as a percentage of ANBC for domestic commercial banks?",
+    "options": [
+      "7.5%",
+      "12%",
+      "18%",
+      "10%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Within the 40% overall PSL mandate, domestic commercial banks must earmark 18% of ANBC for agriculture, including a 10% sub-target for small and marginal farmers."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which new category of MUDRA loan, announced in Union Budget 2024–25, offers credit between ₹10 lakh and ₹20 lakh to repeat borrowers who repaid an earlier Tarun loan?",
+    "options": [
+      "Udyam Plus",
+      "Kishore Pro",
+      "Tarun Plus",
+      "Shishu Advance"
+    ],
+    "correctIndex": 2,
+    "explanation": "Effective October 2024, Tarun Plus extends collateral-free loans (backed by CGFMU) from above ₹10 lakh up to ₹20 lakh exclusively for entrepreneurs who successfully repaid a Tarun loan."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Effective from FY 2025–26, what overall Priority Sector Lending (PSL) target does the RBI mandate for Small Finance Banks (SFBs)?",
+    "options": [
+      "60% of ANBC",
+      "50% of ANBC",
+      "75% of ANBC",
+      "40% of ANBC"
+    ],
+    "correctIndex": 0,
+    "explanation": "The RBI lowered the overall PSL requirement for Small Finance Banks from 75% to 60% of ANBC (or CEOBSE, whichever is higher) starting FY 2025–26."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What is the minimum paid-up voting equity capital required under the RBI’s on-tap licensing guidelines to establish a new Small Finance Bank?",
+    "options": [
+      "₹100 crore",
+      "₹500 crore",
+      "₹50 crore",
+      "₹200 crore"
+    ],
+    "correctIndex": 3,
+    "explanation": "The RBI raised the minimum paid-up equity capital requirement for new SFBs from ₹100 crore to ₹200 crore (though transitioning UCBs can start at ₹100 crore and scale up)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which committee chaired in 2013 recommended creating differentiated banking licences including Payments Banks for financial inclusion?",
+    "options": [
+      "Raghuram Rajan Committee",
+      "Nachiket Mor Committee",
+      "U. K. Sinha Committee",
+      "P. J. Nayak Committee"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Committee on Comprehensive Financial Services for Small Businesses and Low-Income Households (Nachiket Mor Committee) proposed Payments Banks and targeted inclusion metrics."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What is the minimum paid-up capital and reserves required for a bank to be listed in the Second Schedule of the RBI Act, 1934 as a Scheduled Bank?",
+    "options": [
+      "₹50 crore",
+      "₹5 lakh",
+      "₹100 crore",
+      "₹5 crore"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Section 42(6) of the RBI Act, 1934, a Scheduled Bank must have paid-up capital and reserves of at least ₹5 lakh and satisfy the RBI that its affairs are not detrimental to depositors."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which fund administered by NABARD channels shortfalls from commercial banks’ Priority Sector Lending targets into rural public infrastructure?",
+    "options": [
+      "CGTMSE",
+      "CGFMU",
+      "PIDF",
+      "RIDF (Rural Infrastructure Development Fund)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Created in 1995–96, RIDF receives mandatory deposits from banks failing to meet PSL obligations and lends them to State Governments for rural roads, irrigation, and warehousing."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which housing price index is compiled and published by the National Housing Bank (NHB) to track residential property price movements in Indian cities?",
+    "options": [
+      "PROPDEX",
+      "NHB RESIDEX",
+      "HOUSIX",
+      "REALTY-CPI"
+    ],
+    "correctIndex": 1,
+    "explanation": "Launched in 2007, NHB RESIDEX tracks quarterly movements in residential property prices across major Indian cities using assessment and market transaction data."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "In which year was SIDBI (Small Industries Development Bank of India) established as the principal institution for promoting and financing MSMEs?",
+    "options": [
+      "1990",
+      "1988",
+      "1994",
+      "1982"
+    ],
+    "correctIndex": 0,
+    "explanation": "Created by the SIDBI Act, 1989, SIDBI commenced operations on April 2, 1990, headquartered in Lucknow, Uttar Pradesh."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which statutory All-India Financial Institution (AIFI) was established by Parliament in 2021 to finance long-term infrastructure projects in India?",
+    "options": [
+      "IFCI Infrastructure Bank",
+      "NaBFID (National Bank for Financing Infrastructure and Development)",
+      "National Urban Capital Bank",
+      "India Sovereign Infra Trust"
+    ],
+    "correctIndex": 1,
+    "explanation": "NaBFID is India’s fifth AIFI alongside EXIM Bank, NABARD, NHB, and SIDBI, headquartered in Mumbai with a mandate to deepen long-term bond and infrastructure financing."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What is the minimum share of its demand deposit balances (excluding CRR) that a Payments Bank must invest in Government securities/Treasury bills eligible for SLR?",
+    "options": [
+      "At least 75%",
+      "At least 50%",
+      "Exactly 40%",
+      "At most 25%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Payments Banks must deploy at least 75% of their demand deposit balances in SLR-eligible government securities up to 1-year maturity, and hold up to 25% with other SCBs."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which three-tier structure defines India’s short-term rural cooperative credit system?",
+    "options": [
+      "State Cooperative Banks → District Central Cooperative Banks → Primary Agricultural Credit Societies",
+      "Commercial Banks → Local Area Banks → Self-Help Groups",
+      "Urban Cooperative Banks → State Land Banks → Gram Panchayats",
+      "NABARD → Regional Rural Banks → Microfinance Institutions"
+    ],
+    "correctIndex": 0,
+    "explanation": "Short-term agricultural credit flows from apex State Cooperative Banks (StCBs) through District Central Cooperative Banks (DCCBs) down to village-level PACS."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which of the following clearly distinguishes an NBFC from a commercial bank in India?",
+    "options": [
+      "NBFCs cannot borrow money from banks or bond markets",
+      "NBFCs are forbidden from offering vehicle or gold loans",
+      "NBFCs cannot accept demand deposits and are not part of the payment and settlement system",
+      "NBFCs are regulated exclusively by SEBI"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unlike banks, NBFCs cannot take demand deposits (chequable accounts), cannot issue cheques drawn on themselves, and their deposits are not covered by DICGC insurance."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What three dimensions make up the RBI’s composite Financial Inclusion Index (FI-Index), scaled from 0 to 100?",
+    "options": [
+      "Savings (40%), Insurance (40%), and Pensions (20%)",
+      "Branches (50%), ATMs (30%), and Loans (20%)",
+      "Access (35%), Usage (45%), and Quality (20%)",
+      "Literacy (33%), Connectivity (33%), and Credit (34%)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Published annually without a base year, the FI-Index assigns the highest weight to Usage (45%), followed by Access (35%) and Quality (20%)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Which committee’s recommendation prompted the introduction of the Lead Bank Scheme in 1969, assigning specific districts to banks for coordinated credit planning?",
+    "options": [
+      "Gadgil Study Group / Nariman Committee",
+      "K. V. Kamath Committee",
+      "Malegam Committee",
+      "Urjit Patel Committee"
+    ],
+    "correctIndex": 0,
+    "explanation": "Following the Gadgil Study Group’s area approach and the Nariman Committee’s endorsement, the RBI launched the Lead Bank Scheme in December 1969."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Under the Banking Regulation (Amendment) Act, 2020, how was the regulatory oversight of Urban Cooperative Banks (UCBs) and Multi-State Cooperative Banks altered?",
+    "options": [
+      "Governance, management, and resolution powers were brought more firmly under the RBI, ending much of the dual control",
+      "All UCBs were mandatorily converted into Payments Banks",
+      "Cooperative banks were exempted from CRR and SLR",
+      "Supervision was shifted completely from the RBI to NABARD"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 2020 amendment enabled the RBI to supersede UCB boards, regulate share issuance, and frame amalgamation schemes without waiting for state registrars."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Which scheme launched by NABARD in 1992 grew into the world’s largest microfinance initiative connecting informal rural groups with formal banks?",
+    "options": [
+      "Differential Rate of Interest Scheme",
+      "Swabhimaan Campaign",
+      "SHG-Bank Linkage Programme",
+      "Kisan Vikas Patra Scheme"
+    ],
+    "correctIndex": 2,
+    "explanation": "Initiated as a pilot with 500 Self-Help Groups in 1992, the SHG-Bank Linkage Programme enabled collateral-free lending based on group savings discipline."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "On which committee’s recommendation was the Kisan Credit Card (KCC) scheme introduced in 1998 to provide timely short-term crop credit?",
+    "options": [
+      "Tarapore Committee",
+      "Rangarajan Committee",
+      "R. V. Gupta Committee",
+      "Vaghul Committee"
+    ],
+    "correctIndex": 2,
+    "explanation": "Based on the R. V. Gupta Committee’s suggestions, NABARD formulated the model KCC scheme in 1998 to simplify working-capital credit for farmers."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What are the four regulatory tiers introduced by the RBI under its Scale-Based Regulation (SBR) framework for NBFCs?",
+    "options": [
+      "Alpha, Beta, Gamma, and Systemic Layer",
+      "Tier 1, Tier 2, Tier 3, and Sovereign Layer",
+      "Micro, Small, Medium, and Large Layer",
+      "Base Layer, Middle Layer, Upper Layer, and Top Layer"
+    ],
+    "correctIndex": 3,
+    "explanation": "Implemented in October 2022, SBR applies progressively stricter bank-like prudential norms to larger and more interconnected NBFCs; the Top Layer is meant to stay ideally empty."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Under the 1969 and 1980 bank nationalization waves, what were the minimum deposit thresholds for private banks to be nationalized?",
+    "options": [
+      "₹10 crore in 1969 and ₹100 crore in 1980",
+      "₹25 crore in 1969 and ₹150 crore in 1980",
+      "₹50 crore in 1969 and ₹200 crore in 1980",
+      "₹100 crore in 1969 and ₹500 crore in 1980"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 14 banks nationalized on July 19, 1969 held deposits of at least ₹50 crore each; the 6 banks nationalized on April 15, 1980 held NDTL of at least ₹200 crore."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Which institution, established in 1881 in Faizabad, is recognized as India’s first bank with limited liability managed by Indians?",
+    "options": [
+      "Oudh Commercial Bank",
+      "Punjab National Bank",
+      "Bank of Hindustan",
+      "Allahabad Bank"
+    ],
+    "correctIndex": 0,
+    "explanation": "While Bank of Hindustan (1770) was the earliest European-run bank, Oudh Commercial Bank (1881) was the first Indian-managed limited liability bank, and PNB (1894) is the oldest wholly Indian-founded bank still surviving."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What is the overall Priority Sector Lending (PSL) target for Regional Rural Banks (RRBs) in India?",
+    "options": [
+      "40% of ANBC",
+      "60% of ANBC",
+      "50% of ANBC",
+      "75% of ANBC"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike domestic commercial banks (40%) and revised SFB/UCB targets (60%), Regional Rural Banks retain a 75% PSL mandate due to their rural credit focus."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Within what maximum statutory period must DICGC pay insured deposits (up to ₹5 lakh) to eligible depositors after a bank is placed under RBI moratorium restrictions?",
+    "options": [
+      "90 days",
+      "180 days",
+      "60 days",
+      "30 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "The DICGC (Amendment) Act, 2021 mandated interim payout of insured amounts up to ₹5 lakh within 90 days of imposition of all-inclusive directions or moratorium."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Under the RBI’s Account Aggregator (AA) framework, what role does an NBFC-AA perform?",
+    "options": [
+      "It underwrites government bond auctions",
+      "It acts as an encrypted, consent-based intermediary facilitating secure financial data sharing between institutions",
+      "It pools retail cash deposits to lend to startups",
+      "It insures stockbrokers against trading defaults"
+    ],
+    "correctIndex": 1,
+    "explanation": "Account Aggregators cannot view, store, or sell customer financial data; they simply relay encrypted information from Financial Information Providers to Users after explicit user consent."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "In the 2020 PSB amalgamation, which two banks merged into Punjab National Bank (PNB)?",
+    "options": [
+      "Syndicate Bank and Corporation Bank",
+      "Dena Bank and Vijaya Bank",
+      "Oriental Bank of Commerce and United Bank of India",
+      "Andhra Bank and Allahabad Bank"
+    ],
+    "correctIndex": 2,
+    "explanation": "Effective April 1, 2020, OBC and United Bank merged into PNB; Syndicate into Canara Bank; Andhra & Corporation into Union Bank; and Allahabad into Indian Bank."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "In which city and country is the Basel Committee on Banking Supervision (BCBS) headquartered?",
+    "options": [
+      "Brussels, Belgium",
+      "London, United Kingdom",
+      "Frankfurt, Germany",
+      "Basel, Switzerland"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hosted by the Bank for International Settlements (BIS) in Basel, Switzerland, the BCBS sets global prudential standards for banks."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What does the acronym CRAR stand for in Basel banking norms?",
+    "options": [
+      "Capital to Risk-Weighted Assets Ratio",
+      "Credit Ratio for Asset Recovery",
+      "Current Reserve Against Risk",
+      "Central Regulatory Asset Requirement"
+    ],
+    "correctIndex": 0,
+    "explanation": "Also called the Capital Adequacy Ratio (CAR), CRAR measures a bank’s capital cushion relative to its risk-weighted exposures."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "In which year did the Basel Committee issue the first Basel Accord (Basel I), focusing primarily on credit risk?",
+    "options": [
+      "1974",
+      "2008",
+      "1999",
+      "1988"
+    ],
+    "correctIndex": 3,
+    "explanation": "Basel I (1988) introduced the foundational 8% minimum capital-to-risk-weighted-assets standard to strengthen international banks against credit risk."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which bank asset classification refers to a loan that has remained overdue for 61 to 90 days (just before turning into an NPA)?",
+    "options": [
+      "SMA-0",
+      "Sub-standard Asset",
+      "SMA-2 (Special Mention Account-2)",
+      "SMA-1"
+    ],
+    "correctIndex": 2,
+    "explanation": "RBI’s early-warning buckets flag overdue accounts as SMA-0 (1–30 days), SMA-1 (31–60 days), and SMA-2 (61–90 days) prior to the 90-day NPA mark."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which statutory regulator oversees insolvency professionals, agencies, and information utilities under the Insolvency and Bankruptcy Code (IBC), 2016?",
+    "options": [
+      "DRT",
+      "SEBI",
+      "IBBI (Insolvency and Bankruptcy Board of India)",
+      "NCLT"
+    ],
+    "correctIndex": 2,
+    "explanation": "IBBI is the regulatory pillar of the IBC ecosystem, supervising Insolvency Professionals, Insolvency Professional Agencies, and Information Utilities."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the purpose of an Asset Reconstruction Company (ARC) in the Indian banking system?",
+    "options": [
+      "To print replacement currency notes for damaged stock",
+      "To acquire distressed loans (NPAs) from banks at a discount and resolve or recover them",
+      "To manage sovereign gold reserves",
+      "To issue retail credit cards to low-income borrowers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Registered with the RBI under the SARFAESI Act, ARCs help clean bank balance sheets by taking over stressed assets and issuing Security Receipts (SRs)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What does the banking term \"Provision Coverage Ratio\" (PCR) measure?",
+    "options": [
+      "The ratio of ATM cash refills to daily withdrawals",
+      "The percentage of funds a bank sets aside from profits to cover potential losses from NPAs",
+      "The share of total deposits held by corporate clients",
+      "The proportion of government bonds in a bank’s portfolio"
+    ],
+    "correctIndex": 1,
+    "explanation": "A higher PCR indicates stronger balance-sheet resilience because the bank has already buffered a larger share of its bad loans."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which appellate body hears appeals filed against orders passed by the National Company Law Tribunal (NCLT) under the IBC, 2016?",
+    "options": [
+      "Securities Appellate Tribunal (SAT)",
+      "NCLAT (National Company Law Appellate Tribunal)",
+      "Debt Recovery Tribunal (DRT)",
+      "Supreme Court of India directly"
+    ],
+    "correctIndex": 1,
+    "explanation": "Appeals from NCLT orders lie first with the NCLAT, and thereafter on a question of law to the Supreme Court of India."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What are the Three Pillars of the Basel II banking framework published in 2004?",
+    "options": [
+      "Minimum Capital Requirements, Supervisory Review Process, and Market Discipline",
+      "Credit Risk, Exchange Risk, and Inflation Risk",
+      "CRR, SLR, and Repo Rate",
+      "Liquidity, Solvency, and Profitability"
+    ],
+    "correctIndex": 0,
+    "explanation": "Basel II broadened supervision beyond Pillar 1 capital formulas (adding operational risk) to Pillar 2 supervisory judgment and Pillar 3 public disclosures."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which Basel III liquidity ratio requires banks to hold enough High-Quality Liquid Assets (HQLA) to survive a 30-day acute stress scenario?",
+    "options": [
+      "Leverage Ratio",
+      "NSFR (Net Stable Funding Ratio)",
+      "Capital Conservation Buffer",
+      "LCR (Liquidity Coverage Ratio)"
+    ],
+    "correctIndex": 3,
+    "explanation": "LCR = HQLA ÷ Total net cash outflows over the next 30 calendar days, and must remain at least 100% to ensure short-term survival during a bank run."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Under RBI asset-classification norms, how long does a loan stay classified as a \"Sub-standard Asset\" before migrating to the \"Doubtful Asset\" category?",
+    "options": [
+      "6 months",
+      "90 days",
+      "36 months",
+      "Up to 12 months from becoming an NPA"
+    ],
+    "correctIndex": 3,
+    "explanation": "An NPA remains sub-standard for a period not exceeding 12 months; if unpaid beyond 12 months, it shifts into the Doubtful category (D1, D2, and D3)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "For agricultural loans, when does a short-duration crop loan turn into a Non-Performing Asset (NPA)?",
+    "options": [
+      "When overdue for 30 days",
+      "When principal or interest remains overdue for two crop seasons",
+      "When overdue for 90 days",
+      "When overdue for four consecutive years"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike standard 90-day corporate/retail loans, RBI classifies short-duration crop loans as NPAs after two overdue crop seasons, and long-duration crops after one crop season."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Under the SARFAESI Act, 2002, how many days’ notice must a secured creditor issue under Section 13(2) before enforcing possession of collateral?",
+    "options": [
+      "90 days",
+      "15 days",
+      "30 days",
+      "60 days"
+    ],
+    "correctIndex": 3,
+    "explanation": "Section 13(2) requires a 60-day written demand notice allowing the borrower to discharge liabilities before enforcement actions begin under Section 13(4)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which voting threshold must the Committee of Creditors (CoC) satisfy under the IBC, 2016 to approve a Corporate Insolvency Resolution Plan?",
+    "options": [
+      "At least 66% of voting share of financial creditors",
+      "75% of operational creditors",
+      "Unanimous 100% agreement",
+      "Simple majority (51%)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amended in 2018 from 75% to 66%, a two-thirds voting share of financial creditors approves a resolution plan, liquidation, or extension of the CIRP."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What is the minimum borrower default threshold required to classify a borrower as a \"wilful defaulter\" under RBI guidelines?",
+    "options": [
+      "₹1 crore and above",
+      "₹1 lakh and above",
+      "₹25 lakh and above",
+      "₹10 lakh and above"
+    ],
+    "correctIndex": 2,
+    "explanation": "Borrowers with outstanding defaults of ₹25 lakh or more who deliberately avoid repaying despite capacity—or siphon/divert funds—are tagged as wilful defaulters."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What is the difference between Gross NPA (GNPA) and Net NPA (NNPA)?",
+    "options": [
+      "NNPA measures foreign bad loans only",
+      "GNPA excludes agricultural loans whereas NNPA includes them",
+      "NNPA equals GNPA minus the provisions the bank has already set aside for bad loans",
+      "GNPA is reported before tax while NNPA is after tax"
+    ],
+    "correctIndex": 2,
+    "explanation": "Subtracting provisions from Gross NPAs reveals the residual unprovided credit stress sitting on a bank’s balance sheet as Net NPAs."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What are the three core areas monitored by the RBI under its revised Prompt Corrective Action (PCA) framework for scheduled commercial banks?",
+    "options": [
+      "Retail Deposits, UPI Volume, and Forex",
+      "Capital, Asset Quality, and Leverage",
+      "Profitability, Branch Count, and Staff Turnover",
+      "CRR, SLR, and Export Credit"
+    ],
+    "correctIndex": 1,
+    "explanation": "In the 2021 revision of PCA, the RBI dropped Return on Assets (profitability) and focused triggers on CRAR/CET1 (capital), NNPA (asset quality), and Tier 1 leverage ratio."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What minimum Net Owned Fund (NOF) did the RBI mandate for Asset Reconstruction Companies (ARCs) on an ongoing basis, with a glide path to March 31, 2026 for existing ARCs?",
+    "options": [
+      "₹500 crore",
+      "₹300 crore",
+      "₹50 crore",
+      "₹100 crore"
+    ],
+    "correctIndex": 1,
+    "explanation": "Raised from ₹100 crore in October 2022, new ARCs must hold ₹300 crore NOF immediately; existing ARCs transitioned via ₹200 crore (March 2024) to ₹300 crore (March 2026)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which pair of entities constitutes India’s government-backed \"Bad Bank\" structure set up in 2021 to resolve large legacy corporate NPAs?",
+    "options": [
+      "DICGC and CERSAI",
+      "NARCL and IDRCL",
+      "SIDBI and NaBFID",
+      "NeSL and IBBI"
+    ],
+    "correctIndex": 1,
+    "explanation": "National Asset Reconstruction Company Ltd (NARCL) acquires stressed loans (backed by a government guarantee on SRs), while India Debt Resolution Company Ltd (IDRCL) manages recovery."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Under the RBI’s Basel III guidelines, what minimum Leverage Ratio must Domestic Systemically Important Banks (D-SIBs) maintain compared to other commercial banks?",
+    "options": [
+      "6% for D-SIBs versus 4% for other commercial banks",
+      "4% for D-SIBs versus 3.5% for other commercial banks",
+      "5% for D-SIBs versus 3% for other commercial banks",
+      "3% for D-SIBs versus 2% for other commercial banks"
+    ],
+    "correctIndex": 1,
+    "explanation": "The non-risk-based Tier 1 leverage ratio acts as a backstop against excessive borrowing; India sets stricter floors (4% D-SIBs, 3.5% others) than the 3% global Basel III floor."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Which Basel III ratio ensures banks maintain adequate stable funding sources over a 1-year horizon relative to the liquidity profile of their assets?",
+    "options": [
+      "Tier 2 Capital Ratio",
+      "LCR (Liquidity Coverage Ratio)",
+      "NSFR (Net Stable Funding Ratio)",
+      "Countercyclical Capital Buffer (CCyB)"
+    ],
+    "correctIndex": 2,
+    "explanation": "NSFR = Available Stable Funding ÷ Required Stable Funding ≥ 100%, curbing over-reliance on volatile short-term wholesale borrowing."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Under Section 12 of the Insolvency and Bankruptcy Code, 2016, what is the maximum overall statutory deadline—including extensions and legal proceedings—for completing a CIRP?",
+    "options": [
+      "180 days",
+      "270 days",
+      "330 days",
+      "365 days"
+    ],
+    "correctIndex": 2,
+    "explanation": "CIRP must normally conclude within 180 days (extendable once by 90 days to 270 days), with a mandatory outer ceiling of 330 days including litigation time."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Which of the following properties is explicitly EXEMPT from enforcement under the SARFAESI Act, 2002?",
+    "options": [
+      "Commercial office buildings",
+      "Residential apartments under mortgage",
+      "Agricultural land",
+      "Factory machinery pledged as security"
+    ],
+    "correctIndex": 2,
+    "explanation": "Section 31 of SARFAESI excludes security interests created in agricultural land, loans of ₹1 lakh or less, and cases where remaining dues fall below 20% of principal plus interest."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Under the IBC, 2016, what is the function of \"Pre-Packaged Insolvency Resolution Process\" (PPIRP), introduced via amendment in 2021?",
+    "options": [
+      "A faster, debtor-in-possession resolution mechanism specifically tailored for Micro, Small, and Medium Enterprises (MSMEs)",
+      "A mechanism exclusively for individual personal bankruptcies",
+      "An automatic debt-waiver scheme for farm cooperatives",
+      "A sovereign bailout channel for foreign banks"
+    ],
+    "correctIndex": 0,
+    "explanation": "PPIRP lets distressed corporate MSMEs negotiate a base resolution plan informally with creditors before filing formally, keeping existing management in control during the process."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What are Additional Tier 1 (AT1) bonds issued under Basel III, often known as \"CoCo\" (Contingent Convertible) bonds?",
+    "options": [
+      "Short-term deposits insured up to ₹5 lakh by DICGC",
+      "Perpetual, subordinated debt instruments that can be written down or converted to equity if a bank’s capital drops below stress thresholds",
+      "Agricultural refinance bonds issued solely by NABARD",
+      "Zero-risk treasury bonds guaranteed by the RBI"
+    ],
+    "correctIndex": 1,
+    "explanation": "AT1 bonds count as going-concern Tier 1 capital because they absorb losses via write-down or equity conversion before a bank fails, as seen during the Yes Bank rescue."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "In the Indian banking context, what phenomenon is referred to as \"evergreening\" of loans?",
+    "options": [
+      "Providing automatic inflation adjustments on savings deposits",
+      "Extending fresh loans to stressed borrowers solely to repay existing dues and disguise true NPAs",
+      "Granting subsidized interest rates exclusively to renewable-energy startups",
+      "Holding excess reserves above the CRR requirement"
+    ],
+    "correctIndex": 1,
+    "explanation": "Evergreening delays recognition of bad debt, masks true asset quality, and can produce \"zombie firms\" that survive only on rolled-over credit."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Which online central registry was established in 2011 under the SARFAESI Act to prevent fraud arising from borrowers pledging the same property for multiple loans?",
+    "options": [
+      "CIBIL",
+      "NPCI",
+      "NeSL",
+      "CERSAI (Central Registry of Securitisation Asset Reconstruction and Security Interest of India)"
+    ],
+    "correctIndex": 3,
+    "explanation": "CERSAI maintains a unified public database of equitable mortgages and security interests over movable and immovable assets across Indian lenders."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "In the IBC Section 53 \"waterfall mechanism\" for distributing liquidation proceeds, which claim holds the highest priority?",
+    "options": [
+      "Central and State Government tax dues",
+      "Equity shareholders",
+      "Unsecured financial creditors",
+      "Insolvency resolution process costs and liquidation costs"
+    ],
+    "correctIndex": 3,
+    "explanation": "Section 53 pays insolvency/liquidation costs in full first, followed equally by workmen’s dues (24 months) and secured creditors’ relinquished claims, ahead of government dues and equity."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the minimum transaction amount required to transfer funds using RTGS in India?",
+    "options": [
+      "₹50,000",
+      "₹1",
+      "₹2 lakh",
+      "₹10,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "RTGS is designed for large-value, real-time interbank transfers with a ₹2 lakh floor and no maximum ceiling."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "How many alphanumeric characters make up an Indian Financial System Code (IFSC)?",
+    "options": [
+      "16 characters",
+      "8 characters",
+      "9 characters",
+      "11 characters"
+    ],
+    "correctIndex": 3,
+    "explanation": "An IFSC has 11 characters: the first 4 identify the bank, the 5th character is always zero for future use, and the last 6 pinpoint the specific branch."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "In an IFSC code, what is always the fifth character?",
+    "options": [
+      "I",
+      "X",
+      "1",
+      "0 (zero)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The fifth character of every IFSC code is reserved as 0 (zero) by the RBI to separate the 4-letter bank code from the 6-character branch code."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the name of India’s indigenous card payment network launched by NPCI in 2012?",
+    "options": [
+      "BharatCard",
+      "RuPay",
+      "IndiCard",
+      "SwadeshiPay"
+    ],
+    "correctIndex": 1,
+    "explanation": "RuPay (a portmanteau of Rupee and Payment) was launched by NPCI to lower domestic transaction costs and reduce dependence on foreign card networks."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "How many digits are there in a MICR (Magnetic Ink Character Recognition) code printed at the bottom of Indian bank cheques?",
+    "options": [
+      "9 digits",
+      "12 digits",
+      "6 digits",
+      "11 digits"
+    ],
+    "correctIndex": 0,
+    "explanation": "A 9-digit MICR code encodes the city (first 3 digits), the bank (middle 3 digits), and the branch (last 3 digits) for high-speed cheque clearing."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which payment system launched by NPCI in November 2010 enabled instant 24×7 interbank electronic funds transfers via mobile phones?",
+    "options": [
+      "IMPS (Immediate Payment Service)",
+      "RTGS",
+      "NEFT",
+      "ECS"
+    ],
+    "correctIndex": 0,
+    "explanation": "IMPS pioneered instant round-the-clock retail funds transfer in India years before NEFT and RTGS went 24×7."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the full form of CBDC, referring to the digital currency issued by the RBI as the e₹ (e-Rupee)?",
+    "options": [
+      "Core Banking Debit Code",
+      "Cross-Border Direct Clearing",
+      "Central Bank Digital Currency",
+      "Commercial Bank Deposit Certificate"
+    ],
+    "correctIndex": 2,
+    "explanation": "CBDC is a sovereign digital form of legal tender issued directly as a liability on the central bank’s balance sheet."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which electronic toll collection system operated by NPCI uses RFID tags pasted on vehicle windshields?",
+    "options": [
+      "AePS",
+      "FASTag",
+      "BharatQR",
+      "NACH"
+    ],
+    "correctIndex": 1,
+    "explanation": "FASTag works under the National Electronic Toll Collection (NETC) programme using Radio-Frequency Identification for automatic highway toll deductions."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the general maximum value allowed per transaction for standard peer-to-peer UPI payments (excluding special categories like tax, hospital, or education)?",
+    "options": [
+      "₹5 lakh",
+      "₹1 lakh",
+      "₹10,000",
+      "₹2 lakh"
+    ],
+    "correctIndex": 1,
+    "explanation": "While special merchant categories like tax, healthcare, and education allow up to ₹5 lakh, the general standard UPI limit remains ₹1 lakh per transaction."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "How many daily settlement batches does NEFT process since becoming operational 24×7×365 in December 2019?",
+    "options": [
+      "48 half-hourly batches",
+      "24 hourly batches",
+      "12 two-hourly batches",
+      "96 quarter-hourly batches"
+    ],
+    "correctIndex": 0,
+    "explanation": "NEFT operates on Deferred Net Settlement (DNS) in 48 half-hourly batches every day throughout the year, with no minimum or maximum amount limit."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "In which month and year did the RTGS payment system become available 24×7×365 in India?",
+    "options": [
+      "November 2022",
+      "April 2016",
+      "December 2019",
+      "December 2020"
+    ],
+    "correctIndex": 3,
+    "explanation": "NEFT transitioned to 24×7 in December 2019, followed exactly a year later by RTGS on December 14, 2020."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What is the maximum per-transaction limit and maximum wallet balance cap for UPI Lite following the RBI’s revised limits effective December 2024?",
+    "options": [
+      "₹500 per transaction and ₹3,000 wallet balance",
+      "₹200 per transaction and ₹2,000 wallet balance",
+      "₹1,000 per transaction and ₹5,000 wallet balance",
+      "₹2,000 per transaction and ₹10,000 wallet balance"
+    ],
+    "correctIndex": 2,
+    "explanation": "To widen PIN-less small-value offline/on-device payments, the RBI raised UPI Lite caps from ₹500/₹2,000 to ₹1,000 per transaction and ₹5,000 total wallet balance."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which UPI variant enables feature-phone users without smartphones or internet data to make digital payments via IVR, missed calls, or sound-based tech?",
+    "options": [
+      "UPI Autopay",
+      "UPI Circle",
+      "UPI Lite X",
+      "UPI 123PAY"
+    ],
+    "correctIndex": 3,
+    "explanation": "Launched in March 2022, UPI 123PAY brings instant payments to non-smartphone users via four modes including IVR numbers and missed-call confirmations."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What is the maximum value allowed per IMPS transaction after the RBI increased the cap in October 2021?",
+    "options": [
+      "₹1 lakh",
+      "₹10 lakh",
+      "₹2 lakh",
+      "₹5 lakh"
+    ],
+    "correctIndex": 3,
+    "explanation": "The RBI raised the IMPS per-transaction limit from ₹2 lakh to ₹5 lakh to facilitate higher-value instant retail transfers alongside SMS/app channels."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Under which statutory Act was the National Payments Corporation of India (NPCI) created in 2008 as a not-for-profit umbrella organization?",
+    "options": [
+      "Information Technology Act, 2000",
+      "Banking Regulation Act, 1949",
+      "Digital Personal Data Protection Act, 2023",
+      "Payment and Settlement Systems Act, 2007"
+    ],
+    "correctIndex": 3,
+    "explanation": "Initiated by the RBI and Indian Banks’ Association (IBA) under the PSS Act, 2007, NPCI operates as a Section 8 (not-for-profit) company under the Companies Act."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "On which dates did the RBI launch its pilot phases for the Wholesale Digital Rupee (e₹-W) and Retail Digital Rupee (e₹-R), respectively?",
+    "options": [
+      "March 1, 2023 and August 15, 2023",
+      "April 1, 2021 and October 2, 2021",
+      "January 1, 2022 and July 1, 2022",
+      "November 1, 2022 (e₹-W) and December 1, 2022 (e₹-R)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The RBI began piloting Wholesale CBDC for secondary G-sec settlements on November 1, 2022, followed a month later by the Retail CBDC pilot."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "How does e₹-R (Retail CBDC) differ fundamentally from money sitting inside a regular bank savings account?",
+    "options": [
+      "e₹-R fluctuates freely in value like Bitcoin",
+      "e₹-R is a direct liability of the RBI (non-interest-bearing) rather than a liability of a commercial bank",
+      "e₹-R earns double the savings account interest rate",
+      "e₹-R is not considered legal tender for taxes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Like physical banknotes, digital rupee units sit directly on the RBI’s balance sheet as sovereign legal tender and carry no interest to avoid disintermediating banks."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What does e-RUPI, launched by NPCI in 2021, function as?",
+    "options": [
+      "An instant unsecured personal loan app",
+      "A new cryptocurrency mined by public banks",
+      "A cross-border remittance hub for NRIs",
+      "A person-specific and purpose-specific prepaid digital voucher delivered via QR code or SMS string"
+    ],
+    "correctIndex": 3,
+    "explanation": "e-RUPI enables leak-proof direct benefit delivery for designated uses (like healthcare or education) without requiring the beneficiary to have a bank account or card."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What does CTS stand for in Indian banking cheque-clearing modernization?",
+    "options": [
+      "Cheque Truncation System",
+      "Core Transaction Switch",
+      "Central Transfer Settlement",
+      "Currency Tracking Service"
+    ],
+    "correctIndex": 0,
+    "explanation": "CTS stops the physical movement of paper cheques across branches, instead transmitting scanned electronic images for faster clearing and lower handling costs."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "How many characters are present in a Unique Transaction Reference (UTR) number generated by RTGS compared to NEFT?",
+    "options": [
+      "12 characters in both systems",
+      "18 characters in RTGS and 10 characters in NEFT",
+      "16 characters in RTGS and 22 characters in NEFT",
+      "22 characters in RTGS and 16 characters in NEFT"
+    ],
+    "correctIndex": 3,
+    "explanation": "UTR codes uniquely trace electronic transfers: RTGS uses a 22-character alphanumeric string while NEFT uses a 16-character string."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What is the maximum balance allowed at any point of time in a Full-KYC Prepaid Payment Instrument (PPI) wallet under RBI rules?",
+    "options": [
+      "₹10,000",
+      "₹50,000",
+      "₹2 lakh",
+      "₹1 lakh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Raised from ₹1 lakh in April 2021, Full-KYC PPIs (wallets/cards) may hold up to ₹2 lakh outstanding balance and also support interoperability and cash withdrawal."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What is the primary purpose of the Payments Infrastructure Development Fund (PIDF) created by the RBI?",
+    "options": [
+      "To subsidize deployment of PoS terminals and QR codes in Tier-3 to Tier-6 centres and the North-East",
+      "To subsidize overseas card transactions for tourists",
+      "To rescue failing payment gateway startups",
+      "To fund high-speed fibre optic cables between stock exchanges"
+    ],
+    "correctIndex": 0,
+    "explanation": "PIDF accelerates digital-payment acceptance infrastructure in underserved geographies, PM SVANidhi street vendors, and Vishwakarma beneficiaries."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What is Card-on-File Tokenization (CoFT), mandated by the RBI for online merchants?",
+    "options": [
+      "Replacing actual 16-digit card details stored by merchants with unique encrypted tokens linked to a specific merchant and card",
+      "Sharing CVV numbers with payment aggregators for faster checkout",
+      "Converting physical debit cards into cryptocurrency tokens",
+      "Restricting ATM withdrawals to one network per day"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tokenization lowers data-breach risk because merchants store only a meaningless token rather than the customer’s real primary account number (PAN)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "How does SWIFT fundamentally differ from payment settlement systems like RTGS or Fedwire?",
+    "options": [
+      "SWIFT is solely a secure financial messaging network and does not hold accounts or settle funds itself",
+      "SWIFT operates only for domestic Indian transfers",
+      "SWIFT settles funds instantaneously using gold bars",
+      "SWIFT is owned and operated solely by the RBI"
+    ],
+    "correctIndex": 0,
+    "explanation": "Headquartered in Belgium, SWIFT transmits standardized payment instructions (via 8- or 11-character BIC codes) between banks, while actual settlement happens via correspondent accounts."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Under the RBI’s Positive Pay System (PPS) for high-value cheques, banks can mandate customer re-confirmation of key cheque details starting from which threshold?",
+    "options": [
+      "₹10,000 and above",
+      "₹50 lakh and above",
+      "₹25,000 and above",
+      "₹5 lakh and above (optional from ₹50,000)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Introduced in January 2021 to curb cheque tampering, PPS makes verification optional at ₹50,000+ while allowing banks to make it compulsory for cheques of ₹5 lakh and above."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "In India’s domestic interbank messaging infrastructure, what does SFMS stand for (developed by IDRBT)?",
+    "options": [
+      "Standardized Forex Monitoring Switch",
+      "Secure Fund Management Service",
+      "Sovereign Fiscal Mediation System",
+      "Structured Financial Messaging System"
+    ],
+    "correctIndex": 3,
+    "explanation": "Modeled along the lines of SWIFT for domestic use, SFMS serves as the secure messaging backbone carrying Indian RTGS and NEFT payment messages."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which monetary aggregate in India equals Currency with the Public + Demand Deposits with Banks + Other Deposits with the RBI?",
+    "options": [
+      "M0 (Reserve Money)",
+      "M3 (Broad Money)",
+      "M2",
+      "M1 (Narrow Money)"
+    ],
+    "correctIndex": 3,
+    "explanation": "M1 captures the most liquid spendable forms of money circulating in the economy and is therefore known as Narrow Money."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which of India’s traditional monetary aggregates (M1 to M4) is considered the LEAST liquid?",
+    "options": [
+      "M4",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "correctIndex": 0,
+    "explanation": "Liquidity decreases from M1 → M2 → M3 → M4 because M4 adds total post office deposits (excluding NSCs) on top of Broad Money (M3)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which monetary aggregate adds \"Savings deposits with Post Office Savings Banks\" to M1?",
+    "options": [
+      "M3",
+      "M2",
+      "M4",
+      "M0"
+    ],
+    "correctIndex": 1,
+    "explanation": "M2 = M1 + Savings deposits with Post Office Savings Banks, bridging narrow money toward broader household holdings."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is \"fiat money\"?",
+    "options": [
+      "Coins made from precious gold and silver",
+      "Currency declared legal tender by government decree with negligible intrinsic value",
+      "Receipts backed 100% by warehouse grain stocks",
+      "Informal IOUs traded among neighbours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Modern paper banknotes and coins are fiat money: they hold value through legal tender status and public trust rather than commodity metal content."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "If the Legal Reserve Ratio (LRR) is 20% and there is zero cash leakage, what is the simple deposit (credit) multiplier?",
+    "options": [
+      "20",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Simple deposit multiplier = 1 ÷ LRR = 1 ÷ 0.20 = 5, meaning ₹1,000 in initial deposits can expand to ₹5,000 in total deposits."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which economic concept measures the average number of times one unit of currency changes hands to purchase final goods and services in a year?",
+    "options": [
+      "Money multiplier",
+      "Velocity of money",
+      "Liquidity ratio",
+      "Marginal propensity to save"
+    ],
+    "correctIndex": 1,
+    "explanation": "From the equation of exchange (MV = PY), velocity V equals nominal GDP divided by the money supply (PY ÷ M)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which classic function of money allows contracts, loans, and wages to be settled at a future date?",
+    "options": [
+      "Medium of exchange",
+      "Store of value",
+      "Standard of deferred payment",
+      "Unit of account"
+    ],
+    "correctIndex": 2,
+    "explanation": "Serving as a standard of deferred payment lets borrowers and lenders write predictable multi-year debt contracts denominated in money."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which of the following is classified as \"unlimited legal tender\" in India?",
+    "options": [
+      "50-paise and ₹1 coins",
+      "Personal bank cheques",
+      "RBI-issued currency notes (valid denominations)",
+      "Gold jewellery"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under the RBI Act, valid banknotes can legally settle debts of any amount, whereas coins are limited legal tender up to ₹1,000 under the Coinage Act, 2011."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What distinguishes Broad Money (M3) from Narrow Money (M1) in India’s monetary aggregates?",
+    "options": [
+      "M3 includes equity shares traded on NSE",
+      "M3 adds government gold reserves to M1",
+      "M3 includes net Time Deposits with banks in addition to M1",
+      "M3 subtracts demand deposits from M1"
+    ],
+    "correctIndex": 2,
+    "explanation": "M3 = M1 + Net time deposits with the banking system, capturing both transactional cash and fixed/recurring bank deposits."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which postal instrument is explicitly EXCLUDED when computing India’s M4 monetary aggregate?",
+    "options": [
+      "Post Office Time Deposits",
+      "National Savings Certificates (NSCs)",
+      "Post Office Recurring Deposits",
+      "Post Office Savings Bank accounts"
+    ],
+    "correctIndex": 1,
+    "explanation": "M4 equals M3 plus total deposits with post office savings organizations, specifically excluding National Savings Certificates (NSCs)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Suppose an economy starts with a fresh bank deposit of ₹2,000 and banks maintain a Legal Reserve Ratio (LRR) of 10%. How much NEW credit (excluding the initial deposit) can the banking system create?",
+    "options": [
+      "₹20,000",
+      "₹2,000",
+      "₹18,000",
+      "₹200"
+    ],
+    "correctIndex": 2,
+    "explanation": "Total deposits = ₹2,000 × (1 ÷ 0.10) = ₹20,000; subtracting the initial ₹2,000 deposit leaves ₹18,000 in newly created credit."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What happens to the money multiplier if households decide to hold a larger fraction of their money as physical cash (raising the currency-deposit ratio)?",
+    "options": [
+      "The money multiplier doubles automatically",
+      "It remains unaffected",
+      "The money multiplier decreases",
+      "The money multiplier increases"
+    ],
+    "correctIndex": 2,
+    "explanation": "Higher cash hoarding leaks reserves out of the banking system, shrinking banks’ ability to lend and create secondary deposits."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which ratio mathematically defines the empirical Money Multiplier (m) using RBI monetary aggregates?",
+    "options": [
+      "M1 ÷ M4",
+      "SLR ÷ CRR",
+      "M3 ÷ M0 (Broad Money divided by Reserve Money)",
+      "M0 ÷ GDP"
+    ],
+    "correctIndex": 2,
+    "explanation": "The money multiplier (m = M3/M0) captures how many rupees of Broad Money are generated by each rupee of central bank Reserve Money (M0)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which RBI Working Group (1998) recommended replacing traditional M1–M4 aggregates with the New Monetary Aggregates (NM1, NM2, NM3) and Liquidity Aggregates (L1–L3)?",
+    "options": [
+      "Y. V. Reddy Committee (Third Working Group on Money Supply)",
+      "Abid Hussain Committee",
+      "Narasimham Committee I",
+      "Chakravarty Committee"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 1998 Y. V. Reddy Working Group excluded post office deposits from monetary aggregates (shifting them to L1) and introduced NM1–NM3 based on residency and bank balance sheets."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What is \"seigniorage\" in monetary economics?",
+    "options": [
+      "The penalty paid by banks for delaying RTGS settlements",
+      "The tax levied on stock-market capital gains",
+      "The net revenue earned by a government or central bank from the difference between a currency’s face value and its production cost",
+      "The fee charged for withdrawing cash from another bank’s ATM"
+    ],
+    "correctIndex": 2,
+    "explanation": "When issuing a ₹500 note costs only a few rupees to print, the surplus purchasing power captured by the monetary authority represents seigniorage."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which term describes highly liquid financial assets like Treasury bills and commercial paper that can be converted into cash quickly with minimal loss of value?",
+    "options": [
+      "Near money (Quasi-money)",
+      "Fiduciary money",
+      "High-powered money",
+      "Representative money"
+    ],
+    "correctIndex": 0,
+    "explanation": "Near money serves as a store of value and converts easily to spendable cash, though it cannot directly buy groceries at a store without liquidation."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "In which three years has independent and pre-independent India implemented demonetization of high-denomination currency notes?",
+    "options": [
+      "1949, 1971, and 2014",
+      "1955, 1982, and 2016",
+      "1946, 1978, and 2016",
+      "1966, 1991, and 2023"
+    ],
+    "correctIndex": 2,
+    "explanation": "High-value notes were demonetized in January 1946, January 1978 (₹1,000/₹5,000/₹10,000), and November 8, 2016 (₹500/₹1,000). The May 2023 ₹2,000 action was a withdrawal from circulation—notes remained legal tender."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Using the standard money multiplier formula m = (1 + c) ÷ (c + r), what is m if the currency-deposit ratio c = 0.2 and the reserve-deposit ratio r = 0.1?",
+    "options": [
+      "4.0",
+      "2.5",
+      "3.0",
+      "5.0"
+    ],
+    "correctIndex": 0,
+    "explanation": "Plugging c = 0.2 and r = 0.1 gives (1 + 0.2) ÷ (0.2 + 0.1) = 1.2 ÷ 0.3 = 4.0."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Under the RBI’s liquidity aggregates (L1, L2, L3), which additional item differentiates L3 from L2?",
+    "options": [
+      "Post office savings deposits",
+      "Public deposits of Non-Banking Financial Companies (NBFCs)",
+      "Term deposits with Financial Institutions",
+      "Currency notes in circulation"
+    ],
+    "correctIndex": 1,
+    "explanation": "L1 adds post office deposits (ex-NSCs) to NM3; L2 adds term liabilities/CDs of Financial Institutions; and L3 adds public deposits of NBFCs."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "If commercial banks hold voluntary \"excess reserves\" above the mandatory CRR during an economic downturn, what happens to the money multiplier?",
+    "options": [
+      "It rises because bank solvency improves",
+      "It falls because banks are keeping idle reserves instead of lending them out",
+      "It becomes equal to infinity",
+      "It shifts inversely to the gold price"
+    ],
+    "correctIndex": 1,
+    "explanation": "Excess reserves raise the effective reserve-deposit ratio (r) in the denominator of (1+c)/(c+r), dampening credit creation even when the central bank expands M0."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Which component is NOT a source of change in Reserve Money (M0) on the asset side of the RBI’s balance sheet?",
+    "options": [
+      "Corporate equity holdings of private mutual funds",
+      "Net RBI credit to the Government",
+      "Government’s currency liabilities to the public",
+      "Net foreign exchange assets of the RBI"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reserve Money equals Net RBI credit to Govt + RBI credit to banks/commercial sector + Net Forex Assets + Govt currency liabilities − Net non-monetary liabilities."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "How does the Cambridge Cash-Balance Equation (Md = kPY) differ conceptually from Irving Fisher’s Equation of Exchange (MV = PT)?",
+    "options": [
+      "Fisher assumes interest rates are always negative",
+      "Cambridge omits real output (Y) entirely",
+      "Cambridge applies strictly to barter economies",
+      "Cambridge emphasizes the demand for money as a store of wealth (k), whereas Fisher focuses on mechanical transactions velocity (V)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Cambridge factor k (= 1/V) models how much nominal income households deliberately hold as cash balances, paving the way for Keynes’s liquidity preference theory."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What happened to the legal tender status of India’s ₹2,000 banknotes when the RBI announced their withdrawal from circulation in May 2023 under the Clean Note Policy?",
+    "options": [
+      "They were converted into mandatory 10-year bonds",
+      "They ceased to be legal tender at midnight",
+      "They became valid only outside India",
+      "They continued to remain legal tender"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike the 2016 demonetization, the RBI explicitly clarified that withdrawn ₹2,000 banknotes retain their legal tender status indefinitely."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What is \"Helicopter Money\" as originally coined by Milton Friedman in 1969?",
+    "options": [
+      "Using drones to transport currency chests to remote islands",
+      "Selling foreign gold reserves to cover trade deficits",
+      "Raising bank lending rates sharply during inflation",
+      "An unconventional policy of directly transferring newly created central bank money to households to spur spending during severe deflation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike quantitative easing (which swaps bonds for reserves and creates future repayment liabilities), helicopter money represents a permanent monetary-financed fiscal transfer."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What term describes inflation driven by excessive aggregate demand outstripping an economy’s productive capacity (\"too much money chasing too few goods\")?",
+    "options": [
+      "Demand-pull inflation",
+      "Cost-push inflation",
+      "Disinflation",
+      "Deflation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Demand-pull inflation arises when strong consumer, investment, government, or export spending pushes prices upward beyond available supply."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the phenomenon called when manufacturers reduce a product’s package size or quantity while keeping the retail price unchanged?",
+    "options": [
+      "Reflation",
+      "Agflation",
+      "Skewflation",
+      "Shrinkflation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shrinkflation is a covert form of price inflation where consumers pay the same sticker price for noticeably fewer grams or units."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which major category of the economy is completely EXCLUDED from India’s Wholesale Price Index (WPI)?",
+    "options": [
+      "Primary articles",
+      "Services",
+      "Manufactured products",
+      "Fuel and power"
+    ],
+    "correctIndex": 1,
+    "explanation": "WPI tracks price changes only in physical goods traded at the wholesale level, omitting services like healthcare, banking, telecom, and education."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the name given to extremely rapid, out-of-control inflation—typically defined by economists as exceeding 50% per month?",
+    "options": [
+      "Reflation",
+      "Walking inflation",
+      "Hyperinflation",
+      "Creeping inflation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Coined mathematically by Phillip Cagan, hyperinflation destroys trust in domestic fiat currency, as historically seen in Weimar Germany or Zimbabwe."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "Which labour-linked price index is used in India to calculate Dearness Allowance (DA) revisions for Central Government employees and industrial workers?",
+    "options": [
+      "WPI",
+      "CPI-IW (Consumer Price Index for Industrial Workers)",
+      "CPI-AL (Agricultural Labourers)",
+      "GDP Deflator"
+    ],
+    "correctIndex": 1,
+    "explanation": "Compiled by the Labour Bureau under the Ministry of Labour & Employment, CPI-IW measures retail inflation experienced by industrial workers’ families."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "According to Arthur Okun’s \"Misery Index\", which two macroeconomic indicators are summed to gauge citizen economic distress?",
+    "options": [
+      "Repo Rate and Exchange rate",
+      "Inflation rate and Unemployment rate",
+      "Fiscal Deficit and Trade Deficit",
+      "GDP growth and Interest rate"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Misery Index simply adds the annual inflation rate to the unemployment rate; higher values signify worsening economic discomfort."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What term describes deliberate fiscal or monetary stimulus aimed at pushing prices and output back up toward their long-run trend after a deflationary slump?",
+    "options": [
+      "Stagflation",
+      "Disinflation",
+      "Hyperinflation",
+      "Reflation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike harmful inflation spikes, reflation restores normal demand and price growth following recessions or sharp deflation."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "easy",
+    "questionText": "What is the informal name for inflation driven primarily by surging prices of agricultural and food commodities?",
+    "options": [
+      "Core inflation",
+      "Built-in inflation",
+      "Agflation",
+      "Skimpflation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Agflation refers to agricultural inflation caused by crop failures, monsoon shocks, supply bottlenecks, or rising fertilizer and fuel costs."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What new base year replaced 2011–12 when the Office of the Economic Adviser launched India’s revised Wholesale Price Index (WPI) series in June 2026?",
+    "options": [
+      "2017–18",
+      "2020–21",
+      "2024–25",
+      "2022–23"
+    ],
+    "correctIndex": 3,
+    "explanation": "Released on June 15, 2026, the revised WPI shifted its base year from 2011–12 to 2022–23 and expanded its commodity basket from 697 to 957 items."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "How does a Producer Price Index (PPI) differ fundamentally from a traditional Wholesale Price Index (WPI)?",
+    "options": [
+      "PPI measures stock-market dividend yields",
+      "PPI excludes indirect taxes and trade margins, measuring average selling prices received directly by domestic producers",
+      "PPI covers only imported luxury consumer goods",
+      "PPI is calculated exclusively by private commercial banks"
+    ],
+    "correctIndex": 1,
+    "explanation": "PPI tracks factory-gate or basic-price realizations (and now extends to service PPIs), eliminating double-counting and tax distortions inherent in WPI."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "In economics, what is \"built-in inflation\"?",
+    "options": [
+      "Inflation caused automatically by higher GST slabs",
+      "Inflation limited to housing rents in capital cities",
+      "Inflation perpetuated by a wage-price spiral as workers demand higher wages to offset expected future price increases",
+      "Inflation triggered solely by natural disasters"
+    ],
+    "correctIndex": 2,
+    "explanation": "When workers negotiate higher nominal wages expecting inflation, firms pass higher wage costs into prices, locking in self-fulfilling inflation."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What does the \"base effect\" refer to in year-on-year inflation reporting?",
+    "options": [
+      "The minimum reserve balance held before calculating GDP",
+      "How an unusually low or high price level in the corresponding month of the previous year distorts the current percentage inflation figure",
+      "The statutory lag in collecting wholesale market prices",
+      "The fixed weight assigned to housing in rural CPI"
+    ],
+    "correctIndex": 1,
+    "explanation": "Even if monthly prices stay flat, inflation looks artificially high if last year’s base month had sharply depressed prices, or low if last year spiked."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "According to the Fisher Equation, if the nominal interest rate is 8% and expected inflation is 5%, what is the approximate real interest rate?",
+    "options": [
+      "-3%",
+      "3%",
+      "5%",
+      "13%"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Fisher approximation states r ≈ i − π, giving 8% − 5% = 3%; the exact formula is (1+i)/(1+π) − 1 ≈ 2.86%."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What are \"menu costs\" of inflation?",
+    "options": [
+      "The real resources businesses spend repeatedly updating price lists, catalogues, digital tags, and billing systems",
+      "The extra cost of dining out during festive seasons",
+      "The loss of purchasing power on foreign currency",
+      "The penalty charged for delaying tax returns"
+    ],
+    "correctIndex": 0,
+    "explanation": "Higher inflation forces frequent repricing across retailers and restaurants, diverting real labour and printing resources from productive output."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "What are \"shoe-leather costs\" associated with high inflation?",
+    "options": [
+      "Costs of maintaining rural road networks",
+      "Depreciation losses suffered by manufacturing plants",
+      "The wasted time and effort people expend minimizing cash holdings by making frequent trips to banks or interest-bearing accounts",
+      "Rising leather tariffs on footwear imports"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because idle cash loses real value faster during inflation, households and firms economize on cash balances—metaphorically wearing out their shoe leather."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Which economic supply shock historically triggered classic stagflation in advanced economies during the 1970s?",
+    "options": [
+      "A sharp leftward shift in Short-Run Aggregate Supply caused by OPEC oil price embargoes",
+      "A sudden collapse in consumer spending and credit",
+      "Rapid productivity gains from factory automation",
+      "Massive cuts in global income tax rates"
+    ],
+    "correctIndex": 0,
+    "explanation": "When crude oil prices quadruple, production costs jump simultaneously, raising the price level while depressing real output and jobs (stagflation)."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "medium",
+    "questionText": "Who was the New Zealand-born economist whose 1958 empirical study of UK wage data (1861–1957) gave birth to the Phillips Curve?",
+    "options": [
+      "Irving Fisher",
+      "John Maynard Keynes",
+      "Arthur Laffer",
+      "A. W. (Alban William) Phillips"
+    ],
+    "correctIndex": 3,
+    "explanation": "A. W. Phillips documented an inverse historical link between nominal wage inflation and unemployment in Britain between 1861 and 1957."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What shape does the Long-Run Phillips Curve (LRPC) take according to the Friedman–Phelps natural-rate hypothesis?",
+    "options": [
+      "A horizontal straight line at zero inflation",
+      "A vertical straight line at the natural rate of unemployment (NAIRU)",
+      "An upward-sloping 45-degree line",
+      "A downward-sloping convex curve"
+    ],
+    "correctIndex": 1,
+    "explanation": "Friedman and Phelps showed that once workers adjust inflation expectations, there is no permanent trade-off: expansionary policy only raises inflation above the NAIRU."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What does the term \"bracket creep\" (or fiscal drag) describe during periods of inflation when income-tax slabs are not indexed?",
+    "options": [
+      "Banks automatically hiking minimum savings balances every year",
+      "Government subsidies lagging behind farm output",
+      "Nominal wage hikes push taxpayers into higher marginal tax brackets even though their real purchasing power has not risen",
+      "Bond yields falling below zero after central bank rate cuts"
+    ],
+    "correctIndex": 2,
+    "explanation": "Without inflation-indexed tax brackets, inflation silently raises the government’s real effective tax take from workers whose real wages stay flat."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What does the \"Sacrifice Ratio\" quantify in anti-inflation monetary policy?",
+    "options": [
+      "The ratio of food weight to fuel weight in CPI",
+      "The share of forex reserves spent defending a currency peg",
+      "The tax revenue forgone on inflation-indexed bonds",
+      "The cumulative percentage of annual real GDP lost to reduce the inflation rate by one percentage point"
+    ],
+    "correctIndex": 3,
+    "explanation": "Central banks monitor the sacrifice ratio to gauge how steep an output and employment slowdown disinflation might require; credible inflation targeting lowers it."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "In the Taylor Rule formula for setting a central bank’s policy interest rate, which two macroeconomic gaps drive adjustments?",
+    "options": [
+      "The wage gap and the rural-urban literacy gap",
+      "The repo-reverse repo gap and the CRR gap",
+      "The inflation gap (actual minus target inflation) and the output gap (actual minus potential GDP)",
+      "The fiscal gap and the current account gap"
+    ],
+    "correctIndex": 2,
+    "explanation": "Proposed by John Taylor (1993), the rule recommends raising nominal policy rates by more than one-for-one when inflation exceeds target (the Taylor Principle) and responding to output deviations."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "Under the revised June 2026 WPI series (base 2022–23), how were crude petroleum and natural gas reclassified compared to the old 2011–12 series?",
+    "options": [
+      "They were moved from Primary Articles into Fuel and Power to create a unified energy grouping",
+      "They were shifted into Manufactured Products",
+      "They were removed completely from the WPI basket",
+      "They were combined into a new Food & Energy Services index"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 2022–23 WPI modernization unified energy tracking by shifting crude petroleum and natural gas to Fuel & Power while also adding solar, wind, and nuclear power."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "How does the \"trimmed-mean\" core inflation measure differ from standard exclusion-based core inflation?",
+    "options": [
+      "It averages CPI readings over the previous 10 years",
+      "It includes only urban luxury service prices",
+      "It calculates inflation solely using wholesale metal prices",
+      "Instead of permanently dropping food and fuel, it strips out the highest and lowest price-change outliers across all items each period"
+    ],
+    "correctIndex": 3,
+    "explanation": "Exclusion-based core omits fixed volatile categories (food, energy), whereas trimmed-mean core dynamically removes extreme tails regardless of sector to capture persistent trend inflation."
+  },
+  {
+    "topicId": "eco-rbi-banking",
+    "difficulty": "hard",
+    "questionText": "What is a Keynesian \"Inflationary Gap\"?",
+    "options": [
+      "The excess of aggregate planned expenditure over the output achievable at full employment",
+      "The difference between retail lending and deposit rates",
+      "The shortfall of tax receipts below budget projections",
+      "The gap between headline CPI and core CPI"
+    ],
+    "correctIndex": 0,
+    "explanation": "Once an economy operates at full-employment capacity, any further surge in aggregate demand cannot expand real output and instead creates upward pressure on prices."
+  }
+]

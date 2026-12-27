@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "What is 45% of 680?",
+    "options": [
+      "296",
+      "312",
+      "306",
+      "316"
+    ],
+    "correctIndex": 2,
+    "explanation": "45% of 680 = (45/100) × 680 = (9/20) × 680 = 9 × 34 = 306."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "108 is what percentage of 720?",
+    "options": [
+      "15%",
+      "12%",
+      "16%",
+      "18%"
+    ],
+    "correctIndex": 0,
+    "explanation": "(108 ÷ 720) × 100 = (3/20) × 100 = 15%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "If 21% of a number is 273, what is the number?",
+    "options": [
+      "1,200",
+      "1,350",
+      "1,400",
+      "1,300"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let the number be x. 0.21x = 273 ⇒ x = 273 ÷ 0.21 = 1,300."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A bicycle’s price of ₹950 is reduced by 18%. What is its reduced price?",
+    "options": [
+      "₹769",
+      "₹779",
+      "₹789",
+      "₹800"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reduction = 18% of 950 = 0.18 × 950 = ₹171. New price = 950 − 171 = ₹779."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "Express the fraction 3/8 as a percentage.",
+    "options": [
+      "35%",
+      "37.5%",
+      "38.5%",
+      "32.5%"
+    ],
+    "correctIndex": 1,
+    "explanation": "(3 ÷ 8) × 100 = 300 ÷ 8 = 37.5%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "What is 12.5% of 960?",
+    "options": [
+      "110",
+      "128",
+      "140",
+      "120"
+    ],
+    "correctIndex": 3,
+    "explanation": "12.5% = 1/8. Therefore, 12.5% of 960 = 960 ÷ 8 = 120."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "By what percentage is 540 greater than 450?",
+    "options": [
+      "20%",
+      "16.67%",
+      "18%",
+      "25%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Difference = 540 − 450 = 90. Percentage increase = (90 ÷ 450) × 100 = 20%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "If Meera’s salary is 20% less than Rohan’s salary, by what percentage is Rohan’s salary more than Meera’s?",
+    "options": [
+      "20%",
+      "22%",
+      "25%",
+      "30%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let Rohan’s salary be 100. Then Meera’s salary = 80. Rohan earns 20 more than Meera, which is (20 ÷ 80) × 100 = 25% more."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "The value of a stock increases by 25% in March and falls by 16% in April. What is the net percentage change over the two months?",
+    "options": [
+      "9% increase",
+      "4% decrease",
+      "1% increase",
+      "5% increase"
+    ],
+    "correctIndex": 3,
+    "explanation": "Starting at 100: after +25% it becomes 125. After −16% it becomes 125 × 0.84 = 105. Net change = +5% (5% increase)."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A laptop worth ₹20,000 depreciates by 15% every year. What is its value after 2 years?",
+    "options": [
+      "₹14,000",
+      "₹14,450",
+      "₹14,250",
+      "₹15,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Value after 2 years = 20,000 × (0.85)² = 20,000 × 0.7225 = ₹14,450."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "In an exam, Ravi scores 32% and fails by 18 marks, while Priya scores 44% and gets 30 marks above the passing mark. What is the passing mark?",
+    "options": [
+      "136",
+      "142",
+      "146",
+      "154"
+    ],
+    "correctIndex": 2,
+    "explanation": "Difference in percentage = 44% − 32% = 12%, which corresponds to 30 + 18 = 48 marks. So total marks = 48 ÷ 0.12 = 400. Passing mark = 32% of 400 + 18 = 128 + 18 = 146."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A student accidentally multiplies a positive number by 3/5 instead of 5/3. What is the percentage error in the calculation?",
+    "options": [
+      "64%",
+      "40%",
+      "54%",
+      "60%"
+    ],
+    "correctIndex": 0,
+    "explanation": "True multiplier = 5/3, wrong multiplier = 3/5. Difference = 5/3 − 3/5 = 16/15. Percentage error = (16/15 ÷ 5/3) × 100 = (16/25) × 100 = 64%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "Anil saves 20% of his monthly income. If his income increases by 25% and his expenditure increases by 20%, by what percentage do his savings increase?",
+    "options": [
+      "45%",
+      "25%",
+      "35%",
+      "40%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let income = 100, expenditure = 80, savings = 20. New income = 125. New expenditure = 80 × 1.20 = 96. New savings = 125 − 96 = 29. Increase = (29 − 20)/20 × 100 = 45%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A town has a population of 80,000. It grows by 15% in the first year, declines by 10% in the second year, and grows by 20% in the third year. What is the population after 3 years?",
+    "options": [
+      "98,400",
+      "1,00,000",
+      "99,360",
+      "1,01,200"
+    ],
+    "correctIndex": 2,
+    "explanation": "Population = 80,000 × 1.15 × 0.90 × 1.20 = 92,000 × 0.90 × 1.20 = 82,800 × 1.20 = 99,360."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "In a test, 65% of students passed in Mathematics, 55% passed in English, and 15% failed in both subjects. If 140 students passed in both subjects, how many students appeared for the test?",
+    "options": [
+      "350",
+      "400",
+      "420",
+      "500"
+    ],
+    "correctIndex": 1,
+    "explanation": "Students who passed at least one subject = 100% − 15% = 85%. By inclusion-exclusion, passed both = 65% + 55% − 85% = 35%. Given 35% = 140, total students = 140 ÷ 0.35 = 400."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A salesperson earns 8% commission on sales up to ₹20,000 and 12% on sales exceeding ₹20,000. If the total commission earned is ₹3,400, what were the total sales?",
+    "options": [
+      "₹32,000",
+      "₹34,000",
+      "₹36,500",
+      "₹35,000"
+    ],
+    "correctIndex": 3,
+    "explanation": "Commission on the first ₹20,000 = 8% of 20,000 = ₹1,600. Remaining commission = 3,400 − 1,600 = ₹1,800. At 12%, extra sales = 1,800 ÷ 0.12 = ₹15,000. Total sales = 20,000 + 15,000 = ₹35,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "In an election, 20% of registered voters did not cast their votes, and 120 polled votes were declared invalid. The winning candidate received 55% of the valid votes and won by a margin of 640 votes. How many voters were registered?",
+    "options": [
+      "7,500",
+      "8,000",
+      "8150",
+      "8,500"
+    ],
+    "correctIndex": 2,
+    "explanation": "The margin is (55% − 45%) = 10% of valid votes = 640, so valid votes = 6,400. Total polled votes = 6,400 + 120 = 6,520. Since 80% voted, registered voters = 6,520 ÷ 0.80 = 8,150."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "The price of petrol increases by 25%. If a household allows its monthly petrol expenditure to rise by only 5%, by what percentage must it reduce its petrol consumption?",
+    "options": [
+      "16%",
+      "15%",
+      "18%",
+      "20%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Expenditure = Price × Consumption. Let initial P = 100, C = 100 (E = 10,000). New P = 125, New E = 10,500. New C = 10,500 ÷ 125 = 84. Reduction in consumption = 100 − 84 = 16%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "Kabir spends 30% of his monthly income on rent, 25% of the remainder on groceries, and 40% of what is still left on travel. If he saves ₹6,300, what is his monthly income?",
+    "options": [
+      "₹18,000",
+      "₹22,500",
+      "₹25,000",
+      "₹20,000"
+    ],
+    "correctIndex": 3,
+    "explanation": "Remaining fraction = (1 − 0.30) × (1 − 0.25) × (1 − 0.40) = 0.70 × 0.75 × 0.60 = 0.315 (31.5%). So income = 6,300 ÷ 0.315 = ₹20,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "When the price of sugar falls by 20%, a customer can buy 5 kg more sugar for ₹600. What is the reduced price of sugar per kg?",
+    "options": [
+      "₹20",
+      "₹24",
+      "₹28",
+      "₹30"
+    ],
+    "correctIndex": 1,
+    "explanation": "A 20% reduction on ₹600 saves ₹120. With that ₹120, the customer buys 5 kg extra at the reduced price. So reduced price = 120 ÷ 5 = ₹24/kg. (Check: originally ₹30/kg bought 20 kg; now ₹24/kg buys 25 kg.)"
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "If p : q = 7 : 12 and q = 84, what is the value of p?",
+    "options": [
+      "42",
+      "49",
+      "48",
+      "56"
+    ],
+    "correctIndex": 1,
+    "explanation": "p / 84 = 7 / 12 ⇒ p = 7 × (84 ÷ 12) = 7 × 7 = 49."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "Divide ₹1,800 among A, B, and C in the ratio 3 : 5 : 7. What is B’s share?",
+    "options": [
+      "₹360",
+      "₹540",
+      "₹840",
+      "₹600"
+    ],
+    "correctIndex": 3,
+    "explanation": "Total parts = 3 + 5 + 7 = 15. Each part = 1,800 ÷ 15 = ₹120. B’s share = 5 × 120 = ₹600."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "Find the third proportional to 12 and 18.",
+    "options": [
+      "27",
+      "24",
+      "26",
+      "30"
+    ],
+    "correctIndex": 0,
+    "explanation": "If 12 : 18 :: 18 : x, then x = 18² ÷ 12 = 324 ÷ 12 = 27."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "What is the mean proportional between 16 and 36?",
+    "options": [
+      "20",
+      "22",
+      "24",
+      "26"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mean proportional = √(16 × 36) = √576 = 24."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "Find the fourth proportional to 8, 14, and 20.",
+    "options": [
+      "30",
+      "32",
+      "40",
+      "35"
+    ],
+    "correctIndex": 3,
+    "explanation": "8 : 14 :: 20 : x ⇒ x = (14 × 20) ÷ 8 = 280 ÷ 8 = 35."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "What is the ratio 126 : 168 in its simplest form?",
+    "options": [
+      "2 : 3",
+      "3 : 4",
+      "4 : 5",
+      "5 : 7"
+    ],
+    "correctIndex": 1,
+    "explanation": "HCF(126, 168) = 42. Dividing both terms by 42 gives 126/42 : 168/42 = 3 : 4."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "In a school of 540 students, the ratio of boys to girls is 4 : 5. How many boys are there?",
+    "options": [
+      "216",
+      "270",
+      "240",
+      "300"
+    ],
+    "correctIndex": 2,
+    "explanation": "Total parts = 4 + 5 = 9. Boys = (4/9) × 540 = 4 × 60 = 240."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "If A : B = 3 : 5 and B : C = 2 : 7, what is A : B : C?",
+    "options": [
+      "6 : 10 : 35",
+      "3 : 10 : 35",
+      "6 : 10 : 21",
+      "3 : 5 : 7"
+    ],
+    "correctIndex": 0,
+    "explanation": "Make B common (LCM of 5 and 2 is 10): A : B = 6 : 10 and B : C = 10 : 35. Hence A : B : C = 6 : 10 : 35."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "If x : y = 3 : 4, what is the value of (5x + 2y) : (7x − y)?",
+    "options": [
+      "23 : 17",
+      "19 : 17",
+      "23 : 15",
+      "17 : 23"
+    ],
+    "correctIndex": 0,
+    "explanation": "Substitute x = 3k and y = 4k: (15k + 8k) : (21k − 4k) = 23k : 17k = 23 : 17."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "Two numbers are in the ratio 4 : 7. If 12 is added to each number, their ratio becomes 2 : 3. What is the larger number?",
+    "options": [
+      "24",
+      "36",
+      "42",
+      "48"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let the numbers be 4k and 7k. (4k + 12)/(7k + 12) = 2/3 ⇒ 12k + 36 = 14k + 24 ⇒ 2k = 12 ⇒ k = 6. Larger number = 7 × 6 = 42."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A purse contains ₹1, ₹2, and ₹5 coins in the ratio 5 : 4 : 2. If the total amount is ₹230, how many ₹5 coins are in the purse?",
+    "options": [
+      "10",
+      "20",
+      "25",
+      "40"
+    ],
+    "correctIndex": 1,
+    "explanation": "Value of one ratio set = (5 × 1) + (4 × 2) + (2 × 5) = 5 + 8 + 10 = ₹23. Number of sets = 230 ÷ 23 = 10. So ₹5 coins = 2 × 10 = 20."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "If 2A = 3B = 5C, what is the ratio A : B : C?",
+    "options": [
+      "2 : 3 : 5",
+      "5 : 3 : 2",
+      "10 : 15 : 6",
+      "15 : 10 : 6"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let 2A = 3B = 5C = 30k (LCM of 2, 3, 5). Then A = 15k, B = 10k, C = 6k, so A : B : C = 15 : 10 : 6."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "If ₹930 is divided among three friends in the ratio 1/2 : 1/3 : 1/5, what is the largest share?",
+    "options": [
+      "₹300",
+      "₹420",
+      "₹450",
+      "₹465"
+    ],
+    "correctIndex": 2,
+    "explanation": "Multiply each fraction by LCM(2, 3, 5) = 30 to get 15 : 10 : 6. Sum = 31 parts. Each part = 930 ÷ 31 = ₹30. Largest share = 15 × 30 = ₹450."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "What number must be subtracted from each of 23, 30, 57, and 78 so that the remainders are in proportion?",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "8"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let the number be x. (23 − x)(78 − x) = (30 − x)(57 − x) ⇒ 1,794 − 101x + x² = 1,710 − 87x + x² ⇒ 84 = 14x ⇒ x = 6. Check: 17 : 24 :: 51 : 72."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "The monthly incomes of A and B are in the ratio 5 : 6 and their expenditures are in the ratio 3 : 4. If A saves ₹3,000 and B saves ₹2,000 per month, what is A’s monthly income?",
+    "options": [
+      "₹12,000",
+      "₹18,000",
+      "₹20,000",
+      "₹15,000"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let incomes be 5x and 6x. Then (5x − 3,000)/(6x − 2,000) = 3/4 ⇒ 20x − 12,000 = 18x − 6,000 ⇒ 2x = 6,000 ⇒ x = 3,000. Thus A’s income = 5 × 3,000 = ₹15,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "If A : B = 2 : 3, B : C = 4 : 5, and C : D = 6 : 7, what is the ratio A : D?",
+    "options": [
+      "12 : 35",
+      "16 : 35",
+      "15 : 28",
+      "8 : 21"
+    ],
+    "correctIndex": 1,
+    "explanation": "Multiply the ratios: A/D = (A/B) × (B/C) × (C/D) = (2/3) × (4/5) × (6/7) = 48/105 = 16/35, so A : D = 16 : 35."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "The price of a diamond is directly proportional to the square of its weight. It breaks into three pieces with weights in the ratio 2 : 3 : 5, resulting in a total value loss of ₹1,24,000. What was the original value of the diamond?",
+    "options": [
+      "₹1,80,000",
+      "₹2,00,000",
+      "₹2,40,000",
+      "₹2,50,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let total weight = 10 units, so original value ∝ 10² = 100. Broken pieces have values ∝ 2² + 3² + 5² = 4 + 9 + 25 = 38. Loss = 62 parts = ₹1,24,000 ⇒ 1 part = ₹2,000. Original value = 100 × 2,000 = ₹2,00,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "The salaries of A, B, and C are in the ratio 2 : 3 : 5. If their salaries are increased by 15%, 10%, and 20% respectively, what is the new ratio of their salaries?",
+    "options": [
+      "23 : 30 : 60",
+      "15 : 22 : 40",
+      "20 : 33 : 50",
+      "23 : 33 : 60"
+    ],
+    "correctIndex": 3,
+    "explanation": "New ratio = (2 × 115) : (3 × 110) : (5 × 120) = 230 : 330 : 600. Dividing by 10 gives 23 : 33 : 60."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "If (a + b) : (b + c) : (c + a) = 6 : 7 : 8 and a + b + c = 14, what is the value of c?",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "7"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adding all three ratios: 2(a + b + c) = (6 + 7 + 8)k = 21k. Since a + b + c = 14, 21k = 28 ⇒ k = 4/3. Thus a + b = 6 × (4/3) = 8, so c = 14 − 8 = 6."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "₹4,270 is divided among A, B, and C such that 3 times A’s share, 4 times B’s share, and 7 times C’s share are all equal. What is C’s share?",
+    "options": [
+      "₹720",
+      "₹960",
+      "₹840",
+      "₹1,470"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ratio A : B : C = 1/3 : 1/4 : 1/7. Multiplying by LCM(3, 4, 7) = 84 gives 28 : 21 : 12. Total parts = 61. C’s share = (12/61) × 4,270 = 12 × 70 = ₹840."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "What is the average of 14, 22, 29, 37, and 43?",
+    "options": [
+      "27",
+      "28",
+      "30",
+      "29"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sum = 14 + 22 + 29 + 37 + 43 = 145. Average = 145 ÷ 5 = 29."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "What is the average of the first 12 positive multiples of 5?",
+    "options": [
+      "30",
+      "32.5",
+      "35",
+      "37.5"
+    ],
+    "correctIndex": 1,
+    "explanation": "First multiple = 5, 12th multiple = 60. Since multiples form an arithmetic progression, average = (5 + 60) ÷ 2 = 32.5."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "What is the average of all odd numbers between 1 and 40?",
+    "options": [
+      "19",
+      "20.5",
+      "20",
+      "21"
+    ],
+    "correctIndex": 2,
+    "explanation": "The odd numbers from 1 to 39 form an arithmetic progression. Average = (First + Last) ÷ 2 = (1 + 39) ÷ 2 = 20."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "The average of 7 numbers is 34. If the sum of the first six numbers is 201, what is the seventh number?",
+    "options": [
+      "37",
+      "35",
+      "39",
+      "41"
+    ],
+    "correctIndex": 0,
+    "explanation": "Total sum = 7 × 34 = 238. Seventh number = 238 − 201 = 37."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "The average of 6 consecutive even numbers is 31. What is the smallest of these numbers?",
+    "options": [
+      "26",
+      "24",
+      "28",
+      "29"
+    ],
+    "correctIndex": 0,
+    "explanation": "The average lies between the 3rd and 4th even numbers, which must be 30 and 32. So the numbers are 26, 28, 30, 32, 34, 36. Smallest = 26."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "The average of 10 numbers is 18. If every number is multiplied by 3 and then 4 is added to each, what is the new average?",
+    "options": [
+      "54",
+      "56",
+      "58",
+      "66"
+    ],
+    "correctIndex": 2,
+    "explanation": "Applying the same linear transformation to every term applies it to the average: New average = (18 × 3) + 4 = 54 + 4 = 58."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "What is the average of the squares of the first 7 natural numbers?",
+    "options": [
+      "18",
+      "20",
+      "22",
+      "24"
+    ],
+    "correctIndex": 1,
+    "explanation": "Average of squares of first n natural numbers = (n + 1)(2n + 1) / 6 = (8 × 15) / 6 = 120 / 6 = 20."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "Three batches of 15, 25, and 10 trainees scored averages of 60, 72, and 80 respectively in an assessment. What is the combined average score?",
+    "options": [
+      "68",
+      "70.7",
+      "72",
+      "70"
+    ],
+    "correctIndex": 3,
+    "explanation": "Weighted sum = (15 × 60) + (25 × 72) + (10 × 80) = 900 + 1,800 + 800 = 3,500. Total trainees = 50. Combined average = 3,500 ÷ 50 = 70."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "The average weight of 12 crates increases by 2.5 kg when one crate weighing 40 kg is replaced by a new crate. What is the weight of the new crate?",
+    "options": [
+      "65 kg",
+      "68 kg",
+      "70 kg",
+      "72.5 kg"
+    ],
+    "correctIndex": 2,
+    "explanation": "Total weight increase = 12 × 2.5 = 30 kg. So the new crate weighs 40 + 30 = 70 kg."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "The average age of 24 students in a class is 15 years. When the teacher’s age is included, the average rises by 1 year. How old is the teacher?",
+    "options": [
+      "40 years",
+      "38 years",
+      "39 years",
+      "42 years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Total age of 24 students = 24 × 15 = 360. Total age including teacher = 25 × 16 = 400. Teacher’s age = 400 − 360 = 40 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "The average of 15 results is 42. The average of the first 8 results is 40 and that of the last 8 results is 45. What is the 8th result?",
+    "options": [
+      "46",
+      "48",
+      "52",
+      "50"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sum of first 8 = 320; sum of last 8 = 360; total sum of 15 = 630. The 8th result is counted twice, so 8th result = (320 + 360) − 630 = 50."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "The mean of 20 observations was found to be 65. Later, it was discovered that two observations, 38 and 47, had been misread as 83 and 74. What is the correct mean?",
+    "options": [
+      "61.8",
+      "61.4",
+      "62.4",
+      "68.6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Error = (83 + 74) − (38 + 47) = 157 − 85 = 72 too high. Correction per observation = −72 ÷ 20 = −3.6. Correct mean = 65 − 3.6 = 61.4."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A cricketer scores 68 runs in her 12th innings, raising her batting average by 2 runs. What is her average after the 12th innings?",
+    "options": [
+      "42",
+      "46",
+      "44",
+      "48"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let her previous average (after 11 innings) be x. Then 11x + 68 = 12(x + 2) ⇒ 11x + 68 = 12x + 24 ⇒ x = 44. Her new average is 44 + 2 = 46."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "The average temperature from Monday to Wednesday was 32°C, and from Tuesday to Thursday it was 35°C. If Monday’s temperature was 29°C, what was Thursday’s temperature?",
+    "options": [
+      "34°C",
+      "36°C",
+      "40°C",
+      "38°C"
+    ],
+    "correctIndex": 3,
+    "explanation": "(Tue + Wed + Thu) − (Mon + Tue + Wed) = 3 × 35 − 3 × 32 = 105 − 96 = 9°C. So Thu − Mon = 9 ⇒ Thu = 29 + 9 = 38°C."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "The average of 8 numbers is 25. The first three average 20, and the next two average 24. If the 6th number is 4 less than the 7th and 7 less than the 8th, what is the 8th number?",
+    "options": [
+      "34",
+      "27",
+      "31",
+      "36"
+    ],
+    "correctIndex": 0,
+    "explanation": "Total sum = 200. Sum of first 5 = (3 × 20) + (2 × 24) = 108. Sum of last 3 = 200 − 108 = 92. Let 6th = x; then 7th = x + 4 and 8th = x + 7. So 3x + 11 = 92 ⇒ x = 27. The 8th number = 27 + 7 = 34."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A hostel has 35 students. When 7 more students join, the total daily mess expenditure increases by ₹42, while the average expenditure per student decreases by ₹1. What was the original total daily expenditure?",
+    "options": [
+      "₹385",
+      "₹400",
+      "₹420",
+      "₹462"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let the original average per student be x. Then 42(x − 1) = 35x + 42 ⇒ 7x = 84 ⇒ x = ₹12. Original total daily expenditure = 35 × 12 = ₹420."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A bowler’s bowling average is 12.4 runs per wicket. In the next match, she takes 5 wickets for 26 runs, improving (decreasing) her average by 0.4. How many wickets had she taken before that match?",
+    "options": [
+      "80",
+      "90",
+      "95",
+      "85"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let previous wickets = w. (12.4w + 26) / (w + 5) = 12.0 ⇒ 12.4w + 26 = 12w + 60 ⇒ 0.4w = 34 ⇒ w = 85."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "The average monthly salary of all employees in a workshop is ₹8,000. The average salary of 7 technicians is ₹12,000, and that of the remaining employees is ₹6,000. How many employees work in the workshop in total?",
+    "options": [
+      "14",
+      "21",
+      "20",
+      "28"
+    ],
+    "correctIndex": 1,
+    "explanation": "By alligation, ratio of technicians to remaining employees = (8,000 − 6,000) : (12,000 − 8,000) = 2,000 : 4,000 = 1 : 2. With 7 technicians, remaining = 14. Total = 7 + 14 = 21."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "Out of four numbers, the average of the first three is 16 and the average of the last three is 15. If the last number is 18, what is the first number?",
+    "options": [
+      "15",
+      "19",
+      "21",
+      "22"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sum(1st, 2nd, 3rd) = 48 and Sum(2nd, 3rd, 4th) = 45. Subtracting gives 1st − 4th = 3. Since 4th = 18, 1st = 18 + 3 = 21."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "The average of 50 numbers is 38. If two numbers, 45 and 55, are discarded, what is the average of the remaining numbers?",
+    "options": [
+      "37.5",
+      "36.5",
+      "37",
+      "38.5"
+    ],
+    "correctIndex": 0,
+    "explanation": "Total sum = 50 × 38 = 1,900. Remaining sum = 1,900 − (45 + 55) = 1,800. Remaining count = 48. Average = 1,800 ÷ 48 = 37.5."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A lamp purchased for ₹840 is sold for ₹1,050. What is the profit percentage?",
+    "options": [
+      "25%",
+      "20%",
+      "22%",
+      "30%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Profit = 1,050 − 840 = ₹210. Profit % = (210 ÷ 840) × 100 = 25%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "An article costing ₹1,600 is sold at a loss of 15%. What is its selling price?",
+    "options": [
+      "₹1,320",
+      "₹1,380",
+      "₹1,360",
+      "₹1,440"
+    ],
+    "correctIndex": 2,
+    "explanation": "Loss = 15% of 1,600 = ₹240. Selling price = 1,600 − 240 = ₹1,360."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A backpack with a marked price of ₹2,400 is sold at a 30% discount. What is its selling price?",
+    "options": [
+      "₹1,620",
+      "₹1,680",
+      "₹1,700",
+      "₹1,720"
+    ],
+    "correctIndex": 1,
+    "explanation": "Discount = 30% of 2,400 = ₹720. Selling price = 2,400 − 720 = ₹1,680."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "By selling a watch for ₹920, a shopkeeper earns a 15% profit. What was the cost price?",
+    "options": [
+      "₹780",
+      "₹820",
+      "₹850",
+      "₹800"
+    ],
+    "correctIndex": 3,
+    "explanation": "1.15 × CP = 920 ⇒ CP = 920 ÷ 1.15 = ₹800."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A pair of shoes marked at ₹1,500 is sold for ₹1,275. What is the discount percentage?",
+    "options": [
+      "12%",
+      "18%",
+      "15%",
+      "20%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Discount = 1,500 − 1,275 = ₹225. Discount % = (225 ÷ 1,500) × 100 = 15%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "If the cost price of 20 notebooks equals the selling price of 25 notebooks, what is the loss percentage?",
+    "options": [
+      "20%",
+      "16.67%",
+      "25%",
+      "30%"
+    ],
+    "correctIndex": 0,
+    "explanation": "SP/CP = 20/25 = 4/5. Loss = 1/5 = 20%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "By selling an item, a merchant makes a profit equal to 20% of the selling price. What is the profit percentage on cost price?",
+    "options": [
+      "20%",
+      "22.5%",
+      "30%",
+      "25%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let SP = 100. Profit = 20, so CP = 100 − 20 = 80. Profit % on CP = (20 ÷ 80) × 100 = 25%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "Two successive discounts of 25% and 20% are equivalent to a single discount of:",
+    "options": [
+      "35%",
+      "40%",
+      "42%",
+      "45%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Net factor = 0.75 × 0.80 = 0.60. Equivalent single discount = (1 − 0.60) × 100 = 40%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A trader marks his goods 50% above cost price and offers a 30% discount. What is his net profit or loss percentage?",
+    "options": [
+      "5% loss",
+      "5% profit",
+      "10% profit",
+      "20% profit"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let CP = 100. Marked price = 150. Selling price = 150 × 0.70 = 105. Net result = 5% profit."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "An article is sold at a profit of 15%. Had it been sold for ₹120 more, the profit would have been 23%. What is the cost price?",
+    "options": [
+      "₹1,200",
+      "₹1,400",
+      "₹1,800",
+      "₹1,500"
+    ],
+    "correctIndex": 3,
+    "explanation": "Change in profit % = 23% − 15% = 8%. So 8% of CP = ₹120 ⇒ CP = 120 ÷ 0.08 = ₹1,500."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "What single discount is equivalent to three successive discounts of 10%, 20%, and 25%?",
+    "options": [
+      "46%",
+      "45%",
+      "48%",
+      "55%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Net factor = 0.90 × 0.80 × 0.75 = 0.54. Equivalent single discount = (1 − 0.54) × 100 = 46%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A fruit vendor buys 5 oranges for ₹4 and sells 4 oranges for ₹5. What is the profit percentage?",
+    "options": [
+      "25%",
+      "45%",
+      "56.25%",
+      "50%"
+    ],
+    "correctIndex": 2,
+    "explanation": "CP per orange = 4/5 = ₹0.80. SP per orange = 5/4 = ₹1.25. Profit % = (0.45 ÷ 0.80) × 100 = 56.25%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A toy is sold for ₹119, and the profit percentage is numerically equal to its cost price in rupees. What is the cost price?",
+    "options": [
+      "₹60",
+      "₹65",
+      "₹75",
+      "₹70"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let CP = x. Then SP = x + x²/100 = 119 ⇒ x² + 100x − 11,900 = 0 ⇒ (x + 170)(x − 70) = 0 ⇒ x = ₹70. (Check: 70% of 70 is 49; 70 + 49 = 119.)"
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A shirt with a marked price of ₹1,000 is sold for ₹680 after two successive discounts. If the first discount is 20%, what is the second discount rate?",
+    "options": [
+      "10%",
+      "15%",
+      "12%",
+      "16%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Price after first 20% discount = 1,000 × 0.80 = ₹800. Second discount amount = 800 − 680 = ₹120. Second discount % = (120 ÷ 800) × 100 = 15%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A dishonest trader marks his goods 20% above cost price and also uses a weight of 800 g instead of 1 kg. What is his actual profit percentage?",
+    "options": [
+      "40%",
+      "45%",
+      "50%",
+      "48%"
+    ],
+    "correctIndex": 2,
+    "explanation": "For 800 g (cost = 80 units for CP = 100/kg), he charges the marked price of 1 kg = 120 units. Profit = 120 − 80 = 40. Actual profit % = (40 ÷ 80) × 100 = 50%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A store offers a \"Buy 3, Get 1 Free\" deal along with an additional 10% cash discount on the billed amount. What is the effective total discount percentage?",
+    "options": [
+      "32.5%",
+      "30%",
+      "35%",
+      "37.5%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pay fraction for \"Buy 3, Get 1 Free\" = 3/4 = 0.75. After an extra 10% discount, effective pay fraction = 0.75 × 0.90 = 0.675. Effective discount = (1 − 0.675) × 100 = 32.5%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "An article is sold at a 20% profit. If both its cost price and selling price were ₹100 less, the profit would have been 25%. What is the original cost price?",
+    "options": [
+      "₹500",
+      "₹400",
+      "₹450",
+      "₹600"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let CP = x, SP = 1.2x. New condition: (1.2x − 100) = 1.25(x − 100) ⇒ 1.2x − 100 = 1.25x − 125 ⇒ 0.05x = 25 ⇒ x = ₹500."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A dealer sells two lamps for ₹1,200 each, gaining 20% on one and losing 20% on the other. What is the overall profit or loss in rupees?",
+    "options": [
+      "No profit, no loss",
+      "₹48 loss",
+      "₹100 loss",
+      "₹120 loss"
+    ],
+    "correctIndex": 2,
+    "explanation": "CP of first lamp = 1,200 ÷ 1.20 = ₹1,000. CP of second lamp = 1,200 ÷ 0.80 = ₹1,500. Total CP = ₹2,500, total SP = ₹2,400. Net result = ₹100 loss."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A shopkeeper marks a mixer 25% above its cost price and sells it after allowing a 12% discount, earning a profit of ₹80. What is the marked price?",
+    "options": [
+      "₹800",
+      "₹1,000",
+      "₹960",
+      "₹1,100"
+    ],
+    "correctIndex": 1,
+    "explanation": "SP = 1.25 × 0.88 × CP = 1.10 × CP. Profit = 0.10 × CP = ₹80 ⇒ CP = ₹800. Marked price = 1.25 × 800 = ₹1,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A merchant sells one-third of a consignment at a 15% profit and another one-third at a 20% profit. At what loss percentage should he sell the remaining one-third to achieve an overall profit of 5%?",
+    "options": [
+      "10%",
+      "15%",
+      "25%",
+      "20%"
+    ],
+    "correctIndex": 3,
+    "explanation": "For three equal parts, average profit = (15% + 20% − x%) ÷ 3 = 5% ⇒ 35 − x = 15 ⇒ x = 20% loss."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "What is the simple interest on ₹7,500 at 6% per annum for 3 years?",
+    "options": [
+      "₹1,200",
+      "₹1,300",
+      "₹1,350",
+      "₹1,450"
+    ],
+    "correctIndex": 2,
+    "explanation": "SI = (P × R × T) / 100 = (7,500 × 6 × 3) / 100 = 75 × 18 = ₹1,350."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "In how many years will ₹4,200 earn ₹1,260 as simple interest at 7.5% per annum?",
+    "options": [
+      "4 years",
+      "3 years",
+      "5 years",
+      "6 years"
+    ],
+    "correctIndex": 0,
+    "explanation": "T = (SI × 100) / (P × R) = (1,260 × 100) / (4,200 × 7.5) = 126,000 / 31,500 = 4 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "At what annual rate of simple interest will ₹2,800 yield ₹560 in 4 years?",
+    "options": [
+      "4%",
+      "6%",
+      "6.5%",
+      "5%"
+    ],
+    "correctIndex": 3,
+    "explanation": "R = (SI × 100) / (P × T) = (560 × 100) / (2,800 × 4) = 5%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "What will ₹6,400 amount to in 2 years at 9% per annum simple interest?",
+    "options": [
+      "₹7,452",
+      "₹7,552",
+      "₹7,600",
+      "₹7,650"
+    ],
+    "correctIndex": 1,
+    "explanation": "SI = (6,400 × 9 × 2) / 100 = ₹1,152. Total amount = 6,400 + 1,152 = ₹7,552."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "What is the compound interest on ₹5,000 at 8% per annum compounded annually for 2 years?",
+    "options": [
+      "₹800",
+      "₹832",
+      "₹816",
+      "₹848"
+    ],
+    "correctIndex": 1,
+    "explanation": "Amount = 5,000 × (1.08)² = 5,000 × 1.1664 = ₹5,832. CI = 5,832 − 5,000 = ₹832."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "At what rate of simple interest per annum will a sum of money triple itself in 16 years?",
+    "options": [
+      "10%",
+      "15%",
+      "18.75%",
+      "12.5%"
+    ],
+    "correctIndex": 3,
+    "explanation": "To triple, interest must equal 2P. So (P × R × 16) / 100 = 2P ⇒ R = 200 ÷ 16 = 12.5%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "What principal will earn ₹960 as simple interest in 3 years at 8% per annum?",
+    "options": [
+      "₹4,000",
+      "₹3,600",
+      "₹3,800",
+      "₹4,200"
+    ],
+    "correctIndex": 0,
+    "explanation": "P = (SI × 100) / (R × T) = (960 × 100) / (8 × 3) = ₹4,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "The difference between compound interest (compounded annually) and simple interest on a sum for 2 years at 12% per annum is ₹180. What is the sum?",
+    "options": [
+      "₹10,000",
+      "₹12,000",
+      "₹12,500",
+      "₹15,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "For 2 years, CI − SI = P(R/100)² ⇒ 180 = P × (144/10,000) ⇒ P = (180 × 10,000) ÷ 144 = ₹12,500."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "What is the compound interest on ₹16,000 for 9 months at 20% per annum, compounded quarterly?",
+    "options": [
+      "₹2,400",
+      "₹2,480",
+      "₹2,600",
+      "₹2,522"
+    ],
+    "correctIndex": 3,
+    "explanation": "Quarterly rate = 20% ÷ 4 = 5%. Number of quarters = 9 ÷ 3 = 3. Amount = 16,000 × (1.05)³ = 16,000 × 1.157625 = ₹18,522. CI = 18,522 − 16,000 = ₹2,522."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "At simple interest, a sum amounts to ₹6,200 in 3 years and ₹7,000 in 5 years. What is the annual rate of interest?",
+    "options": [
+      "6%",
+      "8%",
+      "7.5%",
+      "10%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Interest for 2 years = 7,000 − 6,200 = ₹800, so annual interest = ₹400. Principal = 6,200 − (3 × 400) = ₹5,000. Rate = (400 ÷ 5,000) × 100 = 8%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "What is the effective annual rate of interest corresponding to a nominal rate of 12% per annum compounded half-yearly?",
+    "options": [
+      "12%",
+      "12.24%",
+      "12.36%",
+      "12.5%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Half-yearly rate = 6%. Effective annual rate = (1.06)² − 1 = 1.1236 − 1 = 0.1236 = 12.36%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A sum of money triples itself in 6 years at compound interest. In how many years will it become 27 times itself at the same rate?",
+    "options": [
+      "18 years",
+      "12 years",
+      "16 years",
+      "24 years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Since 27 = 3³ and each tripling takes 6 years at compound interest, becoming 27 times takes 3 × 6 = 18 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "The compound interest on a sum at 10% per annum for 2 years (compounded annually) is ₹630. What is the simple interest on the same sum at the same rate for 3 years?",
+    "options": [
+      "₹900",
+      "₹840",
+      "₹870",
+      "₹945"
+    ],
+    "correctIndex": 0,
+    "explanation": "For 2 years at 10% CI, net rate = 21%. So 0.21P = 630 ⇒ P = ₹3,000. Simple interest for 3 years = (3,000 × 10 × 3) ÷ 100 = ₹900."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "The simple interest on ₹4,000 exceeds the simple interest on ₹2,800 by ₹480 in 4 years at the same rate. What is the rate of interest per annum?",
+    "options": [
+      "8%",
+      "9%",
+      "10%",
+      "12%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Difference in principals = 4,000 − 2,800 = ₹1,200. (1,200 × R × 4) / 100 = 480 ⇒ 48R = 480 ⇒ R = 10%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "The difference between compound interest (compounded annually) and simple interest on a sum at 20% per annum for 3 years is ₹640. What is the principal?",
+    "options": [
+      "₹4,500",
+      "₹5,000",
+      "₹5,500",
+      "₹6,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "For 3 years, CI − SI = P[3(R/100)² + (R/100)³] = P[3(0.04) + 0.008] = 0.128P. So P = 640 ÷ 0.128 = ₹5,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "₹15,600 is divided into two parts such that the simple interest on the first part at 10% p.a. for 3 years equals the simple interest on the second part at 12% p.a. for 4 years. What is the first part?",
+    "options": [
+      "₹6,000",
+      "₹8,400",
+      "₹10,000",
+      "₹9,600"
+    ],
+    "correctIndex": 3,
+    "explanation": "30% of P₁ = 48% of P₂ ⇒ P₁ : P₂ = 48 : 30 = 8 : 5. Total parts = 13. First part = (8/13) × 15,600 = 8 × 1,200 = ₹9,600."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A loan is repaid in two equal annual instalments of ₹1,210 each at 10% per annum compound interest. What was the original loan amount?",
+    "options": [
+      "₹2,000",
+      "₹2,150",
+      "₹2,100",
+      "₹2,200"
+    ],
+    "correctIndex": 2,
+    "explanation": "Present value of instalments = 1,210/1.1 + 1,210/(1.1)² = 1,100 + 1,000 = ₹2,100."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "What is the difference between the compound interest on ₹10,000 for 1 year at 16% per annum when compounded half-yearly versus compounded annually?",
+    "options": [
+      "₹64",
+      "₹48",
+      "₹56",
+      "₹80"
+    ],
+    "correctIndex": 0,
+    "explanation": "Annual compounding = 16% of 10,000 = ₹1,600. Half-yearly compounding = (1.08² − 1) × 10,000 = 16.64% = ₹1,664. Difference = ₹64."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "On a certain sum at compound interest (compounded annually), the interest earned in the 2nd year is ₹660 and in the 3rd year is ₹726. What is the principal?",
+    "options": [
+      "₹5,500",
+      "₹6,200",
+      "₹6,600",
+      "₹6,000"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rate = (726 − 660) ÷ 660 = 66 ÷ 660 = 10%. Thus 1st year’s interest = 660 ÷ 1.10 = ₹600. Since 10% of P = 600, P = ₹6,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "What is the compound interest on ₹8,000 for 2 years if the annual interest rate is 5% in the first year and 10% in the second year?",
+    "options": [
+      "₹1,200",
+      "₹1,240",
+      "₹1,220",
+      "₹1,280"
+    ],
+    "correctIndex": 1,
+    "explanation": "Amount = 8,000 × 1.05 × 1.10 = 8,400 × 1.10 = ₹9,240. CI = 9,240 − 8,000 = ₹1,240."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "P can finish a task in 18 days and Q can finish it in 9 days. Working together, how many days will they take?",
+    "options": [
+      "5 days",
+      "6 days",
+      "7 days",
+      "9 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "Combined rate = 1/18 + 1/9 = 3/18 = 1/6 job/day. Time = 6 days."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "If 15 workers can paint a building in 16 days, how many days will 20 workers take working at the same rate?",
+    "options": [
+      "10 days",
+      "14 days",
+      "18 days",
+      "12 days"
+    ],
+    "correctIndex": 3,
+    "explanation": "Total work = 15 × 16 = 240 worker-days. With 20 workers, time = 240 ÷ 20 = 12 days."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "Inlet pipe A fills a tank in 6 hours, while outlet pipe B empties it in 10 hours. If both are opened together, in how many hours will the empty tank fill?",
+    "options": [
+      "15 hours",
+      "12 hours",
+      "14 hours",
+      "16 hours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Net fill rate = 1/6 − 1/10 = (5 − 3)/30 = 2/30 = 1/15 tank/hour. Time = 15 hours."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A, B, and C can complete a piece of work independently in 10, 15, and 30 days respectively. Working together, in how many days will they finish it?",
+    "options": [
+      "4 days",
+      "6 days",
+      "5 days",
+      "8 days"
+    ],
+    "correctIndex": 2,
+    "explanation": "Combined rate = 1/10 + 1/15 + 1/30 = (3 + 2 + 1)/30 = 6/30 = 1/5 job/day. Time = 5 days."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A and B together can finish a project in 8 days. If A alone can finish it in 12 days, how long will B alone take?",
+    "options": [
+      "16 days",
+      "20 days",
+      "28 days",
+      "24 days"
+    ],
+    "correctIndex": 3,
+    "explanation": "B’s rate = 1/8 − 1/12 = (3 − 2)/24 = 1/24 job/day. So B alone takes 24 days."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A tap fills 3/5 of a cistern in 12 minutes. How long will it take to fill the entire cistern at the same rate?",
+    "options": [
+      "16 minutes",
+      "20 minutes",
+      "18 minutes",
+      "24 minutes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Time to fill 1/5 of the cistern = 12 ÷ 3 = 4 minutes. Full cistern (5/5) = 5 × 4 = 20 minutes."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A and B can complete a task in 10 days, B and C in 12 days, and C and A in 15 days. In how many days can A alone complete the task?",
+    "options": [
+      "16 days",
+      "20 days",
+      "24 days",
+      "30 days"
+    ],
+    "correctIndex": 2,
+    "explanation": "Combined rate of (A+B), (B+C), (C+A) = 1/10 + 1/12 + 1/15 = 15/60 = 1/4. So A + B + C = 1/8. Subtracting (B+C) = 1/12 gives A = 1/24 job/day ⇒ 24 days."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A can do a job in 16 days and B in 24 days. They work together for 4 days, and then A leaves. How many more days will B take to finish the remaining job?",
+    "options": [
+      "14 days",
+      "10 days",
+      "12 days",
+      "16 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "Work done in 4 days = 4 × (1/16 + 1/24) = 4 × (5/48) = 5/12. Remaining work = 7/12. At 1/24 per day, B needs (7/12) ÷ (1/24) = 14 more days."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A is thrice as efficient as B and therefore finishes a piece of work in 24 days less than B. In how many days can they finish it working together?",
+    "options": [
+      "9 days",
+      "6 days",
+      "8 days",
+      "12 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "Efficiency ratio A : B = 3 : 1, so time ratio = 1 : 3. Difference of 2 parts = 24 days ⇒ A takes 12 days and B takes 36 days. Together = (12 × 36) ÷ (12 + 36) = 9 days."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "18 workers can complete a contract in 20 days. After working for 8 days, 6 workers quit. In how many more days will the remaining workers finish the contract?",
+    "options": [
+      "12 days",
+      "15 days",
+      "18 days",
+      "24 days"
+    ],
+    "correctIndex": 2,
+    "explanation": "Remaining work = 18 × (20 − 8) = 216 worker-days. With 18 − 6 = 12 workers remaining, extra days needed = 216 ÷ 12 = 18 days."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "Two pipes can fill a tank in 15 minutes and 20 minutes respectively, while a drain pipe empties a full tank in 30 minutes. If all three are opened together, how long will it take to fill the tank?",
+    "options": [
+      "10 minutes",
+      "12 minutes",
+      "14 minutes",
+      "15 minutes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Net rate per minute = 1/15 + 1/20 − 1/30 = (4 + 3 − 2)/60 = 5/60 = 1/12. So the tank fills in 12 minutes."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A pump can fill an empty tank in 10 hours, but due to a leak at the bottom it takes 15 hours to fill. In how many hours can the leak alone empty a full tank?",
+    "options": [
+      "20 hours",
+      "25 hours",
+      "35 hours",
+      "30 hours"
+    ],
+    "correctIndex": 3,
+    "explanation": "Leak’s emptying rate = 1/10 − 1/15 = (3 − 2)/30 = 1/30 tank/hour. So the leak alone empties the full tank in 30 hours."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "If 4 men or 6 women can complete a piece of work in 16 days, in how many days can 2 men and 9 women complete it together?",
+    "options": [
+      "6 days",
+      "10 days",
+      "8 days",
+      "12 days"
+    ],
+    "correctIndex": 2,
+    "explanation": "1 man = 1/64 job/day; 1 woman = 1/96 job/day. Combined rate of 2 men + 9 women = 2/64 + 9/96 = 1/32 + 3/32 = 4/32 = 1/8 job/day ⇒ 8 days."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A can do a job in 8 days and B in 12 days. With the help of C, they finish it in 4 days and earn ₹2,400 in total. What is C’s share?",
+    "options": [
+      "₹400",
+      "₹300",
+      "₹600",
+      "₹800"
+    ],
+    "correctIndex": 0,
+    "explanation": "C’s 1-day work = 1/4 − 1/8 − 1/12 = (6 − 3 − 2)/24 = 1/24. In 4 days C does 4/24 = 1/6 of the work. C’s share = (1/6) × 2,400 = ₹400."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A can finish a task in 12 days and B in 16 days. If they work on alternate days starting with A, in how many days will the task be completed?",
+    "options": [
+      "13 1/2 days",
+      "14 days",
+      "13 1/3 days",
+      "13 2/3 days"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let total work = LCM(12, 16) = 48 units. A does 4 units/day, B does 3 units/day. In 1 cycle (2 days) they do 7 units. After 6 cycles (12 days): 42 units done. Day 13 (A): 46 units done. Remaining 2 units take B 2/3 day. Total = 13 2/3 days."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "2 men and 3 women can complete a piece of work in 10 days, while 4 men and 4 women can complete the same work in 6 days. In how many days can 2 men and 1 woman finish it?",
+    "options": [
+      "12 days",
+      "15 days",
+      "16 days",
+      "18 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "10(2M + 3W) = 6(4M + 4W) ⇒ 20M + 30W = 24M + 24W ⇒ 6W = 4M ⇒ M : W = 3 : 2. Total work = 10 × (2×3 + 3×2) = 120 units. Daily rate of 2M + 1W = 6 + 2 = 8 units ⇒ 120 ÷ 8 = 15 days."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A, B, and C can complete a job in 10, 15, and 20 days respectively. They all start together, but A leaves after 2 days and B leaves 2 days before completion. In how many days in total is the job finished?",
+    "options": [
+      "7 days",
+      "8 days",
+      "9 days",
+      "10 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let total work = LCM(10, 15, 20) = 60 units (rates: A=6, B=4, C=3). Let total days = T. Then A works 2 days, B works (T − 2) days, and C works T days: 2(6) + (T − 2)(4) + T(3) = 60 ⇒ 7T + 4 = 60 ⇒ 7T = 56 ⇒ T = 8 days."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "Pipes A and B can fill a cistern in 15 minutes and 20 minutes respectively. Both are opened simultaneously, and B is closed after some time so that the cistern is completely filled in exactly 12 minutes. After how many minutes was B closed?",
+    "options": [
+      "3 minutes",
+      "5 minutes",
+      "6 minutes",
+      "4 minutes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pipe A runs the entire 12 minutes, filling 12/15 = 4/5 of the cistern. Pipe B must fill the remaining 1/5. At 1/20 per minute, B runs for (1/5) ÷ (1/20) = 4 minutes."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A alone takes 4 days more than A and B working together to finish a job, while B alone takes 9 days more than A and B working together. In how many days can A and B finish the job together?",
+    "options": [
+      "6 days",
+      "5 days",
+      "6.5 days",
+      "8 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "If A alone takes (t + a) days and B alone takes (t + b) days, where t is their combined time, then t = √(a × b) = √(4 × 9) = √36 = 6 days. (Check: 1/10 + 1/15 = 1/6.)"
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "Two inlet pipes A and B fill a tank in 20 minutes and 30 minutes respectively, while a leak drains water at 4 litres per minute. When all three operate together, the tank fills in 15 minutes. What is the capacity of the tank?",
+    "options": [
+      "180 litres",
+      "200 litres",
+      "240 litres",
+      "300 litres"
+    ],
+    "correctIndex": 2,
+    "explanation": "Leak rate = 1/20 + 1/30 − 1/15 = (3 + 2 − 4)/60 = 1/60 tank/minute. So the leak empties the full tank in 60 minutes. Capacity = 60 × 4 = 240 litres."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "Convert a speed of 25 m/s into km/h.",
+    "options": [
+      "72 km/h",
+      "80 km/h",
+      "96 km/h",
+      "90 km/h"
+    ],
+    "correctIndex": 3,
+    "explanation": "To convert m/s to km/h, multiply by 18/5: 25 × (18/5) = 5 × 18 = 90 km/h."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A 280-metre-long train runs at 126 km/h. How long does it take to cross an electric pole?",
+    "options": [
+      "6 seconds",
+      "8 seconds",
+      "9 seconds",
+      "10 seconds"
+    ],
+    "correctIndex": 1,
+    "explanation": "Speed = 126 × (5/18) = 35 m/s. Time = Distance ÷ Speed = 280 ÷ 35 = 8 seconds."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A boat’s speed in still water is 15 km/h and the stream flows at 3 km/h. How long will it take to travel 60 km upstream?",
+    "options": [
+      "3.33 hours",
+      "4 hours",
+      "5 hours",
+      "6 hours"
+    ],
+    "correctIndex": 2,
+    "explanation": "Upstream speed = 15 − 3 = 12 km/h. Time = 60 ÷ 12 = 5 hours."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A cyclist rides from town P to town Q at 30 km/h and returns along the same route at 45 km/h. What is the average speed for the entire round trip?",
+    "options": [
+      "36 km/h",
+      "35 km/h",
+      "37.5 km/h",
+      "38 km/h"
+    ],
+    "correctIndex": 0,
+    "explanation": "For equal distances, average speed = 2ab ÷ (a + b) = (2 × 30 × 45) ÷ (30 + 45) = 2,700 ÷ 75 = 36 km/h."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A 150-metre-long train running at 72 km/h crosses a 250-metre-long bridge. How much time does it take?",
+    "options": [
+      "20 seconds",
+      "15 seconds",
+      "18 seconds",
+      "25 seconds"
+    ],
+    "correctIndex": 0,
+    "explanation": "Speed = 72 × (5/18) = 20 m/s. Total distance = 150 + 250 = 400 m. Time = 400 ÷ 20 = 20 seconds."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A truck covers 480 km in 6 hours. How much distance will it cover in 4.5 hours at the same speed?",
+    "options": [
+      "320 km",
+      "340 km",
+      "360 km",
+      "380 km"
+    ],
+    "correctIndex": 2,
+    "explanation": "Speed = 480 ÷ 6 = 80 km/h. Distance in 4.5 hours = 80 × 4.5 = 360 km."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "Two trains of lengths 200 m and 160 m travel in the same direction on parallel tracks at 90 km/h and 54 km/h respectively. How long does the faster train take to completely overtake the slower train?",
+    "options": [
+      "24 seconds",
+      "36 seconds",
+      "30 seconds",
+      "40 seconds"
+    ],
+    "correctIndex": 1,
+    "explanation": "Relative speed = 90 − 54 = 36 km/h = 36 × (5/18) = 10 m/s. Total distance = 200 + 160 = 360 m. Time = 360 ÷ 10 = 36 seconds."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A boat travels 48 km downstream in 4 hours and 24 km upstream in 4 hours. What is the speed of the stream?",
+    "options": [
+      "2 km/h",
+      "4 km/h",
+      "6 km/h",
+      "3 km/h"
+    ],
+    "correctIndex": 3,
+    "explanation": "Downstream speed = 48 ÷ 4 = 12 km/h; upstream speed = 24 ÷ 4 = 6 km/h. Stream speed = (12 − 6) ÷ 2 = 3 km/h."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "Walking at 5/6 of his usual speed, a commuter reaches his station 12 minutes late. What is his usual travel time?",
+    "options": [
+      "48 minutes",
+      "50 minutes",
+      "60 minutes",
+      "72 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation": "At 5/6 speed, time becomes 6/5 of usual time — an extra 1/5 of usual time. Since (1/5)t = 12 minutes, usual time t = 60 minutes."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "If a student cycles to college at 12 km/h, she arrives 10 minutes early; if she cycles at 8 km/h, she arrives 15 minutes late. What is the distance to her college?",
+    "options": [
+      "10 km",
+      "8 km",
+      "9 km",
+      "12 km"
+    ],
+    "correctIndex": 0,
+    "explanation": "Time difference = 10 + 15 = 25 minutes = 5/12 hour. D(1/8 − 1/12) = 5/12 ⇒ D(1/24) = 5/12 ⇒ D = 10 km."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "Excluding stoppages, a coach averages 75 km/h; including stoppages, it averages 60 km/h. For how many minutes per hour does the coach stop?",
+    "options": [
+      "10 minutes",
+      "15 minutes",
+      "20 minutes",
+      "12 minutes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because of stops, the coach covers 15 km less each hour. Time to travel 15 km at 75 km/h = (15 ÷ 75) × 60 = 12 minutes."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "Two cities P and Q are 360 km apart. Car A leaves P for Q at 60 km/h. One hour later, Car B leaves Q for P at 40 km/h. How many hours after Car A departs do they meet?",
+    "options": [
+      "3 hours",
+      "4 hours",
+      "3.5 hours",
+      "4.5 hours"
+    ],
+    "correctIndex": 1,
+    "explanation": "In the first hour, Car A covers 60 km, leaving 300 km between them. Relative speed = 60 + 40 = 100 km/h. Time to meet = 300 ÷ 100 = 3 more hours. Total = 1 + 3 = 4 hours."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A train crosses a 240-metre platform in 22 seconds and passes a stationary pole in 10 seconds. What is the speed of the train in km/h?",
+    "options": [
+      "60 km/h",
+      "72 km/h",
+      "64 km/h",
+      "80 km/h"
+    ],
+    "correctIndex": 1,
+    "explanation": "Extra time to cover the 240 m platform = 22 − 10 = 12 seconds. Speed = 240 ÷ 12 = 20 m/s = 20 × (18/5) = 72 km/h."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A motorboat can row at 12 km/h in still water and the stream flows at 4 km/h. If it takes 6 hours in total to go to a place and return to the starting point, how far away is the place?",
+    "options": [
+      "24 km",
+      "28 km",
+      "36 km",
+      "32 km"
+    ],
+    "correctIndex": 3,
+    "explanation": "Downstream speed = 16 km/h, upstream speed = 8 km/h. Let distance = d. d/16 + d/8 = 6 ⇒ 3d/16 = 6 ⇒ d = 32 km."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "Two runners start simultaneously from the same point on a 1,200-metre circular track, running in the same direction at 6 m/s and 4 m/s. After how many minutes will they next meet at the starting point?",
+    "options": [
+      "10 minutes",
+      "5 minutes",
+      "8 minutes",
+      "12 minutes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Time for one lap: Runner A = 1,200 ÷ 6 = 200 s; Runner B = 1,200 ÷ 4 = 300 s. They next meet at the starting point at LCM(200, 300) = 600 seconds = 10 minutes."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "In a 400-metre race, Arjun beats Vikram by 40 metres or 8 seconds. How much time does Arjun take to finish the race?",
+    "options": [
+      "68 seconds",
+      "76 seconds",
+      "72 seconds",
+      "80 seconds"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vikram covers the remaining 40 m in 8 seconds, so Vikram’s speed = 40 ÷ 8 = 5 m/s. Vikram’s total time = 400 ÷ 5 = 80 s. Arjun finishes 8 s earlier, in 72 seconds."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A train passes two men walking in the same direction as the train at 4 km/h and 6 km/h in 9 seconds and 10 seconds respectively. What is the speed of the train?",
+    "options": [
+      "20 km/h",
+      "22 km/h",
+      "28 km/h",
+      "24 km/h"
+    ],
+    "correctIndex": 3,
+    "explanation": "Since the train’s length is constant: (S − 4) × 9 = (S − 6) × 10 ⇒ 9S − 36 = 10S − 60 ⇒ S = 24 km/h."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A boat takes 10 hours to travel 30 km upstream and 44 km downstream. It takes 13 hours to travel 40 km upstream and 55 km downstream. What is the speed of the boat in still water?",
+    "options": [
+      "6 km/h",
+      "8 km/h",
+      "7 km/h",
+      "9 km/h"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let 1/U = x and 1/D = y: 30x + 44y = 10 and 40x + 55y = 13. Solving gives x = 1/5 (U = 5 km/h) and y = 1/11 (D = 11 km/h). Still-water speed = (11 + 5) ÷ 2 = 8 km/h."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A traveller covers a 300 km journey in three legs: 150 km at 50 km/h, 100 km at 40 km/h, and the final 50 km at 25 km/h. What is the average speed for the entire journey?",
+    "options": [
+      "36 km/h",
+      "38.3 km/h",
+      "40 km/h",
+      "42 km/h"
+    ],
+    "correctIndex": 2,
+    "explanation": "Times: 150/50 = 3 h, 100/40 = 2.5 h, 50/25 = 2 h. Total time = 7.5 h. Average speed = 300 ÷ 7.5 = 40 km/h."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A thief steals a car at 2:00 PM and drives away at 30 km/h. The theft is discovered at 2:30 PM, and police pursue at 40 km/h. At what distance from the starting point will the police catch the thief?",
+    "options": [
+      "60 km",
+      "45 km",
+      "50 km",
+      "75 km"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 30 minutes (0.5 h), the thief gets a head start of 30 × 0.5 = 15 km. Relative speed = 40 − 30 = 10 km/h. Chase time = 15 ÷ 10 = 1.5 hours. Distance = 40 × 1.5 = 60 km."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A 50-litre mixture contains milk and water in the ratio 3 : 2. How much water must be added to change the ratio to 3 : 4?",
+    "options": [
+      "20 litres",
+      "15 litres",
+      "25 litres",
+      "30 litres"
+    ],
+    "correctIndex": 0,
+    "explanation": "Milk = (3/5) × 50 = 30 L; water = 20 L. For ratio 3 : 4 with 30 L milk, water must be 40 L. Water to add = 40 − 20 = 20 litres."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "In what ratio must sugar at ₹36/kg be mixed with sugar at ₹48/kg to produce a mixture worth ₹41/kg?",
+    "options": [
+      "5 : 7",
+      "3 : 4",
+      "7 : 5",
+      "4 : 3"
+    ],
+    "correctIndex": 2,
+    "explanation": "By alligation: (48 − 41) : (41 − 36) = 7 : 5."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "20 litres of a 30% alcohol solution is mixed with 30 litres of a 50% alcohol solution. What is the concentration of alcohol in the resulting mixture?",
+    "options": [
+      "38%",
+      "42%",
+      "40%",
+      "45%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total alcohol = (20 × 0.30) + (30 × 0.50) = 6 + 15 = 21 L. Total volume = 50 L. Concentration = (21 ÷ 50) × 100 = 42%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "If 10 litres of pure water is added to 40 litres of a 10% salt solution, what is the new salt concentration?",
+    "options": [
+      "7%",
+      "7.5%",
+      "9%",
+      "8%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Salt amount = 10% of 40 = 4 L. New total volume = 40 + 10 = 50 L. New concentration = (4 ÷ 50) × 100 = 8%."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "In what ratio must water be mixed with milk so that selling the mixture at the cost price of pure milk gives a 20% profit?",
+    "options": [
+      "1 : 4",
+      "1 : 6",
+      "1 : 5",
+      "2 : 5"
+    ],
+    "correctIndex": 2,
+    "explanation": "Since water is free, water represents the 20% profit on 100% milk. Water : Milk = 20 : 100 = 1 : 5."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A 60-litre container holds juice and water in the ratio 5 : 1. If 10 litres of pure juice are added, what is the new ratio of juice to water?",
+    "options": [
+      "6 : 1",
+      "5 : 2",
+      "7 : 1",
+      "11 : 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Initially juice = 50 L, water = 10 L. After adding 10 L juice: 60 L juice and 10 L water ⇒ ratio = 6 : 1."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "How many litres of water must be evaporated from 80 litres of a 15% sugar solution to make it a 25% sugar solution?",
+    "options": [
+      "24 litres",
+      "30 litres",
+      "40 litres",
+      "32 litres"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sugar remains constant = 15% of 80 = 12 L. For 25% concentration, total volume = 12 ÷ 0.25 = 48 L. Water to evaporate = 80 − 48 = 32 litres."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "Jar A has acid and water in the ratio 5 : 3, and Jar B has them in the ratio 2 : 3. In what ratio must liquids from A and B be mixed to get a 1 : 1 mixture?",
+    "options": [
+      "3 : 4",
+      "4 : 5",
+      "5 : 4",
+      "5 : 6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Acid fractions: A = 5/8, B = 2/5, Target = 1/2. By alligation: (1/2 − 2/5) : (5/8 − 1/2) = 1/10 : 1/8 = 8 : 10 = 4 : 5."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "In what ratio should coffee costing ₹120/kg be mixed with coffee costing ₹90/kg so that selling the blend at ₹121/kg earns a 10% profit?",
+    "options": [
+      "1 : 2",
+      "2 : 1",
+      "3 : 2",
+      "5 : 3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cost price of mixture = 121 ÷ 1.10 = ₹110/kg. By alligation, ratio of ₹120/kg to ₹90/kg = (110 − 90) : (120 − 110) = 20 : 10 = 2 : 1."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A cask holds 80 litres of pure milk. 8 litres of milk is removed and replaced with water, and this process is repeated once more. How much milk remains in the cask?",
+    "options": [
+      "64 litres",
+      "65.6 litres",
+      "66.4 litres",
+      "64.8 litres"
+    ],
+    "correctIndex": 3,
+    "explanation": "Remaining milk = 80 × (1 − 8/80)² = 80 × (0.9)² = 80 × 0.81 = 64.8 litres."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "Equal quantities from three vessels containing milk and water in the ratios 1 : 2, 2 : 3, and 3 : 2 are poured into a large container. What is the ratio of milk to water in the new mixture?",
+    "options": [
+      "4 : 5",
+      "2 : 3",
+      "5 : 4",
+      "6 : 7"
+    ],
+    "correctIndex": 0,
+    "explanation": "Taking 15 litres from each vessel: Milk = 5 + 6 + 9 = 20 L; Water = 10 + 9 + 6 = 25 L. Final ratio = 20 : 25 = 4 : 5."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "How many kg of wheat costing ₹50/kg must be mixed with 24 kg of wheat costing ₹35/kg to obtain a mixture worth ₹40/kg?",
+    "options": [
+      "10 kg",
+      "15 kg",
+      "12 kg",
+      "16 kg"
+    ],
+    "correctIndex": 2,
+    "explanation": "By alligation, ratio (₹50 : ₹35) = (40 − 35) : (50 − 40) = 5 : 10 = 1 : 2. Since ₹35/kg wheat is 24 kg, ₹50/kg wheat = 24 ÷ 2 = 12 kg."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A trader has 80 kg of pulses. He sells part of it at a 14% profit and the rest at a 6% profit, earning an overall profit of 9%. How many kg did he sell at 14% profit?",
+    "options": [
+      "25 kg",
+      "32 kg",
+      "40 kg",
+      "30 kg"
+    ],
+    "correctIndex": 3,
+    "explanation": "By alligation, ratio (14% : 6%) = (9 − 6) : (14 − 9) = 3 : 5. Quantity at 14% = (3/8) × 80 = 30 kg."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A 42-litre mixture has milk and water in the ratio 5 : 2. If 7 litres of the mixture is drawn off and replaced with 7 litres of water, what is the new ratio of milk to water?",
+    "options": [
+      "2 : 1",
+      "25 : 17",
+      "5 : 3",
+      "15 : 11"
+    ],
+    "correctIndex": 1,
+    "explanation": "After removing 7 L, 35 L remains (25 L milk, 10 L water). Adding 7 L water gives 25 L milk and 17 L water ⇒ ratio = 25 : 17."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A vessel contains 64 litres of pure milk. 16 litres is drawn out and replaced by water. This operation is performed two more times (3 times in total). How much pure milk remains in the vessel?",
+    "options": [
+      "24 litres",
+      "32 litres",
+      "27 litres",
+      "36 litres"
+    ],
+    "correctIndex": 2,
+    "explanation": "After 3 replacements, milk remaining = 64 × (1 − 16/64)³ = 64 × (3/4)³ = 64 × (27/64) = 27 litres."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "From a cask full of pure juice, 9 litres are drawn out and replaced with water. This operation is repeated once more. If the final ratio of juice to water is 16 : 9, what is the capacity of the cask?",
+    "options": [
+      "45 litres",
+      "36 litres",
+      "40 litres",
+      "54 litres"
+    ],
+    "correctIndex": 0,
+    "explanation": "Final fraction of juice = 16/(16 + 9) = 16/25 = (1 − 9/V)². Taking square roots: 1 − 9/V = 4/5 ⇒ 9/V = 1/5 ⇒ V = 45 litres."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "Vessels A and B contain milk and water in the ratios 3 : 1 and 5 : 3 respectively. Liquids from A and B are mixed in the ratio 2 : 3. What is the ratio of milk to water in the resulting mixture?",
+    "options": [
+      "27 : 13",
+      "19 : 11",
+      "21 : 11",
+      "25 : 15"
+    ],
+    "correctIndex": 0,
+    "explanation": "Milk = 2 × (3/4) + 3 × (5/8) = 12/8 + 15/8 = 27/8. Water = 2 × (1/4) + 3 × (3/8) = 4/8 + 9/8 = 13/8. Ratio = 27 : 13."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "An 80-litre vessel contains acid and water in the ratio 3 : 1. How many litres of the mixture must be drawn off and replaced with water so that the new ratio becomes 3 : 2?",
+    "options": [
+      "12 litres",
+      "18 litres",
+      "16 litres",
+      "20 litres"
+    ],
+    "correctIndex": 2,
+    "explanation": "Initially acid = 60 L (3/4 of 80). Target acid = (3/5) × 80 = 48 L. Since acid drops from 60 L to 48 L (a drop of 1/5), 1/5 of the mixture must be replaced: (1/5) × 80 = 16 litres."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "Fresh fruit contains 80% water while dried fruit contains 25% water. How many kg of dried fruit can be obtained from 150 kg of fresh fruit?",
+    "options": [
+      "30 kg",
+      "40 kg",
+      "36 kg",
+      "45 kg"
+    ],
+    "correctIndex": 1,
+    "explanation": "Non-water pulp in 150 kg fresh fruit = 20% of 150 = 30 kg. In dried fruit, pulp is 75%. So dried fruit weight = 30 ÷ 0.75 = 40 kg."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "Gold is 19 times as heavy as water and copper is 9 times as heavy as water. In what ratio should gold and copper be mixed to obtain an alloy 15 times as heavy as water?",
+    "options": [
+      "2 : 3",
+      "4 : 3",
+      "5 : 2",
+      "3 : 2"
+    ],
+    "correctIndex": 3,
+    "explanation": "By alligation, ratio of gold to copper = (15 − 9) : (19 − 15) = 6 : 4 = 3 : 2."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "The sum of the ages of two cousins is 72 years and their difference is 14 years. What is the age of the younger cousin?",
+    "options": [
+      "26 years",
+      "28 years",
+      "29 years",
+      "31 years"
+    ],
+    "correctIndex": 2,
+    "explanation": "Younger age = (Sum − Difference) ÷ 2 = (72 − 14) ÷ 2 = 58 ÷ 2 = 29 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A mother is 4 times as old as her daughter. If the sum of their ages is 65 years, how old is the mother?",
+    "options": [
+      "52 years",
+      "48 years",
+      "50 years",
+      "56 years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let daughter’s age = x, mother’s age = 4x. 5x = 65 ⇒ x = 13. Mother’s age = 4 × 13 = 52 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "The present ages of A and B are in the ratio 2 : 5. If B is 21 years older than A, what is B’s present age?",
+    "options": [
+      "28 years",
+      "32 years",
+      "40 years",
+      "35 years"
+    ],
+    "correctIndex": 3,
+    "explanation": "Difference in ratio parts = 5 − 2 = 3 parts = 21 years ⇒ 1 part = 7 years. B’s age = 5 × 7 = 35 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "Eight years ago, the sum of the ages of three friends was 45 years. What is the sum of their present ages?",
+    "options": [
+      "53 years",
+      "69 years",
+      "61 years",
+      "72 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each of the 3 friends is 8 years older today: 45 + (3 × 8) = 45 + 24 = 69 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "The present ages of Karan and Dev are in the ratio 5 : 3. Six years ago, Karan was 19 years old. What is Dev’s present age?",
+    "options": [
+      "12 years",
+      "15 years",
+      "14 years",
+      "18 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "Karan’s present age = 19 + 6 = 25 years. Since 5 parts = 25, 1 part = 5. Dev’s present age = 3 × 5 = 15 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "In 12 years, Raj will be 3 times as old as he was 4 years ago. What is Raj’s present age?",
+    "options": [
+      "10 years",
+      "14 years",
+      "16 years",
+      "12 years"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let present age = x. x + 12 = 3(x − 4) ⇒ x + 12 = 3x − 12 ⇒ 2x = 24 ⇒ x = 12 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "The present ages of Sneha and Ritu are in the ratio 4 : 7. Six years from now, the ratio of their ages will be 2 : 3. What is Ritu’s present age?",
+    "options": [
+      "21 years",
+      "14 years",
+      "18 years",
+      "28 years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let ages be 4x and 7x. (4x + 6)/(7x + 6) = 2/3 ⇒ 12x + 18 = 14x + 12 ⇒ 2x = 6 ⇒ x = 3. Ritu’s age = 7 × 3 = 21 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "Ten years ago, a father was 4 times as old as his son. Ten years from now, he will be twice as old as his son. What is the son’s present age?",
+    "options": [
+      "15 years",
+      "18 years",
+      "20 years",
+      "25 years"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let present ages be f and s. f − 10 = 4(s − 10) ⇒ f = 4s − 30. Also f + 10 = 2(s + 10) ⇒ 4s − 20 = 2s + 20 ⇒ 2s = 40 ⇒ s = 20 years (and f = 50)."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "The product of the ages of A and B is 240. If twice B’s age exceeds A’s age by 4 years, what is B’s age?",
+    "options": [
+      "10 years",
+      "15 years",
+      "16 years",
+      "12 years"
+    ],
+    "correctIndex": 3,
+    "explanation": "A = 2B − 4. Substitute into AB = 240: B(2B − 4) = 240 ⇒ B² − 2B − 120 = 0 ⇒ (B − 12)(B + 10) = 0 ⇒ B = 12 years (and A = 20)."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "Three years ago, the average age of a husband, wife, and child was 27 years. Five years ago, the average age of the wife and child was 20 years. What is the husband’s present age?",
+    "options": [
+      "35 years",
+      "40 years",
+      "38 years",
+      "42 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "Present sum (H + W + C) = 3 × (27 + 3) = 90. Present sum (W + C) = 2 × (20 + 5) = 50. Husband’s present age = 90 − 50 = 40 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A father’s age is 3 times the sum of the ages of his two sons. Five years from now, his age will be twice the sum of their ages at that time. What is the father’s present age?",
+    "options": [
+      "36 years",
+      "42 years",
+      "45 years",
+      "48 years"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let sum of sons’ present ages = S, so father = 3S. In 5 years, sons’ sum = S + 10. Thus 3S + 5 = 2(S + 10) ⇒ S = 15. Father’s age = 3 × 15 = 45 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A is 2 years older than B, and B is twice as old as C. If the total of their ages is 27 years, how old is B?",
+    "options": [
+      "10 years",
+      "8 years",
+      "12 years",
+      "14 years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let C = c. Then B = 2c and A = 2c + 2. Sum: 5c + 2 = 27 ⇒ 5c = 25 ⇒ c = 5. Therefore, B = 2 × 5 = 10 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "When the youngest member of a 4-person family was born, the average age of all 4 members (including the newborn at age 0) was 24 years. If the youngest is now 6 years old, what is the current average age of the family?",
+    "options": [
+      "30 years",
+      "26 years",
+      "28 years",
+      "32 years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Every member has aged by 6 years since then, so the average increases by 6 years: 24 + 6 = 30 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "The present ages of P and Q are in the ratio 3 : 4. Four years ago, their ages were in the ratio 5 : 7. What is P’s present age?",
+    "options": [
+      "18 years",
+      "21 years",
+      "24 years",
+      "28 years"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let ages be 3x and 4x. (3x − 4)/(4x − 4) = 5/7 ⇒ 21x − 28 = 20x − 20 ⇒ x = 8. P’s present age = 3 × 8 = 24 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A father tells his son, \"At the time of your birth, I was as old as you are today.\" If the father is currently 48 years old, how old was the son 6 years ago?",
+    "options": [
+      "16 years",
+      "18 years",
+      "20 years",
+      "24 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let son’s present age = s. When the son was born (s years ago), father was 48 − s. So 48 − s = s ⇒ 2s = 48 ⇒ s = 24. Six years ago, the son was 24 − 6 = 18 years old."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "When a couple got married 7 years ago, their average age was 25 years. Today, the average age of the couple and their child is 22 years. How old is the child?",
+    "options": [
+      "1 year",
+      "3 years",
+      "4 years",
+      "2 years"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sum of couple’s ages today = 2 × (25 + 7) = 64 years. Sum of all 3 today = 3 × 22 = 66 years. Child’s age = 66 − 64 = 2 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "Four years ago, the ratio of A’s age to B’s age was 2 : 3. Four years from now, the ratio will be 4 : 5. What will be A’s age 2 years from now?",
+    "options": [
+      "12 years",
+      "16 years",
+      "14 years",
+      "18 years"
+    ],
+    "correctIndex": 2,
+    "explanation": "From 4 years ago to 4 years hence is an 8-year gap, corresponding to an increase of 2 parts (from 2:3 to 4:5). So 1 part = 4 years. Four years ago A was 2 × 4 = 8; now A = 12. Two years from now A will be 14."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "The difference between the ages of two sisters is 16 years. Six years ago, the older sister was 3 times as old as the younger sister. What is the sum of their present ages?",
+    "options": [
+      "44 years",
+      "32 years",
+      "40 years",
+      "48 years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Age difference stays constant at 16 years. Six years ago, (3y − y) = 16 ⇒ y = 8 and older = 24. Present ages = 14 and 30. Sum = 14 + 30 = 44 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "The sum of the present ages of a father and his son is 60 years. Six years ago, the father’s age was 5 times the son’s age. Six years from now, what will be the ratio of the father’s age to the son’s age?",
+    "options": [
+      "11 : 4",
+      "12 : 5",
+      "7 : 3",
+      "13 : 5"
+    ],
+    "correctIndex": 3,
+    "explanation": "Six years ago, sum = 60 − 12 = 48. Ratio 5 : 1 ⇒ son = 8, father = 40. Present ages: 14 and 46. In 6 years: 20 and 52. Ratio (father : son) = 52 : 20 = 13 : 5."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "The present ages of A, B, and C are in the ratio 3 : 4 : 7. Six years ago, the sum of their ages was 52 years. What is the difference between the present ages of C and A?",
+    "options": [
+      "15 years",
+      "20 years",
+      "16 years",
+      "24 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "Present sum = 52 + (3 × 6) = 70 years. Total parts = 3 + 4 + 7 = 14 ⇒ 1 part = 5 years. Difference (C − A) = (7 − 3) × 5 = 20 years."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A invests ₹15,000 and B invests ₹25,000 in a business for one year. Out of a profit of ₹16,000, what is A’s share?",
+    "options": [
+      "₹5,000",
+      "₹6,000",
+      "₹7,500",
+      "₹10,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Capital ratio A : B = 15,000 : 25,000 = 3 : 5. A’s share = (3/8) × 16,000 = ₹6,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "Partners X, Y, and Z share annual profits in the ratio 4 : 5 : 6. If the total profit is ₹30,000, what is Y’s share?",
+    "options": [
+      "₹8,000",
+      "₹11,000",
+      "₹12,000",
+      "₹10,000"
+    ],
+    "correctIndex": 3,
+    "explanation": "Total parts = 4 + 5 + 6 = 15. Y’s share = (5/15) × 30,000 = ₹10,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A invests ₹18,000 for 10 months and B invests ₹24,000 for 9 months. In what ratio should they divide the profit?",
+    "options": [
+      "5 : 6",
+      "3 : 4",
+      "4 : 5",
+      "2 : 3"
+    ],
+    "correctIndex": 0,
+    "explanation": "Profit ratio = (18,000 × 10) : (24,000 × 9) = 180,000 : 216,000 = 180 : 216 = 5 : 6."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "Two partners divide their profit in the ratio 3 : 7. If the second partner receives ₹14,000, what was the total profit?",
+    "options": [
+      "₹18,000",
+      "₹21,000",
+      "₹20,000",
+      "₹24,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "7 parts = ₹14,000 ⇒ 1 part = ₹2,000. Total profit = (3 + 7) × 2,000 = ₹20,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A invests ₹30,000 for 12 months and B invests ₹45,000 for 8 months in a venture. If the profit is ₹9,000, what is B’s share?",
+    "options": [
+      "₹3,600",
+      "₹4,000",
+      "₹5,400",
+      "₹4,500"
+    ],
+    "correctIndex": 3,
+    "explanation": "Capital-time products: A = 30,000 × 12 = 3,60,000; B = 45,000 × 8 = 3,60,000. Ratio = 1 : 1, so B gets ₹4,500."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "easy",
+    "questionText": "A and B invest in a business in the ratio 5 : 3. Out of a profit of ₹24,000, how much more does A receive than B?",
+    "options": [
+      "₹4,500",
+      "₹6,000",
+      "₹5,000",
+      "₹9,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Difference in parts = 5 − 3 = 2 out of 8. Difference = (2/8) × 24,000 = ₹6,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A starts a business with ₹35,000, and 5 months later B joins with ₹50,000. If the total profit after 1 year is ₹22,000, what is B’s share?",
+    "options": [
+      "₹9,000",
+      "₹11,000",
+      "₹10,000",
+      "₹12,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "A’s product = 35,000 × 12 = 4,20,000; B’s product = 50,000 × 7 = 3,50,000. Ratio = 420 : 350 = 6 : 5. B’s share = (5/11) × 22,000 = ₹10,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A starts a venture with ₹50,000. After how many months should B join with ₹75,000 so that they share the year-end profit equally?",
+    "options": [
+      "4 months",
+      "3 months",
+      "6 months",
+      "8 months"
+    ],
+    "correctIndex": 0,
+    "explanation": "For equal profit, 50,000 × 12 = 75,000 × t ⇒ t = 8 months. Therefore, B joined after 12 − 8 = 4 months."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A invests ₹12,000 for 12 months, B invests ₹15,000 for 8 months, and C invests ₹20,000 for 6 months. Out of a profit of ₹32,000, what is A’s share?",
+    "options": [
+      "₹12,000",
+      "₹10,000",
+      "₹11,200",
+      "₹14,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "Products: A = 144k, B = 120k, C = 120k ⇒ ratio = 6 : 5 : 5 (sum = 16). A’s share = (6/16) × 32,000 = ₹12,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A and B invested capitals in the ratio 5 : 6 for durations in the ratio 3 : 4. What is the ratio of their profits?",
+    "options": [
+      "3 : 4",
+      "4 : 5",
+      "5 : 8",
+      "5 : 6"
+    ],
+    "correctIndex": 2,
+    "explanation": "Profit ratio = (Capital × Time) ratio = (5 × 3) : (6 × 4) = 15 : 24 = 5 : 8."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "In a partnership, A and B received profits in the ratio 8 : 15 for investments held in the time ratio 4 : 5. What was the ratio of their capitals?",
+    "options": [
+      "1 : 2",
+      "2 : 3",
+      "3 : 4",
+      "4 : 5"
+    ],
+    "correctIndex": 1,
+    "explanation": "Capital ratio = (Profit / Time) ratio = (8/4) : (15/5) = 2 : 3."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A and B invest in the ratio 3 : 5. As the active partner, B receives 20% of the total profit for managing the business, and the rest is shared in their capital ratio. If total profit is ₹40,000, how much does B receive in total?",
+    "options": [
+      "₹24,000",
+      "₹25,000",
+      "₹30,000",
+      "₹28,000"
+    ],
+    "correctIndex": 3,
+    "explanation": "B’s management fee = 20% of 40,000 = ₹8,000. Remaining profit = ₹32,000, split 3 : 5. B’s capital share = (5/8) × 32,000 = ₹20,000. Total for B = 8,000 + 20,000 = ₹28,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "A starts with ₹20,000 and adds ₹10,000 after 4 months. B invests ₹25,000 for the entire year. Out of an annual profit of ₹31,000, what is A’s share?",
+    "options": [
+      "₹15,000",
+      "₹15,500",
+      "₹16,000",
+      "₹18,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "A’s product = (20,000 × 4) + (30,000 × 8) = 80k + 240k = 320k. B’s product = 25,000 × 12 = 300k. Ratio = 16 : 15 (sum = 31). A’s share = (16/31) × 31,000 = ₹16,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "medium",
+    "questionText": "In a partnership, A invests 1/4 of the capital for 1/4 of the time, B invests 1/2 of the capital for 1/3 of the time, and C invests the remaining capital for the entire time. Out of a profit of ₹23,000, what is B’s share?",
+    "options": [
+      "₹8,000",
+      "₹3,000",
+      "₹6,000",
+      "₹12,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shares = (1/4 × 1/4) : (1/2 × 1/3) : (1/4 × 1) = 1/16 : 1/6 : 1/4. Multiply by LCM(16, 6, 4) = 48 ⇒ 3 : 8 : 12 (sum = 23). B’s share = (8/23) × 23,000 = ₹8,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A and B invest in a business in the ratio 3 : 2. If 5% of the total profit goes to charity and A’s share of the remainder is ₹8,550, what is the total profit?",
+    "options": [
+      "₹14,250",
+      "₹14,500",
+      "₹16,000",
+      "₹15,000"
+    ],
+    "correctIndex": 3,
+    "explanation": "Remaining profit = 95% of P. A’s share = (3/5) × 0.95P = 0.57P = ₹8,550 ⇒ P = 8,550 ÷ 0.57 = ₹15,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A and B start a business with ₹16,000 and ₹12,000 respectively. After 3 months, A withdraws ₹5,000 and B invests ₹5,000 more. After 3 more months, C joins with ₹21,000. Out of a year-end profit of ₹26,400, by how much does B’s share exceed C’s share?",
+    "options": [
+      "₹2,400",
+      "₹3,600",
+      "₹3,200",
+      "₹4,800"
+    ],
+    "correctIndex": 1,
+    "explanation": "A = 16×3 + 11×9 = 147; B = 12×3 + 17×9 = 189; C = 21×6 = 126. Dividing by 21 gives 7 : 9 : 6 (sum = 22). B − C = (3/22) × 26,400 = 3 × 1,200 = ₹3,600."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "Three farmers A, B, and C rent a pasture for ₹1,750. A puts 10 cows for 7 months, B puts 12 cows for 5 months, and C puts 15 cows for 3 months. How much rent should C pay?",
+    "options": [
+      "₹400",
+      "₹450",
+      "₹500",
+      "₹600"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cow-months: A = 70, B = 60, C = 45. Total = 175. C’s share = (45/175) × 1,750 = 45 × 10 = ₹450."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A and B start with ₹40,000 and ₹60,000. After 4 months, A adds ₹20,000 while B withdraws ₹10,000. Four months later, C joins with ₹80,000. Out of an annual profit of ₹45,000, what is C’s share?",
+    "options": [
+      "₹7,500",
+      "₹10,000",
+      "₹12,000",
+      "₹9,000"
+    ],
+    "correctIndex": 3,
+    "explanation": "A = 40×4 + 60×8 = 640; B = 60×4 + 50×8 = 640; C = 80×4 = 320. Ratio = 2 : 2 : 1 (sum = 5). C’s share = (1/5) × 45,000 = ₹9,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A and B invest in the ratio 2 : 5. A is a working partner and receives 12.5% (1/8) of the total profit for managing the firm, and the remainder is divided in their capital ratio. If A receives ₹9,000 in total, what does B receive?",
+    "options": [
+      "₹15,000",
+      "₹12,000",
+      "₹13,500",
+      "₹18,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "After A’s 1/8 fee, 7/8 of P remains. A’s total share = 1/8 P + (2/7)(7/8 P) = 1/8 P + 2/8 P = 3/8 P. Given 3/8 P = ₹9,000 ⇒ P = ₹24,000. B receives 24,000 − 9,000 = ₹15,000."
+  },
+  {
+    "topicId": "apt-arithmetic",
+    "difficulty": "hard",
+    "questionText": "A, B, and C jointly invest ₹50,000 in a business. A invests ₹4,000 more than B, and B invests ₹5,000 more than C. Out of a profit of ₹35,000, what is A’s share?",
+    "options": [
+      "₹11,900",
+      "₹12,600",
+      "₹14,700",
+      "₹15,400"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let C = x; then B = x + 5,000 and A = x + 9,000. Sum: 3x + 14,000 = 50,000 ⇒ x = ₹12,000. So A = ₹21,000. A’s share = (21,000/50,000) × 35,000 = ₹14,700."
+  }
+]

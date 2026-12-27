@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "A 'change in quantity demanded' is represented graphically by:",
+    "options": [
+      "A movement along the same demand curve",
+      "A rotation of the supply curve around the origin",
+      "A vertical jump in the equilibrium price line",
+      "A parallel shift of the entire demand curve"
+    ],
+    "correctIndex": 0,
+    "explanation": "A change in a good's own price causes movement along the demand curve, whereas non-price factors shift the entire curve."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Which factor causes a rightward shift in the market demand curve for a normal good?",
+    "options": [
+      "A decrease in the price of a close substitute good",
+      "An increase in consumers' disposable income",
+      "An increase in the wage rate of workers producing the good",
+      "A fall in the market price of the good itself"
+    ],
+    "correctIndex": 1,
+    "explanation": "Higher income increases purchasing power, raising the quantity demanded at every price and shifting the demand curve rightward."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "According to the Law of Supply, holding other factors constant, a higher market price leads producers to:",
+    "options": [
+      "Decrease the quantity supplied",
+      "Increase the quantity supplied",
+      "Keep production strictly unchanged",
+      "Shift the supply curve to the left"
+    ],
+    "correctIndex": 1,
+    "explanation": "Higher prices make additional units more profitable to produce, creating a direct relationship between price and quantity supplied."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "When the market price is set below the equilibrium price, what condition immediately arises?",
+    "options": [
+      "Market clearing with zero unsold inventory",
+      "A surplus (excess supply)",
+      "A shortage (excess demand)",
+      "A permanent fall in marginal cost"
+    ],
+    "correctIndex": 2,
+    "explanation": "At a price below equilibrium, consumers want to buy more units than firms are willing to sell, creating excess demand."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "A binding price ceiling, such as strict rent control, is effective only when it is set:",
+    "options": [
+      "Exactly equal to marginal revenue",
+      "Below the equilibrium market price",
+      "Above the equilibrium market price",
+      "At the highest point of the supply curve"
+    ],
+    "correctIndex": 1,
+    "explanation": "A maximum legal price only constrains market transactions if it sits below the price the market would otherwise reach."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Two goods are classified as 'complements' when a rise in the price of one causes:",
+    "options": [
+      "A rightward shift in the supply curve of the other",
+      "Zero change in either good's quantity demanded",
+      "A rightward shift in the demand curve for the other",
+      "A leftward shift in the demand curve for the other"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because complementary goods are consumed together, making one more expensive reduces demand for its paired good."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "The difference between what consumers are willing to pay for a good and what they actually pay is called:",
+    "options": [
+      "Producer surplus",
+      "Consumer surplus",
+      "Deadweight loss",
+      "Accounting profit"
+    ],
+    "correctIndex": 1,
+    "explanation": "Consumer surplus is represented graphically by the area below the demand curve and above the prevailing market price."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Producer surplus equals the area:",
+    "options": [
+      "Above the supply curve and below the market price",
+      "Below the supply curve and above the horizontal axis",
+      "Below the demand curve and above the market price",
+      "Between average total cost and average fixed cost"
+    ],
+    "correctIndex": 0,
+    "explanation": "It measures the extra benefit sellers earn when the market price exceeds the minimum price they would accept for each unit."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "A 'Veblen good' is characterized by an upward-sloping demand curve because:",
+    "options": [
+      "Higher prices signal prestige and boost conspicuous consumption",
+      "It constitutes a large share of poor households' food budgets",
+      "It is supplied exclusively by natural monopolies",
+      "Governments mandate minimum consumption quotas for it"
+    ],
+    "correctIndex": 0,
+    "explanation": "Named after Thorstein Veblen, luxury status goods become more desirable as their prices rise because they signal wealth."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "What is a 'derived demand' in microeconomics?",
+    "options": [
+      "Demand created solely by speculative hoarding during inflation",
+      "Demand calculated by differentiating the total revenue function twice",
+      "Demand for exports financed through foreign aid transfers",
+      "Demand for a factor of production driven by demand for the final good it helps produce"
+    ],
+    "correctIndex": 3,
+    "explanation": "For example, the demand for construction steel is derived from the demand for buildings and infrastructure."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "If both market demand and market supply increase simultaneously, what is the certain outcome on equilibrium?",
+    "options": [
+      "Equilibrium price rises, while the change in quantity is indeterminate",
+      "Equilibrium quantity rises, while the change in price is indeterminate",
+      "Equilibrium price stays constant at its original level",
+      "Both equilibrium price and quantity definitely fall"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both shifts push quantity upward, but higher demand pushes price up while higher supply pushes price down."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "The 'cobweb theorem' explains recurring price and output fluctuations primarily in markets with:",
+    "options": [
+      "Long production lags such as agricultural commodities",
+      "Single-buyer monopsony procurement contracts",
+      "Instantaneous digital distribution and zero marginal cost",
+      "State-fixed maximum retail prices"
+    ],
+    "correctIndex": 0,
+    "explanation": "Farmers often base next season's planting decisions on current prices, generating oscillatory cycles around equilibrium."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "In a competitive market, an effective price floor set above equilibrium typically creates:",
+    "options": [
+      "A chronic shortage and black-market queuing",
+      "Equal increases in both consumer and producer surplus",
+      "A persistent surplus and potential deadweight loss",
+      "A decrease in average total cost for all firms"
+    ],
+    "correctIndex": 2,
+    "explanation": "Minimum prices above equilibrium encourage sellers to supply more while discouraging buyers, leaving unsold surplus output."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "In Marshallian market stability analysis, a market equilibrium is stable if:",
+    "options": [
+      "The demand curve is always flatter than the horizontal axis",
+      "Demand price exceeds supply price to the left of equilibrium quantity, and falls below it to the right",
+      "Excess quantity demanded is positive at prices above equilibrium",
+      "Consumer surplus equals exactly half of producer surplus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Marshallian adjustment varies quantity: when buyers value an extra unit above sellers' supply price (left of Q*), output expands toward equilibrium."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "Walrasian tâtonnement achieves market equilibrium through adjustments in:",
+    "options": [
+      "Quantity supplied in response to demand-price minus supply-price",
+      "Price in response to excess demand or excess supply",
+      "Government spending in response to private saving gaps",
+      "Technology shocks in response to nominal wage rigidity"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike Marshallian adjustment (which adjusts quantity), Walrasian adjustment raises or lowers price until excess demand reaches zero."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "If a 10% rise in the price of a good leaves its quantity demanded completely unchanged, demand is:",
+    "options": [
+      "Perfectly inelastic (Ed = 0)",
+      "Perfectly elastic (Ed = infinity)",
+      "Relatively elastic (Ed > 1)",
+      "Unitary elastic (Ed = 1)"
+    ],
+    "correctIndex": 0,
+    "explanation": "A perfectly inelastic demand curve is vertical because consumers buy the exact same quantity regardless of price."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "The cross-price elasticity of demand between two substitute goods is always:",
+    "options": [
+      "Positive",
+      "Equal to negative one",
+      "Negative",
+      "Strictly zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "When the price of tea rises, consumers switch to coffee, raising coffee's quantity demanded so both variables move in the same direction."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Income elasticity of demand for an inferior good is:",
+    "options": [
+      "Greater than one",
+      "Between zero and one",
+      "Positive and constant",
+      "Negative"
+    ],
+    "correctIndex": 3,
+    "explanation": "When consumer income rises, people reduce purchases of inferior goods in favor of higher-quality alternatives."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "A good with an income elasticity of demand greater than 1 is generally classified as a:",
+    "options": [
+      "Necessary good",
+      "Giffen good",
+      "Luxury good",
+      "Public good"
+    ],
+    "correctIndex": 2,
+    "explanation": "Consumers spend a rising share of their income on luxury goods as their income increases."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "According to the total expenditure (total outlay) method, when price falls and demand is elastic (|Ed| > 1), total revenue:",
+    "options": [
+      "Remains unchanged",
+      "Increases",
+      "Decreases",
+      "Drops to zero"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because the percentage jump in quantity demanded outweighs the percentage drop in price, total revenue (P × Q) rises."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "On a downward-sloping straight-line demand curve, the point price elasticity at the exact midpoint equals:",
+    "options": [
+      "0.5 (relatively inelastic)",
+      "1 (unitary elastic)",
+      "Infinity (perfectly elastic)",
+      "0 (perfectly inelastic)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Above the midpoint demand is elastic, at the midpoint it is unitary elastic, and below the midpoint it is inelastic."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "The price elasticity of supply over the long run compared to the market (very short-run) period is typically:",
+    "options": [
+      "Identical because consumer preferences do not change",
+      "More elastic because firms can adjust all inputs and plant capacity",
+      "Less elastic because fixed costs become harder to change",
+      "Always equal to zero regardless of industry structure"
+    ],
+    "correctIndex": 1,
+    "explanation": "Given more time, producers can build factories, adopt technology, and enter or exit industries, making supply more responsive to price."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "What is the geometric point-elasticity formula at a given point on a linear demand curve?",
+    "options": [
+      "Slope of the curve multiplied by horizontal intercept",
+      "Vertical intercept divided by equilibrium quantity",
+      "Upper segment divided by lower segment",
+      "Lower segment divided by upper segment"
+    ],
+    "correctIndex": 3,
+    "explanation": "From any point on a linear demand curve, elasticity equals the distance to the quantity axis divided by the distance to the price axis."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "If the price of a good falls from ₹10 to ₹8 and quantity demanded rises from 100 to 125 units, what is the arc (midpoint) elasticity magnitude?",
+    "options": [
+      "0.5",
+      "2.0",
+      "1.0",
+      "1.5"
+    ],
+    "correctIndex": 2,
+    "explanation": "Using the midpoint formula: ΔQ/avg Q = 25/112.5 and ΔP/avg P = -2/9; both equal 2/9 (22.2%), so |Ed| = 1.0."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "The mathematical relationship between Marginal Revenue (MR), Price (P), and price elasticity magnitude (e) for a monopolist is:",
+    "options": [
+      "MR = P × (e − 1)",
+      "MR = P × (1 + 1/e)",
+      "MR = P / (1 − e)",
+      "MR = P × (1 − 1/e)"
+    ],
+    "correctIndex": 3,
+    "explanation": "This Lerner-linked formula shows that MR is positive when demand is elastic (e > 1), zero when e = 1, and negative when e < 1."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "For a demand function with constant unitary elasticity (Q = k / P), the demand curve has the shape of a:",
+    "options": [
+      "Vertical line parallel to the price axis",
+      "Rectangular hyperbola",
+      "Upward-sloping parabola",
+      "Downward-sloping straight line"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total expenditure (P × Q = k) remains identical at every point along a rectangular hyperbola."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "When a per-unit excise tax is imposed on a market with perfectly inelastic demand, the economic tax burden is borne:",
+    "options": [
+      "Entirely by producers",
+      "Entirely by intermediate wholesalers",
+      "Equally between consumers and producers",
+      "Entirely by consumers"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because consumers do not reduce quantity purchased at all when price rises, sellers can pass 100% of the tax onto buyers."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Total Utility reaches its maximum precisely at the level of consumption where Marginal Utility equals:",
+    "options": [
+      "Average Utility",
+      "Zero",
+      "A negative constant",
+      "One"
+    ],
+    "correctIndex": 1,
+    "explanation": "As long as marginal utility is positive, total utility rises; once MU turns negative, total utility starts falling."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Which approach to utility analysis assumes satisfaction can be measured in exact numerical units called 'utils'?",
+    "options": [
+      "Expected utility game matrix",
+      "Ordinal utility approach",
+      "Revealed preference approach",
+      "Cardinal utility approach"
+    ],
+    "correctIndex": 3,
+    "explanation": "Alfred Marshall and early neoclassical economists championed cardinal measurement, whereas Hicks and Allen advanced ordinal ranking."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "An indifference curve depicts all combinations of two goods that give a consumer:",
+    "options": [
+      "The same level of total satisfaction",
+      "Maximum possible physical quantity",
+      "Equal marginal utilities per rupee",
+      "The exact same monetary expenditure"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because every bundle on a given indifference curve yields equal utility, the consumer is indifferent between them."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "The slope of a consumer's budget constraint line (with Good X on the horizontal axis and Good Y on the vertical axis) is:",
+    "options": [
+      "−Px / Py",
+      "Income / Px",
+      "Px × Py",
+      "−Py / Px"
+    ],
+    "correctIndex": 0,
+    "explanation": "The budget line slope measures the market rate at which Good Y must be sacrificed to purchase one extra unit of Good X."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Under ordinal utility theory, a higher indifference curve lying farther from the origin represents:",
+    "options": [
+      "Greater diminishing marginal productivity",
+      "Increasing total fixed expenditure",
+      "A higher level of consumer satisfaction",
+      "A lower budget income constraint"
+    ],
+    "correctIndex": 2,
+    "explanation": "Assuming non-satiation (monotonic preferences), consumers always prefer bundles with more of at least one good and no less of the other."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Which assumption of standard consumer preference theory explains why two indifference curves can never intersect?",
+    "options": [
+      "Transitivity of preferences",
+      "Constant returns to scale",
+      "Complete divisibility of labor",
+      "Perfect price discrimination"
+    ],
+    "correctIndex": 0,
+    "explanation": "If two indifference curves intersected, transitivity would force the consumer to be indifferent between bundles on different utility levels, a contradiction."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "The 'Law of Equi-Marginal Utility' (Gossen's Second Law) states that a consumer maximizes utility when:",
+    "options": [
+      "Physical units purchased of all goods are equal",
+      "Total utility from every individual good is strictly identical",
+      "Marginal utility per unit of money spent is equal across all goods",
+      "Prices of all purchased goods converge to marginal cost"
+    ],
+    "correctIndex": 2,
+    "explanation": "In equilibrium, MUx / Px = MUy / Py = ... = λ, ensuring no rupee reallocated between goods can boost total utility."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Standard indifference curves are convex to the origin because of:",
+    "options": [
+      "Diminishing Marginal Rate of Substitution (MRS)",
+      "Upward-sloping Engel curves for luxuries",
+      "Constant marginal utility of money",
+      "Increasing opportunity cost of factor inputs"
+    ],
+    "correctIndex": 0,
+    "explanation": "As a consumer gets more of Good X, they are willing to give up fewer units of Good Y for each additional unit of X."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "If two goods are perfect substitutes, what is the shape of their indifference curves?",
+    "options": [
+      "Downward-sloping straight lines",
+      "Horizontal lines parallel to the X-axis",
+      "Concentric circles around the origin",
+      "Right-angled (L-shaped) lines"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because the marginal rate of substitution between perfect substitutes is constant, the indifference curve has a constant slope."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "For two goods that are perfect complements (like left shoes and right shoes), the indifference curves are:",
+    "options": [
+      "Strictly concave to the origin",
+      "L-shaped (right-angled)",
+      "Downward-sloping straight lines",
+      "Upward-sloping exponential curves"
+    ],
+    "correctIndex": 1,
+    "explanation": "Extra units of one complement without the other yield zero additional satisfaction, creating fixed-proportion Leontief-style preferences."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "The classic 'Diamond-Water Paradox' (Paradox of Value) is resolved in economics by distinguishing between:",
+    "options": [
+      "Nominal prices and real GDP deflators",
+      "Income effects and wealth transfers",
+      "Explicit costs and sunk costs",
+      "Total utility and marginal utility"
+    ],
+    "correctIndex": 3,
+    "explanation": "Water has huge total utility but low marginal utility due to abundance; diamonds are scarce so their marginal utility and market price are high."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "How does the Slutsky substitution effect differ from the Hicksian substitution effect?",
+    "options": [
+      "Slutsky uses cardinal utils; Hicks uses market supply elasticities",
+      "Slutsky applies only to luxury goods; Hicks applies only to Giffen goods",
+      "Slutsky holds purchasing power constant so the original bundle remains affordable; Hicks holds utility constant",
+      "Slutsky ignores relative price changes; Hicks ignores income constraints"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Slutsky compensation rotates the budget line through the initial bundle, whereas Hicks shifts it tangent to the initial indifference curve."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "Paul Samuelson's 'Revealed Preference Theory' deduces consumer preferences directly from:",
+    "options": [
+      "Long-run industry supply curves and firm cost sheets",
+      "Government national income accounting tables",
+      "Direct psychological surveys measuring cardinal utils",
+      "Observed market choices under changing prices and incomes"
+    ],
+    "correctIndex": 3,
+    "explanation": "If a consumer chooses bundle A when bundle B is also affordable, A is revealed preferred to B without needing introspective utility curves."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "An 'Engel curve' graphs the relationship between:",
+    "options": [
+      "The price of one good and the quantity demanded of a substitute",
+      "Aggregate output and the unemployment rate",
+      "Tax rates and total government tax revenue",
+      "Consumer income and the quantity demanded of a specific good"
+    ],
+    "correctIndex": 3,
+    "explanation": "Derived from the income-consumption curve, it slopes upward for normal goods and bends backward for inferior goods."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "In the case of a Giffen good, why does the demand curve slope upward?",
+    "options": [
+      "The substitution effect becomes positive and dominates income",
+      "Consumers treat the good strictly as a conspicuous status symbol",
+      "Marginal cost of production falls faster than market price",
+      "The negative income effect outweighs the negative substitution effect"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because a Giffen good is strongly inferior and takes a large budget share, a price rise leaves consumers so poor that they buy more of it."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "In economic theory, the 'short run' is defined as a period in which:",
+    "options": [
+      "At least one factor of production is fixed",
+      "Time elapsed is always less than one calendar year",
+      "All factors of production are strictly variable",
+      "No firm can alter its level of output"
+    ],
+    "correctIndex": 0,
+    "explanation": "The short-run vs. long-run distinction depends on input flexibility, not on a fixed number of months or years."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Which cost curve is always a horizontal straight line parallel to the output axis in the short run?",
+    "options": [
+      "Total Fixed Cost (TFC)",
+      "Average Variable Cost (AVC)",
+      "Average Fixed Cost (AFC)",
+      "Marginal Cost (MC)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Total fixed costs such as rent and insurance remain constant regardless of how much output the firm produces."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "What is the geometric shape of the Average Fixed Cost (AFC) curve?",
+    "options": [
+      "Rectangular hyperbola",
+      "U-shaped curve",
+      "Upward-sloping straight line",
+      "Horizontal straight line"
+    ],
+    "correctIndex": 0,
+    "explanation": "As fixed cost is spread across increasing output (AFC = TFC/Q), AFC declines continuously without ever reaching zero."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Which of the following is an example of an 'implicit cost' for a small business owner?",
+    "options": [
+      "Salary the owner forgoes by not working at another firm",
+      "Monthly wages paid to hired factory workers",
+      "Raw material invoices paid to suppliers",
+      "Electricity bills paid to the local utility"
+    ],
+    "correctIndex": 0,
+    "explanation": "Implicit costs measure the opportunity cost of using owner-supplied resources for which no direct cash payment is made."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Economic profit equals total revenue minus:",
+    "options": [
+      "Only total fixed costs",
+      "Only explicit accounting costs",
+      "Both explicit costs and implicit costs",
+      "Marginal revenue multiplied by output"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because economic profit deducts opportunity (implicit) costs too, zero economic profit still means the firm earns a normal return."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "The short-run Marginal Cost (MC) curve intersects the Average Total Cost (ATC) and Average Variable Cost (AVC) curves at their:",
+    "options": [
+      "Maximum points",
+      "Minimum points",
+      "Points of inflection",
+      "Vertical axis intercepts"
+    ],
+    "correctIndex": 1,
+    "explanation": "When marginal cost is below average cost it pulls the average down, and when above it pulls the average up—crossing at the minimum."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "An 'isoquant' in producer theory shows all combinations of inputs (such as labor and capital) that:",
+    "options": [
+      "Produce the exact same level of total output",
+      "Yield identical average fixed costs",
+      "Generate zero marginal rate of technical substitution",
+      "Cost the producer the exact same total budget"
+    ],
+    "correctIndex": 0,
+    "explanation": "Isoquants are the production-side counterpart of indifference curves, representing equal output contours."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "When doubling all factor inputs simultaneously leads to more than double the output, the firm experiences:",
+    "options": [
+      "Increasing returns to scale",
+      "Constant returns to scale",
+      "Decreasing returns to scale",
+      "Diminishing marginal returns"
+    ],
+    "correctIndex": 0,
+    "explanation": "Returns to scale is a long-run concept where all inputs vary proportionally; greater-than-proportional output gains indicate increasing returns."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Why does the vertical gap between Average Total Cost (ATC) and Average Variable Cost (AVC) narrow as output increases?",
+    "options": [
+      "Because marginal cost turns negative at high output levels",
+      "Because total variable cost declines as output expands",
+      "Because fixed inputs become free after the breakeven point",
+      "Because ATC − AVC equals AFC, which falls continuously as output rises"
+    ],
+    "correctIndex": 3,
+    "explanation": "ATC = AVC + AFC, so the vertical distance between ATC and AVC equals AFC (TFC/Q), shrinking steadily with volume."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "In the short run, a firm's supply curve under perfect competition is the portion of its:",
+    "options": [
+      "Marginal Cost curve lying below Average Variable Cost",
+      "Average Fixed Cost curve lying above Average Revenue",
+      "Marginal Cost curve lying above the minimum of Average Variable Cost",
+      "Average Total Cost curve lying below Marginal Revenue"
+    ],
+    "correctIndex": 2,
+    "explanation": "If price falls below minimum AVC, the firm cannot cover its variable costs and minimizes loss by shutting down temporarily."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Why is the Long-Run Average Cost (LRAC) curve often called the 'envelope curve'?",
+    "options": [
+      "It contains only administrative overhead and mailing costs",
+      "It always slopes straight upward from the origin",
+      "It is tangent to and encloses a family of short-run average cost curves",
+      "It hides implicit opportunity costs from external auditors"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each point on the LRAC selects the lowest-cost short-run plant size available to produce that output level."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "At the maximum point of the Average Product (AP) of labor curve:",
+    "options": [
+      "Marginal Product equals Average Product (MP = AP)",
+      "Total Product begins to decline",
+      "Marginal Cost is at its global maximum",
+      "Marginal Product equals zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "When MP > AP, AP rises; when MP < AP, AP falls; therefore MP cuts AP from above exactly at AP's peak."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "A producer achieves cost-minimizing input equilibrium when:",
+    "options": [
+      "Total fixed cost equals total variable cost",
+      "Slope of the isoquant equals zero",
+      "MP of labor equals MP of capital regardless of price",
+      "MRTS (L,K) = w / r (ratio of factor prices)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cost is minimized where an isoquant is tangent to the lowest possible isocost line, equating MPL/MPK to w/r."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "In a Cobb-Douglas production function Q = A × L^α × K^β, constant returns to scale occurs when:",
+    "options": [
+      "α + β > 1",
+      "α × β = 1",
+      "α − β = 0",
+      "α + β = 1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Scaling both L and K by a factor t scales output by t^(α+β); thus α + β = 1 yields proportional (constant) returns to scale."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "For a fixed-proportions (Leontief) production function where capital and labor must be used in a strict ratio, the elasticity of substitution equals:",
+    "options": [
+      "0",
+      "Infinity",
+      "0.5",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "L-shaped isoquants permit zero substitution between inputs, so changing relative factor prices does not alter the optimal input mix."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What does the 'Shephard's Lemma' state in microeconomic production theory?",
+    "options": [
+      "Total output equals the sum of factors weighted by average products",
+      "Profit maximization always implies zero long-run producer surplus",
+      "Doubling output strictly halves long-run marginal cost",
+      "The derivative of the cost function with respect to an input price equals the conditional factor demand"
+    ],
+    "correctIndex": 3,
+    "explanation": "Differentiating C(w, r, q) with respect to wage w yields the cost-minimizing labor demand L*(w, r, q) holding output fixed."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "For a firm operating under perfect competition, the demand curve it faces is:",
+    "options": [
+      "Kinked at the profit-maximizing quantity",
+      "Perfectly inelastic (vertical) at market output",
+      "Downward-sloping with slope twice Marginal Revenue",
+      "Perfectly elastic (horizontal) at the market price"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because a perfectly competitive firm is a price taker with a tiny share of total output, it can sell any quantity at the prevailing market price."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Which market structure has many sellers producing differentiated (non-identical) products with relatively easy entry?",
+    "options": [
+      "Pure monopsony",
+      "Pure monopoly",
+      "Monopolistic competition",
+      "Perfect competition"
+    ],
+    "correctIndex": 2,
+    "explanation": "Brands like toothpaste, restaurants, and soaps compete on product differentiation, quality, and advertising under monopolistic competition."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "A market structure in which there is only a SINGLE buyer for a good or factor of production is called a:",
+    "options": [
+      "Monopoly",
+      "Bilateral oligopoly",
+      "Monopsony",
+      "Duopoly"
+    ],
+    "correctIndex": 2,
+    "explanation": "For example, a single large employer in an isolated mining town acts as a monopsony in the local labor market."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "In long-run equilibrium under perfect competition, a typical firm earns:",
+    "options": [
+      "Permanent supernormal monopoly profit",
+      "Zero economic profit (normal profit only)",
+      "Increasing marginal revenue above price",
+      "Negative economic profit covered by taxes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Free entry attracts rivals when profits are positive and drives exits when profits are negative, pushing price down to minimum ATC."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "A formal agreement among competing oligopolistic firms to fix prices or limit output together is known as a:",
+    "options": [
+      "Contestability pact",
+      "Cartel",
+      "Natural monopoly",
+      "Franchise trust"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cartels such as OPEC attempt to coordinate output to behave like a joint monopoly, though members face incentives to cheat."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Under pure monopoly, how does Price (P) compare to Marginal Revenue (MR) for every unit sold after the first?",
+    "options": [
+      "P = 0 while MR > 0",
+      "P > MR",
+      "P = MR",
+      "P < MR"
+    ],
+    "correctIndex": 1,
+    "explanation": "To sell an additional unit, a single-price monopolist must cut the price on all previous units too, pulling MR below price."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Charging different prices to different groups of consumers with different price elasticities (such as student or senior movie discounts) is:",
+    "options": [
+      "Predatory limit pricing",
+      "First-degree price discrimination",
+      "Second-degree price discrimination",
+      "Third-degree price discrimination"
+    ],
+    "correctIndex": 3,
+    "explanation": "Third-degree price discrimination segments markets by observable group traits and charges higher prices to the more inelastic group."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Offering bulk discounts or two-part tariffs where buyers self-select based on quantity purchased is an example of:",
+    "options": [
+      "Second-degree price discrimination",
+      "First-degree price discrimination",
+      "Vertical integration",
+      "Third-degree price discrimination"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under second-degree price discrimination (block pricing), the seller offers different price-quantity menus without identifying each buyer individually."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "In the long run, a firm under monopolistic competition produces at an output level:",
+    "options": [
+      "Where demand is completely inelastic",
+      "Exactly at the minimum point of its ATC curve",
+      "Below the minimum point of its ATC curve (excess capacity)",
+      "Where marginal cost equals zero"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because the downward-sloping demand curve is tangent to the falling side of ATC, monopolistically competitive firms operate with excess capacity."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "A 'natural monopoly' typically arises when:",
+    "options": [
+      "A government awards temporary copyright protection to a novel",
+      "Consumers display zero brand loyalty and free switching",
+      "Economies of scale are so large that a single firm supplies the market at lower average cost than two or more firms",
+      "All firms produce identical agricultural commodities"
+    ],
+    "correctIndex": 2,
+    "explanation": "Utilities like water grids and electricity transmission networks exhibit huge fixed infrastructure costs and declining long-run average costs."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "The 'shutdown point' for a competitive firm in the short run occurs where market price equals:",
+    "options": [
+      "Minimum Average Variable Cost (AVC)",
+      "Minimum Average Total Cost (ATC)",
+      "Minimum Average Fixed Cost (AFC)",
+      "Zero marginal revenue"
+    ],
+    "correctIndex": 0,
+    "explanation": "At prices below minimum AVC, operating adds more loss than closing down because total revenue cannot even cover variable operating expenses."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Which index sums the squared percentage market shares of all firms in an industry to measure market concentration?",
+    "options": [
+      "Laspeyres Output Index",
+      "Big Mac Parity Index",
+      "Herfindahl-Hirschman Index (HHI)",
+      "Gini Concentration Index"
+    ],
+    "correctIndex": 2,
+    "explanation": "HHI ranges from near 0 (atomistic competition) to 10,000 (pure monopoly, 100²), weighting larger firms more heavily than simple concentration ratios."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "The 'Lerner Index' measures a firm's degree of monopoly power using which formula?",
+    "options": [
+      "(AR − AVC) / Q",
+      "(P − ATC) / MC",
+      "(P − MC) / P",
+      "MR / (P + MC)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ranging from 0 (perfect competition, P = MC) to 1, the Lerner Index equals the inverse of the price elasticity of demand (1/|Ed|) at profit max."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "In the classic 'Prisoner's Dilemma' game, the unique Nash equilibrium outcome is typically:",
+    "options": [
+      "Unstable with no dominant strategies",
+      "Achieved only when players communicate legally",
+      "Jointly optimal because both players cooperate silently",
+      "Pareto-inefficient because both players confess/defect"
+    ],
+    "correctIndex": 3,
+    "explanation": "Individual self-interest pushes each player to choose the dominant strategy (defect), leaving both worse off than mutual cooperation."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "A monopolist never chooses to produce on the inelastic portion (|Ed| < 1) of its demand curve because:",
+    "options": [
+      "Consumer surplus drops to zero on the inelastic range",
+      "Marginal revenue is negative there, so cutting output raises both revenue and profit",
+      "Antitrust law prohibits prices below average fixed cost",
+      "Fixed costs become infinitely large at low prices"
+    ],
+    "correctIndex": 1,
+    "explanation": "Producing less on the inelastic segment raises total revenue while simultaneously lowering total production cost."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Which economist independently introduced the theory of 'Monopolistic Competition' alongside Joan Robinson's 'Imperfect Competition' in 1933?",
+    "options": [
+      "Kenneth Arrow",
+      "Vilfredo Pareto",
+      "Edward Chamberlin",
+      "Antoine Cournot"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chamberlin published 'The Theory of Monopolistic Competition' in 1933, emphasizing product differentiation and selling costs."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "In the classic Cournot duopoly model (homogeneous good, linear demand, constant zero MC), two identical firms each produce what share of the competitive output?",
+    "options": [
+      "One-half each (full competitive output)",
+      "One-sixth each (one-third combined)",
+      "One-third each (two-thirds combined)",
+      "One-fourth each (one-half combined)"
+    ],
+    "correctIndex": 2,
+    "explanation": "In Cournot-Nash equilibrium with n symmetric firms, each produces 1/(n+1) of competitive output; for n=2, total output is 2/3 of competitive output."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What is the surprising outcome of the symmetric Bertrand duopoly model with homogeneous goods and identical constant marginal costs?",
+    "options": [
+      "Price falls all the way to marginal cost (competitive outcome) with just two firms",
+      "Quantity supplied equals half of the Cournot output",
+      "Both firms shut down permanently in stage one",
+      "Firms charge the exact full monopoly price without colluding"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because undercutting by a tiny amount captures the entire market, fierce price competition drives price down to marginal cost (Bertrand paradox)."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "In the Stackelberg duopoly model, the firm that commits to its output level first (the leader):",
+    "options": [
+      "Always earns strictly lower profit than the Cournot outcome",
+      "Is forced to charge zero price to deter entry",
+      "Faces an infinitely elastic residual demand curve",
+      "Earns a higher profit than the follower (first-mover advantage)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Anticipating the follower's best-response curve, the Stackelberg leader expands output strategically to capture a larger market share and profit."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "According to the 'Contestable Markets' theory (Baumol, Panzar, and Willig), even a single incumbent firm behaves competitively when:",
+    "options": [
+      "The government owns 51% of the incumbent's shares",
+      "Entry and exit are completely free with zero sunk costs",
+      "The firm holds multiple overlapping patents",
+      "Demand elasticity is strictly less than one"
+    ],
+    "correctIndex": 1,
+    "explanation": "The threat of 'hit-and-run' entry forces incumbents to keep prices near average cost to avoid attracting entrants."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What is 'Hotelling's Law' (principle of minimum differentiation) in spatial economics?",
+    "options": [
+      "Monopolies always locate factories at the raw material source",
+      "Competing firms often cluster near the center of a market to maximize customer share",
+      "Prices rise linearly with distance from a central bank",
+      "Differentiated firms always move to opposite extremes of a street"
+    ],
+    "correctIndex": 1,
+    "explanation": "Like two ice-cream vendors on a linear beach, both tend to move to the midpoint to steal customers without losing their outer turf."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "A strategy is called 'strictly dominant' in game theory if it:",
+    "options": [
+      "Maximizes the combined joint payoff of all players",
+      "Becomes optimal only after observing the opponent's move",
+      "Guarantees a tie when both players randomize equally",
+      "Yields a strictly higher payoff regardless of which strategy the other player chooses"
+    ],
+    "correctIndex": 3,
+    "explanation": "When a player has a strictly dominant strategy, rational play requires choosing it regardless of beliefs about opponents."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "Does a pure monopolist have a well-defined supply curve?",
+    "options": [
+      "Yes, it is a vertical line fixed by patent duration",
+      "No, because output depends on marginal revenue and demand elasticity rather than a unique price-quantity mapping",
+      "Yes, it is identical to the horizontal sum of all consumers' demand curves",
+      "Yes, it is simply the Average Total Cost curve above shutdown"
+    ],
+    "correctIndex": 1,
+    "explanation": "The same market price can correspond to different profit-maximizing quantities depending on the shift and slope of the demand curve."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "Under a 'bilateral monopoly' (one single seller facing one single buyer), the final price and quantity are primarily determined by:",
+    "options": [
+      "Relative bargaining power of the two parties",
+      "Zero economic profit conditions from free entry",
+      "A fixed formula equating demand elasticity to unity",
+      "The minimum of the industry average fixed cost curve"
+    ],
+    "correctIndex": 0,
+    "explanation": "Economic theory defines upper and lower bounds (monopsony vs. monopoly extremes), while the exact outcome depends on negotiation."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "A good that is rivalrous in consumption yet non-excludable (such as open-ocean fisheries or communal grazing land) is a:",
+    "options": [
+      "Pure public good",
+      "Common-pool resource",
+      "Private good",
+      "Club good"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because anyone can access them but one user's harvest reduces what remains, common-pool resources are prone to overuse."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "A subscription streaming service or toll road that is excludable yet non-rivalrous (up to congestion) is classified as a:",
+    "options": [
+      "Club good",
+      "Inferior good",
+      "Pure private good",
+      "Common-pool resource"
+    ],
+    "correctIndex": 0,
+    "explanation": "Club goods allow providers to exclude non-payers while allowing additional subscribers to consume without diminishing others' enjoyment."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "The problem where individuals consume a non-excludable public good without paying for it is known as the:",
+    "options": [
+      "Free-rider problem",
+      "Winner's curse",
+      "Liquidity trap",
+      "Moral hazard problem"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because non-payers cannot be shut out of benefits like street lighting or national defense, private markets underprovide public goods."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "A vaccine or basic education creates benefits for society beyond the individual consumer, illustrating a:",
+    "options": [
+      "Deadweight monopoly rent",
+      "Negative production externality",
+      "Positive externality (consumption spillover)",
+      "Purely private transaction"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because individuals ignore external social benefits, private markets tend to under-consume goods with positive externalities."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "When a factory emits smoke that harms nearby residents without paying compensation, the market produces:",
+    "options": [
+      "Exactly the socially optimal quantity",
+      "Less than the socially optimal quantity",
+      "More than the socially optimal quantity",
+      "Zero units due to consumer boycott"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because private marginal cost ignores external damage cost, marginal social cost exceeds marginal private cost, leading to overproduction."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Garrett Hardin's 'Tragedy of the Commons' describes the degradation of:",
+    "options": [
+      "Shared, open-access natural resources through unchecked individual self-interest",
+      "Corporate supply chains under strict export quotas",
+      "Private bond markets after unexpected interest rate hikes",
+      "Government-owned defense monopolies due to underfunding"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each user captures the full benefit of taking one more unit while sharing the depletion cost with everyone else."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "In George Akerlof's 'Market for Lemons' (1970), used-car markets can break down because of:",
+    "options": [
+      "Adverse selection caused by asymmetric information",
+      "Collusive price fixing by cartelized dealers",
+      "Zero fixed costs preventing natural monopolies",
+      "Negative externalities from exhaust emissions"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because buyers cannot observe car quality before purchase, they lower offered prices, driving good-quality cars ('peaches') out of the market."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "When an insured driver drives more recklessly precisely because they are covered against crash losses, it is an example of:",
+    "options": [
+      "Price discrimination",
+      "The free-rider problem",
+      "Moral hazard",
+      "Adverse selection"
+    ],
+    "correctIndex": 2,
+    "explanation": "Moral hazard arises after a contract is signed when one party takes hidden, riskier actions whose downside is borne by the insurer."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "What is a 'merit good' as introduced by Richard Musgrave?",
+    "options": [
+      "A good whose price falls whenever consumer income rises",
+      "A luxury good taxed strictly on conspicuous wealth",
+      "A good judged socially beneficial that individuals would under-consume if left purely to market choice",
+      "Any good supplied solely by multinational corporations"
+    ],
+    "correctIndex": 2,
+    "explanation": "Examples include primary healthcare and elementary schooling, which governments often subsidize or mandate regardless of private willingness to pay."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "An allocation of resources is defined as 'Pareto efficient' when:",
+    "options": [
+      "The unemployment rate drops strictly to zero percent",
+      "Every individual in society receives an identical income share",
+      "Total government tax revenue equals total public expenditure",
+      "It is impossible to make anyone better off without making someone else worse off"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pareto efficiency measures allocative optimality but says nothing about fairness or equality of the income distribution."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "For a pure public good, the market demand curve is derived by summing individual demand curves:",
+    "options": [
+      "Horizontally (summing quantities at each price)",
+      "Geometrically by multiplying elasticities",
+      "Vertically (summing willingness to pay at each quantity)",
+      "Diagonally along the 45-degree Lorenz line"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because everyone consumes the same non-rival quantity, society's marginal social benefit equals the vertical sum of all individuals' marginal benefits."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Which economist won the 2009 Nobel Memorial Prize in Economics for demonstrating how communities govern common-pool resources without privatization or central state control?",
+    "options": [
+      "Elinor Ostrom",
+      "Esther Duflo",
+      "Joan Robinson",
+      "Claudia Goldin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ostrom documented durable self-governing institutions for forests, irrigation systems, and fisheries worldwide."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "According to the 'First Fundamental Theorem of Welfare Economics', any competitive market equilibrium is:",
+    "options": [
+      "Guaranteed to produce an equal Gini coefficient of zero",
+      "Inefficient whenever consumers have different incomes",
+      "Stable only under central planning agencies",
+      "Pareto efficient (under complete markets, no externalities, and price-taking behavior)"
+    ],
+    "correctIndex": 3,
+    "explanation": "This theorem formalizes Adam Smith's invisible hand, linking competitive prices to Pareto optimality."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What does 'Arrow's Impossibility Theorem' (1951) prove about democratic social choice?",
+    "options": [
+      "No rank-order voting rule can convert individual rankings into a consistent social ranking while satisfying basic fairness axioms",
+      "Central banks cannot simultaneously target inflation and money growth",
+      "Progressive income taxes always reduce total national savings",
+      "Competitive markets can never clear when there are more than two goods"
+    ],
+    "correctIndex": 0,
+    "explanation": "With three or more alternatives, axioms like non-dictatorship, Pareto efficiency, and independence of irrelevant alternatives cannot all hold together."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "Under the 'Kaldor-Hicks compensation criterion', a policy change is judged an improvement if:",
+    "options": [
+      "Compensation is legally paid out in cash before voting",
+      "Gainers could hypothetically compensate losers and still remain better off",
+      "Every single citizen personally gains without exception",
+      "The lowest-income decile receives 100% of the surplus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike strict Pareto improvement, Kaldor-Hicks requires only potential compensation—forming the basis of cost-benefit analysis."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What does the 'Theory of the Second Best' (Lipsey and Lancaster, 1956) assert?",
+    "options": [
+      "Second-place firms in a duopoly always earn higher long-run returns",
+      "Indirect taxes are universally superior to progressive income taxes",
+      "If one optimality condition cannot be met, satisfying the remaining conditions may actually reduce overall welfare",
+      "Central banks should always target the second-lowest inflation index"
+    ],
+    "correctIndex": 2,
+    "explanation": "When a market distortion (like a monopoly or externality) cannot be removed, partial deregulation elsewhere is not guaranteed to improve welfare."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "In the Edgeworth Box diagram, the locus of all tangency points between two consumers' indifference curves is called the:",
+    "options": [
+      "Isocost envelope",
+      "Production possibility frontier",
+      "Expansion path",
+      "Contract curve"
+    ],
+    "correctIndex": 3,
+    "explanation": "Every point on the contract curve is Pareto efficient because moving off it must lower at least one consumer's utility."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "In signaling theory (Michael Spence, 1973), an educational degree works as a credible signal of high worker ability only when:",
+    "options": [
+      "The cost of acquiring the degree is lower for high-ability workers than for low-ability workers",
+      "Tuition fees are identical and fully free for all applicants",
+      "Every applicant achieves the exact same grade point average",
+      "Employers ignore educational credentials completely during interviews"
+    ],
+    "correctIndex": 0,
+    "explanation": "Single-crossing (differential signaling cost) prevents low-ability candidates from mimicking high-ability ones."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Which approach to measuring GDP adds up wages, rent, interest, and profits earned by factors of production?",
+    "options": [
+      "Expenditure method",
+      "Inventory deflation method",
+      "Value-added method",
+      "Income method"
+    ],
+    "correctIndex": 3,
+    "explanation": "All three standard GDP methods—income, expenditure, and value-added (product)—conceptually yield the same aggregate total."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Payments such as old-age pensions or unemployment relief, paid without any current good or service produced in return, are called:",
+    "options": [
+      "Factor payments",
+      "Net indirect taxes",
+      "Transfer payments",
+      "Capital consumption allowances"
+    ],
+    "correctIndex": 2,
+    "explanation": "Transfer payments are excluded from GDP because they redistribute existing income rather than reflecting new production."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Which macroeconomic aggregate represents the total market value of final goods and services produced within a country's domestic territory, regardless of producer nationality?",
+    "options": [
+      "Personal Disposable Income (PDI)",
+      "Net National Income (NNI)",
+      "Gross Domestic Product (GDP)",
+      "Gross National Product (GNP)"
+    ],
+    "correctIndex": 2,
+    "explanation": "GDP is geographically defined (domestic territory), whereas GNP is defined by the nationality/residency of normal residents."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "The loss of value of capital goods such as machinery and buildings due to normal wear and tear is known as:",
+    "options": [
+      "Net factor income from abroad",
+      "Depreciation (Consumption of Fixed Capital)",
+      "Autonomous dissaving",
+      "Inventory accumulation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Subtracting depreciation converts Gross aggregates (GDP, GNP) into Net aggregates (NDP, NNP)."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "In national income accounting, 'Net Indirect Taxes' equals:",
+    "options": [
+      "Direct taxes minus indirect taxes",
+      "Indirect taxes minus subsidies",
+      "Customs duties plus income tax",
+      "Subsidies minus corporate profits"
+    ],
+    "correctIndex": 1,
+    "explanation": "Converting Factor Cost to Market Price requires adding Net Indirect Taxes (indirect taxes raise prices, subsidies lower them)."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "If a country's GNP is strictly LESS than its GDP, it means that:",
+    "options": [
+      "Depreciation exceeds gross domestic investment",
+      "Net Factor Income from Abroad (NFIA) is negative",
+      "Exports of merchandise goods exceed imports",
+      "The country has a current account trade surplus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Since GNP = GDP + NFIA, foreign factors earning more inside the country than domestic factors earn abroad makes GNP < GDP."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "In national income accounting, unsold finished goods added to a firm's warehouse inventory during the year are recorded under:",
+    "options": [
+      "Gross Private Domestic Investment (as change in inventories)",
+      "Excluded completely until sold next year",
+      "Private Final Consumption Expenditure",
+      "Transfer payments from the household sector"
+    ],
+    "correctIndex": 0,
+    "explanation": "GDP measures production in the current year, so net inventory additions are treated as investment spending by the firm."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Which of the following transactions IS counted in current-year GDP?",
+    "options": [
+      "Value of shares bought on the secondary stock market",
+      "Purchase price of a five-year-old second-hand car",
+      "Cash pocket money gifted by a parent to a college student",
+      "Brokerage commission paid to a realtor for facilitating the sale of an existing house"
+    ],
+    "correctIndex": 3,
+    "explanation": "Existing assets and pure financial trades are excluded, but the current-year service fee charged by a broker represents new output."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Which formula converts 'GDP at Factor Cost' to 'NNP at Market Price'?",
+    "options": [
+      "GDP(FC) − Direct Taxes + Transfer Payments",
+      "GDP(FC) + Depreciation − NFIA − Subsidies",
+      "GDP(FC) + Imports − Exports − Depreciation",
+      "GDP(FC) − Depreciation + NFIA + Net Indirect Taxes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Subtract depreciation (Gross → Net), add NFIA (Domestic → National), and add Net Indirect Taxes (Factor Cost → Market Price)."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Which major criticism notes that standard GDP fails to account for non-market unpaid household work, leisure, and environmental depletion?",
+    "options": [
+      "GDP ignores manufacturing goods entirely",
+      "GDP measures market output rather than holistic economic welfare",
+      "GDP counts transfer payments twice",
+      "GDP excludes all government defense purchases"
+    ],
+    "correctIndex": 1,
+    "explanation": "Indices such as Green GDP, HDI, and the Genuine Progress Indicator were developed to address these welfare limitations."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Private Income differs from National Income primarily because Private Income adds:",
+    "options": [
+      "Undistributed profits of foreign multinationals",
+      "Depreciation and net exports of raw materials",
+      "Only indirect taxes collected on imports",
+      "Government transfer payments and national debt interest, while subtracting public-sector savings"
+    ],
+    "correctIndex": 3,
+    "explanation": "Private Income captures income accruing specifically to the private sector (households plus private corporations) from all sources."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "When computing the GDP Deflator from base-year prices and current-year quantities, which price index weighting scheme does the GDP Deflator follow?",
+    "options": [
+      "Paasche index (current-year output basket weights)",
+      "Simple unweighted geometric mean of commodity prices",
+      "Fisher fixed-exchange-rate parity index",
+      "Laspeyres index (fixed base-year output basket weights)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because the GDP deflator compares current-year quantities valued at current vs. base-year prices, its weights update automatically every period."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "In the United Nations System of National Accounts (SNA), what separates 'Basic Prices' from 'Factor Cost'?",
+    "options": [
+      "Total corporate income tax collected centrally",
+      "Depreciation on residential housing stock",
+      "Net production taxes (such as land revenue/stamps, excluding product taxes like GST)",
+      "Net remittances earned by migrant workers abroad"
+    ],
+    "correctIndex": 2,
+    "explanation": "GVA at basic prices = GVA at factor cost + production taxes − production subsidies; adding net product taxes yields GDP at market prices."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "In the formula Personal Income (PI) = Private Income − Corporate Tax − Undistributed Profits, what is specifically subtracted next to get Personal Disposable Income (PDI)?",
+    "options": [
+      "Government welfare pensions and scholarships",
+      "Corporate dividend distributions paid to shareholders",
+      "Personal direct taxes and miscellaneous fees/fines paid by households",
+      "Net indirect taxes paid on imported capital machinery"
+    ],
+    "correctIndex": 2,
+    "explanation": "PDI represents the net income households are actually free to allocate between consumption spending and personal saving."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "In a simple two-sector circular flow model (households and firms), households supply:",
+    "options": [
+      "Foreign exchange remittances and tariffs",
+      "Factors of production and receive factor incomes",
+      "Final manufactured goods and charge excise taxes",
+      "Central bank reserves and treasury bills"
+    ],
+    "correctIndex": 1,
+    "explanation": "Households own land, labor, capital, and enterprise; firms pay rent, wages, interest, and profit and sell final goods back."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "In a four-sector open economy, which set represents the three 'leakages' (withdrawals) from the circular flow of income?",
+    "options": [
+      "Consumption (C), Rent (R), and Wages (W)",
+      "Saving (S), Taxes (T), and Imports (M)",
+      "Subsidies, Transfer Payments, and Depreciation",
+      "Investment (I), Government Spending (G), and Exports (X)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Saving, taxation, and import spending divert domestic income away from immediate expenditure on domestically produced output."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "In equilibrium of a four-sector open economy, total injections must equal total leakages, written as:",
+    "options": [
+      "I + S + T = G + X + M",
+      "I + G + X = S + T + M",
+      "S + I = T + G + X",
+      "C + I + G = X − M"
+    ],
+    "correctIndex": 1,
+    "explanation": "When planned injections (I + G + X) match leakages (S + T + M), aggregate demand equals aggregate output and income stays steady."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "The sum of the Marginal Propensity to Consume (MPC) and the Marginal Propensity to Save (MPS) in a simple economy always equals:",
+    "options": [
+      "Autonomous consumption (a)",
+      "1",
+      "0",
+      "The real interest rate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Every extra rupee of disposable income is either consumed or saved, so ΔC/ΔY + ΔS/ΔY = 1."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "The Average Propensity to Consume (APC) is defined as:",
+    "options": [
+      "Autonomous Consumption minus Induced Consumption",
+      "Change in Consumption divided by Change in Income (ΔC / ΔY)",
+      "Total Consumption divided by Total Income (C / Y)",
+      "Total Saving divided by Total Investment (S / I)"
+    ],
+    "correctIndex": 2,
+    "explanation": "APC can exceed 1 at very low income levels when households draw down past savings or borrow to cover essentials."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "At the 'break-even point' of the Keynesian consumption function (where the consumption line crosses the 45-degree line), which condition holds?",
+    "options": [
+      "Consumption equals zero and saving equals total income",
+      "Investment equals exports and imports equal zero",
+      "Consumption equals income (C = Y) and saving equals zero",
+      "Marginal propensity to consume equals infinity"
+    ],
+    "correctIndex": 2,
+    "explanation": "Below break-even income households dissave (C > Y); above it they save positively (S > 0)."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "In a closed economy without proportional taxes, if MPC = 0.8, what is the lump-sum tax multiplier?",
+    "options": [
+      "−5",
+      "−0.8",
+      "−4",
+      "5"
+    ],
+    "correctIndex": 2,
+    "explanation": "The lump-sum tax multiplier equals −MPC / (1 − MPC) = −0.8 / 0.2 = −4, one unit smaller in magnitude than the spending multiplier (+5)."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Why is the lump-sum tax multiplier smaller in magnitude than the government spending multiplier?",
+    "options": [
+      "Part of a tax cut is saved immediately rather than spent in round one",
+      "Central banks cancel every tax cut with equal bond sales",
+      "Taxes only affect corporate exporters rather than households",
+      "Government spending is always exempt from inflation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Government purchases enter aggregate demand at 100% in round one, whereas households spend only MPC fraction of a tax change."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "In an open economy with a proportional income tax rate (t) and marginal propensity to import (m), the spending multiplier is:",
+    "options": [
+      "1 / [c(1 − t) − m]",
+      "1 / [1 − c(1 − t) + m]",
+      "1 / [t + m − c]",
+      "1 / [1 − c + t − m]"
+    ],
+    "correctIndex": 1,
+    "explanation": "Higher tax rates and higher import leakages reduce how much extra income gets re-spent domestically each round, shrinking the multiplier."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "An 'inflationary gap' occurs in the Keynesian cross model when:",
+    "options": [
+      "Total savings exceed planned investment at full employment",
+      "Aggregate expenditure at full-employment output exceeds potential GDP",
+      "Actual GDP falls far below full-employment output",
+      "The central bank raises reserve requirements to 100%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Too much spending chases the maximum goods the economy can produce, putting upward pressure on the general price level."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "What is the 'Autonomous Investment' component in Keynesian macroeconomics?",
+    "options": [
+      "Household spending on luxury durable appliances",
+      "Private saving automatically matched to bank deposits",
+      "Investment financed solely by retained corporate dividends",
+      "Investment spending that does not depend on the current level of national income"
+    ],
+    "correctIndex": 3,
+    "explanation": "Government infrastructure spending or long-term R&D is often modeled as autonomous with respect to short-run GDP fluctuations."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "The 'Ratchet Effect' in James Duesenberry's Relative Income Hypothesis suggests that:",
+    "options": [
+      "Taxes increase automatically faster than corporate revenues",
+      "Interest rates can never rise once they reach a cyclical peak",
+      "Savings rates fall permanently to zero after inflation drops",
+      "During recessions, consumption falls less than proportionally because households try to maintain previous peak living standards"
+    ],
+    "correctIndex": 3,
+    "explanation": "Consumption behaves asymmetrically—moving easily upward with peak income but resisting sharp downward cuts during downturns."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Franco Modigliani's 'Life-Cycle Hypothesis' states that individuals plan their lifetime consumption primarily to:",
+    "options": [
+      "Tie household spending solely to stock market daily volatility",
+      "Spend 100% of current-period income every single year",
+      "Smooth consumption evenly over working years and retirement",
+      "Maximize bequests while living strictly at subsistence"
+    ],
+    "correctIndex": 2,
+    "explanation": "Households borrow when young, accumulate wealth during peak earning years, and dissave during retirement."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "The 'Acceleration Principle' in macroeconomics links net investment to:",
+    "options": [
+      "The nominal exchange rate peg alone",
+      "The total accumulated stock of gold reserves",
+      "The level of personal income tax deductions",
+      "The rate of change in aggregate output (or sales)"
+    ],
+    "correctIndex": 3,
+    "explanation": "When output growth accelerates, firms require disproportionately higher new capital investment to expand capacity."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "When Keynes spoke of 'animal spirits' driving private investment, he referred to:",
+    "options": [
+      "Demographic birth-rate fluctuations over 30-year cycles",
+      "Speculative bubbles confined strictly to agricultural futures",
+      "Quantitative rules followed by central bank reserve boards",
+      "Waves of spontaneous business optimism or pessimism beyond purely rational calculation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because long-term investment faces fundamental uncertainty, volatile business confidence strongly sways aggregate demand."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "Under Robert Barro's 'Ricardian Equivalence' proposition, deficit-financed tax cuts fail to boost aggregate demand because:",
+    "options": [
+      "Commercial banks immediately freeze all new mortgage lending",
+      "Forward-looking households save the tax cut to pay expected higher future taxes",
+      "Higher deficits instantly eliminate the entire money supply",
+      "Foreign governments confiscate domestic trade surpluses"
+    ],
+    "correctIndex": 1,
+    "explanation": "Assuming perfect credit markets and dynastic altruism, public borrowing and current taxation become equivalent ways to finance the same spending."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "In the Samuelson Multiplier-Accelerator model, business cycles arise endogenously from:",
+    "options": [
+      "The dynamic interaction between the Keynesian multiplier and the investment accelerator",
+      "A permanent downward shift in the aggregate supply curve",
+      "Periodic shifts in sunspots and rainfall cycles alone",
+      "Fixed exchange-rate devaluations by foreign central banks"
+    ],
+    "correctIndex": 0,
+    "explanation": "Depending on the values of MPC and the accelerator coefficient, output can display damped, steady, or explosive cyclical oscillations."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "Under the Short-Run Aggregate Supply (SRAS) curve in the New Keynesian sticky-price model, an unexpected rise in aggregate demand causes:",
+    "options": [
+      "Higher real output and a modestly higher price level in the short run",
+      "Lower real output accompanied by falling prices",
+      "No change in real output, only higher nominal wages",
+      "A permanent drop in natural-rate potential GDP"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because wages and menu prices adjust sluggishly, higher nominal spending initially lifts real production and employment before prices catch up."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "The Long-Run Aggregate Supply (LRAS) curve in standard neoclassical-Keynesian synthesis models is:",
+    "options": [
+      "Steeper only during severe deflationary traps",
+      "Downward-sloping with unitary price elasticity",
+      "Vertical at potential (full-employment) real GDP",
+      "Horizontal at the prevailing nominal price level"
+    ],
+    "correctIndex": 2,
+    "explanation": "In the long run, all prices and wages adjust flexibly, so real output is anchored by technology, labor, and capital—not the price level."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What happens to the equilibrium price level and real GDP in the short run if a sharp crude-oil price spike shifts SRAS to the left?",
+    "options": [
+      "Both real GDP and the price level rise together",
+      "Real GDP falls and the price level rises (stagflation)",
+      "Real GDP rises and the price level falls",
+      "Both real GDP and the price level fall together"
+    ],
+    "correctIndex": 1,
+    "explanation": "Negative supply shocks simultaneously raise production costs (inflation) and reduce output (stagnation/rising unemployment)."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "In the IS-LM model, what does the 'IS' curve represent?",
+    "options": [
+      "Balance between nominal wages and labor productivity",
+      "Combinations of interest rate and income where the goods market is in equilibrium (Investment = Saving)",
+      "Equilibrium between inflation and structural unemployment",
+      "Equality between imports and sovereign debt interest"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lower interest rates stimulate investment and raise equilibrium income, giving the IS curve its downward slope."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "In the IS-LM model, what does the 'LM' curve represent?",
+    "options": [
+      "Combinations of interest rate and income where the money market is in equilibrium (Liquidity preference = Money supply)",
+      "Equilibrium between minimum wages and export taxes",
+      "Long-run equality between labor force growth and migration",
+      "The trade-off between luxury imports and manufacturing output"
+    ],
+    "correctIndex": 0,
+    "explanation": "Higher income raises transactions demand for money, requiring higher interest rates to keep money demand aligned with fixed supply."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Which economist originally introduced the IS-LM diagram in 1937 to formalize Keynes's General Theory?",
+    "options": [
+      "Joseph Schumpeter",
+      "Paul Krugman",
+      "Milton Friedman",
+      "John Hicks (later popularized by Alvin Hansen)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hicks's 1937 paper 'Mr. Keynes and the Classics' introduced the IS-LL framework, which Alvin Hansen popularized as IS-LM."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "An expansionary fiscal policy (such as higher government spending) shifts which curve in the IS-LM model?",
+    "options": [
+      "IS curve to the left",
+      "LM curve to the right",
+      "IS curve to the right",
+      "LM curve vertically upward"
+    ],
+    "correctIndex": 2,
+    "explanation": "Higher autonomous government expenditure boosts aggregate demand at every interest rate, shifting the IS curve rightward."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "In business cycle terminology, the lowest turning point of an economic downturn just before recovery begins is called the:",
+    "options": [
+      "Boom",
+      "Expansion",
+      "Peak",
+      "Trough"
+    ],
+    "correctIndex": 3,
+    "explanation": "The standard four phases of a business cycle are Expansion, Peak, Contraction (Recession), and Trough."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Which macroeconomic indicator moves in the SAME direction as aggregate economic activity (rising in booms, falling in recessions)?",
+    "options": [
+      "Counter-cyclical indicator (such as the unemployment rate)",
+      "Lagging structural index",
+      "A-cyclical indicator",
+      "Pro-cyclical indicator (such as retail sales or industrial output)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pro-cyclical variables like GDP, employment, and corporate profits track the cycle positively, while unemployment moves counter-cyclically."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Stock market indices, building permits, and new manufacturing orders are classified as which type of business cycle indicator?",
+    "options": [
+      "Lagging indicators",
+      "Coincident indicators",
+      "Non-cyclical constants",
+      "Leading indicators"
+    ],
+    "correctIndex": 3,
+    "explanation": "Leading indicators tend to turn upward or downward ahead of broad turns in real GDP."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Which school of economics emphasizes that the economy is naturally self-correcting through flexible wages and prices without active government intervention?",
+    "options": [
+      "Structuralist planning",
+      "Mercantilism",
+      "Keynesian economics",
+      "Classical economics"
+    ],
+    "correctIndex": 3,
+    "explanation": "Classical economists relied on Say's Law and flexible markets to assert that economies gravitate automatically to full employment."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "In the IS-LM model, 'crowding out' occurs when expansionary fiscal policy raises:",
+    "options": [
+      "Imports so much that exports automatically double",
+      "The interest rate, thereby reducing private investment spending",
+      "The money supply, thereby causing hyperinflation overnight",
+      "Household savings to zero, collapsing commercial banks"
+    ],
+    "correctIndex": 1,
+    "explanation": "Higher government borrowing increases income and money demand, bidding up interest rates and partially offsetting private investment."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "When the LM curve is completely vertical (the 'classical range'), expansionary fiscal policy causes:",
+    "options": [
+      "Deflation and falling interest rates",
+      "Maximum possible increase in real GDP with stable rates",
+      "A permanent downward shift of the IS curve",
+      "Complete crowding out with zero increase in real income"
+    ],
+    "correctIndex": 3,
+    "explanation": "When money demand is insensitive to interest rates, fiscal stimulus only drives rates upward without expanding output."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "When the IS curve is flatter (investment is highly interest-sensitive), monetary policy becomes:",
+    "options": [
+      "More effective at changing equilibrium output",
+      "Strictly dependent on fixed exchange rates",
+      "Completely ineffective at altering GDP",
+      "Identical to a balanced-budget tax hike"
+    ],
+    "correctIndex": 0,
+    "explanation": "A rightward LM shift reduces interest rates and induces a large surge in investment when the IS curve is flat."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "What is 'Keynesian liquidity preference' theory's three motives for holding money?",
+    "options": [
+      "Taxation, deflation, and subsidy motives",
+      "Hedging, arbitrage, and sovereign-default motives",
+      "Production, distribution, and export motives",
+      "Transactions, precautionary, and speculative motives"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike classical theory's focus on transactions alone, Keynes highlighted the speculative motive that links money demand inversely to interest rates."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Which economist pioneered Monetarism and advocated a steady 'k-percent rule' for money supply growth instead of discretionary activism?",
+    "options": [
+      "John Maynard Keynes",
+      "Wassily Leontief",
+      "Milton Friedman",
+      "Amartya Sen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Friedman argued that long and variable policy lags make discretionary stabilization destabilizing, favoring predictable money growth."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "According to the 'Solow-Swan' neoclassical growth model, what drives sustained long-run growth in output PER WORKER (steady state)?",
+    "options": [
+      "Exogenous technological progress",
+      "Higher tariff protection on consumer imports",
+      "Permanent increases in the national savings rate alone",
+      "Continuously higher population growth"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because capital exhibits diminishing returns, higher savings raise the steady-state level of income, but only technological progress drives perpetual per-capita growth."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "In the 'Harrod-Domar' growth model, the warranted growth rate of an economy equals:",
+    "options": [
+      "Savings ratio divided by the capital-output ratio (s / v)",
+      "Exports minus imports divided by fiscal deficit",
+      "Capital-output ratio divided by population growth",
+      "Inflation rate multiplied by the velocity of money"
+    ],
+    "correctIndex": 0,
+    "explanation": "Harrod-Domar emphasized the dual role of investment in generating both immediate demand and future productive capacity."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "What does the 'Golden Rule' level of capital accumulation in the Solow model maximize?",
+    "options": [
+      "Steady-state consumption per worker",
+      "The government's nominal tax share of GDP",
+      "Total capital stock per worker regardless of saving cost",
+      "Short-run central bank foreign exchange reserves"
+    ],
+    "correctIndex": 0,
+    "explanation": "It occurs where the marginal product of capital equals depreciation plus labor/technology growth (MPK = n + g + δ)."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Joseph Schumpeter classified business cycles by duration into Kitchin (inventory), Juglar (investment), and which long wave (~45–60 years)?",
+    "options": [
+      "Malthusian trap",
+      "Edgeworth spiral",
+      "Phillips loop",
+      "Kondratiev wave"
+    ],
+    "correctIndex": 3,
+    "explanation": "Named after Nikolai Kondratiev, these long waves are associated with major general-purpose technological revolutions like steam, electricity, and IT."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "In the Mundell-Fleming (open-economy IS-LM) model with perfect capital mobility and a FLOATING exchange rate, which policy is more effective at boosting output?",
+    "options": [
+      "Tariff quotas alone",
+      "Fiscal policy",
+      "Wage freezes alone",
+      "Monetary policy"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under floating rates, monetary expansion lowers rates, triggers capital outflow and currency depreciation, boosting net exports—while fiscal expansion appreciates the currency and crowds out exports."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "In the Mundell-Fleming model with perfect capital mobility and a FIXED exchange rate, which policy is effective at expanding output?",
+    "options": [
+      "Independent monetary policy",
+      "Raising the repo rate sharply",
+      "Open-market bond sales",
+      "Fiscal policy"
+    ],
+    "correctIndex": 3,
+    "explanation": "To defend the fixed peg during fiscal expansion's upward pressure on rates and currency, the central bank must expand the money supply, reinforcing GDP."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What does the 'Lucas Critique' (1976) warn policymakers against?",
+    "options": [
+      "Using historical econometric relationships to predict policy effects because rational agents alter their expectations when policy rules change",
+      "Publishing central bank inflation forecasts more than once a quarter",
+      "Collecting GDP data via expenditure surveys instead of VAT receipts",
+      "Allowing commercial banks to hold government bonds as reserves"
+    ],
+    "correctIndex": 0,
+    "explanation": "Robert Lucas argued macro models must be built on deep structural micro-foundations rather than reduced-form correlations."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "In 'Real Business Cycle' (RBC) theory (Kydland and Prescott), short-run fluctuations in real GDP are driven primarily by:",
+    "options": [
+      "Central bank open-market operations alone",
+      "Real productivity and technology shocks rather than monetary shocks",
+      "Periodic shifts in household consumer sentiment",
+      "Sticky nominal wages and menu-cost pricing errors"
+    ],
+    "correctIndex": 1,
+    "explanation": "RBC models assume flexible markets where recessions and booms reflect optimal responses to shifts in total factor productivity."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "How do 'Endogenous Growth Theories' (Paul Romer, Robert Lucas) break from the basic Solow model?",
+    "options": [
+      "They assume capital exhibits strictly zero marginal productivity",
+      "They explain technological progress internally via human capital, R&D, and knowledge spillovers rather than taking it as exogenous",
+      "They reject any role for education or patent incentives",
+      "They conclude long-run growth must inevitably halt at zero"
+    ],
+    "correctIndex": 1,
+    "explanation": "Non-rival ideas create increasing returns at the aggregate level, allowing policy and investment in knowledge to alter long-run growth rates permanently."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What is the core insight of 'New Keynesian' menu-cost theory (N. Gregory Mankiw)?",
+    "options": [
+      "Fiscal policy can never shift the aggregate demand curve",
+      "Inflation drops strictly to zero whenever wages are indexed",
+      "Small private costs of changing prices can generate large aggregate macroeconomic fluctuations and recessions",
+      "Restaurant pricing determines the country's exchange rate regime"
+    ],
+    "correctIndex": 2,
+    "explanation": "When firms avoid tiny relabeling costs after a demand drop, aggregate demand externalities leave real output well below potential."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "According to the 'Efficiency Wage Hypothesis' (Shapiro-Stiglitz), why might firms rationally pay wages ABOVE the market-clearing level?",
+    "options": [
+      "To comply strictly with export subsidy treaties",
+      "To boost worker productivity, reduce turnover, and deter shirking",
+      "To eliminate all corporate income tax liabilities",
+      "To lower marginal revenue below average fixed cost"
+    ],
+    "correctIndex": 1,
+    "explanation": "Higher-than-market wages raise the cost of getting fired, helping solve principal-agent effort problems while generating involuntary unemployment."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "The 'Kydland-Prescott Time Inconsistency' problem explains why central banks may produce an 'inflation bias' unless they:",
+    "options": [
+      "Keep interest rate targets permanently confidential",
+      "Finance all fiscal deficits directly through printing money",
+      "Commit credibly to transparent policy rules (such as independent inflation targeting)",
+      "Peg the domestic currency exclusively to silver bullion"
+    ],
+    "correctIndex": 2,
+    "explanation": "Discretionary promises of low inflation lack credibility if the central bank faces temptation to create surprise inflation to lower unemployment."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "According to the 'Baumol-Tobin model' of transactions demand for money, optimal cash holdings are positively related to income and:",
+    "options": [
+      "Directly proportional to the square of the nominal interest rate",
+      "Completely independent of ATM or brokerage transaction costs",
+      "Inversely related to the nominal interest rate (proportional to the square root of Y / i)",
+      "Fixed strictly at 50% of annual household taxes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Higher interest rates raise the opportunity cost of holding idle cash, inducing people to make smaller, more frequent trips to the bank."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Who wrote 'Principles of Economics' (1890), introducing supply-and-demand diagrams, elasticity, and consumer surplus?",
+    "options": [
+      "Karl Marx",
+      "John Maynard Keynes",
+      "Alfred Marshall",
+      "Adam Smith"
+    ],
+    "correctIndex": 2,
+    "explanation": "Marshall synthesized classical cost-of-production ideas with marginal utility theory, cementing neoclassical microeconomics."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "What does the 'Invisible Hand' metaphor popularized by Adam Smith describe?",
+    "options": [
+      "How hidden tariffs protect infant domestic industries",
+      "How self-interested choices in competitive markets can unintentionally promote society's economic well-being",
+      "How commercial banks silently create cash reserves",
+      "How central planners allocate scarce inputs via five-year targets"
+    ],
+    "correctIndex": 1,
+    "explanation": "Smith used the phrase to illustrate how market prices coordinate decentralized production and consumption efficiently."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Who defined economics as 'a science which studies human behaviour as a relationship between ends and scarce means which have alternative uses'?",
+    "options": [
+      "Alfred Marshall",
+      "David Ricardo",
+      "Lionel Robbins",
+      "Milton Friedman"
+    ],
+    "correctIndex": 2,
+    "explanation": "Robbins's 1932 scarcity-based definition shifted economics away from solely studying 'material wealth' toward analyzing choice under constraint."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Which economist is regarded as the pioneer of the distinction between 'Microeconomics' and 'Macroeconomics' (coining the terms)?",
+    "options": [
+      "Robert Solow",
+      "Irving Fisher",
+      "Ragnar Frisch",
+      "Paul Samuelson"
+    ],
+    "correctIndex": 2,
+    "explanation": "Norwegian economist Ragnar Frisch introduced the terms microeconomics and macroeconomics in 1933 and shared the first Economics Nobel in 1969."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Who authored the influential textbook 'Economics: An Introductory Analysis' (1948) and formalized the neoclassical synthesis?",
+    "options": [
+      "Friedrich Hayek",
+      "Arthur Pigou",
+      "Paul Samuelson",
+      "Joan Robinson"
+    ],
+    "correctIndex": 2,
+    "explanation": "Samuelson became the first American Nobel laureate in economics (1970) and popularized mathematical rigor across modern economics."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Which economist wrote 'The Road to Serfdom' (1944) and championed free markets and decentralized price signals against central planning?",
+    "options": [
+      "Friedrich Hayek",
+      "Karl Marx",
+      "Gunnar Myrdal",
+      "John Kenneth Galbraith"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hayek won the 1974 Nobel Prize (with Gunnar Myrdal), arguing that prices aggregate dispersed local knowledge no central planner can match."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "What does 'Pareto's Law' (the 80/20 rule) originally observe in economics?",
+    "options": [
+      "Consumers spend 80% of income on food and 20% on luxury goods",
+      "80% of inflation stems from wages and 20% from profits",
+      "Roughly 80% of land or wealth tends to be concentrated among about 20% of the population",
+      "80% of GDP originates in manufacturing and 20% in services"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vilfredo Pareto observed this power-law skewed distribution while studying Italian land ownership in 1896."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Who authored 'The Affluent Society' (1958), highlighting 'private affluence and public squalor'?",
+    "options": [
+      "John Kenneth Galbraith",
+      "Gary Becker",
+      "Milton Friedman",
+      "Robert Lucas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Galbraith argued that advertising manufactures artificial private wants while public services like schools and transit remain underfunded."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "Which famous law states that 'as government expenditure expands over time relative to national income, the share of the public sector tends to grow with industrialization'?",
+    "options": [
+      "Okun's Law",
+      "Gresham's Law",
+      "Wagner's Law",
+      "Engel's Law"
+    ],
+    "correctIndex": 2,
+    "explanation": "Formulated by German economist Adolph Wagner in 1883, it links rising urbanization, regulation, and welfare needs to higher public spending shares."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "easy",
+    "questionText": "The economic doctrine popular in 16th–18th century Europe holding that national wealth depended on maximizing gold bullion via trade surpluses was:",
+    "options": [
+      "Mercantilism",
+      "Physiocracy",
+      "Monetarism",
+      "Supply-side economics"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adam Smith famously attacked mercantilism in 'The Wealth of Nations', arguing true wealth lies in productive capacity and trade."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Which 18th-century French school of thought (led by François Quesnay) argued that ALL true economic surplus originates exclusively in agriculture?",
+    "options": [
+      "Mercantilism",
+      "Physiocracy",
+      "Institutionalism",
+      "Austrian School"
+    ],
+    "correctIndex": 1,
+    "explanation": "Physiocrats created the 'Tableau Économique'—one of the earliest depictions of circular macroeconomic income flow—and coined 'laissez-faire'."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Who formulated the famous 'Iron Law of Wages' and the classical theory of differential land rent?",
+    "options": [
+      "Thomas Piketty",
+      "David Ricardo",
+      "Joseph Stiglitz",
+      "Alfred Marshall"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ricardo (1817) argued rent arises from differences in land fertility and location, while wages tend toward subsistence in the long run."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Who wrote 'The Theory of the Leisure Class' (1899), introducing the concept of 'conspicuous consumption'?",
+    "options": [
+      "Thorstein Veblen",
+      "John Bates Clark",
+      "Kenneth Arrow",
+      "Frank Knight"
+    ],
+    "correctIndex": 0,
+    "explanation": "Veblen critiqued neoclassical assumptions by examining how social status and wasteful display drive luxury consumption."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Who authored 'The Economics of Imperfect Competition' (1933) and rigorously analyzed monopsony exploitation of labor?",
+    "options": [
+      "Esther Duflo",
+      "Beatrice Webb",
+      "Elinor Ostrom",
+      "Joan Robinson"
+    ],
+    "correctIndex": 3,
+    "explanation": "A leading Cambridge economist, Joan Robinson made foundational contributions to imperfect competition, capital theory, and growth."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Which economist published 'Risk, Uncertainty, and Profit' (1921), distinguishing measurable 'risk' from unmeasurable 'Knightian uncertainty'?",
+    "options": [
+      "Harry Markowitz",
+      "Fischer Black",
+      "Eugene Fama",
+      "Frank Knight"
+    ],
+    "correctIndex": 3,
+    "explanation": "Knight explained pure entrepreneurial profit as the reward for bearing true, non-insurable uncertainty rather than calculable statistical risk."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "What is the 'Paradox of Plenty' (Resource Curse) in development economics?",
+    "options": [
+      "Economies with surplus food always suffer higher hyperinflation",
+      "High literacy rates reduce long-run GDP growth",
+      "Countries with abundant labor automatically suffer trade deficits",
+      "Countries rich in point-source natural resources like oil often grow slower than resource-poor peers due to Dutch disease and governance failures"
+    ],
+    "correctIndex": 3,
+    "explanation": "Resource windfalls can appreciate the real exchange rate, crowd out manufacturing, and encourage rent-seeking rather than innovation."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Which economist won the 2008 Nobel Memorial Prize in Economic Sciences for 'New Trade Theory' explaining intra-industry trade via economies of scale and network effects?",
+    "options": [
+      "Paul Krugman",
+      "Joseph Stiglitz",
+      "Jagdish Bhagwati",
+      "Jeffrey Sachs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Krugman showed why similar countries often trade differentiated goods within the same industry (like cars), not solely based on comparative advantage."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "What is 'Dutch Disease' in open-economy macroeconomics?",
+    "options": [
+      "A banking panic triggered by tulip-bulb futures speculation",
+      "Deflation caused by shrinking working-age populations",
+      "A collapse in central bank reserves caused by fixed exchange rates",
+      "A boom in natural resource exports appreciates the currency, hurting the competitiveness of traditional manufacturing exports"
+    ],
+    "correctIndex": 3,
+    "explanation": "Named after the 1960s decline in Dutch manufacturing following North Sea natural gas discoveries."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Who wrote 'Capital in the Twenty-First Century' (2013), emphasizing the inequality tendency r > g (return on capital exceeding economic growth)?",
+    "options": [
+      "Jeffrey Sachs",
+      "Thomas Piketty",
+      "Paul Krugman",
+      "Daron Acemoglu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Piketty used centuries of historical tax data to argue that when r > g, inherited wealth grows faster than earned income."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Which economist pioneered 'Behavioral Economics' and won the 2002 Nobel Prize alongside Vernon Smith (with Amos Tversky as his longtime collaborator)?",
+    "options": [
+      "Angus Deaton",
+      "Robert Shiller",
+      "Daniel Kahneman",
+      "Richard Thaler"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kahneman and Tversky developed Prospect Theory, showing people exhibit loss aversion and systematic cognitive biases rather than pure expected utility."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Who popularized 'Nudge Theory' (libertarian paternalism) and won the 2017 Nobel Memorial Prize in Economic Sciences?",
+    "options": [
+      "William Nordhaus",
+      "Richard Thaler",
+      "Ben Bernanke",
+      "Michael Kremer"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thaler showed how choice architecture—like automatic retirement enrollment—improves decisions without restricting individual freedom."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Who authored 'The Economics of Welfare' (1920), proposing taxes and subsidies to internalize externalities?",
+    "options": [
+      "Vilfredo Pareto",
+      "Arthur Cecil Pigou",
+      "Ronald Coase",
+      "Alfred Marshall"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pigou's distinction between marginal private cost and marginal social cost laid the groundwork for modern environmental taxation."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "What does 'Goodhart's Law' famously warn about economic and policy targets?",
+    "options": [
+      "Bad money always drives good money out of circulation",
+      "Population outgrows food supply unless checked by scarcity",
+      "Every supply automatically generates an equal quantity of demand",
+      "When a measure becomes a target, it ceases to be a good measure"
+    ],
+    "correctIndex": 3,
+    "explanation": "Formulated by Charles Goodhart in 1975 regarding monetary targets, it highlights how agents game metrics once tied to policy rewards."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "What does 'Leontief's Paradox' (1953) refer to in international trade theory?",
+    "options": [
+      "High tariffs surprisingly increased total world import volume",
+      "Countries with negative savings grew faster than high-saving peers",
+      "The US—then the world's most capital-abundant country—exported more labor-intensive goods than it imported, contradicting simple Heckscher-Ohlin predictions",
+      "Price increases led poor households to buy strictly fewer luxury goods"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wassily Leontief's input-output test prompted trade economists to refine models to include human capital, skills, and technology."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "medium",
+    "questionText": "Which trade theorem states that an increase in the relative price of a good raises the real return to the factor used intensively in its production?",
+    "options": [
+      "Coase Theorem",
+      "Modigliani-Miller Theorem",
+      "Ricardian Equivalence Theorem",
+      "Stolper-Samuelson Theorem"
+    ],
+    "correctIndex": 3,
+    "explanation": "Within the Heckscher-Ohlin framework, this explains why trade creates clear domestic winners and losers among factor owners."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "Who introduced the 'Multiplier' concept originally in 1931 as the employment multiplier before Keynes generalized it to the investment multiplier?",
+    "options": [
+      "Roy Harrod",
+      "Richard Kahn",
+      "Alvin Hansen",
+      "Michał Kalecki"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kahn's 1931 Economic Journal paper demonstrated how public-works spending triggers successive rounds of secondary employment."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What does the 'Rybczynski Theorem' (1955) predict when the endowment of one factor (say, labor) increases at constant commodity prices?",
+    "options": [
+      "The country halts all international trade immediately",
+      "Wages double immediately while capital returns collapse to zero",
+      "Output of the labor-intensive good rises more than proportionally, while output of the capital-intensive good actually falls",
+      "Output of both goods increases by the exact same percentage"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under constant goods prices and full employment, absorbing extra labor requires releasing capital from the capital-intensive sector."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "Which 'Law of One Price' extension links exchange-rate movements to inflation differentials across two countries over the long run?",
+    "options": [
+      "Heckscher-Ohlin Law",
+      "Purchasing Power Parity (PPP)",
+      "Marshall-Lerner Condition",
+      "Interest Rate Parity (IRP)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Attributed to Gustav Cassel in modern form, PPP posits that identical tradable baskets should cost the same globally once expressed in a common currency."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "According to the 'Balassa-Samuelson Effect', why are overall price levels typically higher in richer countries than in poorer ones?",
+    "options": [
+      "Poorer countries have more efficient domestic service automation",
+      "Higher productivity in tradable goods bids up wages in non-tradable services too, raising non-tradable prices",
+      "Central banks in wealthy nations print money twice as fast",
+      "Richer countries impose strictly higher import tariffs on grain"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because services like haircuts cannot be traded cheaply across borders, wage convergence inside rich economies makes them costlier."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What does the 'Penn Effect' describe empirically?",
+    "options": [
+      "Real incomes of poorer nations appear higher when adjusted for Purchasing Power Parity than when converted at market exchange rates",
+      "Tax rates above 50% always yield zero corporate collections",
+      "Labor unions eliminate wage gaps between rural and urban sectors",
+      "Stock market returns peak strictly in January every decade"
+    ],
+    "correctIndex": 0,
+    "explanation": "Closely tied to Balassa-Samuelson, lower local prices for non-tradables boost domestic purchasing power in developing countries."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What does the 'Modigliani-Miller Theorem' state about a firm's capital structure under perfect capital markets (no taxes, no bankruptcy costs)?",
+    "options": [
+      "Equity issuance is always cheaper than retained earnings",
+      "Paying high cash dividends permanently guarantees zero volatility",
+      "A firm's total market value is independent of its debt-to-equity financing mix",
+      "100% debt financing always doubles shareholder market value"
+    ],
+    "correctIndex": 2,
+    "explanation": "Published in 1958, it forms the foundational benchmark of modern corporate finance by isolating how taxes and frictions shape capital structure."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What empirical relationship is known as the 'Gibson Paradox' in monetary economics?",
+    "options": [
+      "A persistent positive correlation between nominal interest rates and the general price level (not just inflation)",
+      "Monopoly equilibrium output systematically exceeding competitive output",
+      "Gold-mining output automatically surging during every sharp recession",
+      "A permanent inverse correlation between money wages and labor productivity"
+    ],
+    "correctIndex": 0,
+    "explanation": "Keynes highlighted Gibson's puzzle under the classical gold standard; Irving Fisher later linked it to slowly adjusting expected inflation."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What does 'Peacock-Wiseman Hypothesis' (1961) explain regarding public expenditure?",
+    "options": [
+      "Welfare transfers fall automatically whenever elections approach",
+      "Government spending always stays fixed at 10% of nominal GDP",
+      "Local municipalities spend more than national defense ministries",
+      "Public spending rises in sudden 'steps' during crises (displacement effect) and rarely falls back to pre-crisis levels afterward"
+    ],
+    "correctIndex": 3,
+    "explanation": "Citizens grow accustomed to higher tolerable tax burdens during wars or major shocks, locking in elevated postwar public spending."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What does 'Scitovsky Reversal Paradox' demonstrate in welfare economics?",
+    "options": [
+      "Cartels always dissolve after exactly two rounds of cheating",
+      "The Kaldor-Hicks criterion can contradict itself by approving a move from A to B and simultaneously approving moving back from B to A",
+      "Fixed exchange rates automatically reverse trade deficits overnight",
+      "Consumer demand reverses whenever income exceeds a threshold"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because changing allocations alters income distributions and relative prices, intersecting utility possibility frontiers can create inconsistent comparisons."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "Which economist formalized 'General Equilibrium Theory' (Existence proof of competitive equilibrium using fixed-point theorems alongside Gérard Debreu)?",
+    "options": [
+      "Wassily Leontief",
+      "Ragnar Frisch",
+      "Kenneth Arrow",
+      "Trygve Haavelmo"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 1954 Arrow-Debreu model rigorously proved conditions under which a vector of prices clears all markets simultaneously."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "Who won the 2023 Nobel Memorial Prize in Economic Sciences for advancing understanding of women's labor market outcomes and the historical gender earnings gap?",
+    "options": [
+      "Elinor Ostrom",
+      "Esther Duflo",
+      "Janet Yellen",
+      "Claudia Goldin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Goldin analyzed 200 years of US data showing a U-shaped pattern in female labor participation and highlighting 'greedy jobs' behind pay gaps."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "Who shared the 2024 Nobel Memorial Prize in Economic Sciences for studies of how institutions are formed and affect national prosperity?",
+    "options": [
+      "Paul Milgrom and Robert Wilson",
+      "David Card, Joshua Angrist, and Guido Imbens",
+      "Daron Acemoglu, Simon Johnson, and James A. Robinson",
+      "Ben Bernanke, Douglas Diamond, and Philip Dybvig"
+    ],
+    "correctIndex": 2,
+    "explanation": "Their research contrasted inclusive institutions (supporting property rights and broad opportunity) with extractive institutions (concentrating power and stalling growth)."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What is the 'Baumol Cost Disease' phenomenon?",
+    "options": [
+      "Rising wages in stagnant-productivity labor-intensive sectors (like education, healthcare, live arts) to keep pace with high-productivity sectors",
+      "Inflation triggered solely by central bank gold purchases",
+      "Rapid cost collapses caused by mass microchip automation",
+      "Declining average fixed costs in natural utility monopolies"
+    ],
+    "correctIndex": 0,
+    "explanation": "Even when a string quartet takes the same labor hours to play Mozart as in 1800, wages must rise alongside manufacturing productivity."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What does 'Gibrat's Law' (Law of Proportionate Effect) hypothesize about firm growth?",
+    "options": [
+      "Small firms face strictly negative marginal returns on capital",
+      "Industry concentration always converges to pure monopoly",
+      "Large firms always double in size twice as fast as startups",
+      "A firm's proportional growth rate is independent of its current absolute size"
+    ],
+    "correctIndex": 3,
+    "explanation": "If proportional growth shocks are random and independent of size, firm size distributions evolve toward a log-normal pattern."
+  },
+  {
+    "topicId": "eco-micro-macro",
+    "difficulty": "hard",
+    "questionText": "What does the 'Heckscher-Ohlin' theorem predict about the pattern of international trade?",
+    "options": [
+      "A country exports goods that intensively use its relatively abundant factor and imports goods using its relatively scarce factor",
+      "Trade volume depends solely on absolute labor productivity gaps",
+      "Rich countries only import services from other rich countries",
+      "Countries export only goods with zero opportunity cost of labor"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike Ricardo's technology-difference model, Heckscher-Ohlin attributes comparative advantage to differences in relative factor endowments."
+  }
+]

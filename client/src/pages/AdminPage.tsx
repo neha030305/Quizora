@@ -1,0 +1,735 @@
+import { useEffect, useState } from 'react';
+import {
+  CheckCircle2,
+  Download,
+  Loader2,
+  Lock,
+  Plus,
+  Sparkles,
+  Trash2,
+  Upload,
+} from 'lucide-react';
+import { api, getSavedAdminPin, setSavedAdminPin } from '../lib/api';
+import { QuestionRecord, SystemStatus, Topic } from '../types';
+
+const COLOR_OPTIONS = ['indigo', 'amber', 'cyan', 'emerald', 'sky', 'violet', 'rose', 'fuchsia'];
+const ICON_OPTIONS = [
+  'scale',
+  'landmark',
+  'cpu',
+  'flask-conical',
+  'globe',
+  'trending-up',
+  'brain',
+  'waves',
+  'mountain',
+  'map-pin',
+  'award',
+  'rocket',
+  'palette',
+  'building-2',
+  'book-open',
+  'sparkles',
+];
+
+export function AdminPage() {
+  const [tab, setTab] = useState<'questions' | 'topics' | 'generate' | 'import'>('questions');
+  const [topics, setTopics] = useState<Topic[]>([]);
+  const [questions, setQuestions] = useState<QuestionRecord[]>([]);
+  const [status, setStatus] = useState<SystemStatus | null>(null);
+  const [pinInput, setPinInput] = useState(getSavedAdminPin());
+  const [pinUnlocked, setPinUnlocked] = useState(false);
+
+  const [filterTopic, setFilterTopic] = useState('all');
+  const [search, setSearch] = useState('');
+  const [notice, setNotice] = useState('');
+  const [error, setError] = useState('');
+  const [busy, setBusy] = useState(false);
+
+  // New Topic form
+  const [topicName, setTopicName] = useState('');
+  const [topicDesc, setTopicDesc] = useState('');
+  const [topicColor, setTopicColor] = useState('indigo');
+  const [topicIcon, setTopicIcon] = useState('book-open');
+  const [topicOtdb, setTopicOtdb] = useState('');
+
+  // New Question form
+  const [qTopicId, setQTopicId] = useState('');
+  const [qText, setQText] = useState('');
+  const [qOpts, setQOpts] = useState<[string, string, string, string]>(['', '', '', '']);
+  const [qCorrect, setQCorrect] = useState(0);
+  const [qDiff, setQDiff] = useState<'easy' | 'medium' | 'hard'>('medium');
+  const [qExplanation, setQExplanation] = useState('');
+
+  // Generator form
+  const [genProvider, setGenProvider] = useState<'opentdb' | 'ai'>('opentdb');
+  const [genTopicId, setGenTopicId] = useState('');
+  const [genCount, setGenCount] = useState(5);
+  const [genDiff, setGenDiff] = useState<'easy' | 'medium' | 'hard' | 'mixed'>('mixed');
+  const [genSave, setGenSave] = useState(true);
+  const [genPreview, setGenPreview] = useState<QuestionRecord[]>([]);
+
+  // Import JSON
+  const [importJson, setImportJson] = useState('');
+
+  const loadAll = async () => {
+    try {
+      const [tRes, qRes, sRes] = await Promise.all([
+        api.getTopics(),
+        api.getQuestions({
+          topicId: filterTopic !== 'all' ? filterTopic : undefined,
+          search: search || undefined,
+        }),
+        api.getSystemStatus(),
+      ]);
+      setTopics(tRes.topics);
+      setQuestions(qRes.questions);
+      setStatus(sRes);
+      if (!sRes.adminPinRequired) setPinUnlocked(true);
+      const firstRegular = tRes.topics.find((t) => !t.isMixed);
+      if (firstRegular) {
+        if (!qTopicId) setQTopicId(firstRegular.id);
+        if (!genTopicId) setGenTopicId(firstRegular.id);
+      }
+    } catch (err) {
+      setError((err as Error).message);
+    }
+  };
+
+  useEffect(() => {
+    void loadAll();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [filterTopic]);
+
+  const flash = (msg: string) => {
+    setNotice(msg);
+    setError('');
+    setTimeout(() => setNotice(''), 3500);
+  };
+
+  const handleCreateTopic = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError('');
+    setBusy(true);
+    try {
+      await api.createTopic({
+        name: topicName,
+        description: topicDesc,
+        color: topicColor,
+        icon: topicIcon,
+        otdbCategoryId: topicOtdb ? Number(topicOtdb) : null,
+      });
+      setTopicName('');
+      setTopicDesc('');
+      setTopicOtdb('');
+      flash('Topic block created!');
+      await loadAll();
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const handleDeleteTopic = async (id: string) => {
+    if (!confirm('Delete this topic block and all its questions?')) return;
+    try {
+      await api.deleteTopic(id);
+      flash('Topic deleted.');
+      await loadAll();
+    } catch (err) {
+      setError((err as Error).message);
+    }
+  };
+
+  const handleCreateQuestion = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError('');
+    setBusy(true);
+    try {
+      await api.createQuestion({
+        topicId: qTopicId,
+        questionText: qText,
+        options: qOpts,
+        correctIndex: qCorrect,
+        difficulty: qDiff,
+        explanation: qExplanation,
+      });
+      setQText('');
+      setQOpts(['', '', '', '']);
+      setQExplanation('');
+      setQCorrect(0);
+      flash('Question added to the bank!');
+      await loadAll();
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const handleDeleteQuestion = async (id: string) => {
+    try {
+      await api.deleteQuestion(id);
+      setQuestions((prev) => prev.filter((q) => q.id !== id));
+      flash('Question removed.');
+    } catch (err) {
+      setError((err as Error).message);
+    }
+  };
+
+  const handleGenerate = async () => {
+    setError('');
+    setBusy(true);
+    try {
+      const res = await api.generateQuestions({
+        provider: genProvider,
+        topicId: genTopicId,
+        count: genCount,
+        difficulty: genDiff,
+        saveToBank: genSave,
+      });
+      setGenPreview(res.questions);
+      flash(
+        `Fetched ${res.count} MCQ(s)${res.saved ? ' and saved them to your question bank' : ''}!`
+      );
+      if (res.saved) await loadAll();
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const handleExport = () => {
+    const blob = new Blob([JSON.stringify({ questions }, null, 2)], {
+      type: 'application/json',
+    });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'compworld-questions.json';
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  const handleImport = async () => {
+    setError('');
+    setBusy(true);
+    try {
+      const parsed = JSON.parse(importJson);
+      const list = Array.isArray(parsed) ? parsed : parsed.questions;
+      const res = await api.createQuestionsBulk(list);
+      setImportJson('');
+      flash(`Imported ${res.inserted} question(s)!`);
+      await loadAll();
+    } catch (err) {
+      setError(`Import failed: ${(err as Error).message}`);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  if (status?.adminPinRequired && !pinUnlocked) {
+    return (
+      <main className="mx-auto max-w-md px-4 py-16">
+        <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-lg">
+          <Lock className="mx-auto h-10 w-10 text-indigo-600" />
+          <h1 className="mt-3 text-center text-xl font-black text-slate-900">
+            Admin PIN Required
+          </h1>
+          <input
+            type="password"
+            value={pinInput}
+            onChange={(e) => setPinInput(e.target.value)}
+            placeholder="Enter ADMIN_PIN"
+            className="mt-5 w-full rounded-xl border border-slate-200 px-4 py-3 text-center text-base font-bold outline-none focus:border-indigo-500"
+          />
+          <button
+            type="button"
+            onClick={() => {
+              setSavedAdminPin(pinInput);
+              setPinUnlocked(true);
+            }}
+            className="mt-4 w-full rounded-xl bg-indigo-600 py-3 text-sm font-bold text-white"
+          >
+            Unlock Admin
+          </button>
+        </div>
+      </main>
+    );
+  }
+
+  const regularTopics = topics.filter((t) => !t.isMixed);
+
+  return (
+    <main className="mx-auto max-w-6xl space-y-6 px-4 py-6 sm:px-6 sm:py-8">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 className="text-3xl font-black tracking-tight text-slate-900">
+            Admin Control Panel
+          </h1>
+          <p className="text-sm text-slate-500">
+            Manage topic blocks, edit MCQs, or generate fresh questions via Open Trivia DB / AI.
+          </p>
+        </div>
+        <div className="flex items-center gap-2">
+          <span
+            className={`rounded-full px-3 py-1 text-xs font-bold ${
+              status?.aiEnabled
+                ? 'bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200'
+                : 'bg-amber-50 text-amber-700 ring-1 ring-amber-200'
+            }`}
+          >
+            AI: {status?.aiEnabled ? 'Configured' : 'Key Not Set (.env)'}
+          </span>
+          <span className="rounded-full bg-indigo-50 px-3 py-1 text-xs font-bold text-indigo-700">
+            {questions.length} MCQs Loaded
+          </span>
+        </div>
+      </div>
+
+      {status && !status.adminPinRequired && (
+        <div className="rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-xs font-semibold text-amber-900">
+          <strong>Security reminder:</strong> <code>ADMIN_PIN</code> is not set in{' '}
+          <code>server/.env</code>. Set it before deploying publicly on GitHub/Railway/Render so
+          only you can add, edit, or delete topics and questions.
+        </div>
+      )}
+
+      {notice && (
+        <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800">
+          <CheckCircle2 className="h-4 w-4" /> {notice}
+        </div>
+      )}
+      {error && (
+        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-semibold text-rose-700">
+          {error}
+        </div>
+      )}
+
+      {/* Tabs */}
+      <div className="flex flex-wrap gap-2 border-b border-slate-200 pb-3">
+        {(
+          [
+            ['questions', 'Questions Bank'],
+            ['topics', 'Topic Blocks'],
+            ['generate', 'Generate (API / AI)'],
+            ['import', 'Import / Export'],
+          ] as const
+        ).map(([id, label]) => (
+          <button
+            key={id}
+            type="button"
+            onClick={() => setTab(id)}
+            className={`rounded-xl px-4 py-2 text-sm font-bold transition ${
+              tab === id
+                ? 'bg-indigo-600 text-white shadow-sm'
+                : 'bg-white text-slate-600 ring-1 ring-slate-200 hover:bg-slate-50'
+            }`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
+      {/* QUESTIONS TAB */}
+      {tab === 'questions' && (
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-[380px_1fr]">
+          <form
+            onSubmit={handleCreateQuestion}
+            className="space-y-3 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm"
+          >
+            <h2 className="flex items-center gap-1.5 text-base font-extrabold text-slate-900">
+              <Plus className="h-4 w-4 text-indigo-600" /> Add New MCQ
+            </h2>
+
+            <div className="grid grid-cols-2 gap-2">
+              <select
+                value={qTopicId}
+                onChange={(e) => setQTopicId(e.target.value)}
+                required
+                className="rounded-xl border border-slate-200 px-3 py-2 text-xs font-semibold outline-none focus:border-indigo-500"
+              >
+                {regularTopics.map((t) => (
+                  <option key={t.id} value={t.id}>
+                    {t.name}
+                  </option>
+                ))}
+              </select>
+              <select
+                value={qDiff}
+                onChange={(e) => setQDiff(e.target.value as 'easy' | 'medium' | 'hard')}
+                className="rounded-xl border border-slate-200 px-3 py-2 text-xs font-semibold outline-none focus:border-indigo-500"
+              >
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
+              </select>
+            </div>
+
+            <textarea
+              required
+              rows={3}
+              value={qText}
+              onChange={(e) => setQText(e.target.value)}
+              placeholder="Question text..."
+              className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm outline-none focus:border-indigo-500"
+            />
+
+            <div className="space-y-2">
+              {qOpts.map((val, idx) => (
+                <div key={idx} className="flex items-center gap-2">
+                  <input
+                    type="radio"
+                    name="correctIdx"
+                    checked={qCorrect === idx}
+                    onChange={() => setQCorrect(idx)}
+                    title="Mark as correct answer"
+                    className="h-4 w-4 accent-emerald-600"
+                  />
+                  <input
+                    required
+                    type="text"
+                    value={val}
+                    onChange={(e) => {
+                      const next = [...qOpts] as [string, string, string, string];
+                      next[idx] = e.target.value;
+                      setQOpts(next);
+                    }}
+                    placeholder={`Option ${String.fromCharCode(65 + idx)}`}
+                    className="flex-1 rounded-xl border border-slate-200 px-3 py-2 text-xs font-medium outline-none focus:border-indigo-500"
+                  />
+                </div>
+              ))}
+              <p className="text-[11px] text-slate-500">
+                Select the radio button beside the correct option.
+              </p>
+            </div>
+
+            <textarea
+              rows={2}
+              value={qExplanation}
+              onChange={(e) => setQExplanation(e.target.value)}
+              placeholder="Explanation (shown on the Final Results Sheet)"
+              className="w-full rounded-xl border border-slate-200 px-3 py-2 text-xs outline-none focus:border-indigo-500"
+            />
+
+            <button
+              type="submit"
+              disabled={busy}
+              className="w-full rounded-xl bg-indigo-600 py-2.5 text-sm font-bold text-white transition hover:bg-indigo-700 disabled:opacity-60"
+            >
+              Save Question
+            </button>
+          </form>
+
+          <div className="space-y-4">
+            <div className="flex flex-wrap gap-2">
+              <select
+                value={filterTopic}
+                onChange={(e) => setFilterTopic(e.target.value)}
+                className="rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-bold"
+              >
+                <option value="all">All Topics</option>
+                {regularTopics.map((t) => (
+                  <option key={t.id} value={t.id}>
+                    {t.name} ({t.questionCount})
+                  </option>
+                ))}
+              </select>
+              <input
+                type="text"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                onKeyDown={(e) => e.key === 'Enter' && void loadAll()}
+                placeholder="Search question text & press Enter..."
+                className="flex-1 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-medium outline-none focus:border-indigo-500"
+              />
+              <button
+                type="button"
+                onClick={() => void loadAll()}
+                className="rounded-xl bg-slate-900 px-4 py-2 text-xs font-bold text-white"
+              >
+                Filter
+              </button>
+            </div>
+
+            <div className="max-h-[600px] space-y-3 overflow-y-auto pr-1">
+              {questions.map((q) => (
+                <div
+                  key={q.id}
+                  className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs"
+                >
+                  <div className="mb-1.5 flex items-center justify-between gap-2">
+                    <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
+                      <span className="rounded bg-indigo-50 px-2 py-0.5 text-indigo-700">
+                        {q.topicName}
+                      </span>
+                      <span className="rounded bg-slate-100 px-2 py-0.5 capitalize text-slate-600">
+                        {q.difficulty}
+                      </span>
+                      <span className="rounded bg-emerald-50 px-2 py-0.5 uppercase text-emerald-700">
+                        {q.source}
+                      </span>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => void handleDeleteQuestion(q.id)}
+                      className="rounded-lg p-1.5 text-slate-400 hover:bg-rose-50 hover:text-rose-600"
+                    >
+                      <Trash2 className="h-4 w-4" />
+                    </button>
+                  </div>
+                  <p className="text-sm font-bold text-slate-900">{q.questionText}</p>
+                  <div className="mt-2 grid grid-cols-1 gap-1 text-xs sm:grid-cols-2">
+                    {q.options.map((o, idx) => (
+                      <div
+                        key={idx}
+                        className={
+                          idx === q.correctIndex
+                            ? 'font-bold text-emerald-700'
+                            : 'text-slate-600'
+                        }
+                      >
+                        {String.fromCharCode(65 + idx)}. {o}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* TOPICS TAB */}
+      {tab === 'topics' && (
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-[360px_1fr]">
+          <form
+            onSubmit={handleCreateTopic}
+            className="space-y-3 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm"
+          >
+            <h2 className="text-base font-extrabold text-slate-900">Create Topic Block</h2>
+            <input
+              required
+              type="text"
+              value={topicName}
+              onChange={(e) => setTopicName(e.target.value)}
+              placeholder="Topic name (e.g. Current Affairs)"
+              className="w-full rounded-xl border border-slate-200 px-3 py-2.5 text-sm outline-none focus:border-indigo-500"
+            />
+            <textarea
+              rows={2}
+              value={topicDesc}
+              onChange={(e) => setTopicDesc(e.target.value)}
+              placeholder="Short description"
+              className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm outline-none focus:border-indigo-500"
+            />
+            <div className="grid grid-cols-2 gap-2">
+              <select
+                value={topicColor}
+                onChange={(e) => setTopicColor(e.target.value)}
+                className="rounded-xl border border-slate-200 px-3 py-2 text-xs font-semibold capitalize"
+              >
+                {COLOR_OPTIONS.map((c) => (
+                  <option key={c} value={c}>
+                    {c}
+                  </option>
+                ))}
+              </select>
+              <select
+                value={topicIcon}
+                onChange={(e) => setTopicIcon(e.target.value)}
+                className="rounded-xl border border-slate-200 px-3 py-2 text-xs font-semibold"
+              >
+                {ICON_OPTIONS.map((i) => (
+                  <option key={i} value={i}>
+                    {i}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <input
+              type="number"
+              value={topicOtdb}
+              onChange={(e) => setTopicOtdb(e.target.value)}
+              placeholder="Optional Open Trivia DB category ID (e.g. 23)"
+              className="w-full rounded-xl border border-slate-200 px-3 py-2 text-xs outline-none focus:border-indigo-500"
+            />
+            <button
+              type="submit"
+              disabled={busy}
+              className="w-full rounded-xl bg-indigo-600 py-2.5 text-sm font-bold text-white hover:bg-indigo-700"
+            >
+              Add Topic Block
+            </button>
+          </form>
+
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            {topics.map((t) => (
+              <div
+                key={t.id}
+                className="flex items-start justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-xs"
+              >
+                <div>
+                  <div className="font-extrabold text-slate-900">{t.name}</div>
+                  <div className="text-xs text-slate-500">{t.description}</div>
+                  <div className="mt-2 text-xs font-bold text-indigo-700">
+                    {t.questionCount} MCQs
+                  </div>
+                </div>
+                {!t.isMixed && (
+                  <button
+                    type="button"
+                    onClick={() => void handleDeleteTopic(t.id)}
+                    className="rounded-lg p-1.5 text-slate-400 hover:bg-rose-50 hover:text-rose-600"
+                  >
+                    <Trash2 className="h-4 w-4" />
+                  </button>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* GENERATE TAB */}
+      {tab === 'generate' && (
+        <div className="space-y-6 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div>
+            <h2 className="flex items-center gap-2 text-lg font-extrabold text-slate-900">
+              <Sparkles className="h-5 w-5 text-violet-600" /> Dynamic Question Generator
+            </h2>
+            <p className="text-sm text-slate-500">
+              Pull fresh MCQs from free <strong>Open Trivia DB</strong> or generate custom
+              competitive-exam MCQs using <strong>Gemini / OpenAI</strong> (configured via{' '}
+              <code className="rounded bg-slate-100 px-1.5 py-0.5 text-xs">server/.env</code>).
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-4">
+            <select
+              value={genProvider}
+              onChange={(e) => setGenProvider(e.target.value as 'opentdb' | 'ai')}
+              className="rounded-xl border border-slate-200 px-3 py-2.5 text-sm font-bold"
+            >
+              <option value="opentdb">Open Trivia DB (Free)</option>
+              <option value="ai">
+                AI Generator {status?.aiEnabled ? '(Ready)' : '(Key Required)'}
+              </option>
+            </select>
+            <select
+              value={genTopicId}
+              onChange={(e) => setGenTopicId(e.target.value)}
+              className="rounded-xl border border-slate-200 px-3 py-2.5 text-sm font-bold"
+            >
+              {regularTopics.map((t) => (
+                <option key={t.id} value={t.id}>
+                  {t.name}
+                </option>
+              ))}
+            </select>
+            <select
+              value={genDiff}
+              onChange={(e) =>
+                setGenDiff(e.target.value as 'easy' | 'medium' | 'hard' | 'mixed')
+              }
+              className="rounded-xl border border-slate-200 px-3 py-2.5 text-sm font-bold capitalize"
+            >
+              <option value="mixed">Mixed</option>
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+            <input
+              type="number"
+              min={1}
+              max={20}
+              value={genCount}
+              onChange={(e) => setGenCount(Number(e.target.value))}
+              className="rounded-xl border border-slate-200 px-3 py-2.5 text-sm font-bold"
+            />
+          </div>
+
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <label className="inline-flex items-center gap-2 text-sm font-semibold text-slate-700">
+              <input
+                type="checkbox"
+                checked={genSave}
+                onChange={(e) => setGenSave(e.target.checked)}
+                className="h-4 w-4 accent-indigo-600"
+              />
+              Automatically save fetched questions to SQLite bank
+            </label>
+
+            <button
+              type="button"
+              disabled={busy}
+              onClick={() => void handleGenerate()}
+              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 px-6 py-2.5 text-sm font-extrabold text-white shadow-md hover:opacity-95 disabled:opacity-60"
+            >
+              {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Sparkles className="h-4 w-4" />}
+              Generate MCQs
+            </button>
+          </div>
+
+          {genPreview.length > 0 && (
+            <div className="space-y-2 border-t border-slate-100 pt-4">
+              <h3 className="text-sm font-extrabold text-slate-800">
+                Generated Preview ({genPreview.length})
+              </h3>
+              {genPreview.map((q) => (
+                <div key={q.id} className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs">
+                  <div className="font-bold text-slate-900">{q.questionText}</div>
+                  <div className="mt-1 text-emerald-700">
+                    Answer: {q.options[q.correctIndex]}
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* IMPORT / EXPORT TAB */}
+      {tab === 'import' && (
+        <div className="space-y-4 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 className="text-lg font-extrabold text-slate-900">
+                Bulk JSON Import / Export
+              </h2>
+              <p className="text-xs text-slate-500">
+                Export your entire bank as JSON backup or paste an array of questions to bulk import.
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={handleExport}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 px-4 py-2.5 text-xs font-bold text-white"
+            >
+              <Download className="h-4 w-4" /> Export JSON
+            </button>
+          </div>
+
+          <textarea
+            rows={10}
+            value={importJson}
+            onChange={(e) => setImportJson(e.target.value)}
+            placeholder={`[\n  {\n    "topicId": "polity",\n    "questionText": "Example question?",\n    "options": ["A", "B", "C", "D"],\n    "correctIndex": 0,\n    "difficulty": "easy",\n    "explanation": "Why A is right"\n  }\n]`}
+            className="w-full rounded-2xl border border-slate-200 bg-slate-50 p-4 font-mono text-xs outline-none focus:border-indigo-500"
+          />
+          <button
+            type="button"
+            disabled={busy || !importJson.trim()}
+            onClick={() => void handleImport()}
+            className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white disabled:opacity-50"
+          >
+            <Upload className="h-4 w-4" /> Import Questions
+          </button>
+        </div>
+      )}
+    </main>
+  );
+}

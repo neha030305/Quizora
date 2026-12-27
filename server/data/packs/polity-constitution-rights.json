@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Act first designated the Governor of Bengal as the 'Governor-General of Bengal'?",
+    "options": [
+      "Charter Act of 1813",
+      "Pitt's India Act of 1784",
+      "Charter Act of 1793",
+      "Regulating Act of 1773"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Regulating Act of 1773 elevated the Governor of Bengal to the Governor-General of Bengal, with Lord Warren Hastings becoming the first officeholder."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which British Act first separated the commercial and political functions of the East India Company by establishing the Board of Control?",
+    "options": [
+      "Pitt's India Act of 1784",
+      "Regulating Act of 1773",
+      "Act of Settlement of 1781",
+      "Charter Act of 1833"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pitt's India Act of 1784 created a system of double government, leaving commercial affairs with the Court of Directors and political affairs with the new Board of Control."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Act exempted the Governor-General and his Council from the jurisdiction of the Supreme Court at Calcutta for acts done in their official capacity?",
+    "options": [
+      "Amending Act (Act of Settlement) of 1781",
+      "Pitt's India Act of 1784",
+      "Regulating Act of 1773",
+      "Charter Act of 1793"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Amending Act of 1781 (Act of Settlement) rectified defects of the 1773 Act by shielding the Governor-General, Council, and Company servants from Supreme Court jurisdiction for official acts."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Under the Charter Act of 1793, the salaries of the members of the Board of Control and their staff were henceforth paid out of which source?",
+    "options": [
+      "Indian revenues",
+      "Personal funds of East India Company directors",
+      "British Consolidated Fund",
+      "Duties collected at the Port of London"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Charter Act of 1793 laid down that members of the Board of Control and their staff would be paid out of Indian revenues, a practice that continued until 1919."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Charter Act ended the East India Company's trade monopoly in India except for trade in tea and trade with China?",
+    "options": [
+      "Charter Act of 1793",
+      "Charter Act of 1813",
+      "Charter Act of 1853",
+      "Charter Act of 1833"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Charter Act of 1813 abolished the Company's Indian trade monopoly except in tea and trade with China, and also earmarked ₹1 lakh annually for education in India."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Who became the first Governor-General of India under the Charter Act of 1833?",
+    "options": [
+      "Lord William Bentinck",
+      "Lord Warren Hastings",
+      "Lord Canning",
+      "Lord Cornwallis"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Charter Act of 1833 redesignated the Governor-General of Bengal as the Governor-General of India, making Lord William Bentinck the first to hold that office."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which change in legislative terminology was formally introduced by the Charter Act of 1833?",
+    "options": [
+      "Governor-General's decrees were termed 'Ordinances' instead of 'Proclamations'",
+      "Provincial enactments were termed 'Statutes' instead of 'By-laws'",
+      "Laws made by the Governor-General's Council were termed 'Acts' instead of 'Regulations'",
+      "Company directives were termed 'Letters Patent' instead of 'Charters'"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under the Charter Act of 1833, laws made by the Governor-General in Council came to be called 'Acts', whereas earlier laws were known as 'Regulations'."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Who was appointed as the first Law Member added to the Governor-General's Executive Council following the Charter Act of 1833?",
+    "options": [
+      "Lord Macaulay",
+      "Sir Charles Wood",
+      "Lord Dalhousie",
+      "Sir James Fitzjames Stephen"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Charter Act of 1833 added a fourth (Law) member to the Governor-General's Council for legislative purposes, and Thomas Babington Macaulay was the first appointed."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Under the Charter Act of 1853, how many of the six new legislative members added to the Governor-General's Council were appointed by local provincial governments?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Charter Act of 1853 introduced local representation for the first time: four of the six new legislative members were appointed by the provincial governments of Madras, Bombay, Bengal, and Agra."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which British Act abolished the East India Company and created the office of the Secretary of State for India?",
+    "options": [
+      "Indian Councils Act of 1892",
+      "Government of India Act of 1858",
+      "Indian Councils Act of 1861",
+      "Charter Act of 1853"
+    ],
+    "correctIndex": 1,
+    "explanation": "Enacted after the Revolt of 1857, the Government of India Act of 1858 transferred governance to the British Crown and established a Secretary of State for India assisted by a 15-member Council of India."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Who was the first Viceroy of India appointed under the Government of India Act of 1858?",
+    "options": [
+      "Lord Dalhousie",
+      "Lord Mayo",
+      "Lord Elgin",
+      "Lord Canning"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lord Canning, who was serving as Governor-General of India in 1858, became the first Viceroy of India as the direct representative of the British Crown."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Act initiated the process of legislative decentralisation by restoring law-making powers to the Bombay and Madras Presidencies?",
+    "options": [
+      "Indian Councils Act of 1892",
+      "Indian Councils Act of 1861",
+      "Indian Councils Act of 1909",
+      "Government of India Act of 1858"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reversing the centralising trend culminating in 1833, the Indian Councils Act of 1861 restored legislative powers to the Bombay and Madras Presidencies."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Act gave statutory recognition to the 'Portfolio System' introduced by Lord Canning in 1859?",
+    "options": [
+      "Indian Councils Act of 1861",
+      "Government of India Act of 1919",
+      "Indian Councils Act of 1909",
+      "Indian Councils Act of 1892"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Indian Councils Act of 1861 formally recognised the portfolio system, enabling individual Council members to take charge of specific government departments."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "What was the maximum life of an ordinance issued by the Viceroy during an emergency under the Indian Councils Act of 1861?",
+    "options": [
+      "Nine months",
+      "One year",
+      "Six months",
+      "Three months"
+    ],
+    "correctIndex": 2,
+    "explanation": "Section 23 of the Indian Councils Act of 1861 empowered the Viceroy to issue ordinances without the concurrence of the Legislative Council, each valid for six months."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Act first empowered the Indian Legislative Councils to discuss the annual budget and address questions to the executive?",
+    "options": [
+      "Indian Councils Act of 1861",
+      "Indian Councils Act of 1892",
+      "Indian Councils Act of 1909",
+      "Government of India Act of 1919"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Indian Councils Act of 1892 expanded the functions of legislative councils by permitting budget discussions and questions to the executive, though without the right to vote on the budget."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Who became the first Indian to join the Viceroy's Executive Council under the Indian Councils Act of 1909?",
+    "options": [
+      "Pherozeshah Mehta",
+      "Gopal Krishna Gokhale",
+      "Dadabhai Naoroji",
+      "Satyendra Prasad Sinha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under the Morley-Minto Reforms (1909), Satyendra Prasad Sinha was appointed as the first Indian member (Law Member) of the Viceroy's Executive Council."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "By the Indian Councils Act of 1909, the strength of the Central Legislative Council was raised from 16 to how many members?",
+    "options": [
+      "40",
+      "75",
+      "50",
+      "60"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Indian Councils Act of 1909 enlarged the Central Legislative Council from 16 to 60 members while retaining an official majority at the Centre."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Act separated the provincial budgets from the Central budget for the first time and authorised provincial legislatures to enact their own budgets?",
+    "options": [
+      "Government of India Act of 1919",
+      "Government of India Act of 1935",
+      "Indian Councils Act of 1909",
+      "Indian Independence Act of 1947"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Government of India Act of 1919 introduced bicameralism and direct elections at the Centre and separated provincial budgets from the Central budget."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Under the Government of India Act of 1919, a Central Public Service Commission was established in which year for recruiting civil servants?",
+    "options": [
+      "1930",
+      "1926",
+      "1923",
+      "1921"
+    ],
+    "correctIndex": 1,
+    "explanation": "Provided for by the Government of India Act of 1919 and recommended by the Lee Commission (1924), the Central Public Service Commission was set up on 1 October 1926."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Under the Government of India Act of 1935, which authority held the residuary powers of legislation?",
+    "options": [
+      "Federal Legislature",
+      "Provincial Legislatures",
+      "Viceroy (Governor-General)",
+      "Secretary of State for India"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unlike independent India (where Parliament holds residuary powers), the Government of India Act of 1935 vested residuary legislative powers in the Viceroy."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which new provinces were carved out under the scheme of the Government of India Act of 1935?",
+    "options": [
+      "Punjab and North-West Frontier Province",
+      "United Provinces and Central Provinces",
+      "Bihar and Assam",
+      "Orissa and Sind"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Government of India Act of 1935 separated Burma from India and created the new provinces of Orissa (from Bihar) and Sind (from Bombay) with effect from 1936."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "How many sections and schedules did the Government of India Act of 1935 contain?",
+    "options": [
+      "295 sections and 8 schedules",
+      "321 sections and 10 schedules",
+      "348 sections and 12 schedules",
+      "395 sections and 8 schedules"
+    ],
+    "correctIndex": 1,
+    "explanation": "At the time of enactment, the Government of India Act of 1935 was a lengthy document consisting of 321 sections and 10 schedules."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Who announced the 'August Offer' of 1940, in which the British government first recognised the right of Indians to frame their own Constitution?",
+    "options": [
+      "Lord Willingdon",
+      "Lord Linlithgow",
+      "Lord Wavell",
+      "Lord Mountbatten"
+    ],
+    "correctIndex": 1,
+    "explanation": "Issued by Viceroy Lord Linlithgow on 8 August 1940, the August Offer for the first time conceded that framing a new Constitution should primarily be the responsibility of Indians."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Who served as the Minister of Finance in the Interim Government of India after the Muslim League joined it in October 1946?",
+    "options": [
+      "R.K. Shanmukham Chetty",
+      "Liaquat Ali Khan",
+      "C. Rajagopalachari",
+      "John Mathai"
+    ],
+    "correctIndex": 1,
+    "explanation": "When the Muslim League entered the Interim Government in October 1946, Liaquat Ali Khan was allotted the Finance portfolio, while John Mathai moved to Industries and Supplies."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "On which date did the Indian Independence Act of 1947 receive Royal Assent?",
+    "options": [
+      "3 June 1947",
+      "4 July 1947",
+      "14 August 1947",
+      "18 July 1947"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Indian Independence Bill was introduced in the British Parliament on 4 July 1947 and received Royal Assent on 18 July 1947, coming into effect on 15 August 1947."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "In British Prime Minister Clement Attlee's historic declaration of 20 February 1947, what deadline was set for the end of British rule in India?",
+    "options": [
+      "30 June 1948",
+      "31 December 1947",
+      "26 January 1949",
+      "15 August 1948"
+    ],
+    "correctIndex": 0,
+    "explanation": "Attlee announced in the House of Commons on 20 February 1947 that British rule in India would end by June 30, 1948, after which power would be transferred to responsible Indian hands."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Who first put forward the idea of a Constituent Assembly for India in 1934?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi",
+      "Subhas Chandra Bose",
+      "M.N. Roy"
+    ],
+    "correctIndex": 3,
+    "explanation": "M.N. Roy, a pioneer of the communist movement in India, first proposed the idea of a Constituent Assembly in 1934; the Indian National Congress officially demanded it in 1935."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "What was the total allotted strength of the Constituent Assembly of India under the Cabinet Mission Plan?",
+    "options": [
+      "296",
+      "395",
+      "389",
+      "299"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under the Cabinet Mission Plan, the Constituent Assembly had a total strength of 389 seats: 296 allotted to British India and 93 to the princely states."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Roughly one seat in the Constituent Assembly was allotted for what size of population?",
+    "options": [
+      "Five lakh (500,000)",
+      "One million (10 lakh)",
+      "Two million (20 lakh)",
+      "One lakh (100,000)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each province and princely state received seats in proportion to its respective population, broadly in the ratio of one seat for every million (10 lakh) people."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Who were the two Vice-Presidents of the Constituent Assembly of India?",
+    "options": [
+      "G.V. Mavalankar and M.A. Ayyangar",
+      "H.C. Mukherjee and Dr. B.R. Ambedkar",
+      "V.T. Krishnamachari and K.M. Munshi",
+      "H.C. Mukherjee and V.T. Krishnamachari"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Constituent Assembly had two Vice-Presidents: H.C. Mukherjee (elected in January 1947) and V.T. Krishnamachari (elected in July 1947)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "How many women members served in the Constituent Assembly of India?",
+    "options": [
+      "15",
+      "18",
+      "21",
+      "11"
+    ],
+    "correctIndex": 0,
+    "explanation": "There were 15 women members in the Constituent Assembly, including Sarojini Naidu, Hansa Mehta, Rajkumari Amrit Kaur, Sucheta Kripalani, and Durgabai Deshmukh."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "On which date did the Constituent Assembly unanimously adopt the Objectives Resolution?",
+    "options": [
+      "29 August 1947",
+      "22 July 1947",
+      "22 January 1947",
+      "13 December 1946"
+    ],
+    "correctIndex": 2,
+    "explanation": "Moved by Jawaharlal Nehru on 13 December 1946, the Objectives Resolution was unanimously adopted by the Assembly on 22 January 1947 and later shaped the Preamble."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "On which date was the National Flag of India adopted by the Constituent Assembly?",
+    "options": [
+      "22 July 1947",
+      "15 August 1947",
+      "22 January 1947",
+      "24 January 1950"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Constituent Assembly adopted the National Flag (Tricolour) on 22 July 1947, shortly before Independence."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which of the following was NOT done by the Constituent Assembly on 24 January 1950?",
+    "options": [
+      "Adoption of the National Song",
+      "Election of Dr. Rajendra Prasad as the first President of India",
+      "Adoption of the National Anthem",
+      "Ratification of India's membership in the Commonwealth"
+    ],
+    "correctIndex": 3,
+    "explanation": "India's membership in the Commonwealth was ratified earlier, in May 1949; on 24 January 1950 the Assembly adopted the National Anthem and Song and elected Dr. Rajendra Prasad as President."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "When was the seven-member Drafting Committee of the Constituent Assembly constituted?",
+    "options": [
+      "22 January 1947",
+      "22 July 1947",
+      "29 August 1947",
+      "4 November 1948"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Drafting Committee, chaired by Dr. B.R. Ambedkar, was set up on 29 August 1947 to prepare a draft of the new Constitution."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Who replaced D.P. Khaitan on the Drafting Committee after his death in 1948?",
+    "options": [
+      "Alladi Krishnaswami Ayyar",
+      "N. Madhava Rau",
+      "T.T. Krishnamachari",
+      "Syed Mohammad Saadullah"
+    ],
+    "correctIndex": 2,
+    "explanation": "T.T. Krishnamachari joined the Drafting Committee in place of D.P. Khaitan, who passed away in 1948."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "How many total sessions did the Constituent Assembly hold in framing the Constitution?",
+    "options": [
+      "13",
+      "15",
+      "11",
+      "9"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Constituent Assembly held 11 sessions spanning 165 days of actual sittings between December 1946 and November 1949, before meeting once more on 24 January 1950 to sign the document."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "After the Partition of India, the total strength of the Constituent Assembly was reduced from 389 to what figure?",
+    "options": [
+      "296",
+      "284",
+      "299",
+      "308"
+    ],
+    "correctIndex": 2,
+    "explanation": "Following Partition, the Indian Constituent Assembly's strength stood at 299 members—229 from the Indian provinces and 70 from the princely states."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Who chaired the Union Powers Committee and the Union Constitution Committee of the Constituent Assembly?",
+    "options": [
+      "Dr. Rajendra Prasad",
+      "Dr. B.R. Ambedkar",
+      "Sardar Vallabhbhai Patel",
+      "Jawaharlal Nehru"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jawaharlal Nehru chaired the Union Powers Committee, the Union Constitution Committee, and the States Committee (for negotiating with states)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which committee of the Constituent Assembly was chaired by Dr. K.M. Munshi?",
+    "options": [
+      "Steering Committee",
+      "House Committee",
+      "Order of Business Committee",
+      "Credentials Committee"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dr. K.M. Munshi chaired the Order of Business Committee; Dr. Rajendra Prasad chaired Steering, Alladi Krishnaswami Ayyar chaired Credentials, and B. Pattabhi Sitaramayya chaired the House Committee."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Who chaired the Fundamental Rights Sub-Committee of the Constituent Assembly?",
+    "options": [
+      "J.B. Kripalani",
+      "Gopinath Bardoloi",
+      "A.V. Thakkar",
+      "H.C. Mukherjee"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under the Advisory Committee led by Sardar Patel, J.B. Kripalani chaired the Fundamental Rights Sub-Committee, while H.C. Mukherjee chaired the Minorities Sub-Committee."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Who served as the Secretary to the Constituent Assembly of India?",
+    "options": [
+      "B.N. Rau",
+      "S.N. Mukherjee",
+      "H.V.R. Iyengar",
+      "M.V. Pylee"
+    ],
+    "correctIndex": 2,
+    "explanation": "H.V.R. Iyengar was the Secretary to the Constituent Assembly, while S.N. Mukherjee served as Chief Draftsman and B.N. Rau as Constitutional Advisor."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Who was the Chief Draftsman of the Constitution in the Constituent Assembly?",
+    "options": [
+      "S.N. Mukherjee",
+      "D.P. Khaitan",
+      "Prem Behari Narain Raizada",
+      "H.V.R. Iyengar"
+    ],
+    "correctIndex": 0,
+    "explanation": "S.N. Mukherjee served as the Chief Draftsman, praised by Dr. Ambedkar for his skill in putting complex constitutional proposals into clear legal language."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Who handwrote (calligraphed) the original English version of the Constitution of India in flowing italic style?",
+    "options": [
+      "Nandalal Bose",
+      "Prem Behari Narain Raizada",
+      "Beohar Rammanohar Sinha",
+      "Vasant Krishan Vaidya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Prem Behari Narain Raizada calligraphed the original English Constitution, while Vasant Krishan Vaidya calligraphed the Hindi version."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which artist illuminated and decorated the Preamble page of the original handwritten Constitution of India?",
+    "options": [
+      "Abanindranath Tagore",
+      "M.F. Husain",
+      "Beohar Rammanohar Sinha",
+      "Jamini Roy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Beohar Rammanohar Sinha of Shantiniketan illustrated the Preamble page, while the overall artistic beautification of the Constitution was directed by Nandalal Bose."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which animal was adopted as the official symbol (seal) of the Constituent Assembly of India?",
+    "options": [
+      "Bull",
+      "Elephant",
+      "Lion",
+      "Horse"
+    ],
+    "correctIndex": 1,
+    "explanation": "The elephant was adopted as the symbol (seal) of the Constituent Assembly of India."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "When the Constitution came into force on 26 January 1950, how many Articles, Parts, and Schedules did it originally contain?",
+    "options": [
+      "448 Articles, 25 Parts, 12 Schedules",
+      "395 Articles, 22 Parts, 10 Schedules",
+      "395 Articles, 22 Parts, 8 Schedules",
+      "385 Articles, 20 Parts, 8 Schedules"
+    ],
+    "correctIndex": 2,
+    "explanation": "The original Constitution contained a Preamble, 395 Articles divided into 22 Parts, and 8 Schedules."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Who chaired the North-East Frontier Tribal Areas and Assam Excluded & Partially Excluded Areas Sub-Committee of the Constituent Assembly?",
+    "options": [
+      "A.V. Thakkar",
+      "Gopinath Bardoloi",
+      "B.G. Kher",
+      "Jaipal Singh Munda"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gopinath Bardoloi chaired the North-East Frontier Tribal Areas Sub-Committee, whose recommendations formed the basis of the Sixth Schedule."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "According to the Preamble, from whom does the Constitution of India derive its authority?",
+    "options": [
+      "The Supreme Court of India",
+      "The people of India",
+      "The Constituent Assembly",
+      "The Parliament of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "The opening words 'We, the people of India...' signify that popular sovereignty is the ultimate source of the Constitution's authority."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "How many forms of 'Liberty' are explicitly mentioned in the Preamble to the Constitution of India?",
+    "options": [
+      "Six",
+      "Five",
+      "Four",
+      "Three"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Preamble guarantees five forms of liberty: thought, expression, belief, faith, and worship."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "What is the exact sequence of the five descriptors of India in the Preamble?",
+    "options": [
+      "Sovereign, Socialist, Secular, Democratic, Republic",
+      "Sovereign, Democratic, Socialist, Secular, Republic",
+      "Sovereign, Socialist, Democratic, Secular, Republic",
+      "Sovereign, Secular, Socialist, Democratic, Republic"
+    ],
+    "correctIndex": 0,
+    "explanation": "Since the 42nd Amendment Act (1976), the Preamble declares India to be a 'Sovereign, Socialist, Secular, Democratic, Republic'."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which two forms of 'Equality' are specifically mentioned in the Preamble to the Constitution of India?",
+    "options": [
+      "Equality of income and wealth",
+      "Equality of status and opportunity",
+      "Equality of law and justice",
+      "Equality of rights and duties"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Preamble seeks to secure to all citizens 'Equality of status and of opportunity'."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "In which 1995 judgment did the Supreme Court reaffirm that the Preamble is an integral part of the Constitution?",
+    "options": [
+      "S.R. Bommai v. Union of India",
+      "Minerva Mills v. Union of India",
+      "Golaknath v. State of Punjab",
+      "LIC of India v. Consumer Education and Research Centre"
+    ],
+    "correctIndex": 3,
+    "explanation": "Following Kesavananda Bharati (1973), the Supreme Court again affirmed in the LIC of India case (1995) that the Preamble is an integral part of the Constitution."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "How many times has the Preamble to the Constitution of India been amended so far?",
+    "options": [
+      "Once",
+      "Twice",
+      "Three times",
+      "Never"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Preamble has been amended only once—by the 42nd Constitutional Amendment Act, 1976, which inserted 'Socialist', 'Secular', and 'Integrity'."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which statement accurately describes the legal status of the Preamble to the Indian Constitution?",
+    "options": [
+      "It is a source of substantive legislative power for Parliament",
+      "It is enforceable in court and overrides conflicting statutes",
+      "It cannot be amended under Article 368 even if the Basic Structure is preserved",
+      "It is non-justiciable and neither a source of power nor a prohibition upon the legislature"
+    ],
+    "correctIndex": 3,
+    "explanation": "While the Preamble is part of the Constitution and aids interpretation, it is non-justiciable and serves neither as a source of legislative power nor as a limitation on it."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Who famously described the Preamble as the 'horoscope of our sovereign democratic republic'?",
+    "options": [
+      "N.A. Palkhivala",
+      "Thakur Das Bhargava",
+      "Sir Ernest Barker",
+      "Dr. K.M. Munshi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dr. K.M. Munshi, a member of the Drafting Committee, called the Preamble the 'horoscope of our sovereign democratic republic'."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Who called the Preamble the 'identity card of the Constitution'?",
+    "options": [
+      "Alladi Krishnaswami Ayyar",
+      "Dr. B.R. Ambedkar",
+      "N.A. Palkhivala",
+      "M. Hidayatullah"
+    ],
+    "correctIndex": 2,
+    "explanation": "Eminent jurist N.A. Palkhivala referred to the Preamble as the 'identity card of the Constitution'."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which British political scientist called the Preamble the 'key-note' to the Constitution of India?",
+    "options": [
+      "Sir Ivor Jennings",
+      "Sir Ernest Barker",
+      "A.V. Dicey",
+      "K.C. Wheare"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sir Ernest Barker was so impressed by the Preamble that he reproduced it at the opening of his book Principles of Social and Political Theory and termed it the 'key-note' to the Constitution."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Who characterised Indian federalism as 'bargaining federalism'?",
+    "options": [
+      "Sir Ivor Jennings",
+      "Paul Appleby",
+      "Granville Austin",
+      "W.H. Morris-Jones"
+    ],
+    "correctIndex": 3,
+    "explanation": "Morris-Jones described Indian federalism as 'bargaining federalism', while Granville Austin termed it 'cooperative federalism' and Ivor Jennings called it a 'federation with a centralising tendency'."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Who described the Indian Constitution as a 'seamless web' comprising three strands—social revolution, national unity, and democracy?",
+    "options": [
+      "K.C. Wheare",
+      "K. Santhanam",
+      "Granville Austin",
+      "Sir Ivor Jennings"
+    ],
+    "correctIndex": 2,
+    "explanation": "Constitutional historian Granville Austin described the Indian Constitution as a 'seamless web' uniting democracy, social revolution, and national unity."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Why was the Preamble enacted by the Constituent Assembly only after the rest of the Constitution was already enacted?",
+    "options": [
+      "To allow the British Parliament to approve its wording",
+      "To ensure it remained in complete conformity with the adopted Constitution",
+      "To wait for the princely states to ratify the Constitution",
+      "Because it was drafted by the Supreme Court rather than the Drafting Committee"
+    ],
+    "correctIndex": 1,
+    "explanation": "Like the US Constitution, the Indian Preamble was enacted last so that its text accurately reflected the Constitution as finally adopted."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which phrase in the Preamble did the 42nd Amendment Act modify in relation to Fraternity?",
+    "options": [
+      "Adding 'and the dignity of the citizen'",
+      "Adding 'economic justice and harmony'",
+      "Replacing 'brotherhood' with 'fraternity'",
+      "Changing 'unity of the Nation' to 'unity and integrity of the Nation'"
+    ],
+    "correctIndex": 3,
+    "explanation": "In addition to inserting 'Socialist' and 'Secular', the 42nd Amendment Act (1976) expanded 'unity of the Nation' to 'unity and integrity of the Nation'."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which of the following is a federal feature of the Constitution of India?",
+    "options": [
+      "Appointment of Governors by the President",
+      "Single citizenship",
+      "Division of powers between Centre and States",
+      "Integrated judiciary"
+    ],
+    "correctIndex": 2,
+    "explanation": "Division of powers (Seventh Schedule), written supremacy, rigidity, and an independent judiciary are federal features; single citizenship, integrated judiciary, and appointed Governors are unitary features."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "How does the Indian concept of 'Secularism' differ from the Western (strict wall of separation) model?",
+    "options": [
+      "The Indian State maintains equal respect for and gives equal protection to all religions",
+      "The Indian State gives priority to the majority religion in education",
+      "The Indian State prohibits citizens from practising religion publicly",
+      "The Indian State bans religious institutions from owning property"
+    ],
+    "correctIndex": 0,
+    "explanation": "India embodies a positive concept of secularism (Sarva Dharma Sambhava): the State has no official religion and treats and protects all religions equally."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Constitutional Amendment Acts added a unique 'three-tier' local government structure to the Indian Constitution?",
+    "options": [
+      "73rd and 74th Amendments",
+      "42nd and 44th Amendments",
+      "86th and 97th Amendments",
+      "52nd and 61st Amendments"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 73rd (Panchayati Raj) and 74th (Municipalities) Amendment Acts of 1992 added a third tier of government not found in most other federal constitutions."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which pair of doctrines is synthesised in the Indian constitutional framework?",
+    "options": [
+      "Dual citizenship and single judiciary",
+      "Parliamentary sovereignty and judicial supremacy",
+      "Presidential supremacy and parliamentary veto",
+      "Unwritten conventions and strict separation of powers"
+    ],
+    "correctIndex": 1,
+    "explanation": "India balances the British doctrine of parliamentary sovereignty with the American doctrine of judicial supremacy, allowing judicial review while permitting Parliament to amend most provisions."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Who remarked that 'The Preamble to our Constitution expresses what we had thought or dreamt so long'?",
+    "options": [
+      "H.N. Kunzru",
+      "Jawaharlal Nehru",
+      "Dr. B.R. Ambedkar",
+      "Sir Alladi Krishnaswami Ayyar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Drafting Committee member Sir Alladi Krishnaswami Ayyar made this celebrated observation regarding the Preamble in the Constituent Assembly."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which Article in the original Constitution reflected the feature of Universal Adult Franchise?",
+    "options": [
+      "Article 327",
+      "Article 326",
+      "Article 324",
+      "Article 325"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 326 mandates that elections to the Lok Sabha and State Legislative Assemblies shall be on the basis of adult suffrage (originally 21 years, lowered to 18 by the 61st Amendment)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which single structural source supplied the largest proportion of the administrative details and federal scheme of the Indian Constitution?",
+    "options": [
+      "British Constitution",
+      "Constitution of Ireland",
+      "Government of India Act, 1935",
+      "Constitution of the United States"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Government of India Act, 1935 supplied the federal scheme, office of Governor, judiciary structure, public service commissions, and emergency provisions."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "The concept of 'Rule of Law' and 'prerogative writs' in the Indian Constitution were borrowed from which country?",
+    "options": [
+      "United Kingdom",
+      "United States",
+      "Canada",
+      "Australia"
+    ],
+    "correctIndex": 0,
+    "explanation": "India adopted Rule of Law, single citizenship, cabinet system, legislative procedure, bicameralism, and prerogative writs from the British Constitution."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which feature was borrowed from the Constitution of the United States?",
+    "options": [
+      "Impeachment of the President",
+      "Joint sitting of both Houses of Parliament",
+      "Single citizenship",
+      "Residuary powers vested in the Centre"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fundamental Rights, judicial review, independence of the judiciary, post of Vice-President, impeachment of the President, and removal of SC/HC judges come from the US Constitution."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "From which country's constitution did India borrow the provision for the 'vesting of residuary powers in the Centre'?",
+    "options": [
+      "United States",
+      "Canada",
+      "Australia",
+      "South Africa"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Canadian Constitution inspired India's federation with a strong Centre, residuary powers with the Centre, Centre-appointed Governors, and Supreme Court advisory jurisdiction."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "The 'suspension of Fundamental Rights during an Emergency' was borrowed from which constitution?",
+    "options": [
+      "Constitution of France",
+      "Constitution of South Africa",
+      "Government of India Act, 1935",
+      "Weimar Constitution of Germany"
+    ],
+    "correctIndex": 3,
+    "explanation": "While Emergency provisions broadly derive from the GoI Act of 1935, the suspension of Fundamental Rights during an Emergency comes from Germany's Weimar Constitution."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which feature was borrowed from the Irish Constitution besides the Directive Principles of State Policy?",
+    "options": [
+      "Concurrent List",
+      "Nomination of members to Rajya Sabha",
+      "Election of members of Rajya Sabha",
+      "Impeachment of the President"
+    ],
+    "correctIndex": 1,
+    "explanation": "From Ireland, India borrowed DPSPs, nomination of members to the Rajya Sabha, and the method of election of the President."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "The provision for 'advisory jurisdiction of the Supreme Court' (Article 143) is modelled on which country's constitution?",
+    "options": [
+      "Canada",
+      "United Kingdom",
+      "Australia",
+      "United States"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike the US Supreme Court (which declines advisory opinions), India's Supreme Court advisory jurisdiction under Article 143 was inspired by the Canadian Constitution."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "The ideal of 'Justice—social, economic and political' in the Preamble was borrowed from which country's constitution?",
+    "options": [
+      "United States",
+      "Ireland",
+      "Soviet Union (USSR)",
+      "France"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Soviet Constitution (USSR) inspired both the Fundamental Duties and the Preamble's ideal of social, economic, and political justice."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "The phrase 'equal protection of the laws' in Article 14 is borrowed from the constitution of which country?",
+    "options": [
+      "France",
+      "United States",
+      "United Kingdom",
+      "Japan"
+    ],
+    "correctIndex": 1,
+    "explanation": "In Article 14, 'equality before law' is of British origin, whereas 'equal protection of the laws' is borrowed from the 14th Amendment of the US Constitution."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "From which country was the 'freedom of trade, commerce and intercourse' across the country borrowed?",
+    "options": [
+      "Canada",
+      "Australia",
+      "South Africa",
+      "Germany"
+    ],
+    "correctIndex": 1,
+    "explanation": "India adopted the Concurrent List, joint sitting of Parliament, and freedom of trade, commerce, and intercourse from the Australian Constitution."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which pair correctly matches the two distinct Rajya Sabha provisions with their respective borrowed sources?",
+    "options": [
+      "Nomination: South Africa; Election: Ireland",
+      "Nomination: UK; Election: USA",
+      "Nomination: Canada; Election: Australia",
+      "Nomination: Ireland; Election: South Africa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nomination of members to the Rajya Sabha is borrowed from Ireland, whereas the election of Rajya Sabha members is borrowed from South Africa."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "The constitutional concept of a 'Republic' (elected head of state) in the Indian Constitution was borrowed from which country?",
+    "options": [
+      "France",
+      "Japan",
+      "United Kingdom",
+      "Ireland"
+    ],
+    "correctIndex": 0,
+    "explanation": "The concept of a Republic and the ideals of liberty, equality, and fraternity in the Preamble are derived from the French Constitution."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "The 'method of election of the President' of India is borrowed from which country?",
+    "options": [
+      "Canada",
+      "United States",
+      "France",
+      "Ireland"
+    ],
+    "correctIndex": 3,
+    "explanation": "The indirect election of the President through an electoral college using proportional representation by single transferable vote was inspired by the Irish Constitution."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "The office of the 'Governor' in the Indian Constitution is primarily modelled on which source?",
+    "options": [
+      "Constitution of South Africa",
+      "Constitution of the United States",
+      "Constitution of Australia",
+      "Government of India Act, 1935"
+    ],
+    "correctIndex": 3,
+    "explanation": "The office of Governor was drawn largely from the Government of India Act, 1935, while the appointment of state Governors by the Centre follows the Canadian model."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "The institution of 'Public Service Commissions' in India traces its constitutional lineage to which source?",
+    "options": [
+      "Canadian Constitution",
+      "British Constitution",
+      "US Constitution",
+      "Government of India Act, 1935"
+    ],
+    "correctIndex": 3,
+    "explanation": "Public Service Commissions (Union, State, and Joint) in the Constitution were modelled on the provisions of the Government of India Act, 1935."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which constitutional phrase was explicitly preferred over the American 'due process of law' by the Constituent Assembly while drafting Article 21?",
+    "options": [
+      "Reasonable legislative procedure",
+      "Natural justice and equity",
+      "Procedure established by law",
+      "Fair and just trial"
+    ],
+    "correctIndex": 2,
+    "explanation": "On the advice of B.N. Rau (citing the Japanese Constitution), the Assembly replaced 'due process of law' with 'procedure established by law' in Article 21."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Articles of the Constitution of India are covered under Part I ('The Union and its Territory')?",
+    "options": [
+      "Articles 1 to 5",
+      "Articles 1 to 4",
+      "Articles 1 to 7",
+      "Articles 1 to 11"
+    ],
+    "correctIndex": 1,
+    "explanation": "Part I of the Constitution comprises Articles 1 to 4, dealing with the Union's name, territory, admission of new states, and internal reorganisation of existing states."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which expression is wider in scope under Article 1 of the Constitution of India?",
+    "options": [
+      "Union of India",
+      "Territory of India",
+      "Federation of States",
+      "Both have identical scope"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Union of India' includes only the States sharing federal powers, whereas 'Territory of India' includes States, Union Territories, and any territories acquired by India."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "How does Article 2 differ from Article 3 of the Constitution of India?",
+    "options": [
+      "Article 2 applies only to Union Territories; Article 3 applies only to States",
+      "Article 2 applies to ceding territory; Article 3 applies to acquiring territory",
+      "Article 2 requires a two-thirds majority; Article 3 requires a simple majority",
+      "Article 2 deals with admission/establishment of new states not already part of the Union; Article 3 deals with reorganisation of existing states"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 2 relates to admitting or establishing new states external to the Union, while Article 3 regulates internal boundary, area, and name changes of existing states."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "According to Article 4, are laws made under Articles 2 and 3 considered constitutional amendments under Article 368?",
+    "options": [
+      "No, they are passed by simple majority as ordinary legislation",
+      "Yes, requiring ratification by half the states",
+      "Yes, requiring a two-thirds special majority",
+      "Only when a state's name is changed"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 4 explicitly states that laws under Articles 2 and 3 (and consequential First and Fourth Schedule changes) are not deemed amendments under Article 368."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which condition applies when Parliament introduces a Bill to alter the boundary or name of an existing State under Article 3?",
+    "options": [
+      "It requires a joint sitting of Parliament",
+      "It can only be introduced in the Rajya Sabha",
+      "The Bill needs prior recommendation of the President, who refers it to the State Legislature for non-binding views",
+      "Consent of the concerned State Legislature is mandatory"
+    ],
+    "correctIndex": 2,
+    "explanation": "An Article 3 Bill requires the President's prior recommendation and reference to the affected State Legislature within a fixed timeframe, though neither the President nor Parliament is bound by those views."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "In which 1960 advisory opinion did the Supreme Court hold that Parliament cannot cede Indian territory to a foreign country by a simple law under Article 3?",
+    "options": [
+      "Babulal Parate v. State of Bombay",
+      "Ram Kishore Sen v. Union of India",
+      "Maganbhai Ishwarbhai Patel v. Union of India",
+      "In re: Berubari Union and Exchange of Enclaves"
+    ],
+    "correctIndex": 3,
+    "explanation": "In the Berubari Union case (1960), the Supreme Court held that ceding Indian territory requires a constitutional amendment under Article 368, leading to the 9th Amendment Act, 1960."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment Act transferred the Berubari Union (West Bengal) territory to Pakistan?",
+    "options": [
+      "9th Amendment Act, 1960",
+      "14th Amendment Act, 1962",
+      "7th Amendment Act, 1956",
+      "10th Amendment Act, 1961"
+    ],
+    "correctIndex": 0,
+    "explanation": "Following the Berubari advisory opinion, Parliament enacted the 9th Constitutional Amendment Act, 1960 to give effect to the 1958 Nehru-Noon Agreement."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "According to the Supreme Court's 1969 ruling in Maganbhai Ishwarbhai Patel v. Union of India, how can a boundary dispute between India and a foreign nation be settled?",
+    "options": [
+      "Through executive action, provided no cession of Indian territory is involved",
+      "Only through a constitutional amendment under Article 368",
+      "Only after a referendum in the affected district",
+      "Only by an order of the International Court of Justice"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Court ruled that resolving an uncertain boundary dispute does not amount to cession of territory and may be accomplished by executive action."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "What did the Linguistic Provinces Commission (Dhar Commission, 1948) recommend regarding state reorganisation?",
+    "options": [
+      "Reorganisation based on administrative convenience rather than language",
+      "Reorganisation strictly on a linguistic basis",
+      "Retention of only princely state boundaries",
+      "Creation of 25 uniform-sized states"
+    ],
+    "correctIndex": 0,
+    "explanation": "In December 1948, the S.K. Dhar Commission recommended reorganising states on administrative convenience rather than linguistic lines."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Who were the three members of the JVP Committee formed in December 1948 to review the linguistic provinces question?",
+    "options": [
+      "Jawaharlal Nehru, Vallabhbhai Patel, and Pattabhi Sitaramayya",
+      "Jawaharlal Nehru, V.V. Giri, and Purushottam Das Tandon",
+      "Jayaprakash Narayan, V.P. Menon, and Potti Sriramulu",
+      "J.B. Kripalani, V.K. Krishna Menon, and P.S. Deshmukh"
+    ],
+    "correctIndex": 0,
+    "explanation": "The JVP Committee comprised Jawaharlal Nehru, Vallabhbhai Patel, and Pattabhi Sitaramayya; in April 1949 it formally rejected language as the basis for reorganisation."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which was the first state in independent India created on a linguistic basis in 1953?",
+    "options": [
+      "Kerala",
+      "Gujarat",
+      "Andhra State",
+      "Karnataka"
+    ],
+    "correctIndex": 2,
+    "explanation": "Andhra State was carved out of Madras State for Telugu-speaking people in October 1953 following Potti Sriramulu's 56-day hunger strike."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "How many States and Union Territories were created on 1 November 1956 by the States Reorganisation Act, 1956 and the 7th Amendment?",
+    "options": [
+      "14 States and 6 Union Territories",
+      "12 States and 4 Union Territories",
+      "16 States and 5 Union Territories",
+      "15 States and 7 Union Territories"
+    ],
+    "correctIndex": 0,
+    "explanation": "Abolishing the Part A, B, C, and D classification, the 7th Amendment and States Reorganisation Act created 14 States and 6 Union Territories."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which state became the 15th State of the Indian Union when the bilingual State of Bombay was bifurcated in 1960?",
+    "options": [
+      "Maharashtra",
+      "Gujarat",
+      "Goa",
+      "Nagaland"
+    ],
+    "correctIndex": 1,
+    "explanation": "In 1960, Bombay State was divided into Maharashtra (Marathi-speaking) and Gujarat (Gujarati-speaking), making Gujarat the 15th State."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "By which Constitutional Amendment Act was Dadra and Nagar Haveli incorporated into India as a Union Territory?",
+    "options": [
+      "14th Amendment Act, 1962",
+      "12th Amendment Act, 1962",
+      "10th Amendment Act, 1961",
+      "9th Amendment Act, 1960"
+    ],
+    "correctIndex": 2,
+    "explanation": "After liberation from Portuguese rule in 1954, Dadra and Nagar Haveli was formally converted into a Union Territory by the 10th Amendment Act, 1961."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Constitutional Amendment Act incorporated Goa, Daman and Diu into the Indian Union as a Union Territory in 1962?",
+    "options": [
+      "14th Amendment Act",
+      "56th Amendment Act",
+      "12th Amendment Act",
+      "10th Amendment Act"
+    ],
+    "correctIndex": 2,
+    "explanation": "Acquired by police action in 1961, Goa, Daman and Diu were made a Union Territory under the 12th Amendment Act, 1962; Goa attained statehood in 1987 (56th Amendment)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment Act conferred full statehood on Goa as the 25th State of India in 1987?",
+    "options": [
+      "56th Amendment Act",
+      "58th Amendment Act",
+      "55th Amendment Act",
+      "53rd Amendment Act"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 56th Constitutional Amendment Act, 1987 elevated Goa to full statehood while Daman and Diu remained a separate Union Territory."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Constitutional Amendment Act made Puducherry a Union Territory of India in 1962?",
+    "options": [
+      "14th Amendment Act",
+      "15th Amendment Act",
+      "12th Amendment Act",
+      "10th Amendment Act"
+    ],
+    "correctIndex": 0,
+    "explanation": "Following the Treaty of Cession ratified by France in 1962, the 14th Constitutional Amendment Act incorporated Puducherry (along with Karaikal, Mahe, and Yanam) as a Union Territory."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "On whose recommendation was the State of Punjab bifurcated in 1966 to create the State of Haryana and the Union Territory of Chandigarh?",
+    "options": [
+      "Fazl Ali Commission",
+      "Sarkaria Commission",
+      "Dhar Commission",
+      "Shah Commission"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Shah Commission (1966) recommended the linguistic reorganisation of Punjab, creating Punjabi-speaking Punjab, Hindi-speaking Haryana (17th state), and UT Chandigarh."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which three states were established in 1972 under the North-Eastern Areas (Reorganisation) Act, 1971?",
+    "options": [
+      "Assam, Manipur, and Nagaland",
+      "Nagaland, Mizoram, and Arunachal Pradesh",
+      "Manipur, Tripura, and Meghalaya",
+      "Meghalaya, Mizoram, and Sikkim"
+    ],
+    "correctIndex": 2,
+    "explanation": "In 1972, Manipur (19th), Tripura (20th), and Meghalaya (21st) attained full statehood under the North-Eastern Areas (Reorganisation) Act, 1971."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Before becoming a full-fledged state in 1975, Sikkim was first made an 'Associate State' of the Indian Union by which Constitutional Amendment Act?",
+    "options": [
+      "38th Amendment Act, 1975",
+      "36th Amendment Act, 1975",
+      "35th Amendment Act, 1974",
+      "34th Amendment Act, 1974"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 35th Amendment Act, 1974 inserted Article 2A and the Tenth Schedule to accord Sikkim 'Associate State' status; both were repealed a year later by the 36th Amendment Act, 1975."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "On which date did Telangana formally come into existence as the 29th State of India?",
+    "options": [
+      "15 November 2013",
+      "1 November 2014",
+      "31 October 2019",
+      "2 June 2014"
+    ],
+    "correctIndex": 3,
+    "explanation": "Telangana was carved out of Andhra Pradesh on 2 June 2014 under the Andhra Pradesh Reorganisation Act, 2014."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "From which date did the merger of Dadra and Nagar Haveli with Daman and Diu into a single Union Territory take effect?",
+    "options": [
+      "26 January 2020",
+      "15 August 2020",
+      "31 October 2019",
+      "26 November 2019"
+    ],
+    "correctIndex": 0,
+    "explanation": "Passed by Parliament in 2019, the merger of the two Union Territories took effect on 26 January 2020, bringing India to 28 States and 8 Union Territories."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Articles of the Constitution of India deal with Citizenship at the commencement of the Constitution and Parliament's power over it?",
+    "options": [
+      "Articles 5 to 11",
+      "Articles 12 to 18",
+      "Articles 1 to 4",
+      "Articles 5 to 14"
+    ],
+    "correctIndex": 0,
+    "explanation": "Part II of the Constitution (Articles 5 to 11) identifies who became citizens on 26 January 1950 and empowers Parliament to enact citizenship laws thereafter."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Under Article 5(c), a person domiciled in India at the commencement of the Constitution became a citizen by ordinary residence if resident in India for at least how many years immediately preceding commencement?",
+    "options": [
+      "Seven years",
+      "Three years",
+      "Ten years",
+      "Five years"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 5 grants citizenship by domicile to persons born in India, born of an Indian parent, or ordinarily resident in India for at least five years immediately before 26 January 1950."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which cut-off date under Article 6 distinguishes migrants from Pakistan who required registration after entering India with a permit from those who became citizens automatically by ordinary residence?",
+    "options": [
+      "15 August 1947",
+      "19 July 1948",
+      "1 March 1947",
+      "26 November 1949"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Article 6, migrants from Pakistan before 19 July 1948 became citizens if ordinarily resident since migration, whereas those migrating on or after 19 July 1948 needed registration after six months' residence."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Article addresses the citizenship rights of persons who migrated to Pakistan after 1 March 1947 but later returned to India under a permit for resettlement?",
+    "options": [
+      "Article 8",
+      "Article 10",
+      "Article 6",
+      "Article 7"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 7 provides that migrants to Pakistan after 1 March 1947 cease to be citizens unless they returned to India under a valid permit for resettlement or permanent return and registered."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Under Article 8, which category of individuals could acquire Indian citizenship by registering with an Indian diplomatic or consular representative abroad?",
+    "options": [
+      "Any foreign national married to an Indian citizen",
+      "Employees of Indian embassies regardless of ancestry",
+      "Persons of Indian origin residing outside India whose parents or grandparents were born in undivided India",
+      "Stateless refugees residing in Commonwealth countries"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 8 covers persons of Indian origin residing outside India whose parents or grandparents were born in India as defined in the Government of India Act, 1935."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Article of the Constitution empowers Parliament to regulate the right of citizenship by law?",
+    "options": [
+      "Article 10",
+      "Article 11",
+      "Article 9",
+      "Article 8"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 11 grants Parliament plenary power to make any provision regarding the acquisition and termination of citizenship and all other matters relating to citizenship."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "What does Article 10 of the Constitution of India guarantee regarding citizenship?",
+    "options": [
+      "Right to vote for all Commonwealth citizens residing in India",
+      "Permanent immunity from deprivation of citizenship",
+      "Automatic dual citizenship for Overseas Indians",
+      "Continuance of citizenship rights subject to provisions of any law made by Parliament"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 10 states that every person who is or is deemed a citizen under Part II continues to be a citizen, subject to any law enacted by Parliament."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "How many ways of acquiring Indian citizenship are prescribed under the Citizenship Act, 1955?",
+    "options": [
+      "Six",
+      "Four",
+      "Five",
+      "Three"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Citizenship Act, 1955 provides five modes of acquisition: birth, descent, registration, naturalisation, and incorporation of territory."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "How many modes of losing Indian citizenship are specified under the Citizenship Act, 1955?",
+    "options": [
+      "Five",
+      "Two",
+      "Four",
+      "Three"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Citizenship Act, 1955 lays down three ways of losing citizenship: renunciation, termination, and deprivation."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "For a person born in India on or after 3 December 2004 to acquire Indian citizenship by birth, what parental condition must be satisfied?",
+    "options": [
+      "Both parents must be Indian citizens, or one must be a citizen and the other not an illegal migrant",
+      "At least one parent must be a citizen regardless of the other parent's status",
+      "Both parents must have been born in India",
+      "The child must register at the Ministry of Home Affairs within one year"
+    ],
+    "correctIndex": 0,
+    "explanation": "Following the 2003 amendment (effective 3 December 2004), birthright citizenship requires either both parents to be Indian citizens or one citizen and the other not an illegal migrant at the time of birth."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Under Section 4 of the Citizenship Act, 1955 (as amended), within what period must a child born outside India to an Indian citizen parent ordinarily be registered at an Indian consulate to acquire citizenship by descent?",
+    "options": [
+      "Two years of birth",
+      "One year of birth",
+      "Six months of birth",
+      "Five years of birth"
+    ],
+    "correctIndex": 1,
+    "explanation": "Since 3 December 2004, citizenship by descent requires registration of the birth at an Indian consulate within one year (or later with Central Government permission)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Under the Third Schedule of the Citizenship Act, 1955, what is the normal aggregate residency requirement in India for citizenship by naturalisation (excluding the 12 months immediately prior to application)?",
+    "options": [
+      "Fifteen years in the preceding twenty years",
+      "Five years in the preceding seven years",
+      "Eleven years in the preceding fourteen years",
+      "Seven years in the preceding ten years"
+    ],
+    "correctIndex": 2,
+    "explanation": "Normally, an applicant for naturalisation must reside in India for 12 months immediately before applying and for an aggregate of 11 years during the 14 years preceding those 12 months."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which amendment to the Citizenship Act, 1955 first restricted automatic birthright citizenship (jus soli) by requiring at least one parent to be an Indian citizen for births on or after 1 July 1987?",
+    "options": [
+      "Citizenship (Amendment) Act, 2003",
+      "Citizenship (Amendment) Act, 1992",
+      "Citizenship (Amendment) Act, 1985",
+      "Citizenship (Amendment) Act, 1986"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Citizenship (Amendment) Act, 1986 ended unrestricted jus soli by mandating that for children born on or after 1 July 1987, at least one parent must be an Indian citizen."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Under Section 8 of the Citizenship Act, 1955, what happens to the minor child of an Indian citizen who voluntarily renounces Indian citizenship?",
+    "options": [
+      "The minor becomes stateless with no option to resume citizenship",
+      "The minor automatically becomes a citizen of the United Kingdom",
+      "The minor also ceases to be an Indian citizen, but may resume citizenship within one year of attaining full age",
+      "The minor retains Indian citizenship permanently"
+    ],
+    "correctIndex": 2,
+    "explanation": "When a person renounces Indian citizenship, every minor child loses it too, though the child can declare an intention to resume Indian citizenship within one year of turning 18."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which continuous period of ordinary residence outside India can trigger 'deprivation' of citizenship (for a citizen by registration or naturalisation) under Section 10 of the Citizenship Act, 1955?",
+    "options": [
+      "Three years",
+      "Seven years",
+      "Ten years",
+      "Five years"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Central Government may deprive a naturalised or registered citizen of citizenship if they reside ordinarily outside India for seven continuous years (subject to statutory exceptions like students or government service)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Under Section 6A of the Citizenship Act, 1955 (enacted pursuant to the Assam Accord), persons entering Assam from Bangladesh on or after which date are treated as illegal migrants?",
+    "options": [
+      "1 July 1987",
+      "3 December 2004",
+      "25 March 1971",
+      "1 January 1966"
+    ],
+    "correctIndex": 2,
+    "explanation": "Section 6A sets 25 March 1971 as the cut-off date for Assam (24 March 1971 midnight); migrants arriving before 1966 were regularised, and those between 1966 and 25 March 1971 had to register with a 10-year voting wait."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which statement correctly describes the legal status of an Overseas Citizen of India (OCI) cardholder?",
+    "options": [
+      "An OCI is eligible to be elected as President of India",
+      "An OCI holds full dual citizenship with voting rights in Lok Sabha elections",
+      "An OCI must surrender their foreign passport to reside in India",
+      "An OCI is not an Indian citizen and cannot vote or hold constitutional offices"
+    ],
+    "correctIndex": 3,
+    "explanation": "India does not permit dual citizenship; OCI status grants lifelong multiple-entry visas and certain economic/educational parity, but no voting rights or eligibility for public/constitutional offices."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "The Citizenship (Amendment) Act, 2019 provides a fast-track path to citizenship for six persecuted minority communities who entered India on or before which cut-off date?",
+    "options": [
+      "31 December 2012",
+      "31 December 2014",
+      "31 December 2016",
+      "31 December 2018"
+    ],
+    "correctIndex": 1,
+    "explanation": "The CAA 2019 covers Hindus, Sikhs, Buddhists, Jains, Parsis, and Christians from Pakistan, Bangladesh, and Afghanistan who entered India on or before 31 December 2014."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "For eligible applicants under the Citizenship (Amendment) Act, 2019, the residency requirement for naturalisation was reduced from 11 years to how many years?",
+    "options": [
+      "Seven years",
+      "Five years",
+      "Three years",
+      "Six years"
+    ],
+    "correctIndex": 1,
+    "explanation": "The CAA 2019 amended the Third Schedule of the 1955 Act to lower the aggregate residency requirement for covered communities from 11 years to 5 years."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which regions are explicitly exempted from the applicability of the Citizenship (Amendment) Act, 2019?",
+    "options": [
+      "All Fifth Schedule states in central India",
+      "Sixth Schedule tribal areas of Assam, Meghalaya, Mizoram, and Tripura, and Inner Line Permit (ILP) areas",
+      "Border districts of Rajasthan, Gujarat, and Punjab",
+      "All Union Territories and coastal states"
+    ],
+    "correctIndex": 1,
+    "explanation": "Section 6B(4) of the amended Citizenship Act exempts Sixth Schedule tribal areas of Assam, Meghalaya, Mizoram, and Tripura, as well as areas notified under the Inner Line Permit regime."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Article defines the term 'State' for the purposes of Part III (Fundamental Rights) of the Constitution?",
+    "options": [
+      "Article 14",
+      "Article 13",
+      "Article 11",
+      "Article 12"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 12 defines 'State' to include the Government and Parliament of India, State Governments and Legislatures, local authorities, and other authorities within India or under the Government's control."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Under Article 13(3)(a), which of the following is NOT included within the definition of 'law' subject to judicial review?",
+    "options": [
+      "Customs or usages having the force of law",
+      "Ordinances issued by the President or Governor",
+      "Private contracts executed between two individuals",
+      "Bye-laws, rules, regulations, and notifications"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 13(3)(a) covers legislative, executive, and customary instruments having the force of law, but not purely private contracts between individuals."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "In which 1974 case did the Supreme Court establish the 'new doctrine' of equality under Article 14, holding that arbitrariness is antithetical to equality?",
+    "options": [
+      "ADM Jabalpur v. Shivkant Shukla",
+      "E.P. Royappa v. State of Tamil Nadu",
+      "Kharak Singh v. State of Uttar Pradesh",
+      "A.K. Gopalan v. State of Madras"
+    ],
+    "correctIndex": 1,
+    "explanation": "In E.P. Royappa v. State of Tamil Nadu (1974), Justice Bhagwati held that equality is a dynamic concept incompatible with arbitrariness, expanding Article 14 beyond mere reasonable classification."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Constitutional Amendment Act inserted Article 15(4), empowering the State to make special provisions for socially and educationally backward classes and SCs/STs in education?",
+    "options": [
+      "93rd Amendment Act, 2005",
+      "4th Amendment Act, 1955",
+      "42nd Amendment Act, 1976",
+      "1st Amendment Act, 1951"
+    ],
+    "correctIndex": 3,
+    "explanation": "Following the Supreme Court's decision in State of Madras v. Champakam Dorairajan (1951), Parliament enacted the 1st Amendment Act, 1951 inserting Article 15(4)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment Act inserted Article 15(5) to allow reservations for SEBCs, SCs, and STs in admission to private educational institutions (excluding minority institutions)?",
+    "options": [
+      "103rd Amendment Act, 2019",
+      "91st Amendment Act, 2003",
+      "93rd Amendment Act, 2005",
+      "86th Amendment Act, 2002"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 93rd Constitutional Amendment Act, 2005 added Article 15(5), enabling reservation in private educational institutions (both aided and unaided), while exempting minority institutions under Article 30(1)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment Act added Article 16(4A) permitting reservation in matters of promotion for Scheduled Castes and Scheduled Tribes?",
+    "options": [
+      "102nd Amendment Act, 2018",
+      "77th Amendment Act, 1995",
+      "85th Amendment Act, 2001",
+      "81st Amendment Act, 2000"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 77th Amendment Act, 1995 inserted Article 16(4A) for reservation in promotion for SCs/STs; later, the 85th Amendment (2001) added 'consequential seniority'."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "What did the 81st Constitutional Amendment Act, 2000 insert as Article 16(4B)?",
+    "options": [
+      "10% reservation for Economically Weaker Sections",
+      "Exclusion of unfilled backlog (carry-forward) vacancies from the 50% annual reservation ceiling",
+      "Constitutional status for the National Commission for Backward Classes",
+      "Reservation for women in state legislative assemblies"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 16(4B) allows unfilled backlog vacancies to be carried forward as a separate class and excluded from the 50% reservation ceiling applicable to the year of recruitment."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Under Article 18(3), a foreigner holding any office of profit or trust under the Indian State may accept a title from a foreign state only with whose consent?",
+    "options": [
+      "Chief Justice of India",
+      "Prime Minister of India",
+      "President of India",
+      "Ministry of External Affairs"
+    ],
+    "correctIndex": 2,
+    "explanation": "While Article 18(2) bars Indian citizens from accepting foreign titles, Article 18(3) bars foreigners holding office of profit/trust under the State from doing so without the President's consent."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "How many democratic freedoms are currently guaranteed to citizens under Article 19(1) of the Constitution?",
+    "options": [
+      "Eight",
+      "Five",
+      "Six",
+      "Seven"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 19(1) originally guaranteed seven freedoms; after the 44th Amendment (1978) deleted the right to property under sub-clause (f), six freedoms remain."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which freedom was added to Article 19(1)(c) by the 97th Constitutional Amendment Act, 2011?",
+    "options": [
+      "Right to form cooperative societies",
+      "Right to access the internet",
+      "Right to commercial advertising",
+      "Right to silent protest"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 97th Amendment Act, 2011 elevated the right to form cooperative societies to a Fundamental Right under Article 19(1)(c)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which of the following rights has been held by the Supreme Court NOT to be guaranteed under Article 19(1)(b)?",
+    "options": [
+      "Right to assemble without arms",
+      "Right to hold peaceful public meetings",
+      "Right to strike",
+      "Right to take out peaceful processions"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 19(1)(b) guarantees peaceful assembly without arms; the Supreme Court has repeatedly held that the right to strike is not a Fundamental Right."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which landmark judgment (2004) held that hoisting the National Flag is a Fundamental Right under Article 19(1)(a)?",
+    "options": [
+      "Romesh Thappar v. State of Madras",
+      "Sakal Papers v. Union of India",
+      "Bijoe Emmanuel v. State of Kerala",
+      "Union of India v. Naveen Jindal"
+    ],
+    "correctIndex": 3,
+    "explanation": "In Union of India v. Naveen Jindal (2004), the Supreme Court held that flying the National Flag with respect and dignity is an expression of allegiance protected under Article 19(1)(a)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "To which category of laws does the protection against ex-post facto laws under Article 20(1) apply?",
+    "options": [
+      "Both criminal and civil laws equally",
+      "Preventive detention laws only",
+      "Taxation statutes only",
+      "Criminal laws only, not civil or tax laws"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 20(1) bars retroactive conviction or enhanced punishment under criminal law, while civil liabilities and tax laws can still be imposed retrospectively."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Before which body does the protection against double jeopardy under Article 20(2) apply?",
+    "options": [
+      "Only before a court of law or a judicial tribunal",
+      "Only before the Supreme Court and High Courts",
+      "Both departmental inquiries and criminal courts",
+      "Only before disciplinary committees of public sector bodies"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 20(2) shields a person from being prosecuted and punished twice for the same offence only before a court of law or judicial tribunal—not in departmental or administrative proceedings."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "In State of Bombay v. Kathi Kalu Oghad (1961), the Supreme Court held that Article 20(3) (protection against self-incrimination) does NOT prohibit compelling an accused to provide which of the following?",
+    "options": [
+      "Oral testimony admitting the crime",
+      "Thumb impressions, handwriting specimens, or blood samples",
+      "Forced narration of facts known only to the accused",
+      "A signed confession of guilt"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Court ruled that giving physical specimens like thumb impressions, fingerprints, or handwriting samples does not constitute 'testimonial compulsion' barred by Article 20(3)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "In which 2018 judgment did the Supreme Court recognise 'passive euthanasia' and 'living wills' as part of the Right to Die with Dignity under Article 21?",
+    "options": [
+      "Aruna Shanbaug v. Union of India",
+      "Gian Kaur v. State of Punjab",
+      "Common Cause v. Union of India",
+      "Navtej Singh Johar v. Union of India"
+    ],
+    "correctIndex": 2,
+    "explanation": "A five-judge Constitution Bench in Common Cause v. Union of India (2018) recognised the right to die with dignity under Article 21 and issued guidelines for advance medical directives (living wills)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "In which landmark 1985 case did the Supreme Court hold that the 'Right to Livelihood' is an integral part of the Right to Life under Article 21?",
+    "options": [
+      "Francis Coralie Mullin v. Administrator, UT of Delhi",
+      "Bandhua Mukti Morcha v. Union of India",
+      "Hussainara Khatoon v. State of Bihar",
+      "Olga Tellis v. Bombay Municipal Corporation"
+    ],
+    "correctIndex": 3,
+    "explanation": "In Olga Tellis (1985), the 'pavement dwellers case', the Supreme Court held that no person can live without means of living, making the right to livelihood part of Article 21."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "From which date did the Right of Children to Free and Compulsory Education (RTE) Act, 2009 come into force?",
+    "options": [
+      "26 January 2009",
+      "2 October 2010",
+      "1 April 2010",
+      "15 August 2009"
+    ],
+    "correctIndex": 2,
+    "explanation": "Enacted in August 2009 to give statutory effect to Article 21A (inserted by the 86th Amendment, 2002), the RTE Act came into force on 1 April 2010."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Under Article 22(4), what is the maximum period a person can currently be kept in preventive detention without an Advisory Board reporting sufficient cause?",
+    "options": [
+      "One month",
+      "Two months",
+      "Three months",
+      "Six months"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 22(4) sets the limit at three months; although the 44th Amendment (1978) sought to reduce it to two months, that specific change was never brought into force."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "What does the term 'begar' prohibited under Article 23 of the Constitution mean?",
+    "options": [
+      "Compulsory work without payment",
+      "Employment of minors in mines",
+      "Bonded debt exceeding one lakh rupees",
+      "Child marriage"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Begar' refers to forced, compulsory labour extracted without remuneration; Article 23 bans traffic in human beings, begar, and other similar forms of forced labour."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "On which ground is the State permitted under Article 23(2) to impose compulsory service for public purposes?",
+    "options": [
+      "Only upon male citizens aged 18 to 45",
+      "Only during a declared Financial Emergency",
+      "Without discriminating on religion, race, caste, or class",
+      "Only upon members of the majority community"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 23(2) allows compulsory service for public purposes (such as military or social service), provided the State does not discriminate on grounds only of religion, race, caste, or class."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Under the Child Labour (Prohibition and Regulation) Amendment Act, 2016, in which category of work is the employment of adolescents aged 14 to 18 prohibited?",
+    "options": [
+      "Hazardous occupations and processes",
+      "Audio-visual entertainment industry",
+      "All occupations including agriculture",
+      "Family enterprises after school hours"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 2016 Amendment bans employment of children under 14 in all occupations (with family-business/entertainment exceptions) and bars adolescents (14–18) from hazardous occupations and processes."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Constitutional text explicitly recognises that the wearing and carrying of 'kirpans' is deemed included in the profession of the Sikh religion?",
+    "options": [
+      "Explanation I to Article 25",
+      "Fifth Schedule",
+      "Clause (2) of Article 29",
+      "Proviso to Article 26"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explanation I to Article 25(2) explicitly clarifies that wearing and carrying of kirpans forms part of the profession of the Sikh religion."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which restriction is NOT explicitly listed in Article 25(1) as a limitation on the freedom of conscience and religion?",
+    "options": [
+      "Health",
+      "Public order",
+      "Morality",
+      "Sovereignty and integrity of India"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 25(1) subjects religious freedom to public order, morality, health, and other provisions of Part III—'sovereignty and integrity of India' appears in Article 19, not Article 25."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Article specifically empowers every religious denomination (or section thereof) to establish and maintain institutions for religious and charitable purposes and manage its own religious affairs?",
+    "options": [
+      "Article 28",
+      "Article 26",
+      "Article 25",
+      "Article 27"
+    ],
+    "correctIndex": 1,
+    "explanation": "While Article 25 guarantees individual religious freedom, Article 26 protects the collective rights of religious denominations to manage their affairs and property."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Under Article 28, in which type of educational institution is religious instruction completely prohibited?",
+    "options": [
+      "Institutions administered by the State but established under an endowment or trust requiring religious instruction",
+      "Institutions receiving partial aid from State funds",
+      "Institutions wholly maintained out of State funds",
+      "Institutions merely recognised by the State"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 28(1) strictly bars religious instruction in institutions wholly maintained by State funds; in trust/endowment-run ones it is permitted, and in aided/recognised ones it is voluntary."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "How does the scope of beneficiaries under Article 29 differ from that of Article 30?",
+    "options": [
+      "Article 29 protects only religious minorities; Article 30 protects only linguistic minorities",
+      "Both Articles apply exclusively to Scheduled Tribes",
+      "Article 29 applies to foreigners as well; Article 30 applies only to citizens",
+      "Article 29 protects any section of citizens (including the majority) with a distinct language, script, or culture; Article 30 protects only religious and linguistic minorities"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Supreme Court clarified that Article 29(1) applies to any section of citizens (minority or majority), whereas Article 30 is confined to religious and linguistic minorities."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment Act inserted Article 30(1A) to protect the rights of minority educational institutions regarding compensation when their property is compulsorily acquired?",
+    "options": [
+      "42nd Amendment Act, 1976",
+      "25th Amendment Act, 1971",
+      "44th Amendment Act, 1978",
+      "1st Amendment Act, 1951"
+    ],
+    "correctIndex": 2,
+    "explanation": "When abolishing the Fundamental Right to Property, the 44th Amendment Act (1978) inserted Article 30(1A) to ensure fair compensation if a minority educational institution's property is acquired."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment Act inserted Articles 31A and 31B into the Constitution?",
+    "options": [
+      "1st Amendment Act, 1951",
+      "4th Amendment Act, 1955",
+      "24th Amendment Act, 1971",
+      "17th Amendment Act, 1964"
+    ],
+    "correctIndex": 0,
+    "explanation": "Enacted in 1951 to protect agrarian and land-reform laws from judicial invalidation, the 1st Amendment Act introduced Articles 31A and 31B along with the Ninth Schedule."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Why is the writ jurisdiction of a High Court (Article 226) considered wider in scope than that of the Supreme Court (Article 32)?",
+    "options": [
+      "A High Court cannot refuse to issue a writ even when an alternate remedy exists",
+      "A High Court can issue writs for Fundamental Rights as well as for any other legal right",
+      "The Supreme Court can issue only Habeas Corpus and Mandamus",
+      "A High Court can issue writs throughout the entire territory of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Supreme Court's writ power under Article 32 covers only Fundamental Rights, whereas a High Court under Article 226 can issue writs both for Fundamental Rights and 'for any other purpose' (ordinary legal rights)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which authority is empowered under Article 32(3) to authorise other courts to exercise writ powers within their local jurisdiction?",
+    "options": [
+      "Parliament of India",
+      "Chief Justice of India",
+      "State Legislatures",
+      "President of India"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 32(3) empowers Parliament (by law) to authorise any other court to exercise the powers of the Supreme Court under Article 32(2) within its local limits."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Against which of the following CANNOT the writ of 'Mandamus' be issued?",
+    "options": [
+      "The President of India or a State Governor",
+      "A public university acting outside its statutory obligation",
+      "A government department withholding a legally due licence",
+      "A municipal corporation failing to perform a statutory duty"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mandamus ('we command') directs performance of a public duty, but cannot be issued against the President, State Governors, private individuals, or a Chief Justice acting in a judicial capacity."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "In which landmark 1986 judgment did the Supreme Court rule that expelling Jehovah's Witness children for remaining silent during the National Anthem violated their freedom of speech and religion?",
+    "options": [
+      "Shayara Bano v. Union of India",
+      "Bijoe Emmanuel v. State of Kerala",
+      "Romesh Thappar v. State of Madras",
+      "Brij Bhushan v. State of Delhi"
+    ],
+    "correctIndex": 1,
+    "explanation": "In Bijoe Emmanuel v. State of Kerala (1986), the Supreme Court held that standing respectfully without singing did not disrespect the National Anthem and was protected under Articles 19(1)(a) and 25(1)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which Article empowers Parliament to indemnify any person in respect of acts done in connection with restoring order during the operation of 'Martial Law' in any area of India?",
+    "options": [
+      "Article 32",
+      "Article 35",
+      "Article 33",
+      "Article 34"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 34 permits restrictions on Fundamental Rights while martial law is in force and authorises Parliament to pass Acts of Indemnity validating acts done to maintain or restore order."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Under Article 35, which body has the exclusive power to make laws prescribing punishment for offences declared under Part III (such as untouchability and forced labour)?",
+    "options": [
+      "Both Parliament and State Legislatures concurrently",
+      "The Supreme Court of India via rules",
+      "The President of India via ordinance",
+      "Only the Parliament of India"
+    ],
+    "correctIndex": 3,
+    "explanation": "To ensure uniformity across India, Article 35 vests exclusive legislative power in Parliament (and not State Legislatures) to enact laws implementing specified Fundamental Rights, including offences under Articles 17 and 23."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "After being removed from Part III by the 44th Constitutional Amendment Act, 1978, the Right to Property is now placed in which Article?",
+    "options": [
+      "Article 312A",
+      "Article 245A",
+      "Article 300A",
+      "Article 265"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Right to Property became a legal/constitutional right under Article 300A in Part XII of the Constitution, protecting property from deprivation except by authority of law."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "In which 2017 judgment did the Supreme Court formally overrule the Emergency-era ADM Jabalpur v. Shivkant Shukla (1976) ruling?",
+    "options": [
+      "Shayara Bano v. Union of India",
+      "Indian Young Lawyers Association v. State of Kerala",
+      "Joseph Shine v. Union of India",
+      "K.S. Puttaswamy v. Union of India"
+    ],
+    "correctIndex": 3,
+    "explanation": "In the 2017 Privacy judgment (K.S. Puttaswamy), the nine-judge bench expressly overruled ADM Jabalpur (1976), vindicating Justice H.R. Khanna's celebrated dissent."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which 1950 Supreme Court judgment initially took a narrow view of Article 21—holding it protected only against arbitrary executive action and not legislative action—before being overruled in Maneka Gandhi (1978)?",
+    "options": [
+      "Kameshwar Singh v. State of Bihar",
+      "A.K. Gopalan v. State of Madras",
+      "Shankari Prasad v. Union of India",
+      "Romesh Thappar v. State of Madras"
+    ],
+    "correctIndex": 1,
+    "explanation": "In A.K. Gopalan (1950), the Court read 'procedure established by law' narrowly; Maneka Gandhi (1978) overruled it by requiring the procedure to be fair, just, and reasonable."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Articles of the Constitution of India comprise Part IV (Directive Principles of State Policy)?",
+    "options": [
+      "Articles 38 to 52",
+      "Articles 36 to 51",
+      "Articles 36 to 51A",
+      "Articles 32 to 50"
+    ],
+    "correctIndex": 1,
+    "explanation": "Part IV of the Constitution contains the Directive Principles of State Policy spanning Articles 36 to 51."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Article declares that although Directive Principles are not enforceable by any court, they are 'fundamental in the governance of the country'?",
+    "options": [
+      "Article 39",
+      "Article 38",
+      "Article 37",
+      "Article 36"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 37 states that DPSPs are non-justiciable yet fundamental in governance, imposing a constitutional duty on the State to apply them when making laws."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Into which three broad ideological categories do scholars commonly classify the Directive Principles of State Policy?",
+    "options": [
+      "Economic, Political, and Cultural",
+      "Federal, Unitary, and Judicial",
+      "Socialistic, Gandhian, and Liberal-Intellectual",
+      "Mandatory, Advisory, and Transitional"
+    ],
+    "correctIndex": 2,
+    "explanation": "While the Constitution does not formally classify DPSPs, constitutional scholars group them into Socialistic, Gandhian, and Liberal-Intellectual principles."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which sub-clause of Article 39 directs the State to ensure 'equal pay for equal work for both men and women'?",
+    "options": [
+      "Article 39(b)",
+      "Article 39(a)",
+      "Article 39(d)",
+      "Article 39(c)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 39(d) directs the State to secure equal pay for equal work for both men and women; clauses (b) and (c) concern material resources and concentration of wealth."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment Act modified Article 39(f) to direct the State to secure opportunities for the healthy development of children in freedom and dignity?",
+    "options": [
+      "44th Amendment Act, 1978",
+      "42nd Amendment Act, 1976",
+      "25th Amendment Act, 1971",
+      "86th Amendment Act, 2002"
+    ],
+    "correctIndex": 1,
+    "explanation": "Alongside adding Articles 39A, 43A, and 48A, the 42nd Amendment Act (1976) substituted Article 39(f) to protect children's healthy development against exploitation and moral abandonment."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Article directs the State to promote 'equal justice and to provide free legal aid to the poor'?",
+    "options": [
+      "Article 39A",
+      "Article 43A",
+      "Article 41",
+      "Article 38A"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inserted by the 42nd Amendment Act, 1976, Article 39A led to the enactment of the Legal Services Authorities Act, 1987 (NALSA and Lok Adalats)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Article directs the State, within its economic capacity, to secure the right to work, education, and public assistance in cases of unemployment, old age, sickness, and disablement?",
+    "options": [
+      "Article 41",
+      "Article 43",
+      "Article 40",
+      "Article 42"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 41 calls upon the State to provide public assistance in situations of undeserved want such as unemployment, old age, sickness, and disablement."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Article directs the State to make provision for 'just and humane conditions of work and for maternity relief'?",
+    "options": [
+      "Article 44",
+      "Article 42",
+      "Article 43",
+      "Article 41"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 42 focuses on humane working conditions and maternity relief, underpinning statutes such as the Maternity Benefit Act."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Gandhian Directive Principle directs the State to endeavour to promote 'cottage industries' on an individual or cooperative basis in rural areas?",
+    "options": [
+      "Article 42",
+      "Article 46",
+      "Article 40",
+      "Article 43"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 43 calls on the State to secure a living wage for workers and promote cottage industries on an individual or cooperative basis in rural areas."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which Article inserted by the 42nd Amendment Act directs the State to take steps to secure the 'participation of workers in the management of industries'?",
+    "options": [
+      "Article 43A",
+      "Article 39A",
+      "Article 43B",
+      "Article 48A"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 43A was added in 1976 to promote industrial democracy by encouraging workers' participation in the management of undertakings and industries."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "After the 86th Constitutional Amendment Act, 2002, what subject matter does Article 45 cover?",
+    "options": [
+      "Higher technical education in rural districts",
+      "Free and compulsory education for children aged 6 to 14 years",
+      "Early childhood care and education for all children until they complete the age of six years",
+      "Adult literacy programmes for senior citizens"
+    ],
+    "correctIndex": 2,
+    "explanation": "While education for ages 6–14 moved to Article 21A, the 86th Amendment rewrote Article 45 to direct early childhood care and education for children under six."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Article directs the State to promote with special care the educational and economic interests of the Scheduled Castes, Scheduled Tribes, and other weaker sections?",
+    "options": [
+      "Article 44",
+      "Article 45",
+      "Article 47",
+      "Article 46"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 46 instructs the State to promote the educational and economic interests of SCs, STs, and weaker sections and protect them from social injustice and exploitation."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Article directs the State to raise the level of nutrition and public health and endeavour to prohibit intoxicating drinks and drugs?",
+    "options": [
+      "Article 47",
+      "Article 45",
+      "Article 48",
+      "Article 46"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 47 embodies both a socialistic goal (nutrition, standard of living, public health) and a Gandhian principle (prohibition of intoxicating drinks and drugs injurious to health)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Article directs the State to organise agriculture and animal husbandry on modern and scientific lines and prohibit the slaughter of cows, calves, and other milch and draught cattle?",
+    "options": [
+      "Article 47",
+      "Article 48",
+      "Article 46",
+      "Article 48A"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 48 covers modernisation of agriculture and animal husbandry along with preservation and improvement of breeds and prohibition of cattle slaughter."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Article directs the State to protect and improve the environment and to safeguard the forests and wildlife of the country?",
+    "options": [
+      "Article 48A",
+      "Article 49",
+      "Article 47",
+      "Article 48"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 48A was added to the DPSPs by the 42nd Constitutional Amendment Act, 1976 to strengthen environmental protection and wildlife conservation."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Under Article 51, which specific method does the Constitution direct the State to encourage for the settlement of international disputes?",
+    "options": [
+      "United Nations peacekeeping mandates",
+      "Arbitration",
+      "Bilateral sanctions",
+      "Compulsory ICJ litigation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 51(d) specifically directs the State to 'encourage settlement of international disputes by arbitration'."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which complete set of Constitutional Amendment Acts added or modified provisions within Part IV (Directive Principles of State Policy)?",
+    "options": [
+      "24th, 42nd, 73rd, and 97th Amendments",
+      "1st, 42nd, 44th, and 86th Amendments",
+      "42nd, 52nd, 86th, and 103rd Amendments",
+      "42nd, 44th, 86th, and 97th Amendments"
+    ],
+    "correctIndex": 3,
+    "explanation": "DPSPs were amended/expanded by four amendments: 42nd (1976), 44th (1978), 86th (2002), and 97th (2011)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Who described the Directive Principles of State Policy as the 'novel features' of the Indian Constitution?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Dr. Rajendra Prasad",
+      "Sir B.N. Rau",
+      "Dr. B.R. Ambedkar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dr. B.R. Ambedkar called the DPSPs 'novel features' of the Indian Constitution, designed to establish economic and social democracy."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Who referred to Fundamental Rights and Directive Principles together as the 'Conscience of the Constitution'?",
+    "options": [
+      "Sir Ivor Jennings",
+      "K.T. Shah",
+      "K.C. Wheare",
+      "Granville Austin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Granville Austin called the core commitment to social revolution embodied in Fundamental Rights and DPSPs the 'Conscience of the Constitution'."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which Constituent Assembly member criticised the non-justiciable Directive Principles as 'a cheque on a bank, payable only when the resources of the bank permit'?",
+    "options": [
+      "K.T. Shah",
+      "T.T. Krishnamachari",
+      "H.N. Kunzru",
+      "Mahavir Tyagi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Prof. K.T. Shah made this famous critique in the Constituent Assembly to highlight the absence of judicial enforceability of DPSPs."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "In which 1951 judgment did the Supreme Court first rule that in the event of conflict between Fundamental Rights and Directive Principles, the former must prevail?",
+    "options": [
+      "State of Madras v. Champakam Dorairajan",
+      "A.K. Gopalan v. State of Madras",
+      "Kameshwar Singh v. State of Bihar",
+      "Re: Kerala Education Bill"
+    ],
+    "correctIndex": 0,
+    "explanation": "In Champakam Dorairajan (1951), the Court held DPSPs must run subsidiary to Fundamental Rights—later harmonised by Minerva Mills (1980)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Article located OUTSIDE Part IV directs every State to provide adequate facilities for instruction in the mother tongue at the primary stage to children of linguistic minorities?",
+    "options": [
+      "Article 335",
+      "Article 351",
+      "Article 350A",
+      "Article 347"
+    ],
+    "correctIndex": 2,
+    "explanation": "Inserted by the 7th Amendment (1956), Article 350A is a 'Directive outside Part IV' alongside Article 335 (SC/ST claims in services) and Article 351 (development of Hindi)."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Part of the Constitution of India contains the Fundamental Duties (Article 51A)?",
+    "options": [
+      "Part IX-A",
+      "Part V-A",
+      "Part III-A",
+      "Part IV-A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Part IV-A, consisting solely of Article 51A, was inserted into the Constitution by the 42nd Amendment Act, 1976."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "On which date did the 42nd Amendment provisions incorporating Part IV-A (Fundamental Duties) come into effect?",
+    "options": [
+      "18 December 1976",
+      "2 November 1976",
+      "3 January 1977",
+      "26 January 1977"
+    ],
+    "correctIndex": 2,
+    "explanation": "While the 42nd Amendment Act received assent in December 1976, Article 51A (Fundamental Duties) came into force on 3 January 1977."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "How many Fundamental Duties were originally inserted into Article 51A by the 42nd Constitutional Amendment Act, 1976?",
+    "options": [
+      "Eight",
+      "Ten",
+      "Nine",
+      "Eleven"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ten Fundamental Duties (clauses a to j) were originally added in 1976; the 11th (clause k) was added by the 86th Amendment Act in 2002."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which of the following is NOT explicitly named in Article 51A(a) regarding respect for national symbols and institutions?",
+    "options": [
+      "The Constitution and its ideals",
+      "The National Flag",
+      "The National Anthem",
+      "The National Song"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 51A(a) directs citizens to abide by the Constitution and respect its ideals and institutions, the National Flag, and the National Anthem—it does not explicitly mention the National Song."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which clause of Article 51A specifically enjoins citizens to 'renounce practices derogatory to the dignity of women'?",
+    "options": [
+      "Article 51A(f)",
+      "Article 51A(b)",
+      "Article 51A(d)",
+      "Article 51A(e)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 51A(e) directs citizens to promote harmony and the spirit of common brotherhood and to renounce practices derogatory to the dignity of women."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which Fundamental Duty under Article 51A(g) obligates citizens regarding the natural environment?",
+    "options": [
+      "To value and preserve the rich heritage of composite culture",
+      "To safeguard public property and abjure violence",
+      "To develop scientific temper and humanism",
+      "To protect and improve the natural environment including forests, lakes, rivers, and wildlife, and have compassion for living creatures"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 51A(g) obliges citizens to protect and improve the natural environment—specifically forests, lakes, rivers, and wildlife—and show compassion for living creatures."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which clause of Article 51A asks citizens to 'develop the scientific temper, humanism and the spirit of inquiry and reform'?",
+    "options": [
+      "Article 51A(h)",
+      "Article 51A(j)",
+      "Article 51A(g)",
+      "Article 51A(f)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 51A(h) calls on every citizen to cultivate scientific temper, humanism, and the spirit of inquiry and reform."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Under Article 51A(i), what two-part duty is imposed upon citizens?",
+    "options": [
+      "To defend the country and render national service",
+      "To safeguard public property and to abjure violence",
+      "To uphold sovereignty and preserve heritage",
+      "To pay taxes promptly and vote in elections"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 51A(i) enjoins citizens to safeguard public property and to abjure violence."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which clause of Article 51A directs citizens to 'strive towards excellence in all spheres of individual and collective activity'?",
+    "options": [
+      "Article 51A(j)",
+      "Article 51A(f)",
+      "Article 51A(i)",
+      "Article 51A(h)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 51A(j), the last of the original ten duties added in 1976, urges citizens to strive towards excellence so the nation rises to higher levels of endeavour and achievement."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which clause of Article 51A obligates citizens to 'value and preserve the rich heritage of our composite culture'?",
+    "options": [
+      "Article 51A(c)",
+      "Article 51A(f)",
+      "Article 51A(g)",
+      "Article 51A(e)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 51A(f) directs every citizen to value and preserve the rich heritage of India's composite culture."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "medium",
+    "questionText": "Which clause of Article 51A obligates citizens to 'uphold and protect the sovereignty, unity and integrity of India'?",
+    "options": [
+      "Article 51A(c)",
+      "Article 51A(b)",
+      "Article 51A(d)",
+      "Article 51A(a)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 51A(c) places a duty on every citizen to uphold and protect India's sovereignty, unity, and integrity; clause (d) covers defending the country and rendering national service."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "easy",
+    "questionText": "Which statement accurately describes the enforceability of Fundamental Duties under Article 51A?",
+    "options": [
+      "Violation of any Fundamental Duty automatically results in loss of citizenship",
+      "They can be enforced only by the Election Commission of India",
+      "They are non-justiciable by themselves, though Parliament may enact laws to enforce specific duties",
+      "They are directly enforceable by the Supreme Court through writs under Article 32"
+    ],
+    "correctIndex": 2,
+    "explanation": "Like DPSPs, Fundamental Duties are non-justiciable, but Parliament can give legal teeth to them through statutes such as the Prevention of Insults to National Honour Act, 1971."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Which statutory law gives practical legal effect to the Fundamental Duty in Article 51A(a) concerning respect for the National Flag and National Anthem?",
+    "options": [
+      "Prevention of Insults to National Honour Act, 1971",
+      "Protection of Civil Rights Act, 1955",
+      "Legal Services Authorities Act, 1987",
+      "Wildlife (Protection) Act, 1972"
+    ],
+    "correctIndex": 0,
+    "explanation": "Identified by the Verma Committee (1999), the Prevention of Insults to National Honour Act, 1971 penalises disrespect to the Constitution, National Flag, and National Anthem."
+  },
+  {
+    "topicId": "polity-constitution-rights",
+    "difficulty": "hard",
+    "questionText": "Apart from India and the former USSR, which major democratic country's constitution explicitly incorporates a list of citizens' fundamental duties?",
+    "options": [
+      "Canada",
+      "Japan",
+      "United States",
+      "Australia"
+    ],
+    "correctIndex": 1,
+    "explanation": "Most major Western democratic constitutions (USA, Canada, France, Germany, Australia) do not enumerate citizens' duties; Japan is a notable democratic exception."
+  }
+]

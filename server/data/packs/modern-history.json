@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which Portuguese governor introduced the 'Blue Water Policy' (Cartaze system) to establish naval supremacy in the Indian Ocean?",
+    "options": [
+      "Francisco de Almeida",
+      "Nino da Cunha",
+      "Vasco da Gama",
+      "Afonso de Albuquerque"
+    ],
+    "correctIndex": 0,
+    "explanation": "Francisco de Almeida, the first Portuguese Viceroy in India (1505–1509), favored naval dominance over land fortresses under his Blue Water Policy."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which Portuguese governor shifted the headquarters of Portuguese India from Cochin to Goa in 1530?",
+    "options": [
+      "Nino da Cunha",
+      "Joao de Castro",
+      "Martim Afonso de Sousa",
+      "Francisco de Almeida"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nino da Cunha moved the Portuguese capital from Cochin to Goa in 1530, cementing Goa's status as the center of Estado da India."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who commanded the second Portuguese expedition to India in 1500 and established the first Portuguese factory at Calicut?",
+    "options": [
+      "Pedro Alvares Cabral",
+      "Bartolomeu Dias",
+      "Duarte Pacheco",
+      "Afonso de Albuquerque"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pedro Alvares Cabral arrived at Calicut in 1500 and opened a factory there, though conflict with local merchants soon led him to relocate trade to Cochin."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which European power introduced the first printing press in India at Goa in 1556?",
+    "options": [
+      "Portuguese",
+      "Dutch",
+      "British",
+      "French"
+    ],
+    "correctIndex": 0,
+    "explanation": "Portuguese Jesuit missionaries brought India's first printing press to Goa in 1556 to print religious texts in Portuguese and local languages."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Where did the Dutch East India Company (VOC) establish its first factory in India in 1605?",
+    "options": [
+      "Surat",
+      "Pulicat",
+      "Cochin",
+      "Masulipatnam"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Dutch East India Company opened its first Indian trading post at Masulipatnam on the Coromandel Coast in 1605."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which fort served as the main headquarters and mint of the Dutch East India Company on the Coromandel Coast until 1690?",
+    "options": [
+      "Fort William",
+      "Fort Geldria",
+      "Fort St. George",
+      "Fort St. David"
+    ],
+    "correctIndex": 1,
+    "explanation": "Built at Pulicat in 1613, Fort Geldria served as the principal Dutch administrative center in India until the headquarters moved to Nagapattinam in 1690."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which English captain arrived at Surat in 1608 aboard the ship Hector and met Emperor Jahangir at Agra in 1609?",
+    "options": [
+      "Thomas Roe",
+      "William Hawkins",
+      "James Lancaster",
+      "Ralph Fitch"
+    ],
+    "correctIndex": 1,
+    "explanation": "Captain William Hawkins visited Jahangir's court in 1609 seeking permission to open a factory at Surat, though Portuguese intrigue initially blocked his request."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "In which year did the English East India Company establish its first permanent factory in India at Surat?",
+    "options": [
+      "1608",
+      "1613",
+      "1600",
+      "1639"
+    ],
+    "correctIndex": 1,
+    "explanation": "Following Thomas Best's naval victory over the Portuguese off Swally in 1612, Emperor Jahangir permitted the English to set up a permanent factory at Surat in 1613."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who secured the lease of Madras from a local Nayaka chief in 1639, leading to the construction of Fort St. George?",
+    "options": [
+      "Job Charnock",
+      "Robert Clive",
+      "Gerald Aungier",
+      "Francis Day"
+    ],
+    "correctIndex": 3,
+    "explanation": "Francis Day obtained the land grant for Madraspatnam in 1639, where the British built Fort St. George as their first fortified settlement in India."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which British East India Company agent is traditionally credited with founding the settlement that grew into Calcutta in 1690?",
+    "options": [
+      "William Hedges",
+      "Francis Day",
+      "Job Charnock",
+      "Thomas Pitt"
+    ],
+    "correctIndex": 2,
+    "explanation": "Job Charnock established an English trading post at Sutanuti in 1690, which merged with Kalikata and Gobindapur to form Calcutta."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Bombay was transferred to the English Crown in 1661 as part of the dowry of which Portuguese princess?",
+    "options": [
+      "Isabella of Portugal",
+      "Anne of Austria",
+      "Maria Theresa",
+      "Catherine of Braganza"
+    ],
+    "correctIndex": 3,
+    "explanation": "When King Charles II of England married Catherine of Braganza in 1661, Portugal ceded Bombay; the Crown leased it to the East India Company in 1668 for £10 a year."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Where did the Danish East India Company establish its first trading settlement in India in 1620?",
+    "options": [
+      "Karaikal",
+      "Serampore",
+      "Tranquebar",
+      "Pondicherry"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Danes established their first Indian factory at Tranquebar (Tharangambadi) in Tamil Nadu in 1620, later adding Serampore in Bengal."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Under whose leadership was the French East India Company (Compagnie des Indes Orientales) founded in 1664?",
+    "options": [
+      "Francois Dupleix",
+      "Count de Lally",
+      "Jean-Baptiste Colbert",
+      "Francois Martin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Finance minister Jean-Baptiste Colbert founded the French East India Company in 1664 during the reign of King Louis XIV."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Who was the first Governor of Pondicherry who successfully developed the French settlement from 1674 onward?",
+    "options": [
+      "Joseph Francois Dupleix",
+      "Francois Caron",
+      "Bertrand-Francois de La Bourdonnais",
+      "Francois Martin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Francois Martin acquired the site of Pondicherry from Sher Khan Lodi in 1673 and built it into the chief French base in India."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "The Battle of St. Thome (Adyar) in 1746 demonstrated the superiority of small disciplined European infantry over large Indian armies during which war?",
+    "options": [
+      "Second Carnatic War",
+      "First Carnatic War",
+      "Seven Years' War in Bengal",
+      "Third Carnatic War"
+    ],
+    "correctIndex": 1,
+    "explanation": "In 1746, Captain Paradise's small French force routed Nawab Anwar-ud-din's much larger army at the Adyar River during the First Carnatic War."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which European treaty signed in 1748 ended the First Carnatic War and restored Madras to the British?",
+    "options": [
+      "Treaty of Paris",
+      "Treaty of Utrecht",
+      "Treaty of Aix-la-Chapelle",
+      "Treaty of Pondicherry"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Treaty of Aix-la-Chapelle (1748) ended the War of Austrian Succession and the First Carnatic War, exchanging Madras back to Britain for Louisbourg in North America."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Robert Clive's daring capture and defense of which fort in 1751 turned the tide of the Second Carnatic War in favor of the British?",
+    "options": [
+      "Vellore",
+      "Arcot",
+      "Trichinopoly",
+      "Gingee"
+    ],
+    "correctIndex": 1,
+    "explanation": "By seizing Arcot (the Carnatic capital) with roughly 500 troops in 1751, Clive drew Chanda Sahib's forces away from Trichinopoly and won lasting acclaim."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which treaty ended the Third Carnatic War (1756–1763) and reduced French possessions in India to mere trading posts?",
+    "options": [
+      "Treaty of Aix-la-Chapelle",
+      "Treaty of Pondicherry",
+      "Treaty of Madras",
+      "Treaty of Paris"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Treaty of Paris (1763) concluded the Seven Years' War and allowed the French to keep Pondicherry and Chandernagore only as unfortified trading settlements."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "On which exact date was the Battle of Plassey fought along the banks of the Bhagirathi (Hooghly) River?",
+    "options": [
+      "23 June 1757",
+      "22 October 1764",
+      "14 January 1761",
+      "4 May 1799"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Battle of Plassey took place on 23 June 1757 near Murshidabad, where betrayal by Mir Jafar handed Robert Clive a decisive victory."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which treaty did Nawab Siraj-ud-Daula sign with Robert Clive in February 1757 confirming the Company's trade privileges in Bengal?",
+    "options": [
+      "Treaty of Alinagar",
+      "Treaty of Murshidabad",
+      "Treaty of Allahabad",
+      "Treaty of Banaras"
+    ],
+    "correctIndex": 0,
+    "explanation": "After Clive recaptured Calcutta in January 1757, Siraj-ud-Daula signed the Treaty of Alinagar recognizing the Company's earlier trade rights and permission to fortify Calcutta."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which Nawab of Bengal shifted his capital from Murshidabad to Munger (Monghyr) to reduce British interference?",
+    "options": [
+      "Najm-ud-Daula",
+      "Mir Qasim",
+      "Alivardi Khan",
+      "Mir Jafar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mir Qasim relocated his capital to Munger in Bihar, reorganized his army on European lines, and abolished internal transit duties before clashing with the Company."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Under the Treaty of Allahabad (August 1765), Mughal Emperor Shah Alam II granted the East India Company the Diwani rights of which three provinces?",
+    "options": [
+      "Awadh, Rohilkhand, and Delhi",
+      "Bengal, Awadh, and Bihar",
+      "Bengal, Bihar, and Odisha",
+      "Bengal, Assam, and Odisha"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Treaty of Allahabad (1765) transferred civil revenue collection (Diwani) of Bengal, Bihar, and Odisha to the Company in exchange for an annual tribute of Rs. 26 lakh."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who introduced the 'Dual Government' (Dyarchy) in Bengal in 1765, separating revenue collection from criminal administration?",
+    "options": [
+      "Lord Cornwallis",
+      "Sir John Shore",
+      "Warren Hastings",
+      "Robert Clive"
+    ],
+    "correctIndex": 3,
+    "explanation": "Robert Clive instituted the Dual System in 1765, leaving responsibility without power with the Nawab while the Company controlled Diwani and real authority; Warren Hastings ended it in 1772."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which treaty signed in 1769 ended the First Anglo-Mysore War, largely on Hyder Ali's terms?",
+    "options": [
+      "Treaty of Mangalore",
+      "Treaty of Seringapatam",
+      "Treaty of Madras",
+      "Treaty of Arcot"
+    ],
+    "correctIndex": 2,
+    "explanation": "After Hyder Ali marched close to Madras, the British signed the Treaty of Madras (1769) promising mutual restitution of conquests and defensive aid."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "In which 1781 battle during the Second Anglo-Mysore War did Sir Eyre Coote defeat Hyder Ali?",
+    "options": [
+      "Battle of Assaye",
+      "Battle of Pollilur",
+      "Battle of Wandiwash",
+      "Battle of Porto Novo"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sir Eyre Coote halted Hyder Ali's advance across the Carnatic by defeating him at Porto Novo (Parangipettai) in July 1781."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which treaty signed in March 1784 by Tipu Sultan and the British ended the Second Anglo-Mysore War?",
+    "options": [
+      "Treaty of Travancore",
+      "Treaty of Seringapatam",
+      "Treaty of Madras",
+      "Treaty of Mangalore"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Treaty of Mangalore (1784) ended the Second Anglo-Mysore War with both sides returning captured territories and prisoners."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "At Seringapatam, Tipu Sultan planted a 'Tree of Liberty' and became a member of which revolutionary political club?",
+    "options": [
+      "Jacobin Club",
+      "Girondin Club",
+      "Fabian Society",
+      "Carbonari"
+    ],
+    "correctIndex": 0,
+    "explanation": "Seeking French support against Britain, Tipu Sultan corresponded with revolutionary France, joined the Jacobin Club, and styled himself 'Citizen Tipu'."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "After the death of Tipu Sultan in 1799, which former ruling dynasty was restored to the throne of Mysore as a subsidiary ally?",
+    "options": [
+      "Nayaka dynasty",
+      "Hoysala dynasty",
+      "Nizam dynasty",
+      "Wodeyar dynasty"
+    ],
+    "correctIndex": 3,
+    "explanation": "Following the Fourth Anglo-Mysore War, the British installed the young Krishnaraja Wodeyar III on the throne of a much-reduced Mysore under a Subsidiary Alliance."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which 1776 treaty temporarily annulled the Treaty of Surat during the First Anglo-Maratha War and fixed a pension for Raghunath Rao?",
+    "options": [
+      "Treaty of Bassein",
+      "Treaty of Purandar",
+      "Treaty of Salbai",
+      "Convention of Wadgaon"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Calcutta Council rejected the Bombay Presidency's Treaty of Surat and concluded the Treaty of Purandar (1776) with the Maratha Regency led by Nana Phadnavis."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which decisive 1803 battle during the Second Anglo-Maratha War saw Major General Arthur Wellesley defeat the combined forces of Scindia and Bhonsle?",
+    "options": [
+      "Battle of Chillianwala",
+      "Battle of Buxar",
+      "Battle of Koregaon",
+      "Battle of Assaye"
+    ],
+    "correctIndex": 3,
+    "explanation": "At Assaye (September 1803), Arthur Wellesley (later Duke of Wellington) won a hard-fought victory against Daulat Rao Scindia and Raghuji Bhonsle II."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "After the Third Anglo-Maratha War (1817–1818), Peshwa Baji Rao II was stripped of the Peshwaship and sent on pension to which place near Kanpur?",
+    "options": [
+      "Gwalior",
+      "Bithoor",
+      "Jhansi",
+      "Satara"
+    ],
+    "correctIndex": 1,
+    "explanation": "The British abolished the hereditary office of the Peshwa in 1818 and exiled Baji Rao II to Bithoor, where his adopted son Nana Saheb later lived."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which Governor-General fought and defeated the Marathas in the Third Anglo-Maratha War (1817–1818), completing British paramountcy in India?",
+    "options": [
+      "Lord Hastings (Marquess of Hastings)",
+      "Lord Wellesley",
+      "Lord Cornwallis",
+      "Warren Hastings"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lord Hastings (Earl of Moira) led the campaigns against the Pindaris and Maratha confederacy, making the East India Company supreme across India."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which battle of February 1846 ended the First Anglo-Sikh War and led directly to the Treaty of Lahore?",
+    "options": [
+      "Battle of Chillianwala",
+      "Battle of Sobraon",
+      "Battle of Gujrat",
+      "Battle of Mudki"
+    ],
+    "correctIndex": 1,
+    "explanation": "The British victory at Sobraon on 10 February 1846 broke Sikh resistance on the Sutlej River and resulted in the Treaty of Lahore a month later."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which final battle of the Second Anglo-Sikh War in February 1849 was popularly called the 'Battle of the Guns'?",
+    "options": [
+      "Battle of Ferozeshah",
+      "Battle of Gujrat",
+      "Battle of Chillianwala",
+      "Battle of Aliwal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lord Gough relied heavily on artillery at the Battle of Gujrat (21 February 1849), decisively ending Sikh sovereignty and leading to Punjab's annexation."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Maharaja Ranjit Singh, who unified the Sikh Empire in the early 19th century, belonged to which Sikh misl?",
+    "options": [
+      "Sukerchakia Misl",
+      "Ramgarhia Misl",
+      "Ahluwalia Misl",
+      "Bhangi Misl"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ranjit Singh inherited leadership of the Sukerchakia Misl from his father Maha Singh and went on to capture Lahore in 1799."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which Indian princely state was the very first to accept Lord Wellesley's Subsidiary Alliance in 1798?",
+    "options": [
+      "Tanjore",
+      "Hyderabad",
+      "Mysore",
+      "Awadh"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Nizam of Hyderabad signed the first Subsidiary Alliance treaty in September 1798, disbanding his French-trained contingent."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which princely state was the first to be annexed by Lord Dalhousie under the Doctrine of Lapse in 1848?",
+    "options": [
+      "Satara",
+      "Nagpur",
+      "Jhansi",
+      "Sambalpur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Satara was annexed in 1848 as the first application of the Doctrine of Lapse, followed by Jaitpur and Sambalpur (1849), Udaipur (1852), Jhansi (1853), and Nagpur (1854)."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "On what stated ground did Lord Dalhousie annex the Kingdom of Awadh in February 1856?",
+    "options": [
+      "Doctrine of Lapse",
+      "Non-payment of trade duties",
+      "Military rebellion against the British",
+      "Chronic misgovernance (maladministration)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Since Nawab Wajid Ali Shah had a natural heir, Dalhousie relied on James Outram's report citing misgovernance to annex Awadh in 1856."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which British general conquered Sindh in 1843 at the Battle of Miani, defeating the Talpur Amirs?",
+    "options": [
+      "Sir Colin Campbell",
+      "Sir Hugh Rose",
+      "Sir John Nicholson",
+      "Sir Charles Napier"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sir Charles Napier defeated the Amirs of Sindh at Miani and Dubbo in 1843, leading to Sindh's annexation under Governor-General Lord Ellenborough."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which treaty signed in 1816 concluded the Anglo-Nepalese (Gorkha) War and ceded Garhwal, Kumaon, and Shimla to the British?",
+    "options": [
+      "Treaty of Sagauli",
+      "Treaty of Lhasa",
+      "Treaty of Gandamak",
+      "Treaty of Yandabo"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Treaty of Sagauli (ratified March 1816) fixed Nepal's borders with British India and brought hill territories like Garhwal and Kumaon under Company control."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Under the Permanent Settlement of 1793, what fraction of the collected land revenue were zamindars required to deposit with the Company?",
+    "options": [
+      "One-half",
+      "Two-thirds",
+      "Ten-elevenths",
+      "Three-fourths"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zamindars kept only 1/11th of the fixed revenue for collection costs and profit, while remitting 10/11th to the East India Company."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "What was the 'Sunset Law' associated with the Permanent Settlement of Bengal?",
+    "options": [
+      "Zamindari estates were auctioned if revenue was not paid before sunset on the due date",
+      "Peasants had to finish harvesting before sunset",
+      "Courts stopped hearing revenue disputes after sunset",
+      "Land surveys could only be done between sunrise and sunset"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under the strict Sunset Law, any default past sunset on the specified payment day triggered immediate public auction of the zamindar's estate."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who were the primary architects associated with introducing the Ryotwari land revenue system in the Madras Presidency?",
+    "options": [
+      "Warren Hastings and Philip Francis",
+      "Lord Cornwallis and John Shore",
+      "Holt Mackenzie and Robert Bird",
+      "Thomas Munro and Alexander Read"
+    ],
+    "correctIndex": 3,
+    "explanation": "Captain Alexander Read first piloted the Ryotwari settlement in Baramahal (1792), and Sir Thomas Munro extended it across Madras as Governor."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "In which land revenue system was the settlement made directly with the village community (mahal) rather than individual peasants or zamindars?",
+    "options": [
+      "Izaredari System",
+      "Ryotwari System",
+      "Permanent Settlement",
+      "Mahalwari System"
+    ],
+    "correctIndex": 3,
+    "explanation": "Introduced in the North-Western Provinces, Punjab, and parts of Central India, the Mahalwari system treated the village or estate as a collective unit responsible for revenue."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which British official first conceptualized the Mahalwari system through the Regulation VII of 1822?",
+    "options": [
+      "Thomas Munro",
+      "William Bentinck",
+      "Holt Mackenzie",
+      "James Grant"
+    ],
+    "correctIndex": 2,
+    "explanation": "Holt Mackenzie drafted the minute that led to Regulation VII of 1822, laying the blueprint later streamlined by Robert Merttins Bird in 1833."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "In British India, roughly which percentage of total agricultural area was covered by the Ryotwari System?",
+    "options": [
+      "About 19%",
+      "About 51%",
+      "About 75%",
+      "About 30%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ryotwari covered roughly 51% of British India's cultivated area (Madras, Bombay, Assam), compared with Mahalwari (~30%) and Permanent Settlement (~19%)."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which system of five-year revenue farming, auctioning collection rights to the highest bidder, was introduced by Warren Hastings in 1772?",
+    "options": [
+      "Jagirdari System",
+      "Taluqdari System",
+      "Izaredari System",
+      "Ryotwari System"
+    ],
+    "correctIndex": 2,
+    "explanation": "Warren Hastings adopted the Izaredari (farming) system in 1772, leasing revenue collection rights to the highest bidder before later shifting to annual settlements."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who authored the classic two-volume critique 'The Economic History of India' detailing colonial deindustrialization and famines?",
+    "options": [
+      "Dadabhai Naoroji",
+      "Romesh Chunder Dutt",
+      "Mahadev Govind Ranade",
+      "Gopal Krishna Gokhale"
+    ],
+    "correctIndex": 1,
+    "explanation": "Former ICS officer R. C. Dutt published 'The Economic History of India' (1901–1903), building systematically upon the Drain of Wealth thesis."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "In which 1867 paper presented to the East India Association in London did Dadabhai Naoroji first outline his Drain of Wealth theory?",
+    "options": [
+      "England's Debt to India",
+      "Economic History of India",
+      "Wants and Means of India",
+      "Poverty of India"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dadabhai Naoroji first articulated the economic drain in 'England's Debt to India' on 2 May 1867, decades before publishing his 1901 book."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "In colonial economic history, what did the term 'Home Charges' refer to?",
+    "options": [
+      "Postal tariffs within the presidencies",
+      "Expenditure incurred in Britain by the Secretary of State on behalf of India",
+      "Domestic taxes levied on Indian households",
+      "Maintenance costs of municipal schools in India"
+    ],
+    "correctIndex": 1,
+    "explanation": "Home Charges covered British administrative expenses in London, pensions of retired officers, dividends to EIC shareholders, and interest on public debt paid out of Indian revenues."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Where and by whom was India's first successful modern cotton textile mill established in 1854?",
+    "options": [
+      "Ahmedabad, by Ranchhodlal Chhotalal",
+      "Bombay, by Cowasjee Nanabhai Davar",
+      "Kanpur, by Elgin Mills",
+      "Calcutta, by George Acland"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Bombay Spinning and Weaving Company started operations in 1854 under Parsi entrepreneur Cowasjee Nanabhai Davar."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "In 1855, India's first modern jute mill was set up at which town in Bengal?",
+    "options": [
+      "Dacca",
+      "Rishra",
+      "Serampore",
+      "Howrah"
+    ],
+    "correctIndex": 1,
+    "explanation": "George Acland established India's first jute mill at Rishra near Calcutta in 1855, initiating Bengal's major jute export industry."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "In which year was the Tata Iron and Steel Company (TISCO) founded at Sakchi (now Jamshedpur)?",
+    "options": [
+      "1899",
+      "1911",
+      "1907",
+      "1920"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jamsetji Tata's vision materialized in 1907 when TISCO was registered at Sakchi (renamed Jamshedpur), producing its first steel ingot in 1912."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Under which financing model were early Indian railways constructed by private British companies during the 1850s?",
+    "options": [
+      "Guaranteed Interest System",
+      "Public-Private Land Grant Only",
+      "Direct Imperial Bond Issue",
+      "Build-Operate-Transfer"
+    ],
+    "correctIndex": 0,
+    "explanation": "The colonial government guaranteed private British investors a fixed annual return of about 5% on capital, insulating them from losses at Indian taxpayers' expense."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which Famine Commission appointed in 1880 under Lord Lytton laid the foundation for the provincial Famine Codes?",
+    "options": [
+      "MacDonnell Commission",
+      "Lyall Commission",
+      "Campbell Commission",
+      "Strachey Commission"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chaired by Sir Richard Strachey, the 1880 Famine Commission recommended state relief duties, famine insurance funds, and formal Famine Codes."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "What was the 'Tinkathia' system enforced by European planters in Champaran, Bihar?",
+    "options": [
+      "Paying one-third of all grain harvests in cash",
+      "Working three days a month without wages on railway lines",
+      "Cultivating indigo on 3/20th of a peasant's landholding",
+      "Planting cotton on three acres per village"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Tinkathia, peasants had to devote three kathas out of every bigha (20 kathas) of their best land to indigo cultivation for European planters."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who led the Revolt of 1857 in Kanpur alongside Tatya Tope?",
+    "options": [
+      "Bakht Khan",
+      "Khan Bahadur Khan",
+      "Kunwar Singh",
+      "Nana Saheb"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nana Saheb (Dhondu Pant), the adopted son of Peshwa Baji Rao II whose pension was denied, led the uprising at Kanpur with Tatya Tope and Azimullah Khan."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which veteran leader commanded the rebels of Rohilkhand at Bareilly during the Revolt of 1857?",
+    "options": [
+      "Khan Bahadur Khan",
+      "Maulvi Ahmadullah",
+      "Maulvi Liaquat Ali",
+      "Shah Mal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Khan Bahadur Khan, grandson of the former Rohilla ruler Hafiz Rahmat Khan, declared himself Viceroy at Bareilly and organized the rebellion in Rohilkhand."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which charismatic leader of Faizabad led the 1857 rebels in Awadh and had a bounty of Rs. 50,000 placed on his head by the British?",
+    "options": [
+      "Rao Tula Ram",
+      "Begum Hazrat Mahal",
+      "Maulvi Ahmadullah Shah",
+      "Birjis Qadr"
+    ],
+    "correctIndex": 2,
+    "explanation": "Maulvi Ahmadullah Shah of Faizabad defeated British forces at Chinhat and became one of the most formidable rebel commanders until his betrayal in June 1858."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who led the rebel forces in Allahabad during the Revolt of 1857?",
+    "options": [
+      "Tatya Tope",
+      "Maniram Dewan",
+      "Maulvi Liaquat Ali",
+      "Nana Saheb"
+    ],
+    "correctIndex": 2,
+    "explanation": "Maulvi Liaquat Ali took control of Allahabad's Khusro Bagh and led the uprising there before Colonel James Neill recaptured the city."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which local peasant leader mobilized 84 villages around Baraut (Baghpat) against British rule during the Revolt of 1857?",
+    "options": [
+      "Devi Singh",
+      "Kadam Singh",
+      "Gonu",
+      "Shah Mal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shah Mal of Bijrol united the Jat peasantry of Baraut in western Uttar Pradesh and cut British communications between Delhi and Meerut."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which 1856 legislation required newly recruited Bengal Army sepoys to serve overseas when ordered, hurting orthodox religious beliefs?",
+    "options": [
+      "Religious Disabilities Act",
+      "Indian Army Reorganization Act",
+      "General Service Enlistment Act",
+      "Arms Act"
+    ],
+    "correctIndex": 2,
+    "explanation": "Passed by Lord Canning in 1856, the General Service Enlistment Act offended high-caste Hindu sepoys who viewed crossing the sea ('kala pani') as a loss of caste."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which British general recaptured Kanpur in late 1857 and finally lifted the Siege of Lucknow in March 1858?",
+    "options": [
+      "John Nicholson",
+      "Sir Hugh Rose",
+      "Sir Colin Campbell",
+      "Henry Havelock"
+    ],
+    "correctIndex": 2,
+    "explanation": "Commander-in-Chief Sir Colin Campbell systematically relieved the Lucknow residency and recovered Kanpur and Lucknow using heavy reinforcements from Britain."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Through which proclamation read at Allahabad on 1 November 1858 did the British Crown formally assume direct rule over India?",
+    "options": [
+      "Ilbert Proclamation",
+      "Azamgarh Proclamation",
+      "Queen Victoria's Proclamation",
+      "Treaty of Allahabad"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lord Canning read Queen Victoria's Proclamation at Allahabad Durbar on 1 November 1858, ending East India Company rule and creating the office of Viceroy."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Who was the official government-appointed historian who authored the authoritative volume 'Eighteen Fifty-Seven' on the revolt's centenary?",
+    "options": [
+      "Tara Chand",
+      "S. N. Sen",
+      "R. C. Majumdar",
+      "S. B. Chaudhuri"
+    ],
+    "correctIndex": 1,
+    "explanation": "Surendra Nath Sen wrote 'Eighteen Fifty-Seven' (1957), commissioned by the Government of India, taking a balanced view of the uprising."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which prominent Indian historian famously remarked that the Revolt of 1857 was 'neither first, nor national, nor a war of independence'?",
+    "options": [
+      "S. N. Sen",
+      "Bipan Chandra",
+      "R. C. Majumdar",
+      "V. D. Savarkar"
+    ],
+    "correctIndex": 2,
+    "explanation": "R. C. Majumdar argued that the 1857 revolt lacked pan-Indian national consciousness and coordinated planning across the subcontinent."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which earlier sepoy uprising of July 1806 against new uniform regulations (turbans and leather cockades) is often called the prelude to the Revolt of 1857?",
+    "options": [
+      "Ramosi Uprising",
+      "Vellore Mutiny",
+      "Barrackpore Mutiny",
+      "Sanyasi Rebellion"
+    ],
+    "correctIndex": 1,
+    "explanation": "On 10 July 1806, Indian sepoys at Vellore Fort rebelled against dress-code rules imposed by Sir John Cradock and briefly raised the flag of Tipu Sultan's family."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "The famous Santhal Hul (rebellion) of 1855–1856 in the Rajmahal Hills was led by which two brothers?",
+    "options": [
+      "Birsa and Gaya Munda",
+      "Sidhu and Kanhu Murmu",
+      "Digambar and Bishnu Biswas",
+      "Alluri and Gam Mallu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sidhu and Kanhu Murmu mobilized tens of thousands of Santhals against oppressive moneylenders, zamindars, and Company officials in Damin-i-Koh."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who led the Munda Ulgulan ('Great Tumult') of 1899–1900 in the Chotanagpur region of present-day Jharkhand?",
+    "options": [
+      "Sidhu Murmu",
+      "Buddho Bhagat",
+      "Birsa Munda",
+      "Tana Bhagat"
+    ],
+    "correctIndex": 2,
+    "explanation": "Birsa Munda mobilized tribal peasants against land alienation and the 'khuntkatti' breakdown, directly inspiring the Chotanagpur Tenancy Act of 1908."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which 1817 armed uprising in Odisha against British land revenue policies was led by Bakshi Jagabandhu?",
+    "options": [
+      "Ahom Revolt",
+      "Paika Rebellion",
+      "Khond Uprising",
+      "Kol Uprising"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Paikas, traditional landed militia of Odisha led by Bakshi Jagabandhu Bidyadhar, rose in 1817 against harsh taxation and loss of hereditary lands."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Who led the Kol Uprising of 1831–1832 in Chotanagpur against the transfer of tribal lands to outside moneylenders?",
+    "options": [
+      "Tirath Singh",
+      "Buddho Bhagat",
+      "Chakra Bisoi",
+      "Gomdhar Konwar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Buddho Bhagat spearheaded the Kol rebellion across Ranchi, Singhbhum, and Hazaribagh before British forces suppressed it."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which revolutionary tribal leader led the Rampa Rebellion of 1922–1924 in the Godavari agency hills of Andhra Pradesh?",
+    "options": [
+      "Gaidinliu",
+      "Kanai Dutta",
+      "Komaram Bheem",
+      "Alluri Sitarama Raju"
+    ],
+    "correctIndex": 3,
+    "explanation": "Inspired by Gandhi's ideals though adopting guerrilla tactics, Alluri Sitarama Raju protested the oppressive Madras Forest Act of 1882."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who wrote the famous Bengali play 'Nil Darpan' (1860) exposing the brutality of European indigo planters?",
+    "options": [
+      "Dinabandhu Mitra",
+      "Sarat Chandra Chattopadhyay",
+      "Michael Madhusudan Dutt",
+      "Bankim Chandra Chatterjee"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dinabandhu Mitra's play 'Nil Darpan' drew widespread attention to the Indigo Revolt of 1859–1860 and was translated into English by Michael Madhusudan Dutt."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "The Indigo Revolt of 1859–1860 in Nadia district of Bengal was spearheaded by which two local leaders?",
+    "options": [
+      "Sahajanand Saraswati and Karyanand Sharma",
+      "Shah Mal and Devi Singh",
+      "Digambar Biswas and Bishnu Biswas",
+      "Sidhu and Kanhu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Former indigo employees Digambar and Bishnu Biswas led peasants in Govindpur to refuse indigo sowing, winning legal and middle-class support."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "The Pabna Agrarian Leagues (1873–1876) in eastern Bengal led to the passage of which landmark piece of tenancy legislation?",
+    "options": [
+      "Bengal Tenancy Act of 1885",
+      "Chotanagpur Tenancy Act of 1908",
+      "Punjab Land Alienation Act of 1900",
+      "Deccan Agriculturists' Relief Act of 1879"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sustained peasant resistance against illegal rent enhancements in Pabna eventually prompted the colonial government to enact the Bengal Tenancy Act of 1885."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which 1921 agrarian and religious uprising took place in the Malabar region of Kerala during the Khilafat–Non-Cooperation phase?",
+    "options": [
+      "Tebhaga Movement",
+      "Eka Movement",
+      "Vaikom Satyagraha",
+      "Moplah (Mappila) Rebellion"
+    ],
+    "correctIndex": 3,
+    "explanation": "Triggered by tenancy grievances against landlords and the Khilafat agitation, the Mappila Rebellion broke out across southern Malabar in August 1921."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which 1928 peasant satyagraha in Gujarat earned Vallabhbhai Patel the honorific title 'Sardar'?",
+    "options": [
+      "Bardoli Satyagraha",
+      "Kheda Satyagraha",
+      "Champaran Satyagraha",
+      "Borsad Satyagraha"
+    ],
+    "correctIndex": 0,
+    "explanation": "Women of Bardoli bestowed the title 'Sardar' on Vallabhbhai Patel after he successfully led peasants against a steep 22% land revenue hike."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Where and under whose presidency was the All India Kisan Sabha (AIKS) founded in April 1936?",
+    "options": [
+      "Lucknow, Swami Sahajanand Saraswati",
+      "Faizpur, N. G. Ranga",
+      "Patna, Acharya Narendra Dev",
+      "Haripura, Indulal Yagnik"
+    ],
+    "correctIndex": 0,
+    "explanation": "Founded at the Lucknow session in 1936 with Swami Sahajanand Saraswati as president and N. G. Ranga as general secretary, AIKS unified India's peasant movements."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which precursor association to the Brahmo Samaj was founded by Raja Ram Mohan Roy in Calcutta in 1815?",
+    "options": [
+      "Tattvabodhini Sabha",
+      "Dharma Sabha",
+      "Paramahansa Mandali",
+      "Atmiya Sabha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Raja Ram Mohan Roy started the Atmiya Sabha ('Society of Friends') in 1815 to debate monotheistic reform and oppose idolatry and sati."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "In 1866, the Brahmo Samaj split into two factions: the Adi Brahmo Samaj led by Debendranath Tagore and which faction led by Keshab Chandra Sen?",
+    "options": [
+      "Sadharan Brahmo Samaj",
+      "Brahmo Samaj of India",
+      "Navavidhan Samaj",
+      "Prarthana Samaj"
+    ],
+    "correctIndex": 1,
+    "explanation": "Keshab Chandra Sen formed the Brahmo Samaj of India in 1866 to push bolder social reforms, while Tagore's conservative followers retained the name Adi Brahmo Samaj."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which faction split from Keshab Chandra Sen in 1878 after the Cooch Behar child marriage controversy?",
+    "options": [
+      "Sadharan Brahmo Samaj",
+      "Deccan Brahmo Samaj",
+      "Adi Brahmo Samaj",
+      "Tattvabodhini Sabha"
+    ],
+    "correctIndex": 0,
+    "explanation": "Leaders like Ananda Mohan Bose and Shibnath Shastri founded the Sadharan Brahmo Samaj in 1878 when Keshab arranged his minor daughter's marriage to the Maharaja of Cooch Behar."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Prarthana Samaj in Bombay in 1867?",
+    "options": [
+      "Atmaram Pandurang",
+      "Jyotirao Phule",
+      "Gopal Hari Deshmukh",
+      "Mahadev Govind Ranade"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dr. Atmaram Pandurang established the Prarthana Samaj in 1867; M. G. Ranade and R. G. Bhandarkar later became its most influential voices."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "What is the title of Swami Dayananda Saraswati's foundational text explaining Arya Samaj doctrines?",
+    "options": [
+      "Gulamgiri",
+      "Gita Rahasya",
+      "Gift to Monotheists",
+      "Satyarth Prakash"
+    ],
+    "correctIndex": 3,
+    "explanation": "Written in Hindi (first published 1875), 'Satyarth Prakash' ('The Light of Truth') sets out Dayananda's Vedic monotheism and social reform philosophy."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which leader of the Arya Samaj's conservative 'Gurukul' faction founded the Gurukul Kangri at Haridwar in 1902?",
+    "options": [
+      "Bhai Parmanand",
+      "Swami Shraddhanand",
+      "Lala Lajpat Rai",
+      "Lala Hansraj"
+    ],
+    "correctIndex": 1,
+    "explanation": "While Lala Hansraj championed modern English education via DAV colleges, Swami Shraddhanand (Munshi Ram) established Gurukul Kangri to revive ancient Vedic schooling."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "In which year did Swami Vivekananda formally establish the Ramakrishna Mission at Belur?",
+    "options": [
+      "1897",
+      "1886",
+      "1902",
+      "1893"
+    ],
+    "correctIndex": 0,
+    "explanation": "Swami Vivekananda founded the Ramakrishna Mission on 1 May 1897 to combine spiritual discipline with active humanitarian service."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Where did the Theosophical Society establish its international headquarters in India in 1882?",
+    "options": [
+      "Bombay",
+      "Adyar (Madras)",
+      "Benares",
+      "Calcutta"
+    ],
+    "correctIndex": 1,
+    "explanation": "Founded in New York in 1875 by Madame Blavatsky and Colonel Olcott, the Theosophical Society shifted its global headquarters to Adyar, Madras, in 1882."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who founded the orthodox 'Dharma Sabha' in Calcutta in 1830 to defend traditional Hindu practices and oppose the abolition of Sati?",
+    "options": [
+      "Raja Ram Mohan Roy",
+      "Debendranath Tagore",
+      "Radhakanta Deb",
+      "Ishwar Chandra Vidyasagar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Radhakanta Deb established the Dharma Sabha in 1830 to counter the Brahmo Samaj and petition against Bentinck's anti-Sati regulation."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which 19th-century Islamic revivalist movement in Bengal was founded by Haji Shariatullah to purify Islam of un-Islamic practices?",
+    "options": [
+      "Ahmadiyya Movement",
+      "Aligarh Movement",
+      "Faraizi Movement",
+      "Deoband Movement"
+    ],
+    "correctIndex": 2,
+    "explanation": "Haji Shariatullah launched the Faraizi Movement in East Bengal in 1818; under his son Dudu Miyan it also took on an anti-zamindar agrarian character."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which Islamic seminary was founded in 1866 by Muhammad Qasim Nanotvi and Rashid Ahmad Gangohi to train orthodox scholars?",
+    "options": [
+      "Darul Uloom Deoband",
+      "Jamia Millia Islamia",
+      "Nadwatul Ulama",
+      "Aligarh Muslim University"
+    ],
+    "correctIndex": 0,
+    "explanation": "Darul Uloom Deoband opened in Saharanpur district (UP) in 1866 as a revivalist, anti-British alternative to the pro-Western Aligarh Movement."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Who founded the Parsi religious reform association 'Rahnumai Mazdayasnan Sabha' in 1851?",
+    "options": [
+      "Madam Bhikaji Cama and M. G. Ranade",
+      "Dadabhai Naoroji, Nauroji Furdonji, and S. S. Bengalee",
+      "Dinshaw Wacha and Jamsetji Tata",
+      "Behramji Malabari and Pherozeshah Mehta"
+    ],
+    "correctIndex": 1,
+    "explanation": "Educated Parsis including Naoroji, Furdonji, and Bengalee launched the Rahnumai Mazdayasnan Sabha in 1851 with 'Rast Goftar' as its mouthpiece."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which social reformer from Kerala propagated the ideal 'One Caste, One Religion, One God for Mankind'?",
+    "options": [
+      "K. Kelappan",
+      "Periyar E. V. Ramasamy",
+      "Sahodaran Ayyappan",
+      "Sri Narayana Guru"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sri Narayana Guru challenged caste discrimination through the Aruvippuram consecration (1888) and the SNDP Yogam (1903)."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "The historic Vaikom Satyagraha (1924–1925) in Travancore was launched to secure what right?",
+    "options": [
+      "Right of women to vote in local panchayats",
+      "Access for lower-caste people to roads surrounding the Vaikom temple",
+      "Abolition of salt tax along the Malabar coast",
+      "Reduction of land revenue on coconut plantations"
+    ],
+    "correctIndex": 1,
+    "explanation": "Led by T. K. Madhavan, K. Kelappan, and supported by Gandhi and Periyar, Vaikom Satyagraha won the right for oppressed castes to use public temple roads."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which Travancore ruler issued the landmark Temple Entry Proclamation of 1936 opening state temples to all Hindus regardless of caste?",
+    "options": [
+      "Chithira Thirunal Balarama Varma",
+      "Swathi Thirunal",
+      "Ayilyam Thirunal",
+      "Marthanda Varma"
+    ],
+    "correctIndex": 0,
+    "explanation": "Advised by Diwan C. P. Ramaswami Iyer, Maharaja Chithira Thirunal issued the Temple Entry Proclamation in November 1936, hailed by Gandhi as a miracle."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which anti-Brahmin political party was formed in Madras in 1916–1917 by C. Natesa Mudaliar, T. M. Nair, and P. Theagaraya Chetty?",
+    "options": [
+      "Justice Party",
+      "Swaraj Party",
+      "Dravida Munnetra Kazhagam",
+      "Independent Labour Party"
+    ],
+    "correctIndex": 0,
+    "explanation": "Officially the South Indian Liberal Federation, the Justice Party formed the first elected ministry under Dyarchy in Madras Presidency in 1920."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which 1927 satyagraha led by Dr. B. R. Ambedkar asserted the right of oppressed castes to draw water from a public tank in Maharashtra?",
+    "options": [
+      "Mahad Satyagraha",
+      "Kalaram Temple Satyagraha",
+      "Guruvayur Satyagraha",
+      "Vaikom Satyagraha"
+    ],
+    "correctIndex": 0,
+    "explanation": "On 20 March 1927, Dr. Ambedkar led thousands at Mahad to drink water from the Chavdar Tank, affirming basic civic equality."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which pioneer educator opened India's first indigenous school for girls at Bhide Wada, Pune, in 1848?",
+    "options": [
+      "Anandibai Joshi",
+      "Tarabai Shinde",
+      "Pandita Ramabai",
+      "Savitribai Phule"
+    ],
+    "correctIndex": 3,
+    "explanation": "Working alongside her husband Jyotirao Phule, Savitribai Phule founded the Bhide Wada school in 1848 and is honored as India's first female teacher."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Who founded 'Sharada Sadan' in Bombay in 1889 to educate and shelter child widows?",
+    "options": [
+      "Pandita Ramabai",
+      "Margaret Cousins",
+      "Ramabai Ranade",
+      "Begum Rokeya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pandita Ramabai established Sharada Sadan ('Home of Learning') in 1889, later shifting it to Pune as a major center for women's empowerment."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "The Akali (Gurdwara Reform) Movement of the 1920s resulted in the passage of which law placing historic Sikh shrines under community control?",
+    "options": [
+      "Anand Marriage Act of 1909",
+      "Sikh Gurdwaras Act of 1925",
+      "Vernacular Religious Endowments Act",
+      "Punjab Land Alienation Act of 1900"
+    ],
+    "correctIndex": 1,
+    "explanation": "After peaceful protests led by the SGPC and Akali Dal, the Sikh Gurdwaras Act of 1925 transferred control of gurdwaras from corrupt mahants to elected Sikh bodies."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Under the Regulating Act of 1773, where was the first Supreme Court of Judicature established in 1774?",
+    "options": [
+      "Delhi",
+      "Calcutta",
+      "Bombay",
+      "Madras"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Supreme Court opened at Fort William, Calcutta, in 1774 with Sir Elijah Impey as its first Chief Justice."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which Act designated the Governor-General of Bengal as the 'Governor-General of India' and vested all civil and military powers in him?",
+    "options": [
+      "Charter Act of 1813",
+      "Charter Act of 1833",
+      "Charter Act of 1853",
+      "Pitt's India Act of 1784"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Charter Act of 1833 centralized legislative power in India and made Lord William Bentinck the first Governor-General of India."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which Charter Act first introduced an open competitive examination for recruitment to the Indian Civil Service?",
+    "options": [
+      "Charter Act of 1853",
+      "Charter Act of 1833",
+      "Indian Councils Act 1861",
+      "Government of India Act 1858"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Charter Act of 1853 ended Company patronage for civil service appointments; the Macaulay Committee of 1854 detailed the competitive exam rules."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who became the first Viceroy of British India following the passage of the Government of India Act 1858?",
+    "options": [
+      "Lord Dalhousie",
+      "Lord John Lawrence",
+      "Lord Canning",
+      "Lord Elgin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lord Canning, the last Governor-General appointed by the East India Company, became the first Viceroy under direct Crown rule in 1858."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which Act formally introduced the 'portfolio system' in the Viceroy's Executive Council and empowered the Viceroy to issue ordinances?",
+    "options": [
+      "Indian Councils Act of 1861",
+      "Indian Councils Act of 1909",
+      "Indian Councils Act of 1892",
+      "Government of India Act 1858"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Indian Councils Act of 1861 legalized Lord Canning's portfolio system and allowed six-month emergency ordinances without council assent."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Who was the first Indian to be appointed to the Viceroy's Executive Council under the Indian Councils Act of 1909?",
+    "options": [
+      "Dadabhai Naoroji",
+      "Satyendra Prasad Sinha",
+      "C. Sankaran Nair",
+      "Tej Bahadur Sapru"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sir Satyendra Prasad Sinha joined the Viceroy's Executive Council as Law Member in 1909, marking the highest executive post held by an Indian up to that point."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which constitutional Act introduced a bicameral central legislature (Council of State and Central Legislative Assembly) for the first time in India?",
+    "options": [
+      "Indian Councils Act 1909",
+      "Government of India Act 1919",
+      "Indian Councils Act 1892",
+      "Government of India Act 1935"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Montagu-Chelmsford Reforms (Act of 1919) replaced the Imperial Legislative Council with a two-house legislature and created the office of High Commissioner in London."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which Act provided for the establishment of the Federal Court of India (1937) and introduced Provincial Autonomy?",
+    "options": [
+      "Indian Independence Act 1947",
+      "Charter Act of 1853",
+      "Government of India Act 1919",
+      "Government of India Act 1935"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Government of India Act 1935 abolished provincial dyarchy, introduced provincial autonomy, separated Burma from India (1937), and set up the Federal Court."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Under the Government of India Act 1935, with whom did the residuary legislative powers rest?",
+    "options": [
+      "The British Parliament directly",
+      "The Federal Legislature",
+      "The Governor-General (Viceroy)",
+      "The Provincial Legislatures"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unlike independent India's Constitution (which grants residuary powers to Parliament), the 1935 Act vested residuary powers solely in the Governor-General."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "On which date did the Indian Independence Act 1947 receive the Royal Assent from King George VI?",
+    "options": [
+      "15 August 1947",
+      "3 June 1947",
+      "18 July 1947",
+      "26 July 1947"
+    ],
+    "correctIndex": 2,
+    "explanation": "Passed rapidly by the British Parliament under Prime Minister Clement Attlee, the Indian Independence Act received Royal Assent on 18 July 1947."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which acting Governor-General is remembered as the 'Liberator of the Indian Press' for repealing the Licensing Regulations of 1823?",
+    "options": [
+      "Lord Ripon",
+      "Lord William Bentinck",
+      "Sir Charles Metcalfe",
+      "Lord Auckland"
+    ],
+    "correctIndex": 2,
+    "explanation": "In 1835, Sir Charles Metcalfe enacted a liberal press law removing strict licensing rules, earning the lasting epithet 'Liberator of the Indian Press'."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which Governor-General abolished slavery in British India through Act V of 1843?",
+    "options": [
+      "Lord William Bentinck",
+      "Lord Ellenborough",
+      "Lord Dalhousie",
+      "Lord Hardinge I"
+    ],
+    "correctIndex": 1,
+    "explanation": "During Lord Ellenborough's tenure (1842–1844), the Indian Slavery Act of 1843 outlawed the legal recognition and enforcement of slavery."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which Viceroy initiated India's first non-synchronous population census in 1872 and was later assassinated at Port Blair?",
+    "options": [
+      "Lord Elgin I",
+      "Lord Mayo",
+      "Lord Northbrook",
+      "Lord Lytton"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lord Mayo launched the first census in 1872 and introduced financial decentralization before being assassinated by Sher Ali Afridi in the Andaman Islands."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Whose 1883 judicial reform bill seeking to allow Indian judges to try European accused sparked a fierce white backlash?",
+    "options": [
+      "Lord Dufferin (Tenancy Bill)",
+      "Lord Curzon (Universities Bill)",
+      "Lord Ripon (Ilbert Bill)",
+      "Lord Lytton (Arms Act)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Ilbert Bill, drafted by Law Member Courtenay Ilbert under Lord Ripon, aimed to remove racial disqualification of Indian magistrates, though protests forced a compromise."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "During which Viceroy's administration was the Indian National Congress founded in December 1885?",
+    "options": [
+      "Lord Elgin II",
+      "Lord Dufferin",
+      "Lord Ripon",
+      "Lord Lansdowne"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lord Dufferin served as Viceroy from 1884 to 1888 and famously dismissed the early Congress as representing only a 'microscopic minority'."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which 1893 boundary agreement demarcated the frontier between British India and Afghanistan during Lord Lansdowne's viceroyalty?",
+    "options": [
+      "Durand Line",
+      "Radcliffe Line",
+      "McMahon Line",
+      "Palk Line"
+    ],
+    "correctIndex": 0,
+    "explanation": "Negotiated by Sir Mortimer Durand and Amir Abdur Rahman Khan in 1893, the Durand Line separated British India's tribal areas from Afghanistan."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which landmark preservation law was enacted by Lord Curzon in 1904 to protect India's historic sites and ruins?",
+    "options": [
+      "Imperial Museums Act",
+      "Ancient Monuments Preservation Act",
+      "Archaeological Antiquities Act",
+      "Indian Heritage Trust Act"
+    ],
+    "correctIndex": 1,
+    "explanation": "Inspired by a deep interest in classical ruins, Curzon pushed the Ancient Monuments Preservation Act (1904) and revitalized the Archaeological Survey of India under John Marshall."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which 1917 policy statement by Secretary of State Edwin Montagu promised 'gradual development of self-governing institutions' in India?",
+    "options": [
+      "August Offer of 1940",
+      "Cripps Declaration of 1942",
+      "August Declaration of 1917",
+      "Deepavali Declaration of 1929"
+    ],
+    "correctIndex": 2,
+    "explanation": "Issued in the House of Commons on 20 August 1917, the Montagu Declaration committed Britain to the progressive realization of responsible government within the Empire."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which Viceroy oversaw the controversial Royal Commission on the Superior Civil Services (Lee Commission) and the Swaraj Party's entry into legislatures?",
+    "options": [
+      "Lord Chelmsford",
+      "Lord Willingdon",
+      "Lord Reading",
+      "Lord Irwin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lord Reading (1921–1926)—the only Jewish Viceroy of India—dealt with Chauri Chaura, the Swarajists, the Kakori conspiracy, and the Lee Commission."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which committee appointed in 1927 under Lord Irwin examined the constitutional relationship between British India and the princely states?",
+    "options": [
+      "Hartog Committee",
+      "Muddiman Committee",
+      "Whitley Commission",
+      "Butler Committee"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chaired by Sir Harcourt Butler, the Indian States Committee affirmed that paramountcy rested with the British Crown rather than any future democratic Indian government."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who served as the longest-tenured Viceroy of India (1936–1943), overseeing the August Offer, Cripps Mission, and Quit India Movement?",
+    "options": [
+      "Lord Irwin",
+      "Lord Wavell",
+      "Lord Willingdon",
+      "Lord Linlithgow"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lord Linlithgow held office for seven and a half years, presiding over the 1937 elections, WWII entry, the Quit India uprising, and the 1943 Bengal famine."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which 1940 announcement by Lord Linlithgow promised Dominion Status after World War II and an expanded Executive Council with more Indians?",
+    "options": [
+      "Wavell Plan",
+      "Deepavali Declaration",
+      "C. R. Formula",
+      "August Offer"
+    ],
+    "correctIndex": 3,
+    "explanation": "The August Offer (8 August 1940) proposed a post-war constituent body but effectively gave minorities a veto over constitutional changes, so Congress rejected it."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which 1945 conference convened by Viceroy Lord Wavell broke down over Jinnah's insistence that only the Muslim League could nominate Muslim council members?",
+    "options": [
+      "Poona Conference",
+      "Round Table Conference",
+      "Shimla Conference",
+      "Lahore Conference"
+    ],
+    "correctIndex": 2,
+    "explanation": "At the Shimla Conference (June–July 1945), the Wavell Plan collapsed because Congress refused to accept the League's claim to represent all Indian Muslims."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which British Prime Minister announced on 20 February 1947 that Britain would transfer power to Indian hands by June 1948?",
+    "options": [
+      "Neville Chamberlain",
+      "Clement Attlee",
+      "Winston Churchill",
+      "Ramsay MacDonald"
+    ],
+    "correctIndex": 1,
+    "explanation": "Labour Prime Minister Clement Attlee set the June 1948 deadline and appointed Lord Mountbatten to execute the transfer, later advancing it to August 1947."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which early political organization founded in 1876 by Surendranath Banerjee and Ananda Mohan Bose was the immediate predecessor of the INC?",
+    "options": [
+      "Landholders' Society",
+      "Poona Sarvajanik Sabha",
+      "British Indian Association",
+      "Indian Association"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Indian Association of Calcutta led nationwide agitations against lowering the ICS age limit and the Vernacular Press Act before merging into the Congress."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who became the first Muslim President of the Indian National Congress at its Madras session in 1887?",
+    "options": [
+      "Abul Kalam Azad",
+      "Rahimatullah Sayani",
+      "Badruddin Tyabji",
+      "Hakim Ajmal Khan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Badruddin Tyabji presided over the third INC session in Madras (1887), appealing for broad participation across religious communities."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who was the first European (British) President of the Indian National Congress, presiding at Allahabad in 1888?",
+    "options": [
+      "George Yule",
+      "Allan Octavian Hume",
+      "Henry Cotton",
+      "William Wedderburn"
+    ],
+    "correctIndex": 0,
+    "explanation": "Scottish merchant George Yule presided over the 1888 Allahabad session, becoming the first non-Indian to hold the INC presidency."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who was the first woman to serve as President of the Indian National Congress (at Calcutta, 1917)?",
+    "options": [
+      "Vijaya Lakshmi Pandit",
+      "Nellie Sengupta",
+      "Sarojini Naidu",
+      "Annie Besant"
+    ],
+    "correctIndex": 3,
+    "explanation": "Annie Besant became the first woman INC President in 1917; Sarojini Naidu later became the first Indian woman president in 1925."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "At which INC session was 'Vande Mataram' first sung publicly by Rabindranath Tagore?",
+    "options": [
+      "Calcutta Session, 1896",
+      "Surat Session, 1907",
+      "Calcutta Session, 1911",
+      "Banaras Session, 1905"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rabindranath Tagore sang Bankim Chandra Chatterjee's 'Vande Mataram' at the 1896 Calcutta session presided over by Rahimatullah Sayani."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "At which INC session in 1911 was 'Jana Gana Mana' sung for the very first time?",
+    "options": [
+      "Belgaum Session, 1924",
+      "Lucknow Session, 1916",
+      "Calcutta Session, 1911",
+      "Lahore Session, 1929"
+    ],
+    "correctIndex": 2,
+    "explanation": "Composed by Rabindranath Tagore, 'Jana Gana Mana' debuted at the Calcutta session on 27 December 1911 under president Bishan Narayan Dhar."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which session in 1924 was the only Indian National Congress session ever presided over by Mahatma Gandhi?",
+    "options": [
+      "Wardha",
+      "Tripuri",
+      "Karachi",
+      "Belgaum"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gandhi accepted the INC presidency just once, at the Belgaum (Belagavi) session in December 1924 in Karnataka."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "At which INC session in 1906 did Dadabhai Naoroji first declare 'Swaraj' (self-government) as the explicit political goal of the Congress?",
+    "options": [
+      "Banaras Session, 1905",
+      "Bombay Session, 1885",
+      "Calcutta Session, 1906",
+      "Surat Session, 1907"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dadabhai Naoroji calmed brewing tensions between Moderates and Extremists at Calcutta in 1906 by formally adopting 'Swaraj' as the Congress aim."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "On which date did the Partition of Bengal officially take effect in 1905, observed by nationalists as a day of mourning and Raksha Bandhan?",
+    "options": [
+      "12 December 1911",
+      "20 July 1905",
+      "16 October 1905",
+      "7 August 1905"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lord Curzon's partition took effect on 16 October 1905; Rabindranath Tagore urged citizens to tie rakhis symbolizing Bengal's unbroken unity."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Where was the All-India Muslim League founded on 30 December 1906?",
+    "options": [
+      "Lahore",
+      "Aligarh",
+      "Dacca (Dhaka)",
+      "Lucknow"
+    ],
+    "correctIndex": 2,
+    "explanation": "Meeting on the sidelines of the All India Muhammadan Educational Conference, Nawab Salimullah and Aga Khan led the founding of the Muslim League in Dhaka."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which secret revolutionary society in Maharashtra was founded by V. D. Savarkar in 1904 (growing out of Mitra Mela)?",
+    "options": [
+      "Bharat Mata Society",
+      "Ghadar Party",
+      "Abhinav Bharat Society",
+      "Anushilan Samiti"
+    ],
+    "correctIndex": 2,
+    "explanation": "Modeled on Mazzini's Young Italy, Abhinav Bharat operated both in Maharashtra and in London via India House."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which 1908 revolutionary attempt in Muzaffarpur involved throwing a bomb at a carriage believed to carry magistrate Douglas Kingsford?",
+    "options": [
+      "Muzaffarpur Conspiracy (Khudiram Bose and Prafulla Chaki)",
+      "Delhi Conspiracy (Rash Behari Bose)",
+      "Alipore Conspiracy (Aurobindo Ghosh)",
+      "Nasik Conspiracy (Anant Kanhere)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Teenaged revolutionaries Khudiram Bose and Prafulla Chaki mistakenly bombed the carriage of two British women; Bose was executed in August 1908."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which prominent lawyer successfully defended Aurobindo Ghosh during the Alipore Bomb Conspiracy Trial (1908–1909)?",
+    "options": [
+      "Bhulabhai Desai",
+      "Chittaranjan Das",
+      "Motilal Nehru",
+      "Tej Bahadur Sapru"
+    ],
+    "correctIndex": 1,
+    "explanation": "C. R. Das delivered a celebrated nine-day defense argument securing Aurobindo Ghosh's acquittal in the Alipore case."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who founded 'India House' in London in 1905 as a hub for Indian nationalist students and revolutionaries abroad?",
+    "options": [
+      "Shyamji Krishna Varma",
+      "Bhikaji Cama",
+      "Lala Har Dayal",
+      "Virendranath Chattopadhyaya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shyamji Krishna Varma opened India House in Highgate, London, and published the monthly journal 'The Indian Sociologist'."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which 1914 incident involved a Japanese steamship carrying 376 Indian passengers barred from disembarking in Vancouver, Canada?",
+    "options": [
+      "SS Rajputana crisis",
+      "Toshigawa incident",
+      "Komagata Maru incident",
+      "Budge Budge mutiny only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chartered by Baba Gurdit Singh, the Komagata Maru was turned back under discriminatory laws, and police clashed with passengers upon return to Budge Budge near Calcutta."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which Indian revolutionary survived a fierce gun battle against British police at Balasore, Odisha, in September 1915?",
+    "options": [
+      "Surya Sen",
+      "Rash Behari Bose",
+      "Sachindranath Sanyal",
+      "Bagha Jatin (Jatindranath Mukherjee)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Leading Jugantar during the Indo-German plot, Bagha Jatin fought bravely on the banks of the Buribalam River before dying of his wounds."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which two leaders spearheaded the separate Home Rule Leagues launched in India in 1916?",
+    "options": [
+      "Lala Lajpat Rai and Bipin Chandra Pal",
+      "Bal Gangadhar Tilak and Annie Besant",
+      "Mahatma Gandhi and Motilal Nehru",
+      "Gopal Krishna Gokhale and Annie Besant"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tilak launched his league in April 1916 covering Maharashtra, Karnataka, Central Provinces, and Berar; Annie Besant started hers in September 1916 for the rest of India."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who presided over the historic 1916 Lucknow Session of the INC that achieved the Lucknow Pact and reunited Moderates and Extremists?",
+    "options": [
+      "Ambica Charan Mazumdar",
+      "Annie Besant",
+      "Madan Mohan Malaviya",
+      "Surendranath Banerjee"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ambica Charan Mazumdar chaired the landmark Lucknow session that forged Congress–Muslim League unity and ended the nine-year split from Surat."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "On which date did Mahatma Gandhi return permanently to India from South Africa in 1915, now celebrated as Pravasi Bharatiya Divas?",
+    "options": [
+      "2 October 1915",
+      "15 August 1915",
+      "9 January 1915",
+      "12 March 1915"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gandhi landed at Apollo Bunder, Bombay, on 9 January 1915 after spending over two decades leading satyagraha struggles in South Africa."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which 1918 labor dispute marked Mahatma Gandhi's very first use of a fast unto death (hunger strike) in India?",
+    "options": [
+      "Bombay Textile Strike",
+      "Ahmedabad Mill Strike",
+      "Champaran Satyagraha",
+      "Kheda Satyagraha"
+    ],
+    "correctIndex": 1,
+    "explanation": "Supporting textile workers demanding a 35% plague bonus wage hike, Gandhi fasted in March 1918 until mill owners agreed to arbitration."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which 1918 campaign in Gujarat is regarded as Gandhi's first Non-Cooperation movement against revenue collection during crop failure?",
+    "options": [
+      "Kheda Satyagraha",
+      "Champaran Satyagraha",
+      "Bardoli Satyagraha",
+      "Ahmedabad Mill Strike"
+    ],
+    "correctIndex": 0,
+    "explanation": "With Vallabhbhai Patel and Indulal Yagnik as key organizers, Kheda peasants refused land tax payments until the government suspended collections for needy farmers."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "In protest against the Jallianwala Bagh Massacre (1919), which prestigious British honor did Rabindranath Tagore renounce?",
+    "options": [
+      "Victoria Cross",
+      "Order of the Indian Empire",
+      "Kaiser-i-Hind Medal",
+      "Knighthood"
+    ],
+    "correctIndex": 3,
+    "explanation": "On 31 May 1919, Tagore wrote a blistering letter to Viceroy Chelmsford returning his knighthood, stating badges of honor felt incongruous in humiliation."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Who assassinated Sir Michael O'Dwyer, the former Lieutenant Governor of Punjab during the 1919 massacre, in London in March 1940?",
+    "options": [
+      "Kartar Singh Sarabha",
+      "Udham Singh",
+      "Madan Lal Dhingra",
+      "Bhagat Singh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Udham Singh shot Michael O'Dwyer at Caxton Hall, London, on 13 March 1940, avenging the atrocities committed under martial law in Punjab."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which two brothers led the All-India Khilafat Movement formed in 1919 to protest the post-WWI treatment of the Ottoman Caliph?",
+    "options": [
+      "Abul Kalam and Ajmal Khan",
+      "Mohammad Ali and Shaukat Ali",
+      "Hasrat and Zafar Ali",
+      "Saifuddin and Bashir Kitchlew"
+    ],
+    "correctIndex": 1,
+    "explanation": "Supported by Gandhi and Congress, the Ali brothers forged the Khilafat–Non-Cooperation alliance symbolizing peak Hindu–Muslim unity in 1920–1922."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "At which special/annual Congress session in December 1920 was the Non-Cooperation Movement formally endorsed and the goal shifted to 'Swaraj by peaceful and legitimate means'?",
+    "options": [
+      "Nagpur Session, 1920",
+      "Calcutta Session, 1920 (Sept)",
+      "Ahmedabad Session, 1921",
+      "Gaya Session, 1922"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chaired by C. Vijayaraghavachariar, the December 1920 Nagpur session restructured the Congress with linguistic committees and a 15-member Working Committee."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who were the founding President and Secretary of the Swaraj Party established on 1 January 1923?",
+    "options": [
+      "Vallabhbhai Patel (President) and Rajendra Prasad (Secretary)",
+      "Motilal Nehru (President) and C. R. Das (Secretary)",
+      "C. R. Das (President) and Motilal Nehru (Secretary)",
+      "Vithalbhai Patel (President) and M. R. Jayakar (Secretary)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Opposing the boycott of legislative councils after Non-Cooperation ended, the 'Pro-Changers' formed the Congress-Khilafat Swaraj Party to wreck councils from within."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Who became the first elected Indian President (Speaker) of the Central Legislative Assembly in 1925?",
+    "options": [
+      "Madan Mohan Malaviya",
+      "Motilal Nehru",
+      "C. R. Das",
+      "Vithalbhai Patel"
+    ],
+    "correctIndex": 3,
+    "explanation": "Swarajist leader Vithalbhai Patel (elder brother of Sardar Patel) won the Assembly presidency in 1925, defending legislative independence with skill."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Where and in which year was the Hindustan Socialist Republican Association (HSRA) reorganized from the earlier HRA?",
+    "options": [
+      "Feroz Shah Kotla, Delhi, 1928",
+      "Lahore, 1926",
+      "Kanpur, 1924",
+      "Allahabad, 1929"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chandrashekhar Azad, Bhagat Singh, Sukhdev, and peers met at Feroz Shah Kotla in September 1928 to adopt socialism as the group's goal."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Alongside Bhagat Singh, which revolutionary threw harmless smoke bombs inside the Central Legislative Assembly in April 1929?",
+    "options": [
+      "Rajguru",
+      "Chandrashekhar Azad",
+      "Batukeshwar Dutt",
+      "Sukhdev"
+    ],
+    "correctIndex": 2,
+    "explanation": "On 8 April 1929, Bhagat Singh and Batukeshwar Dutt threw bombs to protest the Public Safety and Trade Disputes Bills, courting arrest to 'make the deaf hear'."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which young HSRA revolutionary died in Lahore jail in September 1929 after a 64-day hunger strike demanding dignity for political prisoners?",
+    "options": [
+      "Jatin Das",
+      "Roshan Singh",
+      "Ashfaqulla Khan",
+      "Shivaram Rajguru"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jatindra Nath Das's 64-day fast galvanized nationwide outrage against colonial prison conditions."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "On which date were Bhagat Singh, Rajguru, and Sukhdev executed in Lahore Central Jail?",
+    "options": [
+      "27 February 1931",
+      "19 December 1927",
+      "8 April 1929",
+      "23 March 1931"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sentenced to death in the Lahore Conspiracy Case (Saunders murder), the trio were hanged on 23 March 1931, observed annually as Shaheed Diwas."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who masterminded the daring Chittagong Armoury Raid on 18 April 1930 in Bengal?",
+    "options": [
+      "Pulin Bihari Das",
+      "Surya Sen ('Masterda')",
+      "Anant Singh",
+      "Rash Behari Bose"
+    ],
+    "correctIndex": 1,
+    "explanation": "Schoolteacher Surya Sen led a youth group including Pritilata Waddedar and Kalpana Dutta to capture the Chittagong armory and proclaim a provisional government."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "How many chosen followers accompanied Mahatma Gandhi when he set out from Sabarmati Ashram on the Dandi March on 12 March 1930?",
+    "options": [
+      "78",
+      "108",
+      "52",
+      "64"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gandhi walked roughly 240 miles over 24 days with 78 handpicked satyagrahis, symbolically breaking the salt law at Dandi on 6 April 1930."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who led the famous Salt Satyagraha march from Trichinopoly to Vedaranyam in Tamil Nadu in April 1930?",
+    "options": [
+      "K. Kelappan",
+      "T. Prakasam",
+      "C. Rajagopalachari",
+      "S. Satyamurti"
+    ],
+    "correctIndex": 2,
+    "explanation": "While K. Kelappan led the Payyannur march in Kerala, C. Rajagopalachari led the parallel Vedaranyam march in the Tamil-speaking south."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who led the non-violent 'Khudai Khidmatgars' (Red Shirts) movement in the North-West Frontier Province during the Civil Disobedience Movement?",
+    "options": [
+      "Muhammad Ali Jinnah",
+      "Sikandar Hayat Khan",
+      "Maulana Abul Kalam Azad",
+      "Khan Abdul Ghaffar Khan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Known as 'Frontier Gandhi' (Badshah Khan), Khan Abdul Ghaffar Khan organized Pathan volunteers pledged to strict non-violence."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which young Naga spiritual and political leader from Manipur opposed British rule during the Civil Disobedience era and was titled 'Rani' by Jawaharlal Nehru?",
+    "options": [
+      "Kanaklata Barua",
+      "Bhogeswari Phukanani",
+      "Rani Gaidinliu",
+      "Matangini Hazra"
+    ],
+    "correctIndex": 2,
+    "explanation": "Joining her cousin Haipou Jadonang's Heraka movement, Gaidinliu was jailed for life at age 16 in 1932 and freed only after independence in 1947."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which historic pact signed on 5 March 1931 suspended the Civil Disobedience Movement and led to Gandhi attending the Second Round Table Conference?",
+    "options": [
+      "Gandhi–Irwin Pact",
+      "Poona Pact",
+      "Lucknow Pact",
+      "Desai–Liaquat Pact"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under the Delhi/Gandhi–Irwin Pact, the government released non-violent political prisoners and allowed coastal villagers to make salt for personal use."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "At which historic INC session of March 1931 (presided by Vallabhbhai Patel) were resolutions on Fundamental Rights and National Economic Programme adopted?",
+    "options": [
+      "Lahore Session, 1929",
+      "Faizpur Session, 1936",
+      "Lucknow Session, 1936",
+      "Karachi Session, 1931"
+    ],
+    "correctIndex": 3,
+    "explanation": "Days after Bhagat Singh's execution, the Karachi session endorsed the Gandhi–Irwin Pact and drafted India's earliest socioeconomic rights blueprint."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Who were the two prominent Indian leaders who attended ALL THREE Round Table Conferences in London (1930–1932)?",
+    "options": [
+      "Jawaharlal Nehru and Muhammad Ali Jinnah",
+      "Sarojini Naidu and Madan Mohan Malaviya",
+      "Mahatma Gandhi and Dr. B. R. Ambedkar",
+      "Dr. B. R. Ambedkar and Tej Bahadur Sapru"
+    ],
+    "correctIndex": 3,
+    "explanation": "While Gandhi attended only the Second Round Table Conference, Ambedkar and Liberal leader Tej Bahadur Sapru participated in all three sessions."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which British Prime Minister announced the 'Communal Award' on 16 August 1932 granting separate electorates to the Depressed Classes?",
+    "options": [
+      "Winston Churchill",
+      "Ramsay MacDonald",
+      "Clement Attlee",
+      "Stanley Baldwin"
+    ],
+    "correctIndex": 1,
+    "explanation": "MacDonald's Communal Award prompted Gandhi's fast at Yerwada Jail, culminating in the Poona Pact with Dr. Ambedkar."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "In which year was the first Congress session ever held in a rural village (Faizpur, Maharashtra) under the presidency of Jawaharlal Nehru?",
+    "options": [
+      "1938",
+      "1936 (December)",
+      "1931",
+      "1940"
+    ],
+    "correctIndex": 1,
+    "explanation": "The December 1936 Faizpur session adopted an agrarian programme demanding rent reduction and abolition of feudal dues."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "At the 1939 Tripuri session of the INC, which Gandhi-backed candidate did Subhas Chandra Bose defeat to win re-election as president?",
+    "options": [
+      "Abul Kalam Azad",
+      "Rajendra Prasad",
+      "Pattabhi Sitaramayya",
+      "Jawaharlal Nehru"
+    ],
+    "correctIndex": 2,
+    "explanation": "Following Bose's victory and subsequent resignation over Working Committee disagreements, Dr. Rajendra Prasad assumed the Congress presidency."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who was chosen as the first Individual Satyagrahi by Mahatma Gandhi in October 1940, followed by Jawaharlal Nehru?",
+    "options": [
+      "C. Rajagopalachari",
+      "Acharya Vinoba Bhave",
+      "Kripalani",
+      "Vallabhbhai Patel"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rejecting the August Offer, Gandhi launched limited Individual Satyagraha at Paunar with Vinoba Bhave delivering the first anti-war pledge."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "What famous call did Mahatma Gandhi give to the nation during his speech at Gowalia Tank Maidan on 8 August 1942?",
+    "options": [
+      "Purna Swaraj",
+      "Inquilab Zindabad",
+      "Dilli Chalo",
+      "Do or Die"
+    ],
+    "correctIndex": 3,
+    "explanation": "Launching Quit India, Gandhi declared: 'Here is a mantra, a short one... Do or Die. We shall either free India or die in the attempt.'"
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "During the Quit India Movement of 1942, who operated the secret underground Congress Radio from Bombay?",
+    "options": [
+      "Aruna Asaf Ali",
+      "Sucheta Kripalani",
+      "Kalpana Dutta",
+      "Usha Mehta"
+    ],
+    "correctIndex": 3,
+    "explanation": "Student activist Usha Mehta and associates kept broadcasting news and Gandhi's messages across western India until police tracked them down in November 1942."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which parallel local government formed during the 1942 Quit India Movement lasted the longest (until 1945) under Nana Patil in Maharashtra?",
+    "options": [
+      "Prati Sarkar of Satara",
+      "Azad Sarkar of Talcher",
+      "Jatiya Sarkar of Tamluk",
+      "Chittu Pandey's government of Ballia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Satara's Prati Sarkar operated underground people's courts (nyayadan mandals) and village libraries, enduring longer than Ballia or Tamluk."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who originally formed the first Indian National Army (Azad Hind Fauj) in Malaya in 1942 before its revival under Subhas Chandra Bose?",
+    "options": [
+      "Captain Mohan Singh",
+      "Shah Nawaz Khan",
+      "Rash Behari Bose",
+      "Prem Kumar Sahgal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Captain Mohan Singh raised the initial INA from Indian prisoners of war in early 1942; Rash Behari Bose later handed the leadership of the Indian Independence League and INA to Netaji in 1943."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "What names did Subhas Chandra Bose give to the Andaman and Nicobar Islands after Japan transferred nominal administration to Azad Hind in late 1943?",
+    "options": [
+      "Shaheed and Swaraj Islands",
+      "Azad and Hind Islands",
+      "Mukti and Kranti Islands",
+      "Netaji and Bharat Islands"
+    ],
+    "correctIndex": 0,
+    "explanation": "Visiting Port Blair in December 1943, Subhas Chandra Bose renamed Andaman as Shaheed Dweep and Nicobar as Swaraj Dweep."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who commanded the all-women 'Rani of Jhansi Regiment' of the Indian National Army?",
+    "options": [
+      "Captain Lakshmi Sahgal (Swaminathan)",
+      "Aruna Asaf Ali",
+      "Durgabai Deshmukh",
+      "Pritilata Waddedar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dr. Lakshmi Swaminathan (later Sahgal), a physician in Singapore, raised and commanded the combat women's regiment named after Rani Lakshmibai."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which three British cabinet ministers comprised the Cabinet Mission sent to India in March 1946?",
+    "options": [
+      "Lord Mountbatten, Clement Attlee, and Sir Stafford Cripps",
+      "John Simon, Clement Attlee, and A. V. Alexander",
+      "Lord Pethick-Lawrence, Sir Stafford Cripps, and A. V. Alexander",
+      "Lord Wavell, Lord Pethick-Lawrence, and Cyril Radcliffe"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Cabinet Mission rejected a sovereign Pakistan but proposed a loose three-tier Indian Union alongside a Constituent Assembly."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Aboard which training ship in Bombay did the Royal Indian Navy (RIN) Mutiny erupt in February 1946?",
+    "options": [
+      "HMIS Talwar",
+      "HMIS Vikrant",
+      "HMIS Sutlej",
+      "HMIS Hindustan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ratings aboard HMIS Talwar struck on 18 February 1946 against bad food and racial discrimination, quickly spreading across 78 ships and shore establishments."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which British jurist chaired the two Boundary Commissions that demarcated the borders of Punjab and Bengal during Partition in 1947?",
+    "options": [
+      "Sir Henry McMahon",
+      "Lord Ismay",
+      "Sir Cyril Radcliffe",
+      "Sir Mortimer Durand"
+    ],
+    "correctIndex": 2,
+    "explanation": "Having never previously visited India, Sir Cyril Radcliffe drew the Punjab and Bengal boundaries in just five weeks."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "What was the code name of the September 1948 police action by the Indian Army that integrated the princely state of Hyderabad into India?",
+    "options": [
+      "Operation Meghdoot",
+      "Operation Polo",
+      "Operation Vijay",
+      "Operation Cactus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lasting five days from 13 to 17 September 1948, Operation Polo ended the Nizam's holdout and integrated Hyderabad into the Indian Union."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who served as the provisional President of India's Constituent Assembly at its very first sitting on 9 December 1946?",
+    "options": [
+      "Dr. Rajendra Prasad",
+      "Jawaharlal Nehru",
+      "Dr. Sachchidananda Sinha",
+      "Dr. B. R. Ambedkar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Following French practice, the oldest member, Dr. Sachchidananda Sinha, opened the Constituent Assembly before Dr. Rajendra Prasad was elected permanent president two days later."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who launched 'Hicky's Bengal Gazette' in Calcutta in 1780, India's first printed newspaper?",
+    "options": [
+      "William Bolts",
+      "James Silk Buckingham",
+      "Raja Ram Mohan Roy",
+      "James Augustus Hicky"
+    ],
+    "correctIndex": 3,
+    "explanation": "An Irish printer, James Augustus Hicky started the weekly English paper in January 1780; its fierce criticism of Warren Hastings led to its seizure in 1782."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which Bengali newspaper switched overnight into an English-language daily in 1878 to evade the Vernacular Press Act?",
+    "options": [
+      "Hindu Patriot",
+      "Amrita Bazar Patrika",
+      "Bangadarshan",
+      "Som Prakash"
+    ],
+    "correctIndex": 1,
+    "explanation": "Published by Sisir Kumar and Motilal Ghosh, Amrita Bazar Patrika cleverly circumvented Lytton's 'Gagging Act' by converting entirely to English overnight."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Bal Gangadhar Tilak edited 'Kesari' in Marathi and which companion newspaper in English?",
+    "options": [
+      "Young India",
+      "The Hindu",
+      "Mahratta",
+      "New India"
+    ],
+    "correctIndex": 2,
+    "explanation": "Launched in 1881 with Gopal Ganesh Agarkar, 'Kesari' addressed Marathi readers while 'Mahratta' carried nationalist arguments to an English-reading audience."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who founded the nationalist Urdu weekly 'Al-Hilal' in 1912 to mobilize Indian Muslims for the freedom struggle?",
+    "options": [
+      "Maulana Abul Kalam Azad",
+      "Hasrat Mohani",
+      "Sir Syed Ahmad Khan",
+      "Maulana Mohammad Ali"
+    ],
+    "correctIndex": 0,
+    "explanation": "At age 24, Abul Kalam Azad started 'Al-Hilal' from Calcutta; when the government suppressed it in 1914, he launched 'Al-Balagh'."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which pair of newspapers did Annie Besant launch in Madras to spread Home Rule ideas?",
+    "options": [
+      "Comrade and Hamdard",
+      "New India and Commonweal",
+      "Young India and Harijan",
+      "Bande Mataram and Sandhya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Annie Besant used the daily 'New India' and the weekly 'Commonweal' to press for Indian self-government during World War I."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which Marathi fortnightly newspaper was started by Dr. B. R. Ambedkar in January 1920 with assistance from Shahu Maharaj of Kolhapur?",
+    "options": [
+      "Prabuddha Bharat",
+      "Bahishkrit Bharat",
+      "Mooknayak",
+      "Janata"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Mooknayak' ('Leader of the Voiceless') marked Dr. Ambedkar's entry into nationalist and anti-caste journalism."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which foundational booklet did Mahatma Gandhi write in Gujarati aboard a ship in 1909 critiquing modern Western civilization and outlining Swaraj?",
+    "options": [
+      "Hind Swaraj",
+      "My Experiments with Truth",
+      "India of My Dreams",
+      "Unto This Last"
+    ],
+    "correctIndex": 0,
+    "explanation": "Written in dialogue form aboard the SS Kildonan Castle, 'Hind Swaraj' championed passive resistance and village-centered self-rule."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who composed the monumental Marathi treatise 'Gita Rahasya' while imprisoned in Mandalay Jail (1908–1914)?",
+    "options": [
+      "Aurobindo Ghosh",
+      "Vinoba Bhave",
+      "Mahadev Govind Ranade",
+      "Bal Gangadhar Tilak"
+    ],
+    "correctIndex": 3,
+    "explanation": "In 'Gita Rahasya', Tilak interpreted the Bhagavad Gita as a call to selfless action ('Karma Yoga') rather than renunciation."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which 1882 Bengali novel by Bankim Chandra Chatterjee, set against the Sanyasi Rebellion, contains the song 'Vande Mataram'?",
+    "options": [
+      "Anandamath",
+      "Kapalkundala",
+      "Durgeshnandini",
+      "Gora"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Anandamath' inspired generations of freedom fighters, and 'Vande Mataram' became the emotional rallying hymn of the Swadeshi era."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who wrote the autobiography 'A Nation in Making', chronicling the rise of early constitutional nationalism in India?",
+    "options": [
+      "Lala Lajpat Rai",
+      "Surendranath Banerjee",
+      "Dadabhai Naoroji",
+      "Bipin Chandra Pal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Published in 1925, Surendranath Banerjee's memoir reflects half a century of moderate nationalist politics and civil service agitation."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which influential book by Jyotirao Phule (1873) was dedicated to the abolitionist movement against slavery in the United States?",
+    "options": [
+      "Sarvajanik Satyadharma",
+      "Annihilation of Caste",
+      "Shetkaryacha Asud",
+      "Gulamgiri"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jyotirao Phule drew a direct parallel between Black slavery in America and caste subjugation in India in 'Gulamgiri' ('Slavery')."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who wrote the 1946 book 'India Divided', presenting a detailed historical and political critique of the proposed Partition of India?",
+    "options": [
+      "V. P. Menon",
+      "Jawaharlal Nehru",
+      "Maulana Abul Kalam Azad",
+      "Dr. Rajendra Prasad"
+    ],
+    "correctIndex": 3,
+    "explanation": "Authored by future first President Dr. Rajendra Prasad while imprisoned during the Quit India era, 'India Divided' carefully examined arguments surrounding Pakistan and partition."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "In which fort prison did Jawaharlal Nehru write 'The Discovery of India' between 1942 and 1945?",
+    "options": [
+      "Cellular Jail",
+      "Naini Central Jail",
+      "Yerwada Jail",
+      "Ahmednagar Fort"
+    ],
+    "correctIndex": 3,
+    "explanation": "Detained after the August 1942 Quit India resolution, Nehru drafted 'The Discovery of India' during his confinement at Ahmednagar Fort."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which Urdu poet originally coined the famous slogan 'Inquilab Zindabad', later popularized by Bhagat Singh?",
+    "options": [
+      "Muhammad Iqbal",
+      "Ram Prasad Bismil",
+      "Hasrat Mohani",
+      "Bismil Azimabadi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Freedom fighter and poet Maulana Hasrat Mohani coined 'Inquilab Zindabad' ('Long Live the Revolution') in 1921."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Who composed the famous patriotic poem 'Sarfaroshi Ki Tamanna Ab Hamare Dil Mein Hai' associated with the Kakori revolutionaries?",
+    "options": [
+      "Josh Malihabadi",
+      "Ashfaqulla Khan",
+      "Ram Prasad Bismil",
+      "Bismil Azimabadi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Written in 1921 by Patna poet Bismil Azimabadi, the verse was immortalized by Ram Prasad Bismil and his fellow revolutionaries."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Who first addressed Mahatma Gandhi as 'Father of the Nation' in a radio broadcast from Singapore on 6 July 1944?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Sarojini Naidu",
+      "Rabindranath Tagore",
+      "Subhas Chandra Bose"
+    ],
+    "correctIndex": 3,
+    "explanation": "Despite ideological differences, Bose respectfully addressed Gandhi as 'Father of our Nation' while seeking blessings for the INA's campaign."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which British education document of 1854 is widely hailed as the 'Magna Carta of English Education in India'?",
+    "options": [
+      "Hunter Commission Report",
+      "Macaulay's Minute",
+      "Sadler Commission Report",
+      "Wood's Despatch"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sir Charles Wood's Despatch proposed universities in Calcutta, Bombay, and Madras, teacher training, female education, and grants-in-aid."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Which British official founded the Asiatic Society of Bengal at Calcutta in 1784 to study Oriental languages and antiquity?",
+    "options": [
+      "Sir William Jones",
+      "Charles Wilkins",
+      "Jonathan Duncan",
+      "Warren Hastings"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sir William Jones's Asiatic Society pioneered modern Indological research, translating classics like Kalidasa's 'Shakuntala' into English."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Who founded the Sanskrit College at Banaras in 1791 to preserve Hindu law and philosophy?",
+    "options": [
+      "Warren Hastings",
+      "Jonathan Duncan",
+      "Lord Wellesley",
+      "H. T. Prinsep"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jonathan Duncan, the British Resident at Benares, established the Sanskrit College in 1791, a decade after Hastings opened the Calcutta Madrasah (1781)."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Which college did Lord Wellesley set up in Calcutta in 1800 to train newly arrived East India Company civil servants in Indian languages and customs?",
+    "options": [
+      "Elphinstone College",
+      "Hindu College",
+      "Presidency College",
+      "Fort William College"
+    ],
+    "correctIndex": 3,
+    "explanation": "Wellesley founded Fort William College in 1800; though scaled back by the Company directors in favor of Haileybury, it spurred modern prose in Bengali and Hindustani."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which 1882 commission appointed by Lord Ripon focused primarily on reviewing and expanding primary and secondary education in India?",
+    "options": [
+      "Sargent Plan",
+      "Hartog Committee",
+      "Hunter Commission",
+      "Raleigh Commission"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chaired by Sir William Hunter, the Indian Education Commission of 1882 recommended transferring primary school management to local municipal and district boards."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "hard",
+    "questionText": "Which 1937 educational blueprint, chaired by Dr. Zakir Husain, elaborated Mahatma Gandhi's vision of 'Nai Talim' (basic craft-centered education)?",
+    "options": [
+      "Sadler Commission",
+      "Sargent Plan of 1944",
+      "Hartog Committee",
+      "Wardha Scheme of Basic Education"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adopted at the All-India National Education Conference at Wardha, the scheme proposed free compulsory mother-tongue schooling integrated with productive handicrafts."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "medium",
+    "questionText": "Who founded the Archaeological Survey of India (ASI) in 1861 and served as its first Director-General?",
+    "options": [
+      "James Prinsep",
+      "Mortimer Wheeler",
+      "John Marshall",
+      "Alexander Cunningham"
+    ],
+    "correctIndex": 3,
+    "explanation": "Army engineer Alexander Cunningham systematically surveyed Buddhist and ancient North Indian sites, laying the foundation of Indian archaeology."
+  },
+  {
+    "topicId": "modern-history",
+    "difficulty": "easy",
+    "questionText": "Why was 26 January specifically chosen as the date for the commencement of the Indian Constitution (Republic Day) in 1950?",
+    "options": [
+      "The British Parliament passed the Independence Act on that day",
+      "The Constituent Assembly held its first sitting on that day",
+      "To commemorate the 1930 Purna Swaraj Day pledge",
+      "It was Mahatma Gandhi's birth date"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because Congress had celebrated 26 January 1930 as the first Independence (Purna Swaraj) Day following the Lahore Session, the Constitution was enacted on 26 January 1950."
+  }
+]

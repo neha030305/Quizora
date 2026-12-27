@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which planet in our Solar System is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Mercury",
+      "Venus",
+      "Earth"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mercury orbits closest to the Sun at an average distance of about 58 million km (0.39 AU)."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which planet is famous for its prominent system of icy rings?",
+    "options": [
+      "Uranus",
+      "Jupiter",
+      "Saturn",
+      "Neptune"
+    ],
+    "correctIndex": 2,
+    "explanation": "Saturn possesses the brightest and most extensive ring system in the Solar System, composed mostly of water ice and rocky debris."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which planet rotates on its side with an axial tilt of about 98 degrees?",
+    "options": [
+      "Saturn",
+      "Venus",
+      "Uranus",
+      "Neptune"
+    ],
+    "correctIndex": 2,
+    "explanation": "Uranus has an extreme axial tilt of 97.8 degrees, causing it to roll around the Sun on its side with decades-long polar seasons."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which planet is the farthest known major planet from the Sun?",
+    "options": [
+      "Saturn",
+      "Neptune",
+      "Pluto",
+      "Uranus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Neptune is the eighth and outermost major planet, orbiting at an average distance of about 30 AU from the Sun."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What is the name of the largest volcano in the Solar System, located on Mars?",
+    "options": [
+      "Maxwell Montes",
+      "Mauna Kea",
+      "Olympus Mons",
+      "Tharsis Tholus"
+    ],
+    "correctIndex": 2,
+    "explanation": "Olympus Mons on Mars is a shield volcano standing roughly 21.9 km high—nearly three times the height of Mount Everest."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which massive storm on Jupiter has persisted for centuries?",
+    "options": [
+      "Equatorial Vortex",
+      "Great Dark Spot",
+      "Great Red Spot",
+      "Hexagon Storm"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Great Red Spot is a persistent high-pressure anticyclonic storm in Jupiter's southern hemisphere larger than Earth."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which is the largest moon in the Solar System?",
+    "options": [
+      "Titan",
+      "Ganymede",
+      "Europa",
+      "Callisto"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ganymede, a Galilean moon of Jupiter, has a diameter of 5,268 km—making it larger than the planet Mercury."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which planet has the two small moons Phobos and Deimos?",
+    "options": [
+      "Mars",
+      "Mercury",
+      "Neptune",
+      "Venus"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mars is orbited by two irregularly shaped moons, Phobos and Deimos, which are thought to be captured asteroids or impact debris."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Where is the main Asteroid Belt located?",
+    "options": [
+      "Beyond Neptune",
+      "Between Mars and Jupiter",
+      "Between Jupiter and Saturn",
+      "Between Earth and Mars"
+    ],
+    "correctIndex": 1,
+    "explanation": "The main Asteroid Belt lies roughly 2.2 to 3.2 AU from the Sun, between the orbits of Mars and Jupiter."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which moon of Saturn is well known for its thick nitrogen-rich atmosphere?",
+    "options": [
+      "Titan",
+      "Rhea",
+      "Enceladus",
+      "Mimas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Titan is the only moon in the Solar System with a substantial atmosphere and liquid hydrocarbon lakes and rivers on its surface."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which dwarf planet lies in the main Asteroid Belt?",
+    "options": [
+      "Eris",
+      "Makemake",
+      "Pluto",
+      "Ceres"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ceres is the largest object in the Asteroid Belt and the only dwarf planet located in the inner Solar System."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which planet is known for spinning backward (retrograde rotation) relative to most planets?",
+    "options": [
+      "Jupiter",
+      "Mercury",
+      "Venus",
+      "Mars"
+    ],
+    "correctIndex": 2,
+    "explanation": "Venus rotates clockwise (east to west) when viewed from above the Sun's north pole, so the Sun rises in the west and sets in the east."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which planet is the densest in our Solar System?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Venus",
+      "Earth"
+    ],
+    "correctIndex": 3,
+    "explanation": "Earth has an average density of about 5.51 g/cm³, slightly higher than Mercury, making it the densest planet in the Solar System."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What is a space rock called once it survives passage through Earth's atmosphere and lands on the ground?",
+    "options": [
+      "Meteorite",
+      "Meteor",
+      "Meteoroid",
+      "Bolide"
+    ],
+    "correctIndex": 0,
+    "explanation": "A meteoroid travels in space, becomes a meteor (shooting star) while burning in the atmosphere, and is called a meteorite if it hits the surface."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which planet has the shortest day (fastest rotation on its axis)?",
+    "options": [
+      "Saturn",
+      "Neptune",
+      "Jupiter",
+      "Mercury"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jupiter completes one full rotation in just under 10 hours (about 9 hours 55 minutes), giving it a noticeably flattened shape."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which famous periodic comet returns to the inner Solar System approximately every 75 to 76 years?",
+    "options": [
+      "Comet Encke",
+      "Halley's Comet",
+      "Comet Neowise",
+      "Hale-Bopp"
+    ],
+    "correctIndex": 1,
+    "explanation": "Halley's Comet is the best-known short-period comet, last seen in 1986 and expected to return in 2061."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which moon of Jupiter is the most volcanically active body in the Solar System?",
+    "options": [
+      "Io",
+      "Callisto",
+      "Ganymede",
+      "Europa"
+    ],
+    "correctIndex": 0,
+    "explanation": "Io experiences intense tidal flexing from Jupiter and neighboring moons, driving hundreds of active volcanoes across its sulfurous surface."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which planet was reclassified by the IAU from a major planet to a dwarf planet in 2006?",
+    "options": [
+      "Sedna",
+      "Pluto",
+      "Ceres",
+      "Eris"
+    ],
+    "correctIndex": 1,
+    "explanation": "In 2006, the International Astronomical Union reclassified Pluto as a dwarf planet because it has not cleared its orbital neighborhood."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which planet has the lowest average density, even lower than liquid water?",
+    "options": [
+      "Jupiter",
+      "Uranus",
+      "Neptune",
+      "Saturn"
+    ],
+    "correctIndex": 3,
+    "explanation": "Saturn's average density is roughly 0.687 g/cm³, less than water's 1 g/cm³, due to its composition of hydrogen and helium."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which Saturnian moon erupts geysers of water ice from its south polar region?",
+    "options": [
+      "Enceladus",
+      "Titan",
+      "Iapetus",
+      "Tethys"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cassini observed plumes of water vapor and ice shooting from tiger-stripe fractures near Enceladus's south pole, feeding Saturn's E ring."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the name of the icy region beyond Neptune that contains Pluto and many short-period comets?",
+    "options": [
+      "Kuiper Belt",
+      "Oort Cloud",
+      "Asteroid Belt",
+      "Van Allen Belt"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Kuiper Belt extends roughly from 30 to 50 AU from the Sun and hosts icy bodies including Pluto, Haumea, Makemake, and Arrokoth."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which planet has a day (sidereal rotation period) longer than its year (orbital period)?",
+    "options": [
+      "Venus",
+      "Uranus",
+      "Mercury",
+      "Mars"
+    ],
+    "correctIndex": 0,
+    "explanation": "Venus takes about 243 Earth days to rotate once on its axis, compared to only about 225 Earth days to orbit the Sun."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which icy moon of Jupiter is strongly suspected of harboring a vast liquid saltwater ocean beneath its crust?",
+    "options": [
+      "Io",
+      "Amalthea",
+      "Europa",
+      "Metis"
+    ],
+    "correctIndex": 2,
+    "explanation": "Europa's smooth, young icy surface and induced magnetic field point to a global subsurface ocean warmed by tidal heating."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which canyon system on Mars stretches more than 4,000 km long?",
+    "options": [
+      "Hellas Planitia",
+      "Valles Marineris",
+      "Noctis Labyrinthus",
+      "Argyre Basin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Valles Marineris is a colossal tectonic canyon system running along the Martian equator, up to 7 km deep and 200 km wide."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which is the largest moon of Neptune, known for orbiting in a retrograde direction?",
+    "options": [
+      "Triton",
+      "Nereid",
+      "Proteus",
+      "Charon"
+    ],
+    "correctIndex": 0,
+    "explanation": "Triton orbits Neptune backward compared to the planet's rotation, suggesting it is a captured Kuiper Belt object."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which planet exhibits a persistent six-sided hexagonal jet stream around its north pole?",
+    "options": [
+      "Uranus",
+      "Neptune",
+      "Saturn",
+      "Jupiter"
+    ],
+    "correctIndex": 2,
+    "explanation": "Saturn's north polar hexagon is a massive wave pattern about 29,000 km wide discovered by Voyager and studied closely by Cassini."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the name of the huge comet-shrouding spherical shell thought to lie at the outermost edge of the Solar System?",
+    "options": [
+      "Scattered Disc",
+      "Heliosheath",
+      "Oort Cloud",
+      "Kuiper Belt"
+    ],
+    "correctIndex": 2,
+    "explanation": "The theoretical Oort Cloud extends tens of thousands of AU from the Sun and is believed to be the source of long-period comets."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which comet collided with Jupiter in July 1994, leaving dark impact scars across its clouds?",
+    "options": [
+      "Hale-Bopp",
+      "Hyakutake",
+      "Shoemaker-Levy 9",
+      "Swift-Tuttle"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tidally torn into over 20 fragments by Jupiter's gravity, Comet Shoemaker-Levy 9 provided the first direct observation of an extraterrestrial planetary collision."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which dwarf planet is famous for its elongated, football-like shape and rapid 4-hour rotation?",
+    "options": [
+      "Ceres",
+      "Eris",
+      "Haumea",
+      "Makemake"
+    ],
+    "correctIndex": 2,
+    "explanation": "Haumea rotates so fast that it is stretched into a triaxial ellipsoid; it also possesses a ring system and two moons."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which planet currently holds the highest number of officially confirmed natural satellites in the Solar System?",
+    "options": [
+      "Jupiter",
+      "Uranus",
+      "Saturn",
+      "Neptune"
+    ],
+    "correctIndex": 2,
+    "explanation": "Major IAU-confirmed discoveries, including 128 moons announced in 2025, have brought Saturn's total well past 280 moons."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which moon of Mars orbits closer than the planet's synchronous orbit and is slowly spiraling inward?",
+    "options": [
+      "Miranda",
+      "Charon",
+      "Deimos",
+      "Phobos"
+    ],
+    "correctIndex": 3,
+    "explanation": "Phobos completes an orbit around Mars in under 8 hours—faster than Mars rotates—and tidal drag is steadily lowering its altitude."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Why does Neptune appear deeper blue than Uranus?",
+    "options": [
+      "Presence of liquid oxygen clouds",
+      "Lower haze thickness and different atmospheric methane scattering",
+      "Higher surface water content",
+      "Stronger iron oxide dust"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both ice giants contain methane that absorbs red light, but Uranus has a thicker upper aerosol haze that gives it a paler cyan hue compared to Neptune."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which gap in Saturn's rings is created by a 2:1 orbital resonance with the moon Mimas?",
+    "options": [
+      "Roche Division",
+      "Keeler Gap",
+      "Cassini Division",
+      "Encke Gap"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 4,800 km-wide Cassini Division separates Saturn's A and B rings and is maintained by gravitational resonance with Mimas."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What is the highest peak on Venus, located in the Ishtar Terra highland region?",
+    "options": [
+      "Olympus Mons",
+      "Maxwell Montes",
+      "Rhea Mons",
+      "Maat Mons"
+    ],
+    "correctIndex": 1,
+    "explanation": "Maxwell Montes rises about 11 km above Venus's mean planetary radius, making it the tallest mountain range on the planet."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which moon of Uranus displays dramatic fault canyons like Verona Rupes and appears cobbled together from broken fragments?",
+    "options": [
+      "Oberon",
+      "Titania",
+      "Ariel",
+      "Miranda"
+    ],
+    "correctIndex": 3,
+    "explanation": "Miranda features extreme geological patchwork terrain, including Verona Rupes, one of the tallest cliffs in the Solar System at roughly 20 km high."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which dwarf planet's discovery in 2005 directly prompted the IAU to formally define a planet in 2006?",
+    "options": [
+      "Quaoar",
+      "Eris",
+      "Haumea",
+      "Makemake"
+    ],
+    "correctIndex": 1,
+    "explanation": "Eris lies in the scattered disc and is slightly more massive than Pluto; finding a body rivaling Pluto triggered the 2006 planet definition debate."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What is the approximate diameter of Mercury's Caloris Basin, one of the largest impact craters in the Solar System?",
+    "options": [
+      "About 1,550 km",
+      "About 800 km",
+      "About 450 km",
+      "About 3,100 km"
+    ],
+    "correctIndex": 0,
+    "explanation": "Caloris Planitia spans roughly 1,550 km across and is ringed by mountains up to 2 km high formed by a colossal early impact."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What phenomenon causes asteroids sharing Jupiter's orbit to cluster around points 60 degrees ahead of and behind the planet?",
+    "options": [
+      "Trojan stability at L4 and L5 Lagrange points",
+      "Yarkovsky thermal drift",
+      "Kirkwood resonance",
+      "Poynting-Robertson drag"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jupiter's L4 and L5 points host thousands of Trojan asteroids stabilized by the combined gravity of the Sun and Jupiter."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which icy moon of Saturn shows a striking two-tone coloration with one bright hemisphere and one dark reddish hemisphere?",
+    "options": [
+      "Iapetus",
+      "Dione",
+      "Rhea",
+      "Hyperion"
+    ],
+    "correctIndex": 0,
+    "explanation": "Iapetus's leading hemisphere is coated in dark carbonaceous dust (Cassini Regio), likely swept up from the outer moon Phoebe."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What name is given to the narrow orbital voids in the main Asteroid Belt caused by resonances with Jupiter?",
+    "options": [
+      "Kirkwood gaps",
+      "Oort troughs",
+      "Roche zones",
+      "Cassini gaps"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kirkwood gaps occur at orbital distances where asteroid periods form simple integer ratios (such as 3:1 or 5:2) with Jupiter's orbital period."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "In which planet's atmosphere were winds measured exceeding 2,100 km/h—the fastest sustained winds in the Solar System?",
+    "options": [
+      "Neptune",
+      "Venus",
+      "Jupiter",
+      "Saturn"
+    ],
+    "correctIndex": 0,
+    "explanation": "Neptune's supersonic equatorial and high-latitude jet streams reach speeds around 2,100 km/h, driven by internal heat rather than sunlight."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which pair of bodies forms a binary system whose shared barycenter lies outside the surface of the larger body?",
+    "options": [
+      "Earth and the Moon",
+      "Mars and Phobos",
+      "Pluto and Charon",
+      "Jupiter and Ganymede"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because Charon has roughly one-eighth of Pluto's mass, their common center of mass lies in empty space between them."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which element makes up roughly three-quarters of the Sun's mass?",
+    "options": [
+      "Hydrogen",
+      "Helium",
+      "Carbon",
+      "Oxygen"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hydrogen accounts for about 73% of the Sun's mass (and over 90% by number of atoms), serving as fuel for nuclear fusion."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What process powers the Sun by converting hydrogen into helium in its core?",
+    "options": [
+      "Nuclear fission",
+      "Nuclear fusion",
+      "Radioactive decay",
+      "Chemical combustion"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under extreme core heat and pressure, hydrogen nuclei fuse to form helium, releasing immense energy as gamma rays and neutrinos."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which layer of the Sun serves as its visible surface?",
+    "options": [
+      "Corona",
+      "Chromosphere",
+      "Photosphere",
+      "Radiative zone"
+    ],
+    "correctIndex": 2,
+    "explanation": "The photosphere is the bright visible layer from which most sunlight is emitted, with a temperature around 5,500 °C (5,778 K)."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What type of eclipse occurs when the Moon passes directly between the Sun and Earth?",
+    "options": [
+      "Transit",
+      "Lunar eclipse",
+      "Occultation of Mars",
+      "Solar eclipse"
+    ],
+    "correctIndex": 3,
+    "explanation": "During a solar eclipse, the Moon casts its shadow on Earth, blocking part or all of the Sun's disk along a narrow path."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Why do sunspots appear darker than the surrounding photosphere?",
+    "options": [
+      "They are holes through the Sun",
+      "They are shadows of inner planets",
+      "They are cooler than surrounding regions",
+      "They are clouds of volcanic ash"
+    ],
+    "correctIndex": 2,
+    "explanation": "Strong magnetic fields inhibit convection in sunspots, lowering their temperature to roughly 3,500–4,500 K compared to 5,778 K around them."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What is the outermost layer of the Sun's atmosphere, prominently visible during a total solar eclipse?",
+    "options": [
+      "Corona",
+      "Photosphere",
+      "Convective zone",
+      "Core"
+    ],
+    "correctIndex": 0,
+    "explanation": "The corona is a tenuous, superheated plasma atmosphere stretching millions of kilometers into space, easily seen around the Moon during totality."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Approximately how long is one complete sunspot cycle from minimum to the next minimum?",
+    "options": [
+      "About 50 years",
+      "About 22 years",
+      "About 2.5 years",
+      "About 11 years"
+    ],
+    "correctIndex": 3,
+    "explanation": "The solar activity cycle averages 11 years (while the full magnetic polarity reversal cycle, the Hale cycle, lasts about 22 years)."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What phenomenon occurs when the Moon is too far from Earth during a solar eclipse to cover the entire Sun, leaving a bright ring?",
+    "options": [
+      "Total solar eclipse",
+      "Hybrid eclipse",
+      "Penumbral eclipse",
+      "Annular solar eclipse"
+    ],
+    "correctIndex": 3,
+    "explanation": "Near apogee, the Moon's apparent diameter is smaller than the Sun's, producing a ring of sunlight called the \"ring of fire.\""
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What natural light display results when charged solar wind particles interact with Earth's upper atmosphere near the poles?",
+    "options": [
+      "Zodiacal light",
+      "Aurora",
+      "Airglow arc",
+      "Gegenschein"
+    ],
+    "correctIndex": 1,
+    "explanation": "Earth's magnetic field funnels solar wind ions toward the polar ovals, exciting oxygen and nitrogen atoms to glow as aurora borealis and australis."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "During a total lunar eclipse, why does the Moon often take on a reddish \"blood moon\" hue?",
+    "options": [
+      "Cosmic dust between Earth and Moon turns red",
+      "Earth's atmosphere scatters blue light and refracts red light onto the Moon",
+      "The Moon emits infrared heat",
+      "Solar flares reflect directly off iron ore"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rayleigh scattering removes shorter blue wavelengths from sunlight passing through Earth's atmosphere, bending red light into the umbra."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the bright flash of light visible right before and after totality during a solar eclipse, caused by sunlight shining through lunar valleys?",
+    "options": [
+      "Green flash",
+      "Solar prominence",
+      "Coronal mass ejection",
+      "Diamond ring effect"
+    ],
+    "correctIndex": 3,
+    "explanation": "As the Moon barely covers the Sun, a single final beam slips through a lunar valley creating the sparkling \"diamond ring\" effect."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which region of the Sun lies directly above the photosphere and emits a reddish glow visible in hydrogen-alpha light?",
+    "options": [
+      "Radiative zone",
+      "Chromosphere",
+      "Corona",
+      "Tachocline"
+    ],
+    "correctIndex": 1,
+    "explanation": "The chromosphere is an irregular layer a few thousand kilometers thick above the photosphere where temperatures begin rising dramatically."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which primary nuclear fusion pathway generates most of the Sun's energy?",
+    "options": [
+      "Triple-alpha process",
+      "R-process capture",
+      "CNO cycle",
+      "Proton-proton chain"
+    ],
+    "correctIndex": 3,
+    "explanation": "In stars up to about 1.3 solar masses like the Sun, the proton-proton chain dominates hydrogen-to-helium fusion; heavier stars rely more on the CNO cycle."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What is the approximate temperature of the Sun's core where hydrogen fusion takes place?",
+    "options": [
+      "About 500,000 kelvin",
+      "About 150 million kelvin",
+      "About 5,800 kelvin",
+      "About 15 million kelvin"
+    ],
+    "correctIndex": 3,
+    "explanation": "At roughly 15 million K and extreme density, quantum tunneling enables protons to overcome electrostatic repulsion and fuse."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which boundary layer inside the Sun separates the solidly rotating radiative zone from the differentially rotating convective zone?",
+    "options": [
+      "Magnetopause",
+      "Photospheric cusp",
+      "Tachocline",
+      "Heliopause"
+    ],
+    "correctIndex": 2,
+    "explanation": "Shear flows at the tachocline are widely considered the primary engine behind the solar magnetic dynamo that drives sunspots."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What is the scientific term for the continuous stream of plasma expelled outward from the Sun that carves out a protective bubble called the heliosphere?",
+    "options": [
+      "Eddington flux",
+      "Photospheric drift",
+      "Solar wind",
+      "Gamma-ray burst"
+    ],
+    "correctIndex": 2,
+    "explanation": "Traveling at roughly 300–800 km/s, the solar wind carries the Sun's magnetic field past the planets until it meets interstellar gas at the heliopause."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which star is the closest known star to Earth after the Sun?",
+    "options": [
+      "Alpha Centauri A",
+      "Sirius",
+      "Proxima Centauri",
+      "Barnard's Star"
+    ],
+    "correctIndex": 2,
+    "explanation": "Proxima Centauri is a red dwarf in the Alpha Centauri system located about 4.24 light-years away from Earth."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which is the brightest star in Earth's night sky?",
+    "options": [
+      "Vega",
+      "Sirius",
+      "Betelgeuse",
+      "Canopus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sirius (Alpha Canis Majoris) shines at an apparent magnitude of −1.46, owing to its high luminosity and relatively close distance of 8.6 light-years."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What does a star's color most directly indicate?",
+    "options": [
+      "Its surface temperature",
+      "Its number of planets",
+      "Its distance from Earth",
+      "Its age in years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hotter stars emit more blue-violet light, while cooler stars glow orange or red, following blackbody radiation laws."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What is the region around a black hole beyond which not even light can escape?",
+    "options": [
+      "Ergosphere",
+      "Photon ring",
+      "Event horizon",
+      "Accretion disk"
+    ],
+    "correctIndex": 2,
+    "explanation": "The event horizon marks the boundary where the escape velocity equals the speed of light."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What type of star is our Sun classified as?",
+    "options": [
+      "White dwarf",
+      "Red dwarf",
+      "Blue supergiant",
+      "G-type main-sequence star (yellow dwarf)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Sun is a G2V star, fusing hydrogen in its core along the main sequence of the HR diagram."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which famous red supergiant star marks the right shoulder of the constellation Orion?",
+    "options": [
+      "Bellatrix",
+      "Rigel",
+      "Aldebaran",
+      "Betelgeuse"
+    ],
+    "correctIndex": 3,
+    "explanation": "Betelgeuse is an evolved red supergiant roughly 700–1,000 times the Sun's radius that will eventually explode as a core-collapse supernova."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which sequence lists the standard stellar spectral classes from hottest to coolest?",
+    "options": [
+      "M, K, G, F, A, B, O",
+      "O, B, A, F, G, K, M",
+      "O, A, B, G, F, K, M",
+      "A, B, C, D, E, F, G"
+    ],
+    "correctIndex": 1,
+    "explanation": "O-type stars exceed 30,000 K and glow blue, while M-type stars are below 3,700 K and glow red."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What diagram plots stars' luminosity (or absolute magnitude) against their surface temperature (or spectral class)?",
+    "options": [
+      "Kepler plot",
+      "Hubble diagram",
+      "Hertzsprung-Russell diagram",
+      "Saha-Boltzmann graph"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Hertzsprung-Russell (H-R) diagram reveals distinct stellar populations including the main sequence, giants, supergiants, and white dwarfs."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What dense stellar remnant is supported against gravitational collapse by electron degeneracy pressure?",
+    "options": [
+      "Black hole",
+      "Brown dwarf",
+      "White dwarf",
+      "Neutron star"
+    ],
+    "correctIndex": 2,
+    "explanation": "Low- and medium-mass stars like the Sun end their lives as Earth-sized white dwarfs prevented from collapsing by electron degeneracy pressure."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is a rapidly rotating neutron star that emits periodic beams of electromagnetic radiation like a cosmic lighthouse?",
+    "options": [
+      "Cepheid variable",
+      "T Tauri star",
+      "Pulsar",
+      "Quasar"
+    ],
+    "correctIndex": 2,
+    "explanation": "As a neutron star spins, its tilted magnetic poles sweep radiation beams across space; if they cross Earth, we observe regular pulses."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the maximum mass of a stable white dwarf, famously calculated at roughly 1.44 solar masses?",
+    "options": [
+      "Chandrasekhar limit",
+      "Roche limit",
+      "Eddington limit",
+      "Schwarzschild limit"
+    ],
+    "correctIndex": 0,
+    "explanation": "Named after Subrahmanyan Chandrasekhar, exceeding about 1.44 solar masses overcomes electron degeneracy pressure and triggers a supernova or collapse."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What kind of object is a failed star that lacks enough mass to sustain regular hydrogen-1 fusion in its core?",
+    "options": [
+      "White dwarf",
+      "Neutron star",
+      "Red dwarf",
+      "Brown dwarf"
+    ],
+    "correctIndex": 3,
+    "explanation": "Brown dwarfs fall between massive gas giants and stars (roughly 13–80 Jupiter masses), capable of briefly fusing deuterium but not ordinary hydrogen."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which supermassive black hole resides at the center of our Milky Way galaxy?",
+    "options": [
+      "Sagittarius A*",
+      "TON 618",
+      "M87*",
+      "Cygnus X-1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sagittarius A* has a mass of about 4.3 million Suns and was directly imaged by the Event Horizon Telescope collaboration in 2022."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What causes a Type Ia supernova explosion?",
+    "options": [
+      "Evaporation of a micro black hole",
+      "Collision of two brown dwarfs",
+      "Core collapse of a massive blue supergiant",
+      "A white dwarf accreting mass until it reaches the Chandrasekhar limit"
+    ],
+    "correctIndex": 3,
+    "explanation": "Type Ia supernovas serve as valuable \"standard candles\" for measuring cosmic distances because of their consistent peak brightness."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What term describes an extremely luminous active galactic nucleus powered by a supermassive black hole accreting matter?",
+    "options": [
+      "Planetary nebula",
+      "Quasar",
+      "Blazar remnant",
+      "Pulsar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Quasars can outshine their entire host galaxy across vast cosmological distances, making them among the brightest objects in the universe."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which bright star currently sits closest to Earth's north celestial pole and serves as the North Star?",
+    "options": [
+      "Vega",
+      "Polaris",
+      "Deneb",
+      "Thuban"
+    ],
+    "correctIndex": 1,
+    "explanation": "Polaris lies less than one degree from the north celestial pole, though Earth's axial precession shifts the pole over a 26,000-year cycle."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What is the theoretical maximum mass of a non-rotating neutron star before it collapses into a black hole?",
+    "options": [
+      "Jeans mass limit",
+      "Hayashi limit",
+      "Chandrasekhar limit",
+      "Tolman-Oppenheimer-Volkoff limit"
+    ],
+    "correctIndex": 3,
+    "explanation": "Estimated between roughly 2.1 and 2.3 solar masses, the TOV limit is the neutron-star analogue to the Chandrasekhar limit."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What is the radius of the event horizon for a non-rotating spherical black hole of a given mass?",
+    "options": [
+      "Planck length",
+      "Einstein ring radius",
+      "Jeans radius",
+      "Schwarzschild radius"
+    ],
+    "correctIndex": 3,
+    "explanation": "Given by Rs = 2GM/c², Earth's Schwarzschild radius is only about 9 millimeters, while the Sun's is roughly 3 kilometers."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which extreme class of neutron star possesses magnetic fields exceeding 10^14 gauss?",
+    "options": [
+      "Magnetar",
+      "Quark star",
+      "Millimeter pulsar",
+      "Cepheid giant"
+    ],
+    "correctIndex": 0,
+    "explanation": "Magnetars power violent starquakes and soft gamma repeaters through decay of magnetic fields trillions of times stronger than Earth's."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which nuclear reaction fuses three helium-4 nuclei into a single carbon-12 nucleus inside red giant stars?",
+    "options": [
+      "Triple-alpha process",
+      "Beta-plus cycle",
+      "S-process capture",
+      "Proton-proton chain"
+    ],
+    "correctIndex": 0,
+    "explanation": "Occurring at temperatures above 100 million K via a short-lived beryllium-8 intermediate, the triple-alpha process creates carbon in aging stars."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "In which galaxy did the Event Horizon Telescope capture the very first direct image of a black hole shadow in 2019?",
+    "options": [
+      "Milky Way",
+      "Centaurus A",
+      "Andromeda (M31)",
+      "Messier 87 (M87)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The EHT imaged the 6.5-billion-solar-mass supermassive black hole M87* located about 55 million light-years away."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which famous binary system in the constellation Cygnus provided the first widely accepted observational evidence of a stellar-mass black hole?",
+    "options": [
+      "Algol",
+      "Cygnus X-1",
+      "Sirius A/B",
+      "Albireo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cygnus X-1 is a bright X-ray binary where a black hole roughly 21 solar masses pulls gas from a blue supergiant companion."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which type of variable star obeys a strict period-luminosity relation, making it crucial for calibrating cosmic distances?",
+    "options": [
+      "Wolf-Rayet star",
+      "T Tauri variable",
+      "Cepheid variable",
+      "Flare star"
+    ],
+    "correctIndex": 2,
+    "explanation": "Henrietta Swan Leavitt discovered that longer pulsation periods correspond to higher intrinsic brightness in Cepheids."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which theoretical process describes slow loss of mass by a black hole via quantum effects near its event horizon?",
+    "options": [
+      "Penrose drift",
+      "Unruh scattering",
+      "Hawking radiation",
+      "Synchrotron decay"
+    ],
+    "correctIndex": 2,
+    "explanation": "Proposed by Stephen Hawking in 1974, quantum fluctuations near the horizon predict thermal radiation inversely proportional to black hole mass."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What type of galaxy is the Milky Way?",
+    "options": [
+      "Irregular galaxy",
+      "Elliptical galaxy",
+      "Barred spiral galaxy",
+      "Ring galaxy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Observations reveal the Milky Way has a central bar-shaped structure of stars from which prominent spiral arms curve outward."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which well-known constellation contains the Big Dipper asterism?",
+    "options": [
+      "Lyra",
+      "Orion",
+      "Cassiopeia",
+      "Ursa Major"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Big Dipper is a famous seven-star pattern forming part of the larger northern constellation Ursa Major (the Great Bear)."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What is the name of the famous open star cluster commonly called the Seven Sisters (M45)?",
+    "options": [
+      "Beehive Cluster",
+      "Pleiades",
+      "Omega Centauri",
+      "Hyades"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Pleiades in Taurus is an easily visible young star cluster wrapped in faint bluish reflection nebulosity."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which constellation is shaped like a distinctive \"W\" or \"M\" in the northern sky?",
+    "options": [
+      "Cassiopeia",
+      "Scorpius",
+      "Crux",
+      "Cygnus"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cassiopeia is a prominent circumpolar constellation for northern observers, positioned opposite the Big Dipper across Polaris."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What is the band of sky along which the Sun, Moon, and planets appear to travel, home to the 12 traditional zodiac constellations?",
+    "options": [
+      "Meridian",
+      "Galactic plane",
+      "Celestial equator",
+      "Ecliptic"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because the planets orbit nearly in the same plane as Earth, they stay close to the ecliptic path across the background stars."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which famous nebula in the sword of Orion is the closest massive star-forming region to Earth?",
+    "options": [
+      "Crab Nebula (M1)",
+      "Ring Nebula (M57)",
+      "Helix Nebula",
+      "Orion Nebula (M42)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located about 1,340 light-years away, the Orion Nebula is visible to the naked eye as a fuzzy patch and houses hundreds of newborn stars."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the Messier catalog designation of the Andromeda Galaxy?",
+    "options": [
+      "M31",
+      "M42",
+      "M51",
+      "M1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Andromeda is cataloged as M31 (NGC 224) and is the most distant object easily visible to the unaided human eye at about 2.5 million light-years."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the name of the group of more than 50 galaxies that includes the Milky Way, Andromeda, and Triangulum?",
+    "options": [
+      "Fornax Group",
+      "Local Group",
+      "Virgo Supercluster",
+      "Coma Cluster"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Local Group spans roughly 10 million light-years across, gravitationally dominated by the Milky Way and Andromeda galaxies."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What are the two irregular satellite galaxies orbiting the Milky Way that are famously visible from the Southern Hemisphere?",
+    "options": [
+      "Centaurus A and Sombrero",
+      "Triangulum and Sculptor",
+      "M81 and M82",
+      "Large and Small Magellanic Clouds"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Magellanic Clouds are dwarf galaxies experiencing intense star formation due to tidal interaction with the Milky Way."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which supernova remnant is cataloged as Messier 1 (M1) and originated from an explosion recorded in 1054 CE?",
+    "options": [
+      "Veil Nebula",
+      "Crab Nebula",
+      "Eagle Nebula",
+      "Lagoon Nebula"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Crab Nebula in Taurus is powered by a central pulsar spinning about 30 times per second, left behind by the historical SN 1054 event."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which nebula contains the iconic \"Pillars of Creation\" photographed by both Hubble and JWST?",
+    "options": [
+      "Horsehead Nebula",
+      "Eagle Nebula (M16)",
+      "Carina Nebula",
+      "Tarantula Nebula"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Pillars of Creation are towering columns of cool interstellar gas and dust inside the Eagle Nebula being sculpted by ultraviolet light from young stars."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which constellation is home to the bright red supergiant Antares, often called the \"rival of Mars\"?",
+    "options": [
+      "Taurus",
+      "Leo",
+      "Scorpius",
+      "Sagittarius"
+    ],
+    "correctIndex": 2,
+    "explanation": "Antares's reddish hue resembles Mars when the planet passes nearby, inspiring its Greek name meaning \"rival of Ares (Mars).\""
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is a \"planetary nebula\" actually formed from, despite its misleading historical name?",
+    "options": [
+      "A protoplanetary disk forming new worlds",
+      "A dense cluster of rogue gas giants",
+      "Expanding shells of gas shed by an aging low- or medium-mass star",
+      "Debris from colliding rocky planets"
+    ],
+    "correctIndex": 2,
+    "explanation": "Early telescopes made spherical planetary nebulae look faintly like gas-giant disks; they actually mark the transition to a white dwarf."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the approximate diameter of the Milky Way's stellar disk?",
+    "options": [
+      "About 100,000 light-years",
+      "About 10,000 light-years",
+      "About 1 million light-years",
+      "About 1,000 light-years"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Milky Way spans roughly 100,000 to 105,700 light-years across, with the Solar System orbiting roughly 26,000 light-years from its center."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which immense galactic supercluster contains the Milky Way, the Local Group, and the Virgo Cluster?",
+    "options": [
+      "Saraswati Supercluster",
+      "Laniakea Supercluster",
+      "Perseus-Pisces Supercluster",
+      "Shapley Supercluster"
+    ],
+    "correctIndex": 1,
+    "explanation": "Defined in 2014 by peculiar galaxy velocity flows, Laniakea spans over 500 million light-years and flows toward the Great Attractor."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What is the third-largest member galaxy of the Local Group, designated M33?",
+    "options": [
+      "Sombrero Galaxy",
+      "Triangulum Galaxy",
+      "Whirlpool Galaxy",
+      "Pinwheel Galaxy"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Triangulum Galaxy (M33) is a face-on spiral galaxy about 2.7 million light-years away containing roughly 40 billion stars."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "How many official constellations does the International Astronomical Union divide the entire celestial sphere into?",
+    "options": [
+      "88",
+      "108",
+      "48",
+      "72"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 1922–1930, the IAU standardized exact celestial boundaries dividing the sky into 88 official constellations."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which famous edge-on galaxy (M104) is known for its prominent dust lane and unusually large central bulge resembling a broad-brimmed hat?",
+    "options": [
+      "Cigar Galaxy",
+      "Cartwheel Galaxy",
+      "Black Eye Galaxy",
+      "Sombrero Galaxy"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located in Virgo about 31 million light-years away, the Sombrero Galaxy hosts a massive central black hole and nearly 2,000 globular clusters."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What is the name of the giant star-forming nebula in the Large Magellanic Cloud—the most active starburst region in the Local Group?",
+    "options": [
+      "Tarantula Nebula",
+      "Rosette Nebula",
+      "North America Nebula",
+      "Cone Nebula"
+    ],
+    "correctIndex": 0,
+    "explanation": "Also known as 30 Doradus, the Tarantula Nebula lies roughly 160,000 light-years away and hosted supernova SN 1987A nearby."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Approximately how long does the Solar System take to complete one full orbit (a cosmic year) around the center of the Milky Way?",
+    "options": [
+      "About 225–250 million years",
+      "About 1 billion years",
+      "About 25 million years",
+      "About 500,000 years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Moving at roughly 230 km/s, the Sun completes one galactic year every ~230 million Earth years."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What does one light-year measure?",
+    "options": [
+      "Time",
+      "Distance",
+      "Mass",
+      "Brightness"
+    ],
+    "correctIndex": 1,
+    "explanation": "A light-year is the distance light travels in a vacuum in one Julian year—about 9.46 trillion kilometers."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What is one Astronomical Unit (AU) defined as?",
+    "options": [
+      "The diameter of the Milky Way",
+      "The average distance between Earth and the Sun",
+      "The distance from Earth to the Moon",
+      "The distance light travels in one second"
+    ],
+    "correctIndex": 1,
+    "explanation": "By exact IAU definition, 1 AU equals 149,597,870.7 kilometers—roughly the mean Earth-Sun distance."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What is the widely accepted approximate age of the universe?",
+    "options": [
+      "About 13.8 billion years",
+      "About 100 billion years",
+      "About 4.6 billion years",
+      "About 6.5 billion years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Measurements of the Cosmic Microwave Background place the age of the universe at roughly 13.8 billion years (while Earth is ~4.54 billion years old)."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What phenomenon causes light from receding distant galaxies to shift toward longer wavelengths?",
+    "options": [
+      "Redshift",
+      "Diffraction",
+      "Refraction",
+      "Blueshift"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cosmic expansion stretches wavelengths of light traveling from distant galaxies toward the red end of the spectrum."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Approximately how many light-years equal one parsec?",
+    "options": [
+      "9.46 light-years",
+      "10.0 light-years",
+      "1.44 light-years",
+      "3.26 light-years"
+    ],
+    "correctIndex": 3,
+    "explanation": "A parsec is the distance at which 1 AU subtends a parallax angle of one arcsecond, equal to about 3.26156 light-years."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the faint thermal glow filling the universe that provides key evidence for the Big Bang?",
+    "options": [
+      "Zodiacal infrared glow",
+      "Cosmic Microwave Background (CMB)",
+      "Galactic synchrotron halo",
+      "Solar wind plasma sheen"
+    ],
+    "correctIndex": 1,
+    "explanation": "Emitted roughly 380,000 years after the Big Bang during recombination, the CMB has cooled to about 2.725 K today."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Roughly what percentage of the universe's total mass-energy budget is composed of dark energy?",
+    "options": [
+      "About 5%",
+      "About 68%",
+      "About 95%",
+      "About 27%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Planck satellite observations estimate ~68% dark energy, ~27% dark matter, and only ~5% ordinary baryonic matter."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What relationship states that a galaxy's recession speed is proportional to its distance from Earth?",
+    "options": [
+      "Wien's Displacement Law",
+      "Kepler's Third Law",
+      "Hubble's Law (Hubble-Lemaître Law)",
+      "Stefan-Boltzmann Law"
+    ],
+    "correctIndex": 2,
+    "explanation": "Written as v = H0 × d, this empirical relation demonstrates the large-scale expansion of the universe."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What observational anomaly in spiral galaxies first provided strong evidence for dark matter halos?",
+    "options": [
+      "Lack of blue stars in globular clusters",
+      "Rapid dimming of red dwarfs",
+      "Uniform distribution of asteroids",
+      "Flat galaxy rotation curves at large radii"
+    ],
+    "correctIndex": 3,
+    "explanation": "Outer stars orbit galaxies far faster than visible matter alone could gravitationally bind, implying unseen dark matter."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "In stellar magnitude scales, how does a magnitude 1 star compare in brightness to a magnitude 6 star?",
+    "options": [
+      "5 times brighter",
+      "6 times dimmer",
+      "10 times brighter",
+      "100 times brighter"
+    ],
+    "correctIndex": 3,
+    "explanation": "On the logarithmic Pogson scale, a difference of exactly 5 magnitudes corresponds to a brightness factor of 100."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What apparent shift in a nearby star's position against distant stars is used to measure distances directly?",
+    "options": [
+      "Stellar parallax",
+      "Doppler broadening",
+      "Atmospheric aberration",
+      "Gravitational lensing"
+    ],
+    "correctIndex": 0,
+    "explanation": "By observing a star six months apart from opposite sides of Earth's orbit, astronomers triangulate its distance via parallax."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Who accidentally discovered the Cosmic Microwave Background in 1964 while calibrating a horn antenna in New Jersey?",
+    "options": [
+      "Edwin Hubble and Milton Humason",
+      "Arno Penzias and Robert Wilson",
+      "Alan Guth and Andrei Linde",
+      "George Gamow and Ralph Alpher"
+    ],
+    "correctIndex": 1,
+    "explanation": "Their persistent 2.7 K microwave noise earned them the 1978 Nobel Prize in Physics after Princeton physicists identified it as Big Bang relic radiation."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What cosmological puzzle asks: \"If the universe is infinite, static, and evenly filled with stars, why is the night sky dark?\"",
+    "options": [
+      "Mach's principle",
+      "Olbers' paradox",
+      "Twin paradox",
+      "Fermi paradox"
+    ],
+    "correctIndex": 1,
+    "explanation": "Olbers' paradox is resolved by the finite age of the universe, cosmic expansion (redshift), and the finite speed of light."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which theoretical period right after the Big Bang (~10^-36 to 10^-32 seconds) explains the universe's flatness and uniformity?",
+    "options": [
+      "Nucleosynthesis",
+      "Recombination",
+      "Baryogenesis",
+      "Cosmic inflation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Proposed by Alan Guth and others, exponential inflationary expansion smoothed out curvature and causal horizon disparities."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which minimum distance from a massive body marks the point where a fluid satellite held together only by self-gravity is torn apart by tidal forces?",
+    "options": [
+      "Chandrasekhar limit",
+      "Jeans limit",
+      "Roche limit",
+      "Hill sphere"
+    ],
+    "correctIndex": 2,
+    "explanation": "Planetary ring systems typically lie inside a planet's Roche limit, preventing debris from coalescing into a single moon."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What effect causes distant galaxies to appear magnified, distorted, or multiplied into arcs around a massive foreground cluster?",
+    "options": [
+      "Compton scattering",
+      "Faraday rotation",
+      "Gravitational lensing",
+      "Zeeman splitting"
+    ],
+    "correctIndex": 2,
+    "explanation": "Predicted by Einstein's General Relativity, mass curves spacetime and deflects background light beams, acting like a cosmic lens."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which probabilistic argument attempts to estimate the number of active, communicative extraterrestrial civilizations in the Milky Way?",
+    "options": [
+      "Drake equation",
+      "Friedmann equation",
+      "Saha equation",
+      "Eddington equation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Formulated by Frank Drake in 1961, it multiplies factors like star formation rate, habitable planets, and civilization longevity."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which epoch occurred roughly 380,000 years after the Big Bang when electrons combined with nuclei, making the universe transparent to light?",
+    "options": [
+      "Reionization",
+      "Recombination",
+      "Quark epoch",
+      "Inflation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Before recombination, free electrons scattered photons continuously; once neutral atoms formed, the CMB photons streamed freely."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "According to Kepler's First Law, what shape is a planet's orbit around the Sun?",
+    "options": [
+      "An ellipse with the Sun at one focus",
+      "A perfect circle with the Sun at the center",
+      "A parabola curving outward",
+      "A figure-eight loop"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kepler overturned centuries of circular-orbit dogma by showing Mars and other planets move along elliptical paths."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What is the approximate escape velocity required to leave Earth's gravitational pull from the surface (ignoring air drag)?",
+    "options": [
+      "3.0 km/s",
+      "11.2 km/s",
+      "42.1 km/s",
+      "7.9 km/s"
+    ],
+    "correctIndex": 1,
+    "explanation": "Escape velocity from Earth's surface is √(2GM/R) ≈ 11.186 km/s, compared to about 7.9 km/s for low circular orbit."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "At what approximate altitude above Earth's equator do geostationary satellites orbit?",
+    "options": [
+      "400 km",
+      "35,786 km",
+      "2,000 km",
+      "20,200 km"
+    ],
+    "correctIndex": 1,
+    "explanation": "At 35,786 km altitude, a satellite's orbital period matches Earth's sidereal rotation (23 h 56 min), keeping it fixed above one longitude."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the internationally recognized boundary of space used by the FAI, located at 100 km altitude?",
+    "options": [
+      "Tropopause",
+      "Armstrong limit",
+      "Van Allen edge",
+      "Kármán line"
+    ],
+    "correctIndex": 3,
+    "explanation": "Named after Theodore von Kármán, around 100 km altitude the atmosphere becomes too thin for aerodynamic lift without exceeding orbital speed."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the point in an Earth-orbiting satellite's path where it comes closest to Earth called?",
+    "options": [
+      "Perihelion",
+      "Aphelion",
+      "Apogee",
+      "Perigee"
+    ],
+    "correctIndex": 3,
+    "explanation": "Perigee/apogee refer to Earth orbits, while perihelion/aphelion refer to orbits around the Sun."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "According to Kepler's Second Law, when does a planet travel fastest in its elliptical orbit?",
+    "options": [
+      "At perihelion (closest to the Sun)",
+      "At aphelion (farthest from the Sun)",
+      "Speed remains strictly constant",
+      "At the exact midpoint between foci"
+    ],
+    "correctIndex": 0,
+    "explanation": "Equal areas are swept in equal times, so a planet speeds up near perihelion to conserve angular momentum."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which special orbit keeps a satellite passing over any given spot on Earth at the same local solar time each day?",
+    "options": [
+      "Geostationary orbit",
+      "Molniya orbit",
+      "Sun-synchronous orbit (SSO)",
+      "Equatorial parking orbit"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sun-synchronous orbits are nearly polar and tilted so orbital precession matches Earth's revolution around the Sun—ideal for imaging."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "How many Lagrange points exist in a two-body orbital system like the Sun-Earth system?",
+    "options": [
+      "Three (L1 to L3)",
+      "Four (L1 to L4)",
+      "Six (L1 to L6)",
+      "Five (L1 to L5)"
+    ],
+    "correctIndex": 3,
+    "explanation": "L1, L2, and L3 lie along the Sun-Earth line (semi-stable), while L4 and L5 sit 60° ahead and behind Earth (stable)."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which mathematical relationship expresses Kepler's Third Law for planets orbiting the Sun?",
+    "options": [
+      "T³ ∝ a²",
+      "T² ∝ a³",
+      "T² ∝ 1/a",
+      "T ∝ a²"
+    ],
+    "correctIndex": 1,
+    "explanation": "The square of a planet's orbital period (T) is proportional to the cube of its semi-major axis (a)."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What is the fuel-efficient two-impulse elliptical maneuver commonly used to transfer a spacecraft between coplanar circular orbits?",
+    "options": [
+      "Hohmann transfer orbit",
+      "Bi-elliptic sling",
+      "Retrograde spiral",
+      "Oberth kick"
+    ],
+    "correctIndex": 0,
+    "explanation": "First described by Walter Hohmann in 1925, it uses an elliptical orbit tangent to both the departure and arrival orbits."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What principle explains why firing a rocket engine at high speed (such as deep inside a gravity well at periapsis) yields more useful kinetic energy?",
+    "options": [
+      "Oberth effect",
+      "Magnus effect",
+      "Doppler shift",
+      "Coriolis force"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because kinetic energy grows with velocity squared, burning propellant when moving fastest maximizes the orbital energy gain."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What is the approximate escape velocity from the surface of the Moon?",
+    "options": [
+      "2.38 km/s",
+      "11.2 km/s",
+      "5.03 km/s",
+      "0.92 km/s"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Moon's lower mass and smaller radius result in an escape velocity less than one-quarter of Earth's."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which highly elliptical high-inclination orbit allows communications satellites to dwell for hours over high northern latitudes?",
+    "options": [
+      "Molniya orbit",
+      "Geosynchronous belt",
+      "Low equatorial orbit",
+      "Halo orbit"
+    ],
+    "correctIndex": 0,
+    "explanation": "With a 12-hour period and ~63.4° inclination, Molniya orbits minimize orbital precession and serve regions poorly covered by geostationary satellites."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What name is given to the pair of concentric belts of energetic charged particles trapped by Earth's magnetic field?",
+    "options": [
+      "Kuiper rings",
+      "Birch layers",
+      "Van Allen radiation belts",
+      "Oort belts"
+    ],
+    "correctIndex": 2,
+    "explanation": "Discovered by Explorer 1 in 1958 and named after James Van Allen, these inner and outer toroidal belts pose radiation hazards to spacecraft."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What was the name of India's very first artificial satellite, launched in 1975?",
+    "options": [
+      "APPLE",
+      "Aryabhata",
+      "Rohini RS-1",
+      "Bhaskara-I"
+    ],
+    "correctIndex": 1,
+    "explanation": "Named after the ancient Indian mathematician-astronomer, Aryabhata was launched on April 19, 1975, by a Soviet Kosmos-3M rocket."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Who is widely regarded as the father of the Indian space program?",
+    "options": [
+      "Homi J. Bhabha",
+      "Vikram Sarabhai",
+      "Satish Dhawan",
+      "A. P. J. Abdul Kalam"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dr. Vikram Sarabhai founded INCOSPAR in 1962 and championed using space technology for national development and education."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of ISRO located?",
+    "options": [
+      "Bengaluru",
+      "Hyderabad",
+      "Thiruvananthapuram",
+      "Sriharikota"
+    ],
+    "correctIndex": 0,
+    "explanation": "ISRO is headquartered at Antariksh Bhavan in Bengaluru, Karnataka, while its primary launch port is in Andhra Pradesh."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Where is ISRO's primary satellite launch center, Satish Dhawan Space Centre (SDSC), located?",
+    "options": [
+      "Balasore, Odisha",
+      "Thumba, Kerala",
+      "Mahendragiri, Tamil Nadu",
+      "Sriharikota, Andhra Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "SDSC SHAR sits on the barrier island of Sriharikota on India's east coast, enabling eastward equatorial launches over the Bay of Bengal."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What was the popular nickname of India's Mars Orbiter Mission (MOM), launched in 2013?",
+    "options": [
+      "Gaganyaan",
+      "Chandrayaan",
+      "Mangalyaan",
+      "Shukrayaan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mangalyaan made India the first Asian nation to reach Mars orbit and the first country to succeed on its maiden attempt."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which launch vehicle placed Chandrayaan-3 into orbit in July 2023?",
+    "options": [
+      "LVM3 (formerly GSLV Mk III)",
+      "PSLV-XL",
+      "SSLV-D2",
+      "ASLV"
+    ],
+    "correctIndex": 0,
+    "explanation": "India's heaviest operational rocket, LVM3-M4 (nicknamed \"Bahubali\"), launched Chandrayaan-3 on July 14, 2023."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What are the names of the lander and rover of the Chandrayaan-3 mission?",
+    "options": [
+      "Vikram and Pragyan",
+      "Sarabhai and Dhawan",
+      "Agni and Akash",
+      "Indra and Vayu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vikram honored Vikram Sarabhai, while the six-wheeled Pragyan rover derives its name from the Sanskrit word for \"wisdom.\""
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which day is celebrated annually as National Space Day in India to commemorate Chandrayaan-3's landing?",
+    "options": [
+      "September 24",
+      "July 14",
+      "August 23",
+      "January 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "On August 23, 2023, Vikram touched down near the lunar south pole; India subsequently declared August 23 National Space Day."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Who became the first Indian citizen to travel into space in April 1984?",
+    "options": [
+      "Sunita Williams",
+      "Kalpana Chawla",
+      "Ravish Malhotra",
+      "Rakesh Sharma"
+    ],
+    "correctIndex": 3,
+    "explanation": "Wing Commander Rakesh Sharma flew aboard the Soviet Soyuz T-11 mission to the Salyut 7 space station."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What is the name of India's planned maiden human spaceflight program?",
+    "options": [
+      "Gaganyaan",
+      "Vyomayaan",
+      "Samudrayaan",
+      "Shukrayaan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gaganyaan aims to send Indian astronauts (gaganyatris) into low Earth orbit (~400 km) aboard an LVM3-launched crew module."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which ISRO workhorse rocket is widely called the \"Workhorse of ISRO\" for its high reliability across decades of launches?",
+    "options": [
+      "SSLV",
+      "SLV-3",
+      "PSLV",
+      "GSLV Mk II"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Polar Satellite Launch Vehicle (PSLV) features four alternating solid and liquid stages and has launched Chandrayaan-1, MOM, and over 400 satellites."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the official name approved by the IAU for the Chandrayaan-3 landing site on the Moon?",
+    "options": [
+      "Jawahar Sthal",
+      "Statio Shiv Shakti",
+      "Arya Point",
+      "Tiranga Point"
+    ],
+    "correctIndex": 1,
+    "explanation": "Originally named Shiv Shakti Point in August 2023, the IAU formally approved the Latinized name \"Statio Shiv Shakti\" in March 2024."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What name was given to the lunar impact site of the Chandrayaan-2 Vikram lander?",
+    "options": [
+      "Bharat Point",
+      "Statio Shiv Shakti",
+      "Jawahar Point",
+      "Tiranga Point"
+    ],
+    "correctIndex": 3,
+    "explanation": "In August 2023, the spot where Chandrayaan-2's lander crashed in September 2019 was officially named Tiranga Point."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the name of the female-looking humanoid robot built by ISRO to fly on uncrewed Gaganyaan test missions?",
+    "options": [
+      "ShaktiBot",
+      "Vyommitra",
+      "Daksh",
+      "Manav"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vyommitra (\"space friend\") simulates human physiology, operates module switches, and monitors environmental conditions prior to crewed flights."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "On which exact date did India's first satellite launcher, SLV-3, successfully place Rohini RS-1 into orbit?",
+    "options": [
+      "April 19, 1975",
+      "June 7, 1979",
+      "October 22, 2008",
+      "July 18, 1980"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under project director A. P. J. Abdul Kalam, SLV-3 made India the sixth nation to achieve indigenous orbital launch capability."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the name of India's first dedicated multi-wavelength space astronomy observatory, launched in September 2015?",
+    "options": [
+      "RISAT-1",
+      "AstroSat",
+      "Aditya-L1",
+      "XPoSat"
+    ],
+    "correctIndex": 1,
+    "explanation": "Launched on September 28, 2015 by PSLV-C30, AstroSat observes celestial objects simultaneously across ultraviolet, optical, and X-ray bands."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which ISRO mission launched on January 1, 2024 aboard PSLV-C58 to study X-ray polarization from black holes and neutron stars?",
+    "options": [
+      "SPADEX",
+      "AstroSat-2",
+      "EOS-08",
+      "XPoSat"
+    ],
+    "correctIndex": 3,
+    "explanation": "X-ray Polarimeter Satellite (XPoSat) made India the second country after the USA (IXPE) with a dedicated X-ray polarimetry space observatory."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "On what date did Aditya-L1 successfully enter its halo orbit around the Sun-Earth L1 Lagrange point?",
+    "options": [
+      "August 23, 2023",
+      "September 2, 2023",
+      "July 2, 2024",
+      "January 6, 2024"
+    ],
+    "correctIndex": 3,
+    "explanation": "Following its September 2, 2023 launch on PSLV-C57, Aditya-L1 achieved halo orbit insertion roughly 1.5 million km from Earth on January 6, 2024."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What is the name of India's regional satellite navigation constellation covering India and a surrounding 1,500 km zone?",
+    "options": [
+      "NavIC (IRNSS)",
+      "GAGAN",
+      "BHUVAN",
+      "GSAT"
+    ],
+    "correctIndex": 0,
+    "explanation": "Navigation with Indian Constellation (NavIC), originally IRNSS, provides independent regional positioning, navigation, and timing services."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which liquid rocket engine, adapted from the French Viking engine, powers the core stages of PSLV, GSLV, and LVM3?",
+    "options": [
+      "SCE-200 engine",
+      "Vikas engine",
+      "CE-20 engine",
+      "Kaveri engine"
+    ],
+    "correctIndex": 1,
+    "explanation": "The hypergolic Vikas engine burns UDMH and nitrogen tetroxide and has served as a backbone of ISRO's liquid propulsion for decades."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "In which year was ISRO formally established?",
+    "options": [
+      "1969",
+      "1958",
+      "1962",
+      "1975"
+    ],
+    "correctIndex": 0,
+    "explanation": "ISRO was formed on August 15, 1969, replacing the earlier Indian National Committee for Space Research (INCOSPAR) created in 1962."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which city in Tamil Nadu is the site of India's second satellite launchport, optimized for SSLV launches?",
+    "options": [
+      "Nagapattinam",
+      "Kulasekarapattinam",
+      "Rameswaram",
+      "Kanyakumari"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kulasekarapattinam enables straight southward polar launches without requiring fuel-expensive dogleg maneuvers around Sri Lanka."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What was India's first experimental remote sensing satellite, launched in June 1979?",
+    "options": [
+      "Rohini RS-1",
+      "Aryabhata",
+      "IRS-1A",
+      "Bhaskara-I"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bhaskara-I carried TV cameras and microwave radiometers to collect hydrology, forestry, and oceanography data over India."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which Chandrayaan-1 instrument impacted the lunar surface on November 14, 2008, confirming water molecules in the lunar exosphere?",
+    "options": [
+      "APXS",
+      "Moon Impact Probe (MIP)",
+      "ChaSTE",
+      "LIBS"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Moon Impact Probe struck near Shackleton Crater at the site named Jawahar Point, contributing to the discovery of lunar water alongside NASA's M3."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which payload aboard Chandrayaan-3's Vikram lander directly measured the vertical temperature profile of lunar topsoil?",
+    "options": [
+      "RAMBHA-LP",
+      "ChaSTE",
+      "ILSA",
+      "LIBS"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chandra's Surface Thermophysical Experiment (ChaSTE) drove a thermal probe into the regolith, revealing surprisingly steep temperature drops just centimeters below the surface."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which instrument on the Pragyan rover confirmed the presence of sulfur near the Moon's south pole using laser spectroscopy?",
+    "options": [
+      "APXS",
+      "ILSA",
+      "SHAPE",
+      "LIBS (Laser-Induced Breakdown Spectroscopy)"
+    ],
+    "correctIndex": 3,
+    "explanation": "LIBS vaporized tiny amounts of lunar soil with laser pulses to read elemental emission lines, confirming sulfur, aluminum, calcium, iron, and more."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What is the name of the primary solar coronagraph payload on Aditya-L1 developed by the Indian Institute of Astrophysics?",
+    "options": [
+      "SUIT",
+      "VELC (Visible Emission Line Coronagraph)",
+      "ASPEX",
+      "SoLEXS"
+    ],
+    "correctIndex": 1,
+    "explanation": "VELC blocks the bright solar disk to continuously observe the solar corona and coronal mass ejections closer to the Sun's limb than many predecessors."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which indigenous cryogenic engine powers the upper stage of ISRO's LVM3 rocket?",
+    "options": [
+      "S200",
+      "CE-20",
+      "CE-7.5",
+      "Vikas-4"
+    ],
+    "correctIndex": 1,
+    "explanation": "The CE-20 runs on liquid hydrogen and liquid oxygen in a gas-generator cycle and is rated at ~200 kN thrust, also human-rated for Gaganyaan."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "On which exact date did the Mars Orbiter Mission (Mangalyaan) enter Martian orbit?",
+    "options": [
+      "August 15, 2014",
+      "January 12, 2014",
+      "September 24, 2014",
+      "November 5, 2013"
+    ],
+    "correctIndex": 2,
+    "explanation": "After a roughly 10-month interplanetary cruise from its November 5, 2013 launch, MOM successfully executed Mars Orbit Insertion on September 24, 2014."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What is the name of ISRO's winged Reusable Launch Vehicle demonstrator that achieved autonomous landing trials called LEX?",
+    "options": [
+      "Gagan",
+      "Trishul",
+      "Avatar",
+      "Pushpak"
+    ],
+    "correctIndex": 3,
+    "explanation": "Named after the mythological flying chariot, Pushpak successfully completed autonomous runway landing experiments validating reusable spaceplane guidance."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What was the name of the world's first artificial satellite, launched by the Soviet Union in October 1957?",
+    "options": [
+      "Sputnik 1",
+      "Luna 1",
+      "Explorer 1",
+      "Vostok 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Launched on October 4, 1957, Sputnik 1 orbited Earth emitting radio beeps and sparked the Space Age."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Who was the first human to travel into space?",
+    "options": [
+      "Alexei Leonov",
+      "Neil Armstrong",
+      "Yuri Gagarin",
+      "Alan Shepard"
+    ],
+    "correctIndex": 2,
+    "explanation": "Soviet cosmonaut Yuri Gagarin completed one orbit around Earth aboard Vostok 1 on April 12, 1961."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Who was the first woman to travel into space?",
+    "options": [
+      "Svetlana Savitskaya",
+      "Sally Ride",
+      "Valentina Tereshkova",
+      "Mae Jemison"
+    ],
+    "correctIndex": 2,
+    "explanation": "Valentina Tereshkova orbited Earth 48 times aboard Vostok 6 in June 1963."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which Apollo mission achieved the first crewed landing on the Moon in July 1969?",
+    "options": [
+      "Apollo 8",
+      "Apollo 12",
+      "Apollo 11",
+      "Apollo 10"
+    ],
+    "correctIndex": 2,
+    "explanation": "Neil Armstrong and Buzz Aldrin landed in the Sea of Tranquility on July 20, 1969, while Michael Collins orbited above."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which NASA space telescope launched in 1990 revolutionized optical astronomy from low Earth orbit?",
+    "options": [
+      "Spitzer Space Telescope",
+      "James Webb Space Telescope",
+      "Chandra X-ray Observatory",
+      "Hubble Space Telescope"
+    ],
+    "correctIndex": 3,
+    "explanation": "Positioned above Earth's distorting atmosphere, Hubble delivered crisp images enabling precise measurements of cosmic expansion."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which NASA rover landed in Jezero Crater on Mars in February 2021 accompanied by the Ingenuity helicopter?",
+    "options": [
+      "Perseverance",
+      "Curiosity",
+      "Spirit",
+      "Opportunity"
+    ],
+    "correctIndex": 0,
+    "explanation": "Perseverance searches for signs of ancient microbial life and caches rock samples for future return to Earth."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which spacecraft, launched in 1977, became the first human-made object to enter interstellar space?",
+    "options": [
+      "New Horizons",
+      "Voyager 2",
+      "Pioneer 10",
+      "Voyager 1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Voyager 1 crossed the heliopause into interstellar space in August 2012, carrying a Golden Record representing Earth."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "What is the name of China's permanent modular space station operating in low Earth orbit?",
+    "options": [
+      "Mir",
+      "Salyut",
+      "Skylab",
+      "Tiangong"
+    ],
+    "correctIndex": 3,
+    "explanation": "Literally meaning \"Heavenly Palace,\" China completed its three-module Tiangong space station in late 2022."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which NASA program aims to return humans to the Moon and land the first woman and next man near its south pole?",
+    "options": [
+      "Apollo II",
+      "Artemis",
+      "Gemini",
+      "OrionX"
+    ],
+    "correctIndex": 1,
+    "explanation": "Artemis began with the uncrewed Artemis I lunar flyby test flight of SLS and Orion in late 2022."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which NASA probe completed the first flyby of Pluto in July 2015?",
+    "options": [
+      "Juno",
+      "Pioneer 11",
+      "New Horizons",
+      "Voyager 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Launched in 2006, New Horizons revealed Pluto's heart-shaped nitrogen glacier Sputnik Planitia before flying past Kuiper Belt object Arrokoth."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "What was the name of the ESA lander deployed by Rosetta that made the first soft landing on a comet in 2014?",
+    "options": [
+      "Beagle 2",
+      "Philae",
+      "Huygens",
+      "Schiaparelli"
+    ],
+    "correctIndex": 1,
+    "explanation": "Philae touched down on Comet 67P/Churyumov–Gerasimenko on November 12, 2014, operating for roughly 64 hours on battery power."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which NASA-ESA-ASI mission studied Saturn for 13 years before ending with a Grand Finale plunge into the planet in 2017?",
+    "options": [
+      "Cassini-Huygens",
+      "Galileo",
+      "Mariner 10",
+      "Juno"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cassini orbited Saturn while the ESA-built Huygens probe made history in 2005 by landing on Titan's surface."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Where is the James Webb Space Telescope (JWST) stationed in space?",
+    "options": [
+      "In a polar lunar orbit",
+      "Around the Sun-Earth L1 point",
+      "In low Earth orbit near Hubble",
+      "In a halo orbit around the Sun-Earth L2 Lagrange point"
+    ],
+    "correctIndex": 3,
+    "explanation": "Orbiting ~1.5 million km away from Earth on the night side shields JWST's infrared mirrors from Sun, Earth, and Moon heat."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which space telescope primarily operates in the infrared and was launched on December 25, 2021?",
+    "options": [
+      "Kepler",
+      "TESS",
+      "Euclid",
+      "James Webb Space Telescope"
+    ],
+    "correctIndex": 3,
+    "explanation": "JWST's 6.5-meter gold-coated beryllium mirror peers through cosmic dust to observe the earliest galaxies and exoplanet atmospheres."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which Japanese (JAXA) spacecraft collected subsurface samples from asteroid Ryugu and returned them to Earth in December 2020?",
+    "options": [
+      "Dawn",
+      "OSIRIS-REx",
+      "Hayabusa2",
+      "Akatsuki"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hayabusa2 returned over 5 grams of pristine carbonaceous asteroid material to Australia in 2020 and continues on an extended mission."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which NASA spacecraft intentionally crashed into the asteroid moonlet Dimorphos in 2022 to test planetary defense?",
+    "options": [
+      "DART",
+      "Lucy",
+      "Psyche",
+      "OSIRIS-REx"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Double Asteroid Redirection Test shortened Dimorphos's orbital period around Didymos by over 32 minutes."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which Soviet cosmonaut performed the very first spacewalk (extravehicular activity) in March 1965?",
+    "options": [
+      "Valeri Polyakov",
+      "Gherman Titov",
+      "Alexei Leonov",
+      "Yuri Gagarin"
+    ],
+    "correctIndex": 2,
+    "explanation": "During Voskhod 2, Leonov floated outside his capsule for 12 minutes, facing a dramatic battle to deflate his ballooned suit to re-enter."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which spacecraft currently orbits Jupiter in a polar orbit studying its interior structure, magnetic field, and auroras?",
+    "options": [
+      "Europa Clipper",
+      "Juice",
+      "Juno",
+      "Galileo"
+    ],
+    "correctIndex": 2,
+    "explanation": "Arriving at Jupiter in 2016, Juno uses massive solar arrays instead of RTGs to operate at 5 AU from the Sun."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What record closest distance to the solar surface did NASA's Parker Solar Probe reach during its December 2024 perihelion?",
+    "options": [
+      "About 150,000 km",
+      "About 22 million km",
+      "About 6.1–6.2 million km",
+      "About 45 million km"
+    ],
+    "correctIndex": 2,
+    "explanation": "At roughly 6.1 million km above the photosphere, Parker Solar Probe also peaked near 692,000 km/h—the fastest human-made object ever."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What was the name of the NASA rover that landed on Mars's Gale Crater in August 2012, powered by a plutonium RTG?",
+    "options": [
+      "InSight",
+      "Perseverance",
+      "Viking 1",
+      "Curiosity"
+    ],
+    "correctIndex": 3,
+    "explanation": "Curiosity has spent over a decade climbing Mount Sharp, uncovering evidence that Gale Crater once hosted habitable freshwater lakes."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "How many total powered flights did NASA's Ingenuity Mars Helicopter complete before its final flight on January 18, 2024?",
+    "options": [
+      "38 flights",
+      "104 flights",
+      "5 flights",
+      "72 flights"
+    ],
+    "correctIndex": 3,
+    "explanation": "Originally planned as just a five-flight technology demonstration over 30 days, Ingenuity flew 72 times across nearly three years."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which joint ESA–JAXA mission launched in 2018 is en route to enter orbit around Mercury in late 2026?",
+    "options": [
+      "BepiColombo",
+      "Juice",
+      "Mariner 10",
+      "Messenger"
+    ],
+    "correctIndex": 0,
+    "explanation": "Composed of the Mercury Planetary Orbiter and Mercury Magnetospheric Orbiter, it is named after Italian scientist Giuseppe \"Bepi\" Colombo."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which exoplanet-hunting space telescope discovered over 2,600 confirmed planets using the transit method between 2009 and 2018?",
+    "options": [
+      "Gaia",
+      "Hipparcos",
+      "Fermi",
+      "Kepler"
+    ],
+    "correctIndex": 3,
+    "explanation": "By staring continuously at over 150,000 stars in Cygnus and Lyra, Kepler detected tiny rhythmic dips caused by transiting exoplanets."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "What year did the iconic International Space Station (ISS) launch its very first module, Zarya?",
+    "options": [
+      "1991",
+      "2005",
+      "2001",
+      "1998"
+    ],
+    "correctIndex": 3,
+    "explanation": "Zarya launched in November 1998; continuous human habitation aboard the ISS began with Expedition 1 in November 2000."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which asteroid was sampled by NASA's OSIRIS-REx mission, returning over 120 grams of material to Earth in September 2023?",
+    "options": [
+      "Itokawa",
+      "Ryugu",
+      "Bennu",
+      "Vesta"
+    ],
+    "correctIndex": 2,
+    "explanation": "OSIRIS-REx dropped its sample capsule into Utah's desert in 2023 before renaming its extended mission to visit asteroid Apophis."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which ESA mission launched in April 2023 is designed to explore Jupiter's icy ocean moons Ganymede, Callisto, and Europa?",
+    "options": [
+      "Hera",
+      "Europa Clipper",
+      "JUICE",
+      "Dragonfly"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Jupiter Icy Moons Explorer (JUICE) will eventually enter orbit around Ganymede—the first spacecraft to orbit a moon other than Earth's."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which astronomer first used a telescope to observe Jupiter's four largest moons in 1610?",
+    "options": [
+      "Nicolaus Copernicus",
+      "Edmond Halley",
+      "Galileo Galilei",
+      "Tycho Brahe"
+    ],
+    "correctIndex": 2,
+    "explanation": "Galileo's discovery of Io, Europa, Ganymede, and Callisto proved not all celestial bodies orbit Earth."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Who proposed the heliocentric model placing the Sun rather than Earth at the center of the planetary system in 1543?",
+    "options": [
+      "Claudius Ptolemy",
+      "Johannes Kepler",
+      "Isaac Newton",
+      "Nicolaus Copernicus"
+    ],
+    "correctIndex": 3,
+    "explanation": "Copernicus published \"De revolutionibus orbium coelestium\" shortly before his death, igniting the Copernican Revolution."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "easy",
+    "questionText": "Which American astronomer observationally proved in the 1920s that spiral nebulae are distant galaxies far outside the Milky Way?",
+    "options": [
+      "Edwin Hubble",
+      "Stephen Hawking",
+      "Albert Einstein",
+      "Carl Sagan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Using Cepheid variables observed with the 100-inch Hooker telescope, Hubble measured Andromeda's distance and later charted cosmic expansion."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which Indian-American astrophysicist won the 1983 Nobel Prize in Physics for work on stellar structure and evolution?",
+    "options": [
+      "C. V. Raman",
+      "Satyendra Nath Bose",
+      "Subrahmanyan Chandrasekhar",
+      "Meghnad Saha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chandrasekhar calculated the maximum mass of a white dwarf at age 19 while traveling by ship from India to England."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which astronomer mathematically predicted the existence and position of Neptune before it was telescopically observed in 1846?",
+    "options": [
+      "Urbain Le Verrier",
+      "Edmond Halley",
+      "Giovanni Cassini",
+      "William Herschel"
+    ],
+    "correctIndex": 0,
+    "explanation": "Irregularities in Uranus's orbit guided Le Verrier's calculations; Johann Galle observed Neptune within 1 degree of his prediction."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which astrophysicist discovered the very first pulsar in 1967 while working as a postgraduate student at Cambridge?",
+    "options": [
+      "Cecilia Payne-Gaposchkin",
+      "Vera Rubin",
+      "Jocelyn Bell Burnell",
+      "Annie Jump Cannon"
+    ],
+    "correctIndex": 2,
+    "explanation": "Her detection of remarkably regular 1.33-second radio pulses (playfully nicknamed LGM-1) revealed rapidly spinning neutron stars."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "medium",
+    "questionText": "Which physicist formulated the idea of the expanding universe and the \"primeval atom\" (precursor to the Big Bang theory) in 1927?",
+    "options": [
+      "Arthur Eddington",
+      "Georges Lemaître",
+      "Karl Schwarzschild",
+      "Fred Hoyle"
+    ],
+    "correctIndex": 1,
+    "explanation": "Belgian priest and physicist Lemaître derived expanding-universe solutions from Einstein's equations independently before Hubble's 1929 plot."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which Danish astronomer compiled the remarkably accurate pre-telescopic planetary observations that Johannes Kepler later used to derive his laws of motion?",
+    "options": [
+      "Tycho Brahe",
+      "John Flamsteed",
+      "Nicolaus Copernicus",
+      "Giovanni Cassini"
+    ],
+    "correctIndex": 0,
+    "explanation": "Working from his island observatory Uraniborg, Brahe recorded decades of precise naked-eye measurements, especially of Mars's orbit."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which Indian astrophysicist derived the ionization equation linking stellar spectra directly to temperature and pressure in 1920?",
+    "options": [
+      "Govind Swarup",
+      "Meghnad Saha",
+      "Jayant Narlikar",
+      "Subrahmanyan Chandrasekhar"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Saha ionization equation laid the theoretical foundation for modern stellar astrophysics and spectral classification."
+  },
+  {
+    "topicId": "space-astronomy",
+    "difficulty": "hard",
+    "questionText": "Which British astronomer first discovered the planet Uranus in 1781 using a homemade reflecting telescope?",
+    "options": [
+      "John Flamsteed",
+      "Edmond Halley",
+      "James Bradley",
+      "William Herschel"
+    ],
+    "correctIndex": 3,
+    "explanation": "Originally naming it \"Georgium Sidus,\" Herschel's find was the first planet discovered in modern history with a telescope."
+  }
+]

@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Harappan site in Gujarat is famous for its ancient tidal dockyard?",
+    "options": [
+      "Harappa",
+      "Lothal",
+      "Kalibangan",
+      "Banawali"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lothal, situated near the Bhogavo River in Gujarat, had the world's earliest known tidal dockyard used for maritime trade with Mesopotamia."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which metal was NOT known to the people of the Indus Valley Civilization?",
+    "options": [
+      "Bronze",
+      "Copper",
+      "Iron",
+      "Gold"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Indus Valley Civilization belonged to the Bronze Age; iron came into widespread use in India only later during the Vedic period."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who led the first excavation of Harappa in 1921?",
+    "options": [
+      "S. R. Rao",
+      "Mortimer Wheeler",
+      "Daya Ram Sahni",
+      "Rakhal Das Banerji"
+    ],
+    "correctIndex": 2,
+    "explanation": "Daya Ram Sahni excavated Harappa in 1921, while Rakhal Das Banerji discovered Mohenjo-daro the following year in 1922."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which animal is most frequently depicted on the terracotta and steatite seals of the Indus Valley Civilization?",
+    "options": [
+      "Lion",
+      "Unicorn (one-horned bull)",
+      "Camel",
+      "Horse"
+    ],
+    "correctIndex": 1,
+    "explanation": "The mythical one-horned bull (commonly called the unicorn) is the most common motif found on Harappan seals; horses and lions are absent from seal iconography."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Evidence of the earliest ploughed agricultural field in the Harappan world has been found at which site?",
+    "options": [
+      "Dholavira",
+      "Chanhudaro",
+      "Kalibangan",
+      "Surkotada"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kalibangan in Rajasthan revealed a ploughed field with furrow marks in two perpendicular directions, indicating multi-cropping practices."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Indus Valley city was uniquely divided into three parts—Citadel, Middle Town, and Lower Town—instead of the usual two?",
+    "options": [
+      "Rakhigarhi",
+      "Mohenjo-daro",
+      "Dholavira",
+      "Harappa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dholavira on Khadir Bet island in Gujarat featured a unique three-tier urban layout along with sophisticated rock-cut water reservoirs."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Chanhudaro, located in Sindh, is unique among major Indus Valley sites because it lacked which feature?",
+    "options": [
+      "Brick drainage",
+      "A fortified citadel",
+      "Pottery kilns",
+      "Bead workshops"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chanhudaro is the only major Harappan city excavated without a citadel; it served primarily as a craft and bead-making center."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "In Mesopotamian cuneiform records, the Indus Valley region was referred to by what name?",
+    "options": [
+      "Meluhha",
+      "Dilmun",
+      "Sumer",
+      "Magan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mesopotamian texts identify Meluhha as the trading partner corresponding to the Indus Valley, while Dilmun refers to Bahrain and Magan to Oman."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Harappan site in Haryana is considered the largest known Indus Valley Civilization settlement by area?",
+    "options": [
+      "Mitathal",
+      "Rakhigarhi",
+      "Kunal",
+      "Banawali"
+    ],
+    "correctIndex": 1,
+    "explanation": "Spread across multiple mounds in Hisar district, Haryana, Rakhigarhi surpasses Mohenjo-daro in area as the largest known Harappan site."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "At which Harappan site was a ten-symbol large inscription, often called the 'Harappan signboard', discovered near a northern gateway?",
+    "options": [
+      "Dholavira",
+      "Daimabad",
+      "Lothal",
+      "Kalibangan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Excavations by R. S. Bisht at Dholavira uncovered a large wooden signboard inlaid with ten white gypsum characters of the undeciphered Indus script."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which of the four Vedas is the oldest?",
+    "options": [
+      "Yajurveda",
+      "Atharvaveda",
+      "Samaveda",
+      "Rigveda"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Rigveda, composed around 1500–1200 BCE, is the oldest Vedic text and contains 1,028 hymns (suktas) arranged in ten mandalas."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "The famous Gayatri Mantra is dedicated to which Vedic deity?",
+    "options": [
+      "Agni",
+      "Varuna",
+      "Savitr",
+      "Indra"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Gayatri Mantra, appearing in the third mandala of the Rigveda and attributed to sage Vishvamitra, is addressed to the solar deity Savitr."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Veda is primarily a collection of melodies and chants used during Vedic sacrifices?",
+    "options": [
+      "Rigveda",
+      "Atharvaveda",
+      "Yajurveda",
+      "Samaveda"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Samaveda arranges Rigvedic verses into musical notations for chanting by the Udgatri priests and is regarded as the root of Indian classical music."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "India's national motto 'Satyameva Jayate' is taken from which Upanishad?",
+    "options": [
+      "Mundaka Upanishad",
+      "Katha Upanishad",
+      "Chandogya Upanishad",
+      "Brihadaranyaka Upanishad"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Satyameva Jayate' (Truth alone triumphs) comes from the Mundaka Upanishad, part of the Atharvaveda tradition."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "In the Rigveda, the Battle of the Ten Kings (Dasharajna) was fought on the banks of which river?",
+    "options": [
+      "Asikni (Chenab)",
+      "Shutudri (Sutlej)",
+      "Parushni (Ravi)",
+      "Vitasta (Jhelum)"
+    ],
+    "correctIndex": 2,
+    "explanation": "King Sudas of the Bharata tribe defeated a confederation of ten tribes on the banks of the river Parushni, identified with the modern Ravi."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which deity was known as 'Purandara' (breaker of forts) and received the largest number of hymns in the Rigveda?",
+    "options": [
+      "Soma",
+      "Indra",
+      "Rudra",
+      "Agni"
+    ],
+    "correctIndex": 1,
+    "explanation": "Indra is the most prominent deity of the Rigveda with around 250 hymns dedicated to him, followed by Agni with about 200 hymns."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "The tenth mandala of the Rigveda contains the Purusha Sukta, which gives the earliest textual reference to what?",
+    "options": [
+      "The fourfold varna system",
+      "The six orthodox philosophical schools",
+      "The doctrine of karma and rebirth",
+      "The ashrama stages of life"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Purusha Sukta describes the cosmic being Purusha from whose body the four varnas—Brahmana, Kshatriya, Vaishya, and Shudra—originated."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "In the Later Vedic period, which officer was specifically responsible for the collection of taxes and tributes?",
+    "options": [
+      "Senani",
+      "Bhagadugha",
+      "Gramani",
+      "Sangrahitri"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Bhagadugha acted as the tax collector in the Later Vedic administration, whereas the Sangrahitri served as the treasurer."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Where did Gautama Buddha deliver his first sermon (Dharmachakrapravartana)?",
+    "options": [
+      "Kushinagar",
+      "Bodh Gaya",
+      "Lumbini",
+      "Sarnath"
+    ],
+    "correctIndex": 3,
+    "explanation": "After attaining enlightenment at Bodh Gaya, Buddha preached his first sermon to five ascetics at the Deer Park in Sarnath near Varanasi."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who was the 24th and last Tirthankara of Jainism?",
+    "options": [
+      "Vardhamana Mahavira",
+      "Parshvanatha",
+      "Rishabhanatha",
+      "Neminatha"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vardhamana Mahavira was the 24th Tirthankara, preceded by Parshvanatha (23rd) and Rishabhanatha (1st)."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "In which language were the earliest Buddhist canonical texts (the Pali Canon) composed?",
+    "options": [
+      "Pali",
+      "Sanskrit",
+      "Prakrit",
+      "Ardhamagadhi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Early Theravada Buddhist scriptures, known as the Tripitaka, were preserved in Pali, a vernacular language spoken in northern India."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "What does the term 'Mahaparinirvana' refer to in Buddhism?",
+    "options": [
+      "The Buddha's passing away at Kushinagar",
+      "The Buddha's first monastic assembly",
+      "The Buddha's renunciation of palace life",
+      "The Buddha's attainment of enlightenment"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mahaparinirvana denotes the final nirvana—Gautama Buddha's death around 483 BCE at Kushinagar in modern Uttar Pradesh."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which king patronized the Third Buddhist Council held at Pataliputra?",
+    "options": [
+      "Ajatashatru",
+      "Kalashoka",
+      "Ashoka",
+      "Kanishka"
+    ],
+    "correctIndex": 2,
+    "explanation": "Emperor Ashoka convened the Third Buddhist Council around 250 BCE at Pataliputra, presided over by the monk Moggaliputta Tissa."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "The formal split of Buddhism into Hinayana and Mahayana took place during which Buddhist Council?",
+    "options": [
+      "First Buddhist Council",
+      "Fourth Buddhist Council",
+      "Third Buddhist Council",
+      "Second Buddhist Council"
+    ],
+    "correctIndex": 1,
+    "explanation": "Held in Kashmir under Kushan emperor Kanishka and presided over by Vasumitra, the Fourth Council saw the formal division into Hinayana and Mahayana."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who presided over the First Buddhist Council held at Rajagriha shortly after Buddha's death?",
+    "options": [
+      "Mahakassapa",
+      "Upali",
+      "Ananda",
+      "Sabakami"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mahakassapa presided over the First Council patronized by King Ajatashatru, where Ananda recited the Sutta Pitaka and Upali recited the Vinaya Pitaka."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which core Jain doctrine emphasizes that reality has multiple viewpoints and truth is relative?",
+    "options": [
+      "Advaita",
+      "Anatmavada",
+      "Anekantavada",
+      "Pratityasamutpada"
+    ],
+    "correctIndex": 2,
+    "explanation": "Anekantavada (many-sidedness) is a foundational Jain philosophical principle closely linked with Syadvada, the doctrine of conditional predication."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which fifth vow was added by Mahavira to the four vows taught by Parshvanatha?",
+    "options": [
+      "Satya (truthfulness)",
+      "Aparigraha (non-possession)",
+      "Brahmacharya (celibacy)",
+      "Ahimsa (non-violence)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Parshvanatha taught non-violence, truth, non-stealing, and non-possession; Mahavira added the fifth vow of celibacy (brahmacharya)."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "The First Jain Council, which compiled the twelve Angas, was held at Pataliputra under whose leadership?",
+    "options": [
+      "Bhadrabahu",
+      "Devardhi Kshamashramana",
+      "Sthulabhadra",
+      "Hemachandra"
+    ],
+    "correctIndex": 2,
+    "explanation": "During a famine in Magadha, Bhadrabahu led followers south while Sthulabhadra remained in Pataliputra and presided over the First Jain Council."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Pitaka of the Buddhist canon deals specifically with philosophical and psychological analysis of the Dhamma?",
+    "options": [
+      "Jataka Pitaka",
+      "Vinaya Pitaka",
+      "Abhidhamma Pitaka",
+      "Sutta Pitaka"
+    ],
+    "correctIndex": 2,
+    "explanation": "While the Vinaya Pitaka covers monastic rules and the Sutta Pitaka contains Buddha's discourses, the Abhidhamma Pitaka systematizes philosophical doctrine."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "In the Ajivika sect founded by Makkhali Gosala, what was the central philosophical concept?",
+    "options": [
+      "Sunyata (emptiness)",
+      "Kshanikavada (momentariness)",
+      "Niyati (absolute determinism)",
+      "Anattavada (no-self)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Ajivikas believed that every event in the universe is strictly predetermined by Niyati (fate), leaving no scope for human free will."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which ancient Greek ambassador wrote 'Indica' after visiting the court of Chandragupta Maurya?",
+    "options": [
+      "Strabo",
+      "Fa-Hien",
+      "Deimachus",
+      "Megasthenes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Megasthenes was sent by Seleucus I Nicator to Chandragupta Maurya's court at Pataliputra and documented Mauryan society in 'Indica'."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which bloody war around 261 BCE transformed Emperor Ashoka into a follower of Dhamma?",
+    "options": [
+      "Battle of Takkola",
+      "Kalinga War",
+      "Battle of Hydaspes",
+      "Battle of Tarain"
+    ],
+    "correctIndex": 1,
+    "explanation": "The immense loss of life in the Kalinga War (described in Major Rock Edict XIII) deeply moved Ashoka to renounce aggressive conquest."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "What was the capital of the Magadha Empire during the reign of Ashoka?",
+    "options": [
+      "Taxila",
+      "Ujjayini",
+      "Pataliputra",
+      "Rajagriha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Originally founded as Pataligrama by Ajatashatru and made capital by Udayin, Pataliputra (modern Patna) remained the Mauryan imperial capital."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who first successfully deciphered the Brahmi script used in Ashoka's edicts in 1837?",
+    "options": [
+      "Alexander Cunningham",
+      "James Prinsep",
+      "William Jones",
+      "John Marshall"
+    ],
+    "correctIndex": 1,
+    "explanation": "James Prinsep, an officer of the East India Company mint and secretary of the Asiatic Society, deciphered Ashokan Brahmi in 1837."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which of the sixteen Mahajanapadas was located in South India, on the banks of the Godavari River?",
+    "options": [
+      "Chedi",
+      "Avanti",
+      "Matsya",
+      "Asmaka"
+    ],
+    "correctIndex": 3,
+    "explanation": "Asmaka (Assaka), with its capital at Potana (Paithan/Bodhan region), was the only Mahajanapada situated south of the Vindhyas."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Mauryan ruler is known in Greek sources by the title 'Amitrochates' (Sanskrit: Amitraghata)?",
+    "options": [
+      "Brihadratha",
+      "Bindusara",
+      "Chandragupta Maurya",
+      "Ashoka"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bindusara, son of Chandragupta Maurya, was called Amitraghata ('slayer of foes'), rendered as Amitrochates by Greek historians."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who assassinated Brihadratha, the last Mauryan emperor, to establish the Shunga dynasty?",
+    "options": [
+      "Pushyamitra Shunga",
+      "Simuka",
+      "Vasudeva Kanva",
+      "Kharavela"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 185 BCE, the Mauryan commander-in-chief Pushyamitra Shunga killed Brihadratha during a military parade and founded the Shunga dynasty."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Ashokan edict explicitly mentions the Kalinga War and names contemporary Hellenistic kings such as Antiochus and Ptolemy?",
+    "options": [
+      "Major Rock Edict XIII",
+      "Major Rock Edict II",
+      "Minor Rock Edict I",
+      "Pillar Edict VII"
+    ],
+    "correctIndex": 0,
+    "explanation": "Major Rock Edict XIII records Ashoka's remorse over the Kalinga War and lists five Hellenistic rulers to whom he sent Dhamma envoys."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "In the Mauryan administration, what was the specific role of the 'Samaharta'?",
+    "options": [
+      "Chief collector of revenue",
+      "Chief treasurer and custodian of storehouses",
+      "Superintendent of weights and measures",
+      "Chief judge of criminal courts"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Samaharta was the chief revenue collector responsible for assessment across the empire, while the Sannidhata was the chief treasurer."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which dynasty immediately preceded the Mauryan Empire in Magadha?",
+    "options": [
+      "Nanda dynasty",
+      "Shunga dynasty",
+      "Haryanka dynasty",
+      "Shishunaga dynasty"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chandragupta Maurya, guided by Chanakya, overthrew Dhana Nanda, the last ruler of the Nanda dynasty, around 322 BCE."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Gupta emperor is famously known as the 'Napoleon of India' due to his extensive military conquests?",
+    "options": [
+      "Samudragupta",
+      "Skandagupta",
+      "Chandragupta I",
+      "Chandragupta II"
+    ],
+    "correctIndex": 0,
+    "explanation": "Historian V. A. Smith dubbed Samudragupta the 'Napoleon of India' because of his undefeated campaigns recorded in the Prayagraj pillar inscription."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Chinese Buddhist pilgrim visited India during the reign of Chandragupta II (Vikramaditya)?",
+    "options": [
+      "Hiuen Tsang",
+      "Sung Yun",
+      "Fa-Hien",
+      "I-Tsing"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fa-Hien (Faxian) travelled through India between 399 and 414 CE during Chandragupta II's reign to collect Buddhist manuscripts."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Saka Era starting year, still used in India's national calendar, is traditionally linked to the accession of Kanishka?",
+    "options": [
+      "78 CE",
+      "57 BCE",
+      "606 CE",
+      "319 CE"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Shaka Era begins in 78 CE, widely attributed to the Kushan emperor Kanishka; the Vikram Era starts in 57 BCE and the Gupta Era in 319 CE."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who composed the Prayag Prashasti (Allahabad Pillar Inscription) praising Samudragupta?",
+    "options": [
+      "Ravikirti",
+      "Harishena",
+      "Kalidasa",
+      "Banabhatta"
+    ],
+    "correctIndex": 1,
+    "explanation": "Harishena, Samudragupta's court poet and minister (sandhivigrahika), composed the Sanskrit eulogy inscribed on the Ashokan pillar at Prayagraj."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Kushan ruler introduced gold coins in India on a large scale with Greek, Iranian, and Indian deities?",
+    "options": [
+      "Kujula Kadphises",
+      "Menander I",
+      "Kanishka",
+      "Gondophares"
+    ],
+    "correctIndex": 2,
+    "explanation": "While Vima Kadphises first issued Kushan gold coins, Kanishka issued gold coins extensively featuring diverse deities including Buddha, Shiva, and Mithra."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who founded the famous Nalanda Mahavihara (university) during the Gupta period?",
+    "options": [
+      "Skandagupta",
+      "Samudragupta",
+      "Harshavardhana",
+      "Kumaragupta I"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nalanda University in Bihar was founded in the 5th century CE by Gupta emperor Kumaragupta I and later flourished under Harshavardhana and the Palas."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "The Iron Pillar at Mehrauli (Delhi), famous for its rust resistance, is associated with which Gupta king?",
+    "options": [
+      "Chandragupta I",
+      "Kumaragupta I",
+      "Chandragupta II",
+      "Samudragupta"
+    ],
+    "correctIndex": 2,
+    "explanation": "The inscription on the Mehrauli Iron Pillar refers to a king named 'Chandra', widely identified by historians as Chandragupta II Vikramaditya."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Indo-Greek king's philosophical dialogue with the Buddhist monk Nagasena is recorded in the 'Milinda Panha'?",
+    "options": [
+      "Menander I",
+      "Demetrius I",
+      "Eucratides",
+      "Antialcidas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Menander I (Milinda), who ruled northwestern India in the 2nd century BCE, debated Buddhist philosophy with Nagasena in the Pali text 'Milinda Panha'."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Gupta emperor successfully repulsed the first major invasion of the Hunas (White Huns), as recorded in the Bhitari Pillar inscription?",
+    "options": [
+      "Narasimhagupta",
+      "Purugupta",
+      "Kumaragupta I",
+      "Skandagupta"
+    ],
+    "correctIndex": 3,
+    "explanation": "Skandagupta defeated the Huna invaders around 455–467 CE, earning praise in the Bhitari and Junagadh inscriptions."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Satavahana ruler is praised in the Nasik cave inscription as 'Eka-Brahmana' and the destroyer of the Shakas, Yavanas, and Pahlavas?",
+    "options": [
+      "Hala",
+      "Simuka",
+      "Vasishthiputra Pulumavi",
+      "Gautamiputra Satakarni"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gautamiputra Satakarni revived Satavahana power in the 2nd century CE by defeating the Western Kshatrapa ruler Nahapana."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Who authored the Sanskrit drama 'Mudrarakshasa', describing how Chanakya helped Chandragupta Maurya overthrow the Nandas?",
+    "options": [
+      "Bhasa",
+      "Vishakhadatta",
+      "Kalidasa",
+      "Shudraka"
+    ],
+    "correctIndex": 1,
+    "explanation": "Written during the Gupta era, Vishakhadatta's political play 'Mudrarakshasa' dramatizes Chanakya's statecraft against the Nanda minister Rakshasa."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which ancient trade inscription at Junagadh, issued by Rudradaman I around 150 CE, is the first long royal inscription in chaste Sanskrit?",
+    "options": [
+      "Besnagar Pillar Inscription",
+      "Girnar (Junagadh) Rock Inscription",
+      "Nanaghat Inscription",
+      "Hathigumpha Inscription"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rudradaman I's Junagadh inscription records the repair of the Sudarshana Lake originally built under Chandragupta Maurya, written in classical Sanskrit prose."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "The famous rock-cut Shore Temple and Pancha Rathas at Mahabalipuram were built by which dynasty?",
+    "options": [
+      "Cheras",
+      "Cholas",
+      "Pandyas",
+      "Pallavas"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Pallava rulers, notably Narasimhavarman I (Mamalla) and Narasimhavarman II (Rajasimha), built the monoliths and Shore Temple at Mahabalipuram."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "What was the capital of the mighty Vijayanagara Empire?",
+    "options": [
+      "Kanchipuram",
+      "Hampi",
+      "Badami",
+      "Madurai"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hampi, situated on the banks of the Tungabhadra River in Karnataka, served as the capital of Vijayanagara until its sack in 1565."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who was the greatest ruler of the Vijayanagara Empire, belonging to the Tuluva dynasty?",
+    "options": [
+      "Deva Raya II",
+      "Achyuta Deva Raya",
+      "Harihara I",
+      "Krishnadevaraya"
+    ],
+    "correctIndex": 3,
+    "explanation": "Krishnadevaraya (reigned 1509–1529) expanded the empire, patronized Telugu literature (including his own 'Amuktamalyada'), and defeated the Bahmani successor states."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Chola emperor led a successful naval expedition across the Bay of Bengal against the Srivijaya Empire in Southeast Asia?",
+    "options": [
+      "Kulottunga I",
+      "Vijayalaya",
+      "Rajaraja Chola I",
+      "Rajendra Chola I"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rajendra Chola I sent a powerful Chola fleet in 1025 CE against Srivijaya (in modern Indonesia and Malaysia) to protect maritime trade routes to China."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Rashtrakuta king commissioned the magnificent monolithic Kailasa Temple at Ellora?",
+    "options": [
+      "Govinda III",
+      "Amoghavarsha I",
+      "Krishna I",
+      "Dantidurga"
+    ],
+    "correctIndex": 2,
+    "explanation": "Carved top-down from a single basalt cliff in the 8th century CE, Cave 16 (Kailasa Temple) at Ellora was built under Rashtrakuta king Krishna I."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "The Aihole inscription, celebrating Pulakeshin II's victory over Harshavardhana, was composed by which court poet?",
+    "options": [
+      "Bharavi",
+      "Harishena",
+      "Ravikirti",
+      "Dandin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ravikirti composed the Aihole Prashasti in Sanskrit, recording that Chalukya king Pulakeshin II halted Harsha's southern advance along the Narmada River."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "In the Battle of Talikota (1565), which alliance decisively defeated the Vijayanagara Empire?",
+    "options": [
+      "The Mughal Empire",
+      "The Maratha Confederacy",
+      "A coalition of Deccan Sultanates",
+      "The Portuguese navy"
+    ],
+    "correctIndex": 2,
+    "explanation": "The combined forces of Ahmadnagar, Bijapur, Golconda, and Bidar defeated Rama Raya of Vijayanagara in 1565, leading to the ruin of Hampi."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which city served as the capital of the Early (Badami) Chalukyas?",
+    "options": [
+      "Warangal",
+      "Vatapi (Badami)",
+      "Manyakheta",
+      "Kalyani"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pulakeshin I established Vatapi (modern Badami in Karnataka) as the capital of the Early Chalukyas in the 6th century CE."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which famous Chola-era inscription from Tamil Nadu provides detailed rules for local village self-government and committee elections (Kudavolai system)?",
+    "options": [
+      "Uttaramerur Inscription",
+      "Sinnamanur Plates",
+      "Halmidi Inscription",
+      "Kudumiyanmalai Inscription"
+    ],
+    "correctIndex": 0,
+    "explanation": "Issued during the reign of Parantaka I, the Uttaramerur inscription describes the lottery-based election process (Kudavolai) and qualifications for village assembly members."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Chola king defeated the Pala ruler Mahipala I of Bengal and founded the new capital Gangaikonda Cholapuram to commemorate the campaign?",
+    "options": [
+      "Aditya I",
+      "Rajaraja Chola I",
+      "Rajendra Chola I",
+      "Parantaka I"
+    ],
+    "correctIndex": 2,
+    "explanation": "After his armies reached the Ganges river, Rajendra Chola I assumed the title 'Gangaikonda' (bringer of the Ganges) and built Gangaikonda Cholapuram."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Who founded the Rashtrakuta dynasty by overthrowing the Chalukyas of Badami in the mid-8th century?",
+    "options": [
+      "Amoghavarsha I",
+      "Krishna I",
+      "Dhruva",
+      "Dantidurga"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dantidurga defeated the last Badami Chalukya ruler Kirtivarman II around 753 CE and performed the Hiranyagarbha ritual to assert sovereign status."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Pallava ruler defeated Chalukya king Pulakeshin II, captured Vatapi, and adopted the title 'Vatapikonda'?",
+    "options": [
+      "Simhavishnu",
+      "Mahendravarman I",
+      "Nandivarman II",
+      "Narasimhavarman I"
+    ],
+    "correctIndex": 3,
+    "explanation": "Narasimhavarman I avenged his father Mahendravarman I's defeat by sacking Badami in 642 CE, earning the title 'Vatapikonda' (conqueror of Vatapi)."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Italian traveller visited Vijayanagara in 1420 during Deva Raya I's reign and left vivid accounts of its wealth?",
+    "options": [
+      "Domingo Paes",
+      "Nicolo Conti",
+      "Fernao Nuniz",
+      "Abdur Razzaq"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nicolo Conti visited in 1420 under Deva Raya I; Abdur Razzaq came later under Deva Raya II, while Paes and Nuniz visited during the Tuluva period."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Rashtrakuta emperor is credited with authoring 'Kavirajamarga', the earliest extant work on poetics and grammar in Kannada?",
+    "options": [
+      "Indra III",
+      "Govinda III",
+      "Amoghavarsha I",
+      "Krishna III"
+    ],
+    "correctIndex": 2,
+    "explanation": "Amoghavarsha I (reigned 814–878 CE), a great patron of Jainism and literature, is associated with 'Kavirajamarga' and built the capital Manyakheta."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Slave (Mamluk) Dynasty, the first dynasty of the Delhi Sultanate, in 1206?",
+    "options": [
+      "Ghiyas-ud-din Balban",
+      "Muhammad Ghori",
+      "Qutb-ud-din Aibak",
+      "Iltutmish"
+    ],
+    "correctIndex": 2,
+    "explanation": "A former slave general of Muhammad Ghori, Qutb-ud-din Aibak became Sultan of Delhi in 1206 and initiated construction of the Qutb Minar."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who was the first and only female Muslim ruler to sit on the throne of the Delhi Sultanate?",
+    "options": [
+      "Nur Jahan",
+      "Durgavati",
+      "Razia Sultana",
+      "Chand Bibi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Razia Sultana, daughter of Iltutmish, ruled Delhi from 1236 to 1240, confronting strong opposition from the Turkish nobility."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Moroccan traveller visited India during the reign of Muhammad bin Tughlaq and wrote 'Rihla'?",
+    "options": [
+      "Ibn Battuta",
+      "Marco Polo",
+      "Al-Biruni",
+      "Abdur Razzaq"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ibn Battuta arrived in Delhi in 1333, served as a qazi under Muhammad bin Tughlaq, and recorded his observations in his travelogue 'Rihla'."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which dynasty was the last ruling dynasty of the Delhi Sultanate before the Mughal invasion in 1526?",
+    "options": [
+      "Sayyid dynasty",
+      "Khilji dynasty",
+      "Tughlaq dynasty",
+      "Lodi dynasty"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Lodi dynasty ruled from 1451 to 1526 until Babur defeated Ibrahim Lodi in the First Battle of Panipat."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Delhi Sultan introduced strict market control regulations (price ceilings) and the 'Dagh' (branding of horses) system?",
+    "options": [
+      "Alauddin Khilji",
+      "Sikandar Lodi",
+      "Iltutmish",
+      "Firoz Shah Tughlaq"
+    ],
+    "correctIndex": 0,
+    "explanation": "Alauddin Khilji instituted price controls and separate markets in Delhi to maintain a large standing army at affordable pay, alongside Dagh and Chehra systems."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Sultan shifted his capital from Delhi to Daulatabad (Devagiri) and introduced token currency made of copper and brass?",
+    "options": [
+      "Bahlul Lodi",
+      "Firoz Shah Tughlaq",
+      "Ghiyas-ud-din Tughlaq",
+      "Muhammad bin Tughlaq"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both Muhammad bin Tughlaq's capital transfer to Daulatabad and his token currency experiment failed due to logistical hardships and widespread counterfeiting."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who introduced the silver coin 'Tanka' and the copper coin 'Jital' and formally organized the Iqta system in Delhi?",
+    "options": [
+      "Alauddin Khilji",
+      "Iltutmish",
+      "Balban",
+      "Qutb-ud-din Aibak"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shams-ud-din Iltutmish consolidated the Sultanate, standardized coinage with Tanka and Jital, and institutionalized the land-revenue Iqta system."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Sultan established the city of Agra in 1504 and moved his capital there?",
+    "options": [
+      "Ibrahim Lodi",
+      "Sikandar Lodi",
+      "Bahlul Lodi",
+      "Firoz Shah Tughlaq"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sikandar Lodi founded Agra in 1504 to better control the rebellious chiefs of Rajputana and Malwa."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Sultan created the 'Diwan-i-Khairat' (charity department) and 'Dar-ul-Shifa' (free hospital) and constructed an extensive canal network?",
+    "options": [
+      "Ghiyas-ud-din Balban",
+      "Jalal-ud-din Khilji",
+      "Muhammad bin Tughlaq",
+      "Firoz Shah Tughlaq"
+    ],
+    "correctIndex": 3,
+    "explanation": "Firoz Shah Tughlaq undertook major welfare and public works projects, including canals, hospitals, rest houses, and the Diwan-i-Bandagan for slaves."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Sultan crushed the power of the 'Turkan-i-Chahalgani' (the Corps of Forty nobles) and introduced the court customs of Sijda and Paibos?",
+    "options": [
+      "Iltutmish",
+      "Razia Sultana",
+      "Alauddin Khilji",
+      "Ghiyas-ud-din Balban"
+    ],
+    "correctIndex": 3,
+    "explanation": "Balban dismantled the Forty Turkish nobles to restore royal authority and demanded prostration (sijda) and kissing the monarch's feet (paibos)."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Who was Alauddin Khilji's general who led successful military expeditions deep into South India, reaching Warangal, Dwarasamudra, and Madurai?",
+    "options": [
+      "Malik Kafur",
+      "Ulugh Khan",
+      "Zafar Khan",
+      "Nusrat Khan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Malik Kafur captured enormous plunder from the Yadavas, Kakatiyas, Hoysalas, and Pandyas between 1307 and 1311."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which poet and scholar, known as the 'Parrot of India' (Tuti-i-Hind), served in the courts of several Delhi Sultans including Balban and Alauddin Khilji?",
+    "options": [
+      "Amir Khusrau",
+      "Hasan Nizami",
+      "Minhaj-i-Siraj",
+      "Ziauddin Barani"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amir Khusrau pioneered Hindavi poetry, enriched Hindustani classical music, and composed historical works such as 'Khazain-ul-Futuh'."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Mughal Empire in India by winning the First Battle of Panipat in 1526?",
+    "options": [
+      "Humayun",
+      "Sher Shah Suri",
+      "Akbar",
+      "Babur"
+    ],
+    "correctIndex": 3,
+    "explanation": "Zahir-ud-din Muhammad Babur defeated Ibrahim Lodi at Panipat in April 1526 using artillery and the Tulughma battle formation."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who wrote the 'Akbarnama', the official chronicle of Emperor Akbar's reign?",
+    "options": [
+      "Faizi",
+      "Abul Fazl",
+      "Birbal",
+      "Badauni"
+    ],
+    "correctIndex": 1,
+    "explanation": "Abul Fazl, one of Akbar's Navaratnas, wrote the three-volume 'Akbarnama', with its third volume titled 'Ain-i-Akbari'."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Mughal emperor is known as the 'Engineer King' or 'Prince of Builders' for commissioning the Taj Mahal and Jama Masjid of Delhi?",
+    "options": [
+      "Aurangzeb",
+      "Akbar",
+      "Shah Jahan",
+      "Jahangir"
+    ],
+    "correctIndex": 2,
+    "explanation": "Shah Jahan's reign (1628–1658) marked the zenith of Mughal marble architecture, including the Taj Mahal, Red Fort, and Jama Masjid."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Mughal emperor abolished the jizya tax on non-Muslims in 1564?",
+    "options": [
+      "Humayun",
+      "Jahangir",
+      "Akbar",
+      "Shah Jahan"
+    ],
+    "correctIndex": 2,
+    "explanation": "As part of his policy of Sulh-i-Kul (universal peace), Akbar abolished both the pilgrimage tax (1563) and jizya (1564); Aurangzeb later reimposed jizya in 1679."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who was the last recognized Mughal emperor, exiled to Rangoon after the Revolt of 1857?",
+    "options": [
+      "Akbar II",
+      "Shah Alam II",
+      "Bahadur Shah II (Zafar)",
+      "Muhammad Shah"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bahadur Shah Zafar was proclaimed figurehead emperor by rebels in 1857 and exiled by the British to Rangoon (Yangon), where he died in 1862."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Afghan ruler defeated Humayun at the Battles of Chausa (1539) and Kannauj (1540) to establish the Sur Empire?",
+    "options": [
+      "Sikandar Shah Suri",
+      "Hemu",
+      "Islam Shah Suri",
+      "Sher Shah Suri"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sher Shah Suri briefly displaced the Mughals (1540–1545) and introduced lasting reforms in currency (Rupiya), revenue administration, and the Grand Trunk Road."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "In the Second Battle of Panipat (1556), Akbar's regent Bairam Khan defeated which Hindu general?",
+    "options": [
+      "Medini Rai",
+      "Hemu",
+      "Maharana Pratap",
+      "Rana Sanga"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hemchandra Vikramaditya (Hemu) had captured Delhi briefly for the Sur forces, before losing to Bairam Khan's Mughal army in November 1556."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who served as Akbar's finance minister and designed the 'Zabt' (Dahsala) land revenue system?",
+    "options": [
+      "Raja Todar Mal",
+      "Tansen",
+      "Raja Man Singh",
+      "Abdur Rahim Khan-i-Khana"
+    ],
+    "correctIndex": 0,
+    "explanation": "Raja Todar Mal surveyed land, classified soil fertility, and fixed taxes based on the ten-year average produce and prices under the Dahsala system."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Mughal emperor's reign saw the highest development of Mughal miniature painting, including works by Ustad Mansur?",
+    "options": [
+      "Aurangzeb",
+      "Akbar",
+      "Babur",
+      "Jahangir"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jahangir was a keen connoisseur of natural history and portraiture; Ustad Mansur earned the title 'Nadir-ul-Asr' for his detailed bird and animal paintings."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who founded the religious discussion hall 'Ibadat Khana' at Fatehpur Sikri in 1575?",
+    "options": [
+      "Humayun",
+      "Shah Jahan",
+      "Aurangzeb",
+      "Akbar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Akbar initially built the Ibadat Khana for debates among Muslim scholars and later opened it to Hindus, Jains, Parsis, Sikhs, and Christians."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "In the Mughal Mansabdari system, what did the two numerical ranks 'Zat' and 'Sawar' represent?",
+    "options": [
+      "Personal status/salary and cavalry troops to maintain",
+      "Court rank and province assigned",
+      "Infantry strength and artillery pieces",
+      "Land area granted and annual tribute owed"
+    ],
+    "correctIndex": 0,
+    "explanation": "Introduced by Akbar, 'Zat' determined an official's personal rank and salary, while 'Sawar' indicated the number of mounted horsemen the mansabdar had to maintain."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "What was the name of the Persian translation of the Mahabharata commissioned by Emperor Akbar?",
+    "options": [
+      "Tuzuk-i-Baburi",
+      "Razmnama",
+      "Hamzanama",
+      "Padshahnama"
+    ],
+    "correctIndex": 1,
+    "explanation": "Akbar's Maktab Khana (translation bureau) rendered the Mahabharata into Persian as the 'Razmnama' ('Book of War')."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Mughal prince translated fifty Upanishads into Persian under the title 'Sirr-i-Akbar' ('The Great Secret')?",
+    "options": [
+      "Khusrau Mirza",
+      "Murad Bakhsh",
+      "Shah Shuja",
+      "Dara Shikoh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shah Jahan's eldest son Dara Shikoh championed Hindu-Muslim synthesis and translated the Upanishads in 1657 before losing the war of succession to Aurangzeb."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which foreign ruler defeated Mughal emperor Muhammad Shah at the Battle of Karnal (1739) and carried away the Peacock Throne and Koh-i-Noor diamond?",
+    "options": [
+      "Ahmad Shah Abdali",
+      "Nadir Shah",
+      "Timur",
+      "Zaman Shah"
+    ],
+    "correctIndex": 1,
+    "explanation": "Iran's ruler Nadir Shah defeated Mughal emperor Muhammad Shah at Karnal in February 1739 and sacked Delhi, taking the Peacock Throne and Koh-i-Noor."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Where was Chhatrapati Shivaji Maharaj formally crowned as king of the Marathas in 1674?",
+    "options": [
+      "Pratapgad Fort",
+      "Raigad Fort",
+      "Sinhagad Fort",
+      "Shivneri Fort"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shivaji Maharaj was crowned Chhatrapati at Raigad Fort in June 1674 by the Varanasi scholar Gaga Bhatta."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Sikh Guru founded the Khalsa Panth at Anandpur Sahib on Baisakhi in 1699?",
+    "options": [
+      "Guru Arjan Dev",
+      "Guru Hargobind",
+      "Guru Gobind Singh",
+      "Guru Tegh Bahadur"
+    ],
+    "correctIndex": 2,
+    "explanation": "The tenth Guru, Guru Gobind Singh, established the Khalsa brotherhood in 1699 with the Panj Pyare and the Five Ks."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who compiled the Adi Granth (original Guru Granth Sahib) and built the Harmandir Sahib at Amritsar?",
+    "options": [
+      "Guru Ram Das",
+      "Guru Angad Dev",
+      "Guru Arjan Dev",
+      "Guru Nanak Dev"
+    ],
+    "correctIndex": 2,
+    "explanation": "Guru Arjan Dev (the fifth Sikh Guru) compiled the Adi Granth in 1604 and completed the Harmandir Sahib; he was executed by Jahangir in 1606."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "The Third Battle of Panipat (1761) was fought between the Marathas and which Afghan invader?",
+    "options": [
+      "Ahmad Shah Abdali",
+      "Nadir Shah",
+      "Dost Mohammad Khan",
+      "Sher Shah Suri"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ahmad Shah Abdali (Durrani) defeated the Maratha army led by Sadashivrao Bhau in January 1761, halting Maratha expansion in northern India."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "What was the name of Chhatrapati Shivaji Maharaj's council of eight ministers?",
+    "options": [
+      "Diwan-i-Wizarat",
+      "Ashtapradhan",
+      "Ashtadiggajas",
+      "Navaratna"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shivaji's Ashtapradhan council included eight specialized ministers headed by the Peshwa (prime minister) and Amatya (finance minister)."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Maratha Peshwa popularized the ideal of 'Hindu-Pad-Padshahi' and expanded Maratha power up to Malwa, Gujarat, and Delhi?",
+    "options": [
+      "Balaji Baji Rao",
+      "Baji Rao I",
+      "Balaji Vishwanath",
+      "Madhavrao I"
+    ],
+    "correctIndex": 1,
+    "explanation": "Peshwa Baji Rao I (1720–1740), son of Balaji Vishwanath, was renowned for rapid cavalry warfare and never lost a single battle."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Sikh Guru introduced the Gurmukhi script for writing Punjabi?",
+    "options": [
+      "Guru Angad Dev",
+      "Guru Ram Das",
+      "Guru Amar Das",
+      "Guru Nanak Dev"
+    ],
+    "correctIndex": 0,
+    "explanation": "Guru Angad Dev, the second Sikh Guru, standardized and popularized the Gurmukhi script and expanded the community kitchen (langar)."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Under the Maratha revenue system, what was the exact share of land revenue demanded as 'Chauth' from neighboring non-Maratha territories?",
+    "options": [
+      "One-tenth (10%)",
+      "One-third (33%)",
+      "One-half (50%)",
+      "One-fourth (25%)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chauth was a 25% levy paid to avoid Maratha raids, while Sardeshmukhi was an additional 10% hereditary levy claimed by the Maratha ruler."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Treaty of 1719 negotiated by Balaji Vishwanath with the Sayyid Brothers secured Mughal recognition of Maratha rights to Chauth and Sardeshmukhi in the Deccan?",
+    "options": [
+      "Treaty of Delhi (1719)",
+      "Treaty of Purandar (1665)",
+      "Treaty of Wadgaon (1779)",
+      "Treaty of Salbai (1782)"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 1719, Balaji Vishwanath marched to Delhi, helped the Sayyid Brothers depose Farrukhsiyar, and obtained imperial farmans granting Chauth and Sardeshmukhi."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Sikh military leader captured Sirhind in 1710 and briefly established an independent Sikh state before being executed by the Mughals in 1716?",
+    "options": [
+      "Banda Singh Bahadur",
+      "Hari Singh Nalwa",
+      "Jassa Singh Ahluwalia",
+      "Nawab Kapur Singh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Commissioned by Guru Gobind Singh, Banda Singh Bahadur abolished the zamindari system in conquered areas and issued coins in the names of Guru Nanak and Guru Gobind Singh."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Sufi saint established the Chishti order in India at Ajmer?",
+    "options": [
+      "Nizamuddin Auliya",
+      "Khwaja Moinuddin Chishti",
+      "Salim Chishti",
+      "Baba Farid"
+    ],
+    "correctIndex": 1,
+    "explanation": "Khwaja Moinuddin Chishti settled in Ajmer in the late 12th century and founded the Chishti silsila in India, emphasizing love, tolerance, and service."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which 16th-century poet-saint from Rajasthan composed devotional bhajans dedicated exclusively to Lord Krishna?",
+    "options": [
+      "Surdas",
+      "Mirabai",
+      "Tulsidas",
+      "Ravidas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Born into the royal family of Merta, Mirabai renounced palace life and composed timeless devotional songs expressing total devotion to Krishna."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who composed the 'Ramcharitmanas' in Awadhi during the 16th century?",
+    "options": [
+      "Tulsidas",
+      "Kabir",
+      "Valmiki",
+      "Surdas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Goswami Tulsidas wrote 'Ramcharitmanas' in the Awadhi dialect of Hindi around 1574–1576, making the story of Rama widely accessible."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who propounded the philosophy of 'Advaita Vedanta' (non-dualism) in the 8th century CE?",
+    "options": [
+      "Adi Shankaracharya",
+      "Vallabhacharya",
+      "Madhvacharya",
+      "Ramanujacharya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adi Shankaracharya taught Advaita (the identity of Atman and Brahman) and established four mathas at Badrinath, Dwarka, Puri, and Sringeri."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who popularized the 'Sankirtana' (congregational devotional chanting) movement in Bengal and Odisha?",
+    "options": [
+      "Namdeva",
+      "Eknath",
+      "Shankardeva",
+      "Chaitanya Mahaprabhu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chaitanya Mahaprabhu (1486–1534) spread Gaudiya Vaishnavism across eastern India through ecstatic singing and dancing in praise of Radha and Krishna."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Bhakti saint from Assam founded the Ekasarana Dharma and established 'Satras' (monasteries) and 'Namghars'?",
+    "options": [
+      "Dadu Dayal",
+      "Srimanta Sankardeva",
+      "Chaitanya Mahaprabhu",
+      "Kabir"
+    ],
+    "correctIndex": 1,
+    "explanation": "Srimanta Sankardeva was a 15th–16th century polymath who shaped Assamese culture, Sattriya dance, and Vaishnava devotional practice."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Tamil Bhakti poet-saints were devoted specifically to Lord Shiva?",
+    "options": [
+      "Alvars",
+      "Nayanars",
+      "Virashaivas",
+      "Varkaris"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 63 Nayanars were Shaiva saints whose hymns form the 'Tevaram', while the 12 Alvars were Vaishnava saints whose hymns form the 'Nalayira Divya Prabandham'."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Who founded the 12th-century Virashaiva (Lingayat) movement in Karnataka, rejecting caste hierarchy and ritualism?",
+    "options": [
+      "Madhva",
+      "Ramanuja",
+      "Basavanna",
+      "Appar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Basavanna, a minister under Kalachuri king Bijjala, led the Lingayat movement and expressed egalitarian ideas through Kannada poetic sayings called 'Vachanas'."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Sufi order in India rejected royal patronage, lived in extreme poverty, and emphasized 'Sama' (devotional music)?",
+    "options": [
+      "Naqshbandi order",
+      "Suhrawardi order",
+      "Qadiri order",
+      "Chishti order"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike the Suhrawardis who accepted state posts and wealth, Chishti saints stayed independent of rulers and practiced Sama (qawwali) to attain spiritual ecstasy."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "The philosophical doctrine of 'Vishishtadvaita' (qualified non-dualism) was formulated by which medieval thinker?",
+    "options": [
+      "Madhvacharya",
+      "Adi Shankaracharya",
+      "Nimbarkacharya",
+      "Ramanujacharya"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ramanujacharya taught that souls and the world are real and distinct attributes of Brahman (qualified non-dualism), whereas Madhvacharya taught Dvaita (dualism)."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Portuguese explorer reached Calicut (Kozhikode) via the Cape of Good Hope in May 1498?",
+    "options": [
+      "Vasco da Gama",
+      "Bartolomeu Dias",
+      "Pedro Alvares Cabral",
+      "Alfonso de Albuquerque"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vasco da Gama landed at Calicut on 20 May 1498 and was received by the local ruler, the Zamorin, opening the direct sea route from Europe to India."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "In which year was the English East India Company granted its royal charter by Queen Elizabeth I?",
+    "options": [
+      "1608",
+      "1600",
+      "1599",
+      "1615"
+    ],
+    "correctIndex": 1,
+    "explanation": "Queen Elizabeth I granted a royal charter to the Governor and Company of Merchants of London trading into the East Indies on 31 December 1600."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Mysore ruler was famously known as the 'Tiger of Mysore' and died defending Seringapatam in 1799?",
+    "options": [
+      "Chikka Devaraja",
+      "Tipu Sultan",
+      "Krishnaraja Wodeyar III",
+      "Hyder Ali"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tipu Sultan fought three Anglo-Mysore wars against the British and was killed on 4 May 1799 during the Fourth Anglo-Mysore War."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Portuguese governor captured Goa from the Sultan of Bijapur in 1510 and is considered the real founder of Portuguese power in India?",
+    "options": [
+      "Vasco da Gama",
+      "Francisco de Almeida",
+      "Nino da Cunha",
+      "Alfonso de Albuquerque"
+    ],
+    "correctIndex": 3,
+    "explanation": "Alfonso de Albuquerque seized Goa in 1510, making it the centerpiece of Portugal's eastern empire; Almeida had earlier introduced the 'Blue Water Policy'."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which English ambassador stayed at Emperor Jahangir's court from 1615 to 1619 to obtain trade privileges?",
+    "options": [
+      "Captain William Hawkins",
+      "Sir John Child",
+      "Sir Thomas Roe",
+      "Job Charnock"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sent by King James I, Sir Thomas Roe secured royal farmans permitting the East India Company to establish factories at Surat and other Mughal ports."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "The decisive Battle of Wandiwash (1760), which ended French political ambitions in India, was fought between which two commanders?",
+    "options": [
+      "Robert Clive and Dupleix",
+      "Hector Munro and Mir Qasim",
+      "Sir Eyre Coote and Count de Lally",
+      "Arthur Wellesley and Baji Rao II"
+    ],
+    "correctIndex": 2,
+    "explanation": "During the Third Carnatic War, British commander Eyre Coote defeated the French under Comte de Lally at Wandiwash in January 1760."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who was the first European trading power to establish a settlement in India, and also the last to leave (in 1961)?",
+    "options": [
+      "Portuguese",
+      "Danish",
+      "Dutch",
+      "French"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Portuguese arrived first in 1498 and departed last when the Indian Armed Forces liberated Goa, Daman, and Diu in December 1961."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Mughal emperor issued the 1717 'Golden Farman' (Magna Carta of the Company) granting the East India Company duty-free trade in Bengal?",
+    "options": [
+      "Jahandar Shah",
+      "Farrukhsiyar",
+      "Bahadur Shah I",
+      "Aurangzeb"
+    ],
+    "correctIndex": 1,
+    "explanation": "After British surgeon William Hamilton cured Emperor Farrukhsiyar, the emperor issued the 1717 farman permitting duty-free trade in Bengal for an annual payment of Rs. 3,000."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "In which 1759 battle did the British East India Company decisively defeat the Dutch, curbing Dutch expansion in Bengal?",
+    "options": [
+      "Battle of Bedara (Chinsurah)",
+      "Battle of Colachel",
+      "Battle of Swally",
+      "Battle of Adyar"
+    ],
+    "correctIndex": 0,
+    "explanation": "In November 1759, British forces defeated the Dutch at Bedara (near Chinsurah), reducing Dutch influence in India."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which ruler of Travancore defeated the Dutch East India Company at the Battle of Colachel in 1741?",
+    "options": [
+      "Velu Thampi",
+      "Marthanda Varma",
+      "Pazhassi Raja",
+      "Dharma Raja"
+    ],
+    "correctIndex": 1,
+    "explanation": "Maharaja Marthanda Varma crushed the Dutch forces at Colachel in 1741, one of the earliest major defeats of a European naval power by an Asian kingdom."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which sepoy of the 34th Bengal Native Infantry fired at British officers at Barrackpore in March 1857?",
+    "options": [
+      "Bakht Khan",
+      "Mangal Pandey",
+      "Tatya Tope",
+      "Kunwar Singh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mangal Pandey attacked British officers at Barrackpore on 29 March 1857 over the greased Enfield cartridges and was executed on 8 April 1857."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who led the Revolt of 1857 at Lucknow on behalf of her minor son Birjis Qadr?",
+    "options": [
+      "Rani Avantibai",
+      "Rani Lakshmibai",
+      "Jhalkari Bai",
+      "Begum Hazrat Mahal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Begum Hazrat Mahal, wife of the deposed Nawab Wajid Ali Shah of Awadh, led the fierce resistance in Lucknow against British forces."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "From which cantonment town did the widespread mutiny of the Revolt of 1857 actually break out on 10 May 1857?",
+    "options": [
+      "Kanpur",
+      "Jhansi",
+      "Barrackpore",
+      "Meerut"
+    ],
+    "correctIndex": 3,
+    "explanation": "After sepoys were jailed for refusing greased cartridges, troops in Meerut mutinied on 10 May 1857 and marched overnight to Delhi."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who led the rebels in Bihar (Jagdishpur) during the Revolt of 1857 at the age of nearly eighty?",
+    "options": [
+      "Kunwar Singh",
+      "Nana Saheb",
+      "Maulvi Ahmadullah",
+      "Khan Bahadur Khan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Baboo Kunwar Singh, the zamindar of Jagdishpur, conducted skillful guerrilla warfare against British troops across Bihar and eastern UP."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who was the author of the book 'The Indian War of Independence, 1857', which framed the revolt as a planned national uprising?",
+    "options": [
+      "R. C. Majumdar",
+      "S. N. Sen",
+      "V. D. Savarkar",
+      "Karl Marx"
+    ],
+    "correctIndex": 2,
+    "explanation": "Published in 1909, Vinayak Damodar Savarkar's work became famous for characterizing 1857 as the First War of Indian Independence."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which British general commanded the forces that captured Jhansi and defeated Rani Lakshmibai and Tatya Tope in Central India?",
+    "options": [
+      "Sir Colin Campbell",
+      "John Nicholson",
+      "Henry Havelock",
+      "Sir Hugh Rose"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sir Hugh Rose led the Central India campaign and famously described Rani Lakshmibai as the bravest and best military leader among the rebels."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Who served as the de facto commander of the rebel army in Delhi under the nominal authority of Bahadur Shah II in 1857?",
+    "options": [
+      "Azimullah Khan",
+      "General Bakht Khan",
+      "Rao Tula Ram",
+      "Birjis Qadr"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bakht Khan brought Bareilly troops to Delhi and led the Court of Soldiers that administered the city during the siege."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Following the suppression of the Revolt of 1857, which commission recommended reorganizing the British Indian Army to reduce the proportion of Indian soldiers?",
+    "options": [
+      "Peel Commission",
+      "Hunter Commission",
+      "Fraser Commission",
+      "Fowler Commission"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Peel Commission (1858) increased the ratio of European to Indian troops and introduced a policy of 'divide and rule' in military recruitment."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Brahmo Samaj in Calcutta in 1828?",
+    "options": [
+      "Raja Ram Mohan Roy",
+      "Swami Dayananda Saraswati",
+      "Debendranath Tagore",
+      "Ishwar Chandra Vidyasagar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Raja Ram Mohan Roy established the Brahmo Sabha (later Brahmo Samaj) in 1828 to promote monotheism and abolish social evils like sati."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Arya Samaj in Bombay in 1875 and gave the slogan 'Go Back to the Vedas'?",
+    "options": [
+      "Swami Dayananda Saraswati",
+      "Swami Vivekananda",
+      "Ramakrishna Paramahamsa",
+      "Keshab Chandra Sen"
+    ],
+    "correctIndex": 0,
+    "explanation": "Swami Dayananda Saraswati (Mula Shankara) founded the Arya Samaj in 1875 and authored 'Satyarth Prakash'."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Satyashodhak Samaj in 1873 to fight caste oppression in Maharashtra?",
+    "options": [
+      "Jyotirao Phule",
+      "B. R. Ambedkar",
+      "Mahadev Govind Ranade",
+      "Gopal Ganesh Agarkar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jyotirao Phule started the Satyashodhak Samaj ('Truth-Seekers' Society') in Pune to advocate social equality and women's education."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who represented Hinduism at the Parliament of the World's Religions in Chicago in 1893?",
+    "options": [
+      "Raja Ram Mohan Roy",
+      "Annie Besant",
+      "Swami Vivekananda",
+      "Sri Aurobindo"
+    ],
+    "correctIndex": 2,
+    "explanation": "Swami Vivekananda's iconic opening address ('Sisters and Brothers of America') on 11 September 1893 introduced Vedanta to the Western world."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which reformer's relentless efforts led to the passage of the Hindu Widows' Remarriage Act of 1856?",
+    "options": [
+      "Dhondo Keshav Karve",
+      "Ishwar Chandra Vidyasagar",
+      "Behramji Malabari",
+      "Raja Ram Mohan Roy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ishwar Chandra Vidyasagar cited ancient scriptures to campaign for widow remarriage, culminating in the Act passed under Lord Canning in 1856."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who founded the Muhammadan Anglo-Oriental College at Aligarh in 1875 (later Aligarh Muslim University)?",
+    "options": [
+      "Muhammad Ali Jinnah",
+      "Sir Syed Ahmad Khan",
+      "Maulana Abul Kalam Azad",
+      "Shibli Nomani"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sir Syed Ahmad Khan spearheaded the Aligarh Movement to promote modern Western scientific education among Indian Muslims."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who started the Self-Respect Movement in Tamil Nadu in 1925 to champion the rights of non-Brahmins?",
+    "options": [
+      "E. V. Ramasamy (Periyar)",
+      "C. N. Annadurai",
+      "Sri Narayana Guru",
+      "K. Kamaraj"
+    ],
+    "correctIndex": 0,
+    "explanation": "Periyar E. V. Ramasamy launched the Self-Respect Movement to oppose caste discrimination, priesthood dominance, and gender inequality."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Anglo-Indian teacher inspired the radical 'Young Bengal Movement' at Hindu College, Calcutta in the late 1820s?",
+    "options": [
+      "Alexander Duff",
+      "David Hare",
+      "William Carey",
+      "Henry Vivian Derozio"
+    ],
+    "correctIndex": 3,
+    "explanation": "Derozio encouraged his students (Derozians) to question orthodoxy, champion free thought, and advocate women's rights and press freedom."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Who founded the 'Servants of India Society' in Pune in 1905 to train national missionaries for social service?",
+    "options": [
+      "G. V. Joshi",
+      "Bal Gangadhar Tilak",
+      "Gopal Krishna Gokhale",
+      "M. G. Ranade"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gokhale established the Servants of India Society to advance education, sanitation, and upliftment of underprivileged communities."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which social reformer established the first Indian Women's University (SNDT) in 1916?",
+    "options": [
+      "Dhondo Keshav Karve",
+      "Savitribai Phule",
+      "Pandita Ramabai",
+      "Ramabai Ranade"
+    ],
+    "correctIndex": 0,
+    "explanation": "Maharshi Dhondo Keshav Karve founded the first women's university in India in Pune in 1916, later named SNDT Women's University."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Who founded the 'Tattvabodhini Sabha' in 1839 to revive and propagate Raja Ram Mohan Roy's ideals?",
+    "options": [
+      "Debendranath Tagore",
+      "Keshab Chandra Sen",
+      "Akshay Kumar Dutt",
+      "Dwarkanath Tagore"
+    ],
+    "correctIndex": 0,
+    "explanation": "Debendranath Tagore (father of Rabindranath Tagore) founded the Tattvabodhini Sabha and published the 'Tattvabodhini Patrika'."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which prominent 19th-century Parsi reformer's campaign directly led to the Age of Consent Act of 1891?",
+    "options": [
+      "Dinshaw Wacha",
+      "Dadabhai Naoroji",
+      "Behramji Malabari",
+      "Pherozeshah Mehta"
+    ],
+    "correctIndex": 2,
+    "explanation": "Behramji Malabari's tireless journalism against child marriage pushed the British government to raise the minimum age of consent for girls from 10 to 12 in 1891."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who was the first President of the Indian National Congress at its inaugural session in Bombay in 1885?",
+    "options": [
+      "Badruddin Tyabji",
+      "Dadabhai Naoroji",
+      "A. O. Hume",
+      "Womesh Chandra Bonnerjee"
+    ],
+    "correctIndex": 3,
+    "explanation": "W. C. Bonnerjee presided over the first INC session held at Gokuldas Tejpal Sanskrit College in Bombay, attended by 72 delegates."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "In which year did the Jallianwala Bagh Massacre take place in Amritsar?",
+    "options": [
+      "1919",
+      "1922",
+      "1920",
+      "1917"
+    ],
+    "correctIndex": 0,
+    "explanation": "On 13 April 1919 (Baisakhi day), Brigadier-General Reginald Dyer ordered troops to open fire on an unarmed crowd protesting the Rowlatt Act."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "In 1930, Mahatma Gandhi began the Civil Disobedience Movement by marching to Dandi to break which law?",
+    "options": [
+      "The Arms Act",
+      "The Rowlatt Act",
+      "The Salt Law",
+      "The Vernacular Press Act"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gandhi walked 240 miles from Sabarmati Ashram to Dandi between 12 March and 6 April 1930 and picked up natural salt to defy the British monopoly."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which incident in February 1922 prompted Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+    "options": [
+      "Jallianwala Bagh massacre",
+      "Chauri Chaura incident",
+      "Bardoli Satyagraha",
+      "Kakori train robbery"
+    ],
+    "correctIndex": 1,
+    "explanation": "When an angry mob set fire to a police station in Chauri Chaura (Gorakhpur), killing 22 policemen, Gandhi called off the movement to uphold non-violence."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who gave the famous slogan 'Give me blood, and I will give you freedom'?",
+    "options": [
+      "Chandrashekhar Azad",
+      "Bhagat Singh",
+      "Bal Gangadhar Tilak",
+      "Subhas Chandra Bose"
+    ],
+    "correctIndex": 3,
+    "explanation": "Netaji Subhas Chandra Bose delivered this stirring call in Burma in 1944 while mobilizing the Indian National Army (Azad Hind Fauj)."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who was the first Indian woman to serve as President of the Indian National Congress (at Kanpur, 1925)?",
+    "options": [
+      "Sucheta Kripalani",
+      "Sarojini Naidu",
+      "Nellie Sengupta",
+      "Annie Besant"
+    ],
+    "correctIndex": 1,
+    "explanation": "Annie Besant was the first woman INC president (1917), while Sarojini Naidu became the first Indian woman president in 1925."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "The historic split of the Indian National Congress into Moderates and Extremists occurred at which session in 1907?",
+    "options": [
+      "Calcutta Session",
+      "Lucknow Session",
+      "Banaras Session",
+      "Surat Session"
+    ],
+    "correctIndex": 3,
+    "explanation": "Disagreements over the scope of the Swadeshi movement and the presidency led to the Surat Split of 1907; they reunited at Lucknow in 1916."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which pact signed in September 1932 between Mahatma Gandhi and Dr. B. R. Ambedkar replaced separate electorates for Depressed Classes with reserved seats in joint electorates?",
+    "options": [
+      "Shimla Pact",
+      "Poona Pact",
+      "Lucknow Pact",
+      "Gandhi-Irwin Pact"
+    ],
+    "correctIndex": 1,
+    "explanation": "Signed at Yerawada Jail, the Poona Pact ended Gandhi's fast against the Communal Award and increased reserved seats for Depressed Classes in provincial legislatures."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Where was Mahatma Gandhi's first major Satyagraha in India launched in 1917 to help indigo farmers?",
+    "options": [
+      "Bardoli",
+      "Kheda",
+      "Ahmedabad",
+      "Champaran"
+    ],
+    "correctIndex": 3,
+    "explanation": "In Champaran (Bihar), Gandhi challenged the exploitative 'tinkathia' system forcing peasants to grow indigo on 3/20ths of their land."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which secret revolutionary organization founded by Sachindranath Sanyal and Ram Prasad Bismil carried out the Kakori train action of 1925?",
+    "options": [
+      "Ghadar Party",
+      "Anushilan Samiti",
+      "Abhinav Bharat",
+      "Hindustan Republican Association (HRA)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Formed in 1924, the HRA conducted the Kakori robbery to fund revolutionary activities; it was later reorganized as the HSRA in 1928."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who founded the 'Forward Bloc' within the Indian National Congress in May 1939?",
+    "options": [
+      "Subhas Chandra Bose",
+      "Jayaprakash Narayan",
+      "M. N. Roy",
+      "Acharya Narendra Dev"
+    ],
+    "correctIndex": 0,
+    "explanation": "After resigning as INC president following differences with Gandhi post-Tripuri session, Bose formed the All India Forward Bloc to unite left-wing nationalists."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which British Prime Minister sent the Cripps Mission to India in March 1942 during World War II?",
+    "options": [
+      "Neville Chamberlain",
+      "Winston Churchill",
+      "Clement Attlee",
+      "Ramsay MacDonald"
+    ],
+    "correctIndex": 1,
+    "explanation": "Facing wartime pressure in Asia, Churchill dispatched Sir Stafford Cripps offering post-war Dominion status, which Gandhi called a 'post-dated cheque'."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who founded the Ghadar Party in San Francisco in 1913 to mobilize overseas Indians against British rule?",
+    "options": [
+      "Lala Hardayal and Sohan Singh Bhakna",
+      "Bhikaji Cama and Madan Lal Dhingra",
+      "V. D. Savarkar and Shyamji Krishna Varma",
+      "Rash Behari Bose and Sachindra Sanyal"
+    ],
+    "correctIndex": 0,
+    "explanation": "With Sohan Singh Bhakna as founding president and Lala Hardayal as key ideologue, the Ghadar Party published the newspaper 'Ghadar' across North America."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Who authored the famous book 'Poverty and Un-British Rule in India' (1901) articulating the 'Drain of Wealth' theory?",
+    "options": [
+      "Gopal Krishna Gokhale",
+      "Dadabhai Naoroji",
+      "Romesh Chunder Dutt",
+      "Mahadev Govind Ranade"
+    ],
+    "correctIndex": 1,
+    "explanation": "Known as the 'Grand Old Man of India', Dadabhai Naoroji systematically quantified how British economic policies drained Indian wealth to Britain."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which three Indian National Army (INA) officers were famously tried jointly at the Red Fort in Delhi in November 1945?",
+    "options": [
+      "Bhagat Singh, Sukhdev, and Rajguru",
+      "Mohan Singh, Rash Behari Bose, and Lakshmi Sahgal",
+      "Ram Prasad Bismil, Ashfaqulla Khan, and Roshan Singh",
+      "Shah Nawaz Khan, Prem Kumar Sahgal, and Gurbaksh Singh Dhillon"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Red Fort trials of these Hindu, Muslim, and Sikh INA officers triggered unprecedented cross-community protests across India."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Who served as the sole constitutional advisor to the Indian Constituent Assembly when it was constituted under the Cabinet Mission Plan of 1946?",
+    "options": [
+      "K. M. Munshi",
+      "B. N. Rau",
+      "B. R. Ambedkar",
+      "Alladi Krishnaswami Ayyar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sir Benegal Narsing Rau prepared the initial draft of the Indian Constitution, which was then refined by the Drafting Committee chaired by B. R. Ambedkar."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Who chaired the 1928 All Parties Conference committee that drafted the 'Nehru Report', India's first major indigenous constitutional draft?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Motilal Nehru",
+      "Tej Bahadur Sapru",
+      "C. R. Das"
+    ],
+    "correctIndex": 1,
+    "explanation": "Motilal Nehru chaired the committee (with Jawaharlal Nehru as secretary) that proposed Dominion status, fundamental rights, and joint electorates."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Indian woman revolutionary unfurled an early version of the Indian flag abroad at Stuttgart, Germany in August 1907?",
+    "options": [
+      "Annie Besant",
+      "Aruna Asaf Ali",
+      "Kalpana Datta",
+      "Madam Bhikaji Cama"
+    ],
+    "correctIndex": 3,
+    "explanation": "At the International Socialist Congress in Stuttgart, Germany in August 1907, Madam Bhikaji Cama hoisted the tricolour flag of Indian independence."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who was the first Governor-General of Bengal, appointed under the Regulating Act of 1773?",
+    "options": [
+      "Robert Clive",
+      "Warren Hastings",
+      "Lord Cornwallis",
+      "Lord William Bentinck"
+    ],
+    "correctIndex": 1,
+    "explanation": "Warren Hastings became the first Governor-General of Bengal in 1773, while Lord William Bentinck later became the first Governor-General of India in 1833."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Governor-General abolished the practice of Sati in 1829 with the support of Raja Ram Mohan Roy?",
+    "options": [
+      "Lord Hastings",
+      "Lord William Bentinck",
+      "Lord Dalhousie",
+      "Lord Wellesley"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lord William Bentinck enacted Regulation XVII in December 1829 declaring sati illegal and punishable as culpable homicide."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who was the last Viceroy of British India and the first Governor-General of independent India?",
+    "options": [
+      "Lord Linlithgow",
+      "Lord Wavell",
+      "Lord Mountbatten",
+      "C. Rajagopalachari"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lord Mountbatten oversaw the Partition and independence in August 1947 and remained Governor-General until C. Rajagopalachari succeeded him in June 1948."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Governor-General introduced the 'Doctrine of Lapse' and oversaw India's first passenger railway line in 1853?",
+    "options": [
+      "Lord Wellesley",
+      "Lord Hardinge I",
+      "Lord Canning",
+      "Lord Dalhousie"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lord Dalhousie (1848–1856) annexed Satara, Jhansi, and Nagpur via the Doctrine of Lapse and launched the Bombay–Thane railway and electric telegraph."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Viceroy announced the Partition of Bengal in 1905?",
+    "options": [
+      "Lord Curzon",
+      "Lord Lytton",
+      "Lord Hardinge II",
+      "Lord Minto II"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lord Curzon partitioned Bengal on 16 October 1905 citing administrative convenience, triggering the nationwide Swadeshi and Boycott movement."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Viceroy is remembered as the 'Father of Local Self-Government in India' for his 1882 resolution?",
+    "options": [
+      "Lord Mayo",
+      "Lord Lytton",
+      "Lord Ripon",
+      "Lord Dufferin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lord Ripon repealed the Vernacular Press Act (1882), championed local municipal boards, and presided over the Ilbert Bill controversy."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Governor-General introduced the Permanent Settlement of Bengal in 1793 and is known as the 'Father of Civil Services in India'?",
+    "options": [
+      "Sir John Shore",
+      "Warren Hastings",
+      "Lord Cornwallis",
+      "Lord Wellesley"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cornwallis introduced the Zamindari-based Permanent Settlement in Bengal and Bihar and codified administrative and judicial services."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Viceroy passed the controversial Vernacular Press Act of 1878, often called the 'Gagging Act'?",
+    "options": [
+      "Lord Ripon",
+      "Lord Lansdowne",
+      "Lord Lytton",
+      "Lord Northbrook"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lord Lytton enacted the Vernacular Press Act to censor Indian-language newspapers critical of British policies, alongside the Arms Act of 1878."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Under which Viceroy was the capital of British India shifted from Calcutta to Delhi in 1911?",
+    "options": [
+      "Lord Curzon",
+      "Lord Minto II",
+      "Lord Chelmsford",
+      "Lord Hardinge II"
+    ],
+    "correctIndex": 3,
+    "explanation": "At the Delhi Durbar of December 1911 held during Lord Hardinge II's viceroyalty, King George V announced both the annulment of Bengal's partition and the new capital."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Governor-General introduced the 'Subsidiary Alliance' system to bring Indian princely states under British military control?",
+    "options": [
+      "Lord Wellesley",
+      "Lord Hastings",
+      "Lord Cornwallis",
+      "Lord Dalhousie"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lord Wellesley used the Subsidiary Alliance (first accepted by the Nizam of Hyderabad in 1798) to station British troops inside Indian states at the rulers' expense."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which battle in 1764 cemented British control over Bengal, Bihar, and Odisha by defeating the combined forces of Mir Qasim, Shuja-ud-Daula, and Shah Alam II?",
+    "options": [
+      "Battle of Wandiwash",
+      "Battle of Panipat",
+      "Battle of Plassey",
+      "Battle of Buxar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sir Hector Munro defeated the triple alliance at Buxar on 22 October 1764, paving the way for the Treaty of Allahabad (1765)."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Act of 1919 introduced 'Dyarchy' (dual government) in the provinces of British India?",
+    "options": [
+      "Indian Councils Act, 1909",
+      "Charter Act, 1853",
+      "Government of India Act, 1935",
+      "Government of India Act, 1919"
+    ],
+    "correctIndex": 3,
+    "explanation": "Based on the Montagu–Chelmsford Reforms, the 1919 Act divided provincial subjects into 'reserved' and 'transferred' lists under dyarchy."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which Indian Act of 1909 (Morley–Minto Reforms) formally introduced separate electorates for Muslims?",
+    "options": [
+      "Government of India Act, 1919",
+      "Indian Councils Act, 1909",
+      "Indian Councils Act, 1892",
+      "Government of India Act, 1858"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Morley–Minto Reforms of 1909 introduced communal representation through separate electorates for Muslims and allowed an Indian in the Viceroy's Executive Council."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which Charter Act ended the East India Company's commercial trade monopoly with India except for trade in tea and trade with China?",
+    "options": [
+      "Pitt's India Act of 1784",
+      "Charter Act of 1853",
+      "Charter Act of 1813",
+      "Charter Act of 1833"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Charter Act of 1813 opened Indian trade to all British merchants except tea and China trade, which were also ended later by the Charter Act of 1833."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which treaty signed in 1782 ended the First Anglo-Maratha War and established twenty years of peace?",
+    "options": [
+      "Treaty of Purandar",
+      "Treaty of Salbai",
+      "Treaty of Bassein",
+      "Treaty of Surat"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Treaty of Salbai (May 1782) was negotiated with Mahadji Scindia, recognizing Madhavrao II as Peshwa and keeping peace until 1802."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which treaty signed in 1809 between the British East India Company and Maharaja Ranjit Singh fixed the Sutlej River as the eastern boundary of the Sikh Empire?",
+    "options": [
+      "Treaty of Amritsar",
+      "Treaty of Lahore",
+      "Treaty of Yandabo",
+      "Treaty of Bhairowal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Negotiated by Charles Metcalfe on 25 April 1809, the Treaty of Amritsar checked Ranjit Singh's expansion east of the Sutlej while freeing him to expand northwest."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which battle fought in 1527 between Babur and Rana Sanga of Mewar secured Mughal dominance over northern India?",
+    "options": [
+      "Battle of Haldighati",
+      "Battle of Chanderi",
+      "Battle of Ghaghra",
+      "Battle of Khanwa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Following Panipat, Babur defeated the Rajput confederacy led by Rana Sanga at Khanwa in March 1527 and assumed the title 'Ghazi'."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which treaty signed in 1792 forced Tipu Sultan to cede half his kingdom and pay a heavy war indemnity after the Third Anglo-Mysore War?",
+    "options": [
+      "Treaty of Madras",
+      "Treaty of Bassein",
+      "Treaty of Mangalore",
+      "Treaty of Seringapatam"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under the Treaty of Seringapatam (March 1792), Tipu Sultan lost half his territory to the British, Marathas, and Nizam, and surrendered two sons as hostages."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which treaty of December 1802 led Peshwa Baji Rao II to accept the Subsidiary Alliance, sparking the Second Anglo-Maratha War?",
+    "options": [
+      "Treaty of Deogaon",
+      "Treaty of Salbai",
+      "Treaty of Bassein",
+      "Treaty of Surji-Anjangaon"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fleeing Holkar's attack, Peshwa Baji Rao II signed the Treaty of Bassein with the British, alienating Scindia and Bhonsle and triggering war."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which British Act established the Board of Control in London to create a 'dual system of control' over East India Company affairs?",
+    "options": [
+      "Pitt's India Act, 1784",
+      "Charter Act, 1793",
+      "Government of India Act, 1858",
+      "Regulating Act, 1773"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pitt's India Act separated commercial functions (Court of Directors) from political/military oversight (Board of Control)."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which treaty signed in 1826 ended the First Anglo-Burmese War and transferred Assam, Manipur, Arakan, and Tenasserim from Burmese control?",
+    "options": [
+      "Treaty of Lhasa",
+      "Treaty of Sugauli",
+      "Treaty of Yandabo",
+      "Treaty of Gandamak"
+    ],
+    "correctIndex": 2,
+    "explanation": "Signed on 24 February 1826, the Treaty of Yandabo formally ended Burmese rule in Assam and brought the northeast under British sphere of influence."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which battle fought in 1192 enabled Muhammad Ghori to defeat Prithviraj Chauhan and open northern India to Turkish rule?",
+    "options": [
+      "Battle of Chandawar",
+      "Battle of Waihind",
+      "Second Battle of Tarain",
+      "First Battle of Tarain"
+    ],
+    "correctIndex": 2,
+    "explanation": "After losing the First Battle of Tarain in 1191, Muhammad Ghori returned with improved cavalry tactics in 1192 and defeated Prithviraj Chauhan."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which storming of a royal fortress-prison on 14 July 1789 marks the symbolic start of the French Revolution?",
+    "options": [
+      "March on Versailles",
+      "Execution of Louis XVI",
+      "Storming of the Bastille",
+      "Storming of the Tuileries"
+    ],
+    "correctIndex": 2,
+    "explanation": "Parisians stormed the Bastille on 14 July 1789 to seize gunpowder and challenge royal tyranny; France still celebrates this date as Bastille Day."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "In which European country did the Industrial Revolution first begin in the mid-18th century?",
+    "options": [
+      "Germany",
+      "France",
+      "Netherlands",
+      "Great Britain"
+    ],
+    "correctIndex": 3,
+    "explanation": "Britain led the Industrial Revolution due to abundant coal and iron, capital from trade, maritime dominance, agricultural improvements, and inventions like the steam engine."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Who led the Bolshevik Party during the October Revolution of 1917 in Russia?",
+    "options": [
+      "Tsar Nicholas II",
+      "Alexander Kerensky",
+      "Joseph Stalin",
+      "Vladimir Lenin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vladimir Lenin and the Bolsheviks overthrew the Provisional Government in Petrograd in October 1917 (November, New Style) under the slogan 'Peace, Land, and Bread'."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which assassination on 28 June 1914 directly triggered the outbreak of World War I?",
+    "options": [
+      "Archduke Franz Ferdinand",
+      "Jean Jaurès",
+      "Tsar Nicholas II",
+      "Kaiser Wilhelm II"
+    ],
+    "correctIndex": 0,
+    "explanation": "Heir to the Austro-Hungarian throne, Archduke Franz Ferdinand was assassinated in Sarajevo by Bosnian Serb nationalist Gavrilo Princip."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which event directly brought the United States into World War II in December 1941?",
+    "options": [
+      "Fall of France",
+      "German invasion of Poland",
+      "Battle of Britain",
+      "Japanese attack on Pearl Harbor"
+    ],
+    "correctIndex": 3,
+    "explanation": "Japan's surprise attack on the US naval base at Pearl Harbor, Hawaii on 7 December 1941 led the US Congress to declare war the next day."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "Which German city was divided by a concrete wall built in 1961 that became the ultimate symbol of the Cold War until its fall in 1989?",
+    "options": [
+      "Munich",
+      "Frankfurt",
+      "Hamburg",
+      "Berlin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Constructed by East Germany in August 1961 to stem migration to the West, the Berlin Wall stood for 28 years until it fell on 9 November 1989."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "easy",
+    "questionText": "In which European country did the Renaissance first flourish during the 14th and 15th centuries?",
+    "options": [
+      "Spain",
+      "England",
+      "Italy",
+      "Portugal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wealthy Italian city-states such as Florence, Venice, and Rome fostered the Renaissance revival of classical art, humanism, and science."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Who invented the movable-type printing press in Europe around 1440, dramatically accelerating the spread of Renaissance and Reformation ideas?",
+    "options": [
+      "Martin Luther",
+      "Leonardo da Vinci",
+      "Johannes Gutenberg",
+      "Galileo Galilei"
+    ],
+    "correctIndex": 2,
+    "explanation": "Johannes Gutenberg of Mainz developed mechanical movable type printing in Europe, famously printing the Gutenberg Bible around 1455."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which decisive World War II battle fought in 1942–1943 is widely regarded as the turning point on the Eastern Front against Nazi Germany?",
+    "options": [
+      "Battle of Midway",
+      "Battle of the Bulge",
+      "Battle of Stalingrad",
+      "Battle of El Alamein"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Soviet victory at Stalingrad in February 1943 destroyed the German Sixth Army and permanently shifted strategic initiative to the USSR."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which 1947 American aid program provided over $13 billion to rebuild Western European economies after World War II?",
+    "options": [
+      "Truman Doctrine",
+      "Dawes Plan",
+      "Bretton Woods Plan",
+      "Marshall Plan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Officially the European Recovery Program, the Marshall Plan revitalized Western Europe's economies and helped counter Soviet influence during the early Cold War."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which event in October 1962 brought the United States and the Soviet Union to the brink of nuclear war?",
+    "options": [
+      "Cuban Missile Crisis",
+      "Berlin Airlift",
+      "Korean War",
+      "Suez Crisis"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 13-day standoff over Soviet nuclear missiles deployed in Cuba ended with the USSR removing the missiles and the US pledging not to invade Cuba (and quietly withdrawing missiles from Turkey)."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "At which 1815 battle was Napoleon Bonaparte finally defeated by the Seventh Coalition led by Wellington and Blücher?",
+    "options": [
+      "Battle of Trafalgar",
+      "Battle of Leipzig",
+      "Battle of Waterloo",
+      "Battle of Austerlitz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Defeated at Waterloo (in present-day Belgium) on 18 June 1815, Napoleon was subsequently exiled to the remote South Atlantic island of Saint Helena."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "medium",
+    "questionText": "Which 1517 document by Martin Luther sparked the Protestant Reformation in Europe?",
+    "options": [
+      "The Ninety-Five Theses",
+      "The Prince",
+      "Edict of Nantes",
+      "The Social Contract"
+    ],
+    "correctIndex": 0,
+    "explanation": "Martin Luther's Ninety-Five Theses criticized the Catholic Church's sale of indulgences and catalyzed the Protestant Reformation across Europe."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which 1814–1815 diplomatic congress reorganized Europe's borders after Napoleon's fall under the guidance of Austrian statesman Metternich?",
+    "options": [
+      "Peace of Utrecht",
+      "Treaty of Westphalia",
+      "Congress of Vienna",
+      "Congress of Berlin"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Congress of Vienna sought to restore monarchies, maintain a balance of power, and prevent major continental wars through the Concert of Europe."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which French Revolution figure presided over the 'Reign of Terror' (1793–1794) as the leading member of the Committee of Public Safety?",
+    "options": [
+      "Napoleon Bonaparte",
+      "Maximilien Robespierre",
+      "Marquis de Lafayette",
+      "Georges Danton"
+    ],
+    "correctIndex": 1,
+    "explanation": "Robespierre led the radical Jacobin phase of the revolution, sending thousands of perceived counter-revolutionaries to the guillotine before being executed himself in July 1794."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which 1917 secret German diplomatic communication proposed a military alliance between Germany and Mexico against the United States during World War I?",
+    "options": [
+      "Zimmermann Telegram",
+      "Treaty of Brest-Litovsk",
+      "Balfour Declaration",
+      "Sykes-Picot Agreement"
+    ],
+    "correctIndex": 0,
+    "explanation": "Intercepted and decoded by British intelligence, the Zimmermann Telegram helped push the United States toward entering World War I in April 1917."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which 1955 conference held in Indonesia brought together 29 Asian and African nations and laid the groundwork for the Non-Aligned Movement?",
+    "options": [
+      "Helsinki Summit",
+      "Bandung Conference",
+      "Potsdam Conference",
+      "Yalta Conference"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Asian-African Conference at Bandung promoted decolonization, peaceful coexistence (Panchsheel), and independence from Cold War power blocs."
+  },
+  {
+    "topicId": "history",
+    "difficulty": "hard",
+    "questionText": "Which Soviet policy of political openness and transparency, paired with 'Perestroika', was introduced by Mikhail Gorbachev in the mid-1980s?",
+    "options": [
+      "Detente",
+      "Collectivization",
+      "Gosplan",
+      "Glasnost"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gorbachev's twin reforms—Glasnost (political openness) and Perestroika (economic restructuring)—unintentionally accelerated the dissolution of the Soviet Union in 1991."
+  }
+]

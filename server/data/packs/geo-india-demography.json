@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which is the highest mountain peak located entirely within India?",
+    "options": [
+      "Nanda Devi",
+      "Kamet",
+      "Saltoro Kangri",
+      "Kangchenjunga"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nanda Devi (7,816 m) in Uttarakhand is the highest peak lying entirely within Indian territory, whereas Kangchenjunga sits on the India–Nepal border."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which is the southernmost mountain range of the Himalayas?",
+    "options": [
+      "Shiwalik",
+      "Zanskar",
+      "Himachal",
+      "Himadri"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Shiwalik Range (Outer Himalayas) forms the southernmost, youngest, and lowest longitudinal belt of the Himalayan system."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which is the highest peak in Peninsular India?",
+    "options": [
+      "Anamudi",
+      "Doddabetta",
+      "Dhupgarh",
+      "Mahendragiri"
+    ],
+    "correctIndex": 0,
+    "explanation": "Anamudi (2,695 m) in the Anaimalai Hills of Kerala is the highest peak in the Western Ghats and all of Peninsular India."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which mountain range is considered the oldest fold mountain system in India?",
+    "options": [
+      "Aravalli Range",
+      "Satpura Range",
+      "Vindhya Range",
+      "Eastern Ghats"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Aravalli Range is a heavily eroded residual fold mountain system dating back to the Precambrian era, making it India's oldest."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Guru Shikhar, the highest peak of the Aravalli Range, is situated in which hill region?",
+    "options": [
+      "Raisen",
+      "Kumbhalgarh",
+      "Pachmarhi",
+      "Mount Abu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Guru Shikhar (1,722 m) rises in the Arbuda Mountains near Mount Abu in Sirohi district, Rajasthan."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which coastal plain stretches along the coast of Kerala between Mangaluru and Kanniyakumari?",
+    "options": [
+      "Kanara Coast",
+      "Malabar Coast",
+      "Coromandel Coast",
+      "Konkan Coast"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Malabar Coast occupies the southern section of India's western coastal plain and is renowned for its brackish lagoons called kayals."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "What are the older, less fertile alluvial plains above the flood level in northern India called?",
+    "options": [
+      "Bhabar",
+      "Bhangar",
+      "Terai",
+      "Reh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bhangar refers to older Pleistocene alluvium located on higher terraces above active floodplains, often containing calcareous kankar nodules."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "The Narmada River flows westward through a rift valley situated between which two mountain ranges?",
+    "options": [
+      "Satpura and Ajanta",
+      "Vindhya and Satpura",
+      "Aravalli and Vindhya",
+      "Sahyadri and Nilgiri"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Narmada flows west between the Vindhya Range to its north and the Satpura Range to its south before emptying into the Gulf of Khambhat."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which pass connects the Kashmir Valley with the outer plains of Jammu across the Pir Panjal Range?",
+    "options": [
+      "Nathu La",
+      "Shipki La",
+      "Bomdi La",
+      "Banihal Pass"
+    ],
+    "correctIndex": 3,
+    "explanation": "Banihal Pass (housing the Jawahar Tunnel and near the Banihal–Qazigund road tunnel) links Jammu to the Kashmir Valley across the Pir Panjal."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "The Eastern Ghats and Western Ghats converge at which mountain knot?",
+    "options": [
+      "Cardamom Hills",
+      "Palani Hills",
+      "Nilgiri Hills",
+      "Nallamala Hills"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Nilgiri Hills (Blue Mountains) form the junction where the Eastern and Western Ghats meet near the tri-junction of Tamil Nadu, Kerala, and Karnataka."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Chilika Lake, India's largest brackish water lagoon, is located on which coastal stretch?",
+    "options": [
+      "Coromandel Coast",
+      "Konkan Coast",
+      "Malabar Coast",
+      "Utkal Coast"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chilika Lake lies along the Utkal (Odisha) coastal plain south of the Mahanadi delta on the Bay of Bengal."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which river is the primary drainage artery of the Indian Thar Desert (Marusthali)?",
+    "options": [
+      "Mahi",
+      "Sabarmati",
+      "Luni",
+      "Banas"
+    ],
+    "correctIndex": 2,
+    "explanation": "The seasonal Luni River originates near Ajmer in the Aravallis and dissipates into the marshy Rann of Kachchh without reaching the sea."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which narrow, porous pebble-strewn belt runs immediately south of the Shiwalik foothills where Himalayan streams disappear underground?",
+    "options": [
+      "Terai",
+      "Bhur",
+      "Bhabar",
+      "Bhangar"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Bhabar belt (about 8–16 km wide) consists of coarse gravel and boulders deposited where rivers descend abruptly from the Shiwaliks, causing smaller streams to vanish beneath the surface."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "In Punjab's regional geography, the fertile tract lying between the Beas and Ravi rivers is known as which Doab?",
+    "options": [
+      "Rechna Doab",
+      "Bist Doab",
+      "Chaj Doab",
+      "Bari Doab"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bari Doab takes its name from the Beas (B) and Ravi (R) rivers; Bist lies between Beas and Sutlej, Rechna between Ravi and Chenab, and Chaj between Chenab and Jhelum."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which longitudinal valley pattern found between the Lesser Himalayas and the Shiwaliks includes Dehra and Kotli?",
+    "options": [
+      "Bugyals",
+      "Duns",
+      "Karewas",
+      "Kayals"
+    ],
+    "correctIndex": 1,
+    "explanation": "Duns (called Duars in the eastern Himalayas) are flat, gravel-filled longitudinal valleys between the Himachal (Lesser Himalaya) and Shiwalik ranges."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Dhupgarh, the highest peak of the Satpura Range, rises in which hill subdivision?",
+    "options": [
+      "Rajpipla Hills",
+      "Gawilgarh Hills",
+      "Mahadeo Hills",
+      "Maikal Hills"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dhupgarh (1,350 m) is located near Pachmarhi in the Mahadeo Hills of Madhya Pradesh, the central section of the Satpura Range."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which high-altitude mountain pass links Himachal Pradesh's Kinnaur district with Tibet and is the entry point of the Sutlej River into India?",
+    "options": [
+      "Niti Pass",
+      "Shipki La",
+      "Bara Lacha La",
+      "Rohtang Pass"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shipki La lies on the India–Tibet border in Kinnaur, Himachal Pradesh, through which the antecedent Sutlej River cuts into India."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which plateau is geographically an eastern extension of the Peninsular Block separated from the Chotanagpur Plateau by the Malda Gap?",
+    "options": [
+      "Malwa Plateau",
+      "Bundelkhand Plateau",
+      "Baghelkhand Plateau",
+      "Meghalaya (Shillong) Plateau"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Meghalaya and Karbi-Anglong plateaus are structurally part of the Peninsular shield, detached by the down-faulted Malda (Garo–Rajmahal) Gap."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which gap in the Western Ghats connects Palakkad in Kerala with Coimbatore in Tamil Nadu?",
+    "options": [
+      "Pal Ghat",
+      "Thal Ghat",
+      "Bhor Ghat",
+      "Shencottah Gap"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Pal Ghat (Palakkad Gap) is a major ~30 km-wide low pass between the Nilgiri and Anaimalai hills serving as a key rail, road, and monsoon corridor."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which group of hills forms the easternmost extension of the Chotanagpur Plateau in Jharkhand?",
+    "options": [
+      "Rajmahal Hills",
+      "Ramgarh Hills",
+      "Kaimur Hills",
+      "Garo Hills"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Rajmahal Hills in northeastern Jharkhand form the northeastern edge of the Peninsular Plateau where the Ganga turns south toward Bengal."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Between which two rivers do the Kumaon Himalayas extend in Sir Sidney Burrard's regional classification?",
+    "options": [
+      "Teesta and Dihang",
+      "Sutlej and Kali",
+      "Kali and Teesta",
+      "Indus and Sutlej"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Kumaon Himalayas span Uttarakhand between the Sutlej and Kali rivers; Punjab/Kashmir lies west of Sutlej, Nepal between Kali and Teesta, and Assam between Teesta and Dihang."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which is the highest peak of the Eastern Ghats in Andhra Pradesh?",
+    "options": [
+      "Niyamgiri",
+      "Mahendragiri",
+      "Arma Konda (Jindhagada)",
+      "Deomali"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jindhagada Peak (also called Arma Konda / Sitamma Konda, ~1,690 m) in the Araku Valley of Andhra Pradesh is higher than Mahendragiri (1,501 m)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which stretch of India's eastern coast lies between the Krishna River delta and the Mahanadi River delta?",
+    "options": [
+      "Konkan Coast",
+      "Malabar Coast",
+      "Coromandel Coast",
+      "Northern Circars"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Northern Circars occupy the central eastern coastal plain along Andhra Pradesh and southern Odisha, north of the Coromandel Coast."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which hill range of the Purvanchal lies in Arunachal Pradesh and takes its name from an eastern Himalayan bend around Namcha Barwa?",
+    "options": [
+      "Mizo (Lushai) Hills",
+      "Jaintia Hills",
+      "Patkai Bum",
+      "Shevaroy Hills"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Patkai Bum hills run along the Arunachal Pradesh–Myanmar border south of the eastern syntaxis, continuing south into the Naga, Manipur, and Mizo hills."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which is the largest saline inland lake in India, located in the semi-arid transition of Rajasthan?",
+    "options": [
+      "Lunkaransar Lake",
+      "Didwana Lake",
+      "Pachpadra Lake",
+      "Sambhar Lake"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sambhar Salt Lake near Jaipur is India's largest inland saline lake and a major source of salt production as well as a designated Ramsar wetland."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "What are the high-altitude alpine meadow pastures used by transhumant pastoralists in Uttarakhand's Garhwal and Kumaon Himalayas called?",
+    "options": [
+      "Dhand",
+      "Chos",
+      "Duns",
+      "Bugyals"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bugyals (called Marg in Kashmir) are lush alpine meadows situated above the treeline (around 3,300–4,000 m) that remain snow-free during summer."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which major geological thrust fault separates the Greater Himalayas (Himadri) from the Lesser Himalayas (Himachal)?",
+    "options": [
+      "Main Central Thrust (MCT)",
+      "Main Boundary Thrust (MBT)",
+      "Indus–Tsangpo Suture Zone (ITSZ)",
+      "Himalayan Frontal Thrust (HFT)"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Main Central Thrust (MCT) divides the crystalline Greater Himalayas from the metasedimentary Lesser Himalayas; MBT separates Lesser Himalayas from Shiwaliks, and HFT separates Shiwaliks from the plains."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "The Siachen Glacier, one of the longest glaciers in the non-polar world, lies in which mountain range?",
+    "options": [
+      "Ladakh Range",
+      "Pir Panjal Range",
+      "Zanskar Range",
+      "Karakoram Range"
+    ],
+    "correctIndex": 3,
+    "explanation": "The ~76 km-long Siachen Glacier is situated in the eastern Karakoram Range northeast of the Nubra Valley."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "What are the shallow, seasonal salt lakes and playa depressions found among sand dunes in the western Thar Desert locally known as?",
+    "options": [
+      "Bhur",
+      "Dhand",
+      "Dhrian",
+      "Bet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dhans/dhands are ephemeral saline playa lakes in western Rajasthan, while dhrians refer to shifting sand dunes and bets are fertile floodplains in Punjab."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which peak marks the eastern syntaxis (sharp hairpin bend) of the Himalayas where the Brahmaputra curves southward into Arunachal Pradesh?",
+    "options": [
+      "Trishul",
+      "Gurla Mandhata",
+      "Nanga Parbat",
+      "Namcha Barwa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Namcha Barwa (7,782 m) in Tibet anchors the eastern Himalayan syntaxis, mirroring Nanga Parbat (8,126 m) at the western syntaxis."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which small patch of elevated sandy deposits is found along the banks of the Ganga and Ramganga in Uttar Pradesh due to wind action?",
+    "options": [
+      "Khadar",
+      "Bhur",
+      "Kallar",
+      "Reh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bhurs are undulating, wind-blown sandy ridges developed over older alluvial plains in the upper Ganga–Yamuna Doab and Rohilkhand region."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "The Cardamom Hills (Elamalai) lie immediately south of which mountain gap in the Western Ghats?",
+    "options": [
+      "Pal Ghat",
+      "Bhor Ghat",
+      "Shencottah Gap",
+      "Thal Ghat"
+    ],
+    "correctIndex": 0,
+    "explanation": "South of the Pal Ghat lie the Anaimalai, Palani, and Cardamom Hills, with the Shencottah (Aryankavu) Gap further south separating the Cardamom and Agasthyamalai blocks."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which mountain pass connects Kalimpong in West Bengal with Lhasa in Tibet via the Chumbi Valley?",
+    "options": [
+      "Mana Pass",
+      "Jelep La",
+      "Diphu Pass",
+      "Pangsau Pass"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jelep La (4,267 m) passes through eastern Sikkim into the Chumbi Valley, historically serving as a key trade route between Kalimpong and Tibet."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "The basaltic lava flows that formed the Deccan Traps erupted predominantly near the boundary between which two geological periods?",
+    "options": [
+      "Jurassic and Cretaceous",
+      "Cretaceous and Paleogene",
+      "Permian and Triassic",
+      "Triassic and Jurassic"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Deccan Traps formed ~66 million years ago at the Cretaceous–Paleogene (K–Pg) boundary as the Indian plate drifted over the Réunion hotspot."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which hill range in Madhya Pradesh and Chhattisgarh forms the radial drainage node from which both the Narmada and Son rivers originate?",
+    "options": [
+      "Maikal Range (Amarkantak)",
+      "Rajpipla Hills",
+      "Gawilgarh Hills",
+      "Kaimur Range"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Amarkantak Plateau in the Maikal Range is a classic radial drainage center feeding the west-flowing Narmada, north-flowing Son, and Johilla rivers."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which seasonal hill torrents descend sharply from the Shiwaliks onto the Hoshiarpur plains of Punjab, heavily dissecting the land?",
+    "options": [
+      "Kuls",
+      "Chos",
+      "Tals",
+      "Karewas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chos are ephemeral, flashy foothill streams cutting deep sandy gullies across the Shiwalik piedmont in Punjab's Hoshiarpur and Rupnagar districts."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which is the only confirmed active volcano in India?",
+    "options": [
+      "Barren Island",
+      "Car Nicobar",
+      "Narcondam Island",
+      "Havelock Island"
+    ],
+    "correctIndex": 0,
+    "explanation": "Barren Island, located about 135 km northeast of Port Blair in the Andaman Sea, is India's and South Asia's only active volcano."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "What is the administrative capital of the Lakshadweep Islands?",
+    "options": [
+      "Andrott",
+      "Agatti",
+      "Minicoy",
+      "Kavaratti"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kavaratti is the capital and administrative headquarters of the Union Territory of Lakshadweep in the Arabian Sea."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which island group in the Arabian Sea is formed entirely of coral deposits (atolls)?",
+    "options": [
+      "Nicobar Islands",
+      "Andaman Islands",
+      "Diu Island",
+      "Lakshadweep Islands"
+    ],
+    "correctIndex": 3,
+    "explanation": "All islands in the Lakshadweep archipelago are low-lying coral atolls and reefs resting on the submerged Chagos–Laccadive Ridge."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which is the highest peak in the Andaman and Nicobar Islands?",
+    "options": [
+      "Saddle Peak",
+      "Mount Harriet",
+      "Mount Diavolo",
+      "Mount Thullier"
+    ],
+    "correctIndex": 0,
+    "explanation": "Saddle Peak (732 m) on North Andaman Island is the highest point in the Andaman and Nicobar archipelago."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which barrier island off the coast of Andhra Pradesh houses India's primary satellite launch facility, the Satish Dhawan Space Centre?",
+    "options": [
+      "Wheeler Island",
+      "Pamban Island",
+      "Sriharikota",
+      "Sagar Island"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sriharikota separates Pulicat Lake from the Bay of Bengal and serves as ISRO's spaceport due to its proximity to the equator and eastward launch trajectory over water."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which island nation lies immediately south of India across the Palk Strait and Gulf of Mannar?",
+    "options": [
+      "Sri Lanka",
+      "Maldives",
+      "Seychelles",
+      "Mauritius"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sri Lanka lies just southeast of Tamil Nadu, separated by the narrow Palk Strait and Gulf of Mannar and linked historically by Adam's Bridge (Rama Setu)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which is the largest island of the Japanese archipelago?",
+    "options": [
+      "Shikoku",
+      "Hokkaido",
+      "Kyushu",
+      "Honshu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Honshu accounts for over 60% of Japan's land area and hosts major cities including Tokyo, Osaka, Kyoto, and Yokohama."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which island is the world's largest island situated entirely in the Southern Hemisphere and fourth-largest overall?",
+    "options": [
+      "New Zealand's South Island",
+      "Tasmania",
+      "Sri Lanka",
+      "Madagascar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Madagascar lies off southeastern Africa across the Mozambique Channel and is the world's fourth-largest island after Greenland, New Guinea, and Borneo."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which water channel separates South Andaman from Little Andaman?",
+    "options": [
+      "Ten Degree Channel",
+      "Great Channel",
+      "Duncan Passage",
+      "Coco Channel"
+    ],
+    "correctIndex": 2,
+    "explanation": "Duncan Passage (about 48 km wide) separates Rutland Island/South Andaman to the north from Little Andaman to the south."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which channel separates Minicoy Island (India) from the Maldives to the south?",
+    "options": [
+      "Nine Degree Channel",
+      "Eight Degree Channel",
+      "Great Channel",
+      "Eleven Degree Channel"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Eight Degree Channel marks the maritime boundary between India's Minicoy Island and the northernmost atolls of the Maldives."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which island off the coast of Odisha was renamed Dr. A. P. J. Abdul Kalam Island in 2015 and serves as India's missile testing facility?",
+    "options": [
+      "Ghoramara Island",
+      "Hope Island",
+      "Wheeler Island",
+      "Kachchatheevu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Formerly called Wheeler Island, this small offshore island near Bhadrak hosts DRDO's Integrated Test Range."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "What new name was given to Havelock Island in the Andaman archipelago in 2018?",
+    "options": [
+      "Shaheed Dweep",
+      "Swaraj Dweep",
+      "Netaji Subhas Chandra Bose Dweep",
+      "Mount Manipur"
+    ],
+    "correctIndex": 1,
+    "explanation": "In December 2018, Havelock Island was renamed Swaraj Dweep, Neil Island became Shaheed Dweep, and Ross Island became Netaji Subhas Chandra Bose Dweep."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which island is the largest in area within the Lakshadweep group?",
+    "options": [
+      "Andrott",
+      "Minicoy",
+      "Kalpeni",
+      "Kavaratti"
+    ],
+    "correctIndex": 0,
+    "explanation": "Andrott (about 4.9 sq km) is the largest island in Lakshadweep by area and uniquely extends along an east–west axis rather than north–south."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which city is located primarily on Salsette Island along India's western coast?",
+    "options": [
+      "Goa (Panaji)",
+      "Mumbai",
+      "Kochi",
+      "Mangaluru"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mumbai (along with Thane) occupies Salsette Island, making it one of the most densely populated islands in the world."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which is the largest island in the world located in Canada's Arctic Archipelago?",
+    "options": [
+      "Victoria Island",
+      "Baffin Island",
+      "Banks Island",
+      "Ellesmere Island"
+    ],
+    "correctIndex": 1,
+    "explanation": "Baffin Island (~507,451 sq km) in Nunavut is Canada's largest island and the fifth-largest island on Earth."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which major island is divided politically between Papua New Guinea and Indonesia?",
+    "options": [
+      "Timor",
+      "New Guinea",
+      "Sumatra",
+      "Sulawesi"
+    ],
+    "correctIndex": 1,
+    "explanation": "New Guinea is the world's second-largest island; its eastern half is independent Papua New Guinea while its western half belongs to Indonesia."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which archipelago in the Indian Ocean lies east of Madagascar and is famous for the coco de mer palm and Aldabra giant tortoises?",
+    "options": [
+      "Comoros",
+      "Maldives",
+      "Seychelles",
+      "Lakshadweep"
+    ],
+    "correctIndex": 2,
+    "explanation": "Seychelles is an archipelago of 115 granite and coral islands in the western Indian Ocean, home to the endemic coco de mer on Praslin and Curieuse islands."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which narrow maritime passage separates the northernmost island of the Andamans (Landfall Island) from Myanmar's Coco Islands?",
+    "options": [
+      "Coco Channel",
+      "Ten Degree Channel",
+      "Six Degree Channel",
+      "Duncan Passage"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Coco Channel lies north of Landfall Island and separates India's Andaman chain from Myanmar's Coco Islands."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which channel separates Great Nicobar Island from Indonesia's Sumatra Island?",
+    "options": [
+      "Duncan Passage",
+      "Sombrero Channel",
+      "Eight Degree Channel",
+      "Great (Six Degree) Channel"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Great Channel (often associated with the 6°N latitude) links the Andaman Sea to the Indian Ocean between Great Nicobar and Sumatra."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "St. Mary's Islands off the coast of Udupi, Karnataka are geologically famous for which volcanic rock formation?",
+    "options": [
+      "Pillow basalt",
+      "Obsidian glass",
+      "Columnar basalt",
+      "Pumice terraces"
+    ],
+    "correctIndex": 2,
+    "explanation": "St. Mary's Islands display hexagonal columnar rhyodacite/basaltic lava formations created ~88 million years ago when Madagascar rifted away from India."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which uninhabited island in Lakshadweep is a designated bird sanctuary and the largest known nesting ground for sooty terns in India?",
+    "options": [
+      "Bitra",
+      "Kadmat",
+      "Bangaram",
+      "Pitti Island"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pitti (Pakshi Pitti) is a tiny, uninhabited coral islet in Lakshadweep notified as a bird sanctuary protecting pelagic seabirds such as sooty terns and noddies."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which tiny Yemeni island in the Arabian Sea near the Horn of Africa is nicknamed the 'Galapagos of the Indian Ocean' for its dragon's blood trees?",
+    "options": [
+      "Socotra",
+      "Zanzibar",
+      "Pemba",
+      "Reunion"
+    ],
+    "correctIndex": 0,
+    "explanation": "Socotra is isolated in the northwestern Indian Ocean and roughly one-third of its plant species, including the iconic Dracaena cinnabari, are found nowhere else."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which is the highest peak in the Nicobar Islands (located on Great Nicobar Island)?",
+    "options": [
+      "Mount Harriet",
+      "Saddle Peak",
+      "Mount Thullier",
+      "Mount Koyob"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mount Thullier (642 m) on Great Nicobar is the highest peak of the Nicobar group, second overall in the A&N Islands after Saddle Peak."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "The Eleven Degree Channel divides the Lakshadweep archipelago into which two northern and southern island subgroups?",
+    "options": [
+      "Maldives and Minicoy",
+      "Andaman and Nicobar",
+      "Amindivi and Laccadive (Cannanore)",
+      "Minicoy and Laccadive"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Eleven Degree Channel runs between the Amindivi Islands to the north (e.g., Amini, Kadmat) and the Laccadive/Cannanore Islands to the south (e.g., Kavaratti, Agatti)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "With which neighboring country does India share its shortest international land border (~106 km)?",
+    "options": [
+      "Bhutan",
+      "Nepal",
+      "Myanmar",
+      "Afghanistan"
+    ],
+    "correctIndex": 3,
+    "explanation": "India's official shortest land boundary (~106 km) is with Afghanistan's Wakhan Corridor in the Ladakh region (currently under Pakistan-administered Kashmir)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "How many Indian states share an international land border with Bangladesh?",
+    "options": [
+      "Four",
+      "Three",
+      "Five",
+      "Six"
+    ],
+    "correctIndex": 2,
+    "explanation": "Five Indian states border Bangladesh: West Bengal, Assam, Meghalaya, Tripura, and Mizoram."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which Indian state is surrounded by Bangladesh on three sides (north, west, and south)?",
+    "options": [
+      "Mizoram",
+      "Meghalaya",
+      "Tripura",
+      "Assam"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tripura shares roughly 85% of its perimeter (the 'Zero Line') with Bangladesh on three sides and connects to India only through Assam and Mizoram."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which international river forms a major part of the boundary between the United States and Mexico?",
+    "options": [
+      "Missouri River",
+      "Columbia River",
+      "Rio Grande",
+      "Colorado River"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Rio Grande (called Rio Bravo in Mexico) forms the border between Texas and northeastern Mexico for about 2,000 km."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "What is the de facto boundary separating Indian-administered and Chinese-administered territories across Ladakh, Uttarakhand, and Arunachal Pradesh called?",
+    "options": [
+      "Blue Line",
+      "Line of Actual Control (LAC)",
+      "Line of Control (LoC)",
+      "Radcliffe Line"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Line of Actual Control (LAC) is the effective demarcation line between India and China divided into Western, Middle, and Eastern sectors."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which Indian state shares borders with three countries: Nepal, Bhutan, and China?",
+    "options": [
+      "Uttarakhand",
+      "Assam",
+      "Sikkim",
+      "Himachal Pradesh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sikkim is bordered by Nepal to the west, Bhutan to the east, and Tibet (China) to the north."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which country borders four Indian states: Arunachal Pradesh, Nagaland, Manipur, and Mizoram?",
+    "options": [
+      "China",
+      "Myanmar",
+      "Bangladesh",
+      "Bhutan"
+    ],
+    "correctIndex": 1,
+    "explanation": "India's 1,643 km eastern border with Myanmar runs through Arunachal Pradesh, Nagaland, Manipur, and Mizoram."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which historical parallel of latitude once served as the demarcation line dividing North and South Vietnam?",
+    "options": [
+      "24th Parallel",
+      "17th Parallel",
+      "49th Parallel",
+      "38th Parallel"
+    ],
+    "correctIndex": 1,
+    "explanation": "Established by the 1954 Geneva Accords, the 17th Parallel north separated North and South Vietnam until reunification in 1976."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which Constitutional Amendment Act ratified the historic 2015 Land Boundary Agreement exchanging enclaves between India and Bangladesh?",
+    "options": [
+      "97th Amendment",
+      "99th Amendment",
+      "100th Amendment",
+      "101st Amendment"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 100th Constitutional Amendment Act (2015) enabled the exchange of 111 Indian enclaves to Bangladesh and 51 Bangladeshi enclaves to India."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "What is the length of India's land border with China, making it India's second-longest international land frontier?",
+    "options": [
+      "3,323 km",
+      "3,488 km",
+      "4,096.7 km",
+      "1,751 km"
+    ],
+    "correctIndex": 1,
+    "explanation": "India shares 3,488 km with China (second after Bangladesh's 4,096.7 km), followed by Pakistan at 3,323 km and Nepal at 1,751 km."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "The Maginot Line was a famous line of concrete fortifications built prior to World War II along the border between:",
+    "options": [
+      "Italy and Austria",
+      "France and Germany",
+      "Germany and Poland",
+      "Finland and USSR"
+    ],
+    "correctIndex": 1,
+    "explanation": "France built the Maginot Line along its eastern border with Germany (and Italy) in the 1930s, though German forces bypassed it through the Ardennes in 1940."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Sir Creek, a 96 km tidal estuary disputed between India and Pakistan, lies in which coastal region?",
+    "options": [
+      "Kathiawar coast",
+      "Saurashtra Peninsula",
+      "Gulf of Khambhat",
+      "Rann of Kachchh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sir Creek separates Gujarat (India) from Sindh (Pakistan) in the marshy Rann of Kachchh, directly influencing the maritime boundary."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which line drawn by the UN in 2000 marks the withdrawal boundary between Israel and Lebanon?",
+    "options": [
+      "Blue Line",
+      "Curzon Line",
+      "Purple Line",
+      "Green Line"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Blue Line was demarcated by the United Nations in June 2000 to verify Israel's withdrawal from southern Lebanon."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "The 1972 Simla Agreement converted the 1949 ceasefire line in Jammu & Kashmir into the:",
+    "options": [
+      "International Boundary",
+      "Actual Ground Position Line",
+      "Line of Control (LoC)",
+      "Line of Actual Control"
+    ],
+    "correctIndex": 2,
+    "explanation": "Following the 1971 war, the Simla Agreement renamed and redefined the ceasefire line up to map point NJ9842 as the Line of Control (LoC)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which river forms the international boundary separating India's Uttarakhand from western Nepal under the 1816 Treaty of Sugauli?",
+    "options": [
+      "Kali (Mahakali/Sharda) River",
+      "Kosi River",
+      "Mechi River",
+      "Gandak River"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Treaty of Sugauli established the Kali (Sharda/Mahakali) River as Nepal's western frontier; differing claims over its headwaters underlie the Kalapani dispute."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which fortified border line was built by Finland across the Karelian Isthmus against the Soviet Union before the 1939 Winter War?",
+    "options": [
+      "Bar Lev Line",
+      "Hindenburg Line",
+      "Siegfried Line",
+      "Mannerheim Line"
+    ],
+    "correctIndex": 3,
+    "explanation": "Named after Field Marshal Carl Gustaf Emil Mannerheim, the Mannerheim Line defended Finland's Karelian Isthmus during the Soviet–Finnish Winter War."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which single Indian state shares the longest border with Nepal?",
+    "options": [
+      "Bihar",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal"
+    ],
+    "correctIndex": 0,
+    "explanation": "According to Ministry of Home Affairs figures, Bihar shares the longest border with Nepal (~726 km), ahead of Uttar Pradesh (~551 km) and Uttarakhand (~275 km)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "What is the exact terminus grid coordinate where the Line of Control (LoC) ends and the Actual Ground Position Line (AGPL) across the Siachen region begins?",
+    "options": [
+      "NJ9842",
+      "OP1124",
+      "KM7610",
+      "AK4701"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 1949 Karachi Agreement and 1972 Simla Agreement terminated the demarcated line at NJ9842, leaving the glacier north of it defined only as 'thence north to the glaciers'."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "The Teen Bigha Corridor leased by India to Bangladesh connects which Bangladeshi enclave to its mainland?",
+    "options": [
+      "Balapara Khagrabari",
+      "Kotbhajni",
+      "Dasiar Chhara",
+      "Dahagram–Angarpota"
+    ],
+    "correctIndex": 3,
+    "explanation": "The narrow Teen Bigha strip in Cooch Behar district of West Bengal connects the retained Bangladeshi enclave of Dahagram–Angarpota with Patgram in Bangladesh."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which parallel of latitude forms the international boundary between Egypt and Sudan?",
+    "options": [
+      "20th Parallel north",
+      "22nd Parallel north",
+      "26th Parallel north",
+      "24th Parallel north"
+    ],
+    "correctIndex": 1,
+    "explanation": "The political boundary between Egypt and Sudan follows the 22nd parallel north (with the Hala'ib Triangle and Bir Tawil arising from an 1899 vs 1902 administrative discrepancy)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which post-World War I demarcation proposal largely corresponds to the modern eastern border of Poland with Belarus and Ukraine?",
+    "options": [
+      "Curzon Line",
+      "Green Line",
+      "Foch Line",
+      "Hindenburg Line"
+    ],
+    "correctIndex": 0,
+    "explanation": "Proposed in 1919 by British Foreign Secretary Lord Curzon, the Curzon Line became the basis for Poland's eastern frontier after World War II."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which Indian state lies across the shortest stretch of India's border with Bhutan?",
+    "options": [
+      "Sikkim",
+      "Assam",
+      "Arunachal Pradesh",
+      "West Bengal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sikkim shares only ~32 km with Bhutan, whereas Assam shares ~267 km, Arunachal Pradesh ~217 km, and West Bengal ~183 km."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which small uninhabited island in the Palk Bay was ceded by India to Sri Lanka through a bilateral agreement in 1974?",
+    "options": [
+      "Pamban Island",
+      "Dhanushkodi",
+      "Mannar Island",
+      "Kachchatheevu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kachchatheevu is a 285-acre island between Rameswaram and Jaffna transferred to Sri Lanka under the 1974 maritime boundary agreement."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which meridian of longitude forms the straight eastern boundary between the US state of Alaska and Canada's Yukon Territory?",
+    "options": [
+      "150th meridian west",
+      "141st meridian west",
+      "130th meridian west",
+      "120th meridian west"
+    ],
+    "correctIndex": 1,
+    "explanation": "North of Mount St. Elias, the Alaska–Yukon boundary runs straight along the 141st meridian west to the Arctic Ocean."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "What was India's approximate population density (persons per sq km) according to Census 2011?",
+    "options": [
+      "382",
+      "412",
+      "448",
+      "325"
+    ],
+    "correctIndex": 0,
+    "explanation": "India's population density rose from 325 persons per sq km in 2001 to 382 persons per sq km in the 2011 Census."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which Indian state had the highest total population according to Census 2011?",
+    "options": [
+      "Bihar",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "West Bengal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Uttar Pradesh recorded about 19.98 crore inhabitants in 2011, accounting for roughly 16.5% of India's total population."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which Indian state recorded the lowest overall literacy rate in Census 2011?",
+    "options": [
+      "Jharkhand",
+      "Rajasthan",
+      "Bihar",
+      "Arunachal Pradesh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bihar had the lowest overall literacy rate among all Indian states at 61.80% (provisional) in the 2011 Census."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which Indian state had the highest overall sex ratio (1,084 females per 1,000 males) in Census 2011?",
+    "options": [
+      "Meghalaya",
+      "Andhra Pradesh",
+      "Kerala",
+      "Tamil Nadu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kerala was the only Indian state in 2011 with more females than males, posting a sex ratio of 1,084."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which was the least populous state of India according to Census 2011?",
+    "options": [
+      "Sikkim",
+      "Arunachal Pradesh",
+      "Goa",
+      "Mizoram"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sikkim had a population of about 6.1 lakh (610,577) in 2011, making it the least populous state in India."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "What was the official slogan (motto) of the 2011 Census of India?",
+    "options": [
+      "One Nation, One Data",
+      "Our Census, Our Future",
+      "People First, India Forward",
+      "Count Every Citizen"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 15th Indian Census (and 7th since independence) operated under the motto 'Our Census, Our Future'."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "According to Census 2011, what percentage of India's total population lived in urban areas?",
+    "options": [
+      "40.05%",
+      "27.81%",
+      "35.42%",
+      "31.16%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Census 2011 showed 31.16% (~37.7 crore) of Indians resided in urban areas and 68.84% (~83.3 crore) in rural areas."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which Union Territory recorded the highest population density in Census 2011?",
+    "options": [
+      "Lakshadweep",
+      "NCT of Delhi",
+      "Chandigarh",
+      "Puducherry"
+    ],
+    "correctIndex": 1,
+    "explanation": "NCT of Delhi topped all states and Union Territories with 11,320 persons per sq km in 2011, followed by Chandigarh at 9,258."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which Indian state had the highest percentage of its population living in urban areas in Census 2011?",
+    "options": [
+      "Goa",
+      "Maharashtra",
+      "Gujarat",
+      "Tamil Nadu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Goa was the most urbanized state by percentage at 62.17%, followed by Mizoram (52.11%) and Tamil Nadu (48.45%)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "What is the primary reason for female internal migration in India according to Census 2011 data?",
+    "options": [
+      "Marriage",
+      "Education",
+      "Work/employment",
+      "Business"
+    ],
+    "correctIndex": 0,
+    "explanation": "Marriage accounted for the overwhelming majority of female migration in Census 2011, whereas work/employment was the leading cause for male migrants."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which Indian state was the ONLY one to record a negative decadal population growth rate (-0.58%) between 2001 and 2011?",
+    "options": [
+      "Nagaland",
+      "Goa",
+      "Sikkim",
+      "Kerala"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nagaland registered a decadal decline of -0.58% in Census 2011, in sharp contrast to its exceptionally high growth during 1991–2001."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which Indian state posted the highest decadal population growth rate (27.95%) during 2001–2011?",
+    "options": [
+      "Uttar Pradesh",
+      "Arunachal Pradesh",
+      "Bihar",
+      "Meghalaya"
+    ],
+    "correctIndex": 3,
+    "explanation": "Meghalaya led all Indian states with 27.95% decadal population growth, followed by Arunachal Pradesh (26.03%) and Bihar (25.42%)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "What was India's final child sex ratio (females per 1,000 males in the 0–6 age group) in Census 2011?",
+    "options": [
+      "919",
+      "927",
+      "914",
+      "943"
+    ],
+    "correctIndex": 0,
+    "explanation": "India's final child sex ratio (0–6 years) dropped from 927 in 2001 to 919 in 2011 (provisional data had earlier cited 914)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which Indian state recorded the lowest proportion of urban population (10.03%) in Census 2011?",
+    "options": [
+      "Bihar",
+      "Himachal Pradesh",
+      "Odisha",
+      "Assam"
+    ],
+    "correctIndex": 1,
+    "explanation": "Himachal Pradesh remained India's most rural state at 89.97% rural (10.03% urban), followed by Bihar at 11.29% urban."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which Union Territory recorded the highest overall literacy rate (91.85%) in Census 2011?",
+    "options": [
+      "NCT of Delhi",
+      "Lakshadweep",
+      "Puducherry",
+      "Chandigarh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lakshadweep topped all Union Territories with a literacy rate of 91.85%, second nationally only to Kerala."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which Union Territory recorded the lowest overall sex ratio (618 females per 1,000 males) in Census 2011?",
+    "options": [
+      "Chandigarh",
+      "Daman and Diu",
+      "Dadra and Nagar Haveli",
+      "Lakshadweep"
+    ],
+    "correctIndex": 1,
+    "explanation": "Daman and Diu had the lowest sex ratio among all states and UTs at 618, reflecting heavy single-male industrial labor in-migration."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which Indian state recorded the highest child sex ratio (972 girls per 1,000 boys in age 0–6) in Census 2011?",
+    "options": [
+      "Arunachal Pradesh",
+      "Kerala",
+      "Meghalaya",
+      "Mizoram"
+    ],
+    "correctIndex": 0,
+    "explanation": "Arunachal Pradesh topped all Indian states with a child sex ratio of 972 in 2011, followed closely by Mizoram (970) and Meghalaya (970)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which decade recorded the highest decadal percentage population growth rate (24.80%) in India's Census history?",
+    "options": [
+      "1951–1961",
+      "1981–1991",
+      "1961–1971",
+      "1971–1981"
+    ],
+    "correctIndex": 2,
+    "explanation": "India's decadal growth peaked at 24.80% during 1961–1971, driven by sharply declining mortality while fertility remained high."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which Indian state had the highest percentage of Scheduled Caste (SC) population (31.9%) in Census 2011?",
+    "options": [
+      "Punjab",
+      "Tamil Nadu",
+      "West Bengal",
+      "Uttar Pradesh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Punjab recorded the highest SC share at 31.9% of its state population, although Uttar Pradesh had the largest SC population in absolute numbers."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which Indian state had the largest Scheduled Tribe (ST) population in absolute numbers according to Census 2011?",
+    "options": [
+      "Odisha",
+      "Madhya Pradesh",
+      "Jharkhand",
+      "Maharashtra"
+    ],
+    "correctIndex": 1,
+    "explanation": "Madhya Pradesh accounted for about 14.7% of India's total ST population (~1.53 crore), ahead of Maharashtra and Odisha."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which Indian state had the highest urban population in absolute numbers (over 5 crore residents) in Census 2011?",
+    "options": [
+      "Uttar Pradesh",
+      "Maharashtra",
+      "West Bengal",
+      "Tamil Nadu"
+    ],
+    "correctIndex": 1,
+    "explanation": "While Goa led by percentage, Maharashtra had the largest absolute urban population (~5.08 crore), followed by Uttar Pradesh (~4.45 crore)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which Union Territory recorded the lowest population density (46 persons per sq km) in Census 2011?",
+    "options": [
+      "Daman and Diu",
+      "Dadra and Nagar Haveli",
+      "Lakshadweep",
+      "Andaman and Nicobar Islands"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Andaman and Nicobar Islands had the lowest UT population density at 46 persons per sq km due to dense forest cover and rugged island terrain."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which Indian state had the widest male–female literacy gender gap (about 27.8 percentage points) in Census 2011?",
+    "options": [
+      "Uttar Pradesh",
+      "Bihar",
+      "Rajasthan",
+      "Jharkhand"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rajasthan showed the largest gender disparity in literacy (~80.5% male vs ~52.7% female), exceeding gaps in Jharkhand and Jammu & Kashmir."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which Indian state had the narrowest male–female literacy gender gap (about 3.4 percentage points) in Census 2011?",
+    "options": [
+      "Mizoram",
+      "Kerala",
+      "Meghalaya",
+      "Goa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Meghalaya recorded the smallest literacy gender gap (~77.2% male vs ~73.8% female), slightly narrower than Kerala's (~4.0 pp)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "In the final Primary Census Abstract (PCA) of Census 2011, what was India's effective overall literacy rate?",
+    "options": [
+      "78.5%",
+      "64.8%",
+      "73.0%",
+      "82.1%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Final PCA tables placed India's literacy rate at 72.98% (~73.0%: 80.9% male, 64.6% female), revised down slightly from the earlier provisional estimate of 74.04%."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which Union Territory recorded the highest overall sex ratio (1,037 females per 1,000 males) in Census 2011?",
+    "options": [
+      "Lakshadweep",
+      "Puducherry",
+      "Chandigarh",
+      "Andaman and Nicobar Islands"
+    ],
+    "correctIndex": 1,
+    "explanation": "Puducherry led all Union Territories with a sex ratio of 1,037 females per 1,000 males, second nationally only to Kerala."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which Indian state recorded the lowest child sex ratio (834 girls per 1,000 boys in age 0–6) in Census 2011?",
+    "options": [
+      "Rajasthan",
+      "Haryana",
+      "Punjab",
+      "Gujarat"
+    ],
+    "correctIndex": 1,
+    "explanation": "Haryana had the lowest child sex ratio among states at 834, followed by Punjab (846) and Jammu & Kashmir (862)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "According to Census 2011, which internal migration stream accounted for the largest share of all intra-state and inter-state moves in India?",
+    "options": [
+      "Urban-to-urban",
+      "Urban-to-rural",
+      "Rural-to-rural",
+      "Rural-to-urban"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rural-to-rural migration remained the single largest stream in India, driven predominantly by marriage migration among women and agricultural labor."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which inter-censal decade became the first since India's independence to add fewer people in absolute numbers than the preceding decade?",
+    "options": [
+      "1971–1981",
+      "2001–2011",
+      "1981–1991",
+      "1991–2001"
+    ],
+    "correctIndex": 1,
+    "explanation": "India added roughly 18.19 crore people during 2001–2011, slightly fewer than the ~18.23 crore added during 1991–2001, signaling slowing demographic momentum."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which Indian state had ZERO Scheduled Tribe (ST) population enumerated in Census 2011?",
+    "options": [
+      "Haryana",
+      "Bihar",
+      "Uttar Pradesh",
+      "West Bengal"
+    ],
+    "correctIndex": 0,
+    "explanation": "No community was notified as a Scheduled Tribe in Haryana or Punjab (nor in Delhi, Chandigarh, or Puducherry) under Census 2011."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "The Inuit are indigenous Arctic peoples traditionally inhabiting which broad region?",
+    "options": [
+      "Andean South America",
+      "Northern Canada, Greenland, and Alaska",
+      "Northern Australia",
+      "Central Africa"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Inuit live across the Arctic regions of Greenland, Canada, Alaska, and parts of northeastern Siberia."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which major tribal community of central India is the second-largest Scheduled Tribe in India (after the Bhils) and gives its name to the Gondwana region?",
+    "options": [
+      "Munda",
+      "Oraon",
+      "Gond",
+      "Santhal"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Gonds inhabit Madhya Pradesh, Chhattisgarh, Maharashtra, Telangana, and Odisha and historically lent their name to the ancient supercontinent Gondwana."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "The Bedouin are traditionally nomadic pastoralists associated with which desert regions?",
+    "options": [
+      "Gobi and Taklamakan",
+      "Kalahari Desert",
+      "Arabian and Syrian deserts",
+      "Atacama Desert"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bedouin communities have historically inhabited the deserts of the Arabian Peninsula, the Levant, and North Africa, herding camels, goats, and sheep."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which three major matrilineal tribal communities predominantly inhabit the state of Meghalaya?",
+    "options": [
+      "Angami, Ao, and Konyak",
+      "Bodo, Mishing, and Karbi",
+      "Lepcha, Bhutia, and Sherpa",
+      "Khasi, Garo, and Jaintia"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Khasi, Jaintia, and Garo peoples of Meghalaya are famous for following matrilineal inheritance and descent systems."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "What is a portable, circular, felt-covered dwelling traditionally used by nomadic Kyrgyz, Kazakh, and Mongolian herders on the Central Asian steppes called?",
+    "options": [
+      "Kraal",
+      "Igloo",
+      "Tepee",
+      "Yurt (Ger)"
+    ],
+    "correctIndex": 3,
+    "explanation": "A yurt (called ger in Mongolia) is a collapsible wooden-framed tent insulated with wool felt suited to harsh continental steppe winters."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "The Sherpa people, internationally celebrated for high-altitude mountaineering expertise, are indigenous to which region?",
+    "options": [
+      "Altai Mountains",
+      "Andes Mountains",
+      "Ethiopian Highlands",
+      "Eastern Himalayas of Nepal and Sikkim"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sherpas historically migrated from eastern Tibet to the high valleys of Solukhumbu (near Mount Everest) in Nepal as well as parts of Sikkim and Darjeeling."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which type of rural settlement pattern develops where houses cluster tightly together around a common water source, road junction, or fertile patch?",
+    "options": [
+      "Dispersed settlement",
+      "Terraced settlement",
+      "Nucleated (compact) settlement",
+      "Isolated farmstead"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nucleated or compact settlements pack dwellings closely together for defense, shared water access, or social cohesion, typical of India's fertile alluvial plains."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "The Santhal tribe, famous for the 1855–56 Santhal Hul rebellion, is predominantly concentrated in which eastern Indian belt?",
+    "options": [
+      "Gujarat and Rajasthan",
+      "Jharkhand, West Bengal, and Odisha",
+      "Kerala and Tamil Nadu",
+      "Ladakh and Himachal Pradesh"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Santhals are India's third-largest Scheduled Tribe and live mainly in the Santhal Pargana region of Jharkhand plus adjoining West Bengal, Odisha, and Bihar."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "The 'Gaddi' and 'Bakerwal' are well-known transhumant pastoral communities of which Indian region?",
+    "options": [
+      "Bastar Plateau",
+      "Sundarbans Delta",
+      "Nilgiri Hills",
+      "Western Himalayas (Himachal Pradesh and J&K)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gaddis of Himachal Pradesh and Bakerwals/Gujjars of Jammu & Kashmir migrate seasonally with sheep and goats between alpine summer pastures and lower winter valleys."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "The 'Mbuti' and other forest-dwelling Pygmy groups are traditionally hunter-gatherers in which equatorial basin?",
+    "options": [
+      "Mekong Basin",
+      "Amazon Basin",
+      "Congo Basin",
+      "Orinoco Basin"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Mbuti live in the Ituri Rainforest of the Democratic Republic of the Congo within the central African Congo Basin."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "The 'Changpa' nomadic pastoralists, famous for rearing the Changthangi goats that produce Pashmina wool, inhabit which high-altitude plateau?",
+    "options": [
+      "Changthang Plateau of Ladakh",
+      "Deccan Plateau",
+      "Bastar Plateau",
+      "Malwa Plateau"
+    ],
+    "correctIndex": 0,
+    "explanation": "Changpa herders move seasonally across the frigid Changthang Plateau near Pangong Tso and Tso Moriri in eastern Ladakh."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "The indigenous 'Ainu' people, known for their distinct cultural heritage and animist traditions, originally inhabited which northern Japanese island?",
+    "options": [
+      "Okinawa",
+      "Shikoku",
+      "Kyushu",
+      "Hokkaido"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Ainu are indigenous to Hokkaido (as well as Sakhalin and the Kuril Islands) and were formally recognized as Japan's indigenous people in 2019."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "In Indian rural settlement geography, fragmented hamlets known locally as 'Panna', 'Para', 'Palli', 'Nagla', or 'Dhani' represent which settlement type?",
+    "options": [
+      "Hamleted settlement",
+      "Double village",
+      "Circular settlement",
+      "Star-like settlement"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hamleted settlements split a single administrative village into several physically separate clusters, often shaped by social or caste divisions in the middle and lower Ganga plains."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "The 'Tuareg' people, often called the 'Blue People' for their indigo-dyed veils, are traditional nomadic traders of which desert?",
+    "options": [
+      "Mojave Desert",
+      "Namib Desert",
+      "Sahara Desert",
+      "Gobi Desert"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Tuareg are an Amazigh (Berber) confederation ranging across the central Sahara in Mali, Niger, Algeria, Libya, and Burkina Faso."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which indigenous tribe of Odisha's Niyamgiri Hills became internationally known for opposing bauxite mining on its sacred mountain?",
+    "options": [
+      "Soliga",
+      "Warli",
+      "Chenchu",
+      "Dongria Kondh"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Dongria Kondh, a Particularly Vulnerable Tribal Group (PVTG), revere the Niyamgiri Hills in Rayagada/Kalahandi districts as the abode of Niyam Raja."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Who coined the urban geography term 'conurbation' in 1915 to describe coalescing towns and cities forming an extended urban area?",
+    "options": [
+      "Jean Gottmann",
+      "Ernest Burgess",
+      "Patrick Geddes",
+      "Walter Christaller"
+    ],
+    "correctIndex": 2,
+    "explanation": "Scottish biologist and town planner Patrick Geddes introduced 'conurbation' in his 1915 work Cities in Evolution; Jean Gottmann later popularized 'megalopolis'."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "The 'Warli' tribe, celebrated worldwide for white geometric mural art painted on mud walls, is indigenous primarily to which Indian state?",
+    "options": [
+      "Rajasthan",
+      "Odisha",
+      "Maharashtra",
+      "Assam"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Warli live mainly in the mountainous coastal belt of Palghar and Thane districts in Maharashtra (and neighboring Gujarat)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "The 'Yanomami' are one of the largest relatively isolated indigenous groups living in the rainforests of which two South American countries?",
+    "options": [
+      "Argentina and Uruguay",
+      "Peru and Chile",
+      "Brazil and Venezuela",
+      "Colombia and Ecuador"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Yanomami inhabit the upper Orinoco and northern Amazon basin straddling southern Venezuela and northern Brazil (Roraima and Amazonas states)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which geographer proposed the 'Central Place Theory' in 1933 using hexagonal market areas to explain the size, spacing, and hierarchy of settlements?",
+    "options": [
+      "Homer Hoyt",
+      "Alfred Weber",
+      "Walter Christaller",
+      "Johann Heinrich von Thünen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Walter Christaller developed Central Place Theory in southern Germany, demonstrating how hexagonal trade areas maximize market coverage without overlap."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which Indian community of African (East African Bantu) descent lives mainly in Gujarat's Gir region, Karnataka's Uttara Kannada, and Hyderabad?",
+    "options": [
+      "Siddi",
+      "Bonda",
+      "Maldhari",
+      "Korku"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Siddi (Habshi) community traces its ancestry largely to East Africa and is recognized as a Scheduled Tribe in Gujarat and Karnataka."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which rural settlement site type develops on elevated ground, levees, or terraces specifically to avoid seasonal flooding?",
+    "options": [
+      "Break-of-bulk settlement",
+      "Dry-point settlement",
+      "Wet-point settlement",
+      "Defensive settlement"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dry-point settlements seek high, well-drained sites in wet lowlands or floodplains, whereas wet-point settlements cluster around water sources in arid areas."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "The 'Vedda' (Wanniyala-Aetto) are the indigenous forest-dwelling people of which South Asian island country?",
+    "options": [
+      "Sri Lanka",
+      "Indonesia",
+      "Maldives",
+      "Andaman Islands"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Veddas are Sri Lanka's aboriginal minority inhabiting mainly the dry-zone forests of the eastern and southeastern interior."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "In urban geography, Mark Jefferson's 'Law of the Primate City' states that a country's largest city is disproportionately dominant, typically at least how much larger than the second-largest city?",
+    "options": [
+      "Equal in population",
+      "Exactly ten times larger",
+      "More than twice as large",
+      "Slightly larger (1.2×)"
+    ],
+    "correctIndex": 2,
+    "explanation": "A primate city (e.g., Bangkok, Paris, or Buenos Aires) is more than twice the size of the next largest city and dominates national economic and political life."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "The 'Toto' tribe, one of the smallest Particularly Vulnerable Tribal Groups in India, lives almost exclusively in a single hamlet (Totopara) in which state?",
+    "options": [
+      "Tripura",
+      "Sikkim",
+      "Meghalaya",
+      "West Bengal"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Totos inhabit Totopara at the foot of the Himalayas in Alipurduar district of northern West Bengal near the Bhutan border."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which indigenous reindeer-herding people of northern Russia's Yamal Peninsula migrate across the Arctic tundra along Europe–Siberia borders?",
+    "options": [
+      "Maasai",
+      "Nenets",
+      "Dayak",
+      "Bedouin"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Nenets are Samoyedic-speaking Arctic pastoralists famed for long seasonal reindeer migrations across frozen Siberian rivers."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which urban land-use model introduced in 1939 by Homer Hoyt proposes that cities grow outward from the CBD in wedge-shaped corridors along transport routes?",
+    "options": [
+      "Sector Model",
+      "Concentric Zone Model",
+      "Rank-Size Rule",
+      "Multiple Nuclei Model"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hoyt's Sector Model refined Burgess's 1925 concentric rings by arguing that industrial, residential, and commercial zones expand in wedges along rail lines and highways."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which two countries in South America are completely landlocked?",
+    "options": [
+      "Peru and Bolivia",
+      "Paraguay and Uruguay",
+      "Bolivia and Paraguay",
+      "Ecuador and Bolivia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bolivia and Paraguay are the only two landlocked sovereign states in South America; North America has none."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which is the only landlocked country in Southeast Asia?",
+    "options": [
+      "Thailand",
+      "Laos",
+      "Myanmar",
+      "Cambodia"
+    ],
+    "correctIndex": 1,
+    "explanation": "Laos borders China, Vietnam, Cambodia, Thailand, and Myanmar with no direct coastline to the sea."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which sovereign country is completely surrounded (enclaved) by South Africa?",
+    "options": [
+      "Lesotho",
+      "Namibia",
+      "Eswatini",
+      "Botswana"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lesotho is a landlocked enclave entirely enclosed by South Africa; Eswatini borders both South Africa and Mozambique."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which is the smallest continent in the world by total land area?",
+    "options": [
+      "South America",
+      "Europe",
+      "Antarctica",
+      "Australia (Oceania)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Australia is the smallest continent by land area (~7.7 million sq km for mainland Australia), followed by Europe (~10.2 million sq km)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which continent has the highest number of sovereign countries?",
+    "options": [
+      "North America",
+      "Africa",
+      "Asia",
+      "Europe"
+    ],
+    "correctIndex": 1,
+    "explanation": "Africa comprises 54 UN-recognized sovereign countries, more than any other continent."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "What is the highest mountain peak on the African continent?",
+    "options": [
+      "Mount Elgon",
+      "Mount Kilimanjaro",
+      "Ras Dashen",
+      "Mount Kenya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mount Kilimanjaro (5,895 m) in Tanzania is a dormant stratovolcano and the tallest free-standing mountain in the world."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "What is the lowest land elevation point on Earth, located on the border between Jordan and Israel?",
+    "options": [
+      "Dead Sea shore",
+      "Death Valley",
+      "Lake Assal",
+      "Qattara Depression"
+    ],
+    "correctIndex": 0,
+    "explanation": "The shoreline of the hypersaline Dead Sea sits more than 430 m below mean sea level, the lowest exposed land surface on Earth."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which is the world's MOST populous landlocked country?",
+    "options": [
+      "Uganda",
+      "Kazakhstan",
+      "Ethiopia",
+      "Nepal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ethiopia has over 120 million inhabitants and lost its Red Sea coastline when Eritrea became independent in 1993."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Kaliningrad Oblast is a heavily fortified coastal exclave belonging to which country, separated from its mainland between Poland and Lithuania?",
+    "options": [
+      "Ukraine",
+      "Belarus",
+      "Germany",
+      "Russia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kaliningrad gives Russia an ice-free Baltic Sea port detached from mainland Russia after the breakup of the Soviet Union."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which mountain peak is the highest point in Europe (located in the Caucasus Mountains of Russia)?",
+    "options": [
+      "Mount Elbrus",
+      "Matterhorn",
+      "Mont Blanc",
+      "Grossglockner"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mount Elbrus (5,642 m) in the western Caucasus is widely recognized as Europe's highest peak, higher than Mont Blanc (4,805 m) in the Alps."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which European microstate is an enclaved sovereign country completely surrounded by Italy?",
+    "options": [
+      "Andorra",
+      "Liechtenstein",
+      "San Marino",
+      "Monaco"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both San Marino and Vatican City are sovereign enclaves entirely surrounded by Italy; Monaco borders the Mediterranean and France."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which African country holds the oil-rich exclave of Cabinda, separated from the rest of the nation by a narrow strip of the DR Congo?",
+    "options": [
+      "Angola",
+      "Cameroon",
+      "Gabon",
+      "Republic of the Congo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cabinda lies north of the Congo River mouth and accounts for a large share of Angola's offshore petroleum output."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Mount Aconcagua, the highest peak in South America and outside Asia, lies in which country?",
+    "options": [
+      "Chile",
+      "Bolivia",
+      "Peru",
+      "Argentina"
+    ],
+    "correctIndex": 3,
+    "explanation": "Aconcagua (6,961 m) rises in the Andes of Mendoza Province, Argentina, near the Chilean border."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which landlocked Asian country is bordered exclusively by Russia and China?",
+    "options": [
+      "Kazakhstan",
+      "Mongolia",
+      "Kyrgyzstan",
+      "Nepal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mongolia is sandwiched entirely between Russia to its north and China to its south, making it a classic buffer state."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which is the highest peak on the continent of Antarctica?",
+    "options": [
+      "Vinson Massif",
+      "Mount Sidley",
+      "Mount Kirkpatrick",
+      "Mount Erebus"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vinson Massif (4,892 m) in the Sentinel Range of the Ellsworth Mountains is Antarctica's tallest peak."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which unusual geographical feature describes a 'counter-enclave' (a second-order enclave) where UAE territory of Nahwa lies inside Oman's Madha exclave inside the UAE?",
+    "options": [
+      "Pene-exclave",
+      "Condominium",
+      "Exclave-within-an-enclave (counter-enclave)",
+      "Buffer zone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nahwa (UAE) is a rare second-order enclave sitting entirely inside Oman's Madha exclave, which itself sits entirely inside the UAE."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which pair of neighboring European towns is famous for a patchwork of more than 20 interlocking Belgian exclaves and Dutch counter-exclaves running straight through shops and houses?",
+    "options": [
+      "Büsingen and Schaffhausen",
+      "Campione d'Italia and Lugano",
+      "Llívia and Bourg-Madame",
+      "Baarle-Hertog and Baarle-Nassau"
+    ],
+    "correctIndex": 3,
+    "explanation": "Baarle-Hertog (Belgium) and Baarle-Nassau (Netherlands) feature one of the world's most intricate international borders, marked with white crosses on pavements."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which crater lake in Djibouti sits ~155 m below sea level, making it the lowest land elevation point on the African continent?",
+    "options": [
+      "Lake Tanganyika",
+      "Lake Turkana",
+      "Lake Assal",
+      "Lake Tana"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lake Assal in the Afar Depression of Djibouti is Africa's lowest point and one of the saltiest water bodies on Earth."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Nakhchivan is an autonomous exclave of which country, separated from the mainland by Armenia?",
+    "options": [
+      "Azerbaijan",
+      "Turkey",
+      "Iran",
+      "Georgia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nakhchivan belongs to Azerbaijan while bordering Armenia, Iran, and a tiny strip of Turkey along the Aras River."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "What is a territory like Point Roberts (USA) called when it is physically accessible by land only through another country even though it touches water?",
+    "options": [
+      "Doubly landlocked state",
+      "True enclave",
+      "Terra nullius",
+      "Pene-exclave"
+    ],
+    "correctIndex": 3,
+    "explanation": "A pene-exclave (like Point Roberts, Washington, or Northwest Angle, Minnesota) can be reached over domestic water/air, but only via foreign territory by land."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which town is a Spanish exclave situated entirely inside southern France in the Pyrenees, retained by Spain under the 1659 Treaty of the Pyrenees?",
+    "options": [
+      "Melilla",
+      "Olivenza",
+      "Ceuta",
+      "Llívia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because the treaty ceded 33 'villages' and Llívia held the status of a 'town' (vila), it remained Spanish territory surrounded by France."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which depression in Argentina's Santa Cruz Province is the lowest land point in both South America and the entire Western and Southern Hemispheres?",
+    "options": [
+      "Salar de Uyuni",
+      "Laguna del Carbón",
+      "Pampas",
+      "Salinas Grandes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Laguna del Carbón lies about 105 m below sea level in Patagonia, Argentina, making it the lowest point in the Americas."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which British ecologist first coined the concept of 'biodiversity hotspots' in 1988?",
+    "options": [
+      "E. O. Wilson",
+      "Norman Myers",
+      "Charles Elton",
+      "Arthur Tansley"
+    ],
+    "correctIndex": 1,
+    "explanation": "Norman Myers introduced the biodiversity hotspot framework in 1988 to prioritize conservation in regions rich in endemic species under severe threat."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "How many globally recognized terrestrial biodiversity hotspots are currently identified worldwide (including the North American Coastal Plain)?",
+    "options": [
+      "30",
+      "45",
+      "36",
+      "25"
+    ],
+    "correctIndex": 2,
+    "explanation": "There are 36 recognized global biodiversity hotspots after the North American Coastal Plain was added in 2016."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which biodiversity hotspot lies along the western peninsular edge of India and is shared with an island neighbor?",
+    "options": [
+      "Indo-Burma",
+      "Western Ghats and Sri Lanka",
+      "Himalaya",
+      "Sundaland"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Western Ghats and Sri Lanka hotspot harbors exceptionally high endemism among amphibians, reptiles, and flowering plants."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which biodiversity hotspot covers the entire Indian Himalayan mountain arc from Pakistan through Nepal, Bhutan, and northeastern India?",
+    "options": [
+      "Wallacea",
+      "Sundaland",
+      "Mountains of Central Asia",
+      "Himalaya"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Himalaya hotspot stretches ~3,000 km across northern South Asia and encompasses remarkable vertical zonation from subtropical valleys to alpine peaks."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which South American biodiversity hotspot, running along the Andes spine, is regarded as the richest and most diverse hotspot on Earth?",
+    "options": [
+      "Cerrado",
+      "Atlantic Forest",
+      "Caribbean Islands",
+      "Tropical Andes"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Tropical Andes contains roughly one-sixth of all plant life on Earth, including tens of thousands of endemic species."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which major Indian biodiversity hotspot encompasses the seven Northeastern states (south of the Brahmaputra) along with parts of Myanmar, Thailand, and Vietnam?",
+    "options": [
+      "Indo-Burma",
+      "Caucasus",
+      "Sundaland",
+      "Western Ghats"
+    ],
+    "correctIndex": 0,
+    "explanation": "Indo-Burma covers most of mainland Southeast Asia and Northeastern India, excluding Assam north of the Brahmaputra (placed in Himalaya)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Under Conservation International's criteria, what is the minimum number of endemic vascular plant species a region must contain to qualify as a biodiversity hotspot?",
+    "options": [
+      "1,500",
+      "1,000",
+      "500",
+      "3,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "A hotspot must hold at least 1,500 endemic vascular plant species (0.5% of the world's total) AND have lost at least 70% of its original primary vegetation."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "What minimum percentage of its original natural habitat must a region have lost to meet Conservation International's biodiversity hotspot criterion?",
+    "options": [
+      "70%",
+      "50%",
+      "60%",
+      "85%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hotspots must be severely threatened, defined as having lost at least 70% of their original natural vegetation (30% or less remaining)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which tiny biodiversity hotspot at South Africa's southern tip contains its own distinct floral kingdom (fynbos) with nearly 9,000 plant species?",
+    "options": [
+      "Cape Floristic Region",
+      "Succulent Karoo",
+      "Horn of Africa",
+      "Guinean Forests"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Cape Floristic Region hosts the smallest of the world's six floral kingdoms, dominated by fire-adapted fynbos shrublands with ~69% plant endemism."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which major biodiversity hotspot added in 2016 was the 36th global hotspot and stands out for being mostly flat, low-lying coastal terrain?",
+    "options": [
+      "Forests of East Australia",
+      "Maputaland-Pondoland-Albany",
+      "North American Coastal Plain",
+      "Irano-Anatolian"
+    ],
+    "correctIndex": 2,
+    "explanation": "The North American Coastal Plain stretches from northern Mexico around the Gulf Coast to Massachusetts and contains over 1,800 endemic plants."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which famous biogeographical boundary separates the Asian fauna of Sundaland from the transitional Australo-Malayan fauna of Wallacea?",
+    "options": [
+      "Wallace Line",
+      "Mason–Dixon Line",
+      "Snow Line",
+      "Timber Line"
+    ],
+    "correctIndex": 0,
+    "explanation": "Proposed by Alfred Russel Wallace, this deep-water boundary runs between Bali and Lombok and between Borneo and Sulawesi."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which biodiversity hotspot is famous for endemic lemurs, chameleons, and baobab trees?",
+    "options": [
+      "Southwest Australia",
+      "Horn of Africa",
+      "Madagascar and Indian Ocean Islands",
+      "Polynesia-Micronesia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Long tectonic isolation allowed Madagascar to evolve extraordinarily high endemism, including all of the world's wild lemurs."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which savanna biodiversity hotspot covers vast areas of central Brazil and is considered the richest tropical savanna in the world?",
+    "options": [
+      "Pampas",
+      "Cerrado",
+      "Pantanal",
+      "Llanos"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Cerrado is South America's second-largest biome after the Amazon and faces rapid conversion for soybean cultivation and cattle ranching."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which biodiversity hotspot spans the desert and semi-desert karoo ecosystems of coastal Namibia and South Africa and is renowned as the world's richest arid hotspot for succulent plants?",
+    "options": [
+      "Horn of Africa",
+      "Mediterranean Basin",
+      "Succulent Karoo",
+      "Irano-Anatolian"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Succulent Karoo experiences winter rainfall and coastal fog, sustaining over 6,000 plant species including unmatched succulent diversity."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Roughly what share of Earth's total land surface do all 36 global biodiversity hotspots combined cover?",
+    "options": [
+      "About 12%",
+      "About 25%",
+      "About 40%",
+      "About 2.5%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Intact habitats within the 36 hotspots cover only about 2.4–2.5% of Earth's land surface yet support over half of all endemic vascular plant species."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which biodiversity hotspot covering southern Europe, North Africa, and the Levant is the largest Old World hotspot by area and holds roughly 25,000 plant species?",
+    "options": [
+      "Irano-Anatolian",
+      "Mediterranean Basin",
+      "Mountains of Central Asia",
+      "Caucasus"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Mediterranean Basin is the largest hotspot in the Old World by area, holding ~25,000 plant species of which more than half are endemic."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which biodiversity hotspot in the Pacific lies strictly between the Wallace Line and Lydekker's Line, featuring islands like Sulawesi and the Maluku Islands?",
+    "options": [
+      "Philippines",
+      "Sundaland",
+      "Wallacea",
+      "East Melanesian Islands"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wallacea remained surrounded by deep oceanic channels even during Pleistocene ice ages, fostering unique species such as the Komodo dragon and babirusa."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "The lion-tailed macaque and Nilgiri tahr are flagship endemic mammals strongly associated with which global biodiversity hotspot?",
+    "options": [
+      "Western Ghats and Sri Lanka",
+      "Sundaland",
+      "Himalaya",
+      "Indo-Burma"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both the lion-tailed macaque (rainforest canopy specialist) and Nilgiri tahr (montane grassland ungulate) are endemic to the Western Ghats."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "In which year did UNESCO launch the 'Man and the Biosphere' (MAB) Programme that led to the global Biosphere Reserve network?",
+    "options": [
+      "1986",
+      "1971",
+      "1965",
+      "1992"
+    ],
+    "correctIndex": 1,
+    "explanation": "UNESCO launched the intergovernmental MAB Programme in 1971 to promote sustainable relationships between people and their natural environments."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "How many notified Biosphere Reserves currently exist in India?",
+    "options": [
+      "22",
+      "12",
+      "18",
+      "15"
+    ],
+    "correctIndex": 2,
+    "explanation": "India has 18 nationally notified Biosphere Reserves, of which 13 are included in UNESCO's World Network of Biosphere Reserves."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which is the LARGEST Biosphere Reserve in India by geographical area?",
+    "options": [
+      "Great Rann of Kachchh",
+      "Nilgiri",
+      "Gulf of Mannar",
+      "Sundarbans"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Kachchh (Great Rann of Kachchh) Biosphere Reserve in Gujarat spans about 12,454 sq km, making it India's largest."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "Which is the SMALLEST Biosphere Reserve in India by geographical area?",
+    "options": [
+      "Nokrek",
+      "Panna",
+      "Pachmarhi",
+      "Dibru-Saikhowa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dibru-Saikhowa Biosphere Reserve in Assam covers approximately 765 sq km, making it the smallest notified BR in India."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "In the standard three-zone architecture of a Biosphere Reserve, which innermost zone is strictly protected with minimal human disturbance?",
+    "options": [
+      "Core zone",
+      "Transition zone",
+      "Buffer zone",
+      "Peripheral zone"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Core zone protects legally conserved ecosystems and biodiversity, surrounded by the Buffer zone (research/education) and Transition zone (sustainable human use)."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "easy",
+    "questionText": "The Gulf of Mannar Marine Biosphere Reserve, India's first marine biosphere reserve, lies along the coast of which state?",
+    "options": [
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Kerala",
+      "Gujarat"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located between Tamil Nadu and Sri Lanka, the Gulf of Mannar encompasses 21 islands, coral reefs, seagrass beds, and the endangered dugong."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which marine herbivorous mammal—nicknamed the 'sea cow'—is the flagship species of the Gulf of Mannar Biosphere Reserve?",
+    "options": [
+      "Olive ridley turtle",
+      "Ganges river dolphin",
+      "Irrawaddy dolphin",
+      "Dugong"
+    ],
+    "correctIndex": 3,
+    "explanation": "The dugong (Dugong dugon) relies on the rich seagrass meadows of the Gulf of Mannar and Palk Bay and is Tamil Nadu's key marine conservation focus."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "The Achanakmar–Amarkantak Biosphere Reserve spans across which two Indian states?",
+    "options": [
+      "Kerala and Karnataka",
+      "Maharashtra and Gujarat",
+      "Odisha and Jharkhand",
+      "Madhya Pradesh and Chhattisgarh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shared between Chhattisgarh (~68%) and Madhya Pradesh (~32%), it protects the ecologically vital watershed of the Narmada, Johilla, and Son rivers."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "In which Indian state is the Similipal Biosphere Reserve located?",
+    "options": [
+      "West Bengal",
+      "Chhattisgarh",
+      "Jharkhand",
+      "Odisha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Similipal in Mayurbhanj district, Odisha, is famed for sal forests, waterfalls, Royal Bengal tigers (including rare pseudo-melanistic tigers), and Asian elephants."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which Biosphere Reserve in Madhya Pradesh joined UNESCO's World Network of Biosphere Reserves in 2020 (becoming India's 12th UNESCO site)?",
+    "options": [
+      "Pachmarhi",
+      "Nokrek",
+      "Panna",
+      "Achanakmar-Amarkantak"
+    ],
+    "correctIndex": 2,
+    "explanation": "Panna Biosphere Reserve in the Vindhya Range of Madhya Pradesh joined the WNBR in 2020, celebrated for its successful tiger reintroduction program."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "The Agasthyamalai Biosphere Reserve, added to UNESCO's WNBR in 2016, is shared between which two states?",
+    "options": [
+      "Kerala and Karnataka",
+      "Andhra Pradesh and Telangana",
+      "Karnataka and Goa",
+      "Kerala and Tamil Nadu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located at the southern tip of the Western Ghats, Agasthyamalai protects lush tropical wet evergreen forests and the indigenous Kani community."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which Biosphere Reserve in Andhra Pradesh's Eastern Ghats is famous for red sanders (Pterocarpus santalinus) and the golden gecko?",
+    "options": [
+      "Nallamala",
+      "Similipal",
+      "Papikonda",
+      "Seshachalam Hills"
+    ],
+    "correctIndex": 3,
+    "explanation": "Seshachalam Hills (notified in 2010) was Andhra Pradesh's first Biosphere Reserve and protects the endemic, high-value red sanders tree."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "medium",
+    "questionText": "Which endangered mammal is the flagship species strongly associated with the Manas Biosphere Reserve in Assam?",
+    "options": [
+      "Lion-tailed macaque",
+      "Snow leopard",
+      "Nilgiri tahr",
+      "Pygmy hog"
+    ],
+    "correctIndex": 3,
+    "explanation": "Manas in the Himalayan foothills of Assam shelters the world's smallest wild pig (pygmy hog), Assam roofed turtle, hispid hare, and golden langur."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which Indian Biosphere Reserve is situated in Arunachal Pradesh encompassing Mouling National Park and Dibang Wildlife Sanctuary?",
+    "options": [
+      "Dihang-Dibang",
+      "Dibru-Saikhowa",
+      "Manas",
+      "Namdapha"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dihang-Dibang Biosphere Reserve covers over 5,112 sq km of high-altitude eastern Himalayan biodiversity, including the elusive Mishmi takin and red panda."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which 1995 UNESCO framework formally defined the statutory criteria and three core functions (conservation, development, logistic support) of Biosphere Reserves?",
+    "options": [
+      "Ramsar Framework",
+      "Seville Strategy",
+      "Stockholm Protocol",
+      "Nagoya Mandate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adopted at the 1995 Seville Conference in Spain, the Seville Strategy established the Statutory Framework guiding modern Biosphere Reserves worldwide."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which of the following Indian Biosphere Reserves is NOT yet included in UNESCO's World Network of Biosphere Reserves?",
+    "options": [
+      "Khangchendzonga",
+      "Great Nicobar",
+      "Agasthyamalai",
+      "Seshachalam Hills"
+    ],
+    "correctIndex": 3,
+    "explanation": "India's 5 non-UNESCO Biosphere Reserves are Manas, Dibru-Saikhowa, Dihang-Dibang, Great Rann of Kachchh, and Seshachalam Hills."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "The Indian giant squirrel (Ratufa indica) and flying squirrel are characteristic species of which UNESCO Biosphere Reserve in Madhya Pradesh's Satpura Range?",
+    "options": [
+      "Nokrek",
+      "Similipal",
+      "Pachmarhi",
+      "Panna"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pachmarhi Biosphere Reserve encompasses Satpura National Park, Bori, and Pachmarhi wildlife sanctuaries and joined UNESCO's WNBR in 2009."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "The critically endangered Nicobar megapode and saltwater crocodile are key species conserved inside which southernmost UNESCO Biosphere Reserve of India?",
+    "options": [
+      "Sundarbans",
+      "Gulf of Mannar",
+      "Agasthyamalai",
+      "Great Nicobar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Great Nicobar Biosphere Reserve (added to UNESCO's WNBR in 2013) encompasses Campbell Bay and Galathea national parks."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "In which year was the Khangchendzonga Biosphere Reserve in Sikkim inducted into UNESCO's World Network of Biosphere Reserves?",
+    "options": [
+      "2016",
+      "2020",
+      "2013",
+      "2018"
+    ],
+    "correctIndex": 3,
+    "explanation": "Khangchendzonga joined UNESCO's WNBR in 2018, two years after becoming India's first Mixed World Heritage Site in 2016."
+  },
+  {
+    "topicId": "geo-india-demography",
+    "difficulty": "hard",
+    "questionText": "Which five-country transboundary Biosphere Reserve in Europe, designated by UNESCO in 2021, spans Austria, Croatia, Hungary, Serbia, and Slovenia along major river valleys?",
+    "options": [
+      "Tatra Alpine",
+      "Rhine–Meuse Delta",
+      "Mura–Drava–Danube",
+      "Carpathian Arc"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Mura–Drava–Danube Biosphere Reserve—nicknamed the 'Amazon of Europe'—became the world's first five-country UNESCO Biosphere Reserve in 2021."
+  }
+]

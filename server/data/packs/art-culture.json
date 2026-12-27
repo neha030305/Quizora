@@ -1,0 +1,1602 @@
+[
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which classical dance form of India is native to the state of Kerala and is known for its elaborate facial makeup and vibrant costumes?",
+    "options": ["Kathakali", "Kuchipudi", "Odissi", "Manipuri"],
+    "correctIndex": 0,
+    "explanation": "Kathakali originated in Kerala in the 17th century and combines dance, drama, and music with stylized facial makeup and towering headgear."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "The classical dance form Kuchipudi takes its name from a village in which Indian state?",
+    "options": ["Karnataka", "Andhra Pradesh", "Tamil Nadu", "Telangana"],
+    "correctIndex": 1,
+    "explanation": "Kuchipudi originated in the village of Kuchipudi (Kuchelapuram) in Krishna district, Andhra Pradesh, and was systematized by Siddhendra Yogi."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which Indian classical dance form is characterized by fast footwork, intricate spins (chakkars), and storytelling traditions from North India?",
+    "options": ["Mohiniyattam", "Odissi", "Kathak", "Sattriya"],
+    "correctIndex": 2,
+    "explanation": "Kathak derives its name from the Sanskrit word 'katha' (story) and is famed for rapid rhythmic footwork with ghungroos and dazzling pirouettes."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Odissi, one of India's eight classical dance forms, is traditionally associated with which state?",
+    "options": ["West Bengal", "Assam", "Jharkhand", "Odisha"],
+    "correctIndex": 3,
+    "explanation": "Odissi evolved in the temples of Odisha and is recognized for its fluid torso movements and sculptural poses inspired by temple carvings."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Mohiniyattam, traditionally performed solo by women in white-and-gold Kasavu sarees, is the 'dance of the enchantress' from which state?",
+    "options": ["Kerala", "Tamil Nadu", "Andhra Pradesh", "Goa"],
+    "correctIndex": 0,
+    "explanation": "Mohiniyattam is a classical dance from Kerala embodying the graceful Lasya style and named after Mohini, the female avatar of Vishnu."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Pandit Birju Maharaj was a legendary maestro of which classical dance form?",
+    "options": ["Odissi", "Kathak", "Bharatanatyam", "Kuchipudi"],
+    "correctIndex": 1,
+    "explanation": "Pandit Birju Maharaj (1938–2022) was the foremost exponent of the Kalka-Bindadin lineage of the Lucknow Gharana of Kathak."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "The classical dance Manipuri prominently depicts episodes from the life of which deity?",
+    "options": ["Lord Shiva", "Goddess Durga", "Lord Krishna", "Lord Rama"],
+    "correctIndex": 2,
+    "explanation": "Manipuri classical dance centers on Vaishnava themes, especially the Ras Lila depicting Radha and Krishna's divine love."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which ancient Sanskrit treatise by Bharata Muni serves as the foundational text for Indian classical dance, drama, and music?",
+    "options": ["Arthashastra", "Meghaduta", "Ashtadhyayi", "Natya Shastra"],
+    "correctIndex": 3,
+    "explanation": "Compiled around 200 BCE–200 CE, the Natya Shastra details rasa theory, mudras, stagecraft, and performance conventions."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Who is credited with founding the Kalakshetra institution in Chennai and reviving Bharatanatyam in the 20th century?",
+    "options": ["Rukmini Devi Arundale", "Sonal Mansingh", "Mallika Sarabhai", "Mrinalini Sarabhai"],
+    "correctIndex": 0,
+    "explanation": "Rukmini Devi Arundale established Kalakshetra in 1936, helping transform Sadir into modern Bharatanatyam with renewed social respectability."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "In Odissi dance, which famous three-bend posture divides the body into three graceful deflections at the head, torso, and knees?",
+    "options": ["Araimandi", "Tribhanga", "Samabhanga", "Chowka"],
+    "correctIndex": 1,
+    "explanation": "Tribhanga is a feminine, S-shaped three-bend posture widely mirrored in ancient temple sculptures of Odisha, such as at Konark."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which 15th–16th century Vaishnava saint and reformer introduced Sattriya dance inside the monasteries (Sattras) of Assam?",
+    "options": ["Chaitanya Mahaprabhu", "Jayadeva", "Srimanta Sankardeva", "Madhavdeva"],
+    "correctIndex": 2,
+    "explanation": "Srimanta Sankardeva created Sattriya along with Borgeet and Ankiya Naat to propagate Neo-Vaishnavism through Assam's Sattras."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "In Kuchipudi, what is the signature virtuoso item in which a dancer balances on the rim of a brass plate while often carrying a water pot on the head?",
+    "options": ["Tillana", "Alarippu", "Pallavi", "Tarangam"],
+    "correctIndex": 3,
+    "explanation": "Tarangam is drawn from Narayana Tirtha's Krishna Lila Tarangini and showcases remarkable balance and rhythmic control on a brass plate."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "In Kathakali facial makeup (vesham), which base color represents noble, virtuous, and heroic characters such as Krishna or Yudhishthira?",
+    "options": ["Paccha (Green)", "Kathi (Knife/Red-Green)", "Kari (Black)", "Chuvanna Thadi (Red Beard)"],
+    "correctIndex": 0,
+    "explanation": "Paccha uses vibrant green makeup to signify sattvic, noble, and divine heroes, while Kathi denotes arrogant or flawed royalty."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Guru Kelucharan Mohapatra is universally revered for reviving and shaping the modern repertoire of which classical dance form?",
+    "options": ["Manipuri", "Odissi", "Kuchipudi", "Mohiniyattam"],
+    "correctIndex": 1,
+    "explanation": "Kelucharan Mohapatra (1926–2004) was the first Odia to receive the Padma Vibhushan and pioneered modern Odissi choreography."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which four siblings, known collectively as the 'Jhaveri Sisters', popularized Manipuri classical dance worldwide?",
+    "options": ["Reddy Sisters", "Singhania Sisters", "Nayna, Suverna, Ranjana, and Darshana Jhaveri", "Sarabhai Sisters"],
+    "correctIndex": 2,
+    "explanation": "Trained under Guru Bipin Singh, the Jhaveri Sisters brought Manipuri Ras Lila and classical aesthetics to global stages."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which renowned poet founded Kerala Kalamandalam in 1930 to preserve and revive Kathakali and Mohiniyattam?",
+    "options": ["Kumaran Asan", "Ulloor S. Parameswara Iyer", "G. Sankara Kurup", "Vallathol Narayana Menon"],
+    "correctIndex": 3,
+    "explanation": "Mahakavi Vallathol Narayana Menon co-founded Kerala Kalamandalam in Thrissur district, revitalizing Kerala's classical performing arts."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which medieval treatise by Nandikeshvara is the primary practical manual for hand gestures (hastas), head, eye, and neck movements in Bharatanatyam and Kuchipudi?",
+    "options": ["Abhinaya Darpana", "Sangeeta Ratnakara", "Gita Govinda", "Brihaddeshi"],
+    "correctIndex": 0,
+    "explanation": "Abhinaya Darpana ('Mirror of Gesture') classifies 28 Asamyuta (single-hand) and 24 Samyuta (combined-hand) mudras."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "In a traditional Bharatanatyam margam (concert sequence), which opening invocatory piece warms up the body and seeks blessings without lyrics or abhinaya?",
+    "options": ["Padam", "Alarippu", "Javali", "Varnam"],
+    "correctIndex": 1,
+    "explanation": "Alarippu, meaning 'to bloom', opens a Bharatanatyam recital with crisp rhythmic syllables (solkattu) and geometric movements."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Who among the following is credited with codifying the traditional format of Kuchipudi using the Bhama Kalapam dance-drama?",
+    "options": ["Jayapa Senani", "Narayana Tirtha", "Siddhendra Yogi", "Vempati Chinna Satyam"],
+    "correctIndex": 2,
+    "explanation": "Siddhendra Yogi composed Bhama Kalapam in the 17th century, making it the centerpiece of the Kuchipudi dance-drama tradition."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which traditional precursor dance of Odisha, performed by young boys dressed as girls, heavily influenced the modern revival of Odissi?",
+    "options": ["Chhau", "Mahari", "Dalkhai", "Gotipua"],
+    "correctIndex": 3,
+    "explanation": "Gotipua ('single boy') featured acrobatic and devotional dances performed in temple courtyards; Kelucharan Mohapatra began his training as a Gotipua."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "In Manipuri dance, which vibrant, vigorous drum dance performed mainly by men forms the energetic counterpart to the lyrical Jagoi?",
+    "options": ["Pung Cholom", "Lai Haraoba", "Thang-Ta", "Nupa Pala"],
+    "correctIndex": 0,
+    "explanation": "Pung Cholom combines rhythmic playing of the Manipuri barrel drum (pung) with leaps, spins, and acrobatic movements."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which renowned Bharatanatyam exponent developed 'Bharatanrityam', integrating the 108 karanas described in the Natya Shastra?",
+    "options": ["T. Balasaraswati", "Padma Subrahmanyam", "Alarmel Valli", "Yamini Krishnamurthy"],
+    "correctIndex": 1,
+    "explanation": "Dr. Padma Subrahmanyam researched temple sculptures at Chidambaram, Thanjavur, and Kumbakonam to reconstruct the 108 karanas in Bharatanrityam."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "What is the distinctive set of foundational physical exercises, similar to martial conditioning, practiced by dancers in Assam's Sattriya tradition?",
+    "options": ["Kalari Payattu", "Kachchi", "Mati Akhora", "Adavu"],
+    "correctIndex": 2,
+    "explanation": "Mati Akhora ('ground exercises') comprises 64 traditional floor-based postures and jumps forming the technical grammar of Sattriya."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which three major gharanas define the traditional stylistic lineages of Kathak dance?",
+    "options": ["Gwalior, Agra, and Patiala", "Thanjavur, Kalakshetra, and Vazhuvoor", "Pandanallur, Melattur, and Mysore", "Lucknow, Jaipur, and Banaras"],
+    "correctIndex": 3,
+    "explanation": "Kathak evolved primarily into the Lucknow (grace and abhinaya), Jaipur (footwork and rhythmic complexity), and Banaras (Janaki Prasad) gharanas."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Garba and Dandiya Raas are iconic folk dances celebrated during Navratri in which state?",
+    "options": ["Gujarat", "Rajasthan", "Madhya Pradesh", "Maharashtra"],
+    "correctIndex": 0,
+    "explanation": "Garba is performed in concentric circles around a lit lamp (garbhadweep) honoring Goddess Durga; UNESCO added Garba of Gujarat to its Intangible Cultural Heritage list in 2023."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Bhangra and Giddha are energetic traditional folk dances originating from which region of India?",
+    "options": ["Haryana", "Punjab", "Himachal Pradesh", "Uttarakhand"],
+    "correctIndex": 1,
+    "explanation": "Bhangra (traditionally men's harvest dance) and Giddha (women's clapping and singing dance) are signature folk arts of Punjab."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Ghoomar, performed by women in flowing ghaghras who gracefully twirl in circles, is the traditional folk dance of which state?",
+    "options": ["Gujarat", "Uttar Pradesh", "Rajasthan", "Haryana"],
+    "correctIndex": 2,
+    "explanation": "Originating with the Bhil tribe and later patronized by Rajput courts, Ghoomar is Rajasthan's signature celebratory dance."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Lavani, known for its powerful rhythm played on the dholki and expressive storytelling, is a famous folk dance-music form of which state?",
+    "options": ["Karnataka", "Goa", "Telangana", "Maharashtra"],
+    "correctIndex": 3,
+    "explanation": "Lavani is performed by women in nine-yard Nauvari sarees in Maharashtra and is often associated with Tamasha theatre."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Cheraw, widely known as the 'Bamboo Dance' where dancers step rhythmically between clapping bamboo staves, belongs to which state?",
+    "options": ["Mizoram", "Nagaland", "Manipur", "Meghalaya"],
+    "correctIndex": 0,
+    "explanation": "Cheraw is one of the oldest traditional dances of Mizoram, requiring great agility as horizontal bamboo poles are tapped open and shut."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Bihu dance, marked by brisk steps and rapid hand movements during the spring festival, is associated with which Indian state?",
+    "options": ["Tripura", "Assam", "Arunachal Pradesh", "Sikkim"],
+    "correctIndex": 1,
+    "explanation": "Bihu dance is performed by young men and women of Assam during Rongali (Bohag) Bihu to celebrate the Assamese New Year and spring harvest."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Rouf, performed mainly by women facing each other in rows during harvest and Eid celebrations, is a folk dance of which region?",
+    "options": ["Ladakh", "Himachal Pradesh", "Jammu and Kashmir", "Uttarakhand"],
+    "correctIndex": 2,
+    "explanation": "Rouf is a gentle, rhythmic folk dance of the Kashmir Valley performed during spring and festive occasions."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Yakshagana, combining vibrant costumes, painted faces, music, and improvised dialogue, is a traditional dance-drama of which state?",
+    "options": ["Kerala", "Tamil Nadu", "Andhra Pradesh", "Karnataka"],
+    "correctIndex": 3,
+    "explanation": "Yakshagana flourishes in coastal and Malenadu Karnataka, dramatizing stories from the Ramayana, Mahabharata, and Puranas through the night."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Kalbelia, inscribed on UNESCO's Intangible Cultural Heritage list in 2010, is a folk dance of which Rajasthani community?",
+    "options": ["Snake charmers (Kalbelia)", "Potters", "Weavers", "Camel herders"],
+    "correctIndex": 0,
+    "explanation": "Kalbelia women swirl in black embroidered skirts imitating the sinuous movements of serpents while men play the been (pungi) and dholak."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Chhau, a semi-classical martial folk dance, is famously practiced in which trio of eastern Indian states?",
+    "options": ["Bihar, Assam, and Tripura", "West Bengal, Jharkhand, and Odisha", "Odisha, Andhra Pradesh, and Chhattisgarh", "Uttar Pradesh, Bihar, and Jharkhand"],
+    "correctIndex": 1,
+    "explanation": "Chhau has three distinct styles: Purulia (West Bengal), Seraikela (Jharkhand), and Mayurbhanj (Odisha), with the latter performed without masks."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Fugdi and Dekhni are popular folk dances native to which Indian state?",
+    "options": ["Kerala", "Maharashtra", "Goa", "Karnataka"],
+    "correctIndex": 2,
+    "explanation": "Fugdi is performed by Goan women in circles during Ganesh Chaturthi and Vratas, while Dekhni blends Indian and Western musical elements."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Dollu Kunitha, an energetic group dance accompanied by large drums strapped to dancers' waists, belongs to which state?",
+    "options": ["Tamil Nadu", "Andhra Pradesh", "Kerala", "Karnataka"],
+    "correctIndex": 3,
+    "explanation": "Dollu Kunitha is a popular ritual drum dance of Karnataka performed primarily by men of the Kuruba community."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which variant of Chhau dance is famously performed WITHOUT masks?",
+    "options": ["Mayurbhanj Chhau", "Purulia Chhau", "Seraikela Chhau", "Kharaswan Chhau"],
+    "correctIndex": 0,
+    "explanation": "Mayurbhanj Chhau from Odisha relies on facial expression and body kinetics rather than masks, unlike Seraikela and Purulia Chhau."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Hojagiri, in which women perform acrobatic feats while balancing bottles and lit earthen lamps on their heads standing on earthen pitchers, is a folk dance of which state?",
+    "options": ["Mizoram", "Tripura", "Manipur", "Meghalaya"],
+    "correctIndex": 1,
+    "explanation": "Hojagiri is performed by the Reang (Bru) community of Tripura during the Lakshmi Puja festival."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Bhavai of Rajasthan is renowned for dancers performing intricate steps while balancing what on their heads?",
+    "options": ["Bamboo baskets", "Spinning wooden wheels", "Stacks of brass or earthen pots", "Burning torches"],
+    "correctIndex": 2,
+    "explanation": "In Rajasthani Bhavai, dancers balance seven to nine (or more) pots on their heads, often stepping on glass shards or brass plate rims."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "In which state is 'Pandavani', a folk storytelling-cum-dance tradition narrating tales from the Mahabharata made famous by Teejan Bai, performed?",
+    "options": ["Odisha", "Jharkhand", "Madhya Pradesh", "Chhattisgarh"],
+    "correctIndex": 3,
+    "explanation": "Pandavani is a traditional ballad art form of Chhattisgarh, where performers hold a tambura and sing scenes centered around Bhima."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Theyyam, a vivid ritualistic dance-worship featuring elaborate face paint and towering headgear, is native to the northern Malabar region of which state?",
+    "options": ["Kerala", "Karnataka", "Tamil Nadu", "Andhra Pradesh"],
+    "correctIndex": 0,
+    "explanation": "Theyyam (from 'daivam', god) is performed in sacred groves (kavus) of North Kerala, where performers are revered as living deities."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Charkula, in which women balance a tall multi-tiered pyramid of lit oil lamps on their heads, is a traditional dance of which region?",
+    "options": ["Awadh", "Braj (Uttar Pradesh)", "Bundelkhand", "Mewar"],
+    "correctIndex": 1,
+    "explanation": "Charkula is performed in the Braj region (Mathura–Vrindavan) of Uttar Pradesh, especially around Holi, balancing up to 108 lamps."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Karagattam, performed by balancing a decorated pot on the head in honor of the rain goddess Mariamman, originates from which state?",
+    "options": ["Kerala", "Karnataka", "Tamil Nadu", "Telangana"],
+    "correctIndex": 2,
+    "explanation": "Karagattam is an ancient Tamil folk dance invoking Mariamman for rain, often blending acrobatic stunts with folk percussion."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Wangala, also called the 'Hundred Drums Festival Dance', is performed by the Garo tribe of which state?",
+    "options": ["Assam", "Nagaland", "Mizoram", "Meghalaya"],
+    "correctIndex": 3,
+    "explanation": "Wangala is a post-harvest thanksgiving festival of the Garo community in Meghalaya honoring Misi Saljong, the sun god of fertility."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Kummi and Kolattam are popular traditional women's circle dances of which South Indian state?",
+    "options": ["Tamil Nadu", "Telangana", "Goa", "Karnataka"],
+    "correctIndex": 0,
+    "explanation": "Kummi is performed in a circle with rhythmic hand clapping (no instruments needed), while Kolattam uses short painted sticks."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Bagurumba, often called the 'Butterfly Dance' for its graceful wing-like movements, belongs to which community of Assam?",
+    "options": ["Ahom", "Bodo", "Mising", "Karbi"],
+    "correctIndex": 1,
+    "explanation": "Bagurumba is performed by Bodo women in colorful dokhnas accompanied by the kham, sifung, and serja during Bwisagu."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Nati, which entered the Guinness World Records for the largest folk dance ensemble in Kullu, is the signature folk dance of which state?",
+    "options": ["Uttarakhand", "Jammu and Kashmir", "Himachal Pradesh", "Sikkim"],
+    "correctIndex": 2,
+    "explanation": "Kulluvi Nati is a graceful group dance performed during Dussehra and fairs in the valleys of Himachal Pradesh."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Dumhal is a vibrant folk dance performed exclusively by men of the Wattal tribe in which union territory?",
+    "options": ["Ladakh", "Puducherry", "Chandigarh", "Jammu and Kashmir"],
+    "correctIndex": 3,
+    "explanation": "Dancers wear colorful conical caps and robes, planting a ceremonial banner into the ground before circling it in rhythm."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Perini Sivatandavam, a vigorous ancient warrior dance dedicated to Lord Shiva that was revived in the 20th century by Dr. Nataraja Ramakrishna, belongs to which state?",
+    "options": ["Telangana", "Karnataka", "Odisha", "Tamil Nadu"],
+    "correctIndex": 0,
+    "explanation": "Perini Sivatandavam flourished under the Kakatiya dynasty of Warangal and is depicted on sculptures of the Ramappa Temple."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Terah Taali, in which seated women tie thirteen small brass cymbals (manjiras) to their limbs and strike them rhythmically, is performed by which community of Rajasthan?",
+    "options": ["Bhil", "Kamar", "Bishnoi", "Garasia"],
+    "correctIndex": 1,
+    "explanation": "The Kamar tribe of Rajasthan performs Terah Taali in devotion to the folk deity Baba Ramdevji, often holding a sword in the mouth."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which ancient martial art and sword-and-spear dance of Manipur is traditionally known as the 'Art of the Sword and Spear'?",
+    "options": ["Gatka", "Silambam", "Thang-Ta", "Pari-Khanda"],
+    "correctIndex": 2,
+    "explanation": "Thang-Ta (Huyen Lallong) integrates armed combat skills with rhythmic ritual dance from the Meitei tradition of Manipur."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Dalkhai, a spirited tribal folk dance performed during Dussehra and Bhaijiuntia, originates in the western districts of which state?",
+    "options": ["Jharkhand", "West Bengal", "Andhra Pradesh", "Odisha"],
+    "correctIndex": 3,
+    "explanation": "Dalkhai is performed by young women of the Sambalpur region in Odisha to the beat of dhol, nisan, tasha, and muhuri."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Singhi Chham is a traditional masked 'Snow Lion Dance' associated with the Bhutia community of which Himalayan state?",
+    "options": ["Sikkim", "Arunachal Pradesh", "Uttarakhand", "Himachal Pradesh"],
+    "correctIndex": 0,
+    "explanation": "Performed in Sikkim during Pang Lhabsol, Singhi Chham pays tribute to Mount Khangchendzonga through fluffy white snow-lion costumes."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Bhoota Kola, a nocturnal spirit-worship ritual dance from coastal Karnataka (Tulu Nadu), was prominently depicted in which acclaimed 2022 film?",
+    "options": ["Asuran", "Kantara", "Tumbbad", "Rangasthalam"],
+    "correctIndex": 1,
+    "explanation": "Bhoota Kola (Daiva Kola) is a sacred Tulu Nadu tradition invoking guardian spirits like Panjurli and Guliga, showcased in Rishab Shetty's Kantara."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Ustad Bismillah Khan, a Bharat Ratna laureate (2001), was a world-renowned maestro of which musical instrument?",
+    "options": ["Bansuri", "Sarod", "Shehnai", "Santoor"],
+    "correctIndex": 2,
+    "explanation": "Ustad Bismillah Khan elevated the shehnai from wedding processions to classical concert halls and played at India's first Independence Day in 1947."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which percussion instrument is maestro Ustad Zakir Hussain globally celebrated for?",
+    "options": ["Mridangam", "Ghatam", "Pakhawaj", "Tabla"],
+    "correctIndex": 3,
+    "explanation": "Ustad Zakir Hussain (1951–2024), son of Alla Rakha, was a legendary tabla virtuoso awarded the Padma Vibhushan in 2023 and multiple Grammy Awards."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Pandit Hariprasad Chaurasia is one of India's most celebrated exponents of which wind instrument?",
+    "options": ["Bansuri (Bamboo Flute)", "Nadaswaram", "Shehnai", "Harmonium"],
+    "correctIndex": 0,
+    "explanation": "Pandit Hariprasad Chaurasia popularized the Hindustani bansuri internationally and collaborated extensively with santoor maestro Shivkumar Sharma."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Pandit Shivkumar Sharma achieved global acclaim for bringing which hammered-string Kashmiri folk instrument onto the classical concert stage?",
+    "options": ["Sarangi", "Santoor", "Veena", "Sarod"],
+    "correctIndex": 1,
+    "explanation": "Pandit Shivkumar Sharma transformed the Kashmiri santoor into a major Hindustani classical instrument."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Ustad Amjad Ali Khan belongs to the Bangash lineage and is famously associated with which plucked string instrument?",
+    "options": ["Sitar", "Rudra Veena", "Sarod", "Surbahar"],
+    "correctIndex": 2,
+    "explanation": "Ustad Amjad Ali Khan is a leading exponent of the sarod, a fretless, steel-fingerboard string instrument known for its deep, resonant tone."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Who was the first Indian musician to be awarded the Bharat Ratna (1998)?",
+    "options": ["Lata Mangeshkar", "Pandit Bhimsen Joshi", "Ustad Bismillah Khan", "M. S. Subbulakshmi"],
+    "correctIndex": 3,
+    "explanation": "Carnatic vocalist M. S. Subbulakshmi became the first musician to receive the Bharat Ratna in 1998 and also performed at the UN General Assembly in 1966."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Lata Mangeshkar, affectionately called the 'Nightingale of India', received the Bharat Ratna in which year?",
+    "options": ["2001", "1999", "2005", "1995"],
+    "correctIndex": 0,
+    "explanation": "Lata Mangeshkar and Ustad Bismillah Khan were both conferred India's highest civilian honor, the Bharat Ratna, in 2001."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "The two broad classical music traditions of India are Hindustani music (North) and which South Indian tradition?",
+    "options": ["Dravida", "Carnatic", "Malabar", "Chola"],
+    "correctIndex": 1,
+    "explanation": "Carnatic music is practiced primarily across South India and emphasizes structured compositions (kritis) and intricate rhythmic talas."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which 16th-century court musician of Emperor Akbar is remembered as one of the Navaratnas (Nine Jewels) of Hindustani music?",
+    "options": ["Baiju Bawra", "Swami Haridas", "Mian Tansen", "Amir Khusrau"],
+    "correctIndex": 2,
+    "explanation": "Tansen, a disciple of Swami Haridas, revolutionized Dhrupad and is credited with creating ragas such as Miyan ki Todi and Miyan ki Malhar."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which trio of 18th–19th century composers from Tiruvarur is revered as the 'Trinity of Carnatic Music'?",
+    "options": ["Purandara Dasa, Annamacharya, and Jayadeva", "Swati Tirunal, Arunagirinathar, and Kshetrayya", "Tansen, Amir Khusrau, and Kabir", "Tyagaraja, Muthuswami Dikshitar, and Syama Sastri"],
+    "correctIndex": 3,
+    "explanation": "Tyagaraja, Muthuswami Dikshitar, and Syama Sastri all lived in Tiruvarur (Tamil Nadu) and gave Carnatic music its golden repertoire of kritis."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Who is hailed as the 'Pitamaha' (Grandfather) of Carnatic music for structuring its foundational pedagogy?",
+    "options": ["Purandara Dasa", "Annamacharya", "Venkatamakhin", "Sarngadeva"],
+    "correctIndex": 0,
+    "explanation": "Purandara Dasa (1484–1564) introduced the Mayamalavagowla scale for beginners and structured graded lessons like Sarali Varisai."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Pandit Bhimsen Joshi, awarded the Bharat Ratna in 2008, was the towering exponent of which Hindustani vocal gharana?",
+    "options": ["Patiala Gharana", "Kirana Gharana", "Agra Gharana", "Gwalior Gharana"],
+    "correctIndex": 1,
+    "explanation": "A disciple of Sawai Gandharva, Pandit Bhimsen Joshi carried forward the Kirana Gharana, renowned for meditative melody and powerful taans."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "In Hindustani classical music's time theory (Samay Siddhanta), Raga Bhairav is traditionally sung at what time of day?",
+    "options": ["Late night", "Mid-afternoon", "Early morning (dawn)", "Dusk"],
+    "correctIndex": 2,
+    "explanation": "Raga Bhairav is a foundational morning raga evoking serenity and devotion, typically performed at daybreak."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "In the traditional Indian classification of musical instruments (Vadya), what are 'Sushira Vadya'?",
+    "options": ["String instruments", "Percussion with stretched membranes", "Solid idiophones (cymbals/bells)", "Wind instruments"],
+    "correctIndex": 3,
+    "explanation": "The Natya Shastra divides instruments into Tata (strings), Sushira (wind), Avanaddha (membranophones), and Ghana (solid idiophones)."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Vikku Vinayakram won a Grammy Award for his mastery of which South Indian earthen-pot percussion instrument?",
+    "options": ["Ghatam", "Kanjira", "Thavil", "Chenda"],
+    "correctIndex": 0,
+    "explanation": "T. H. 'Vikku' Vinayakram brought global recognition to the ghatam (clay pot) through Carnatic concerts and the fusion group Shakti."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which medieval polymath poet-musician in the Delhi Sultanate is popularly credited with inventing the sitar and tabla traditions and introducing qawwali?",
+    "options": ["Malik Muhammad Jayasi", "Amir Khusrau", "Ziauddin Barani", "Nizamuddin Auliya"],
+    "correctIndex": 1,
+    "explanation": "Amir Khusrau (1253–1325), called the 'Parrot of India' (Tuti-e-Hind), fused Persian and Indian musical idioms and popularized qawwali and tarana."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which classical Indian vocal genre is the oldest surviving style in Hindustani music, typically accompanied by the pakhawaj rather than the tabla?",
+    "options": ["Thumri", "Ghazal", "Dhrupad", "Tappa"],
+    "correctIndex": 2,
+    "explanation": "Dhrupad emphasizes austerity, slow alap development, and rhythmic precision, traditionally accompanied by the barrel-shaped pakhawaj."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Pandit Vishwa Mohan Bhatt won a Grammy Award with Ry Cooder for A Meeting by the River playing which modified slide guitar he invented?",
+    "options": ["Chitra Veena", "Gottuvadhyam", "Saraswati Veena", "Mohan Veena"],
+    "correctIndex": 3,
+    "explanation": "The Mohan Veena is a modified Hawaiian archtop guitar adapted by Vishwa Mohan Bhatt with sympathetic strings for Hindustani classical music."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "U. Srinivas was a child prodigy and legendary Carnatic exponent of which Western-origin plucked instrument?",
+    "options": ["Mandolin", "Violin", "Clarinet", "Saxophone"],
+    "correctIndex": 0,
+    "explanation": "Known as 'Mandolin' Srinivas, he adapted the five-string electric mandolin to master Carnatic gamakas and ragas."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which Hindustani classical gharana is considered the oldest surviving khayal vocal gharana in India?",
+    "options": ["Kirana Gharana", "Gwalior Gharana", "Patiala Gharana", "Jaipur-Atrauli Gharana"],
+    "correctIndex": 1,
+    "explanation": "The Gwalior Gharana emerged under Nathu Khan and Haddu-Hassu Khan and emphasizes open-voiced singing and clear melodic structure."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which 13th-century Sanskrit musicological text by Sarngadeva is a foundational authority shared by both Hindustani and Carnatic traditions?",
+    "options": ["Abhinaya Darpana", "Sangeeta Makaranda", "Sangeeta Ratnakara", "Natya Shastra"],
+    "correctIndex": 2,
+    "explanation": "Written under the Yadava dynasty at Devagiri, Sangeeta Ratnakara ('Ocean of Music') covers seven chapters including raga, tala, and dance."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which 17th-century scholar formulated the 72-Melakarta parent scale scheme in his treatise Chaturdandi Prakashika?",
+    "options": ["Govindacharya", "Purandara Dasa", "Somanatha", "Venkatamakhin"],
+    "correctIndex": 3,
+    "explanation": "Venkatamakhin mathematically organized all possible sampurna (seven-note) scales into 72 Melakartas, forming the backbone of Carnatic raga theory."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Pandit Ram Narayan is renowned for elevating which bowed string instrument from an accompanying role to a solo Hindustani concert instrument?",
+    "options": ["Sarangi", "Dilruba", "Esraj", "Ravanahatha"],
+    "correctIndex": 0,
+    "explanation": "Pandit Ram Narayan (1927–2024) established the sarangi as a revered solo instrument in North Indian classical music."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which early musicological treatise by Matanga (c. 5th–8th century CE) was the first known text to define the word 'Raga' explicitly?",
+    "options": ["Dattilam", "Brihaddeshi", "Sangeeta Parijata", "Swaramela Kalanidhi"],
+    "correctIndex": 1,
+    "explanation": "Matanga's Brihaddeshi formally defined raga as 'that which colors the mind of listeners' and documented regional (deshi) melodies."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "In Hindustani music, which legendary guru founded the Maihar Gharana, training Ravi Shankar, Ali Akbar Khan, and Annapurna Devi?",
+    "options": ["Ustad Inayat Khan", "Ustad Faiyaz Khan", "Ustad Allauddin Khan", "Ustad Bade Ghulam Ali Khan"],
+    "correctIndex": 2,
+    "explanation": "Baba Allauddin Khan of Maihar (Madhya Pradesh) shaped the Maihar-Senia instrumental gharana and founded the Maihar Band."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which Carnatic classical raga belongs to the pentatonic (Audava-Audava) scale using the notes Sa, Ri, Ga, Pa, Ni and is famously performed as a concert opener?",
+    "options": ["Todi", "Kalyani", "Shankarabharanam", "Hamsadhwani"],
+    "correctIndex": 3,
+    "explanation": "Composed by Ramaswami Dikshitar, Hamsadhwani is auspicious and bright, popularized in compositions like 'Vatapi Ganapatim Bhaje'."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "The semi-classical vocal form 'Tappa', marked by rapid rolling taans, originated from the folk songs of camel riders in which region?",
+    "options": ["Punjab and Sindh", "Bengal", "Awadh", "Rajasthan"],
+    "correctIndex": 0,
+    "explanation": "Refined into classical form by Miyan Ghulam Nabi Shori in Lucknow, Tappa grew out of Punjabi camel-rider songs."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which celebrated vocalist of the Jaipur-Atrauli Gharana was the daughter of Mogubai Kurdikar and renowned for her deeply emotional interpretation of ragas?",
+    "options": ["Gangubai Hangal", "Kishori Amonkar", "Begum Akhtar", "Girija Devi"],
+    "correctIndex": 1,
+    "explanation": "Padma Vibhushan laureate Kishori Amonkar (1932–2017) redefined khayal aesthetics with introspective bhava in the Jaipur-Atrauli tradition."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "In Carnatic music, what is the centerpiece improvisational item featuring an elaborate unmetered alapana, rhythmic tanam, and melodic theme set to complex tala variations?",
+    "options": ["Tillana", "Padam", "Ragam-Tanam-Pallavi", "Swarajati"],
+    "correctIndex": 2,
+    "explanation": "Ragam-Tanam-Pallavi (RTP) tests the pinnacle of a Carnatic musician's melodic and rhythmic mastery (neraval, kalpanaswaram, trikalam)."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Bade Ghulam Ali Khan is synonymous with which famous Hindustani classical gharana celebrated for its intricate sargams and ornamental murkis?",
+    "options": ["Bhendibazaar Gharana", "Mewati Gharana", "Rampur-Sahaswan Gharana", "Patiala Gharana"],
+    "correctIndex": 3,
+    "explanation": "Ustad Bade Ghulam Ali Khan elevated the Kasur-Patiala Gharana in both khayal and thumri traditions."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which monumental temple in Thanjavur, built by Chola emperor Rajaraja I in 1010 CE, is a masterpiece of Dravidian architecture?",
+    "options": ["Brihadeeswarar Temple", "Meenakshi Temple", "Shore Temple", "Kailasanatha Temple"],
+    "correctIndex": 0,
+    "explanation": "Also called Rajarajeshwaram, the Brihadeeswarar Temple features a towering 66-meter granite vimana crowned by a massive capstone."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "The Dilwara Temples at Mount Abu in Rajasthan are world-famous for their intricately carved white marble interiors dedicated to which faith?",
+    "options": ["Buddhism", "Jainism", "Hinduism", "Sikhism"],
+    "correctIndex": 1,
+    "explanation": "Built between the 11th and 13th centuries, the Dilwara complex includes the Vimal Vasahi and Luna Vasahi Jain temples."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which iconic pink-and-red sandstone palace in Jaipur features 953 small latticed windows (jharokhas) shaped like Krishna's crown?",
+    "options": ["City Palace", "Amer Fort", "Hawa Mahal", "Jal Mahal"],
+    "correctIndex": 2,
+    "explanation": "Built in 1799 by Maharaja Sawai Pratap Singh and designed by Lal Chand Ustad, the Hawa Mahal allowed royal women to observe street life unseen."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Who is widely recognized as the chief architect of the Taj Mahal in Agra?",
+    "options": ["Edwin Lutyens", "Lal Chand Ustad", "Mirza Ghiyas Beg", "Ustad Ahmad Lahori"],
+    "correctIndex": 3,
+    "explanation": "Historical chronicles such as the Padshahnama identify Ustad Ahmad Lahori as the principal architect behind Emperor Shah Jahan's Taj Mahal."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which massive stepped gateway in Fatehpur Sikri was built by Akbar to commemorate his conquest of Gujarat?",
+    "options": ["Buland Darwaza", "Alai Darwaza", "India Gate", "Charminar"],
+    "correctIndex": 0,
+    "explanation": "Standing over 54 meters high, the Buland Darwaza ('Gate of Magnificence') serves as the grand southern entrance to Jama Masjid at Fatehpur Sikri."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Rani ki Vav, a magnificent seven-story inverted-temple stepwell featured on India's ₹100 banknote, is located in which state?",
+    "options": ["Rajasthan", "Gujarat", "Madhya Pradesh", "Maharashtra"],
+    "correctIndex": 1,
+    "explanation": "Constructed in the 11th century by Queen Udayamati in Patan, Gujarat, Rani ki Vav was inscribed as a UNESCO World Heritage Site in 2014."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "The Khajuraho Group of Monuments in Madhya Pradesh was built primarily under which medieval dynasty?",
+    "options": ["Paramaras", "Guptas", "Chandelas", "Rashtrakutas"],
+    "correctIndex": 2,
+    "explanation": "Between 950 and 1050 CE, the Chandela kings constructed dozens of sandstone Nagara temples at Khajuraho, including Kandariya Mahadeva."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "The Great Stupa at Sanchi, originally commissioned by Emperor Ashoka, is situated in which Indian state?",
+    "options": ["Bihar", "Uttar Pradesh", "Maharashtra", "Madhya Pradesh"],
+    "correctIndex": 3,
+    "explanation": "Located near Bhopal in Madhya Pradesh, Sanchi Stupa is one of the oldest stone structures in India, adorned with four carved torana gateways."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Gol Gumbaz in Vijayapura (Bijapur), famed for its enormous dome and 'Whispering Gallery', is the mausoleum of which ruler?",
+    "options": ["Mohammed Adil Shah", "Ibrahim Quli Qutb Shah", "Aurangzeb", "Tipu Sultan"],
+    "correctIndex": 0,
+    "explanation": "Built in 1656 for Sultan Mohammed Adil Shah, Gol Gumbaz has one of the largest unsupported domes in the world."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which twin British architects designed Rashtrapati Bhavan and the ceremonial axis of New Delhi?",
+    "options": ["George Wittet and Frederick Stevens", "Edwin Lutyens and Herbert Baker", "Le Corbusier and Pierre Jeanneret", "Charles Correa and Laurie Baker"],
+    "correctIndex": 1,
+    "explanation": "Sir Edwin Lutyens designed the Viceroy's House (now Rashtrapati Bhavan), while Sir Herbert Baker designed the Secretariat buildings and Parliament House."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which monolithic structure in Ellora (Cave 16) is the world's largest rock-cut temple carved top-down from a single basalt cliff?",
+    "options": ["Dashavatara Temple", "Elephanta Cave 1", "Kailasa Temple", "Rameshvara Cave"],
+    "correctIndex": 2,
+    "explanation": "Commissioned by Rashtrakuta king Krishna I in the 8th century, the Kailasa Temple represents Mount Kailash and was carved entirely out of solid rock."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "In North Indian Nagara temple architecture, what is the flat, ribbed, disc-like stone placed directly atop the curved tower (shikhara)?",
+    "options": ["Gopuram", "Vimana", "Mandapa", "Amalaka"],
+    "correctIndex": 3,
+    "explanation": "The amalaka crowns the Nagara shikhara and supports a pot-shaped finial called the kalasha."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "In Buddhist architecture, what distinguishes a 'Chaitya' hall from a 'Vihara'?",
+    "options": ["A Chaitya is a prayer hall with a stupa; a Vihara is a residential monastery", "A Chaitya is a royal tomb; a Vihara is a stepwell", "A Chaitya is an open courtyard; a Vihara is a gateway", "A Chaitya is exclusively Jain; a Vihara is Hindu"],
+    "correctIndex": 0,
+    "explanation": "Rock-cut complexes like Ajanta and Karle feature apsidal Chaitya prayer halls housing a votive stupa and cell-lined Viharas for monks."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Humayun's Tomb in Delhi introduced which influential Persian architectural layout for the first time on a grand scale in India?",
+    "options": ["Panchayatana temple plan", "Charbagh (four-quadrant garden) and double dome", "Hypostyle pillared hall", "Stellate ground plan"],
+    "correctIndex": 1,
+    "explanation": "Designed by Mirak Mirza Ghiyas around 1569–1570, Humayun's Tomb pioneered the Persian charbagh garden-tomb concept that inspired the Taj Mahal."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which decorative Mughal inlay technique embeds semi-precious stones like lapis lazuli, jasper, and carnelian into white marble?",
+    "options": ["Arabesque", "Stucco", "Pietra dura (Parchin Kari)", "Jali"],
+    "correctIndex": 2,
+    "explanation": "Pietra dura, seen extensively in the Tomb of Itimad-ud-Daulah and the Taj Mahal, creates intricate floral patterns in marble."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "The Shore Temple and Pancha Rathas at Mahabalipuram (Mamallapuram) were built during the reign of which South Indian dynasty?",
+    "options": ["Cholas", "Pandyas", "Cheras", "Pallavas"],
+    "correctIndex": 3,
+    "explanation": "Constructed in the 7th–8th centuries under Narasimhavarman I and II, the Pallava monuments mark a key transition to Dravidian structural temples."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which massive stepwell in Abhaneri, Rajasthan, built by King Chanda of the Nikumbha dynasty, is one of the deepest and largest in the world with 3,500 narrow steps?",
+    "options": ["Chand Baori", "Adalaj Stepwell", "Agrasen ki Baoli", "Rani ki Vav"],
+    "correctIndex": 0,
+    "explanation": "Chand Baori descends 13 stories (about 100 feet) in geometric symmetry and stands adjacent to the Harshat Mata Temple."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which monument in Delhi, built by Alauddin Khalji in 1311, is famous for featuring the earliest true horseshoe arch and true dome in India?",
+    "options": ["Quwwat-ul-Islam Mosque", "Alai Darwaza", "Qutb Minar", "Tughlaqabad Fort"],
+    "correctIndex": 1,
+    "explanation": "The Alai Darwaza at the Qutb complex showcases Indo-Islamic mastery of true voussoir arches in red sandstone inlaid with white marble."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which prominent architectural style developed in the Deccan under the Later Chalukyas and Hoysalas blends Nagara and Dravidian features?",
+    "options": ["Kalinga", "Maru-Gurjara", "Vesara", "Pala-Sena"],
+    "correctIndex": 2,
+    "explanation": "Vesara (meaning 'hybrid') is visible in the star-shaped soapstone temples of Belur, Halebidu, and Pattadakal."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which modern lotus-shaped Bahá'í House of Worship in New Delhi was designed by Iranian-Canadian architect Fariborz Sahba?",
+    "options": ["Akshardham Temple", "Iskcon Temple", "Birla Mandir", "Lotus Temple"],
+    "correctIndex": 3,
+    "explanation": "Completed in 1986, the Lotus Temple uses 27 free-standing marble-clad concrete petals arranged in clusters to form nine entrances."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "The Kamakhya Temple atop Nilachal Hill in Guwahati, Assam, is a major Shakti Peetha known for its distinctive beehive-like Nilachala dome and which annual festival?",
+    "options": ["Ambubachi Mela", "Hornbill Festival", "Losar", "Bihu Mela"],
+    "correctIndex": 0,
+    "explanation": "Ambubachi Mela is held annually in June at Kamakhya Temple, celebrating the goddess's annual menstruation cycle."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which Swiss-French modernist architect designed the planned city of Chandigarh and its UNESCO-listed Capitol Complex?",
+    "options": ["Louis Kahn", "Le Corbusier", "B. V. Doshi", "Charles Correa"],
+    "correctIndex": 1,
+    "explanation": "Le Corbusier master-planned Chandigarh in the 1950s, designing the Open Hand Monument, High Court, Secretariat, and Palace of Assembly."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which monument in Agra, commissioned by Empress Nur Jahan for her father Mirza Ghiyas Beg, is often called the 'Baby Taj' for pioneering widespread white marble and pietra dura?",
+    "options": ["Chini Ka Rauza", "Sikandra", "Tomb of Itimad-ud-Daulah", "Moti Masjid"],
+    "correctIndex": 2,
+    "explanation": "Built between 1622 and 1628, Itimad-ud-Daulah's tomb marks the transition from Akbar's red sandstone style to Shah Jahan's marble grandeur."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "In Kalinga (Odisha) temple architecture, what term refers specifically to the tall, curvilinear main sanctum tower as seen in the Lingaraja Temple?",
+    "options": ["Pidha Deul", "Khakhara Deul", "Gopuram", "Rekha Deul"],
+    "correctIndex": 3,
+    "explanation": "Kalinga temples pair a soaring Rekha Deul (sanctum tower) with a terraced pyramidal Pidha Deul (assembly hall/jagamohana)."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which striking feature of Tughlaq-era architecture, exemplified in the Tomb of Ghiyasuddin Tughlaq, was designed for structural strength against attacks?",
+    "options": ["Sloping walls called 'batter'", "Translucent marble domes", "Flying buttresses", "Lotus-petal brackets"],
+    "correctIndex": 0,
+    "explanation": "The Tughlaqs favored austere grey quartzite walls sloping inward ('batter'), contrasting sharply with the ornate Khalji style."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "What is the name of the square railing sitting atop the hemispherical dome (anda) of a Buddhist stupa symbolizing the sacred abode of the gods?",
+    "options": ["Medhi", "Harmika", "Torana", "Vedika"],
+    "correctIndex": 1,
+    "explanation": "The harmika crowns the anda of a stupa and supports the yashti (mast) bearing the three-tiered chhatra (umbrella)."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which Chola emperor constructed the Brihadeeswarar Temple at Gangaikonda Cholapuram after his victorious northern campaign?",
+    "options": ["Rajaraja I", "Kulothunga I", "Rajendra I", "Aditya I"],
+    "correctIndex": 2,
+    "explanation": "Rajendra I built Gangaikonda Cholapuram (c. 1035 CE) with a more concave, graceful vimana profile compared to Thanjavur's temple."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which rock-cut cave in the Barabar Hills of Bihar features the oldest surviving carved arched facade imitating wooden beams, dedicated by Ashoka to the Ajivika sect?",
+    "options": ["Kanheri Cave", "Bhaja Cave", "Elephanta Cave", "Lomas Rishi Cave"],
+    "correctIndex": 3,
+    "explanation": "Dating to the 3rd century BCE, Lomas Rishi Cave's intricately carved elephant-frieze entrance represents early Mauryan rock-cut architecture."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "The Modhera Sun Temple in Gujarat, famous for its stepped Surya Kund tank aligned to the equinox, was constructed under which dynasty?",
+    "options": ["Chaulukya (Solanki) dynasty", "Pratihara dynasty", "Gahadavala dynasty", "Rashtrakuta dynasty"],
+    "correctIndex": 0,
+    "explanation": "Built in 1026–27 CE under King Bhima I of the Solanki dynasty, Modhera exemplifies the Maru-Gurjara architectural style."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which remarkable architectural feature characterizes the Hoysala temples at Belur, Halebidu, and Somanathapura?",
+    "options": ["Absence of external sculptures", "Stellate (star-shaped) raised platform (jagati) carved in soapstone", "Single red-sandstone dome", "Tall Dravidian outer gopuram walls"],
+    "correctIndex": 1,
+    "explanation": "Using soft chloritic schist (soapstone), Hoysala artisans carved dense horizontal friezes along star-shaped platforms."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which monument in Hyderabad, erected in 1591 by Muhammad Quli Qutb Shah, combines four towering minarets and marks the founding of the city?",
+    "options": ["Mecca Masjid", "Golconda Fort", "Charminar", "Taramati Baradari"],
+    "correctIndex": 2,
+    "explanation": "Built at the intersection of historic trade routes, Charminar houses a mosque on its top floor and showcases classic Qutb Shahi Indo-Islamic design."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which iconic 15th-century Vijayanagara temple complex in Hampi, Karnataka, is celebrated for its carved Garuda 'Stone Chariot' and 56 granite musical pillars (SaReGaMa pillars)?",
+    "options": ["Virupaksha Temple", "Hazara Rama Temple", "Achyutaraya Temple", "Vittala Temple"],
+    "correctIndex": 3,
+    "explanation": "The Vittala Temple complex at Hampi in Karnataka houses the iconic Garuda Stone Chariot and intricately carved granite musical pillars."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which historic site in Assam became India's 43rd UNESCO World Heritage Site in 2024 and the first cultural World Heritage Site from Northeast India?",
+    "options": ["Moidams (Ahom Mound-Burial System)", "Kamakhya Temple", "Kaziranga Fort", "Majuli Island"],
+    "correctIndex": 0,
+    "explanation": "Located at Charaideo, the Moidams are royal vaulted earthen burial mounds of the Tai-Ahom dynasty, inscribed in July 2024."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which national park in Sikkim is India's only 'Mixed' UNESCO World Heritage Site, recognized for both cultural and natural heritage?",
+    "options": ["Sundarbans National Park", "Khangchendzonga National Park", "Nanda Devi National Park", "Kaziranga National Park"],
+    "correctIndex": 1,
+    "explanation": "Inscribed in 2016, Khangchendzonga combines unique Himalayan biodiversity with sacred Buddhist and Lepcha cultural significance."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Angkor Wat, the largest religious monument complex in the world, is located in which country?",
+    "options": ["Thailand", "Indonesia", "Cambodia", "Vietnam"],
+    "correctIndex": 2,
+    "explanation": "Built in the 12th century by Khmer King Suryavarman II, Angkor Wat began as a Hindu temple to Vishnu before becoming a Buddhist complex."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "The ancient rock-cut city of Petra, famous for its rose-red facade known as Al-Khazneh (The Treasury), is in which country?",
+    "options": ["Egypt", "Lebanon", "Syria", "Jordan"],
+    "correctIndex": 3,
+    "explanation": "Carved by the Nabataeans, Petra is a UNESCO World Heritage Site in southern Jordan and one of the New Seven Wonders of the World."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Machu Picchu, the 15th-century Inca citadel perched high in the Andes, is located in which country?",
+    "options": ["Peru", "Bolivia", "Chile", "Ecuador"],
+    "correctIndex": 0,
+    "explanation": "Built around 1450 CE during the reign of Pachacuti, Machu Picchu lies above the Sacred Valley in southern Peru."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Borobudur, the world's largest Buddhist temple featuring nine stacked platforms adorned with stupas, is situated on which Indonesian island?",
+    "options": ["Bali", "Java", "Sumatra", "Sulawesi"],
+    "correctIndex": 1,
+    "explanation": "Built in the 9th century under the Sailendra dynasty, Borobudur sits in Central Java and features over 2,600 relief panels."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which iconic ancient Greek temple dedicated to Athena stands atop the Acropolis of Athens?",
+    "options": ["Pantheon", "Colosseum", "Parthenon", "Temple of Karnak"],
+    "correctIndex": 2,
+    "explanation": "Completed in 432 BCE, the Parthenon is the supreme surviving example of Doric classical Greek architecture."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which cultural site in West Bengal, founded by Rabindranath Tagore's father and expanded into Visva-Bharati University, was inscribed as India's 41st UNESCO World Heritage Site in 2023?",
+    "options": ["Belur Math", "Victoria Memorial", "Bishnupur Terracotta Temples", "Santiniketan"],
+    "correctIndex": 3,
+    "explanation": "Santiniketan was inscribed in September 2023 for embodying Tagore's vision of open-air, nature-integrated education and pan-Asian arts."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which Harappan city in Gujarat's Rann of Kutch became India's 40th UNESCO World Heritage Site in 2021?",
+    "options": ["Dholavira", "Lothal", "Kalibangan", "Rakhigarhi"],
+    "correctIndex": 0,
+    "explanation": "Dholavira is famed for its sophisticated rainwater harvesting reservoirs, three-tier city layout, and the large Indus script signboard."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "The Kakatiya Rudreshwara (Ramappa) Temple, inscribed by UNESCO in 2021 for its lightweight 'floating bricks' and black basalt carvings, is located in which state?",
+    "options": ["Andhra Pradesh", "Telangana", "Karnataka", "Maharashtra"],
+    "correctIndex": 1,
+    "explanation": "Built in 1213 CE in Palampet, Telangana, Ramappa Temple is uniquely named after its chief sculptor rather than the presiding deity."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which four sites became the FIRST Indian monuments to be inscribed on the UNESCO World Heritage List in 1983?",
+    "options": ["Khajuraho, Hampi, Konark, and Sanchi", "Qutb Minar, Red Fort, Humayun's Tomb, and Bodh Gaya", "Ajanta Caves, Ellora Caves, Agra Fort, and Taj Mahal", "Brihadeeswarar, Mahabalipuram, Kaziranga, and Manas"],
+    "correctIndex": 2,
+    "explanation": "All four initial Indian UNESCO inscriptions in 1983 were cultural properties: Ajanta, Ellora, Agra Fort, and the Taj Mahal."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which landmark Barcelona basilica, designed by Catalan architect Antoni Gaudí and under construction since 1882, blends Gothic and organic Art Nouveau forms?",
+    "options": ["Alhambra", "Cathedral of Notre-Dame", "St. Peter's Basilica", "Basílica de la Sagrada Família"],
+    "correctIndex": 3,
+    "explanation": "Antoni Gaudí's Sagrada Família is famous for its forest-like branching columns, colorful stained glass, and sculpted facades."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which breathtaking medieval palace and fortress complex overlooking Granada, Spain, represents the pinnacle of Nasrid Islamic architecture in Europe?",
+    "options": ["Alhambra", "Topkapi Palace", "Hagia Sophia", "Alcázar of Segovia"],
+    "correctIndex": 0,
+    "explanation": "The Alhambra is renowned for its delicate stucco carvings, geometric tilework, and tranquil Court of the Lions."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which massive stepped pyramid dedicated to the feathered-serpent god Kukulcán dominates the Maya archaeological site of Chichen Itza in Mexico?",
+    "options": ["Temple of the Sun", "El Castillo (Temple of Kukulcán)", "Great Pyramid of Cholula", "Palenque"],
+    "correctIndex": 1,
+    "explanation": "During the spring and autumn equinoxes, sunlight casts a shadow along El Castillo's balustrade resembling a descending serpent."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "The Rock Shelters of Bhimbetka, home to prehistoric cave paintings spanning the Paleolithic and Mesolithic eras, are located in which state?",
+    "options": ["Chhattisgarh", "Odisha", "Madhya Pradesh", "Jharkhand"],
+    "correctIndex": 2,
+    "explanation": "Inscribed in 2003, Bhimbetka in the Vindhya foothills of Madhya Pradesh preserves vivid red-and-white paintings of hunting, dancing, and wildlife."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which network of 12 historic fortifications (11 in Maharashtra and 1 in Tamil Nadu) was inscribed as India's 44th UNESCO World Heritage Site in July 2025?",
+    "options": ["Rajputana Hill Forts", "Deccan Sultanate Citadels", "Vijayanagara Defensive Ring", "Maratha Military Landscapes of India"],
+    "correctIndex": 3,
+    "explanation": "Inscribed at the 47th World Heritage Committee session, the 12 forts span hill, forest, and coastal terrains, including Raigad, Shivneri, Sindhudurg, and Gingee Fort."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "In the Maratha Military Landscapes serial UNESCO site (2025), which is the ONLY fort located outside Maharashtra?",
+    "options": ["Gingee Fort (Tamil Nadu)", "Golconda Fort (Telangana)", "Bidar Fort (Karnataka)", "Panhala Fort (Maharashtra)"],
+    "correctIndex": 0,
+    "explanation": "Often called the 'Troy of the East', Gingee Fort in Tamil Nadu's Villupuram district represents the southern reach of Maratha military strategy."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which sacred site in Uttar Pradesh was inscribed as India's 45th UNESCO World Heritage Site in July 2026 during the 48th World Heritage Committee session in Busan?",
+    "options": ["Kushinagar", "Ancient Buddhist Site of Sarnath", "Kapilavastu", "Shravasti"],
+    "correctIndex": 1,
+    "explanation": "Sarnath, featuring the Dhamek Stupa, Chaukhandi Stupa, and Ashokan Pillar ruins, marks where Buddha delivered his first sermon (Dharmachakra Pravartana)."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which three temple sites compose India's 42nd UNESCO World Heritage Site, the 'Sacred Ensembles of the Hoysalas' (2023)?",
+    "options": ["Pattadakal, Aihole, and Badami", "Thanjavur, Gangaikonda Cholapuram, and Darasuram", "Belur, Halebidu, and Somanathapura", "Khajuraho, Orchha, and Chanderi"],
+    "correctIndex": 2,
+    "explanation": "The Chennakesava (Belur), Hoysaleswara (Halebidu), and Keshava (Somanathapura) temples of Karnataka showcase exquisite Hoysala soapstone artistry."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which massive ancient twin rock-cut temples of Ramesses II in southern Egypt were completely dismantled and relocated in the 1960s to save them from Lake Nasser?",
+    "options": ["Luxor Temple", "Karnak Temple", "Temple of Edfu", "Abu Simbel"],
+    "correctIndex": 3,
+    "explanation": "A landmark UNESCO international rescue campaign relocated the Abu Simbel temples 65 meters higher above the Aswan High Dam reservoir."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which Byzantine cathedral in Istanbul, completed in 537 CE under Emperor Justinian I, revolutionized architecture with its enormous dome balanced on pendentives?",
+    "options": ["Hagia Sophia", "Blue Mosque", "Süleymaniye Mosque", "Basilica Cistern"],
+    "correctIndex": 0,
+    "explanation": "Designed by Anthemius of Tralles and Isidore of Miletus, Hagia Sophia has served as a church, mosque, museum, and mosque across its history."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which trio of mountain railways forms India's UNESCO serial property 'Mountain Railways of India'?",
+    "options": ["Konkan, Nilgiri, and Kangra", "Darjeeling Himalayan, Nilgiri, and Kalka–Shimla", "Matheran, Darjeeling, and Araku Valley", "Kalka–Shimla, Konkan, and Darjeeling"],
+    "correctIndex": 1,
+    "explanation": "Darjeeling (1999), Nilgiri (2005), and Kalka–Shimla (2008) are inscribed for their ingenious engineering across steep mountain terrain."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Warli painting, known for minimalist white geometric stick figures depicting daily village life on mud walls, originates from which state?",
+    "options": ["Gujarat", "Madhya Pradesh", "Maharashtra", "Odisha"],
+    "correctIndex": 2,
+    "explanation": "Created by the Warli tribe of Maharashtra's Sahyadri hills, these rice-paste paintings use circles, triangles, and squares."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Pattachitra, traditional cloth-based scroll painting featuring bold outlines and vivid mythological tales of Lord Jagannath, is famous in which state?",
+    "options": ["Tamil Nadu", "Assam", "Rajasthan", "Odisha"],
+    "correctIndex": 3,
+    "explanation": "Pattachitra (from Sanskrit 'patta' cloth and 'chitra' picture) is practiced by Chitrakars in Raghurajpur, Odisha, and also has a distinct tradition in West Bengal."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Kalamkari, meaning 'pen work' using natural vegetable dyes on cotton textiles, is primarily associated with which Indian state?",
+    "options": ["Andhra Pradesh", "Kerala", "Punjab", "Gujarat"],
+    "correctIndex": 0,
+    "explanation": "Andhra Pradesh boasts two GI-tagged Kalamkari traditions: freehand pen-drawn Srikalahasti and block-printed Machilipatnam styles."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Tanjore (Thanjavur) paintings are immediately recognizable for their rich use of gold leaf, semi-precious stones, and raised relief depicting Hindu deities. From which state do they come?",
+    "options": ["Karnataka", "Tamil Nadu", "Telangana", "Kerala"],
+    "correctIndex": 1,
+    "explanation": "Flourishing under the Maratha rulers of Thanjavur in Tamil Nadu, these wooden-panel paintings glow with genuine gold foil and embedded glass beads."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Gond painting, renowned for intricate patterns of dots and dashes forming vibrant flora and fauna, is the signature tribal art of which state?",
+    "options": ["Jharkhand", "West Bengal", "Madhya Pradesh", "Bihar"],
+    "correctIndex": 2,
+    "explanation": "Practiced by the Pardhan Gond community of Madhya Pradesh, Gond art gained international acclaim through pioneer Jangarh Singh Shyam."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which famous 19th-century oil painter from Travancore popularized realistic depictions of Indian gods and goddesses through mass-produced oleographs?",
+    "options": ["Nandalal Bose", "Abanindranath Tagore", "Jamini Roy", "Raja Ravi Varma"],
+    "correctIndex": 3,
+    "explanation": "Raja Ravi Varma (1848–1906) blended European academic realism with Indian mythological iconography and founded the Ravi Varma Press."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which Buddhist painting style originating in Tibet and the Himalayan regions (Ladakh, Sikkim, Arunachal) is rendered on cotton or silk scroll banners?",
+    "options": ["Thangka", "Phad", "Kalighat", "Cheriyal"],
+    "correctIndex": 0,
+    "explanation": "Thangkas serve as portable meditative and didactic artworks depicting Buddhas, Bodhisattvas, and intricate geometric mandalas."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "'Bani Thani', celebrated for her arched eyebrows and lotus-shaped eyes and sometimes nicknamed the 'Indian Mona Lisa', belongs to which Rajput painting school?",
+    "options": ["Mewar School", "Kishangarh School", "Bundi School", "Bikaner School"],
+    "correctIndex": 1,
+    "explanation": "Painted by Nihal Chand under patron Raja Sawant Singh (Nagari Das), Bani Thani epitomizes the romantic Kishangarh style of Rajasthan."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Who painted the iconic 1905 watercolor 'Bharat Mata', becoming the founding figure of the Bengal School of Art?",
+    "options": ["Rabindranath Tagore", "Nandalal Bose", "Abanindranath Tagore", "Gaganendranath Tagore"],
+    "correctIndex": 2,
+    "explanation": "Abanindranath Tagore fused Mughal, Rajput, and Japanese wash techniques to resist Western academic art during the Swadeshi movement."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which narrative scroll painting tradition of Rajasthan is carried by Bhopa priest-singers to perform epic ballads of Pabuji and Devnarayan?",
+    "options": ["Pichwai", "Manjusha", "Patua", "Phad"],
+    "correctIndex": 3,
+    "explanation": "Phad paintings are long horizontal cloth scrolls created traditionally by the Joshi family of Shahpura and Bhilwara in Rajasthan."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Pichwai paintings, intricate textile backdrops depicting Shrinathji (Lord Krishna) surrounded by lotus blooms and cows, belong to which pilgrimage town?",
+    "options": ["Nathdwara (Rajasthan)", "Mathura (Uttar Pradesh)", "Ujjain (Madhya Pradesh)", "Dwarka (Gujarat)"],
+    "correctIndex": 0,
+    "explanation": "Pichwai literally means 'that which hangs from the back', painted seasonally for the sanctum of the Shrinathji temple in Nathdwara."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which celebrated modernist artist of the Progressive Artists' Group created the iconic geometric 'Bindu' series?",
+    "options": ["M. F. Husain", "S. H. Raza", "F. N. Souza", "Tyeb Mehta"],
+    "correctIndex": 1,
+    "explanation": "Sayed Haider Raza centered his mature abstract works around the Bindu—a dark concentric circle symbolizing cosmic energy and creation."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "The Kangra and Basohli schools are the most celebrated sub-schools of which broader miniature painting tradition?",
+    "options": ["Deccan School", "Pala School", "Pahari School", "Mughal School"],
+    "correctIndex": 2,
+    "explanation": "Flourishing in the Himalayan foothills of Himachal Pradesh and Jammu during the 17th–19th centuries, Pahari painting celebrated Krishna-Radha lyricism."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which 19th-century urban folk painting style developed near a famous temple in Kolkata, using sweeping brushstrokes to satirize colonial society alongside gods?",
+    "options": ["Madhubani", "Saura", "Aipan", "Kalighat"],
+    "correctIndex": 3,
+    "explanation": "Kalighat pats emerged around the Kalighat Kali Temple in Kolkata and profoundly inspired modern master Jamini Roy."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which master Mughal painter under Emperor Jahangir earned the title 'Nadir-ul-Asr' (Wonder of the Age) for his scientifically accurate portraits of birds and animals?",
+    "options": ["Ustad Mansur", "Basawan", "Daswanth", "Abul Hasan"],
+    "correctIndex": 0,
+    "explanation": "Ustad Mansur painted iconic studies such as the Siberian crane and dodo, while his contemporary Abul Hasan was titled 'Nadir-uz-Zaman'."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "The celebrated Ajanta mural painting 'Bodhisattva Padmapani' (holding a blue lotus) is located in which numbered cave?",
+    "options": ["Cave 16", "Cave 1", "Cave 17", "Cave 26"],
+    "correctIndex": 1,
+    "explanation": "Ajanta Cave 1 preserves the serene 5th-century murals of Bodhisattva Padmapani and Bodhisattva Vajrapani rendered in tempera."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which iconic Santiniketan artist illustrated the original hand-lettered calligraphic manuscript of the Constitution of India?",
+    "options": ["Jamini Roy", "Ramkinkar Baij", "Nandalal Bose", "Benode Behari Mukherjee"],
+    "correctIndex": 2,
+    "explanation": "Nandalal Bose and his Kala Bhavana team created 22 intricate illustrations tracing Indian civilization from Mohenjo-daro to the freedom movement."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Rogan art, a rare craft using thickened castor-oil paint stretched with a metal stylus onto fabric, is preserved by a single family (the Khatri family) in which district?",
+    "options": ["Jaisalmer (Rajasthan)", "Puri (Odisha)", "Bastar (Chhattisgarh)", "Kutch (Gujarat)"],
+    "correctIndex": 3,
+    "explanation": "Practiced in Nirona village of Kutch, Gujarat, Rogan art is famed for its 'Tree of Life' motif."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which earliest surviving medieval school of Indian miniature painting flourished on palm-leaf manuscripts under the Buddhist rulers of Bengal and Bihar?",
+    "options": ["Pala School", "Apabhramsa School", "Deccan School", "Guler School"],
+    "correctIndex": 0,
+    "explanation": "Between the 8th and 12th centuries, the Pala School illustrated texts like the Ashtasahasrika Prajnaparamita with delicate sinuously curved lines."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which 9th-century Jain rock-cut cave murals in Tamil Nadu are celebrated for their fresco-secco painting of a lotus pond featuring fish, elephants, and celestial dancers?",
+    "options": ["Bagh Caves", "Sittanavasal Caves", "Lepakshi", "Badami Caves"],
+    "correctIndex": 1,
+    "explanation": "Sittanavasal ('Abode of Great Saints') in Pudukkottai district preserves luminous Pandya-era Jain murals using natural mineral pigments."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Pongal, the four-day harvest festival honoring the Sun God and cattle, is celebrated in mid-January in which state?",
+    "options": ["Karnataka", "Kerala", "Tamil Nadu", "Maharashtra"],
+    "correctIndex": 2,
+    "explanation": "Pongal marks the start of the auspicious Tamil month of Thai and features Bhogi, Thai Pongal, Mattu Pongal, and Kaanum Pongal."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "The vibrant Hornbill Festival, known as the 'Festival of Festivals', is held every December at Kisama Heritage Village in which state?",
+    "options": ["Meghalaya", "Manipur", "Mizoram", "Nagaland"],
+    "correctIndex": 3,
+    "explanation": "Organized by Nagaland since 2000, the ten-day Hornbill Festival showcases the dances, songs, and crafts of all major Naga tribes."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "The famous annual Pushkar Camel Fair takes place every autumn on Kartik Purnima in which Indian state?",
+    "options": ["Rajasthan", "Gujarat", "Haryana", "Punjab"],
+    "correctIndex": 0,
+    "explanation": "Held beside the sacred Pushkar Lake in Ajmer district, Rajasthan, the fair combines livestock trading with folk music, competitions, and ritual baths."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Durga Puja in Kolkata received UNESCO Intangible Cultural Heritage of Humanity status in which year?",
+    "options": ["2017", "2021", "2019", "2023"],
+    "correctIndex": 1,
+    "explanation": "In December 2021, Durga Puja in Kolkata became the first festival in Asia to earn UNESCO's Intangible Cultural Heritage inscription."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which four sacred river-bank cities rotate as hosts of the Maha/Purna Kumbh Mela in India?",
+    "options": ["Varanasi, Ayodhya, Mathura, and Gaya", "Puri, Konark, Madurai, and Dwarka", "Prayagraj, Haridwar, Ujjain, and Nashik", "Rishikesh, Kurukshetra, Somnath, and Ujjain"],
+    "correctIndex": 2,
+    "explanation": "Kumbh Mela rotates across the Ganga (Haridwar), Triveni Sangam (Prayagraj), Shipra (Ujjain), and Godavari (Nashik)."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Losar, marked by masked dances, prayer flags, and festive foods, is the traditional Tibetan New Year festival celebrated prominently in which regions of India?",
+    "options": ["Kerala and Tamil Nadu", "Gujarat and Rajasthan", "Odisha and West Bengal", "Ladakh, Sikkim, and Arunachal Pradesh"],
+    "correctIndex": 3,
+    "explanation": "Losar heralds the New Year in Himalayan Buddhist communities across Ladakh, Arunachal Pradesh (Monpa tribe), Sikkim, and Spiti."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Navroz (Nowruz), celebrating the spring equinox as the traditional New Year, is observed in India primarily by which community?",
+    "options": ["Parsi (Zoroastrian)", "Jain", "Sikh", "Syrian Christian"],
+    "correctIndex": 0,
+    "explanation": "Navroz derives from Persian 'new day' and is celebrated with traditional sweets, fire temple visits, and Haft-Sin displays."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which three Bihu festivals are celebrated across the agricultural calendar in Assam?",
+    "options": ["Makara, Vasanta, and Sharada", "Bohag (Rongali), Kati (Kongali), and Magh (Bhogali)", "Chaitra, Kartik, and Phagun", "Sowing, Flowering, and Monsoon"],
+    "correctIndex": 1,
+    "explanation": "Bohag marks the spring New Year, Kati is a restrained autumn observance lighting earthen lamps, and Magh is the mid-winter harvest feast."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Bathukamma, a vibrant nine-day floral festival in which women arrange seasonal flowers in concentric conical stacks and immerse them in water, belongs to which state?",
+    "options": ["Andhra Pradesh", "Karnataka", "Telangana", "Tamil Nadu"],
+    "correctIndex": 2,
+    "explanation": "Bathukamma ('Mother Goddess come alive') is Telangana's beloved state festival celebrating feminine energy and biodiversity during Navratri."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Thrissur Pooram, famed for its grand procession of caparisoned elephants, rhythmic Chenda Melam orchestras, and umbrella exchanges (Kudamattam), is held in which state?",
+    "options": ["Tamil Nadu", "Karnataka", "Andhra Pradesh", "Kerala"],
+    "correctIndex": 3,
+    "explanation": "Instituted by Sakthan Thampuran in the late 18th century, Thrissur Pooram takes place at the Vadakkunnathan Temple ground in Kerala."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which massive biennial tribal fair in Mulugu district, Telangana, honoring mother-and-daughter deities Sammakka and Sarakka, is among Asia's largest tribal gatherings?",
+    "options": ["Medaram Jatara", "Ambubachi Mela", "Sonepur Mela", "Gangasagar Mela"],
+    "correctIndex": 0,
+    "explanation": "Hosted by the Koya tribe in the Eturnagaram forest, Medaram Jatara draws millions of devotees every two years."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which New Year festival is celebrated on the same spring day as Ugadi in Andhra Pradesh/Telangana and Karnataka, but is known by a different name in Maharashtra?",
+    "options": ["Vishu", "Gudi Padwa", "Pohela Boishakh", "Puthandu"],
+    "correctIndex": 1,
+    "explanation": "Gudi Padwa celebrates the Chaitra Shukla Pratipada New Year in Maharashtra with decorated gudis (bamboo poles topped with silk cloth and kalasha)."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Nuakhai, an important agricultural festival celebrating the offering of the newly harvested rice crop, is observed primarily in western regions of which state?",
+    "options": ["West Bengal", "Assam", "Odisha", "Bihar"],
+    "correctIndex": 2,
+    "explanation": "Observed a day after Ganesh Chaturthi, Nuakhai ('new food') is centered on offering 'nabanna' to Goddess Samaleswari in Sambalpur."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "The Sonepur Cattle Fair, historically one of Asia's largest traditional livestock fairs, is held on Kartik Purnima at the confluence of the Ganga and Gandak rivers in which state?",
+    "options": ["Uttar Pradesh", "Rajasthan", "Madhya Pradesh", "Bihar"],
+    "correctIndex": 3,
+    "explanation": "Also called Harihar Kshetra Mela, Sonepur Mela in Bihar's Saran district has roots stretching back to ancient Mauryan times."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which renowned international crafts fair is hosted annually in February in Faridabad, Haryana, featuring a 'Theme State' and partner nation?",
+    "options": ["Surajkund International Crafts Mela", "Dastkar Mela", "Shilpgram Festival", "Taj Mahotsav"],
+    "correctIndex": 0,
+    "explanation": "Launched in 1987, the Surajkund Mela showcases handlooms, handicrafts, and folk performances from across India and abroad."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Chapchar Kut, celebrating the joyful clearing of forests for jhum (shifting) cultivation in March, is a major spring festival of which state?",
+    "options": ["Nagaland", "Mizoram", "Manipur", "Tripura"],
+    "correctIndex": 1,
+    "explanation": "Chapchar Kut is one of Mizoram's three great Kut festivals (along with Mim Kut and Pawl Kut), featuring Cheraw and Chai dances."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which 75-day-long festival in Chhattisgarh is regarded as the longest Dussehra celebration in the world, uniquely honoring Goddess Danteshwari rather than Ravana's effigy burning?",
+    "options": ["Kullu Dussehra", "Mysore Dasara", "Bastar Dussehra", "Madikeri Dasara"],
+    "correctIndex": 2,
+    "explanation": "Initiated in the 14th century under Kakatiya ruler Purushottam Deo, Bastar Dussehra brings indigenous tribes together around a towering wooden chariot."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which five-day harvest festival of the Apatani tribe of Arunachal Pradesh invokes four gods for crop protection and human prosperity?",
+    "options": ["Solung", "Losar", "Nongkrem", "Dree"],
+    "correctIndex": 3,
+    "explanation": "Celebrated in the Ziro Valley every July, Dree is uniquely marked by exchanging cucumbers as a symbol of good harvest."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Moatsu, observed in early May after the sowing season with community feasting and songs, is a premier festival of which Naga tribe?",
+    "options": ["Ao Nagas", "Angami Nagas", "Konyak Nagas", "Sema Nagas"],
+    "correctIndex": 0,
+    "explanation": "Celebrated predominantly in Mokokchung district, Moatsu invokes blessings for a bountiful harvest after arduous field preparation."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Saga Dawa, one of the holiest festivals of Mahayana Buddhists in Sikkim, commemorates which threefold milestone in the life of Gautama Buddha?",
+    "options": ["Renunciation, fasting, and meditation", "Birth, enlightenment, and parinirvana", "First sermon, miracle, and return", "Descent from heaven, ordination, and council"],
+    "correctIndex": 1,
+    "explanation": "Observed on the full moon of the fourth Tibetan lunar month, Saga Dawa celebrates Buddha's birth, awakening, and passing away."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Kutiyattam, recognized by UNESCO in 2008 as a Masterpiece of Intangible Heritage, is the oldest surviving Sanskrit theatre tradition from which state?",
+    "options": ["Tamil Nadu", "Karnataka", "Kerala", "Odisha"],
+    "correctIndex": 2,
+    "explanation": "Performed historically in temple theatres called koothambalams in Kerala, Kutiyattam uses intricate eye movements (netra abhinaya) and Mizhavu percussion."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Kathputli, characterized by brightly dressed wooden string puppets without legs, is the traditional puppetry art of which state?",
+    "options": ["Gujarat", "Madhya Pradesh", "Uttar Pradesh", "Rajasthan"],
+    "correctIndex": 3,
+    "explanation": "Performed by the Bhat community of Rajasthan, Kathputli ('wooden doll') accompanies ballads of Amar Singh Rathore and Rajput folklore."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Jatra, an energetic open-air folk theatre form with melodramatic acting and live music, is immensely popular in which region?",
+    "options": ["West Bengal and Odisha", "Punjab and Haryana", "Kerala and Tamil Nadu", "Gujarat and Rajasthan"],
+    "correctIndex": 0,
+    "explanation": "Emerging from devotional processions associated with Chaitanya Mahaprabhu, Jatra grew into a major rural theatrical tradition across eastern India."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which traditional shadow-puppetry art of Andhra Pradesh uses large, translucent painted leather puppets to enact episodes from the epics?",
+    "options": ["Kathputli", "Tholu Bommalata", "Putul Nach", "Pavakoothu"],
+    "correctIndex": 1,
+    "explanation": "Tholu Bommalata ('dance of leather dolls') casts richly colored shadows behind a lit cotton screen to the accompaniment of Carnatic-folk music."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Bhand Pather, a satirical folk theatre blending comedy, music, and masked mimicry to critique social issues, is traditional to which region?",
+    "options": ["Himachal Pradesh", "Uttarakhand", "Jammu and Kashmir", "Bihar"],
+    "correctIndex": 2,
+    "explanation": "Bhand Pather uses everyday Kashmiri dialect, the surnai oboe, nagara, and dhol to perform sharp humorous dramas ('pathers')."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which traditional folk theatre of Gujarat is performed outdoors in circles (paadh) and uses subtle humor to highlight social customs?",
+    "options": ["Swang", "Maach", "Nautanki", "Bhavai (Theatre)"],
+    "correctIndex": 3,
+    "explanation": "Also known as Vesha, Gujarati Bhavai blends satire, dance, and devotional songs, traditionally beginning with an invocation to Goddess Amba."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Pavakoothu, where hand-controlled glove puppets dressed in Kathakali-style costumes dramatize the Ramayana, belongs to which state?",
+    "options": ["Kerala", "Tamil Nadu", "Karnataka", "Goa"],
+    "correctIndex": 0,
+    "explanation": "In Pavakoothu, puppeteers slip their hands inside carved wooden-headed puppets and accompany performances with chenda and chengila."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Ravanachhaya, a shadow-puppetry tradition of Odisha using rigid deer-skin puppets without joints that cast dramatic black-and-white shadows, literally translates to what?",
+    "options": ["Shadow of Rama", "Shadow of Ravana", "Dance of the Forest", "Echo of Kings"],
+    "correctIndex": 1,
+    "explanation": "Named in poetic contrast to Rama's purity, Ravanachhaya puppets cast stark, expressive monochromatic silhouettes telling the Vichitra Ramayana."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which ancient Tamil street-theatre form (meaning 'street play') is traditionally performed at temple festivals, especially dramatizing the Mahabharata and Draupadi Amman stories?",
+    "options": ["Burrakatha", "Krishnattam", "Therukoothu", "Dashavatar"],
+    "correctIndex": 2,
+    "explanation": "Therukoothu features bold face paint, soaring shoulder ornaments, and vigorous singing throughout the night in rural Tamil Nadu."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Yampuri is the traditional rod-puppetry form of which state, uniquely carved from a single piece of wood with NO joints?",
+    "options": ["West Bengal", "Assam", "Odisha", "Bihar"],
+    "correctIndex": 3,
+    "explanation": "Unlike Bengal's jointed Putul Nach rod puppets, Bihar's Yampuri puppets are solid single-piece wooden figures requiring deft wrist manipulation."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which product became the very FIRST Indian item to receive a Geographical Indication (GI) tag in 2004–05?",
+    "options": ["Darjeeling Tea", "Kanchipuram Silk", "Basmati Rice", "Chanderi Fabric"],
+    "correctIndex": 0,
+    "explanation": "Darjeeling Tea from West Bengal earned India's first GI registration in 2004–05 to protect its distinct Muscatel flavor and origin."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which lustrous, naturally golden-tinted wild silk is exclusively produced in Assam and holds a GI tag?",
+    "options": ["Tussar Silk", "Muga Silk", "Mulberry Silk", "Eri Silk"],
+    "correctIndex": 1,
+    "explanation": "Produced by the Antheraea assamensis silkworm, Assam's golden Muga silk is prized for gaining sheen with every wash."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "easy",
+    "questionText": "Which language was the FIRST to be granted Classical Language status in India (2004)?",
+    "options": ["Sanskrit", "Kannada", "Tamil", "Telugu"],
+    "correctIndex": 2,
+    "explanation": "Tamil received Classical Language status in 2004, followed by Sanskrit in 2005, Telugu and Kannada in 2008, Malayalam in 2013, and Odia in 2014."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "In October 2024, the Union Cabinet granted Classical Language status to five new languages, raising India's total to how many Classical Languages?",
+    "options": ["8", "9", "10", "11"],
+    "correctIndex": 3,
+    "explanation": "Adding Marathi, Pali, Prakrit, Assamese, and Bengali in October 2024 expanded India's Classical Languages list from 6 to 11."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Which unique GI-tagged craft from Aranmula in Kerala is made from a secret copper-tin metal alloy rather than coated glass, producing a front-surface reflection free of double images?",
+    "options": ["Aranmula Kannadi", "Bidriware", "Dokra Castings", "Bell Metal Diya"],
+    "correctIndex": 0,
+    "explanation": "Awarded Kerala's first craft GI tag in 2005, the Aranmula Kannadi metal mirror is an auspicious item in traditional Ashtamangalyam sets."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Channapatna, known as the 'Toy Town' (Gombegala Ooru) famous for GI-tagged lacquered wooden toys colored with natural vegetable dyes, lies in which state?",
+    "options": ["Andhra Pradesh", "Karnataka", "Tamil Nadu", "Telangana"],
+    "correctIndex": 1,
+    "explanation": "Located between Bengaluru and Mysuru in Karnataka, Channapatna's craft received royal encouragement under Tipu Sultan."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "medium",
+    "questionText": "Double Ikat Patola silk sarees, painstakingly tie-dyed in both warp and weft before weaving so the design is identical on both sides, belong to which town?",
+    "options": ["Varanasi (Uttar Pradesh)", "Kanchipuram (Tamil Nadu)", "Patan (Gujarat)", "Pochampally (Telangana)"],
+    "correctIndex": 2,
+    "explanation": "Patan Patola of Gujarat takes months to weave using mathematically aligned tie-dyed yarns and carries a prized GI tag."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which two of India's 11 Classical Languages (added in October 2024) are NOT included in the Eighth Schedule of the Indian Constitution?",
+    "options": ["Assamese and Bengali", "Marathi and Odia", "Sanskrit and Malayalam", "Pali and Prakrit"],
+    "correctIndex": 3,
+    "explanation": "Pali and Prakrit hold Classical Language status based on their vast ancient Buddhist and Jain textual heritage, though neither sits in the Eighth Schedule."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Who invented the Ol Chiki script in 1925 specifically to write the Santali language?",
+    "options": ["Pandit Raghunath Murmu", "Birsa Munda", "Jaipal Singh Munda", "Sidhu Murmu"],
+    "correctIndex": 0,
+    "explanation": "Unlike Indic scripts derived from Brahmi, Ol Chiki was designed by Raghunath Murmu with shapes inspired by Santal nature and daily life."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Bidriware, a GI-tagged metal handicraft featuring shimmering silver inlay against a blackened zinc-and-copper alloy, originated during the Bahmani Sultanate in which state?",
+    "options": ["Telangana", "Karnataka", "Maharashtra", "Madhya Pradesh"],
+    "correctIndex": 1,
+    "explanation": "Named after Bidar in Karnataka, Bidriware gains its signature matte-black finish from a paste made with soil from Bidar Fort."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which British scholar-antiquarian deciphered the Ashokan Brahmi script in 1837, unlocking the reading of India's earliest surviving stone inscriptions?",
+    "options": ["Alexander Cunningham", "William Jones", "James Prinsep", "Mortimer Wheeler"],
+    "correctIndex": 2,
+    "explanation": "James Prinsep of the Asiatic Society deciphered Brahmi and identified 'Devanampiya Piyadassi' with Emperor Ashoka."
+  },
+  {
+    "topicId": "art-culture",
+    "difficulty": "hard",
+    "questionText": "Which ancient non-ferrous metal casting method, practiced widely by tribal artisans across Chhattisgarh, Odisha, Jharkhand, and West Bengal, uses beeswax models that are melted out?",
+    "options": ["Pietra dura", "Damascening (Koftgari)", "Minakari", "Dhokra (Lost-wax casting)"],
+    "correctIndex": 3,
+    "explanation": "Dhokra follows the cire perdue (lost-wax) technique continuously practiced in India since the Indus Valley 'Dancing Girl' bronze."
+  }
+]

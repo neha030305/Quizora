@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the SI base unit of mass?",
+    "options": [
+      "Newton",
+      "Pound",
+      "Gram",
+      "Kilogram"
+    ],
+    "correctIndex": 3,
+    "explanation": "The kilogram (kg) is the SI base unit of mass, whereas the newton is the unit of force."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which instrument is used to measure the speed of a moving vehicle at any instant?",
+    "options": [
+      "Speedometer",
+      "Anemometer",
+      "Odometer",
+      "Altimeter"
+    ],
+    "correctIndex": 0,
+    "explanation": "A speedometer displays instantaneous speed, while an odometer records total distance traveled."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which instrument records the total distance traveled by a vehicle?",
+    "options": [
+      "Tachometer",
+      "Speedometer",
+      "Barometer",
+      "Odometer"
+    ],
+    "correctIndex": 3,
+    "explanation": "An odometer tracks cumulative distance covered by a vehicle over time."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the SI base unit of thermodynamic temperature?",
+    "options": [
+      "Celsius",
+      "Kelvin",
+      "Rankine",
+      "Fahrenheit"
+    ],
+    "correctIndex": 1,
+    "explanation": "The kelvin (K) is the SI base unit of thermodynamic temperature."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which instrument is used to measure wind speed?",
+    "options": [
+      "Hygrometer",
+      "Anemometer",
+      "Manometer",
+      "Hydrometer"
+    ],
+    "correctIndex": 1,
+    "explanation": "An anemometer measures wind speed and often wind direction in meteorology."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which instrument measures relative humidity in the air?",
+    "options": [
+      "Hydrometer",
+      "Barometer",
+      "Hygrometer",
+      "Pyrometer"
+    ],
+    "correctIndex": 2,
+    "explanation": "A hygrometer detects moisture content (humidity) in the atmosphere."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which device converts electrical energy into mechanical energy?",
+    "options": [
+      "Electric generator",
+      "Rectifier",
+      "Electric motor",
+      "Transformer"
+    ],
+    "correctIndex": 2,
+    "explanation": "An electric motor uses magnetic forces on current-carrying conductors to produce rotational mechanical motion."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which device converts sound energy into electrical signals?",
+    "options": [
+      "Dynamo",
+      "Loudspeaker",
+      "Microphone",
+      "Capacitor"
+    ],
+    "correctIndex": 2,
+    "explanation": "A microphone translates acoustic pressure variations into corresponding electrical signals."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which device converts electrical energy into sound energy?",
+    "options": [
+      "Microphone",
+      "Galvanometer",
+      "Loudspeaker",
+      "Ammeter"
+    ],
+    "correctIndex": 2,
+    "explanation": "A loudspeaker uses an electromagnet and diaphragm to convert electrical signals into sound waves."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of electric charge?",
+    "options": [
+      "Ampere",
+      "Coulomb",
+      "Ohm",
+      "Volt"
+    ],
+    "correctIndex": 1,
+    "explanation": "The coulomb (C) is the SI unit of electric charge, equal to one ampere-second."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of electric potential difference (voltage)?",
+    "options": [
+      "Volt",
+      "Joule",
+      "Watt",
+      "Coulomb"
+    ],
+    "correctIndex": 0,
+    "explanation": "The volt (V) measures electric potential difference and equals one joule per coulomb."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which quantity has magnitude only and no direction?",
+    "options": [
+      "Tensor of rank 2",
+      "Scalar quantity",
+      "Displacement",
+      "Vector quantity"
+    ],
+    "correctIndex": 1,
+    "explanation": "A scalar quantity, such as speed, mass, or time, is completely specified by its magnitude alone."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which of the following is a vector quantity?",
+    "options": [
+      "Distance",
+      "Displacement",
+      "Mass",
+      "Speed"
+    ],
+    "correctIndex": 1,
+    "explanation": "Displacement specifies both magnitude and direction from the initial position to the final position."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the normal freezing point of pure water at standard atmospheric pressure (1 atm)?",
+    "options": [
+      "100°C",
+      "32°C",
+      "0°C",
+      "-273°C"
+    ],
+    "correctIndex": 2,
+    "explanation": "At 1 atm pressure, pure water freezes at 0°C (32°F or 273.15 K)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the boiling point of pure water at sea level (1 atm)?",
+    "options": [
+      "212°C",
+      "80°C",
+      "0°C",
+      "100°C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pure water boils at 100°C (212°F) at standard sea-level atmospheric pressure."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which metal is commonly used in traditional glass thermometers because it expands uniformly?",
+    "options": [
+      "Mercury",
+      "Iron",
+      "Copper",
+      "Aluminum"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mercury remains liquid over a wide temperature range, expands uniformly, and does not stick to glass."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which color of visible light has the shortest wavelength?",
+    "options": [
+      "Green",
+      "Red",
+      "Yellow",
+      "Violet"
+    ],
+    "correctIndex": 3,
+    "explanation": "Violet lies at the high-frequency, short-wavelength end of the visible spectrum (~380–450 nm)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of time?",
+    "options": [
+      "Minute",
+      "Hour",
+      "Hertz",
+      "Second"
+    ],
+    "correctIndex": 3,
+    "explanation": "The second (s) is the SI base unit of time."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which instrument is used by doctors to listen to heartbeats and lung sounds?",
+    "options": [
+      "Sphygmomanometer",
+      "Stethoscope",
+      "Endoscope",
+      "Otoscope"
+    ],
+    "correctIndex": 1,
+    "explanation": "A stethoscope amplifies and transmits internal body sounds such as heartbeats and breath sounds to the ears."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which instrument measures blood pressure?",
+    "options": [
+      "Glucometer",
+      "Sphygmomanometer",
+      "Stethoscope",
+      "Spirometer"
+    ],
+    "correctIndex": 1,
+    "explanation": "A sphygmomanometer uses an inflatable cuff and pressure gauge to measure arterial blood pressure."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What type of mirror is typically mounted on bathroom walls for everyday reflection?",
+    "options": [
+      "Concave mirror",
+      "Convex mirror",
+      "Parabolic mirror",
+      "Plane mirror"
+    ],
+    "correctIndex": 3,
+    "explanation": "A plane mirror forms a virtual, upright, same-sized image with lateral inversion."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What happens when two north poles of bar magnets are brought close together?",
+    "options": [
+      "They attract each other",
+      "Nothing happens",
+      "They cancel gravity",
+      "They repel each other"
+    ],
+    "correctIndex": 3,
+    "explanation": "Like magnetic poles repel each other, while opposite poles attract."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which material is a good conductor of electricity?",
+    "options": [
+      "Glass",
+      "Copper",
+      "Dry wood",
+      "Rubber"
+    ],
+    "correctIndex": 1,
+    "explanation": "Copper has abundant free electrons that allow electric current to flow easily with low resistance."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which material is commonly used as an electrical insulator to coat copper wires?",
+    "options": [
+      "Silver",
+      "Iron",
+      "Aluminum",
+      "PVC plastic"
+    ],
+    "correctIndex": 3,
+    "explanation": "PVC (polyvinyl chloride) has very high electrical resistance, making it safe and durable wire insulation."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of length?",
+    "options": [
+      "Yard",
+      "Meter",
+      "Foot",
+      "Kilometer"
+    ],
+    "correctIndex": 1,
+    "explanation": "The meter (m) is the SI base unit of length."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which force opposes the relative motion between two surfaces in contact?",
+    "options": [
+      "Tension",
+      "Gravity",
+      "Buoyancy",
+      "Friction"
+    ],
+    "correctIndex": 3,
+    "explanation": "Friction acts parallel to the contact surface and resists sliding or rolling motion."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which force keeps the Moon in orbit around the Earth?",
+    "options": [
+      "Magnetic force",
+      "Nuclear force",
+      "Gravitational force",
+      "Electrostatic force"
+    ],
+    "correctIndex": 2,
+    "explanation": "Earth’s gravitational attraction provides the centripetal force needed to keep the Moon in orbit."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of sound intensity level (loudness)?",
+    "options": [
+      "Pascal",
+      "Decibel",
+      "Hertz",
+      "Candela"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sound level is commonly expressed on a logarithmic scale in decibels (dB)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which simple machine consists of a grooved wheel with a rope running through it?",
+    "options": [
+      "Lever",
+      "Wedge",
+      "Screw",
+      "Pulley"
+    ],
+    "correctIndex": 3,
+    "explanation": "A pulley redirects applied force and, in combinations, reduces the effort needed to lift heavy loads."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "A knife blade or an axe head is an example of which simple machine?",
+    "options": [
+      "Wedge",
+      "Wheel and axle",
+      "Pulley",
+      "Second-class lever"
+    ],
+    "correctIndex": 0,
+    "explanation": "A wedge converts a downward or forward force into perpendicular splitting forces."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which type of eclipse occurs when the Moon passes directly between the Sun and the Earth?",
+    "options": [
+      "Solar eclipse",
+      "Lunar eclipse",
+      "Umbral transit",
+      "Equinox"
+    ],
+    "correctIndex": 0,
+    "explanation": "During a solar eclipse, the Moon blocks sunlight from reaching parts of Earth’s surface."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which type of eclipse occurs when the Earth passes directly between the Sun and the Moon?",
+    "options": [
+      "Solstice",
+      "Solar eclipse",
+      "Lunar eclipse",
+      "Perihelion"
+    ],
+    "correctIndex": 2,
+    "explanation": "During a lunar eclipse, Earth casts its shadow across the full Moon."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the image formed by a plane mirror?",
+    "options": [
+      "Virtual and magnified",
+      "Real and inverted",
+      "Virtual and upright",
+      "Real and upright"
+    ],
+    "correctIndex": 2,
+    "explanation": "A plane mirror always produces a virtual, erect (upright), laterally inverted image of the same size as the object."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which mode of heat transfer is primarily responsible for heating water in a pot from the bottom?",
+    "options": [
+      "Polarization",
+      "Sublimation",
+      "Convection",
+      "Radiation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Heated water at the bottom expands, becomes less dense, and rises while cooler water sinks, creating convection currents."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which mode of heat transfer occurs along a metal spoon dipped in hot tea?",
+    "options": [
+      "Evaporation",
+      "Conduction",
+      "Radiation",
+      "Convection"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thermal energy transfers directly from particle to particle through the solid metal via conduction."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of speed and velocity?",
+    "options": [
+      "Meters per second squared (m/s²)",
+      "Newtons per second (N/s)",
+      "Kilometers per hour (km/h)",
+      "Meters per second (m/s)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Distance (meters) divided by time (seconds) gives the SI unit m/s."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of acceleration?",
+    "options": [
+      "Newtons per kilogram (N/kg²)",
+      "Meters per second squared (m/s²)",
+      "Joules per meter (J/m)",
+      "Meters per second (m/s)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Acceleration is the rate of change of velocity with time, giving units of (m/s)/s = m/s²."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which instrument is used to detect and measure seismic waves from earthquakes?",
+    "options": [
+      "Seismograph",
+      "Altimeter",
+      "Anemometer",
+      "Spectrometer"
+    ],
+    "correctIndex": 0,
+    "explanation": "A seismograph records ground motion caused by seismic waves during earthquakes."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which instrument measures altitude (height above sea level) in an aircraft?",
+    "options": [
+      "Hydrometer",
+      "Speedometer",
+      "Altimeter",
+      "Ammeter"
+    ],
+    "correctIndex": 2,
+    "explanation": "An altimeter typically uses changes in atmospheric pressure to estimate elevation above sea level."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which optical instrument allows sailors in a submerged submarine to see objects above the water?",
+    "options": [
+      "Telescope",
+      "Periscope",
+      "Microscope",
+      "Kaleidoscope"
+    ],
+    "correctIndex": 1,
+    "explanation": "A periscope uses two mirrors or prisms set at 45° angles to reflect light around obstacles."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which phenomenon causes a straight pencil partially submerged in a glass of water to appear bent?",
+    "options": [
+      "Reflection",
+      "Refraction",
+      "Polarization",
+      "Diffraction"
+    ],
+    "correctIndex": 1,
+    "explanation": "Light changes speed and direction when crossing the air–water boundary, creating an apparent bend."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which lens converges parallel rays of light to a single focal point?",
+    "options": [
+      "Convex lens",
+      "Cylindrical mirror",
+      "Concave lens",
+      "Plane glass plate"
+    ],
+    "correctIndex": 0,
+    "explanation": "A convex (converging) lens bends parallel incoming light rays inward toward its principal focus."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which lens is used to correct hypermetropia (farsightedness)?",
+    "options": [
+      "Convex lens",
+      "Biconcave mirror",
+      "Concave lens",
+      "Prism lens"
+    ],
+    "correctIndex": 0,
+    "explanation": "A convex lens adds converging power so light focuses properly on the retina instead of behind it."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the primary energy transformation in a solar panel (photovoltaic cell)?",
+    "options": [
+      "Light energy to electrical energy",
+      "Electrical energy to light energy",
+      "Chemical energy to heat energy",
+      "Mechanical energy to sound energy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Photovoltaic cells use the photovoltaic effect to convert sunlight directly into direct-current electricity."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which device stores electrical energy in chemical form for portable use?",
+    "options": [
+      "Resistor",
+      "Transformer",
+      "Electric battery",
+      "Rheostat"
+    ],
+    "correctIndex": 2,
+    "explanation": "A battery converts stored chemical energy into electrical energy when connected in a circuit."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of amount of substance?",
+    "options": [
+      "Candela",
+      "Kilogram",
+      "Kelvin",
+      "Mole"
+    ],
+    "correctIndex": 3,
+    "explanation": "The mole (mol) measures the amount of substance containing Avogadro’s number of elementary entities."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which component in an electrical circuit is used to open or close the flow of current?",
+    "options": [
+      "Capacitor",
+      "Inductor",
+      "Switch",
+      "Resistor"
+    ],
+    "correctIndex": 2,
+    "explanation": "A switch completes or breaks a circuit path to turn current on or off."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which instrument measures the density (specific gravity) of a liquid?",
+    "options": [
+      "Barometer",
+      "Voltmeter",
+      "Hydrometer",
+      "Hygrometer"
+    ],
+    "correctIndex": 2,
+    "explanation": "A hydrometer floats deeper in less dense liquids and higher in denser liquids to indicate specific gravity."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which law of motion states that every action has an equal and opposite reaction?",
+    "options": [
+      "Newton’s First Law",
+      "Newton’s Second Law",
+      "Archimedes’ Principle",
+      "Newton’s Third Law"
+    ],
+    "correctIndex": 3,
+    "explanation": "Newton’s Third Law states that forces always occur in equal and opposite pairs acting on different bodies."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which device is connected in parallel across a component to measure potential difference?",
+    "options": [
+      "Voltmeter",
+      "Ammeter",
+      "Fuse",
+      "Rheostat"
+    ],
+    "correctIndex": 0,
+    "explanation": "A voltmeter has very high resistance and is connected in parallel to measure voltage drop without drawing significant current."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which property of a sound wave determines its pitch?",
+    "options": [
+      "Speed",
+      "Frequency",
+      "Amplitude",
+      "Duration"
+    ],
+    "correctIndex": 1,
+    "explanation": "Higher-frequency sound waves are perceived as higher-pitched notes."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Sound waves with frequencies above 20,000 Hz are called:",
+    "options": [
+      "Infrasonic waves",
+      "Ultrasonic waves",
+      "Audible waves",
+      "Microwaves"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ultrasound lies above the upper limit of human hearing (20 kHz) and is widely used in medical imaging."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Sound waves with frequencies below 20 Hz are called:",
+    "options": [
+      "Supersonic waves",
+      "Ultrasonic waves",
+      "X-rays",
+      "Infrasonic waves"
+    ],
+    "correctIndex": 3,
+    "explanation": "Infrasound lies below the lower limit of human hearing (20 Hz) and is produced by earthquakes and elephants."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which device in a vehicle’s headlamp uses a concave mirror to produce a strong parallel beam of light?",
+    "options": [
+      "Kaleidoscope",
+      "Periscope",
+      "Reflector bowl",
+      "Rear-view mirror"
+    ],
+    "correctIndex": 2,
+    "explanation": "Placing the bulb at the focus of a concave parabolic reflector sends out a nearly parallel beam of light."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which scientist formulated the three laws of motion and universal gravitation?",
+    "options": [
+      "Galileo Galilei",
+      "Isaac Newton",
+      "James Clerk Maxwell",
+      "Michael Faraday"
+    ],
+    "correctIndex": 1,
+    "explanation": "Isaac Newton published his laws of motion and gravitation in Principia Mathematica in 1687."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which type of energy does a moving car possess due to its motion?",
+    "options": [
+      "Kinetic energy",
+      "Nuclear energy",
+      "Chemical energy",
+      "Potential energy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kinetic energy is the energy of motion, proportional to mass and the square of velocity."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which type of energy is stored in water held behind a high dam?",
+    "options": [
+      "Kinetic energy",
+      "Thermal energy",
+      "Sound energy",
+      "Gravitational potential energy"
+    ],
+    "correctIndex": 3,
+    "explanation": "Elevated water possesses gravitational potential energy that converts to kinetic energy as it falls through turbines."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What happens to the resistance of a typical metallic wire when its length is doubled (same thickness and material)?",
+    "options": [
+      "It halves",
+      "It quadruples",
+      "It doubles",
+      "It stays the same"
+    ],
+    "correctIndex": 2,
+    "explanation": "Electrical resistance is directly proportional to length (R = ρL/A), so doubling length doubles resistance."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which scientist introduced the pendulum clock and studied falling bodies from inclined planes?",
+    "options": [
+      "Heinrich Hertz",
+      "Galileo Galilei",
+      "Johannes Kepler",
+      "Niels Bohr"
+    ],
+    "correctIndex": 1,
+    "explanation": "Galileo established that falling objects accelerate uniformly regardless of mass in the absence of air resistance."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the center of curvature of a plane mirror considered to be at?",
+    "options": [
+      "Half the mirror height",
+      "Zero distance",
+      "One meter",
+      "Infinity"
+    ],
+    "correctIndex": 3,
+    "explanation": "A flat plane mirror has zero curvature, corresponding to an infinite radius of curvature."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which phenomenon causes a shadow to form behind an opaque object placed in a beam of light?",
+    "options": [
+      "Rectilinear propagation of light",
+      "Dispersion of light",
+      "Interference of light",
+      "Polarization of light"
+    ],
+    "correctIndex": 0,
+    "explanation": "Light travels in straight lines in a uniform medium, so opaque objects block rays and cast shadows."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which everyday household device uses a bimetallic strip to control temperature automatically?",
+    "options": [
+      "LED bulb",
+      "Electric iron thermostat",
+      "Dry cell",
+      "Solar panel"
+    ],
+    "correctIndex": 1,
+    "explanation": "Two bonded metals with different expansion rates bend when heated, opening or closing the heating circuit."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the SI unit of density?",
+    "options": [
+      "Grams per meter (g/m)",
+      "Kilograms per square meter (kg/m²)",
+      "Kilograms per cubic meter (kg/m³)",
+      "Newtons per square meter (N/m²)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Density is defined as mass divided by volume, giving SI units of kg/m³."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "Which type of electromagnetic wave is used in TV remote controls?",
+    "options": [
+      "Ultraviolet waves",
+      "Infrared waves",
+      "X-rays",
+      "Gamma rays"
+    ],
+    "correctIndex": 1,
+    "explanation": "Most consumer TV remotes transmit coded signals using low-energy infrared light-emitting diodes."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "easy",
+    "questionText": "What is the point called where a magnet’s attractive force is strongest?",
+    "options": [
+      "Magnetic poles",
+      "Neutral midpoint",
+      "Center of mass",
+      "Magnetic equator"
+    ],
+    "correctIndex": 0,
+    "explanation": "Magnetic field lines are most densely concentrated at the north and south poles of a magnet."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "According to Newton’s Second Law of Motion, force is equal to the rate of change of:",
+    "options": [
+      "Displacement",
+      "Linear momentum",
+      "Acceleration",
+      "Kinetic energy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mathematically F = dp/dt, which reduces to F = ma when mass is constant."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the SI unit of impulse?",
+    "options": [
+      "Watt-second (W·s)",
+      "Newton-second (N·s)",
+      "Newton per second (N/s)",
+      "Joule-second (J·s)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Impulse equals force multiplied by time (FΔt) and equals the change in momentum (kg·m/s = N·s)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "If no external force acts on a system of colliding bodies, which quantity is always conserved?",
+    "options": [
+      "Total kinetic energy",
+      "Total linear momentum",
+      "Total velocity",
+      "Total acceleration"
+    ],
+    "correctIndex": 1,
+    "explanation": "By conservation of momentum, net external force being zero keeps total momentum constant in both elastic and inelastic collisions."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "In a perfectly inelastic collision between two moving objects, which statement is true?",
+    "options": [
+      "The objects stick together after colliding",
+      "Total momentum becomes zero",
+      "Total kinetic energy is fully conserved",
+      "Both objects reverse direction at original speed"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a perfectly inelastic collision, the bodies coalesce and kinetic energy loss is maximum while momentum is conserved."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the approximate value of the universal gravitational constant (G)?",
+    "options": [
+      "3.0 × 10⁸ m/s",
+      "6.67 × 10⁻¹¹ N·m²/kg²",
+      "9.81 m/s²",
+      "6.02 × 10²³ mol⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cavendish first measured the tiny constant G ≈ 6.674 × 10⁻¹¹ N·m²/kg² governing Newton’s law of gravitation."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Where on Earth’s surface is the acceleration due to gravity (g) slightly greater?",
+    "options": [
+      "At the equator",
+      "At the poles",
+      "At the center of Earth",
+      "At the top of Mt. Everest"
+    ],
+    "correctIndex": 1,
+    "explanation": "Earth is slightly flattened at the poles (smaller radius) and experiences no centrifugal reduction from rotation there."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What happens to the apparent weight of a person standing on a scale inside an elevator accelerating downward?",
+    "options": [
+      "It remains unchanged",
+      "It increases",
+      "It decreases",
+      "It immediately doubles"
+    ],
+    "correctIndex": 2,
+    "explanation": "The normal force becomes N = m(g − a), which is less than true weight mg."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the net force directed toward the center of a circle that keeps an object moving in uniform circular motion?",
+    "options": [
+      "Centrifugal force",
+      "Centripetal force",
+      "Frictional torque",
+      "Gravitational potential"
+    ],
+    "correctIndex": 1,
+    "explanation": "Centripetal force (mv²/r) constantly changes the velocity’s direction toward the circle’s center."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which property causes small rain droplets to assume a nearly spherical shape?",
+    "options": [
+      "Surface tension",
+      "Viscosity",
+      "Elasticity",
+      "Buoyancy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Surface tension minimizes surface area for a given volume, and a sphere has the least surface area."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Why does oil rise upward through the wick of an oil lamp?",
+    "options": [
+      "Magnetic induction",
+      "Thermal radiation",
+      "Atmospheric convection",
+      "Capillary action"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adhesive forces between oil and narrow fibers pull the liquid upward through capillary tubes against gravity."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the SI unit of pressure equal to one atmosphere at sea level (approximately)?",
+    "options": [
+      "9.8 Pa",
+      "1.013 × 10² Pa",
+      "1.013 × 10⁵ Pa",
+      "760 Pa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard atmospheric pressure equals 101,325 Pa, equivalent to the weight of a 760 mm column of mercury."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which quantity equals the area under a force-displacement graph?",
+    "options": [
+      "Power",
+      "Momentum",
+      "Impulse",
+      "Work done"
+    ],
+    "correctIndex": 3,
+    "explanation": "Work is the integral of force with respect to displacement (W = ∫F dx)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which quantity equals the area under a velocity-time graph?",
+    "options": [
+      "Force",
+      "Jerk",
+      "Displacement",
+      "Acceleration"
+    ],
+    "correctIndex": 2,
+    "explanation": "Integrating velocity over time yields net displacement (s = ∫v dt)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which quantity equals the area under a force-time graph?",
+    "options": [
+      "Energy",
+      "Work done",
+      "Power",
+      "Impulse"
+    ],
+    "correctIndex": 3,
+    "explanation": "Impulse equals the time integral of force (J = ∫F dt), which equals change in momentum."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "If a body’s speed is doubled while its mass stays constant, how does its kinetic energy change?",
+    "options": [
+      "It remains the same",
+      "It quadruples",
+      "It doubles",
+      "It triples"
+    ],
+    "correctIndex": 1,
+    "explanation": "Since KE = ½mv², kinetic energy scales with the square of velocity (2² = 4)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the angle between force and displacement when work done is zero despite nonzero force and motion?",
+    "options": [
+      "0°",
+      "45°",
+      "180°",
+      "90°"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because W = Fd cosθ and cos 90° = 0, a force perpendicular to motion does no work."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the SI unit of torque (moment of force)?",
+    "options": [
+      "Watt per meter (W/m)",
+      "Newton-meter (N·m)",
+      "Newton per meter (N/m)",
+      "Kilogram-meter (kg·m)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Torque is the product of force and perpendicular lever arm distance, measured in N·m (not called joules)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which law relates the angle of incidence to the angle of refraction across a boundary between two media?",
+    "options": [
+      "Stefan’s Law",
+      "Ohm’s Law",
+      "Hooke’s Law",
+      "Snell’s Law"
+    ],
+    "correctIndex": 3,
+    "explanation": "Snell’s Law states n₁ sin θ₁ = n₂ sin θ₂, governing light bending at interfaces."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Through which medium does sound travel fastest at room temperature?",
+    "options": [
+      "Steel",
+      "Carbon dioxide",
+      "Air",
+      "Fresh water"
+    ],
+    "correctIndex": 0,
+    "explanation": "Solids like steel have much higher elastic stiffness than liquids or gases, allowing sound waves to propagate faster."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the approximate speed of sound in dry air at 20°C?",
+    "options": [
+      "1,500 m/s",
+      "343 m/s",
+      "150 m/s",
+      "3.0 × 10⁸ m/s"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sound travels through dry air at about 343 m/s at 20°C (roughly 331 m/s at 0°C)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is a Mach number of 2?",
+    "options": [
+      "Twice the local speed of sound",
+      "Half the speed of light",
+      "Two meters per second",
+      "Twice the escape velocity"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mach number is the ratio of an object’s speed to the local speed of sound in the surrounding medium."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which acoustic technique is used by ships and submarines to measure ocean depth using reflected sound waves?",
+    "options": [
+      "RADAR",
+      "SONAR",
+      "LIDAR",
+      "MRI"
+    ],
+    "correctIndex": 1,
+    "explanation": "SONAR (Sound Navigation and Ranging) emits sound pulses and times their echo return from the seabed."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the persistence of sound in a hall due to repeated reflections off walls and ceilings called?",
+    "options": [
+      "Polarization",
+      "Refraction",
+      "Diffraction",
+      "Reverberation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reverberation occurs when multiple reflected sound waves overlap before fading away."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which phenomenon explains why a wine glass can shatter when exposed to a loud note matching its natural frequency?",
+    "options": [
+      "Dispersion",
+      "Resonance",
+      "Interference",
+      "Refraction"
+    ],
+    "correctIndex": 1,
+    "explanation": "Resonance dramatically amplifies oscillations when the driving frequency matches the object’s natural frequency."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the relation between wave speed (v), frequency (f), and wavelength (λ)?",
+    "options": [
+      "v = f / λ",
+      "v = f²λ",
+      "v = λ / f",
+      "v = fλ"
+    ],
+    "correctIndex": 3,
+    "explanation": "Every cycle travels a distance of one wavelength in one period T = 1/f, so v = λ/T = fλ."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which age-related eye defect occurs when the eye lens loses flexibility, making near focus difficult?",
+    "options": [
+      "Myopia",
+      "Astigmatism",
+      "Cataract",
+      "Presbyopia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Presbyopia develops with aging as ciliary muscles weaken and the lens stiffens; it is corrected with bifocal or reading lenses."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which optical phenomenon causes mirages on hot summer highways?",
+    "options": [
+      "Total internal reflection and refraction",
+      "Compton scattering",
+      "Polarization of sunlight",
+      "Magnetic bending of rays"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hot air near the road has a lower refractive index than cooler air above, continuously bending sky light upward."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which phenomenon causes soap bubbles and thin oil slicks on water to show swirling colors?",
+    "options": [
+      "Polarization",
+      "Total internal reflection",
+      "Interference of light",
+      "Photoelectric effect"
+    ],
+    "correctIndex": 2,
+    "explanation": "Light waves reflecting off the front and back surfaces of a thin film interfere constructively or destructively for different wavelengths."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the image formed on the human retina by the eye’s lens?",
+    "options": [
+      "Virtual and inverted",
+      "Virtual and upright",
+      "Real and inverted",
+      "Real and upright"
+    ],
+    "correctIndex": 2,
+    "explanation": "The eye’s converging lens forms a real, inverted image on the retina, which the brain interprets upright."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the least distance of distinct vision for a normal young adult human eye?",
+    "options": [
+      "25 cm",
+      "100 cm",
+      "50 cm",
+      "10 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "The standard near point for comfortable, clear focus in a healthy adult eye is about 25 cm."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which type of lens is thicker in the middle and thinner at the edges?",
+    "options": [
+      "Diverging prism",
+      "Concave lens",
+      "Convex lens",
+      "Cylindrical concave lens"
+    ],
+    "correctIndex": 2,
+    "explanation": "A convex lens curves outward at the center to converge incoming light rays."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "If a lens has a focal length of +0.5 meters, what is its optical power?",
+    "options": [
+      "-2 diopters",
+      "+2 diopters",
+      "+0.5 diopters",
+      "+5 diopters"
+    ],
+    "correctIndex": 1,
+    "explanation": "Optical power P = 1/f (in meters), so 1 / (+0.5 m) = +2 D."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the heat required to change 1 kg of a substance from solid to liquid at constant temperature called?",
+    "options": [
+      "Latent heat of fusion",
+      "Specific heat capacity",
+      "Latent heat of vaporization",
+      "Thermal conductivity"
+    ],
+    "correctIndex": 0,
+    "explanation": "During melting, absorbed latent heat of fusion breaks intermolecular bonds without raising temperature."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Why does water take longer to heat up and cool down than most metals?",
+    "options": [
+      "Low boiling point",
+      "High electrical conductivity",
+      "Low density",
+      "High specific heat capacity"
+    ],
+    "correctIndex": 3,
+    "explanation": "Water’s hydrogen bonding gives it a high specific heat capacity (~4186 J/kg·K), buffering temperature changes."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which law states that at constant pressure, the volume of a fixed mass of ideal gas is directly proportional to its absolute temperature?",
+    "options": [
+      "Boyle’s Law",
+      "Avogadro’s Law",
+      "Charles’s Law",
+      "Dalton’s Law"
+    ],
+    "correctIndex": 2,
+    "explanation": "Charles’s Law expresses V ∝ T (in kelvins) when pressure and amount of gas remain constant."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which thermodynamic law states that if systems A and B are each in thermal equilibrium with C, they are in equilibrium with each other?",
+    "options": [
+      "Second Law of Thermodynamics",
+      "Third Law of Thermodynamics",
+      "First Law of Thermodynamics",
+      "Zeroth Law of Thermodynamics"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Zeroth Law establishes the logical basis for temperature measurement with thermometers."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "According to the First Law of Thermodynamics, heat supplied to a system equals the sum of:",
+    "options": [
+      "Pressure and volume change",
+      "Kinetic energy and mass",
+      "Change in internal energy and work done by the system",
+      "Entropy and temperature"
+    ],
+    "correctIndex": 2,
+    "explanation": "The First Law expresses energy conservation: Q = ΔU + W."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Why is steam at 100°C more damaging to skin than boiling water at 100°C?",
+    "options": [
+      "Steam releases additional latent heat of vaporization on condensing",
+      "Steam is chemically acidic",
+      "Steam has lower kinetic energy",
+      "Steam has a higher temperature than 100°C"
+    ],
+    "correctIndex": 0,
+    "explanation": "Condensing steam transfers about 2,260 kJ/kg of latent heat before even cooling as liquid water."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Two resistors of 6 Ω each connected in parallel have an equivalent resistance of:",
+    "options": [
+      "1.5 Ω",
+      "12 Ω",
+      "6 Ω",
+      "3 Ω"
+    ],
+    "correctIndex": 3,
+    "explanation": "For parallel resistors, 1/R_eq = 1/6 + 1/6 = 2/6, giving R_eq = 3 Ω."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Two resistors of 6 Ω and 4 Ω connected in series have an equivalent resistance of:",
+    "options": [
+      "2 Ω",
+      "24 Ω",
+      "10 Ω",
+      "2.4 Ω"
+    ],
+    "correctIndex": 2,
+    "explanation": "In series circuits, total resistance is simply the sum: 6 Ω + 4 Ω = 10 Ω."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "According to Joule’s law of heating, heat produced in a resistor carrying steady current I is proportional to:",
+    "options": [
+      "I/Rt",
+      "I²Rt",
+      "IRt",
+      "I²/R"
+    ],
+    "correctIndex": 1,
+    "explanation": "Electrical power dissipated as heat is P = I²R, so energy over time t is H = I²Rt."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which rule identifies the direction of force acting on a current-carrying conductor placed in a magnetic field?",
+    "options": [
+      "Fleming’s Left-Hand Rule",
+      "Fleming’s Right-Hand Rule",
+      "Lenz’s Law",
+      "Snell’s Law"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fleming’s Left-Hand Rule (used for motors) relates field (first finger), current (middle finger), and thrust/force (thumb)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which rule identifies the direction of induced current when a conductor moves through a magnetic field in a generator?",
+    "options": [
+      "Fleming’s Left-Hand Rule",
+      "Coulomb’s Law",
+      "Kirchhoff’s Voltage Law",
+      "Fleming’s Right-Hand Rule"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fleming’s Right-Hand Rule links motion (thumb), magnetic field (forefinger), and induced current (middle finger)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the SI unit of magnetic flux?",
+    "options": [
+      "Henry",
+      "Tesla",
+      "Weber",
+      "Farad"
+    ],
+    "correctIndex": 2,
+    "explanation": "Magnetic flux is measured in webers (Wb), where 1 tesla = 1 weber per square meter."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which type of magnetic material is strongly attracted by a magnet and can retain permanent magnetization?",
+    "options": [
+      "Non-magnetic",
+      "Ferromagnetic",
+      "Diamagnetic",
+      "Paramagnetic"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ferromagnetic materials such as iron, nickel, and cobalt form aligned magnetic domains."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which type of magnetic material is weakly repelled by a strong magnetic field?",
+    "options": [
+      "Ferrimagnetic",
+      "Diamagnetic",
+      "Paramagnetic",
+      "Ferromagnetic"
+    ],
+    "correctIndex": 1,
+    "explanation": "Materials such as bismuth, copper, and water are weakly diamagnetic due to induced opposing moments."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Above which temperature does a ferromagnetic material lose its permanent magnetism and become paramagnetic?",
+    "options": [
+      "Boyle temperature",
+      "Triple point",
+      "Inversion temperature",
+      "Curie temperature"
+    ],
+    "correctIndex": 3,
+    "explanation": "Thermal agitation above the Curie temperature disrupts long-range alignment of magnetic domains."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the frequency of standard household alternating current (AC) power supply in India and Europe?",
+    "options": [
+      "25 Hz",
+      "100 Hz",
+      "60 Hz",
+      "50 Hz"
+    ],
+    "correctIndex": 3,
+    "explanation": "India, Europe, and much of Asia and Africa distribute AC mains at 50 cycles per second (50 Hz), while North America uses 60 Hz."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the electrostatic force between two point charges proportional to, according to Coulomb’s Law?",
+    "options": [
+      "Product of charges times distance",
+      "Product of charges divided by square of distance",
+      "Sum of charges times distance",
+      "Ratio of charges divided by distance"
+    ],
+    "correctIndex": 1,
+    "explanation": "Coulomb’s Law states F = k|q₁q₂|/r², closely resembling the inverse-square form of gravitation."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which law states that the algebraic sum of currents entering any electrical junction equals the sum leaving it?",
+    "options": [
+      "Faraday’s Law",
+      "Gauss’s Law",
+      "Kirchhoff’s Voltage Law",
+      "Kirchhoff’s Current Law"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kirchhoff’s Current Law (first law) is a direct consequence of conservation of electric charge."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which law states that the sum of potential differences around any closed circuit loop is zero?",
+    "options": [
+      "Coulomb’s Law",
+      "Kirchhoff’s Current Law",
+      "Kirchhoff’s Voltage Law",
+      "Ampere’s Law"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kirchhoff’s Voltage Law (second law) follows from conservation of energy per unit charge."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Why is a lightning rod made of copper with a pointed tip mounted above tall buildings?",
+    "options": [
+      "To safely conduct lightning charge into the Earth",
+      "To attract clouds for extra rain",
+      "To generate static electricity for lights",
+      "To block radio interference"
+    ],
+    "correctIndex": 0,
+    "explanation": "A grounded metal conductor offers a low-resistance path directing lightning safely to ground instead of through the structure."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the physical quantity whose SI unit is the ohm-meter (Ω·m)?",
+    "options": [
+      "Electrical conductivity",
+      "Capacitance",
+      "Resistance",
+      "Electrical resistivity"
+    ],
+    "correctIndex": 3,
+    "explanation": "Resistivity ρ = RA/L is an intrinsic material property measured in ohm-meters."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the reciprocal of electrical resistance?",
+    "options": [
+      "Electrical conductance",
+      "Resistivity",
+      "Inductance",
+      "Permittivity"
+    ],
+    "correctIndex": 0,
+    "explanation": "Conductance G = 1/R is measured in siemens (S), formerly called mhos."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the SI unit of electrical conductivity?",
+    "options": [
+      "Ohm-meter (Ω·m)",
+      "Coulomb per meter (C/m)",
+      "Siemens per meter (S/m)",
+      "Volt per ampere (V/A)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Conductivity σ = 1/ρ measures how strongly a material conducts current, with SI unit S/m."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which instrument detects very small electric currents in a circuit?",
+    "options": [
+      "Voltmeter",
+      "Galvanometer",
+      "Spectrometer",
+      "Transformer"
+    ],
+    "correctIndex": 1,
+    "explanation": "A galvanometer deflects a needle proportionally to tiny currents passing through its coil inside a magnetic field."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "How is a galvanometer converted into an ammeter to measure larger currents?",
+    "options": [
+      "By replacing the magnet with glass",
+      "By connecting a capacitor in series",
+      "By connecting a high resistance in series",
+      "By connecting a low-resistance shunt in parallel"
+    ],
+    "correctIndex": 3,
+    "explanation": "A parallel shunt diverts most of the current safely around the delicate galvanometer coil."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "How is a galvanometer converted into a voltmeter?",
+    "options": [
+      "By connecting a high resistance in series",
+      "By adding an inductor in parallel",
+      "By connecting a low-resistance shunt in parallel",
+      "By removing the spring"
+    ],
+    "correctIndex": 0,
+    "explanation": "A large series resistance limits current drawn while allowing the instrument to measure larger voltage drops."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the approximate ratio of the speed of light in vacuum to the speed of light in a medium called?",
+    "options": [
+      "Dispersion angle",
+      "Refractive index",
+      "Magnification",
+      "Albedo"
+    ],
+    "correctIndex": 1,
+    "explanation": "The absolute refractive index n = c/v quantifies how much light slows down in a transparent medium."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which type of mirror always produces a virtual, erect, and diminished image regardless of object distance?",
+    "options": [
+      "Parabolic concave mirror",
+      "Convex mirror",
+      "Concave mirror",
+      "Plane mirror"
+    ],
+    "correctIndex": 1,
+    "explanation": "A convex mirror diverges reflected rays and always yields a smaller upright image, expanding the field of view."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which phenomenon occurs when an object moves through air faster than the local speed of sound?",
+    "options": [
+      "Sonic boom",
+      "Beats",
+      "Echo",
+      "Resonance"
+    ],
+    "correctIndex": 0,
+    "explanation": "Supersonic travel compresses pressure waves into a shock wave cone heard on the ground as a sonic boom."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What are beats in acoustics?",
+    "options": [
+      "Periodic variations in loudness caused by interference of two slightly different frequencies",
+      "Sounds below 20 Hz",
+      "Harmonic reflections in glass",
+      "Echoes from distant cliffs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Beat frequency equals the absolute difference |f₁ − f₂| between two closely spaced sound frequencies."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What happens to the pitch of a guitar string when its tension is increased?",
+    "options": [
+      "It decreases",
+      "It drops to zero",
+      "It remains unchanged",
+      "It increases"
+    ],
+    "correctIndex": 3,
+    "explanation": "Wave speed on a string scales as √(T/μ), so higher tension raises fundamental frequency and pitch."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the escape velocity from Earth roughly equal to compared to orbital velocity near Earth’s surface?",
+    "options": [
+      "Twice the orbital velocity",
+      "Equal to orbital velocity",
+      "√2 times the orbital velocity",
+      "Half the orbital velocity"
+    ],
+    "correctIndex": 2,
+    "explanation": "Since v_e = √(2GM/R) and v_o = √(GM/R), escape velocity is √2 ≈ 1.414 times low-orbit velocity."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "What is the approximate value of atmospheric pressure expressed as a column height of mercury?",
+    "options": [
+      "380 mm",
+      "1000 mm",
+      "100 mm",
+      "760 mm"
+    ],
+    "correctIndex": 3,
+    "explanation": "Standard atmospheric pressure supports a vertical mercury column of 760 mm (76 cm) at sea level."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Why does a liquid drop slide more slowly when it is cold honey rather than warm water?",
+    "options": [
+      "Honey has lower boiling point",
+      "Honey has weaker gravity",
+      "Honey has higher viscosity",
+      "Honey has lower density"
+    ],
+    "correctIndex": 2,
+    "explanation": "Viscosity measures a fluid’s internal resistance to shear flow; cold honey resists flow much more strongly than water."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which property allows a solid steel sewing needle to float gently on the surface of still water?",
+    "options": [
+      "Thermal expansion",
+      "Surface tension",
+      "Magnetic repulsion",
+      "Osmotic pressure"
+    ],
+    "correctIndex": 1,
+    "explanation": "Water’s surface film behaves like a stretched membrane whose upward tension component supports light needles placed flat."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "According to Hooke’s Law, within the elastic limit, stress is directly proportional to:",
+    "options": [
+      "Velocity",
+      "Strain",
+      "Density",
+      "Pressure squared"
+    ],
+    "correctIndex": 1,
+    "explanation": "The constant of proportionality between stress and strain is the material’s elastic modulus."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which quantity measures the tendency of a body to resist changes in its rotational motion?",
+    "options": [
+      "Linear momentum",
+      "Moment of inertia",
+      "Angular velocity",
+      "Torque"
+    ],
+    "correctIndex": 1,
+    "explanation": "Moment of inertia (I = Σmr²) depends on both mass and how far mass is distributed from the axis of rotation."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Why does a spinning ice skater speed up when pulling their arms inward?",
+    "options": [
+      "Conservation of linear velocity",
+      "Conservation of angular momentum",
+      "Decrease in kinetic energy",
+      "Increase in gravitational pull"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reducing moment of inertia I forces angular velocity ω to increase so that L = Iω remains constant."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which gas law combines Boyle’s, Charles’s, and Avogadro’s laws into PV = nRT?",
+    "options": [
+      "Dalton’s Law",
+      "Snell’s Law",
+      "Pascal’s Law",
+      "Ideal Gas Law"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Ideal Gas Law relates pressure, volume, moles, and absolute temperature via the universal gas constant R."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Why do railroad tracks leave small gaps between consecutive steel rail sections?",
+    "options": [
+      "To prevent electric shocks",
+      "To lower sound levels",
+      "To increase friction under wheels",
+      "To allow for thermal expansion in hot weather"
+    ],
+    "correctIndex": 3,
+    "explanation": "Metals expand when heated; small expansion joints prevent rails from buckling during hot summers."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which type of wave is an electromagnetic wave in vacuum?",
+    "options": [
+      "Torsional sound wave",
+      "Matter wave only",
+      "Transverse wave",
+      "Longitudinal wave"
+    ],
+    "correctIndex": 2,
+    "explanation": "Electric and magnetic fields oscillate perpendicular to each other and to the direction of propagation."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which region of the electromagnetic spectrum has wavelengths shorter than visible light but longer than X-rays?",
+    "options": [
+      "Ultraviolet (UV)",
+      "Radio waves",
+      "Infrared (IR)",
+      "Microwaves"
+    ],
+    "correctIndex": 0,
+    "explanation": "UV radiation sits just above violet in frequency and can cause sunburn and trigger vitamin D synthesis."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "medium",
+    "questionText": "Which region of the electromagnetic spectrum has the highest frequency and photon energy?",
+    "options": [
+      "Gamma rays",
+      "Ultraviolet rays",
+      "X-rays",
+      "Microwaves"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gamma rays originate from nuclear transitions and possess the shortest wavelengths and highest photon energies."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which physicist proposed that all moving matter exhibits wave-like properties with wavelength λ = h/p?",
+    "options": [
+      "Werner Heisenberg",
+      "Louis de Broglie",
+      "Erwin Schrödinger",
+      "Max Born"
+    ],
+    "correctIndex": 1,
+    "explanation": "De Broglie’s matter-wave hypothesis (1924) extended wave-particle duality from photons to electrons and all particles."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "According to Heisenberg’s Uncertainty Principle, which pair of quantities cannot both be measured with arbitrary precision simultaneously?",
+    "options": [
+      "Mass and charge",
+      "Temperature and color",
+      "Position and momentum",
+      "Volume and density"
+    ],
+    "correctIndex": 2,
+    "explanation": "The principle states Δx · Δp ≥ ħ/2 as an intrinsic property of quantum systems, not instrument imperfection."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "In the hydrogen atom’s emission spectrum, which series lies in the visible light region?",
+    "options": [
+      "Balmer series",
+      "Lyman series",
+      "Brackett series",
+      "Paschen series"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Balmer series results from electron transitions ending at principal quantum number n = 2."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which hydrogen spectral series lies entirely in the ultraviolet region?",
+    "options": [
+      "Lyman series",
+      "Pfund series",
+      "Paschen series",
+      "Balmer series"
+    ],
+    "correctIndex": 0,
+    "explanation": "Transitions down to the ground state (n = 1) release high-energy ultraviolet photons forming the Lyman series."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the energy of the ground state (n = 1) of a hydrogen atom in the Bohr model?",
+    "options": [
+      "+13.6 eV",
+      "-3.4 eV",
+      "-13.6 eV",
+      "-1.51 eV"
+    ],
+    "correctIndex": 2,
+    "explanation": "In the Bohr model, E_n = −13.6/n² eV, so 13.6 eV is needed to ionize hydrogen from its ground state."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which effect demonstrates the inelastic scattering of X-rays by electrons, increasing photon wavelength?",
+    "options": [
+      "Photoelectric effect",
+      "Doppler effect",
+      "Compton effect",
+      "Zeeman effect"
+    ],
+    "correctIndex": 2,
+    "explanation": "Compton scattering confirmed that photons carry momentum (p = h/λ) as well as energy."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What does the acronym LASER stand for?",
+    "options": [
+      "Linear Amplification of Scattered Electromagnetic Rays",
+      "Light Absorption by Spontaneous Emission of Radiation",
+      "Light Amplification by Stimulated Emission of Radiation",
+      "Low-Amplitude Stimulated Electron Resonance"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lasers produce coherent, monochromatic, collimated beams via stimulated emission in a population-inverted medium."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Adding a pentavalent impurity like phosphorus to pure silicon creates which type of semiconductor?",
+    "options": [
+      "n-type semiconductor",
+      "Superconductor",
+      "Intrinsic insulator",
+      "p-type semiconductor"
+    ],
+    "correctIndex": 0,
+    "explanation": "Phosphorus donates extra free electrons (negative majority carriers) to the silicon crystal lattice."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Adding a trivalent impurity like boron to pure silicon creates which type of semiconductor?",
+    "options": [
+      "n-type semiconductor",
+      "Ferromagnet",
+      "p-type semiconductor",
+      "Dielectric"
+    ],
+    "correctIndex": 2,
+    "explanation": "Boron leaves vacant electron sites called holes, which act as positive majority carriers."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which type of diode is specifically designed to operate reliably in reverse breakdown as a voltage regulator?",
+    "options": [
+      "Varactor diode",
+      "Light-emitting diode (LED)",
+      "Zener diode",
+      "Photodiode"
+    ],
+    "correctIndex": 2,
+    "explanation": "A Zener diode maintains a nearly constant voltage across its terminals once reverse bias reaches its Zener voltage."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the binding energy equivalent of 1 atomic mass unit (1 u) according to Einstein’s E = mc²?",
+    "options": [
+      "0.511 MeV",
+      "100 GeV",
+      "931.5 MeV",
+      "13.6 eV"
+    ],
+    "correctIndex": 2,
+    "explanation": "Converting 1 u (1.66 × 10⁻²⁷ kg) using E = mc² yields approximately 931.5 mega-electron-volts."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which force binds protons and neutrons together inside an atomic nucleus against electrostatic repulsion?",
+    "options": [
+      "Weak nuclear force",
+      "Gravitational force",
+      "Strong nuclear force",
+      "Van der Waals force"
+    ],
+    "correctIndex": 2,
+    "explanation": "The strong force acts over femtometer distances to overcome proton-proton repulsion inside the nucleus."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which nuclear reaction powers the Sun and most main-sequence stars?",
+    "options": [
+      "Nuclear fusion of hydrogen into helium",
+      "Beta-minus decay of carbon",
+      "Nuclear fission of uranium",
+      "Chemical combustion of hydrogen"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under extreme core heat and pressure, protons fuse via the proton-proton chain to form helium, releasing vast energy."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "In a nuclear reactor, which materials are commonly used as control rods to absorb excess neutrons?",
+    "options": [
+      "Boron or cadmium",
+      "Copper or aluminum",
+      "Uranium or plutonium",
+      "Graphite or heavy water"
+    ],
+    "correctIndex": 0,
+    "explanation": "Control rods containing neutron-absorbing isotopes like boron-10 or cadmium regulate the fission chain reaction rate."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "If a radioactive sample has a half-life of 10 days, what fraction remains undecayed after 30 days?",
+    "options": [
+      "1/3",
+      "1/6",
+      "1/8",
+      "1/4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Three half-lives elapse in 30 days, leaving (1/2)³ = 1/8 of the original radioactive nuclei."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which particle is emitted alongside a positron during beta-plus (β⁺) radioactive decay?",
+    "options": [
+      "Alpha particle",
+      "Deuteron",
+      "Antineutrino",
+      "Electron neutrino"
+    ],
+    "correctIndex": 3,
+    "explanation": "A proton converts into a neutron, emitting a positron and an electron neutrino to conserve lepton number and energy."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the maximum mass of a stable white dwarf star, known as the Chandrasekhar limit?",
+    "options": [
+      "About 10 solar masses",
+      "About 1.4 solar masses",
+      "About 3.8 solar masses",
+      "About 0.5 solar masses"
+    ],
+    "correctIndex": 1,
+    "explanation": "Above ~1.4 M_sun, electron degeneracy pressure cannot halt gravitational collapse, triggering a supernova or neutron star."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which equation did Maxwell add to Ampere’s Law to predict the existence of electromagnetic waves?",
+    "options": [
+      "Displacement current term",
+      "Gravitational coupling term",
+      "Coriolis term",
+      "Ohmic leakage term"
+    ],
+    "correctIndex": 0,
+    "explanation": "Maxwell recognized that a time-varying electric flux produces a magnetic field, expressed as the displacement current."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "At Brewster’s angle of incidence for light reflecting off a transparent dielectric, what is the reflected beam?",
+    "options": [
+      "Completely unpolarized",
+      "Circularly polarized",
+      "Completely absorbed",
+      "Completely plane-polarized"
+    ],
+    "correctIndex": 3,
+    "explanation": "At Brewster’s angle (tan θ_B = n₂/n₁), the reflected and refracted rays are perpendicular and reflected light is fully polarized perpendicular to the plane of incidence."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "According to Malus’s Law, when plane-polarized light of intensity I₀ passes through an analyzer at angle θ, the transmitted intensity is:",
+    "options": [
+      "I₀ cos θ",
+      "I₀ / cos θ",
+      "I₀ sin²θ",
+      "I₀ cos²θ"
+    ],
+    "correctIndex": 3,
+    "explanation": "Malus’s Law shows intensity drops to zero when the polarizer and analyzer axes are crossed at 90°."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "In Young’s double-slit experiment, how does fringe width β change if the slit separation d is halved?",
+    "options": [
+      "It doubles",
+      "It halves",
+      "It stays unchanged",
+      "It quadruples"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fringe width β = λD/d is inversely proportional to slit separation d."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which criterion defines the minimum angular separation at which a circular optical aperture can just resolve two point sources?",
+    "options": [
+      "Rayleigh criterion",
+      "Huygens’ principle",
+      "Bragg’s law",
+      "Snell’s law"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rayleigh’s criterion gives θ ≈ 1.22 λ/D, meaning larger apertures yield sharper resolution."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the SI unit of magnetic permeability of free space (μ₀)?",
+    "options": [
+      "Weber-meter (Wb·m)",
+      "Farad per meter (F/m)",
+      "Tesla per ampere (T/A)",
+      "Henry per meter (H/m)"
+    ],
+    "correctIndex": 3,
+    "explanation": "μ₀ ≈ 4π × 10⁻⁷ H/m (equivalently N/A² or T·m/A)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the relationship between the speed of light in vacuum (c), permittivity (ε₀), and permeability (μ₀)?",
+    "options": [
+      "c = 1 / √(μ₀ε₀)",
+      "c = μ₀ / ε₀",
+      "c = ε₀ / μ₀",
+      "c = √(μ₀ε₀)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Maxwell’s equations directly yield the electromagnetic wave speed c = 1/√(μ₀ε₀) ≈ 3 × 10⁸ m/s."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the resonant angular frequency (ω₀) of a series LCR circuit?",
+    "options": [
+      "1 / √(LC)",
+      "√(LC)",
+      "1 / (RC)",
+      "R / L"
+    ],
+    "correctIndex": 0,
+    "explanation": "At ω₀ = 1/√(LC), inductive and capacitive reactances cancel (X_L = X_C), minimizing impedance to R."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the power factor of a purely inductive or purely capacitive AC circuit?",
+    "options": [
+      "Zero",
+      "0.5",
+      "One",
+      "√2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Current and voltage are 90° out of phase in ideal inductors or capacitors, so cos 90° = 0 and average real power is zero."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the relation between the root-mean-square (RMS) value and peak value (V₀) of a sinusoidal AC voltage?",
+    "options": [
+      "V_rms = V₀ / √2",
+      "V_rms = V₀ × √2",
+      "V_rms = V₀ / π",
+      "V_rms = V₀ / 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "For a pure sine wave, V_rms ≈ 0.707 V₀ delivers the same heating power as an equal DC voltage."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which phenomenon causes a transverse voltage to develop across a current-carrying conductor placed perpendicular to a magnetic field?",
+    "options": [
+      "Seebeck effect",
+      "Meissner effect",
+      "Hall effect",
+      "Peltier effect"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Lorentz force pushes charge carriers to one side of the conductor, creating a measurable Hall voltage."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the complete expulsion of magnetic flux from the interior of a superconductor cooled below its critical temperature called?",
+    "options": [
+      "Kerr effect",
+      "Meissner effect",
+      "Hall effect",
+      "Faraday effect"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Meissner effect makes superconductors perfect diamagnets, enabling magnetic levitation."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which bridge circuit is widely used to measure an unknown electrical resistance accurately by achieving a null balance?",
+    "options": [
+      "Schering bridge",
+      "Maxwell-Wien bridge",
+      "Wien oscillator",
+      "Wheatstone bridge"
+    ],
+    "correctIndex": 3,
+    "explanation": "At balance (zero galvanometer current), the ratio of resistances on opposite arms equals one another (R₁/R₂ = R₃/R₄)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which device measures the EMF of a cell accurately without drawing any current from it at balance?",
+    "options": [
+      "Ohmmeter",
+      "Wattmeter",
+      "Potentiometer",
+      "Ammeter"
+    ],
+    "correctIndex": 2,
+    "explanation": "A potentiometer uses a null-deflection balance point, so it avoids voltage drop due to the cell’s internal resistance."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the SI unit of electrical permittivity of free space (ε₀)?",
+    "options": [
+      "Henry per meter (H/m)",
+      "Ohm per meter (Ω/m)",
+      "Farad per meter (F/m)",
+      "Coulomb per volt (C/V)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Capacitance scales as ε₀A/d, giving ε₀ ≈ 8.854 × 10⁻¹² F/m."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the electric field inside a hollow spherical conductor carrying static charge in electrostatic equilibrium?",
+    "options": [
+      "Zero",
+      "Proportional to radius",
+      "Uniform and nonzero",
+      "Infinite at the center"
+    ],
+    "correctIndex": 0,
+    "explanation": "All excess static charge resides on the outer surface; by Gauss’s Law, the enclosed charge inside is zero."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which law is used to calculate the magnetic field generated by a steady electric current segment?",
+    "options": [
+      "Kirchhoff’s Voltage Law",
+      "Gauss’s Law for Electricity",
+      "Biot–Savart Law",
+      "Stefan–Boltzmann Law"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Biot–Savart Law integrates current elements to find the magnetic field contribution dB at a given point."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the magnitude of the Lorentz force on a charge q moving with velocity v parallel to a uniform magnetic field B?",
+    "options": [
+      "qvB / 2",
+      "qvB",
+      "Zero",
+      "qB / v"
+    ],
+    "correctIndex": 2,
+    "explanation": "Magnetic force F = qvB sin θ vanishes when θ = 0° or 180° because sin θ = 0."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the moment of inertia of a uniform solid sphere of mass M and radius R about its diameter?",
+    "options": [
+      "(1/2) MR²",
+      "MR²",
+      "(2/3) MR²",
+      "(2/5) MR²"
+    ],
+    "correctIndex": 3,
+    "explanation": "A solid sphere has more mass closer to its axis than a hollow shell ((2/3)MR²), giving I = (2/5)MR²."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the moment of inertia of a uniform hollow spherical shell of mass M and radius R about its diameter?",
+    "options": [
+      "(1/2) MR²",
+      "(2/5) MR²",
+      "(1/12) MR²",
+      "(2/3) MR²"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because all mass lies on the outer surface at distance R, a thin spherical shell has I = (2/3)MR²."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the ratio of lateral strain to longitudinal strain within a material’s elastic limit called?",
+    "options": [
+      "Young’s modulus",
+      "Bulk modulus",
+      "Shear modulus",
+      "Poisson’s ratio"
+    ],
+    "correctIndex": 3,
+    "explanation": "Poisson’s ratio quantifies how much a stretched material narrows transversely (typically ~0.2–0.5 for common solids)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which elastic modulus measures a fluid’s or solid’s resistance to uniform compression from all sides?",
+    "options": [
+      "Bulk modulus",
+      "Flexural modulus",
+      "Rigidity modulus",
+      "Young’s modulus"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bulk modulus is defined as the ratio of volumetric stress (pressure change) to fractional volume strain."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the maximum theoretical efficiency of a Carnot heat engine operating between reservoirs at 600 K and 300 K?",
+    "options": [
+      "25%",
+      "100%",
+      "75%",
+      "50%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Carnot efficiency η = 1 − T_cold/T_hot = 1 − 300/600 = 0.5, or 50%."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "In which thermodynamic process does a gas expand or compress with zero heat exchange with its surroundings?",
+    "options": [
+      "Adiabatic process",
+      "Isochoric process",
+      "Isothermal process",
+      "Isobaric process"
+    ],
+    "correctIndex": 0,
+    "explanation": "During an adiabatic process (Q = 0), work done comes directly at the expense of internal energy, satisfying PV^γ = constant."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "In which thermodynamic process does the volume of a gas remain constant?",
+    "options": [
+      "Isochoric process",
+      "Isothermal process",
+      "Adiabatic process",
+      "Isobaric process"
+    ],
+    "correctIndex": 0,
+    "explanation": "With constant volume (ΔV = 0), no boundary work (PΔV) is done, so Q = ΔU."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which law states that the wavelength of peak blackbody radiation emission is inversely proportional to absolute temperature?",
+    "options": [
+      "Wien’s Displacement Law",
+      "Newton’s Law of Cooling",
+      "Stefan–Boltzmann Law",
+      "Planck’s Quantum Law"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wien’s law gives λ_max · T = b ≈ 2.898 × 10⁻³ m·K, explaining why hotter stars glow blue-white."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the dimensionless number used in fluid mechanics to predict whether flow is laminar or turbulent?",
+    "options": [
+      "Avogadro number",
+      "Mach number",
+      "Prandtl number",
+      "Reynolds number"
+    ],
+    "correctIndex": 3,
+    "explanation": "Low Reynolds numbers indicate smooth laminar flow, while high values signify chaotic turbulent flow."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "According to Stokes’ Law, the viscous drag force on a small sphere of radius r moving at speed v in fluid of viscosity η is:",
+    "options": [
+      "πηrv²",
+      "2πηrv",
+      "4πηr²v",
+      "6πηrv"
+    ],
+    "correctIndex": 3,
+    "explanation": "Balancing Stokes’ drag against net gravity and buoyancy determines the sphere’s terminal velocity."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the total mechanical energy of a simple harmonic oscillator of mass m, angular frequency ω, and amplitude A?",
+    "options": [
+      "(1/2) mωA²",
+      "mω²A",
+      "(1/2) mω²A²",
+      "mωA"
+    ],
+    "correctIndex": 2,
+    "explanation": "Energy oscillates between kinetic and potential forms while their sum remains constant at ½kA² = ½mω²A²."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "At what position in simple harmonic motion is the acceleration of the particle maximum in magnitude?",
+    "options": [
+      "At the extreme positions",
+      "At half the amplitude",
+      "Halfway in phase",
+      "At the mean equilibrium position"
+    ],
+    "correctIndex": 0,
+    "explanation": "Since a = −ω²x, acceleration magnitude peaks at x = ±A, where velocity momentarily reaches zero."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the dimensional formula of the universal gravitational constant (G)?",
+    "options": [
+      "[ML²T⁻²]",
+      "[M⁻¹L²T⁻³]",
+      "[M⁻¹L³T⁻²]",
+      "[ML⁻¹T⁻²]"
+    ],
+    "correctIndex": 2,
+    "explanation": "From G = Fr²/(m₁m₂), substituting [MLT⁻²][L²]/[M²] yields [M⁻¹L³T⁻²]."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the dimensional formula of Planck’s constant (h)?",
+    "options": [
+      "[MLT⁻¹]",
+      "[ML²T⁻¹]",
+      "[ML²T⁻²]",
+      "[ML⁻¹T⁻²]"
+    ],
+    "correctIndex": 1,
+    "explanation": "From h = E/f, dividing energy [ML²T⁻²] by frequency [T⁻¹] gives [ML²T⁻¹], the same as angular momentum."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the dimensional formula of pressure?",
+    "options": [
+      "[ML⁻¹T⁻²]",
+      "[ML⁻¹T⁻¹]",
+      "[ML²T⁻²]",
+      "[MLT⁻²]"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pressure equals force divided by area: [MLT⁻²]/[L²] = [ML⁻¹T⁻²]."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "In a transistor, which region is made very thin and lightly doped so most charge carriers pass through to the collector?",
+    "options": [
+      "Collector",
+      "Emitter",
+      "Base",
+      "Drain"
+    ],
+    "correctIndex": 2,
+    "explanation": "A thin, lightly doped base minimizes recombination losses and enables high current gain."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which logic gate outputs 1 only when both of its inputs are 1?",
+    "options": [
+      "NAND gate",
+      "AND gate",
+      "XOR gate",
+      "OR gate"
+    ],
+    "correctIndex": 1,
+    "explanation": "An AND gate performs logical conjunction, yielding a high output exclusively when all inputs are high."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which logic gate outputs 1 when an odd number of its inputs are 1 (i.e. inputs differ for a 2-input gate)?",
+    "options": [
+      "NOR gate",
+      "AND gate",
+      "XNOR gate",
+      "XOR gate"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Exclusive-OR (XOR) gate produces a high output when inputs are unequal."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which theorem allows calculating the moment of inertia about any axis parallel to an axis passing through the center of mass?",
+    "options": [
+      "Parallel axis theorem",
+      "Work-energy theorem",
+      "Perpendicular axis theorem",
+      "Bernoulli’s theorem"
+    ],
+    "correctIndex": 0,
+    "explanation": "It states I = I_cm + Md², where d is the perpendicular distance between the two parallel axes."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which nuclear reaction is triggered in tokamak reactors using deuterium and tritium to aim for clean fusion power?",
+    "options": [
+      "H + O → H₂O",
+      "D + T → He-4 + neutron",
+      "U-235 + n → Ba + Kr + 3n",
+      "C-14 → N-14 + e⁻"
+    ],
+    "correctIndex": 1,
+    "explanation": "Deuterium-tritium fusion has the highest reaction cross-section at achievable plasma temperatures (~17.6 MeV per event)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "Which radiation law correctly eliminated the classical “ultraviolet catastrophe” by quantizing oscillator energies as E = nhν?",
+    "options": [
+      "Planck’s radiation law",
+      "Rayleigh–Jeans law",
+      "Wien’s approximation",
+      "Dulong–Petit law"
+    ],
+    "correctIndex": 0,
+    "explanation": "Max Planck’s 1900 quantization hypothesis solved the blackbody spectrum discrepancy and launched quantum theory."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the work function of a metal in the photoelectric effect?",
+    "options": [
+      "Electrical resistance at absolute zero",
+      "Minimum energy required to liberate an electron from the surface",
+      "Energy of an incident photon",
+      "Maximum kinetic energy of an emitted electron"
+    ],
+    "correctIndex": 1,
+    "explanation": "If incident photon energy hν is below the work function φ, no electrons are emitted regardless of light intensity."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "In Einstein’s photoelectric equation, the maximum kinetic energy of emitted photoelectrons depends on:",
+    "options": [
+      "Temperature of the air gap",
+      "Duration of light exposure",
+      "Intensity of incident light only",
+      "Frequency of incident light and work function"
+    ],
+    "correctIndex": 3,
+    "explanation": "Intensity determines the number of emitted electrons per second, whereas frequency sets their maximum kinetic energy (K_max = hν − φ)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "What is the ratio of the speed of sound in a monatomic ideal gas to its molecular RMS speed proportional to?",
+    "options": [
+      "3 / γ",
+      "γ / 3",
+      "√(γ / 3)",
+      "√(3γ)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Laplace’s formula v_sound = √(γRT/M) and v_rms = √(3RT/M) yield v_sound/v_rms = √(γ/3)."
+  },
+  {
+    "topicId": "sci-physics",
+    "difficulty": "hard",
+    "questionText": "According to the Third Law of Thermodynamics, what happens to the entropy of a perfect crystalline substance as temperature approaches 0 K?",
+    "options": [
+      "It stays equal to 300 K value",
+      "It becomes infinite",
+      "It approaches zero",
+      "It equals the universal gas constant"
+    ],
+    "correctIndex": 2,
+    "explanation": "At absolute zero, a pure perfect crystal has only one accessible microstate (S = k_B ln 1 = 0)."
+  }
+]

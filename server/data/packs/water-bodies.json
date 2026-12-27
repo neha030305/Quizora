@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is the smallest and shallowest of Earth's five major oceans?",
+    "options": [
+      "Arctic Ocean",
+      "Southern Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Arctic Ocean is the smallest and shallowest major ocean, centered around the North Pole and covering roughly 14 million sq km."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which ocean is shaped roughly like the letter \"S\" and separates the Americas from Europe and Africa?",
+    "options": [
+      "Southern Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Atlantic Ocean forms an S-shaped basin stretching from the Arctic to the Southern Ocean between the Americas and Afro-Eurasia."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "What is the approximate average salinity of normal open ocean water?",
+    "options": [
+      "15 parts per thousand",
+      "35 parts per thousand",
+      "5 parts per thousand",
+      "55 parts per thousand"
+    ],
+    "correctIndex": 1,
+    "explanation": "Open ocean water averages about 35 grams of dissolved salts per kilogram of seawater, or 35‰ (3.5%)."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which warm ocean current originates in the Gulf of Mexico and helps moderate the climate of Western Europe?",
+    "options": [
+      "Canary Current",
+      "Labrador Current",
+      "Gulf Stream",
+      "Benguela Current"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Gulf Stream carries warm tropical water northward along the US East Coast and feeds the North Atlantic Drift, keeping Western Europe relatively mild."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Where is the Great Barrier Reef, the world's largest coral reef system, located?",
+    "options": [
+      "Red Sea off Egypt",
+      "Coral Sea off Queensland, Australia",
+      "Andaman Sea off Myanmar",
+      "Caribbean Sea off Belize"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stretching over 2,300 km, the Great Barrier Reef lies in the Coral Sea off the northeast coast of Queensland, Australia."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which bay in Canada is famous for experiencing the highest tidal range in the world?",
+    "options": [
+      "Bay of Biscay",
+      "San Francisco Bay",
+      "Hudson Bay",
+      "Bay of Fundy"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Bay of Fundy, between New Brunswick and Nova Scotia, sees tidal ranges reaching about 16 meters due to funneling and tidal resonance."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "What is the deepest known point on Earth, located in the Mariana Trench?",
+    "options": [
+      "Milwaukee Deep",
+      "Challenger Deep",
+      "Java Deep",
+      "Molloy Deep"
+    ],
+    "correctIndex": 1,
+    "explanation": "Challenger Deep sits at the southern end of the Mariana Trench in the western Pacific Ocean at a depth of roughly 10,925–10,994 meters."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which ocean trench contains the deepest point of the Atlantic Ocean, known as the Milwaukee Deep?",
+    "options": [
+      "Puerto Rico Trench",
+      "Romanche Trench",
+      "South Sandwich Trench",
+      "Cayman Trench"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Puerto Rico Trench reaches its maximum depth of about 8,376 meters at the Milwaukee Deep, just north of Puerto Rico."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "What is the deepest trench in the Indian Ocean, situated south of Indonesia?",
+    "options": [
+      "Java (Sunda) Trench",
+      "Diamantina Trench",
+      "Makran Trench",
+      "Chagos Trench"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Java (or Sunda) Trench extends along the southern edge of Sumatra and Java and reaches depths exceeding 7,180 meters."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which is the deepest known point of the Arctic Ocean?",
+    "options": [
+      "Horizon Deep",
+      "Litke Deep",
+      "Sirena Deep",
+      "Molloy Deep"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located in the Fram Strait between Greenland and Svalbard, the Molloy Deep (Molloy Hole) plunges to about 5,551 meters."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which oceanic trench marks the deepest point of the Southern Ocean?",
+    "options": [
+      "Tonga Trench",
+      "South Sandwich Trench",
+      "Peru-Chile Trench",
+      "Kermadec Trench"
+    ],
+    "correctIndex": 1,
+    "explanation": "The South Sandwich Trench reaches about 7,432 meters in the Southern Ocean and is uniquely a sub-zero hadal zone."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which cold ocean current flows northward along the western coast of South America and contributes to the aridity of the Atacama Desert?",
+    "options": [
+      "Humboldt (Peru) Current",
+      "East Australian Current",
+      "Brazil Current",
+      "Kuroshio Current"
+    ],
+    "correctIndex": 0,
+    "explanation": "The cold, nutrient-rich Humboldt Current reduces evaporation along coastal Chile and Peru, producing the Atacama Desert while supporting major fisheries."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which warm western boundary current flows northeastward past Japan in the North Pacific Ocean?",
+    "options": [
+      "Oyashio Current",
+      "Alaska Current",
+      "Kuroshio Current",
+      "California Current"
+    ],
+    "correctIndex": 2,
+    "explanation": "Often called the \"Black Stream\" for its deep blue color, the Kuroshio Current carries warm equatorial water past Taiwan and eastern Japan."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which cold current flows southward past Newfoundland, bringing icebergs and dense fog where it meets the Gulf Stream?",
+    "options": [
+      "Agulhas Current",
+      "Labrador Current",
+      "North Equatorial Current",
+      "Florida Current"
+    ],
+    "correctIndex": 1,
+    "explanation": "The icy Labrador Current collides with the warm Gulf Stream off the Grand Banks of Newfoundland, generating heavy fog and rich fishing grounds."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which ocean current is a cold current flowing along the southwestern coast of Africa near the Namib Desert?",
+    "options": [
+      "Agulhas Current",
+      "Benguela Current",
+      "Guinea Current",
+      "Mozambique Current"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Benguela Current travels northward from the South Atlantic along Namibia and South Africa, keeping coastal air cool and dry."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which astronomical alignment produces spring tides, characterized by the highest high tides and lowest low tides?",
+    "options": [
+      "New moon and full moon (syzygy)",
+      "First and third quarter moons",
+      "Summer and winter solstices",
+      "Solar aphelion only"
+    ],
+    "correctIndex": 0,
+    "explanation": "During new and full moons, the Sun, Earth, and Moon align so their gravitational pulls reinforce each other, creating spring tides."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which ring-shaped coral reef structure typically encloses a central lagoon?",
+    "options": [
+      "Atoll",
+      "Continental shelf",
+      "Fringing reef",
+      "Guyot"
+    ],
+    "correctIndex": 0,
+    "explanation": "An atoll forms as a coral reef grows around a volcanic island that gradually subsides beneath the sea surface, leaving a ring surrounding a lagoon."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which underwater mountain system is the longest mountain chain on Earth, with Iceland rising above sea level along its crest?",
+    "options": [
+      "Ninety East Ridge",
+      "Lomonosov Ridge",
+      "Carlsberg Ridge",
+      "Mid-Atlantic Ridge"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Mid-Atlantic Ridge runs down the center of the Atlantic as a divergent plate boundary, emerging above water at volcanic Iceland."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which natural water body in Ethiopia's Danakil Depression is widely recognized as Earth's most saline surface water body (~43% salinity)?",
+    "options": [
+      "Lake Van",
+      "Lake Assal",
+      "Gaet'ale Pond",
+      "Great Salt Lake"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fed by volcanic thermal springs rich in calcium and magnesium chlorides, Gaet'ale Pond has a measured salinity around 43.3%, surpassing the Dead Sea."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which ocean basin is home to the \"Ring of Fire,\" containing the majority of the world's oceanic trenches and active volcanoes?",
+    "options": [
+      "Atlantic Ocean",
+      "Pacific Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "correctIndex": 1,
+    "explanation": "Subduction zones ringing the Pacific Ocean create deep trenches such as the Mariana, Tonga, and Japan trenches alongside volcanic arcs."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "What is the term for a flat-topped underwater volcanic mountain (seamount) eroded by wave action before subsiding?",
+    "options": [
+      "Tombolo",
+      "Guyot",
+      "Fjord",
+      "Abyssal plain"
+    ],
+    "correctIndex": 1,
+    "explanation": "Guyots (tablemounts) began as volcanic islands flattened at sea level by waves and later sank deep beneath the ocean floor."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which warm Indian Ocean current flows swiftly southward along the east coast of South Africa?",
+    "options": [
+      "Somali Current",
+      "Agulhas Current",
+      "West Australian Current",
+      "South Equatorial Atlantic Current"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Agulhas Current is one of the strongest western boundary currents, transporting warm water southward along southern Africa before retroflecting."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "What phenomenon causes cold, nutrient-rich deep water to rise to the ocean surface along coasts such as Peru and California?",
+    "options": [
+      "Halocline inversion",
+      "Storm surge",
+      "Downwelling",
+      "Upwelling"
+    ],
+    "correctIndex": 3,
+    "explanation": "Prevailing winds push surface water offshore (via Ekman transport), drawing cold, nutrient-laden water upward to fuel marine food webs."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "In oceanography, what is the steep transition zone where seawater temperature decreases rapidly with depth?",
+    "options": [
+      "Halocline",
+      "Pycnocline",
+      "Thermocline",
+      "Photocline"
+    ],
+    "correctIndex": 2,
+    "explanation": "The thermocline separates the warm, wind-mixed surface layer from the cold deep ocean below; halocline tracks salinity and pycnocline tracks density."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which submarine ridge in the eastern Indian Ocean runs almost straight along the 90°E meridian for roughly 5,000 km?",
+    "options": [
+      "Reykjanes Ridge",
+      "Chagos-Laccadive Ridge",
+      "Walvis Ridge",
+      "Ninety East Ridge"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Ninety East Ridge is a massive aseismic volcanic chain formed as the Indian Plate drifted northward over the Kerguelen hotspot."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is the largest bay in the world by surface area?",
+    "options": [
+      "Baffin Bay",
+      "Bay of Bengal",
+      "Bay of Biscay",
+      "Hudson Bay"
+    ],
+    "correctIndex": 1,
+    "explanation": "Covering roughly 2.17 million sq km in the northeastern Indian Ocean, the Bay of Bengal is Earth's largest bay."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is the largest gulf in the world by surface area?",
+    "options": [
+      "Persian Gulf",
+      "Gulf of Aden",
+      "Gulf of Guinea",
+      "Gulf of Mexico"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bounded by the United States, Mexico, and Cuba, the Gulf of Mexico spans about 1.55 million sq km, making it the world's largest gulf."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which sea separates the Arabian Peninsula from northeastern Africa?",
+    "options": [
+      "Black Sea",
+      "Red Sea",
+      "Aegean Sea",
+      "Arabian Sea"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Red Sea is a narrow seawater inlet of the Indian Ocean lying between Africa and the Arabian Peninsula."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which sea is uniquely bounded solely by ocean currents and has no land boundaries?",
+    "options": [
+      "Coral Sea",
+      "Tasman Sea",
+      "Weddell Sea",
+      "Sargasso Sea"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located in the North Atlantic gyre and bordered by the Gulf Stream, North Atlantic, Canary, and North Equatorial currents, the Sargasso Sea has no shoreline."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which large inland bay in northeastern Canada is named after an English explorer who sought the Northwest Passage?",
+    "options": [
+      "Hudson Bay",
+      "Chesapeake Bay",
+      "Ungava Bay",
+      "James Bay"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hudson Bay is named after Henry Hudson, who explored its waters in 1610 while searching for a northern route to Asia."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which two gulfs indent the coastline of Gujarat on India's western seaboard?",
+    "options": [
+      "Gulf of Kutch and Gulf of Khambhat",
+      "Gulf of Oman and Gulf of Aden",
+      "Gulf of Martaban and Gulf of Thailand",
+      "Gulf of Mannar and Palk Bay"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Kathiawar Peninsula separates the Gulf of Kutch to the north from the Gulf of Khambhat (Cambay) to the south."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which sea lies between Australia and New Zealand?",
+    "options": [
+      "Timor Sea",
+      "Arafura Sea",
+      "Tasman Sea",
+      "Coral Sea"
+    ],
+    "correctIndex": 2,
+    "explanation": "Named after Dutch explorer Abel Tasman, the Tasman Sea is a marginal sea of the South Pacific separating Australia and New Zealand."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "How many countries share a coastline with the Caspian Sea, the world's largest enclosed inland body of water?",
+    "options": [
+      "Five",
+      "Six",
+      "Four",
+      "Seven"
+    ],
+    "correctIndex": 0,
+    "explanation": "Five nations border the Caspian Sea: Russia, Kazakhstan, Turkmenistan, Iran, and Azerbaijan."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which sea in northern Europe has unusually low (brackish) salinity due to heavy river inflow and limited connection to the ocean?",
+    "options": [
+      "Red Sea",
+      "Mediterranean Sea",
+      "Baltic Sea",
+      "Adriatic Sea"
+    ],
+    "correctIndex": 2,
+    "explanation": "Freshwater input from numerous rivers and narrow straits connecting to the North Sea keep the Baltic Sea far less saline than open oceans."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which is the shallowest sea in the world, connected to the Black Sea via the Kerch Strait?",
+    "options": [
+      "Sea of Azov",
+      "White Sea",
+      "Baltic Sea",
+      "Yellow Sea"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Sea of Azov has an average depth of only about 7 meters and a maximum depth around 14 meters."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which sea lies between the Italian Peninsula and the Balkan Peninsula?",
+    "options": [
+      "Adriatic Sea",
+      "Ligurian Sea",
+      "Ionian Sea",
+      "Tyrrhenian Sea"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Adriatic Sea is the northernmost arm of the Mediterranean Sea separating Italy from Croatia, Montenegro, and Albania."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which gulf separates mainland Mexico from the Baja California Peninsula?",
+    "options": [
+      "Gulf of Campeche",
+      "Gulf of California (Sea of Cortez)",
+      "Gulf of Tehuantepec",
+      "Gulf of Fonseca"
+    ],
+    "correctIndex": 1,
+    "explanation": "Also known as the Sea of Cortez, the Gulf of California is a biodiverse marginal sea of the Pacific Ocean."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which sea lies between the Korean Peninsula and mainland China, named for the silt discharged by rivers like the Huang He?",
+    "options": [
+      "Sea of Japan",
+      "Sea of Okhotsk",
+      "East China Sea",
+      "Yellow Sea"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sand particles from Gobi Desert dust storms and silt from the Yellow River give the Yellow Sea its distinctive tint."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which is the second-largest brackish water lagoon in India, separated from the Bay of Bengal by Sriharikota barrier island?",
+    "options": [
+      "Ashtamudi Lake",
+      "Chilika Lake",
+      "Pulicat Lake",
+      "Vembanad Lake"
+    ],
+    "correctIndex": 2,
+    "explanation": "Straddling Andhra Pradesh and Tamil Nadu, Pulicat Lagoon is shielded from the Bay of Bengal by Sriharikota, home to ISRO's launch center."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which body of water separates southern India from Sri Lanka to the southwest of Adam's Bridge (Rama Setu)?",
+    "options": [
+      "Gulf of Martaban",
+      "Gulf of Kutch",
+      "Gulf of Khambhat",
+      "Gulf of Mannar"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Gulf of Mannar lies south of Rama Setu and is renowned for its marine biosphere reserve, while Palk Bay lies to its north."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which six countries share a shoreline along the Black Sea?",
+    "options": [
+      "Ukraine, Russia, Armenia, Turkey, Greece, Bulgaria",
+      "Ukraine, Belarus, Georgia, Turkey, Bulgaria, Romania",
+      "Russia, Kazakhstan, Georgia, Turkey, Bulgaria, Romania",
+      "Ukraine, Russia, Georgia, Turkey, Bulgaria, Romania"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Black Sea is ringed clockwise by Ukraine, Russia, Georgia, Turkey, Bulgaria, and Romania."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which sea receives no permanent rivers and has very high salinity (~36–41‰) due to intense evaporation in an arid climate?",
+    "options": [
+      "Black Sea",
+      "Baltic Sea",
+      "South China Sea",
+      "Red Sea"
+    ],
+    "correctIndex": 3,
+    "explanation": "Surrounded by deserts with minimal rainfall and no perennial rivers entering it, the Red Sea is among the saltiest open seas on Earth."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which small inland sea connects the Bosphorus Strait to the Dardanelles Strait in northwestern Turkey?",
+    "options": [
+      "Sea of Marmara",
+      "Levantine Sea",
+      "Aegean Sea",
+      "Ionian Sea"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lying entirely within Turkey, the Sea of Marmara links the Black Sea (via the Bosphorus) to the Aegean Sea (via the Dardanelles)."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which sea lies between the island of Crete and the Greek/Turkish mainlands?",
+    "options": [
+      "Aegean Sea",
+      "Ligurian Sea",
+      "Adriatic Sea",
+      "Black Sea"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Aegean Sea is an elongated embayment of the Mediterranean between Greece and Anatolia, dotted with thousands of islands."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which sea off northeastern Russia is separated from the Pacific Ocean by the Kamchatka Peninsula and the Kuril Islands?",
+    "options": [
+      "Sea of Okhotsk",
+      "Bering Sea",
+      "Laptev Sea",
+      "Barents Sea"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Sea of Okhotsk is a cold marginal sea of the western Pacific bordered by Siberia, Kamchatka, Sakhalin, and the Kuril archipelago."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which large brackish bay/lake in Venezuela connects to the Gulf of Venezuela and is famous for persistent lightning storms?",
+    "options": [
+      "Lake Maracaibo",
+      "Lake Titicaca",
+      "Laguna Merin",
+      "Lake Poopo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lake Maracaibo is a tidal estuarine bay hosting the frequent atmospheric phenomenon known as Catatumbo lightning."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which Arctic marginal sea lies directly north of Norway and European Russia and remains partly ice-free due to the North Atlantic Current?",
+    "options": [
+      "Laptev Sea",
+      "Kara Sea",
+      "Barents Sea",
+      "East Siberian Sea"
+    ],
+    "correctIndex": 2,
+    "explanation": "Warm Atlantic inflow keeps the southwestern Barents Sea, including the port of Murmansk, ice-free year-round despite its high latitude."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which river carries the largest volume of water (discharge) of any river in the world?",
+    "options": [
+      "Nile River",
+      "Amazon River",
+      "Congo River",
+      "Yangtze River"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Amazon discharges roughly 209,000 cubic meters of water per second into the Atlantic Ocean—more than the next seven largest rivers combined."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is the longest river in Asia?",
+    "options": [
+      "Yangtze (Chang Jiang)",
+      "Mekong River",
+      "Indus River",
+      "Yellow River (Huang He)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Flowing roughly 6,300 km from the Tibetan Plateau to the East China Sea near Shanghai, the Yangtze is Asia's longest river."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is the longest river in Europe?",
+    "options": [
+      "Volga River",
+      "Rhine River",
+      "Danube River",
+      "Dnieper River"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Volga flows about 3,530 km through central Russia before emptying into the Caspian Sea, Europe's largest river by both length and discharge."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which Chinese river is historically nicknamed \"China's Sorrow\" due to devastating floods?",
+    "options": [
+      "Yangtze River",
+      "Amur River",
+      "Pearl River",
+      "Yellow River (Huang He)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Carrying heavy loess silt that raises its riverbed, the Yellow River has caused catastrophic floods throughout Chinese history."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "London stands on the banks of which river?",
+    "options": [
+      "River Clyde",
+      "River Severn",
+      "River Thames",
+      "River Seine"
+    ],
+    "correctIndex": 2,
+    "explanation": "The River Thames flows eastward through southern England and London before emptying into the North Sea."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Paris is situated along which major French river?",
+    "options": [
+      "Loire River",
+      "Rhone River",
+      "River Seine",
+      "Garonne River"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Seine winds through Paris and Normandy before discharging into the English Channel at Le Havre."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which river flows through the heart of Rome?",
+    "options": [
+      "Tiber River",
+      "Arno River",
+      "Danube River",
+      "Po River"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Tiber rises in the Apennine Mountains and passes through Rome on its way to the Tyrrhenian Sea."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which river is the longest in Australia?",
+    "options": [
+      "Fitzroy River",
+      "Swan River",
+      "Darling River",
+      "Murray River"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rising in the Australian Alps, the Murray flows roughly 2,508 km to the Indian Ocean; together with the Darling it forms Australia's largest river basin."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Into which sea does the Nile River empty after forming a broad delta in Egypt?",
+    "options": [
+      "Red Sea",
+      "Black Sea",
+      "Arabian Sea",
+      "Mediterranean Sea"
+    ],
+    "correctIndex": 3,
+    "explanation": "After flowing northward across northeastern Africa, the Nile splits into the Rosetta and Damietta branches to empty into the Mediterranean Sea."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which European river flows through four national capitals: Vienna, Bratislava, Budapest, and Belgrade?",
+    "options": [
+      "Danube River",
+      "Volga River",
+      "Elbe River",
+      "Rhine River"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Danube crosses ten countries and passes through more national capitals than any other river in the world."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which African river is the only major river in the world to cross the Equator twice?",
+    "options": [
+      "Nile River",
+      "Niger River",
+      "Zambezi River",
+      "Congo (Zaire) River"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Congo curves north of the Equator in central Africa before turning south and crossing the Equator a second time toward the Atlantic Ocean."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which southern African river crosses the Tropic of Capricorn twice before emptying into the Indian Ocean?",
+    "options": [
+      "Okavango River",
+      "Orange River",
+      "Zambezi River",
+      "Limpopo River"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Limpopo arcs northward from South Africa along Botswana and Zimbabwe before turning south back across the Tropic of Capricorn into Mozambique."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which river is the deepest in the world, with depths exceeding 220 meters in its lower course?",
+    "options": [
+      "Mekong River",
+      "Yangtze River",
+      "Congo River",
+      "Amazon River"
+    ],
+    "correctIndex": 2,
+    "explanation": "In its lower canyon near the Malebo Pool, the Congo River plunges over 220 meters deep, making it Earth's deepest measured river."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "In which city do the White Nile and the Blue Nile converge to form the main Nile River?",
+    "options": [
+      "Cairo",
+      "Juba",
+      "Khartoum",
+      "Aswan"
+    ],
+    "correctIndex": 2,
+    "explanation": "The White Nile (from Lake Victoria) and Blue Nile (from Lake Tana in Ethiopia) meet at Khartoum, Sudan."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which river carved the Grand Canyon in the southwestern United States?",
+    "options": [
+      "Mississippi River",
+      "Colorado River",
+      "Missouri River",
+      "Columbia River"
+    ],
+    "correctIndex": 1,
+    "explanation": "Over millions of years, the Colorado River eroded through layered plateau rock in Arizona to carve the Grand Canyon."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which river drains the five Great Lakes of North America into the Atlantic Ocean?",
+    "options": [
+      "Mississippi River",
+      "St. Lawrence River",
+      "Hudson River",
+      "Mackenzie River"
+    ],
+    "correctIndex": 1,
+    "explanation": "Flowing northeast from Lake Ontario, the St. Lawrence forms a vital ocean-going seaway linking the Great Lakes to the Gulf of St. Lawrence."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which river forms a significant portion of the international border between the United States and Mexico?",
+    "options": [
+      "Columbia River",
+      "Rio Grande",
+      "Missouri River",
+      "Colorado River"
+    ],
+    "correctIndex": 1,
+    "explanation": "Known in Mexico as the Río Bravo, the Rio Grande serves as the Texas–Mexico border on its path to the Gulf of Mexico."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which major western European river rises in the Swiss Alps and reaches the North Sea near the port of Rotterdam?",
+    "options": [
+      "Loire River",
+      "Danube River",
+      "Seine River",
+      "Rhine River"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Rhine flows through six countries and is one of Europe's busiest commercial inland waterways, ending in the Rhine-Meuse-Scheldt delta."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which Southeast Asian river flows through six countries—China, Myanmar, Laos, Thailand, Cambodia, and Vietnam?",
+    "options": [
+      "Mekong River",
+      "Irrawaddy River",
+      "Chao Phraya River",
+      "Salween River"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rising on the Tibetan Plateau, the Mekong sustains tens of millions of people across mainland Southeast Asia before emptying into the South China Sea."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which twin rivers of ancient Mesopotamia join to form the Shatt al-Arab before entering the Persian Gulf?",
+    "options": [
+      "Indus and Helmand",
+      "Nile and Jordan",
+      "Tigris and Euphrates",
+      "Amu Darya and Syr Darya"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Tigris and Euphrates unite in southern Iraq as the Shatt al-Arab waterway flowing into the Persian Gulf."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which river is the longest in Canada, flowing northward into the Beaufort Sea?",
+    "options": [
+      "St. Lawrence River",
+      "Fraser River",
+      "Mackenzie River",
+      "Yukon River"
+    ],
+    "correctIndex": 2,
+    "explanation": "Canada's longest river system drains Great Slave Lake across the Northwest Territories into the Arctic Ocean's Beaufort Sea."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Bangkok sits on the banks of which major river of Thailand?",
+    "options": [
+      "Chao Phraya River",
+      "Mekong River",
+      "Irrawaddy River",
+      "Red River"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Chao Phraya flows southward through Thailand's central plains and Bangkok before discharging into the Gulf of Thailand."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "From which Ethiopian highland lake does the Blue Nile originate?",
+    "options": [
+      "Lake Victoria",
+      "Lake Abaya",
+      "Lake Tana",
+      "Lake Turkana"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lake Tana supplies the Blue Nile, which contributes the majority of the Nile's seasonal floodwaters and fertile silt."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which river flows through South Africa's highest mountain range (Drakensberg) and forms part of the border between South Africa and Namibia?",
+    "options": [
+      "Kunene River",
+      "Limpopo River",
+      "Orange River",
+      "Zambezi River"
+    ],
+    "correctIndex": 2,
+    "explanation": "Known in Lesotho as the Senqu, the Orange River is South Africa's longest river and flows westward to the Atlantic Ocean."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which river in Botswana never reaches the sea, instead fanning out into an inland delta in the Kalahari Desert?",
+    "options": [
+      "Limpopo River",
+      "Chobe River",
+      "Zambezi River",
+      "Okavango River"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Okavango creates the vast endorheic Okavango Delta—a seasonal wetland ecosystem in northern Botswana where its waters evaporate and seep into sand."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which river forms much of the eastern boundary between Russia and northeastern China?",
+    "options": [
+      "Yalu River",
+      "Amur River (Heilong Jiang)",
+      "Yenisei River",
+      "Lena River"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Amur flows eastward along the Sino-Russian border before emptying into the Strait of Tartary near the Sea of Okhotsk."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Lisbon, the capital of Portugal, lies at the wide estuary of which Iberian river?",
+    "options": [
+      "Guadalquivir River",
+      "Ebro River",
+      "Tagus River (Tejo)",
+      "Douro River"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Tagus is the longest river on the Iberian Peninsula, flowing through Spain and Portugal before reaching the Atlantic at Lisbon."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which major South American river is second in length only to the Amazon and forms part of the border between Argentina, Brazil, and Paraguay?",
+    "options": [
+      "Orinoco River",
+      "Magdalena River",
+      "Paraná River",
+      "São Francisco River"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Paraná River joins the Uruguay River to form the Río de la Plata estuary and powers the massive Itaipu Dam."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Baghdad, the capital of Iraq, is built along which river?",
+    "options": [
+      "Tigris River",
+      "Karun River",
+      "Jordan River",
+      "Euphrates River"
+    ],
+    "correctIndex": 0,
+    "explanation": "Baghdad straddles the Tigris River in central Iraq, roughly 50 km north of ancient Babylon on the Euphrates."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which river originates in the Peruvian Andes near Nevado Mismi / Mantaro and is joined by the Rio Negro near Manaus?",
+    "options": [
+      "Orinoco River",
+      "Paraná River",
+      "Magdalena River",
+      "Amazon River"
+    ],
+    "correctIndex": 3,
+    "explanation": "Near Manaus, Brazil, the dark acidic Rio Negro meets the sediment-rich Solimões (upper Amazon) at the famous \"Meeting of Waters.\""
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is the longest river of Peninsular India, often called \"Dakshin Ganga\"?",
+    "options": [
+      "Krishna River",
+      "Godavari River",
+      "Mahanadi River",
+      "Kaveri River"
+    ],
+    "correctIndex": 1,
+    "explanation": "At about 1,465 km, the Godavari is India's longest peninsular river, flowing eastward from Maharashtra to the Bay of Bengal."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which river is famously known as the \"Sorrow of Bihar\" due to its frequent flooding and shifting courses?",
+    "options": [
+      "Gandak River",
+      "Kosi River",
+      "Son River",
+      "Damodar River"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Kosi carries heavy Himalayan sediment onto the Bihar plains and has shifted its channel over 100 km westward in the past two centuries."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "At which sacred confluence do the Bhagirathi and Alaknanda rivers meet to officially form the Ganga?",
+    "options": [
+      "Rudraprayag",
+      "Vishnuprayag",
+      "Karnaprayag",
+      "Devprayag"
+    ],
+    "correctIndex": 3,
+    "explanation": "Devprayag in Tehri Garhwal, Uttarakhand, is the final of the Panch Prayags where the Bhagirathi and Alaknanda unite as the Ganga."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is the longest tributary of the Ganga River?",
+    "options": [
+      "Gomti River",
+      "Yamuna River",
+      "Ghaghara River",
+      "Son River"
+    ],
+    "correctIndex": 1,
+    "explanation": "Originating from the Yamunotri Glacier, the Yamuna flows roughly 1,376 km before joining the Ganga at Triveni Sangam in Prayagraj."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Kolkata is located on the eastern bank of which distributary of the Ganga?",
+    "options": [
+      "Hooghly River",
+      "Subarnarekha River",
+      "Teesta River",
+      "Damodar River"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Hooghly (Bhagirathi-Hooghly) breaks away from the Ganga at Farakka and flows past Kolkata into the Bay of Bengal."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which river is Lucknow, the capital of Uttar Pradesh, situated on?",
+    "options": [
+      "Yamuna River",
+      "Gomti River",
+      "Betwa River",
+      "Saryu River"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Gomti is a left-bank tributary of the Ganga that rises in Pilibhit district and runs directly through Lucknow."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which sacred river flows through the city of Ujjain in Madhya Pradesh?",
+    "options": [
+      "Shipra River",
+      "Betwa River",
+      "Narmada River",
+      "Chambal River"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Shipra (Kshipra) is a tributary of the Chambal and hosts the Kumbh Mela (Simhastha) in Ujjain every 12 years."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which river flows through Srinagar and passes through Wular Lake?",
+    "options": [
+      "Jhelum River",
+      "Ravi River",
+      "Beas River",
+      "Chenab River"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rising at Verinag spring in Jammu and Kashmir, the Jhelum meanders through Srinagar and feeds Wular Lake."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which major river of northeastern India is known as the Yarlung Tsangpo in Tibet?",
+    "options": [
+      "Barak River",
+      "Teesta River",
+      "Brahmaputra River",
+      "Subansiri River"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Brahmaputra originates near Mount Kailash in Tibet as the Yarlung Tsangpo before curving south around Namcha Barwa into Arunachal Pradesh."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Majuli, one of the world's largest inhabited river islands, lies in which Indian river?",
+    "options": [
+      "Godavari River",
+      "Ganga River",
+      "Brahmaputra River",
+      "Mahanadi River"
+    ],
+    "correctIndex": 2,
+    "explanation": "Majuli is located in the Brahmaputra River in Assam and is a renowned center of Neo-Vaishnavite culture."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which river is known as the \"Lifeline of Kerala\" and is the state's longest river?",
+    "options": [
+      "Periyar River",
+      "Chalakudy River",
+      "Pamba River",
+      "Bharathapuzha River"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Periyar spans about 244 km across Kerala from the Western Ghats to the Arabian Sea, feeding both the Idukki and Mullaperiyar dams."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Hyderabad lies on the banks of which tributary of the Krishna River?",
+    "options": [
+      "Musi River",
+      "Bhima River",
+      "Manjira River",
+      "Tungabhadra River"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Musi River cuts through Hyderabad, Telangana, dividing the historic Old City from the newer northern neighborhoods."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which Indian river is the only one that crosses the Tropic of Cancer twice?",
+    "options": [
+      "Tapi River",
+      "Luni River",
+      "Mahi River",
+      "Sabarmati River"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rising in Madhya Pradesh, the Mahi loops north into Rajasthan and turns southwest into Gujarat, intersecting the Tropic of Cancer twice before entering the Gulf of Khambhat."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "At which of the Panch Prayags does the Mandakini River join the Alaknanda River?",
+    "options": [
+      "Vishnuprayag",
+      "Nandaprayag",
+      "Rudraprayag",
+      "Karnaprayag"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rudraprayag lies along the route to Kedarnath and marks the confluence of the Mandakini with the Alaknanda."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which tributary meets the Alaknanda River at Karnaprayag?",
+    "options": [
+      "Bhagirathi River",
+      "Dhauliganga River",
+      "Nandakini River",
+      "Pindar River"
+    ],
+    "correctIndex": 3,
+    "explanation": "At Karnaprayag, the Pindar River descends from the Pindari Glacier region to merge with the Alaknanda."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which is the first (northernmost) of the Panch Prayags, where the Dhauliganga joins the Alaknanda?",
+    "options": [
+      "Nandaprayag",
+      "Rudraprayag",
+      "Vishnuprayag",
+      "Devprayag"
+    ],
+    "correctIndex": 2,
+    "explanation": "Located near Joshimath in Chamoli district, Vishnuprayag is where the Dhauliganga meets the Alaknanda."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which tributary of the Indus is its largest by volume of water and is formed by the Chandra and Bhaga streams?",
+    "options": [
+      "Chenab River",
+      "Sutlej River",
+      "Jhelum River",
+      "Ravi River"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Chandra and Bhaga merge at Tandi in Himachal Pradesh to form the Chenab (Chandrabhaga), the Indus system's largest tributary by flow."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which of the five rivers of Punjab flows entirely within India and joins the Sutlej at Harike?",
+    "options": [
+      "Ravi River",
+      "Jhelum River",
+      "Chenab River",
+      "Beas River"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rising at Beas Kund near Rohtang Pass, the Beas joins the Sutlej at Harike Wetland in Punjab without crossing into Pakistan."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Through which Himalayan mountain pass does the Sutlej River enter India from Tibet?",
+    "options": [
+      "Shipki La",
+      "Rohtang Pass",
+      "Zoji La",
+      "Nathu La"
+    ],
+    "correctIndex": 0,
+    "explanation": "Originating near Rakshastal in Tibet, the Sutlej carves a deep gorge through Shipki La to enter Kinnaur district in Himachal Pradesh."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "From which site in Maharashtra does the Godavari River originate?",
+    "options": [
+      "Amarkantak",
+      "Trimbakeshwar (Nashik)",
+      "Mahabaleshwar",
+      "Multai"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Godavari rises in the Western Ghats at Trimbakeshwar near Nashik, about 80 km from the Arabian Sea, yet flows east across the peninsula."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Near which hill station in Maharashtra does the Krishna River originate?",
+    "options": [
+      "Lonavala",
+      "Panchgani",
+      "Mahabaleshwar",
+      "Matheran"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Krishna begins near Mahabaleshwar in Satara district and flows roughly 1,400 km eastward through Maharashtra, Karnataka, Telangana, and Andhra Pradesh."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which major peninsular river rises at Talakaveri in the Brahmagiri hills of Kodagu, Karnataka?",
+    "options": [
+      "Pennar River",
+      "Godavari River",
+      "Krishna River",
+      "Kaveri (Cauvery) River"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Kaveri flows southeast through Karnataka and Tamil Nadu, receiving rainfall from both the Southwest and Northeast monsoons."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which river originates in the Multai hills of Betul district, Madhya Pradesh, and flows west past Surat?",
+    "options": [
+      "Tapi (Tapti) River",
+      "Narmada River",
+      "Mahi River",
+      "Sabarmati River"
+    ],
+    "correctIndex": 0,
+    "explanation": "Flowing in a rift valley between the Satpura and Ajanta ranges, the Tapi empties into the Gulf of Khambhat near Surat, Gujarat."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which is the largest river flowing through the Thar Desert, disappearing into the Rann of Kutch?",
+    "options": [
+      "Ghaggar River",
+      "Banas River",
+      "Sabarmati River",
+      "Luni River"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Luni exhibits inland drainage; its water is fresh near its origin in the Aravallis near Ajmer but turns saline past Balotra."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "What is the Brahmaputra called when it first enters Arunachal Pradesh from Tibet?",
+    "options": [
+      "Lohit",
+      "Jamuna",
+      "Siang (or Dihang)",
+      "Dibang"
+    ],
+    "correctIndex": 2,
+    "explanation": "Around the Namcha Barwa bend, the Yarlung Tsangpo enters Arunachal Pradesh as the Siang/Dihang before joining the Dibang and Lohit to become the Brahmaputra."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "What is the name of the Brahmaputra after it enters Bangladesh and splits from the Old Brahmaputra channel?",
+    "options": [
+      "Surma",
+      "Meghna",
+      "Jamuna",
+      "Padma"
+    ],
+    "correctIndex": 2,
+    "explanation": "In Bangladesh, the main channel of the Brahmaputra is called the Jamuna; it merges with the Padma (Ganga) and then the Meghna."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which river rises in the Sihawa hills of Dhamtari district, Chhattisgarh, and flows through Odisha into the Bay of Bengal?",
+    "options": [
+      "Godavari River",
+      "Mahanadi River",
+      "Indravati River",
+      "Brahmani River"
+    ],
+    "correctIndex": 1,
+    "explanation": "Known as the lifeline of Odisha, the Mahanadi feeds the Hirakud Dam and forms a fertile delta around Cuttack."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which right-bank tributary of the Ganga originates near Amarkantak and joins the Ganga near Patna?",
+    "options": [
+      "Damodar River",
+      "Son River",
+      "Punpun River",
+      "Yamuna River"
+    ],
+    "correctIndex": 1,
+    "explanation": "Originating from the Amarkantak Plateau close to the Narmada's source, the Son flows northward through UP and Bihar to meet the Ganga near Patna."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which city sits directly on the banks of the Chambal River in southeastern Rajasthan?",
+    "options": [
+      "Jodhpur",
+      "Kota",
+      "Udaipur",
+      "Jaipur"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kota is situated on the Chambal River, which is famous for its ravines (badlands) and as a sanctuary for the critically endangered gharial."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which two mountain ranges border the rift valley through which the Narmada River flows westward?",
+    "options": [
+      "Vindhya and Satpura ranges",
+      "Western and Eastern Ghats",
+      "Satpura and Ajanta ranges",
+      "Aravalli and Vindhya ranges"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Narmada occupies a structural rift valley sandwiched between the Vindhya Range to the north and the Satpura Range to the south."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "By what Rigvedic name was the Jhelum River historically known?",
+    "options": [
+      "Parushni",
+      "Askini",
+      "Shutudri",
+      "Vitasta"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ancient Rigvedic names of Punjab rivers include Vitasta (Jhelum), Askini (Chenab), Parushni (Ravi), Vipasha (Beas), and Shutudri (Sutlej)."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which major left-bank tributary of the Ganga rises in the Tibetan Plateau as the Mapchachungo glacier stream and enters India near Nepal as the Karnali?",
+    "options": [
+      "Kosi River",
+      "Gandak River",
+      "Ramganga River",
+      "Ghaghara River"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Ghaghara (Karnali in Nepal) is the largest tributary of the Ganga by water volume, joining it near Chhapra in Bihar."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which major tributary of the Krishna River is formed by the merger of the Tunga and Bhadra streams in Karnataka?",
+    "options": [
+      "Bhima River",
+      "Tungabhadra River",
+      "Koyna River",
+      "Malaprabha River"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Tungabhadra flows past the UNESCO ruins of Hampi before joining the Krishna River near Sangameswaram in Andhra Pradesh."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which river is known for forming the Marble Rocks gorge at Bhedaghat near Jabalpur?",
+    "options": [
+      "Betwa River",
+      "Chambal River",
+      "Tapi River",
+      "Narmada River"
+    ],
+    "correctIndex": 3,
+    "explanation": "Near Jabalpur, Madhya Pradesh, the Narmada carves a striking 8 km gorge through white magnesium limestone cliffs known as the Marble Rocks."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which east-flowing river passes through Madurai, the historic temple city of Tamil Nadu?",
+    "options": [
+      "Vaigai River",
+      "Tamiraparani River",
+      "Palar River",
+      "Kaveri River"
+    ],
+    "correctIndex": 0,
+    "explanation": "Originating in the Varusanadu Hills of the Western Ghats, the Vaigai flows through Madurai toward Palk Bay."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which major river of the Brahmaputra basin originates in Sikkim and joins the Jamuna in Bangladesh?",
+    "options": [
+      "Kopili River",
+      "Manas River",
+      "Teesta River",
+      "Subansiri River"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fed by glaciers near Tso Lhamo in Sikkim, the Teesta cuts through West Bengal and Darjeeling before merging with the Jamuna in Bangladesh."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which major river in India flows west into the Arabian Sea across Goa, hosting the Dudhsagar Falls on its course?",
+    "options": [
+      "Kali River",
+      "Zuari River",
+      "Mandovi River",
+      "Netravati River"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Mandovi (Mahadayi) originates in the Western Ghats in Karnataka, drops over Dudhsagar Falls, and empties into the Arabian Sea past Panaji."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which river of the Ganga system is a major tributary of the Yamuna and rises at Janapav hills near Mhow in Madhya Pradesh?",
+    "options": [
+      "Sindh River",
+      "Chambal River",
+      "Ken River",
+      "Betwa River"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Chambal rises in the Vindhya Range at Janapav and travels through MP, Rajasthan, and UP before joining the Yamuna in Etawah district."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is the largest freshwater lake in the world by surface area?",
+    "options": [
+      "Lake Baikal",
+      "Lake Superior",
+      "Lake Huron",
+      "Lake Victoria"
+    ],
+    "correctIndex": 1,
+    "explanation": "Covering about 82,100 sq km along the US-Canada border, Lake Superior is the largest of the North American Great Lakes and the world's largest freshwater lake by area."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is the largest enclosed inland body of water (lake) on Earth by surface area?",
+    "options": [
+      "Lake Superior",
+      "Caspian Sea",
+      "Lake Victoria",
+      "Aral Sea"
+    ],
+    "correctIndex": 1,
+    "explanation": "Though called a sea, the Caspian is an endorheic saltwater lake spanning roughly 371,000 sq km between Europe and Asia."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is the largest lake in Africa by surface area?",
+    "options": [
+      "Lake Malawi",
+      "Lake Victoria",
+      "Lake Tanganyika",
+      "Lake Chad"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bordered by Tanzania, Uganda, and Kenya, Lake Victoria covers about 59,900 sq km and is the primary source of the White Nile."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is India's largest inland saltwater lake, located in Rajasthan?",
+    "options": [
+      "Lonar Lake",
+      "Chilika Lake",
+      "Sambhar Lake",
+      "Pangong Tso"
+    ],
+    "correctIndex": 2,
+    "explanation": "Located southwest of Jaipur, Sambhar Lake is India's largest inland saline wetland and a major source of salt production."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which lake in Manipur is famous for its floating islands called \"phumdis\" and hosts Keibul Lamjao National Park?",
+    "options": [
+      "Dal Lake",
+      "Kolleru Lake",
+      "Loktak Lake",
+      "Tsomgo Lake"
+    ],
+    "correctIndex": 2,
+    "explanation": "Loktak Lake is the largest freshwater lake in Northeast India and contains the world's only floating national park, home to the brow-antlered sangai deer."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is the longest lake in India, stretching nearly 96 km in Kerala?",
+    "options": [
+      "Ashtamudi Lake",
+      "Wular Lake",
+      "Vembanad Lake",
+      "Chilika Lake"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vembanad is Kerala's largest backwater lagoon and India's longest lake, famed for the annual Nehru Trophy Boat Race."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which high-altitude lake straddles the India–China border in eastern Ladakh and shifts color across shades of blue?",
+    "options": [
+      "Pangong Tso",
+      "Gurudongmar Lake",
+      "Tso Moriri",
+      "Dal Lake"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sitting at roughly 4,350 meters in the Himalayas, Pangong Tso is a long, narrow endorheic brackish lake extending from Ladakh into Tibet."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which is the longest freshwater lake in the world, stretching about 673 km through the East African Rift?",
+    "options": [
+      "Lake Malawi",
+      "Lake Tanganyika",
+      "Lake Superior",
+      "Lake Baikal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shared by Tanzania, DR Congo, Burundi, and Zambia, Lake Tanganyika is the longest freshwater lake and the second-deepest lake on Earth."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which South American lake on the border of Peru and Bolivia is the highest commercially navigable lake in the world?",
+    "options": [
+      "Lake Maracaibo",
+      "Lake Titicaca",
+      "Lake Poopo",
+      "Lake General Carrera"
+    ],
+    "correctIndex": 1,
+    "explanation": "Situated in the Andes at an altitude of 3,810 meters, Lake Titicaca is also South America's largest lake by volume."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which of the five North American Great Lakes lies entirely within the United States?",
+    "options": [
+      "Lake Superior",
+      "Lake Erie",
+      "Lake Huron",
+      "Lake Michigan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike Superior, Huron, Erie, and Ontario—which are shared with Canada—Lake Michigan is bordered exclusively by four US states."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which lake in Maharashtra is a saline, alkaline crater lake formed by a meteorite impact in basaltic rock?",
+    "options": [
+      "Vihar Lake",
+      "Powai Lake",
+      "Hussain Sagar",
+      "Lonar Lake"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located in Buldhana district, Lonar Lake is one of the very few known hyper-velocity impact craters formed in basaltic rock on Earth."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which large coastal lagoon in Odisha is the largest brackish water lagoon in Asia?",
+    "options": [
+      "Vembanad Lake",
+      "Pulicat Lake",
+      "Chilika Lake",
+      "Kolleru Lake"
+    ],
+    "correctIndex": 2,
+    "explanation": "Covering over 1,100 sq km at the mouth of the Daya River, Chilika is a premier wintering ground for migratory birds and home to Irrawaddy dolphins."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which freshwater lake in Andhra Pradesh lies directly between the deltas of the Godavari and Krishna rivers?",
+    "options": [
+      "Ashtamudi Lake",
+      "Pulicat Lake",
+      "Vembanad Lake",
+      "Kolleru Lake"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kolleru acts as a natural flood-balancing reservoir between the Krishna and Godavari deltas and is a designated Ramsar site."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which lake in Uttarakhand is famously known as the \"Skeleton Lake\" due to ancient human remains visible along its floor when snow melts?",
+    "options": [
+      "Sattal Lake",
+      "Bhimtal Lake",
+      "Nainital Lake",
+      "Roopkund Lake"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located at about 5,029 meters in Chamoli district, Roopkund is a high-altitude glacial lake known for centuries-old skeletal remains."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which Central Asian saltwater lake shrank dramatically after its feeder rivers, the Amu Darya and Syr Darya, were diverted for irrigation?",
+    "options": [
+      "Caspian Sea",
+      "Aral Sea",
+      "Issyk-Kul",
+      "Lake Balkhash"
+    ],
+    "correctIndex": 1,
+    "explanation": "Once the world's fourth-largest lake, the Aral Sea between Kazakhstan and Uzbekistan lost most of its volume starting in the 1960s."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which heart-shaped artificial lake separates the twin cities of Hyderabad and Secunderabad?",
+    "options": [
+      "Hussain Sagar",
+      "Bhojtal",
+      "Osman Sagar",
+      "Himayat Sagar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Built in 1563 across a tributary of the Musi River during Qutb Shahi rule, Hussain Sagar features a monolithic Buddha statue on Gibraltar Rock."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which lake in Djibouti sits roughly 155 meters below sea level, making it the lowest point on land in Africa?",
+    "options": [
+      "Lake Assal",
+      "Lake Natron",
+      "Lake Turkana",
+      "Lake Tana"
+    ],
+    "correctIndex": 0,
+    "explanation": "Located in the Afar Triangle, Lake Assal is a hypersaline crater lake bordered by salt flats and the lowest elevation on the African continent."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which soda lake in eastern Turkey is the country's largest lake and contains high concentrations of sodium carbonate?",
+    "options": [
+      "Lake Urmia",
+      "Dead Sea",
+      "Lake Van",
+      "Lake Tuz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lake Van is a high-altitude endorheic volcanic-dammed lake whose highly alkaline waters are rich in sodium salts."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which deepest lake in the United States sits inside a collapsed volcanic caldera in Oregon?",
+    "options": [
+      "Lake Chelan",
+      "Crater Lake",
+      "Lake Tahoe",
+      "Mono Lake"
+    ],
+    "correctIndex": 1,
+    "explanation": "Formed by the collapse of Mount Mazama about 7,700 years ago, Crater Lake reaches a depth of 594 meters and is fed solely by rain and snow."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which caustic, red-tinted salt lake in northern Tanzania serves as the primary breeding ground for East Africa's lesser flamingos?",
+    "options": [
+      "Lake Naivasha",
+      "Lake Natron",
+      "Lake Nakuru",
+      "Lake Manyara"
+    ],
+    "correctIndex": 1,
+    "explanation": "Its extremely alkaline waters deter predators, allowing massive colonies of lesser flamingos to nest safely on its salt flats."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which lake in Australia, also called Kati Thanda, is the continent's largest lake when filled and holds its lowest natural point?",
+    "options": [
+      "Lake Eyre",
+      "Lake Gairdner",
+      "Lake Torrens",
+      "Lake Mackay"
+    ],
+    "correctIndex": 0,
+    "explanation": "Usually a vast salt flat in South Australia, Kati Thanda–Lake Eyre sits 15 meters below sea level and floods periodically after heavy monsoonal rains."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which high-altitude lake in eastern Ladakh, designated a Ramsar wetland, lies south of Pangong Tso in the Changthang plateau?",
+    "options": [
+      "Tsomgo Lake",
+      "Chandra Tal",
+      "Suraj Tal",
+      "Tso Moriri"
+    ],
+    "correctIndex": 3,
+    "explanation": "Situated at roughly 4,522 meters, Tso Moriri (Mountain Lake) is India's largest high-altitude lake entirely within the country."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which strait connects the Mediterranean Sea to the Atlantic Ocean between Spain and Morocco?",
+    "options": [
+      "Strait of Hormuz",
+      "Bosphorus Strait",
+      "Strait of Gibraltar",
+      "Strait of Dover"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Strait of Gibraltar separates southern Europe (Spain/Gibraltar) from northern Africa (Morocco) by just ~14 km at its narrowest point."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which canal connects the Atlantic Ocean (via the Caribbean Sea) to the Pacific Ocean?",
+    "options": [
+      "Kiel Canal",
+      "Corinth Canal",
+      "Suez Canal",
+      "Panama Canal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Completed in 1914 across the Isthmus of Panama, this 82 km lock canal drastically shortens voyages between the Atlantic and Pacific."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which strategic strait links the Persian Gulf with the Gulf of Oman and the Arabian Sea?",
+    "options": [
+      "Bab-el-Mandeb",
+      "Palk Strait",
+      "Strait of Malacca",
+      "Strait of Hormuz"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lying between Iran and Oman/UAE, the Strait of Hormuz is one of the world's most critical oil shipping chokepoints."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which strait separates the Malay Peninsula from the Indonesian island of Sumatra?",
+    "options": [
+      "Sunda Strait",
+      "Makassar Strait",
+      "Torres Strait",
+      "Strait of Malacca"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Strait of Malacca forms the primary shipping channel connecting the Indian Ocean (Andaman Sea) to the South China Sea and Pacific."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which channel separates the Andaman Islands from the Nicobar Islands in the Bay of Bengal?",
+    "options": [
+      "Duncan Passage",
+      "Nine Degree Channel",
+      "Eight Degree Channel",
+      "Ten Degree Channel"
+    ],
+    "correctIndex": 3,
+    "explanation": "Running roughly along 10°N latitude, the Ten Degree Channel divides Little Andaman from Car Nicobar."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which strait connects the North Sea and the Atlantic Ocean between England and France?",
+    "options": [
+      "Davis Strait",
+      "Strait of Dover (English Channel)",
+      "Strait of Gibraltar",
+      "Danish Straits"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Strait of Dover marks the narrowest part of the English Channel, separating Dover (England) from Calais (France)."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which canal in Rajasthan is the longest irrigation canal in India, starting at the Harike Barrage?",
+    "options": [
+      "Narmada Canal",
+      "Buckingham Canal",
+      "Upper Ganga Canal",
+      "Indira Gandhi Canal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Originally called the Rajasthan Canal, it brings Sutlej and Beas waters from Punjab to transform arid tracts of the Thar Desert."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which channel separates Minicoy Island from the Maldives?",
+    "options": [
+      "Eight Degree Channel",
+      "Coco Channel",
+      "Nine Degree Channel",
+      "Ten Degree Channel"
+    ],
+    "correctIndex": 0,
+    "explanation": "Positioned near 8°N latitude, the Eight Degree Channel forms the maritime boundary between India's Minicoy Island and the Maldives."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which channel separates Minicoy Island from the main Lakshadweep archipelago?",
+    "options": [
+      "Ten Degree Channel",
+      "Duncan Passage",
+      "Eight Degree Channel",
+      "Nine Degree Channel"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Nine Degree Channel lies north of Minicoy, dividing it from Kalpeni and the northern/central islands of Lakshadweep."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which strait in Istanbul separates European Turkey from Asian Turkey and links the Black Sea to the Sea of Marmara?",
+    "options": [
+      "Dardanelles Strait",
+      "Kerch Strait",
+      "Bosphorus Strait",
+      "Strait of Otranto"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Bosphorus divides Istanbul across two continents and serves as the northern maritime exit from the Black Sea."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which strait connects the Red Sea to the Gulf of Aden between Yemen and Djibouti/Eritrea?",
+    "options": [
+      "Bab-el-Mandeb",
+      "Mozambique Channel",
+      "Strait of Hormuz",
+      "Tiran Strait"
+    ],
+    "correctIndex": 0,
+    "explanation": "Often translated as the \"Gate of Tears,\" Bab-el-Mandeb is the southern choke point linking the Red Sea to the Indian Ocean."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which German canal directly links the North Sea to the Baltic Sea, bypassing the Jutland Peninsula?",
+    "options": [
+      "Kiel Canal",
+      "Volga-Don Canal",
+      "Panama Canal",
+      "Corinth Canal"
+    ],
+    "correctIndex": 0,
+    "explanation": "One of the world's busiest artificial waterways, the Kiel Canal cuts across Schleswig-Holstein to shorten travel between the North and Baltic Seas."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which strait separates mainland Australia from the island of Tasmania?",
+    "options": [
+      "Bass Strait",
+      "Cook Strait",
+      "Torres Strait",
+      "Sunda Strait"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bass Strait lies between Victoria on the Australian mainland and Tasmania to the south."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which strait separates Australia from Papua New Guinea?",
+    "options": [
+      "Bass Strait",
+      "Lombok Strait",
+      "Makassar Strait",
+      "Torres Strait"
+    ],
+    "correctIndex": 3,
+    "explanation": "Torres Strait connects the Coral Sea to the Arafura Sea and is dotted with hundreds of small islands."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which strait separates the North Island and South Island of New Zealand?",
+    "options": [
+      "Foveaux Strait",
+      "Bass Strait",
+      "Torres Strait",
+      "Cook Strait"
+    ],
+    "correctIndex": 3,
+    "explanation": "Named after Captain James Cook, Cook Strait links the Tasman Sea to the South Pacific Ocean between Wellington and Picton."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which historic sea-level canal opened in 1869 without any locks, connecting Port Said on the Mediterranean to Port Tewfik?",
+    "options": [
+      "Panama Canal",
+      "Erie Canal",
+      "Kiel Canal",
+      "Suez Canal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because the Mediterranean and Red Seas are at nearly the same elevation, the Suez Canal operates without a lock system."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which navigable passage near the southern tip of South America separates the mainland from Tierra del Fuego?",
+    "options": [
+      "Strait of Magellan",
+      "Drake Passage",
+      "Beagle Channel",
+      "Yucatan Channel"
+    ],
+    "correctIndex": 0,
+    "explanation": "Named after Ferdinand Magellan, who navigated it in 1520, it provides a sheltered alternative to sailing around Cape Horn."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which passage in the Andaman group separates Rutland Island (Great Andaman) from Little Andaman?",
+    "options": [
+      "Ten Degree Channel",
+      "Duncan Passage",
+      "Sombrero Channel",
+      "Coco Channel"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located in the Bay of Bengal, the Duncan Passage lies entirely within the Andaman Islands between Rutland and Little Andaman."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which strait separates the Indonesian islands of Java and Sumatra and contains the volcanic island of Krakatoa?",
+    "options": [
+      "Strait of Malacca",
+      "Sunda Strait",
+      "Lombok Strait",
+      "Makassar Strait"
+    ],
+    "correctIndex": 1,
+    "explanation": "Connecting the Java Sea to the Indian Ocean, the Sunda Strait is famous for the catastrophic 1883 eruption of Krakatoa."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which strait between Greenland and Canada's Baffin Island connects Baffin Bay to the Labrador Sea?",
+    "options": [
+      "Bering Strait",
+      "Denmark Strait",
+      "Davis Strait",
+      "Hudson Strait"
+    ],
+    "correctIndex": 2,
+    "explanation": "Named for English explorer John Davis, Davis Strait separates western Greenland from Baffin Island."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which ancient and longest artificial canal in the world stretches roughly 1,776 km between Beijing and Hangzhou in China?",
+    "options": [
+      "Corinth Canal",
+      "Grand Canal",
+      "Volga-Baltic Waterway",
+      "Kiel Canal"
+    ],
+    "correctIndex": 1,
+    "explanation": "First linked during the Sui dynasty, China's Grand Canal connects the Yellow and Yangtze river basins across eastern China."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which strait separates Japan's main island of Honshu from Hokkaido to its north?",
+    "options": [
+      "Korea Strait",
+      "La Pérouse Strait",
+      "Tsugaru Strait",
+      "Formosa Strait"
+    ],
+    "correctIndex": 2,
+    "explanation": "The undersea Seikan Tunnel runs beneath the Tsugaru Strait to connect Honshu and Hokkaido by rail."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which narrow canal in Greece slices through a limestone isthmus to link the Ionian Sea with the Aegean Sea?",
+    "options": [
+      "Kiel Canal",
+      "Göta Canal",
+      "Corinth Canal",
+      "Caledonian Canal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Completed in 1893, the narrow Corinth Canal cuts through limestone cliffs up to 90 meters high across the Isthmus of Corinth."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Victoria Falls, locally known as \"Mosi-oa-Tunya\" (The Smoke That Thunders), is formed by which river?",
+    "options": [
+      "Limpopo River",
+      "Nile River",
+      "Zambezi River",
+      "Congo River"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spanning the border between Zambia and Zimbabwe, Victoria Falls plunges along the Zambezi River into the Batoka Gorge."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Niagara Falls lies on the international border between which two countries?",
+    "options": [
+      "Canada and Greenland",
+      "United States and Canada",
+      "Brazil and Argentina",
+      "United States and Mexico"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located on the Niagara River draining Lake Erie into Lake Ontario, Niagara Falls separates New York State from Ontario."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which waterfall in Karnataka is formed by the Sharavathi River and consists of four segments—Raja, Rani, Roarer, and Rocket?",
+    "options": [
+      "Kunchikal Falls",
+      "Shivasamudram Falls",
+      "Jog Falls (Gersoppa)",
+      "Dudhsagar Falls"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jog Falls plunges roughly 253 meters on the Sharavathi River in Shivamogga district and is among India's best-known waterfalls."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which waterfall on the Mandovi River is situated along the Goa–Karnataka border and translates to \"Sea of Milk\"?",
+    "options": [
+      "Jog Falls",
+      "Dhuandhar Falls",
+      "Dudhsagar Falls",
+      "Athirappilly Falls"
+    ],
+    "correctIndex": 2,
+    "explanation": "Falling over four tiers totaling about 310 meters, Dudhsagar Falls is famous for the dramatic railway viaduct crossing its base."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Iguazu Falls, one of the world's widest waterfall systems, sits on the border between which two South American countries?",
+    "options": [
+      "Peru and Ecuador",
+      "Chile and Argentina",
+      "Argentina and Brazil",
+      "Colombia and Venezuela"
+    ],
+    "correctIndex": 2,
+    "explanation": "Located on the Iguazu River near the triple frontier with Paraguay, Iguazu Falls comprises roughly 275 individual cascades."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which tiered waterfall on the Varahi River in Karnataka (~455 m total height) is widely cited in India as the highest waterfall?",
+    "options": [
+      "Kunchikal Falls",
+      "Dudhsagar Falls",
+      "Nohkalikai Falls",
+      "Jog Falls"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kunchikal Falls in Shivamogga district cascades down rocky steps along the Varahi River for about 455 meters."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which waterfall near Cherrapunji (Sohra) in Meghalaya is India's tallest single-drop plunge waterfall (~340 m)?",
+    "options": [
+      "Kunchikal Falls",
+      "Elephant Falls",
+      "Nohkalikai Falls",
+      "Dhuandhar Falls"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fed by rainwater from a small plateau, Nohkalikai Falls drops vertically about 340 meters into a turquoise plunge pool in the East Khasi Hills."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which horseshoe-shaped waterfall on the Indravati River in Chhattisgarh is India's widest waterfall and nicknamed the \"Niagara of India\"?",
+    "options": [
+      "Chitrakote Falls",
+      "Shivasamudram Falls",
+      "Dhuandhar Falls",
+      "Hundru Falls"
+    ],
+    "correctIndex": 0,
+    "explanation": "Located near Jagdalpur in Bastar district, Chitrakote stretches nearly 300 meters wide during the monsoon season."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which waterfall in Madhya Pradesh is created where the Narmada River plunges through marble cliffs near Jabalpur?",
+    "options": [
+      "Hundru Falls",
+      "Chitrakote Falls",
+      "Dhuandhar Falls",
+      "Dudhsagar Falls"
+    ],
+    "correctIndex": 2,
+    "explanation": "Named for the misty spray resembling smoke (\"dhuan\"), Dhuandhar Falls lies at Bhedaghat along the Narmada River."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Shivasamudram Falls, site of one of Asia's earliest hydroelectric power stations (1902), is formed by which river?",
+    "options": [
+      "Kaveri River",
+      "Krishna River",
+      "Tungabhadra River",
+      "Sharavathi River"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Kaveri divides around the island town of Shivanasamudra in Karnataka to form the Gaganachukki and Bharachukki cascades."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Athirappilly Falls, often nicknamed the \"Niagara of Kerala,\" is located on which river?",
+    "options": [
+      "Periyar River",
+      "Chalakudy River",
+      "Bharathapuzha River",
+      "Pamba River"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standing roughly 25 meters tall and 100 meters wide, Athirappilly is Kerala's largest waterfall on the Chalakudy River."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which waterfall in South Africa's Drakensberg Mountains is the second-highest (and sometimes disputed highest) multi-tiered waterfall in the world?",
+    "options": [
+      "Victoria Falls",
+      "Tugela Falls",
+      "Kaieteur Falls",
+      "Yosemite Falls"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tugela Falls descends a series of five seasonal leaps totaling around 948 meters in Royal Natal National Park, KwaZulu-Natal."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which powerful single-drop waterfall on the Potaro River in Guyana is roughly five times taller than Niagara Falls?",
+    "options": [
+      "Kaieteur Falls",
+      "Angel Falls",
+      "Salto Grande",
+      "Iguazu Falls"
+    ],
+    "correctIndex": 0,
+    "explanation": "At 226 meters in a single free-fall drop with massive volume, Kaieteur Falls in the Amazon rainforest is among the most powerful waterfalls on Earth."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Hundru Falls, dropping roughly 98 meters near Ranchi in Jharkhand, is formed by which river?",
+    "options": [
+      "Kosi River",
+      "Mahanadi River",
+      "Damodar River",
+      "Subarnarekha River"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Subarnarekha River drops from the edge of the Chota Nagpur Plateau to form Hundru Falls in Jharkhand."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "In which country was the Ramsar Convention on Wetlands signed in 1971?",
+    "options": [
+      "Switzerland",
+      "Iraq",
+      "Kenya",
+      "Iran"
+    ],
+    "correctIndex": 3,
+    "explanation": "Signed on February 2, 1971, in the Caspian city of Ramsar, Iran, the treaty promotes the conservation and wise use of wetlands globally."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "On which date is World Wetlands Day observed every year to commemorate the Ramsar Convention?",
+    "options": [
+      "March 22",
+      "April 22",
+      "June 5",
+      "February 2"
+    ],
+    "correctIndex": 3,
+    "explanation": "February 2 marks the anniversary of the signing of the Ramsar Convention in 1971 (March 22 is World Water Day)."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which mangrove ecosystem in West Bengal is the largest Ramsar site in India?",
+    "options": [
+      "Sundarban Wetland",
+      "Chilika Lake",
+      "Vembanad-Kol Wetland",
+      "Kolleru Lake"
+    ],
+    "correctIndex": 0,
+    "explanation": "Covering over 4,200 sq km of the Ganga-Brahmaputra delta, the Sundarban Wetland is India's largest Ramsar site and home to the Royal Bengal tiger."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which two wetlands were designated in 1981 as India's very first Ramsar sites?",
+    "options": [
+      "Loktak Lake and Sambhar Lake",
+      "Vembanad Lake and Kolleru Lake",
+      "Wular Lake and Dal Lake",
+      "Chilika Lake and Keoladeo National Park"
+    ],
+    "correctIndex": 3,
+    "explanation": "Odisha's Chilika Lake and Rajasthan's Keoladeo National Park became India's first Ramsar sites on October 1, 1981."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "What is the purpose of the Montreux Record under the Ramsar Convention?",
+    "options": [
+      "To rank the deepest lakes worldwide",
+      "To register Ramsar sites experiencing or threatened by ecological change",
+      "To list wetlands solely inside national parks",
+      "To certify urban artificial reservoirs"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Montreux Record flags Ramsar wetlands where technological developments, pollution, or human interference threaten ecological character."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which Indian Ramsar site was removed from the Montreux Record in 2002 after successful ecological restoration?",
+    "options": [
+      "Sambhar Lake",
+      "Loktak Lake",
+      "Chilika Lake",
+      "Keoladeo National Park"
+    ],
+    "correctIndex": 2,
+    "explanation": "After opening a new sea mouth reduced siltation and restored biodiversity, Chilika became the first Asian site removed from the Montreux Record."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which wetland in Himachal Pradesh, spanning just 20 hectares, is among the smallest Ramsar sites in India?",
+    "options": [
+      "Pong Dam Lake",
+      "Renuka Wetland",
+      "Chandertal Wetland",
+      "Deepor Beel"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located in Sirmaur district of Himachal Pradesh, Renuka Wetland covers only 0.2 sq km (tied with Tamil Nadu's Vembannur Wetland Complex as India's smallest)."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which Ramsar site in West Bengal acts as a natural sewage treatment system and is nicknamed the \"Kidneys of Kolkata\"?",
+    "options": [
+      "Rudrasagar Lake",
+      "East Kolkata Wetlands",
+      "Sundarban Wetland",
+      "Bhojtal"
+    ],
+    "correctIndex": 1,
+    "explanation": "The East Kolkata Wetlands naturally filter Kolkata's wastewater through oxidation ponds that simultaneously sustain fish farming and vegetable cultivation."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which permanent freshwater lake southwest of Guwahati is Assam's only designated Ramsar wetland?",
+    "options": [
+      "Loktak Lake",
+      "Pala Wetland",
+      "Rudrasagar Lake",
+      "Deepor Beel"
+    ],
+    "correctIndex": 3,
+    "explanation": "Designated in 2002, Deepor Beel is a critical riverine wetland along the Brahmaputra valley that supports endangered waterfowl and wild elephants."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which two Indian wetlands currently remain listed on the Ramsar Convention's Montreux Record?",
+    "options": [
+      "Chilika Lake and Wular Lake",
+      "Sambhar Lake and Pulicat Lake",
+      "Keoladeo National Park and Loktak Lake",
+      "Vembanad Lake and Kolleru Lake"
+    ],
+    "correctIndex": 2,
+    "explanation": "Following Chilika's removal in 2002, Keoladeo National Park (Rajasthan) and Loktak Lake (Manipur) remain on the Montreux Record."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which dam on China's Yangtze River has the largest installed hydroelectric generating capacity in the world?",
+    "options": [
+      "Itaipu Dam",
+      "Hoover Dam",
+      "Grand Coulee Dam",
+      "Three Gorges Dam"
+    ],
+    "correctIndex": 3,
+    "explanation": "With an installed capacity of 22,500 MW, China's Three Gorges Dam is the world's largest power station by capacity."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is the tallest dam in India, standing 260.5 meters high on the Bhagirathi River?",
+    "options": [
+      "Sardar Sarovar Dam",
+      "Tehri Dam",
+      "Bhakra Dam",
+      "Idukki Dam"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located in Tehri Garhwal, Uttarakhand, the rock- and earth-fill Tehri Dam is India's tallest dam at 260.5 meters."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Which is the longest dam in India, constructed across the Mahanadi River in Odisha?",
+    "options": [
+      "Sardar Sarovar Dam",
+      "Nagarjuna Sagar Dam",
+      "Hirakud Dam",
+      "Bhakra Dam"
+    ],
+    "correctIndex": 2,
+    "explanation": "With a main section of 4.8 km and an overall earthen-dike length of about 25.8 km, Hirakud near Sambalpur is India's longest dam."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "The Hoover Dam was constructed across which river along the Arizona–Nevada border?",
+    "options": [
+      "Rio Grande",
+      "Colorado River",
+      "Mississippi River",
+      "Columbia River"
+    ],
+    "correctIndex": 1,
+    "explanation": "Completed in 1936 in Black Canyon, the Hoover Dam impounds Lake Mead, the largest reservoir in the United States by volume when full."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "Egypt's Aswan High Dam regulates the annual floods of which river and creates Lake Nasser?",
+    "options": [
+      "Zambezi River",
+      "Nile River",
+      "Niger River",
+      "Congo River"
+    ],
+    "correctIndex": 1,
+    "explanation": "Completed in 1970, the Aswan High Dam ended destructive Nile floods and provides irrigation and hydroelectricity across Egypt."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "easy",
+    "questionText": "The Sardar Sarovar Dam, one of India's largest concrete gravity dams, is built on which river in Gujarat?",
+    "options": [
+      "Narmada River",
+      "Tapi River",
+      "Sabarmati River",
+      "Mahi River"
+    ],
+    "correctIndex": 0,
+    "explanation": "Located near Kevadia (Ekta Nagar), the Sardar Sarovar Dam supplies water and electricity to Gujarat, Madhya Pradesh, Maharashtra, and Rajasthan."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which dam on the Sutlej River in Himachal Pradesh creates the Gobind Sagar reservoir and stands 226 meters high?",
+    "options": [
+      "Ranjit Sagar Dam",
+      "Tehri Dam",
+      "Bhakra Dam",
+      "Pong Dam"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bhakra Dam is India's highest straight concrete gravity dam; paired downstream with Nangal Dam it forms the Bhakra Nangal Project."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which reservoir in Madhya Pradesh, built on the Narmada River, has the largest water storage capacity in India?",
+    "options": [
+      "Indira Sagar Dam",
+      "Bhakra Dam",
+      "Nagarjuna Sagar Dam",
+      "Tehri Dam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Indira Sagar Reservoir in Khandwa district holds roughly 12.22 billion cubic meters of water—more than any other reservoir in India."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which massive masonry dam straddling Telangana and Andhra Pradesh is constructed across the Krishna River?",
+    "options": [
+      "Tungabhadra Dam",
+      "Srisailam Dam",
+      "Mettur Dam",
+      "Nagarjuna Sagar Dam"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nagarjuna Sagar is one of the world's largest and tallest masonry dams, supporting extensive irrigation across the Krishna basin."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which dam in Kerala is Asia's first and one of the largest double-curvature arch dams, built across the Periyar River?",
+    "options": [
+      "Sardar Sarovar Dam",
+      "Idukki Dam",
+      "Banasura Sagar Dam",
+      "Mullaperiyar Dam"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wedged between the Kuravan and Kurathi granite hills in Kerala, the 168.9-meter Idukki arch dam generates a major share of the state's hydroelectricity."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which colossal hydroelectric dam on the Paraná River is jointly operated by Brazil and Paraguay?",
+    "options": [
+      "Guri Dam",
+      "Yacyretá Dam",
+      "Itaipu Dam",
+      "Tucuruí Dam"
+    ],
+    "correctIndex": 2,
+    "explanation": "Generating massive renewable electricity for both Paraguay and Brazil, Itaipu Dam ranks second only to Three Gorges in installed capacity (~14,000 MW)."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which artificial reservoir on the Zambezi River (Zambia–Zimbabwe) is the largest man-made lake in the world by volume?",
+    "options": [
+      "Lake Nasser",
+      "Lake Volta",
+      "Lake Mead",
+      "Lake Kariba"
+    ],
+    "correctIndex": 3,
+    "explanation": "Impounded by the Kariba Dam in 1959, Lake Kariba holds roughly 180–185 cubic km of water in a deep gorge."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "medium",
+    "questionText": "Which reservoir in Ghana, created by the Akosombo Dam, is the largest artificial lake in the world by surface area?",
+    "options": [
+      "Bratsk Reservoir",
+      "Lake Nasser",
+      "Lake Volta",
+      "Lake Kariba"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spanning about 8,502 sq km—roughly 3.6% of Ghana's land area—Lake Volta has the largest footprint of any man-made reservoir."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which double-curvature arch dam on China's Yalong River holds the record as the tallest dam in the world (~305 m)?",
+    "options": [
+      "Jinping-I Dam",
+      "Hoover Dam",
+      "Grande Dixence Dam",
+      "Nurek Dam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Completed in 2013 in Sichuan province, the 305-meter Jinping-I arch dam edges out Tajikistan's Nurek Dam as the world's tallest existing dam."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which Swiss dam standing 285 meters tall is the tallest concrete gravity dam in the world?",
+    "options": [
+      "Contra Dam",
+      "Mettur Dam",
+      "Jinping-I Dam",
+      "Grande Dixence Dam"
+    ],
+    "correctIndex": 3,
+    "explanation": "Weighing roughly 15 million tonnes in Valais, Switzerland, Grande Dixence relies purely on its mass to impound glacial meltwater."
+  },
+  {
+    "topicId": "water-bodies",
+    "difficulty": "hard",
+    "questionText": "Which trio of major Indian hydroelectric dams—Salal, Baglihar, and Dul Hasti—are all built on the same Indus-system river in Jammu & Kashmir?",
+    "options": [
+      "Chenab River",
+      "Sutlej River",
+      "Ravi River",
+      "Jhelum River"
+    ],
+    "correctIndex": 0,
+    "explanation": "Salal, Baglihar, and Dul Hasti are all run-of-the-river hydroelectric projects constructed along the Chenab River in Jammu and Kashmir."
+  }
+]

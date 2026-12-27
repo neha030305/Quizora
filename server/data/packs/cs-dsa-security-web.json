@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What extra pointer does each node in a doubly linked list store compared to a singly linked list?",
+    "options": [
+      "A pointer to the hash bucket",
+      "A pointer to the previous node",
+      "A pointer to the middle node",
+      "A pointer to the root node"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each node in a doubly linked list holds references to both the next node and the previous node, enabling bidirectional traversal and O(1) deletion given a node pointer."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the main advantage of a circular queue over a naive linear array-based queue?",
+    "options": [
+      "It automatically sorts queued elements",
+      "It reuses freed slots at the front without shifting elements",
+      "It supports random access in O(log n) time",
+      "It eliminates the need for a front or rear pointer"
+    ],
+    "correctIndex": 1,
+    "explanation": "A circular queue wraps rear and front indices modulo capacity, reusing dequeued spaces without moving remaining items."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which data structure allows insertion and deletion of elements at both the front and the rear ends?",
+    "options": [
+      "Circular Buffer",
+      "Priority Queue",
+      "Deque (Double-Ended Queue)",
+      "Disjoint Set"
+    ],
+    "correctIndex": 2,
+    "explanation": "A deque generalizes both stacks and queues by supporting O(1) push and pop operations at either end."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the time complexity of inserting a new node at the head of a singly linked list?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(1)",
+      "O(n log n)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Inserting at the head only sets the new node's next pointer to the old head and updates the head reference, taking constant time."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Under the standard edge-count definition, what is the height of a binary tree containing only a single root node?",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "-1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tree height counted by edges is the longest path from the root to a leaf, which is 0 for a single-node tree."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which property defines a complete binary tree?",
+    "options": [
+      "Every internal node has exactly one child",
+      "The right subtree always has more nodes than the left subtree",
+      "Every leaf node must store a negative value",
+      "All levels except possibly the last are full, and the last level is filled left to right"
+    ],
+    "correctIndex": 3,
+    "explanation": "A complete binary tree packs nodes level by level from left to right, making it ideal for compact array-based binary heap storage."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the space complexity of storing a graph with V vertices using an adjacency matrix?",
+    "options": [
+      "O(V + E)",
+      "O(V)",
+      "O(E log V)",
+      "O(V^2)"
+    ],
+    "correctIndex": 3,
+    "explanation": "An adjacency matrix allocates a V-by-V grid regardless of how many edges are present, requiring O(V^2) memory."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "In an undirected graph, what does the degree of a vertex represent?",
+    "options": [
+      "The shortest distance from the source vertex",
+      "The number of connected components in the graph",
+      "The maximum edge weight in the graph",
+      "The number of edges incident to that vertex"
+    ],
+    "correctIndex": 3,
+    "explanation": "A vertex's degree counts how many edges touch it, with self-loops typically counted twice in undirected graphs."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which element is always stored at the root of a valid min-heap?",
+    "options": [
+      "The largest element in the heap",
+      "The median element in the heap",
+      "The smallest element in the heap",
+      "The most recently inserted element"
+    ],
+    "correctIndex": 2,
+    "explanation": "The min-heap invariant requires every parent key to be less than or equal to its children, placing the global minimum at the root."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "In a 0-indexed array representing a binary heap, what is the index of the left child of the node at index i?",
+    "options": [
+      "i / 2",
+      "2i + 2",
+      "2i",
+      "2i + 1"
+    ],
+    "correctIndex": 3,
+    "explanation": "With 0-based indexing, a node at index i has its left child at 2i + 1 and its right child at 2i + 2."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the amortized time complexity of appending an element to a dynamic array that doubles its capacity when full?",
+    "options": [
+      "O(log n)",
+      "O(n log n)",
+      "O(n)",
+      "O(1)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Although resizing occasionally costs O(n) to copy elements, doubling ensures those copies happen exponentially rarely, yielding O(1) amortized cost per append."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "How is the load factor (lambda) of a hash table defined?",
+    "options": [
+      "Number of stored elements divided by number of buckets",
+      "Maximum chain length divided by table height",
+      "Total memory bytes minus pointer overhead",
+      "Number of buckets divided by key length"
+    ],
+    "correctIndex": 0,
+    "explanation": "The load factor n / m measures how full a hash table is and directly governs collision likelihood and resize thresholds."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which binary tree traversal order (Left, Right, Root) is naturally suited for safely freeing all nodes of a tree bottom-up?",
+    "options": [
+      "Level-order traversal",
+      "Postorder traversal",
+      "Inorder traversal",
+      "Preorder traversal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Postorder visits both children before their parent, ensuring child subtrees are deleted before releasing the parent node."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "In a non-empty full binary tree (where every node has either 0 or 2 children), how does the number of leaves L relate to the number of internal nodes I?",
+    "options": [
+      "L = I + 1",
+      "L = 2I",
+      "L = I - 1",
+      "L = I"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each internal node adds two children while consuming one existing slot, producing exactly one more leaf than internal nodes (L = I + 1)."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "When deleting a node that has two children from a Binary Search Tree (BST), which standard replacement preserves the BST ordering property?",
+    "options": [
+      "The root of the entire tree",
+      "The leftmost leaf of the entire tree",
+      "Its inorder successor (or inorder predecessor)",
+      "Its parent node"
+    ],
+    "correctIndex": 2,
+    "explanation": "Copying the inorder successor (minimum of the right subtree) or predecessor (maximum of the left subtree) keeps all left keys smaller and right keys larger."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which sequence of rotations restores balance after a Left-Right (LR) imbalance in an AVL tree?",
+    "options": [
+      "Right rotation on the right child, then left rotation on the unbalanced node",
+      "Single right rotation on the unbalanced node",
+      "Single left rotation on the unbalanced node",
+      "Left rotation on the left child, then right rotation on the unbalanced node"
+    ],
+    "correctIndex": 3,
+    "explanation": "An LR imbalance first converts into an LL shape via a left rotation on the left child, then resolves with a right rotation on the unbalanced ancestor."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which invariant guarantees logarithmic height in a Red-Black tree?",
+    "options": [
+      "The left and right subtrees of every node differ in height by at most 1",
+      "Leaves store the total count of ancestors above them",
+      "All internal nodes must be colored red",
+      "Every path from a node to its descendant NULL leaves contains the same number of black nodes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Combined with the rule forbidding consecutive red nodes, equal black-height guarantees the longest path is at most twice the shortest path."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the maximum possible height of a Red-Black tree containing n internal nodes?",
+    "options": [
+      "sqrt(n)",
+      "log2(n)",
+      "n / 2",
+      "2 * log2(n + 1)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because no path has consecutive red nodes and every path shares the same black-height, a Red-Black tree's height never exceeds 2 log2(n + 1)."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How does a B+ tree differ structurally from a standard B-tree?",
+    "options": [
+      "B+ trees require rebalancing solely through hashing",
+      "B+ trees store data record pointers only in leaf nodes and link leaves sequentially",
+      "B+ trees do not keep keys sorted inside nodes",
+      "B+ trees allow only two children per internal node"
+    ],
+    "correctIndex": 1,
+    "explanation": "Keeping data pointers in linked leaves maximizes internal node fan-out and makes range scans fast in database indexes."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which performance problem commonly affects linear probing in open-addressing hash tables?",
+    "options": [
+      "Stack overflow during key lookup",
+      "Inability to delete keys without rebuilding the CPU cache",
+      "Mandatory tree rotation on every collision",
+      "Primary clustering, where long contiguous runs of occupied slots grow"
+    ],
+    "correctIndex": 3,
+    "explanation": "Linear probing places colliding items adjacent to each other, forming clusters that lengthen probe sequences for future lookups and insertions."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What does Robin Hood hashing do when inserting a key that collides with an occupied slot?",
+    "options": [
+      "Doubles the table size immediately upon any collision",
+      "Overwrites the oldest key in the table using LRU order",
+      "Displaces the existing key if the incoming key has traveled farther from its home bucket",
+      "Moves all colliding entries into a separate linked list"
+    ],
+    "correctIndex": 2,
+    "explanation": "By stealing slots from keys with shorter probe sequence lengths, Robin Hood hashing reduces variance and keeps worst-case probe distances small."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Under what standard condition is quadratic probing guaranteed to find an empty slot when inserting a new key?",
+    "options": [
+      "The table size is a power of two and load factor exceeds 0.9",
+      "Keys are strictly sequential integers",
+      "Chaining lists are sorted alphabetically",
+      "The table size is a prime number and the table is less than half full"
+    ],
+    "correctIndex": 3,
+    "explanation": "With a prime table size m and load factor under 0.5, the first floor(m/2) quadratic offsets hit distinct buckets, ensuring an empty slot is found."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which two optimizations make Disjoint Set Union (Union-Find) operations run in near-constant O(alpha(n)) amortized time?",
+    "options": [
+      "Memoization and tabulation",
+      "Path compression and union by rank (or size)",
+      "Double hashing and rehashing",
+      "Lazy propagation and splaying"
+    ],
+    "correctIndex": 1,
+    "explanation": "Union by rank/size keeps trees shallow, while path compression flattens parent pointers during find queries, achieving inverse Ackermann amortized time."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which statement accurately describes the error guarantee of a standard Bloom filter?",
+    "options": [
+      "It stores exact keys in sorted order",
+      "It guarantees zero false positives and zero false negatives",
+      "It can produce false negatives, but never false positives",
+      "It can produce false positives, but never false negatives"
+    ],
+    "correctIndex": 3,
+    "explanation": "If any hashed bit is 0, the element was definitely never inserted; if all are 1, the bits may have been set by other elements, causing a possible false positive."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the space complexity of representing a graph with V vertices and E edges using an adjacency list?",
+    "options": [
+      "O(V^2)",
+      "O(V * E)",
+      "O(V + E)",
+      "O(E^2)"
+    ],
+    "correctIndex": 2,
+    "explanation": "An adjacency list stores one entry per vertex plus one (or two, if undirected) edge reference per edge, making it space-efficient for sparse graphs."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How many edges exist in a simple complete undirected graph with n vertices (K_n)?",
+    "options": [
+      "n - 1",
+      "n(n - 1) / 2",
+      "2n",
+      "n^2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Every distinct pair of vertices shares exactly one edge, so the total count is the binomial coefficient C(n, 2) = n(n - 1) / 2."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the minimum number of edges required for an undirected graph with V vertices to be connected?",
+    "options": [
+      "V - 1",
+      "V",
+      "V / 2",
+      "2V - 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "A spanning tree connects all V vertices with no cycles using exactly V - 1 edges; removing any edge disconnects the graph."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "Using the potential method or aggregate analysis, what is the total cost of performing n consecutive appends on an initially empty doubling dynamic array?",
+    "options": [
+      "O(n log n)",
+      "O(n sqrt(n))",
+      "O(n^2)",
+      "O(n)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Resizes copy 1 + 2 + 4 + ... + n/2 elements, which sums to less than n copies, giving O(n) total work and O(1) amortized cost per append."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "Which recurrence defines the minimum number of nodes N(h) in an AVL tree of height h (with N(0) = 1 and N(1) = 2)?",
+    "options": [
+      "N(h) = N(h - 1) + h",
+      "N(h) = N(h - 1) * N(h - 2)",
+      "N(h) = N(h - 1) + N(h - 2) + 1",
+      "N(h) = 2 * N(h - 1) + 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "A minimal AVL tree has one subtree of height h - 1, one of height h - 2, plus the root, producing Fibonacci-like exponential growth."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What is the tight worst-case time complexity of building a binary heap from an unsorted array of n elements using Floyd's bottom-up heapify?",
+    "options": [
+      "O(n^2)",
+      "O(n log n)",
+      "O(n)",
+      "O(log n)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Most nodes sit near the leaves and sift down only a few steps; summing heights weighted by node counts converges to O(n)."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What are the time complexities for a point update and a prefix sum query in a Fenwick Tree (Binary Indexed Tree)?",
+    "options": [
+      "O(n) update, O(1) query",
+      "O(log n) update, O(log n) query",
+      "O(log^2 n) update, O(log n) query",
+      "O(1) update, O(n) query"
+    ],
+    "correctIndex": 1,
+    "explanation": "By advancing or stripping the lowest set bit (i & -i), both updates and prefix sums traverse at most log2(n) indices."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What time complexity does a Segment Tree with lazy propagation achieve for both range updates and range queries?",
+    "options": [
+      "O(sqrt(n))",
+      "O(log n)",
+      "O(n)",
+      "O(1)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lazy propagation defers pushing pending updates to child nodes until needed, keeping each range update and query bounded by O(log n)."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What is the expected time complexity of search, insertion, and deletion in a Skip List of n elements?",
+    "options": [
+      "O(log n)",
+      "O(sqrt(n))",
+      "O(1)",
+      "O(n)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Randomized multi-level express lanes halve the expected remaining search space at each level drop, yielding O(log n) expected time."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What is the worst-case lookup time complexity in Cuckoo Hashing?",
+    "options": [
+      "O(n)",
+      "O(log log n)",
+      "O(log n)",
+      "O(1)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cuckoo Hashing checks exactly two deterministic candidate positions (one per hash function), guaranteeing worst-case O(1) lookups."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "Which pair of structural invariants does a Treap maintain simultaneously?",
+    "options": [
+      "AVL balance factor on keys and FIFO order on priorities",
+      "Min-heap on keys and max-heap on priorities",
+      "Sorted linked list on keys and B-tree order on priorities",
+      "BST property on keys and heap property on randomly assigned priorities"
+    ],
+    "correctIndex": 3,
+    "explanation": "Combining BST ordering on keys with heap ordering on random priorities keeps a treap balanced in expectation with O(log n) operations."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What is the amortized time complexity per search, insert, or delete in a Splay Tree?",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(1)",
+      "O(sqrt(n))"
+    ],
+    "correctIndex": 0,
+    "explanation": "Splaying recently accessed nodes to the root via zig-zig and zig-zag rotations ensures O(log n) amortized performance across any sequence of operations."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What is the key advantage of a radix tree (compressed trie) over a standard trie?",
+    "options": [
+      "It merges chains of single-child nodes into labeled edges to reduce memory and pointer hops",
+      "It eliminates the need to compare characters",
+      "It stores strings using symmetric encryption",
+      "It guarantees O(1) worst-case integer sorting"
+    ],
+    "correctIndex": 0,
+    "explanation": "Path compression collapses unbranched nodes into multi-character edges, dramatically shrinking memory usage for sparse key sets like IP routing tables."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "Pairing a suffix array with a Longest Common Prefix (LCP) array enables which task efficiently with lower memory than a suffix tree?",
+    "options": [
+      "Substring search and finding the longest repeated substring",
+      "In-place floating-point normalization",
+      "Constant-time graph coloring",
+      "Generating prime keys for RSA"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sorted suffix array supports binary search for patterns, while adjacent LCP values directly expose the longest repeated substring."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "For a Bloom filter with m bits and n expected elements, approximately how many hash functions k minimize the false-positive rate?",
+    "options": [
+      "k = m + n",
+      "k = sqrt(m)",
+      "k = n / m",
+      "k = (m / n) * ln(2)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Setting k near (m / n) ln(2) leaves roughly half the bit array set to 1 after n insertions, maximizing entropy and minimizing collisions."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What is the amortized time complexity of the decrease-key operation in a Fibonacci heap?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(log log n)",
+      "O(n)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cascading cuts allow Fibonacci heaps to cut a node whose key decreases and add it to the root list in O(1) amortized time."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the best-case time complexity of Insertion Sort when the input array is already sorted?",
+    "options": [
+      "O(n)",
+      "O(n^2)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "correctIndex": 0,
+    "explanation": "On an already sorted array, each element only compares once with its immediate predecessor and makes zero shifts, completing in O(n) time."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "How many element swaps does standard Selection Sort perform in the worst case on an array of size n?",
+    "options": [
+      "At most n - 1 swaps",
+      "O(n^2)",
+      "O(n log n)",
+      "Zero swaps"
+    ],
+    "correctIndex": 0,
+    "explanation": "Selection Sort finds the minimum element in the unsorted suffix and performs at most one swap per pass, minimizing memory writes."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What does Big-Omega (Ω) asymptotic notation describe for an algorithm?",
+    "options": [
+      "Average CPU cache miss rate",
+      "Exact memory consumption in bytes",
+      "An asymptotic upper bound on growth rate",
+      "An asymptotic lower bound on growth rate"
+    ],
+    "correctIndex": 3,
+    "explanation": "Big-Omega denotes that an algorithm's cost grows at least as fast as a constant multiple of the bound function for sufficiently large inputs."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "When an algorithm's running time is both O(f(n)) and Ω(f(n)), which notation expresses this tight bound?",
+    "options": [
+      "Little-omega ω(f(n))",
+      "Delta Δ(f(n))",
+      "Little-o o(f(n))",
+      "Big-Theta Θ(f(n))"
+    ],
+    "correctIndex": 3,
+    "explanation": "Big-Theta characterizes an asymptotically tight bound sandwiching a function from both above and below."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which sorting algorithm is a classic example of the divide-and-conquer paradigm that splits the array in half and merges sorted halves?",
+    "options": [
+      "Insertion Sort",
+      "Selection Sort",
+      "Merge Sort",
+      "Bubble Sort"
+    ],
+    "correctIndex": 2,
+    "explanation": "Merge Sort recursively divides the array into halves, sorts each subproblem, and combines them in linear time."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What defines the core decision-making strategy of a greedy algorithm?",
+    "options": [
+      "Solving overlapping subproblems in reverse order",
+      "Exhaustively enumerating every possible subset",
+      "Randomly permuting inputs until constraints hold",
+      "Making the locally optimal choice at each step in hopes of achieving a global optimum"
+    ],
+    "correctIndex": 3,
+    "explanation": "Greedy algorithms commit to the best immediate option without backtracking, producing optimal solutions when the greedy-choice property holds."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which data structure is used to implement Depth-First Search (DFS) iteratively without recursion?",
+    "options": [
+      "Stack",
+      "Trie",
+      "Min-Heap",
+      "Queue"
+    ],
+    "correctIndex": 0,
+    "explanation": "An explicit LIFO stack mimics the call stack of recursive DFS, exploring as deep as possible along each branch before backtracking."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which assumption is required for Counting Sort to run in linear O(n + k) time?",
+    "options": [
+      "Input elements must be sorted beforehand",
+      "The graph must be acyclic",
+      "Input elements must be floating-point numbers",
+      "Keys must be integers within a known bounded range k"
+    ],
+    "correctIndex": 3,
+    "explanation": "Counting Sort avoids comparisons by tallying frequencies in an array indexed directly by key value across range k."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the average-case time complexity of Interpolation Search on a uniformly distributed sorted array of size n?",
+    "options": [
+      "O(n)",
+      "O(log log n)",
+      "O(sqrt(n))",
+      "O(log n)"
+    ],
+    "correctIndex": 1,
+    "explanation": "By estimating the probe position proportionally to key value rather than always picking the midpoint, Interpolation Search achieves O(log log n) on uniform data."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "In Jump Search on a sorted array of length n, what step size minimizes the worst-case number of comparisons?",
+    "options": [
+      "n / 2",
+      "n / 4",
+      "log2(n)",
+      "sqrt(n)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jumping by sqrt(n) balances block hops and the final linear scan to at most about 2 * sqrt(n) comparisons."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which prerequisite enables the classic two-pointer technique to find a pair of elements summing to a target in O(n) time and O(1) space?",
+    "options": [
+      "The array must be sorted",
+      "The array length must be a power of two",
+      "Duplicate values must be removed first",
+      "All numbers must be prime"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sorting lets pointers move monotonically inward from both ends depending on whether the current sum is below or above the target."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the time complexity of Least-Significant-Digit (LSD) Radix Sort for n integers with d digits in base b?",
+    "options": [
+      "O(d * (n + b))",
+      "O(n log n)",
+      "O(d * n^2)",
+      "O(b^d)"
+    ],
+    "correctIndex": 0,
+    "explanation": "LSD Radix Sort executes d passes of a stable counting sort over base b digits, costing O(n + b) per pass."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What are the worst-case time complexity and auxiliary space complexity of in-place Heap Sort?",
+    "options": [
+      "O(n) time and O(log n) auxiliary space",
+      "O(n log n) time and O(n) auxiliary space",
+      "O(n^2) time and O(1) auxiliary space",
+      "O(n log n) time and O(1) auxiliary space"
+    ],
+    "correctIndex": 3,
+    "explanation": "Heap Sort builds a heap in place and extracts the maximum n times in O(log n) each, guaranteeing O(n log n) worst-case time with constant extra space."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which two sorting algorithms are combined to create Timsort (used in Python and Java's object sorting)?",
+    "options": [
+      "Counting Sort and Shell Sort",
+      "Selection Sort and Radix Sort",
+      "Merge Sort and Insertion Sort",
+      "Quick Sort and Heap Sort"
+    ],
+    "correctIndex": 2,
+    "explanation": "Timsort exploits existing ordered runs using Insertion Sort on small chunks and combines them with a stable Merge Sort."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the information-theoretic worst-case lower bound on the number of comparisons needed by any comparison-based sorting algorithm?",
+    "options": [
+      "Ω(n log n)",
+      "Ω(log n)",
+      "Ω(n)",
+      "Ω(n^2)"
+    ],
+    "correctIndex": 0,
+    "explanation": "A decision tree distinguishing all n! permutations must have height at least log2(n!), which is Ω(n log n) by Stirling's approximation."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How does memoization differ from tabulation in dynamic programming?",
+    "options": [
+      "Memoization cannot solve recursive problems",
+      "Memoization always runs iteratively without caching",
+      "Tabulation requires exponentially more memory than memoization",
+      "Memoization is top-down with recursive caching; tabulation is bottom-up iterative filling"
+    ],
+    "correctIndex": 3,
+    "explanation": "Memoization computes and caches subproblems on demand via recursion, whereas tabulation fills a DP table systematically from base cases upward."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the standard dynamic programming time complexity for the 0/1 Knapsack problem with n items and integer capacity W?",
+    "options": [
+      "O(n + W)",
+      "O(n log W)",
+      "O(W^2)",
+      "O(nW)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Filling a table over n items and W capacities takes O(nW) pseudo-polynomial time, and space can be optimized to O(W)."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which greedy criterion produces an optimal solution for the Fractional Knapsack problem?",
+    "options": [
+      "Pick items with the highest value-to-weight ratio first",
+      "Pick items with the smallest weight first",
+      "Pick items in input arrival order",
+      "Pick items with the largest absolute value first"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because items can be split arbitrarily, maximizing value per unit weight at each step always yields the optimal total value."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "In the classic Activity Selection problem, choosing the next compatible activity by which rule yields the maximum number of non-overlapping activities?",
+    "options": [
+      "Earliest finish time",
+      "Shortest duration",
+      "Latest start time",
+      "Earliest start time"
+    ],
+    "correctIndex": 0,
+    "explanation": "Selecting the compatible activity that finishes earliest leaves the largest remaining time window for subsequent activities."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How does Huffman coding build an optimal prefix-free binary tree from character frequencies?",
+    "options": [
+      "Splits characters alphabetically at the median",
+      "Repeatedly merges the two trees with the lowest total frequencies",
+      "Places the lowest-frequency symbol directly at the root",
+      "Assigns fixed-length bit codes to the most frequent characters"
+    ],
+    "correctIndex": 1,
+    "explanation": "Using a min-heap to greedily merge the two least frequent nodes assigns shorter codes to frequent symbols and longer codes to rare ones."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the time complexity of Prim's Minimum Spanning Tree algorithm implemented with an adjacency list and a binary min-heap?",
+    "options": [
+      "O((V + E) log V)",
+      "O(V + E)",
+      "O(V^3)",
+      "O(E^2)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each vertex extraction and edge relaxation triggers heap operations costing O(log V), totaling O((V + E) log V)."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the time complexity of the Floyd-Warshall algorithm for computing all-pairs shortest paths?",
+    "options": [
+      "O(V^2)",
+      "O(V^3)",
+      "O(V^2 log V)",
+      "O(V + E)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Floyd-Warshall runs three nested loops over V vertices to iteratively allow each vertex as an intermediate hop."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How does the Bellman-Ford algorithm detect a reachable negative-weight cycle in a graph with V vertices?",
+    "options": [
+      "Counting self-loops with positive weights",
+      "Checking whether any vertex has degree greater than V",
+      "Performing an extra V-th pass over all edges and checking if any distance still decreases",
+      "Running BFS after sorting edges by weight"
+    ],
+    "correctIndex": 2,
+    "explanation": "Shortest simple paths contain at most V - 1 edges, so any further relaxation on the V-th pass proves a negative-weight cycle exists."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which key vertex metric drives Kahn's algorithm for topological sorting?",
+    "options": [
+      "In-degree equal to 0",
+      "Out-degree equal to V",
+      "Highest edge weight",
+      "Shortest path distance from the sink"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kahn's algorithm repeatedly removes vertices with zero incoming prerequisites (in-degree 0) and decrements their neighbors' in-degrees."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the time complexity of standard dynamic programming to compute the Edit Distance (Levenshtein distance) between strings of length m and n?",
+    "options": [
+      "O(mn)",
+      "O(m + n)",
+      "O(2^(m+n))",
+      "O(m log n)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Computing optimal insertion, deletion, and substitution costs across an (m+1) x (n+1) grid requires O(mn) time."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Using patience sorting with binary search on a tails array, what is the optimal time complexity for finding the length of the Longest Increasing Subsequence (LIS)?",
+    "options": [
+      "O(n)",
+      "O(n log n)",
+      "O(n^2)",
+      "O(log n)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Maintaining the smallest possible tail value for each increasing subsequence length allows binary search updates in O(log n) per element."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "According to the Master Theorem, what is the tight solution to the recurrence T(n) = 2T(n/2) + n?",
+    "options": [
+      "Θ(log n)",
+      "Θ(n^2)",
+      "Θ(n)",
+      "Θ(n log n)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Here log_b(a) = log_2(2) = 1, matching f(n) = n, which satisfies Case 2 of the Master Theorem and yields Θ(n log n)."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "According to the Master Theorem, what is the asymptotic solution to T(n) = 4T(n/2) + n?",
+    "options": [
+      "Θ(n^4)",
+      "Θ(n)",
+      "Θ(n^2)",
+      "Θ(n log n)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Here n^(log_b a) = n^(log_2 4) = n^2 dominates f(n) = n polynomially, putting the recurrence in Case 1 with solution Θ(n^2)."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What are the time and extra space complexities of Kadane's algorithm for the maximum subarray sum problem?",
+    "options": [
+      "O(n) time and O(1) space",
+      "O(n) time and O(n) space",
+      "O(n^2) time and O(1) space",
+      "O(n log n) time and O(n) space"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kadane's algorithm tracks only the best subarray ending at the current index and the global maximum in a single linear pass."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What are the average-case and worst-case time complexities of randomized Quickselect for finding the k-th smallest element?",
+    "options": [
+      "O(log n) average, O(n) worst",
+      "O(n log n) average, O(n^2) worst",
+      "O(n) average, O(n log n) worst",
+      "O(n) average, O(n^2) worst"
+    ],
+    "correctIndex": 3,
+    "explanation": "Quickselect recurses into only one partition side around the pivot, giving expected geometric shrinking to O(n) while poor pivots degrade to O(n^2)."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What graph structure do both Tarjan's and Kosaraju's algorithms identify in O(V + E) time?",
+    "options": [
+      "All-pairs shortest paths",
+      "Minimum Spanning Trees",
+      "Strongly Connected Components (SCCs) in a directed graph",
+      "Maximum bipartite matchings"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both algorithms partition a directed graph into maximal subsets of vertices where every vertex is reachable from every other vertex in the subset."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "How does the Knuth-Morris-Pratt (KMP) string-matching algorithm guarantee O(n + m) worst-case time?",
+    "options": [
+      "By hashing every pattern permutation in a Bloom filter",
+      "By precomputing a Longest Prefix-Suffix (LPS) table so text index never moves backward",
+      "By compressing the text using Huffman coding first",
+      "By sorting the alphabet characters before scanning"
+    ],
+    "correctIndex": 1,
+    "explanation": "On a mismatch, the LPS table shifts the pattern to the longest proper prefix that is also a suffix, avoiding redundant re-comparisons."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "Which technique lets the Rabin-Karp string-matching algorithm advance its pattern search window efficiently across a text?",
+    "options": [
+      "A rolling hash function updated in O(1) per window shift",
+      "A min-heap of character ASCII values",
+      "Floyd-Warshall transition matrices",
+      "A balanced AVL tree of substrings"
+    ],
+    "correctIndex": 0,
+    "explanation": "Subtracting the outgoing character and adding the incoming character updates the hash in constant time, verifying exact matches only on hash hits."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "In A* pathfinding, what property must the heuristic function h(n) satisfy to be called admissible?",
+    "options": [
+      "It never overestimates the true minimum cost from node n to the goal",
+      "It equals zero only at the start node",
+      "It always exceeds the true shortest cost to the goal",
+      "It returns negative values for unvisited nodes"
+    ],
+    "correctIndex": 0,
+    "explanation": "An admissible heuristic stays optimistic (h(n) <= h*(n)), ensuring A* finds an optimal path when expanding nodes with lowest f(n) = g(n) + h(n)."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What are the time and space complexities of Floyd's Tortoise and Hare algorithm for detecting a cycle in a linked list?",
+    "options": [
+      "O(n log n) time and O(1) space",
+      "O(log n) time and O(1) space",
+      "O(n) time and O(1) space",
+      "O(n) time and O(n) space"
+    ],
+    "correctIndex": 2,
+    "explanation": "A slow pointer moving one step and a fast pointer moving two steps must eventually collide inside any cycle without storing visited nodes."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What distinguishes an NP-complete problem from an NP-hard problem?",
+    "options": [
+      "NP-complete problems cannot be reduced to other problems",
+      "NP-hard problems can only be solved by quantum computers",
+      "NP-complete problems have known polynomial-time algorithms",
+      "NP-complete problems must belong to NP, whereas NP-hard problems need not be in NP"
+    ],
+    "correctIndex": 3,
+    "explanation": "NP-complete is the intersection of NP and NP-hard; undecidable problems like the Halting Problem are NP-hard but not in NP."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What does the Max-Flow Min-Cut Theorem state for a flow network?",
+    "options": [
+      "Flow networks cannot contain cycles",
+      "The maximum flow equals the sum of all edge capacities",
+      "The maximum s-t flow value equals the minimum capacity among all s-t cuts",
+      "The minimum cut always contains at most two edges"
+    ],
+    "correctIndex": 2,
+    "explanation": "Every s-t cut caps total flow, and at termination of an augmenting-path algorithm, the residual graph defines a cut saturated at exact max flow."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What is the worst-case time complexity of the Edmonds-Karp max-flow algorithm (Ford-Fulkerson using BFS to choose augmenting paths)?",
+    "options": [
+      "O(V + E)",
+      "O(E log V)",
+      "O(V^2 log E)",
+      "O(VE^2)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Choosing shortest augmenting paths in edge count bounds the number of augmentations to O(VE), and each BFS costs O(E), giving O(VE^2)."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What problem does the Boyer-Moore Majority Vote algorithm solve in O(n) time and O(1) space?",
+    "options": [
+      "Finding the median of an unsorted array",
+      "Counting distinct elements in a stream",
+      "Sorting binary arrays without comparisons",
+      "Finding an element that appears strictly more than n/2 times (if guaranteed to exist)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pairing off distinct elements cancels minority values against the majority, leaving the majority element as the surviving candidate."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "Which string problem does Manacher's algorithm solve in linear O(n) time?",
+    "options": [
+      "Finding all anagrams of a word",
+      "Finding the longest palindromic substring",
+      "Computing the Burrows-Wheeler transform",
+      "Compressing repeated spaces"
+    ],
+    "correctIndex": 1,
+    "explanation": "Manacher's algorithm reuses previously computed palindrome radii mirrored across the current rightmost palindrome center to achieve O(n) time."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which information security property ensures that a sender cannot credibly deny having sent or signed a message?",
+    "options": [
+      "Non-repudiation",
+      "Obscurity",
+      "Availability",
+      "Redundancy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Non-repudiation binds an action or message to an identity using mechanisms like digital signatures and tamper-evident audit logs."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "How does authentication differ from authorization in access control?",
+    "options": [
+      "Authentication runs after logout; authorization runs during boot",
+      "Authentication encrypts files; authorization compresses backups",
+      "Authentication verifies who you are; authorization determines what you are permitted to do",
+      "Authentication applies only to APIs; authorization applies only to databases"
+    ],
+    "correctIndex": 2,
+    "explanation": "Identity verification happens first (authentication), followed by checking permissions or policies for requested resources (authorization)."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which core principle defines the Zero Trust security architecture?",
+    "options": [
+      "Grant administrator rights to simplify troubleshooting",
+      "Trust all devices located inside the office LAN",
+      "Disable encryption internally to maximize speed",
+      "Never trust implicitly based on network location; continuously verify identity and authorization"
+    ],
+    "correctIndex": 3,
+    "explanation": "Zero Trust treats internal and external networks alike, requiring explicit verification and least-privilege access for every request."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the main goal of a Defense in Depth security strategy?",
+    "options": [
+      "Hiding system documentation from engineers",
+      "Layering multiple independent security controls so a single failure does not expose the system",
+      "Relying on a single strong perimeter firewall",
+      "Replacing patching with longer passwords"
+    ],
+    "correctIndex": 1,
+    "explanation": "Overlapping safeguards across network, host, application, and data layers reduce risk when any individual control is bypassed or fails."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What does the Principle of Fail-Safe Defaults recommend for access control systems?",
+    "options": [
+      "Allow access by default until an alert triggers",
+      "Store fallback passwords inside configuration comments",
+      "Bypass authorization checks when a database is busy",
+      "Deny access by default and grant permissions explicitly"
+    ],
+    "correctIndex": 3,
+    "explanation": "Default-deny configurations ensure that missing rules or system errors fail closed instead of accidentally exposing sensitive resources."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "In cybersecurity, what does the term social engineering describe?",
+    "options": [
+      "Optimizing social media algorithms for engagement",
+      "Automated network capacity planning",
+      "Encrypting chat messages between servers",
+      "Manipulating people into revealing sensitive information or performing unsafe actions"
+    ],
+    "correctIndex": 3,
+    "explanation": "Social engineering exploits human psychology such as urgency or authority rather than technical software flaws."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which pair represents two distinct authentication factor categories?",
+    "options": [
+      "A password and a hardware security key",
+      "Two separate security questions",
+      "A username and an email address",
+      "A password and a PIN"
+    ],
+    "correctIndex": 0,
+    "explanation": "Combining knowledge (password) with possession (hardware key) provides genuine multi-factor verification across separate factor types."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the primary defensive purpose of deploying a honeypot?",
+    "options": [
+      "Increasing web server caching bandwidth",
+      "Acting as a decoy to detect and analyze unauthorized access attempts",
+      "Compressing database backups offline",
+      "Automatically signing TLS certificates"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because legitimate users have no reason to interact with a honeypot, traffic reaching it provides early visibility into suspicious activity."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "In Public Key Infrastructure (PKI), what role does a Certificate Authority (CA) perform?",
+    "options": [
+      "Replaces DNS resolution for private LANs",
+      "Verifies identities and digitally signs certificates binding public keys to owners",
+      "Stores encrypted copies of private browsing histories",
+      "Generates user passwords on every login"
+    ],
+    "correctIndex": 1,
+    "explanation": "Browsers and operating systems trust pre-installed root CAs to vouch for the authenticity of server certificates and public keys."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "How does a symmetric block cipher differ from a stream cipher?",
+    "options": [
+      "Stream ciphers can only encrypt text files",
+      "Block ciphers do not need keys",
+      "Block ciphers process fixed-size chunks of data; stream ciphers encrypt bit-by-bit or byte-by-byte",
+      "Block ciphers use public keys; stream ciphers use private keys"
+    ],
+    "correctIndex": 2,
+    "explanation": "Block ciphers such as AES operate on fixed blocks (128 bits), whereas stream ciphers combine plaintext with a continuous keystream."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Why do modern password storage algorithms apply key stretching (high iteration or memory cost)?",
+    "options": [
+      "To remove the need for HTTPS during login",
+      "To deliberately slow down each verification attempt and resist offline brute-force guessing",
+      "To compress long passwords into smaller columns",
+      "To let servers decrypt passwords back into plaintext"
+    ],
+    "correctIndex": 1,
+    "explanation": "A small extra delay is imperceptible for a single login but dramatically raises the cost of testing millions of guesses against leaked hashes."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the primary privacy and integrity benefit of using a reputable VPN on untrusted public Wi-Fi?",
+    "options": [
+      "It removes malware already installed on the laptop",
+      "It encrypts traffic in a tunnel between the device and the VPN server",
+      "It makes web pages execute twice as fast",
+      "It prevents websites from using cookies"
+    ],
+    "correctIndex": 1,
+    "explanation": "Encrypting network packets prevents local eavesdroppers on the shared wireless network from reading or altering traffic in transit."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Why is AES-GCM generally preferred over AES-CBC in modern secure protocols?",
+    "options": [
+      "AES-GCM provides Authenticated Encryption (AEAD), combining confidentiality and integrity checking",
+      "AES-GCM uses a 1024-bit block size",
+      "AES-GCM eliminates the need for secret keys",
+      "AES-GCM works safely even when nonces are reused"
+    ],
+    "correctIndex": 0,
+    "explanation": "Authenticated Encryption with Associated Data detects tampering automatically without requiring a separate Encrypt-then-MAC construction."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What critical requirement applies to the nonce (initialization vector) used with AES-GCM or ChaCha20-Poly1305?",
+    "options": [
+      "It must match the plaintext length exactly",
+      "It must never be reused for two different messages under the same key",
+      "It must be kept secret forever after decryption",
+      "It must always be set to all zeros"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nonces do not need secrecy, but reusing a nonce with the same key breaks keystream confidentiality and authentication guarantees."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which mathematical problem underpins the security of classical RSA encryption?",
+    "options": [
+      "Finding the shortest path in a directed graph",
+      "Solving linear equations over integers",
+      "Factoring the product of two large prime numbers",
+      "Evaluating polynomial interpolation on small fields"
+    ],
+    "correctIndex": 2,
+    "explanation": "Multiplying two large primes is fast, while recovering those prime factors from their public product is computationally infeasible at proper key sizes."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What practical advantage does Elliptic Curve Cryptography (ECC) offer over traditional RSA?",
+    "options": [
+      "ECC requires no random number generation",
+      "ECC is symmetric and shares one key",
+      "ECC achieves comparable security strength with significantly smaller key sizes",
+      "ECC replaces hashing entirely"
+    ],
+    "correctIndex": 2,
+    "explanation": "Smaller keys translate into lower bandwidth, memory usage, and faster handshakes—for example, 256-bit ECC roughly matches 3072-bit RSA."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What does an HMAC (Hash-based Message Authentication Code) allow two parties sharing a secret key to verify?",
+    "options": [
+      "Both message integrity and authenticity",
+      "Only message compression ratio",
+      "Non-repudiation against a third-party judge without sharing secrets",
+      "Physical server CPU temperature"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because computing the HMAC tag requires the shared secret key, any unauthorized modification or spoofing causes verification to fail."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How does the internal construction of SHA-3 (Keccak) differ from SHA-2?",
+    "options": [
+      "SHA-3 produces only 64-bit digests",
+      "SHA-3 relies on RSA prime multiplication",
+      "SHA-3 uses a sponge construction instead of the Merkle-Damgard design",
+      "SHA-3 is a symmetric block cipher rather than a hash function"
+    ],
+    "correctIndex": 2,
+    "explanation": "The sponge architecture gives SHA-3 structural diversity from SHA-2 and avoids classical length-extension vulnerabilities."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What distinguishes Argon2id as a modern password-hashing recommendation?",
+    "options": [
+      "It uses reversible base64 encoding",
+      "It is memory-hard, raising costs against specialized GPU and ASIC guessing hardware",
+      "It avoids using salts",
+      "It runs as fast as possible on GPUs"
+    ],
+    "correctIndex": 1,
+    "explanation": "Requiring tunable RAM alongside CPU time makes parallel brute-force hardware far more expensive to operate."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the key conceptual difference between OAuth 2.0 and OpenID Connect (OIDC)?",
+    "options": [
+      "OAuth 2.0 is for delegated authorization; OIDC builds an identity/authentication layer on top of it",
+      "OAuth 2.0 works only on desktop operating systems",
+      "OIDC is a database encryption standard",
+      "OAuth 2.0 replaces TLS; OIDC replaces DNS"
+    ],
+    "correctIndex": 0,
+    "explanation": "OIDC standardizes user authentication on OAuth 2.0 by introducing signed ID tokens describing the authenticated user."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What are the three dot-separated Base64URL-encoded segments of a compact signed JWT (JWS)?",
+    "options": [
+      "Origin, Method, and Body",
+      "Key, Nonce, and Ciphertext",
+      "Username, Password, and Salt",
+      "Header, Payload, and Signature"
+    ],
+    "correctIndex": 3,
+    "explanation": "The header states token metadata, the payload carries claims, and the signature guarantees tamper detection."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which coding practice is the primary application-layer defense against SQL Injection?",
+    "options": [
+      "Escaping only spaces in user forms",
+      "Using parameterized queries (prepared statements)",
+      "Adding a longer frontend timeout",
+      "Converting table names to uppercase"
+    ],
+    "correctIndex": 1,
+    "explanation": "Prepared statements separate SQL structure from untrusted input parameters so user-supplied values are always treated strictly as data."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How does a strong Content Security Policy (CSP) HTTP response header help protect web applications?",
+    "options": [
+      "By compressing CSS files for faster rendering",
+      "By restricting allowed origins for scripts and resources to reduce XSS risk",
+      "By encrypting local database columns automatically",
+      "By rotating TLS private keys on every request"
+    ],
+    "correctIndex": 1,
+    "explanation": "CSP enforces an allowlist of trusted script and content sources in the browser, curbing unauthorized inline or third-party script execution."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What security protection does the HttpOnly attribute provide on a session cookie?",
+    "options": [
+      "It enables cross-domain JavaScript sharing",
+      "It prevents client-side JavaScript from reading the cookie via document.cookie",
+      "It permanently prevents the cookie from expiring",
+      "It forces the cookie to be sent over unencrypted HTTP"
+    ],
+    "correctIndex": 1,
+    "explanation": "Blocking script access limits direct exposure of session tokens if a cross-site scripting flaw ever occurs."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What characterizes a Server-Side Request Forgery (SSRF) vulnerability at a high level?",
+    "options": [
+      "A browser renders untrusted CSS gradients inside an email",
+      "An application fetches a user-influenced URL without validation, potentially reaching unintended internal endpoints",
+      "A user forgets to log out on a shared kiosk",
+      "A DNS cache expires earlier than its configured TTL"
+    ],
+    "correctIndex": 1,
+    "explanation": "Defenses include strict destination allowlisting, blocking private/metadata address ranges, and segmenting egress network access."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the reliable server-side fix for an Insecure Direct Object Reference (IDOR) flaw?",
+    "options": [
+      "Enforcing authorization checks on the server to confirm the requester may access the specific object",
+      "Increasing the server's HTTP keep-alive interval",
+      "Hiding resource IDs inside client-side HTML comments",
+      "Base64-encoding numeric identifiers in URLs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Obfuscating IDs does not grant security; every endpoint must verify object-level permissions against the authenticated caller."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which HTTP response header mechanism helps prevent clickjacking by controlling whether a page can be embedded in frames?",
+    "options": [
+      "CSP frame-ancestors (or X-Frame-Options)",
+      "Accept-Language",
+      "Content-Encoding: gzip",
+      "Access-Control-Max-Age"
+    ],
+    "correctIndex": 0,
+    "explanation": "Restricting frame embedding stops third-party pages from invisibly overlaying legitimate UI controls."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What risk does PKCE (Proof Key for Code Exchange) mitigate in the OAuth 2.0 Authorization Code flow?",
+    "options": [
+      "TLS certificate expiration",
+      "Interception of the authorization code before it is exchanged for tokens",
+      "Server hard-drive fragmentation",
+      "Password reuse across mobile apps"
+    ],
+    "correctIndex": 1,
+    "explanation": "PKCE binds the authorization request to a hashed code challenge whose secret verifier must be presented during token exchange."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "How should a backend service defend against JWT algorithm confusion or unsigned token acceptance?",
+    "options": [
+      "Store signing keys inside the JWT payload",
+      "Enforce a strict server-side allowlist of expected signing algorithms and keys independent of the token header",
+      "Trust whatever algorithm field is advertised inside the JWT header",
+      "Skip signature checks for internal HTTP requests"
+    ],
+    "correctIndex": 1,
+    "explanation": "Never let an untrusted token dictate the verification algorithm or key type; pin the exact algorithm and verification key server-side."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "Compared to a standard TLS 1.2 full handshake (2-RTT), how many round trips does TLS 1.3 require to complete a standard full handshake?",
+    "options": [
+      "1-RTT",
+      "3-RTT",
+      "5-RTT",
+      "4-RTT"
+    ],
+    "correctIndex": 0,
+    "explanation": "TLS 1.3 streamlines negotiation by sending key shares in the initial ClientHello, cutting full handshake latency in half to 1-RTT."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What does the HTTP Strict Transport Security (HSTS) response header instruct browsers to do?",
+    "options": [
+      "Cache JavaScript bundles indefinitely",
+      "Communicate with the site exclusively over HTTPS for the specified max-age duration",
+      "Disable certificate verification on subdomains",
+      "Forward cookies to all third-party advertisers"
+    ],
+    "correctIndex": 1,
+    "explanation": "HSTS automatically upgrades HTTP requests to HTTPS inside the browser, preventing accidental plaintext fallback and downgrade exposure."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What benefit does OCSP Stapling provide during TLS certificate validation?",
+    "options": [
+      "The server attaches a signed, cached CA revocation status to the handshake, improving latency and client privacy",
+      "It disables expiration dates on leaf certificates",
+      "It lets clients generate their own CA signatures",
+      "It removes the need for public keys in certificates"
+    ],
+    "correctIndex": 0,
+    "explanation": "Clients no longer have to query the CA's OCSP responder directly, avoiding both extra round trips and revealing which domains users visit."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "How does Mutual TLS (mTLS) differ from standard one-way TLS used on most public websites?",
+    "options": [
+      "It skips server authentication entirely",
+      "It encrypts traffic with two separate passwords instead of keys",
+      "Both the client and the server present and validate X.509 certificates",
+      "It operates exclusively over UDP without handshakes"
+    ],
+    "correctIndex": 2,
+    "explanation": "mTLS provides strong bidirectional cryptographic workload identity, making it common in zero-trust and service-to-service architectures."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "How does envelope encryption work in cloud Key Management Services (KMS)?",
+    "options": [
+      "The hash of the data replaces the encryption key",
+      "Every byte is mailed physically to an offline vault",
+      "Data is double-encoded in Base64 and stored with a plaintext key",
+      "Plaintext data is encrypted with a Data Encryption Key (DEK), which is then encrypted by a Key Encryption Key (KEK)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Envelope encryption keeps master keys isolated inside hardware/KMS boundaries while allowing fast local encryption of large payloads."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What is the main operational tradeoff of strict TLS certificate pinning in client applications?",
+    "options": [
+      "It protects against rogue CAs but can cause outages if certificates rotate unexpectedly without updating pinned values",
+      "It eliminates the need for TLS 1.3",
+      "It weakens AES encryption down to 64 bits",
+      "It disables DNS caching permanently"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pinning requires careful backup pins and rollout planning so legitimate certificate renewals do not break deployed clients."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "Due to the birthday paradox, approximately how many hash evaluations are expected to find a collision in an ideal n-bit cryptographic hash function?",
+    "options": [
+      "n^2",
+      "2^n",
+      "2^(n/2)",
+      "n / 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because collisions can occur between any pair of outputs, a 256-bit hash provides roughly 128 bits of collision resistance."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What are the two sequential phases defined by HKDF (HMAC-based Key Derivation Function)?",
+    "options": [
+      "Compress and Decompress",
+      "Encrypt and Decrypt",
+      "Extract (concentrate entropy into a pseudorandom key) and Expand (derive output keying material)",
+      "Sign and Revoke"
+    ],
+    "correctIndex": 2,
+    "explanation": "HKDF first extracts uniform entropy from input key material, then expands it into independent context-bound subkeys."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "How are cryptographic MACs or tokens compared safely to prevent timing side-channel leaks?",
+    "options": [
+      "Using constant-time comparison that inspects all bytes regardless of where a mismatch occurs",
+      "Sorting both byte arrays alphabetically first",
+      "Using early-exit string equality returning on the first mismatched byte",
+      "Comparing only the first two characters"
+    ],
+    "correctIndex": 0,
+    "explanation": "Constant-time checks eliminate tiny response-time differences that could otherwise leak partial match progress."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What does Kerckhoffs's Principle state regarding cryptographic system design?",
+    "options": [
+      "Keys should always be derived from the algorithm's source code",
+      "A cryptosystem should remain secure even if everything about the system except the key is public knowledge",
+      "Every message must use a newly invented cipher",
+      "Algorithms should remain secret to stay secure"
+    ],
+    "correctIndex": 1,
+    "explanation": "Public peer review hardens cryptographic algorithms, concentrating all secrecy exclusively in manageable keys."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "In a (t, n) Shamir's Secret Sharing scheme, what do players with strictly fewer than t shares learn about the secret?",
+    "options": [
+      "A deterministic approximation within 10%",
+      "No information at all (information-theoretic secrecy)",
+      "The exact secret length and checksum",
+      "Half of the secret's bits"
+    ],
+    "correctIndex": 1,
+    "explanation": "Polynomial interpolation over a finite field requires t points to uniquely fix a degree (t - 1) polynomial; fewer points leave every secret value equally likely."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "How does `git init` differ from `git clone`?",
+    "options": [
+      "`git init` creates a new empty local repository; `git clone` copies an existing repository along with its history",
+      "`git init` deletes uncommitted changes; `git clone` creates a new branch",
+      "`git init` works only for bare servers; `git clone` works only offline",
+      "`git init` uploads files to a server; `git clone` merges tags"
+    ],
+    "correctIndex": 0,
+    "explanation": "Use `git init` to start tracking a local project from scratch, and `git clone` to copy a remote or existing repository."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the purpose of a `.gitignore` file in a Git repository?",
+    "options": [
+      "To encrypt secret files before pushing",
+      "To disable code reviews on specified branches",
+      "To specify untracked file patterns that Git should exclude from status and staging",
+      "To erase files already committed in history"
+    ],
+    "correctIndex": 2,
+    "explanation": "Patterns listed in `.gitignore` keep build artifacts, logs, and local caches from accidentally being added as untracked files."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What changes does running `git diff --staged` display?",
+    "options": [
+      "Unstaged edits in the working tree compared to the index",
+      "Changes between two remote tags only",
+      "Deleted branches stored on the remote origin",
+      "Changes between the staging area (index) and the last commit (HEAD)"
+    ],
+    "correctIndex": 3,
+    "explanation": "`git diff --staged` (synonym `--cached`) previews exactly what will be recorded in the next commit."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the primary benefit of using Pull Requests (or Merge Requests) in collaborative software engineering?",
+    "options": [
+      "They enable peer code review, discussion, and automated checks before merging changes",
+      "They automatically remove the need for version control",
+      "They bypass all automated unit tests",
+      "They compile code faster than local builds"
+    ],
+    "correctIndex": 0,
+    "explanation": "Review workflows catch defects early, share context across teams, and gate merges on passing CI checks."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What practice defines Continuous Integration (CI)?",
+    "options": [
+      "Keeping feature branches isolated without merging for months",
+      "Deploying manually once every calendar year",
+      "Editing production database rows directly",
+      "Frequently integrating code changes into a shared branch backed by automated builds and tests"
+    ],
+    "correctIndex": 3,
+    "explanation": "Frequent integration paired with automated verification detects merge conflicts and regressions while changes are still small."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What does the software engineering acronym DRY stand for?",
+    "options": [
+      "Don't Repeat Yourself",
+      "Debug Recursively Yesterday",
+      "Dynamic Routing Yield",
+      "Deploy Rapidly Yearly"
+    ],
+    "correctIndex": 0,
+    "explanation": "DRY encourages giving each piece of knowledge or logic a single authoritative representation to reduce inconsistent maintenance."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What principle does YAGNI ('You Aren't Gonna Need It') advocate?",
+    "options": [
+      "Avoiding speculative features or abstractions until they are actually required",
+      "Hardcoding every dependency globally",
+      "Optimizing memory before profiling",
+      "Deleting all tests after launch"
+    ],
+    "correctIndex": 0,
+    "explanation": "YAGNI keeps codebases simpler by deferring complexity until concrete requirements justify it."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "In Semantic Versioning (MAJOR.MINOR.PATCH), when should the MAJOR version number be incremented?",
+    "options": [
+      "For adding a new optional helper function",
+      "When introducing backwards-incompatible breaking API changes",
+      "For a typo fix in comments",
+      "For backwards-compatible bug fixes"
+    ],
+    "correctIndex": 1,
+    "explanation": "MAJOR signals breaking changes, MINOR signals backwards-compatible new features, and PATCH signals backwards-compatible fixes."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the role of a linter in a software engineering workflow?",
+    "options": [
+      "Running live load tests against production APIs",
+      "Statically analyzing source code to flag style violations, suspicious constructs, and potential bugs",
+      "Encrypting environment variables at runtime",
+      "Compressing production Docker images"
+    ],
+    "correctIndex": 1,
+    "explanation": "Linters catch common errors and enforce consistent conventions automatically before code is executed or reviewed."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "How does Kanban generally differ from Scrum in Agile project management?",
+    "options": [
+      "Kanban requires strictly 6-week release freezes",
+      "Kanban emphasizes continuous flow with Work-In-Progress (WIP) limits rather than fixed-length sprints",
+      "Kanban forbids visual task boards",
+      "Scrum never tracks completed tasks"
+    ],
+    "correctIndex": 1,
+    "explanation": "While Scrum plans work in timeboxed sprints, Kanban pulls items continuously while capping concurrent work to expose bottlenecks."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How does `git bisect` help locate the commit that introduced a software bug?",
+    "options": [
+      "It splits large binary files into smaller chunks",
+      "It merges two unrelated repositories into one",
+      "It runs a binary search between a known good commit and a bad commit",
+      "It automatically rewrites commit messages across all branches"
+    ],
+    "correctIndex": 2,
+    "explanation": "Binary searching commit history narrows down a regression among N commits in roughly log2(N) test steps."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What does the `git cherry-pick <commit>` command do?",
+    "options": [
+      "Compresses loose objects into a packfile",
+      "Applies the changes of a specific commit onto the current branch as a new commit",
+      "Displays the author email of a repository",
+      "Deletes a commit permanently from all remotes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cherry-picking selectively copies individual fixes (like hotfixes) onto another branch without merging the entire source branch."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Why is `git reflog` especially useful for recovering from mistaken resets or rebases?",
+    "options": [
+      "It backs up uncommitted files to cloud storage automatically",
+      "It records local history of HEAD and branch tip movements, allowing recovery of unreachable commits",
+      "It scans commit diffs for formatting issues",
+      "It unlocks remote repositories during outages"
+    ],
+    "correctIndex": 1,
+    "explanation": "Until garbage-collected, commits referenced in the local reflog can be checked out or restored even after moving a branch backward."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "When can Git perform a fast-forward merge?",
+    "options": [
+      "Only when merging tags created by another user",
+      "Only when both branches have conflicting edits on the same line",
+      "Only after deleting `.git/index`",
+      "When the target branch pointer is a direct ancestor of the branch being merged (no diverging commits)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Without divergence, Git simply advances the target branch pointer forward without creating a separate merge commit."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What does the Liskov Substitution Principle (the 'L' in SOLID) require?",
+    "options": [
+      "Subtypes must be substitutable for their base types without altering program correctness",
+      "All modules must be compiled into a single binary",
+      "Every class must be limited to exactly one public method",
+      "Interfaces must inherit directly from concrete database drivers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Derived classes should honor the behavioral contract of their base type rather than weakening postconditions or throwing unexpected failures."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "According to the Dependency Inversion Principle (the 'D' in SOLID), how should high-level and low-level modules relate?",
+    "options": [
+      "High-level modules should instantiate low-level concrete classes directly",
+      "Modules should avoid using interfaces or abstract types",
+      "Both high-level and low-level modules should depend on abstractions",
+      "Low-level utilities should override high-level business rules"
+    ],
+    "correctIndex": 2,
+    "explanation": "Depending on interfaces decouples core logic from specific implementations, improving flexibility and unit testability."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which behavioral design pattern establishes a one-to-many subscription so dependents are notified automatically when a subject's state changes?",
+    "options": [
+      "Adapter pattern",
+      "Singleton pattern",
+      "Observer pattern",
+      "Flyweight pattern"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Observer pattern decouples event producers from listeners, powering UI event handling and reactive state updates."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Which design pattern encapsulates interchangeable algorithms behind a common interface so they can be swapped at runtime?",
+    "options": [
+      "Facade pattern",
+      "Prototype pattern",
+      "Strategy pattern",
+      "Bridge pattern"
+    ],
+    "correctIndex": 2,
+    "explanation": "Strategy replaces rigid conditional branches with pluggable algorithm objects sharing the same contract."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What problem does the Adapter structural design pattern solve?",
+    "options": [
+      "Wrapping an incompatible interface so it works with the interface expected by a client",
+      "Preventing a class from ever being instantiated twice",
+      "Running recursive tree traversals iteratively",
+      "Caching expensive network responses in memory"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adapters translate calls and data shapes between existing third-party or legacy classes and client code without modifying the original class."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How does a canary deployment strategy reduce release risk?",
+    "options": [
+      "By skipping automated monitoring after deployment",
+      "By shutting down all servers simultaneously during upgrades",
+      "By deploying only to offline developer laptops",
+      "By routing a small fraction of live traffic to the new version before gradually expanding rollout"
+    ],
+    "correctIndex": 3,
+    "explanation": "Observing errors and latency on a tiny traffic slice limits blast radius if a regression reaches production."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the classic repeating cycle of Test-Driven Development (TDD)?",
+    "options": [
+      "Refactor -> Delete tests -> Merge",
+      "Compile -> Benchmark -> Design",
+      "Red (write failing test) -> Green (make it pass) -> Refactor (clean up)",
+      "Deploy -> Hotfix -> Document"
+    ],
+    "correctIndex": 2,
+    "explanation": "Writing the failing test first clarifies requirements and verifies the test actually detects defects before writing minimal implementation code."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What are the four fundamental content-addressable object types stored internally by Git?",
+    "options": [
+      "file, folder, diff, branch",
+      "index, cache, pack, hook",
+      "node, edge, patch, stash",
+      "blob, tree, commit, tag"
+    ],
+    "correctIndex": 3,
+    "explanation": "Blobs store file data, trees represent directories, commits link snapshots with history/metadata, and annotated tags reference objects."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What is the primary purpose of the Circuit Breaker pattern in distributed microservices?",
+    "options": [
+      "To encrypt database backups on disk",
+      "To serialize JSON objects into XML",
+      "To prevent cascading failures by failing fast when a dependency repeatedly errors and periodically probing recovery",
+      "To double CPU clock speed during spikes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Moving from Closed to Open protects upstream callers from thread exhaustion, while Half-Open probes whether the downstream service recovered."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What does the CQRS (Command Query Responsibility Segregation) architectural pattern separate?",
+    "options": [
+      "Frontend HTML from backend CSS",
+      "Write/update models (commands) from read/query models (queries)",
+      "Primary keys from foreign keys",
+      "Unit tests from integration tests"
+    ],
+    "correctIndex": 1,
+    "explanation": "Splitting commands and queries allows read views to be denormalized and scaled independently of transactional write logic."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "How does Event Sourcing persist the state of an entity or aggregate?",
+    "options": [
+      "As an append-only sequence of immutable state-changing events replayed to derive current state",
+      "By overwriting a single row with no history",
+      "Inside transient browser cookies",
+      "By compressing source code ASTs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Recording every domain event provides a built-in audit trail, temporal queries, and easy projection rebuilding."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "How does the Saga pattern maintain data consistency across microservices without distributed two-phase commit locks?",
+    "options": [
+      "By executing a sequence of local transactions paired with compensating transactions to undo prior steps on failure",
+      "By disabling error handling completely",
+      "By forcing every service to share one monolithic memory heap",
+      "By halting all writes globally every hour"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sagas achieve eventual consistency across service boundaries via choreography (events) or orchestration (coordinator)."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What advantage does consumer-driven contract testing (e.g., Pact) have over full end-to-end tests for API integration?",
+    "options": [
+      "It verifies API request/response expectations rapidly and independently without booting the entire distributed system",
+      "It checks CSS pixel alignment across browsers",
+      "It eliminates the need for versioned API schemas",
+      "It benchmarks physical disk RPM"
+    ],
+    "correctIndex": 0,
+    "explanation": "Verifying shared contracts in isolation catches breaking API changes early while remaining much faster and less flaky than full-stack suites."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What does McCabe's cyclomatic complexity measure for a function or module?",
+    "options": [
+      "The average database query latency",
+      "The total number of lines including comments",
+      "The number of linearly independent execution paths through the control-flow graph",
+      "Heap memory allocated at startup"
+    ],
+    "correctIndex": 2,
+    "explanation": "Higher cyclomatic complexity reflects more branching logic and signals the minimum number of test cases needed for branch-path coverage."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which semantic HTML5 element is specifically intended to wrap a website's primary navigation links?",
+    "options": [
+      "<nav>",
+      "<canvas>",
+      "<span>",
+      "<aside>"
+    ],
+    "correctIndex": 0,
+    "explanation": "Semantic `<nav>` tags convey structural meaning to browsers, search engines, and assistive technologies like screen readers."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the primary purpose of the `alt` attribute on an HTML `<img>` element?",
+    "options": [
+      "To lazy-load JavaScript modules",
+      "To set the image's background border color",
+      "To provide alternative text for screen readers and when the image fails to load",
+      "To compress PNG pixels automatically"
+    ],
+    "correctIndex": 2,
+    "explanation": "Meaningful `alt` descriptions make visual content accessible and act as fallback copy if an image asset is unavailable."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "In the CSS Box Model, what is the correct order of layers from innermost to outermost?",
+    "options": [
+      "Padding, Content, Margin, Border",
+      "Margin, Border, Padding, Content",
+      "Content, Padding, Border, Margin",
+      "Content, Margin, Padding, Border"
+    ],
+    "correctIndex": 2,
+    "explanation": "Padding surrounds the content inside the border, while margin creates transparent spacing outside the border."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What changes when `box-sizing: border-box` is applied to an HTML element in CSS?",
+    "options": [
+      "Margins are automatically collapsed to zero",
+      "Borders can no longer use rounded corners",
+      "Declared width and height include content, padding, and border together",
+      "The element becomes invisible to screen readers"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unlike `content-box`, `border-box` prevents padding and borders from unexpectedly expanding an element's total rendered box dimensions."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which CSS selector carries the HIGHEST specificity among the following?",
+    "options": [
+      "A class selector (.header)",
+      "An ID selector (#header)",
+      "The universal selector (*)",
+      "An element type selector (header)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Specificity ranks inline styles > ID selectors > class/attribute/pseudo-class selectors > element/pseudo-element selectors > universal selector."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the key layout distinction between CSS Flexbox and CSS Grid?",
+    "options": [
+      "Flexbox replaces HTML tables for spreadsheets only",
+      "Grid cannot align items vertically",
+      "Flexbox is designed for one-dimensional layout (row or column); Grid is two-dimensional (rows and columns simultaneously)",
+      "Flexbox works only in older browsers without CSS3"
+    ],
+    "correctIndex": 2,
+    "explanation": "Use Flexbox to distribute items along a single axis and Grid to explicitly structure full 2D page or component layouts."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What does the HTTP status code `201 Created` indicate?",
+    "options": [
+      "The requested resource moved temporarily",
+      "The server rejected the client's API key",
+      "The client submitted invalid JSON syntax",
+      "The request succeeded and created a new resource on the server"
+    ],
+    "correctIndex": 3,
+    "explanation": "REST APIs conventionally return 201 after a POST creates a record, often paired with a Location header pointing to the new URI."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What does the HTTP status code `204 No Content` signify?",
+    "options": [
+      "The requested page does not exist",
+      "The request succeeded and the response intentionally contains no body payload",
+      "Authentication credentials expired",
+      "The server crashed during processing"
+    ],
+    "correctIndex": 1,
+    "explanation": "204 is commonly returned for successful DELETE or state-update requests when clients do not need a JSON payload back."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which condition causes a web API to return HTTP status code `429 Too Many Requests`?",
+    "options": [
+      "The server's TLS certificate is self-signed",
+      "A database column is nullable",
+      "The client exceeded the server's rate-limit quota in a given time window",
+      "The URL path is missing a trailing slash"
+    ],
+    "correctIndex": 2,
+    "explanation": "429 communicates throttling and is often accompanied by a `Retry-After` header indicating when the client may retry."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the standard semantic difference between HTTP `PUT` and HTTP `PATCH`?",
+    "options": [
+      "PUT can only send plain text while PATCH sends images",
+      "PATCH is encrypted while PUT is plaintext",
+      "PUT reads data; PATCH deletes data",
+      "PUT replaces the target resource entirely; PATCH applies partial modifications"
+    ],
+    "correctIndex": 3,
+    "explanation": "In REST design, PUT submits the full representation of a resource, whereas PATCH carries only the fields to update."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "How does browser `localStorage` differ from `sessionStorage` in persistence?",
+    "options": [
+      "localStorage is wiped every 60 seconds",
+      "sessionStorage is shared automatically across all open websites",
+      "localStorage stores data solely on the backend server",
+      "localStorage persists across browser restarts; sessionStorage clears when the page tab/session closes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both are origin-scoped key-value stores, but `sessionStorage` lives only for a single top-level tab session."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How does `<script defer>` differ from `<script async>` when loading external JavaScript in HTML?",
+    "options": [
+      "`defer` blocks HTML parsing; `async` waits until page close",
+      "`defer` runs only on mobile devices",
+      "`defer` downloads in parallel and executes in order after parsing completes; `async` executes as soon as downloaded",
+      "`async` preserves document order; `defer` runs randomly"
+    ],
+    "correctIndex": 2,
+    "explanation": "Use `defer` for scripts that depend on DOM readiness or execution order, and `async` for independent scripts like analytics."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the role of the ARIA `aria-label` attribute on an HTML control such as an icon-only button?",
+    "options": [
+      "Increases the button's CSS font size automatically",
+      "Blocks keyboard focus on the element",
+      "Provides an accessible name for screen readers when no visible text label is present",
+      "Translates the entire site into multiple languages"
+    ],
+    "correctIndex": 2,
+    "explanation": "Icon buttons otherwise announce nothing meaningful; `aria-label` supplies assistive technologies a concise action description."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How does CSS `position: sticky` behave during scrolling?",
+    "options": [
+      "Removes the element from document layout immediately",
+      "Always overlaps the top of the viewport immediately on load",
+      "Locks scrolling on the entire document body",
+      "Flows relatively until a specified scroll threshold is reached, then sticks within its containing block"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sticky headers remain inside normal layout flow initially and stop sticking once the bottom edge of their parent container scrolls away."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How do browsers and servers use the HTTP `ETag` header for conditional caching?",
+    "options": [
+      "To advertise supported TLS cipher suites",
+      "To encode form uploads in multipart chunks",
+      "To specify CORS allowed origins",
+      "To identify a resource version so `If-None-Match` can trigger a `304 Not Modified` response"
+    ],
+    "correctIndex": 3,
+    "explanation": "When the client's cached ETag matches the current server version, the server saves bandwidth by returning 304 with no body."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What distinguishes HTTP `502 Bad Gateway` from `504 Gateway Timeout`?",
+    "options": [
+      "502 means a proxy received an invalid response from upstream; 504 means upstream did not respond in time",
+      "502 means DNS is disabled; 504 means disk is full",
+      "502 occurs only on GET; 504 occurs only on POST",
+      "502 indicates client syntax errors; 504 indicates missing authentication"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both reflect reverse-proxy/gateway issues, but 502 reports malformed or broken upstream replies while 504 reports timeouts."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What major HTTP/2 feature eliminates application-layer head-of-line blocking experienced in HTTP/1.1?",
+    "options": [
+      "Removing TLS support from browsers",
+      "Disabling header compression entirely",
+      "Multiplexing multiple concurrent request/response streams over a single TCP connection",
+      "Opening a separate TCP socket per image byte"
+    ],
+    "correctIndex": 2,
+    "explanation": "Binary framing interleaves frames from multiple streams concurrently on one connection, paired with HPACK header compression."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How do WebSockets differ from Server-Sent Events (SSE)?",
+    "options": [
+      "SSE requires custom UDP packets",
+      "WebSockets provide full-duplex bidirectional communication; SSE is unidirectional server-to-client over HTTP",
+      "WebSockets cannot cross HTTPS ports",
+      "SSE is bidirectional; WebSockets only send server-to-client data"
+    ],
+    "correctIndex": 1,
+    "explanation": "SSE works simply over standard HTTP with automatic reconnection for live feeds, while WebSockets excel at interactive two-way messaging."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What are the three root operation types defined in the GraphQL specification?",
+    "options": [
+      "SELECT, INSERT, UPDATE",
+      "Query, Mutation, Subscription",
+      "GET, POST, DELETE",
+      "Read, Write, Broadcast"
+    ],
+    "correctIndex": 1,
+    "explanation": "Queries fetch data, Mutations modify data, and Subscriptions deliver real-time event streams."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What data-fetching problem does GraphQL primarily help solve compared to rigid REST endpoints?",
+    "options": [
+      "Replacing TLS encryption on mobile devices",
+      "Preventing servers from storing relational tables",
+      "Removing the need for backend authentication",
+      "Over-fetching and under-fetching by allowing clients to specify exact fields required"
+    ],
+    "correctIndex": 3,
+    "explanation": "Clients traverse schema graphs in a single request and receive only the requested fields."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What does the `immutable` directive in an HTTP `Cache-Control` response header tell the browser?",
+    "options": [
+      "Always compress the file with Brotli",
+      "Never store the resource in browser cache",
+      "The resource will not change during its freshness lifetime, so avoid conditional revalidation even on manual reload",
+      "Require HTTPS client certificates"
+    ],
+    "correctIndex": 2,
+    "explanation": "Content-hashed static assets (e.g., `app.9f3a1.js`) benefit from `immutable` by eliminating unnecessary 304 round trips on refresh."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "Why is cursor-based pagination generally preferred over offset-based pagination for large, frequently updated feeds?",
+    "options": [
+      "It requires storing the entire dataset in browser localStorage",
+      "It works without sorting columns",
+      "It automatically removes all duplicate database indexes",
+      "It avoids skipped or duplicated items during concurrent inserts and skips costly deep OFFSET scans"
+    ],
+    "correctIndex": 3,
+    "explanation": "Anchoring queries on an indexed cursor value keeps page boundaries stable and query performance predictable at deep pages."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "Which transport protocol underpins HTTP/3 to eliminate TCP-level head-of-line blocking between multiplexed streams?",
+    "options": [
+      "SSH over IPsec",
+      "SCTP over ICMP",
+      "QUIC over UDP",
+      "FTP over TCP"
+    ],
+    "correctIndex": 2,
+    "explanation": "QUIC integrates TLS 1.3 and independent stream recovery over UDP so packet loss on one stream does not stall unrelated streams."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What happens when a CSS property like `opacity: 0.99` or `transform: translateZ(0)` creates a new stacking context?",
+    "options": [
+      "Descendants' `z-index` values are compared only inside that context and cannot jump above external siblings outside it",
+      "It forces `z-index` values to invert globally",
+      "It disables click events on descendant buttons",
+      "It merges all child elements into one HTML table"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stacking contexts encapsulate painting order as atomic layers, a common source of surprising `z-index` bugs."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "Which pattern is the standard solution to the N+1 database query problem in GraphQL field resolvers?",
+    "options": [
+      "Disabling GraphQL nested queries completely",
+      "Storing raw SQL directly inside client React components",
+      "Batching and per-request caching (such as the DataLoader pattern)",
+      "Replacing all database tables with cookies"
+    ],
+    "correctIndex": 2,
+    "explanation": "DataLoader coalesces individual resolver ID lookups within a single event-loop tick into one batched query and caches results per request."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What defines Level 3—the highest level—of the Richardson Maturity Model for RESTful APIs?",
+    "options": [
+      "Using HTTP POST for every endpoint",
+      "Returning CSV instead of JSON",
+      "Hardcoding server IP addresses inside responses",
+      "HATEOAS (Hypermedia as the Engine of Application State), embedding navigable links for valid next actions"
+    ],
+    "correctIndex": 3,
+    "explanation": "Level 3 adds discoverable hypermedia controls so clients follow links rather than hardcoding every URI transition."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "How do modern browsers treat a cookie configured with `SameSite=Lax` during cross-site requests?",
+    "options": [
+      "Send it unconditionally on every cross-site POST form",
+      "Never send it under any circumstances, including direct link clicks",
+      "Expose it to all third-party iframes via JavaScript",
+      "Send it on top-level safe GET navigations, while withholding it on cross-site subrequests and POST forms"
+    ],
+    "correctIndex": 3,
+    "explanation": "`SameSite=Lax` balances usability (staying signed in when clicking external links) with strong protection against common cross-site POST requests."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What primary encapsulation benefit does Shadow DOM provide in Web Components?",
+    "options": [
+      "Automatic server-side rendering in Node.js",
+      "Scoping component markup and CSS styles so they do not leak out or collide with the host document",
+      "Built-in SQL database indexing inside the browser",
+      "Disabling browser developer tools for users"
+    ],
+    "correctIndex": 1,
+    "explanation": "Attaching a shadow tree isolates internal selectors and DOM structure from accidental page-wide CSS overrides."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Which cloud service model manages the OS, runtime, patching, and scaling while letting developers focus on deploying application code?",
+    "options": [
+      "Bare-Metal Colocation",
+      "Platform as a Service (PaaS)",
+      "Network Layer Routing",
+      "On-Premises Rack Hosting"
+    ],
+    "correctIndex": 1,
+    "explanation": "PaaS offerings abstract server administration away so teams deploy code artifacts directly onto a managed platform."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "How are serverless Functions-as-a-Service (FaaS) typically executed and billed?",
+    "options": [
+      "Per line of source code uploaded",
+      "Event-driven execution billed by invocation count and runtime duration, capable of scaling to zero",
+      "Fixed monthly fee for idle dedicated servers",
+      "Only during scheduled midnight batch windows"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cloud providers dynamically spin up execution environments per event and stop charging when functions are idle."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "How does cloud object storage (e.g., S3) differ from block storage (e.g., EBS)?",
+    "options": [
+      "Object storage accesses immutable blobs and metadata via HTTP APIs; block storage acts as low-latency raw disks attached to VMs",
+      "Object storage requires physical tape swaps",
+      "Object storage mounts as a local boot partition; block storage only uses HTTP",
+      "Block storage cannot store databases"
+    ],
+    "correctIndex": 0,
+    "explanation": "Object storage excels for unstructured assets and backups, whereas block storage fits databases and OS root volumes."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "How do Availability Zones (AZs) relate to a cloud Region?",
+    "options": [
+      "AZs replace DNS across private networks",
+      "A single Availability Zone spans multiple continents",
+      "Regions exist strictly inside one server rack",
+      "A Region contains multiple physically isolated AZs linked by low-latency networking for fault tolerance"
+    ],
+    "correctIndex": 3,
+    "explanation": "AZs have independent power, cooling, and networking so applications spread across them survive single-datacenter failures."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "In a Dockerfile, how does the `COPY` instruction differ from `RUN`?",
+    "options": [
+      "`COPY` transfers files from the build context into the image; `RUN` executes shell commands while building an image layer",
+      "`COPY` deletes unused layers; `RUN` exposes TCP ports",
+      "`RUN` copies files from the host; `COPY` starts the final server",
+      "`RUN` edits DNS records; `COPY` schedules cron jobs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both create immutable image layers at build time, while `CMD` or `ENTRYPOINT` specifies what executes when a container starts."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What is the primary objective of unsupervised machine learning?",
+    "options": [
+      "Discovering hidden patterns, clusters, or representations in unlabeled data",
+      "Predicting labeled categories using human-annotated examples",
+      "Training game bots strictly through reward penalties",
+      "Converting Python bytecode into assembly"
+    ],
+    "correctIndex": 0,
+    "explanation": "Without target labels, algorithms like clustering and dimensionality reduction uncover inherent data structure."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "What does the K-Means clustering algorithm iteratively minimize?",
+    "options": [
+      "The depth of a decision tree",
+      "The sum of squared distances between points and their assigned cluster centroids",
+      "Cross-entropy against labeled categories",
+      "The number of input features"
+    ],
+    "correctIndex": 1,
+    "explanation": "K-Means alternates between assigning points to the nearest centroid and recomputing each centroid as the mean of its assigned points."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "In binary classification, what does the Recall (Sensitivity) metric measure?",
+    "options": [
+      "TN / (TN + FP)",
+      "TP / (TP + FN)",
+      "TP / (TP + FP)",
+      "(TP + TN) / Total"
+    ],
+    "correctIndex": 1,
+    "explanation": "Recall captures the proportion of all actual positive cases that the classifier correctly identifies, crucial when false negatives are costly."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "easy",
+    "questionText": "Why do machine learning workflows keep a separate validation set distinct from the test set?",
+    "options": [
+      "To tune hyperparameters and compare candidate models without leaking information from the final unbiased test evaluation",
+      "To replace input feature normalization",
+      "To double the training dataset size automatically",
+      "Because neural networks cannot evaluate floating-point numbers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Repeatedly tuning against the test set overfits design choices to it; reserving it until the end produces an honest generalization estimate."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How do containers fundamentally differ from traditional Virtual Machines in isolation?",
+    "options": [
+      "Containers require a separate full guest OS kernel per instance",
+      "Containers require physical hypervisor switches per packet",
+      "Containers share the host OS kernel using OS-level isolation; VMs emulate hardware and boot separate guest kernels",
+      "VMs cannot run Linux software"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sharing the host kernel makes containers lightweight and fast to start compared to full VMs, though VMs provide a stronger hardware virtualization boundary."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the main benefit of using multi-stage builds in Docker?",
+    "options": [
+      "Bypassing container registry authentication",
+      "Separating build-time compilers/tools from the minimal final runtime image",
+      "Automatically encrypting environment variables inside Git",
+      "Running multiple Linux kernels inside one container"
+    ],
+    "correctIndex": 1,
+    "explanation": "Copying only compiled artifacts into a slim final base stage shrinks image size, speeds pulls, and excludes unnecessary build tooling."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What is the smallest deployable computing unit managed by Kubernetes?",
+    "options": [
+      "Pod",
+      "Cluster",
+      "Node",
+      "Ingress"
+    ],
+    "correctIndex": 0,
+    "explanation": "A Pod wraps one or more tightly coupled containers that share a network namespace (IP/ports) and optional mounted volumes."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What critical role does `etcd` play inside a Kubernetes control plane?",
+    "options": [
+      "Frontend load balancer routing browser TLS traffic",
+      "Container image compiler replacing Docker BuildKit",
+      "Strongly consistent distributed key-value store persisting all cluster configuration and state",
+      "Log aggregation dashboard for developers"
+    ],
+    "correctIndex": 2,
+    "explanation": "The API server reads and writes desired and observed cluster objects in etcd, making etcd backups essential for disaster recovery."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How is the F1-score calculated from Precision and Recall?",
+    "options": [
+      "Their arithmetic average: (P + R) / 2",
+      "Their absolute difference: |P - R|",
+      "Their harmonic mean: 2 * (P * R) / (P + R)",
+      "Their product squared: (P * R)^2"
+    ],
+    "correctIndex": 2,
+    "explanation": "The harmonic mean heavily penalizes extreme imbalance, producing a high F1-score only when both Precision and Recall are strong."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "In the bias-variance tradeoff, a model displaying high bias on both training and validation sets typically suffers from what?",
+    "options": [
+      "Data augmentation leakage",
+      "Underfitting",
+      "Overfitting",
+      "Exploding gradients"
+    ],
+    "correctIndex": 1,
+    "explanation": "High bias means the model's assumptions are too simplistic to capture true underlying relationships in the data."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "How does L1 (Lasso) regularization differ characteristically from L2 (Ridge) regularization?",
+    "options": [
+      "L1 removes the need for a loss function",
+      "L2 forces all weights to become negative integers",
+      "L2 deletes training examples automatically",
+      "L1 encourages sparsity by driving less useful weights exactly to zero; L2 shrinks weights smoothly toward zero"
+    ],
+    "correctIndex": 3,
+    "explanation": "The absolute-value penalty in L1 performs implicit feature selection, while L2's quadratic penalty spreads weight magnitudes smoothly."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "medium",
+    "questionText": "What problem does Retrieval-Augmented Generation (RAG) address in Large Language Model (LLM) systems?",
+    "options": [
+      "Compressing JPEG images into SQL tables",
+      "Eliminating tokenization from text inputs",
+      "Grounding responses in up-to-date, verifiable external documents retrieved at query time to reduce hallucinations",
+      "Training foundation models from scratch without GPUs"
+    ],
+    "correctIndex": 2,
+    "explanation": "RAG injects relevant domain snippets into the prompt context so models cite current knowledge without costly retraining."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "How does a Kubernetes service mesh (such as Istio or Linkerd) commonly enforce mTLS, retries, and traffic telemetry transparently?",
+    "options": [
+      "By storing all HTTP payloads inside DNS TXT records",
+      "By replacing the Linux scheduler inside the hypervisor",
+      "By injecting a sidecar proxy container alongside each workload pod to intercept traffic",
+      "By rewriting application source code during runtime compilation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sidecar proxies offload cross-cutting networking, identity, and observability concerns into a configurable data plane."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "Which pair of Linux kernel mechanisms primarily powers container isolation and resource throttling?",
+    "options": [
+      "cron jobs and systemd timers",
+      "Namespaces (isolation of views) and cgroups (CPU/memory/I/O limits)",
+      "iptables and SSH keys",
+      "swap partitions and symlinks"
+    ],
+    "correctIndex": 1,
+    "explanation": "Namespaces restrict what processes can see (PID, net, mount), while control groups (cgroups) limit how many hardware resources they can consume."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "How does Kubernetes Horizontal Pod Autoscaler (HPA) differ from Vertical Pod Autoscaler (VPA)?",
+    "options": [
+      "HPA upgrades the Kubernetes version; VPA rolls back images",
+      "HPA adjusts the number of pod replicas; VPA adjusts CPU and memory requests/limits of pods",
+      "HPA compresses pod logs; VPA restarts failed nodes only",
+      "VPA creates new cloud regions; HPA manages TLS keys"
+    ],
+    "correctIndex": 1,
+    "explanation": "HPA scales out/in horizontally for stateless traffic spikes, while VPA right-sizes individual pod resource allocations."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What does an ROC-AUC score of 0.5 indicate for a binary classification model?",
+    "options": [
+      "100% precision with 0% recall",
+      "The training dataset is completely empty",
+      "Perfect separation between positive and negative classes",
+      "Performance equivalent to random guessing across thresholds"
+    ],
+    "correctIndex": 3,
+    "explanation": "AUC represents the probability that a random positive scores higher than a random negative; 0.5 reflects no discriminative ranking power."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "How does Dropout reduce overfitting during deep neural network training?",
+    "options": [
+      "By setting the learning rate permanently to zero",
+      "By rounding all weights to binary 0 or 1",
+      "By randomly zeroing a fraction of activations on each training step to prevent neuron co-adaptation",
+      "By deleting half the training dataset before epoch 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Forcing layers not to rely on specific individual neurons acts like training an implicit ensemble of thinner subnetworks."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "What core query capability makes vector databases central to modern semantic search and RAG pipelines?",
+    "options": [
+      "Executing ACID multi-table relational joins on spreadsheets",
+      "Fast approximate nearest-neighbor (ANN) search over high-dimensional embedding vectors",
+      "Caching raw TLS session tickets",
+      "Running regular expressions strictly on file permissions"
+    ],
+    "correctIndex": 1,
+    "explanation": "Indexes like HNSW or IVF find semantically similar embeddings across millions of items far faster than brute-force distance scans."
+  },
+  {
+    "topicId": "cs-dsa-security-web",
+    "difficulty": "hard",
+    "questionText": "Under the cloud Shared Responsibility Model, how do customer security obligations compare between IaaS and SaaS?",
+    "options": [
+      "Customers must physically guard data center doors in IaaS",
+      "The cloud provider owns user passwords and business data in both models",
+      "In IaaS customers patch OS, runtime, and apps; in SaaS the provider manages almost the entire stack while customers govern data and access",
+      "SaaS requires customers to patch the underlying Linux kernel"
+    ],
+    "correctIndex": 2,
+    "explanation": "Moving from IaaS to PaaS to SaaS shifts infrastructure patching responsibilities toward the provider, while data classification and identity governance remain shared or customer-owned."
+  }
+]

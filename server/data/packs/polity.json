@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "On which date was the Constitution of India adopted by the Constituent Assembly?",
+    "options": [
+      "15 August 1947",
+      "26 January 1950",
+      "26 November 1949",
+      "24 January 1950"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Constituent Assembly adopted the Constitution on 26 November 1949, celebrated annually as Constitution Day (Samvidhan Diwas), while it came into full force on 26 January 1950."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Who was elected as the permanent President of the Constituent Assembly of India?",
+    "options": [
+      "Dr. Rajendra Prasad",
+      "Jawaharlal Nehru",
+      "Dr. B.R. Ambedkar",
+      "Sardar Vallabhbhai Patel"
+    ],
+    "correctIndex": 0,
+    "explanation": "On 11 December 1946, Dr. Rajendra Prasad was elected permanent President of the Constituent Assembly, succeeding temporary President Dr. Sachchidananda Sinha."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which plan led to the formation of the Constituent Assembly of India in 1946?",
+    "options": [
+      "Wavell Plan",
+      "Mountbatten Plan",
+      "Cripps Mission Plan",
+      "Cabinet Mission Plan"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Constituent Assembly was constituted in November 1946 under the scheme formulated by the Cabinet Mission Plan."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "How long did the Constituent Assembly take to frame the Constitution of India?",
+    "options": [
+      "3 years, 11 months and 18 days",
+      "2 years, 11 months and 18 days",
+      "2 years, 6 months and 22 days",
+      "3 years, 2 months and 14 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Constituent Assembly held 11 sessions over 2 years, 11 months and 18 days, from 9 December 1946 to 26 November 1949."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Who served as the Constitutional Advisor to the Constituent Assembly of India?",
+    "options": [
+      "Sir B.N. Rau",
+      "Alladi Krishnaswami Ayyar",
+      "K.M. Munshi",
+      "N. Gopalaswami Ayyangar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sir Benegal Narsing Rau (B.N. Rau) was appointed Constitutional Advisor and prepared the initial draft of the Constitution for the Drafting Committee."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Who moved the historic 'Objectives Resolution' in the Constituent Assembly on 13 December 1946?",
+    "options": [
+      "C. Rajagopalachari",
+      "Jawaharlal Nehru",
+      "Dr. Rajendra Prasad",
+      "Dr. B.R. Ambedkar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jawaharlal Nehru moved the Objectives Resolution outlining the philosophy and fundamentals of the Constitution; its modified version forms the Preamble."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which British Act first introduced the system of 'Dyarchy' in the provinces of British India?",
+    "options": [
+      "Indian Councils Act, 1909",
+      "Charter Act of 1853",
+      "Government of India Act, 1919",
+      "Government of India Act, 1935"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Government of India Act, 1919 (Montagu-Chelmsford Reforms) divided provincial subjects into 'transferred' and 'reserved' categories, introducing dyarchy in provinces."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which British legislation first introduced separate electorates for Muslims in India?",
+    "options": [
+      "Government of India Act, 1919",
+      "Government of India Act, 1858",
+      "Indian Councils Act, 1892",
+      "Indian Councils Act, 1909"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Indian Councils Act, 1909 (Morley-Minto Reforms) introduced communal representation by providing separate electorates for Muslims."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Act established the Supreme Court at Calcutta in 1774?",
+    "options": [
+      "Charter Act of 1833",
+      "Charter Act of 1813",
+      "Pitt's India Act of 1784",
+      "Regulating Act of 1773"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Regulating Act of 1773 provided for the establishment of a Supreme Court at Fort William, Calcutta in 1774 with a Chief Justice and three other judges."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "In the Drafting Committee of the Constituent Assembly, who replaced B.L. Mitter after he resigned due to ill health?",
+    "options": [
+      "K.M. Munshi",
+      "N. Madhava Rau",
+      "T.T. Krishnamachari",
+      "Syed Mohammad Saadullah"
+    ],
+    "correctIndex": 1,
+    "explanation": "N. Madhava Rau replaced B.L. Mitter on the seven-member Drafting Committee, while T.T. Krishnamachari replaced D.P. Khaitan after his death in 1948."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Charter Act first created a separate Governor-General's Legislative Council and introduced an open competition system for civil services?",
+    "options": [
+      "Charter Act of 1813",
+      "Charter Act of 1853",
+      "Government of India Act, 1858",
+      "Charter Act of 1833"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Charter Act of 1853 separated legislative and executive functions of the Governor-General's Council and introduced open competition for recruitment to the Indian Civil Service."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which committee of the Constituent Assembly was chaired by Sardar Vallabhbhai Patel?",
+    "options": [
+      "Union Constitution Committee",
+      "Steering Committee",
+      "Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas",
+      "Union Powers Committee"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sardar Patel chaired the Provincial Constitution Committee and the Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas; Nehru chaired the Union Powers and Union Constitution Committees."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which three words were inserted into the Preamble of the Indian Constitution by the 42nd Amendment Act, 1976?",
+    "options": [
+      "Democratic, Republic, Sovereign",
+      "Justice, Secular, Unity",
+      "Liberty, Equality, Fraternity",
+      "Socialist, Secular, Integrity"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 42nd Constitutional Amendment Act, 1976 added 'Socialist', 'Secular', and 'Integrity' to the Preamble—the only time the Preamble has been amended."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "The concept of Directive Principles of State Policy in the Indian Constitution was borrowed from which country?",
+    "options": [
+      "United Kingdom",
+      "United States",
+      "Canada",
+      "Ireland"
+    ],
+    "correctIndex": 3,
+    "explanation": "India borrowed the Directive Principles of State Policy (Part IV) from the Irish Constitution of 1937, which itself drew inspiration from the Spanish Constitution."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "From which country's constitution did India adopt the system of Parliamentary Government?",
+    "options": [
+      "United Kingdom",
+      "United States",
+      "France",
+      "Australia"
+    ],
+    "correctIndex": 0,
+    "explanation": "India's parliamentary system, rule of law, single citizenship, and cabinet government are derived from the British (Westminster) Constitution."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "The ideals of 'Liberty, Equality and Fraternity' in the Preamble were inspired by which country?",
+    "options": [
+      "United States",
+      "France",
+      "Germany",
+      "Russia"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Preamble's ideals of Liberty, Equality, and Fraternity—along with the concept of a Republic—were inspired by the French Revolution and Constitution."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "From which country were the Fundamental Duties (Part IV-A) borrowed?",
+    "options": [
+      "USSR (Soviet Union)",
+      "Ireland",
+      "South Africa",
+      "Japan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fundamental Duties were added by the 42nd Amendment (1976) on the recommendation of the Swaran Singh Committee, inspired by the Constitution of the former USSR."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which feature of the Indian Constitution was borrowed from the Australian Constitution?",
+    "options": [
+      "Impeachment of the President",
+      "Advisory jurisdiction of the Supreme Court",
+      "Concurrent List and joint sitting of Parliament",
+      "Procedure for constitutional amendment"
+    ],
+    "correctIndex": 2,
+    "explanation": "Australia provided the Concurrent List, joint sitting of both Houses of Parliament (Article 108), and freedom of trade, commerce, and intercourse."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "The procedure for the amendment of the Indian Constitution and the election of Rajya Sabha members are borrowed from which country?",
+    "options": [
+      "Germany",
+      "Canada",
+      "South Africa",
+      "Japan"
+    ],
+    "correctIndex": 2,
+    "explanation": "The amendment procedure under Article 368 and the indirect election of Rajya Sabha members were adapted from the Constitution of South Africa."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which phrase in the Indian Constitution was adopted from the Japanese Constitution?",
+    "options": [
+      "Due process of law",
+      "Procedure established by law",
+      "Equal protection of the laws",
+      "Collective responsibility"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 21 originally used 'procedure established by law' inspired by the Japanese Constitution, unlike the American doctrine of 'due process of law'."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which of the following is a unitary rather than federal feature of the Indian Constitution?",
+    "options": [
+      "Division of powers in the Seventh Schedule",
+      "Supremacy of the Constitution",
+      "Single citizenship and integrated judiciary",
+      "Bicameral central legislature"
+    ],
+    "correctIndex": 2,
+    "explanation": "Single citizenship, an integrated judiciary, appointment of Governors by the Centre, and emergency provisions give India a strong unitary tilt."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "In which case did the Supreme Court first rule that the Preamble is NOT a part of the Constitution?",
+    "options": [
+      "S.R. Bommai Case (1994)",
+      "Kesavananda Bharati Case (1973)",
+      "Berubari Union Case (1960)",
+      "LIC of India Case (1995)"
+    ],
+    "correctIndex": 2,
+    "explanation": "In Berubari Union (1960), the Court held the Preamble was not part of the Constitution; this was later overruled in Kesavananda Bharati (1973) and reaffirmed in LIC of India (1995)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Who described the Indian Constitution as 'quasi-federal'?",
+    "options": [
+      "K.C. Wheare",
+      "Granville Austin",
+      "Sir Ivor Jennings",
+      "Morris Jones"
+    ],
+    "correctIndex": 0,
+    "explanation": "Constitutional scholar K.C. Wheare characterized India as 'quasi-federal'—a unitary state with subsidiary federal features."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "What is the exact sequence of the three forms of 'Justice' mentioned in the Preamble to the Constitution of India?",
+    "options": [
+      "Political, social and economic",
+      "Social, economic and political",
+      "Social, political and economic",
+      "Economic, social and political"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Preamble secures to all citizens 'JUSTICE, social, economic and political'—an ideal drawn from the Russian Revolution of 1917."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "How does Article 1 of the Constitution describe India?",
+    "options": [
+      "Union of States",
+      "Confederation of States",
+      "Federation of States",
+      "Unitary Republic of States"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 1(1) states that 'India, that is Bharat, shall be a Union of States,' signifying that states have no right to secede."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Part of the Indian Constitution deals with Citizenship?",
+    "options": [
+      "Part III",
+      "Part IV",
+      "Part I",
+      "Part II"
+    ],
+    "correctIndex": 3,
+    "explanation": "Part II of the Constitution (Articles 5 to 11) contains provisions regarding citizenship at the commencement of the Constitution and empowers Parliament to regulate it."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Act provides the statutory framework for acquisition and termination of Indian citizenship after 26 January 1950?",
+    "options": [
+      "Foreigners Act, 1946",
+      "States Reorganisation Act, 1956",
+      "Citizenship Act, 1955",
+      "Representation of the People Act, 1951"
+    ],
+    "correctIndex": 2,
+    "explanation": "Enacted under Article 11, the Citizenship Act, 1955 sets out five modes of acquisition (birth, descent, registration, naturalisation, incorporation of territory) and three modes of loss."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Article empowers Parliament to form a new State or alter the area, boundary, or name of an existing State?",
+    "options": [
+      "Article 2",
+      "Article 4",
+      "Article 3",
+      "Article 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 3 deals with internal readjustment of existing states; Article 2 covers admission or establishment of new states not already part of the Union."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "What type of majority in Parliament is required to alter the boundaries or name of an Indian State under Article 3?",
+    "options": [
+      "Simple majority",
+      "Absolute majority of total membership",
+      "Special majority plus ratification by half the states",
+      "Special majority of two-thirds present and voting"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 4, laws made under Articles 2 and 3 are not deemed constitutional amendments under Article 368 and can be passed by a simple majority."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which commission recommended the reorganisation of Indian states broadly on a linguistic basis in 1955?",
+    "options": [
+      "Dhar Commission",
+      "Fazl Ali Commission",
+      "JVP Committee",
+      "Sarkaria Commission"
+    ],
+    "correctIndex": 1,
+    "explanation": "The States Reorganisation Commission (1953–1955), headed by Justice Fazl Ali with K.M. Panikkar and H.N. Kunzru, accepted language as a basis while rejecting 'one language, one state'."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Under Article 9 of the Constitution, what happens to a person who voluntarily acquires the citizenship of a foreign state?",
+    "options": [
+      "They remain a citizen until Parliament votes to terminate it",
+      "Their Indian citizenship is suspended for five years",
+      "They retain dual citizenship with prior notice",
+      "They cease to be a citizen of India"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 9 explicitly bars dual citizenship: any person who voluntarily acquires the citizenship of a foreign state shall not be a citizen of India."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment made Sikkim a full-fledged 22nd State of the Indian Union in 1975?",
+    "options": [
+      "38th Amendment Act",
+      "35th Amendment Act",
+      "32nd Amendment Act",
+      "36th Amendment Act"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 35th Amendment (1974) made Sikkim an 'associate state', and the 36th Amendment (1975) made it a full-fledged state of India, repealing Article 2A and the Tenth Schedule as it then stood."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Part of the Indian Constitution contains Fundamental Rights?",
+    "options": [
+      "Part V",
+      "Part III",
+      "Part IV",
+      "Part II"
+    ],
+    "correctIndex": 1,
+    "explanation": "Part III (Articles 12 to 35) enumerates Fundamental Rights and is often called the 'Magna Carta of India'."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Fundamental Right is guaranteed under Article 21 of the Indian Constitution?",
+    "options": [
+      "Freedom of speech and expression",
+      "Protection of life and personal liberty",
+      "Right against exploitation",
+      "Protection against arrest and detention"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 21 states that no person shall be deprived of his life or personal liberty except according to procedure established by law."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Article did Dr. B.R. Ambedkar call the 'heart and soul of the Constitution'?",
+    "options": [
+      "Article 32",
+      "Article 19",
+      "Article 14",
+      "Article 21"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dr. Ambedkar called Article 32 (Right to Constitutional Remedies) the heart and soul of the Constitution because it empowers citizens to move the Supreme Court directly to enforce Fundamental Rights."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "The Right to Education for children aged 6 to 14 years is guaranteed under which Article?",
+    "options": [
+      "Article 29",
+      "Article 24",
+      "Article 45",
+      "Article 21A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Inserted by the 86th Constitutional Amendment Act, 2002, Article 21A makes free and compulsory education for children aged 6–14 a Fundamental Right."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Article prohibits the employment of children below the age of 14 in factories, mines, or hazardous activities?",
+    "options": [
+      "Article 21A",
+      "Article 23",
+      "Article 24",
+      "Article 15"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 24 prohibits employment of children under 14 in factories, mines, or any other hazardous employment as part of the Right against Exploitation."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Fundamental Right was removed from Part III by the 44th Constitutional Amendment Act, 1978?",
+    "options": [
+      "Right to Property",
+      "Right to Constitutional Remedies",
+      "Right to Freedom of Religion",
+      "Right to Education"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 44th Amendment deleted Article 19(1)(f) and Article 31, making the Right to Property a legal/constitutional right under Article 300A in Part XII."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which set of Fundamental Rights is available exclusively to citizens of India and NOT to foreigners?",
+    "options": [
+      "Articles 14, 20, 21, 21A and 22",
+      "Articles 15, 16, 19, 29 and 30",
+      "Articles 14, 15, 25, 26 and 28",
+      "Articles 20, 21, 23, 24 and 25"
+    ],
+    "correctIndex": 1,
+    "explanation": "Articles 15, 16, 19, 29, and 30 are available only to Indian citizens; rights under Articles 14, 20, 21, 21A, 22, 23, 24, 25, 26, 27, and 28 apply to both citizens and foreigners (except enemy aliens)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Article grants protection against ex-post facto laws, double jeopardy, and self-incrimination?",
+    "options": [
+      "Article 19",
+      "Article 20",
+      "Article 21",
+      "Article 22"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 20 protects accused persons from retrospective criminal laws (20(1)), double jeopardy (20(2)), and compelled self-incrimination (20(3))."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Under Article 18, which category of titles is the State still permitted to confer?",
+    "options": [
+      "Landlord honorifics",
+      "Military and academic distinctions",
+      "Hereditary titles of nobility",
+      "Foreign state titles without Presidential consent"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 18(1) abolishes titles but expressly exempts military and academic distinctions such as Param Vir Chakra or academic doctorates."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Article allows Parliament to restrict or abrogate Fundamental Rights for members of the armed forces and police?",
+    "options": [
+      "Article 33",
+      "Article 34",
+      "Article 31C",
+      "Article 35"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 33 empowers Parliament alone to modify Fundamental Rights for armed forces, paramilitary forces, police, and intelligence personnel to ensure proper discharge of duty and discipline."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Amendment introduced 10% reservation for Economically Weaker Sections (EWS) by inserting Articles 15(6) and 16(6)?",
+    "options": [
+      "102nd Amendment Act, 2018",
+      "101st Amendment Act, 2016",
+      "103rd Amendment Act, 2019",
+      "104th Amendment Act, 2019"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 103rd Amendment Act, 2019 enabled up to 10% reservation for EWS in educational institutions and public employment, later upheld by the Supreme Court in Janhit Abhiyan v. Union of India (2022)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Within how many hours must an arrested person (excluding journey time) be produced before the nearest magistrate under Article 22(2)?",
+    "options": [
+      "24 hours",
+      "48 hours",
+      "72 hours",
+      "12 hours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 22(2) mandates production before the nearest magistrate within 24 hours of arrest, excluding necessary travel time, except for enemy aliens and those under preventive detention."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Article incorporates the 'Doctrine of Eclipse' and 'Doctrine of Severability' regarding laws inconsistent with Fundamental Rights?",
+    "options": [
+      "Article 12",
+      "Article 13",
+      "Article 32",
+      "Article 368"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 13 declares pre-constitutional and post-constitutional laws inconsistent with Fundamental Rights void to the extent of inconsistency, forming the basis for judicial review."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which of the following is NOT explicitly listed as a ground for imposing reasonable restrictions on freedom of speech under Article 19(2)?",
+    "options": [
+      "General public interest",
+      "Defamation",
+      "Sovereignty and integrity of India",
+      "Contempt of court"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 19(2) allows restrictions on eight specific grounds including sovereignty and integrity, security of the state, friendly relations, public order, decency/morality, contempt of court, defamation, and incitement to an offence—not 'general public interest' (which applies to 19(5) and 19(6))."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "What does Article 30 specifically guarantee to religious and linguistic minorities?",
+    "options": [
+      "Right to conserve their distinct language, script, or culture",
+      "Reservation of seats in Parliament and State Assemblies",
+      "Right to establish and administer educational institutions of their choice",
+      "Exemption from all forms of secular state taxation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 30 grants minorities the right to establish and administer educational institutions of their choice, whereas Article 29 protects the right of any section of citizens to conserve its distinct language, script, or culture."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Under Article 27, what is specifically prohibited?",
+    "options": [
+      "Compelling any person to pay taxes specifically appropriated for promoting any particular religion",
+      "Providing voluntary donations to religious trusts",
+      "Charging fees for administrative regulation of religious pilgrimages",
+      "Imparting religious instruction in privately run minority schools"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 27 bars taxes whose proceeds are specifically earmarked to promote or maintain a particular religion; it does not prohibit fees levied for secular regulatory services."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Are the Directive Principles of State Policy (DPSP) enforceable in a court of law?",
+    "options": [
+      "Yes, after approval from the President",
+      "Yes, only in High Courts under Article 226",
+      "Yes, directly in the Supreme Court under Article 32",
+      "No, they are non-justiciable"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 37 explicitly declares that DPSPs are not enforceable by any court, though they are fundamental in the governance of the country."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Article directs the State to organise village panchayats as units of self-government?",
+    "options": [
+      "Article 50",
+      "Article 40",
+      "Article 44",
+      "Article 48"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 40 embodies the Gandhian principle directing the State to take steps to organise village panchayats and endow them with powers of self-government."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Article of the Constitution directs the State to endeavour to secure a Uniform Civil Code for citizens?",
+    "options": [
+      "Article 44",
+      "Article 41",
+      "Article 46",
+      "Article 43"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 44, a liberal-intellectual Directive Principle, urges the State to secure a Uniform Civil Code throughout the territory of India."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Directive Principle was added by the 42nd Constitutional Amendment Act, 1976?",
+    "options": [
+      "Right to early childhood care below age six (Article 45)",
+      "Minimising inequalities in income (Article 38(2))",
+      "Equal justice and free legal aid (Article 39A)",
+      "Promotion of cooperative societies (Article 43B)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 42nd Amendment added Articles 39A (free legal aid), 43A (workers' participation in management), and 48A (protection of environment), and modified Article 39(f)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Article directs the separation of the judiciary from the executive in the public services of the State?",
+    "options": [
+      "Article 50",
+      "Article 47",
+      "Article 49",
+      "Article 51"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 50 mandates the separation of the judiciary from the executive to ensure judicial independence at the district and subordinate levels."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Article was inserted by the 97th Constitutional Amendment Act, 2011 to promote cooperative societies?",
+    "options": [
+      "Article 39A",
+      "Article 43A",
+      "Article 48A",
+      "Article 43B"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 97th Amendment added Article 43B directing the State to promote voluntary formation, autonomous functioning, democratic control, and professional management of cooperative societies."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Article directs the State to promote international peace and security and maintain just and honourable relations between nations?",
+    "options": [
+      "Article 50",
+      "Article 51",
+      "Article 48A",
+      "Article 49"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 51 is the final Article of Part IV and forms the constitutional foundation of India's foreign policy principles."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment inserted clause (2) into Article 38 directing the State to minimise inequalities in income, status, facilities and opportunities?",
+    "options": [
+      "86th Amendment Act, 2002",
+      "25th Amendment Act, 1971",
+      "44th Amendment Act, 1978",
+      "42nd Amendment Act, 1976"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 44th Amendment Act, 1978 added Article 38(2) to reinforce the socialist goal of reducing economic and social inequalities."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Article 31C, originally enacted to give precedence to Articles 39(b) and 39(c) over Articles 14 and 19, was introduced by which Amendment?",
+    "options": [
+      "1st Amendment Act, 1951",
+      "25th Amendment Act, 1971",
+      "42nd Amendment Act, 1976",
+      "24th Amendment Act, 1971"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 25th Amendment (1971) added Article 31C to protect laws implementing Articles 39(b) and (c); the 42nd Amendment tried to expand it to all DPSPs, which was struck down in Minerva Mills (1980)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Article directs the State to protect monuments, places, and objects of artistic or historic interest declared to be of national importance?",
+    "options": [
+      "Article 46",
+      "Article 48",
+      "Article 49",
+      "Article 47"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 49 obligates the State to protect every monument or place or object of artistic or historic interest declared by Parliament to be of national importance."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "How many Fundamental Duties are currently listed in Article 51A of the Constitution?",
+    "options": [
+      "11",
+      "10",
+      "9",
+      "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ten Fundamental Duties were added by the 42nd Amendment (1976), and the eleventh duty (Article 51A(k)) was added by the 86th Amendment (2002)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which committee recommended the incorporation of Fundamental Duties into the Indian Constitution?",
+    "options": [
+      "Swaran Singh Committee",
+      "Balwant Rai Mehta Committee",
+      "Verma Committee",
+      "Sarkaria Commission"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Swaran Singh Committee (1976) recommended adding a separate chapter on Fundamental Duties; Parliament incorporated ten duties via the 42nd Amendment."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "What is the 11th Fundamental Duty added by the 86th Constitutional Amendment Act, 2002?",
+    "options": [
+      "Citizens must develop scientific temper and humanism",
+      "Citizens must pay taxes honestly and on time",
+      "Parents or guardians must provide opportunities for education to their child aged 6 to 14",
+      "Citizens must protect public property and abjure violence"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 51A(k) places a duty on every parent or guardian to provide opportunities for education to his child or ward between the ages of six and fourteen years."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which committee (1999) identified legal provisions already existing to implement various Fundamental Duties?",
+    "options": [
+      "Kothari Commission",
+      "Justice J.S. Verma Committee",
+      "Venkatachaliah Commission",
+      "Punchhi Commission"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Verma Committee on Fundamental Duties (1999) highlighted laws like the Prevention of Insults to National Honour Act, 1971 and the Wildlife Protection Act, 1972 that operationalise specific duties."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which suggestion of the Swaran Singh Committee was NOT accepted by Parliament when enacting the 42nd Amendment?",
+    "options": [
+      "Duty to defend the country when called upon",
+      "Duty to respect the National Flag and National Anthem",
+      "Duty to protect the sovereignty and integrity of India",
+      "Duty to pay taxes and penalties for non-compliance with duties"
+    ],
+    "correctIndex": 3,
+    "explanation": "Parliament rejected the Swaran Singh Committee's recommendations to make paying taxes a Fundamental Duty and to empower Parliament to punish non-compliance with duties."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "To whom do the Fundamental Duties under Article 51A apply?",
+    "options": [
+      "Only to public servants and elected representatives",
+      "Only to citizens of India",
+      "To both citizens and resident foreigners",
+      "To all persons and corporate entities in India"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 51A opens with 'It shall be the duty of every citizen of India', meaning Fundamental Duties are confined strictly to citizens and do not extend to foreigners."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Who administers the oath of office to the President of India?",
+    "options": [
+      "Prime Minister of India",
+      "Speaker of the Lok Sabha",
+      "Outgoing President of India",
+      "Chief Justice of India"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 60, the President takes oath in the presence of the Chief Justice of India, or in his absence, the senior-most Judge of the Supreme Court available."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Who serves as the ex-officio Chairman of the Rajya Sabha?",
+    "options": [
+      "Speaker of the Lok Sabha",
+      "Vice-President of India",
+      "President of India",
+      "Prime Minister of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Article 64, the Vice-President of India is the ex-officio Chairman of the Council of States (Rajya Sabha) and cannot hold any other office of profit."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "What is the normal term of office of the President of India?",
+    "options": [
+      "4 years",
+      "3 years",
+      "6 years",
+      "5 years"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 56, the President holds office for five years from the date of entering office and is eligible for re-election."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "To whom does the President of India submit a written letter of resignation?",
+    "options": [
+      "Speaker of the Lok Sabha",
+      "Prime Minister of India",
+      "Chief Justice of India",
+      "Vice-President of India"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 56(1)(a), the President resigns by writing addressed to the Vice-President, who must immediately communicate it to the Speaker of the Lok Sabha."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which of the following participates in the Electoral College for the election of the President of India?",
+    "options": [
+      "Elected members of State Legislative Councils",
+      "Nominated members of the Rajya Sabha",
+      "Elected members of State Legislative Assemblies",
+      "Nominated members of Delhi Legislative Assembly"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Article 54, the Electoral College consists solely of elected MPs of both Houses and elected MLAs of States and the UTs of Delhi and Puducherry (excluding nominated members and MLCs)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Article empowers the President to promulgate ordinances when Parliament is not in session?",
+    "options": [
+      "Article 111",
+      "Article 143",
+      "Article 213",
+      "Article 123"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 123 empowers the President to issue ordinances having the force of law; Article 213 gives similar ordinance-making power to State Governors."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "What is the maximum period an ordinance issued by the President can remain in force without parliamentary approval after Parliament reassembles?",
+    "options": [
+      "One month",
+      "Six months",
+      "Three months",
+      "Six weeks"
+    ],
+    "correctIndex": 3,
+    "explanation": "An ordinance must be laid before both Houses when they reassemble and ceases to operate six weeks from reassembly (maximum total life around six months and six weeks)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Article grants the President of India the power to grant pardons, reprieves, respites, or remissions of punishment?",
+    "options": [
+      "Article 61",
+      "Article 161",
+      "Article 74",
+      "Article 72"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 72 vests pardoning powers in the President (including for court-martial sentences and death sentences), while Article 161 vests limited pardoning powers in Governors."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "How is a dispute regarding the election of the President or Vice-President decided?",
+    "options": [
+      "By the Supreme Court exclusively",
+      "By a three-judge bench of the Delhi High Court",
+      "By a joint sitting of Parliament",
+      "By the Election Commission of India"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 71, all doubts and disputes arising out of or in connection with the election of a President or Vice-President are inquired into and decided finally by the Supreme Court."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "What majority is required in each House of Parliament to pass an impeachment resolution against the President under Article 61?",
+    "options": [
+      "Two-thirds of members present and voting in each House",
+      "Two-thirds of the total membership of each House",
+      "Half of the total membership plus ratification by half the states",
+      "Simple majority of members present and voting"
+    ],
+    "correctIndex": 1,
+    "explanation": "Impeachment under Article 61 requires the highest majority in the Constitution: not less than two-thirds of the total membership of each House, preceded by 14 days' notice signed by at least one-fourth of the initiating House's members."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Under Article 67(b), how can the Vice-President of India be removed from office?",
+    "options": [
+      "Order of the Supreme Court on grounds of proved misbehaviour",
+      "Resolution passed by a simple majority in a joint sitting",
+      "Impeachment by two-thirds of total membership in both Houses",
+      "Resolution passed by an effective majority in Rajya Sabha and agreed to by Lok Sabha"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Vice-President can be removed by a resolution passed by a majority of all the then members of the Rajya Sabha (effective majority) and agreed to by the Lok Sabha by a simple majority, after 14 days' notice."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which President of India exercised the 'pocket veto' against the Indian Post Office (Amendment) Bill in 1986?",
+    "options": [
+      "Dr. Rajendra Prasad",
+      "K.R. Narayanan",
+      "Giani Zail Singh",
+      "R. Venkataraman"
+    ],
+    "correctIndex": 2,
+    "explanation": "President Giani Zail Singh withheld assent indefinitely without returning the Indian Post Office (Amendment) Bill, 1986, using India's pocket veto since the Constitution sets no time limit for Presidential assent."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "To which body is the Union Council of Ministers collectively responsible under Article 75(3)?",
+    "options": [
+      "Lok Sabha",
+      "President of India",
+      "Rajya Sabha",
+      "Both Houses of Parliament jointly"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 75(3) states that the Council of Ministers shall be collectively responsible to the House of the People (Lok Sabha)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Who is the ex-officio Chairman of NITI Aayog, the National Development Council, and the Inter-State Council?",
+    "options": [
+      "Home Minister",
+      "Finance Minister",
+      "Prime Minister",
+      "President"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Prime Minister heads NITI Aayog, the Inter-State Council, and the National Development Council (as well as the Cabinet Committee on Security)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "For how long can a person remain a Union Minister without being a member of either House of Parliament?",
+    "options": [
+      "3 consecutive months",
+      "6 consecutive months",
+      "Until the next general election",
+      "1 year"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Article 75(5), a minister who for six consecutive months is not a member of either House of Parliament ceases to be a minister at the expiration of that period."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Constitutional Amendment capped the total number of ministers (including the PM) in the Union Council of Ministers at 15% of Lok Sabha strength?",
+    "options": [
+      "89th Amendment Act, 2003",
+      "91st Amendment Act, 2003",
+      "84th Amendment Act, 2001",
+      "97th Amendment Act, 2011"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 91st Amendment (2003) added Article 75(1A) and 164(1A), limiting Union and State Councils of Ministers to 15% of the lower House's total strength (minimum 12 in States)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Article explicitly requires the President to act in accordance with the advice of the Council of Ministers, while permitting one request for reconsideration?",
+    "options": [
+      "Article 77",
+      "Article 75(2)",
+      "Article 74(1)",
+      "Article 78"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 42nd Amendment made ministerial advice binding on the President under Article 74(1), and the 44th Amendment added the proviso letting the President require reconsideration once."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Under Article 78, what is the primary constitutional duty of the Prime Minister?",
+    "options": [
+      "To chair every Cabinet Committee meeting",
+      "To communicate all decisions of the Council of Ministers to the President",
+      "To approve Money Bills before introduction",
+      "To nominate members to the Rajya Sabha"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 78 obligates the PM to communicate Cabinet decisions relating to administration and proposals for legislation to the President and furnish any requested information."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "In which Article is the word 'Cabinet' explicitly mentioned in the Constitution of India?",
+    "options": [
+      "Article 75",
+      "Article 352",
+      "Article 74",
+      "Article 78"
+    ],
+    "correctIndex": 1,
+    "explanation": "The original Constitution did not use the word 'Cabinet'; the 44th Amendment (1978) inserted it solely into Article 352(3), requiring a written Cabinet decision for proclaiming a National Emergency."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Who is responsible for making rules for the more convenient transaction of the business of the Government of India under Article 77(3)?",
+    "options": [
+      "The Parliament",
+      "The President",
+      "The Cabinet Secretary",
+      "The Prime Minister"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Article 77(3), the President makes rules for convenient transaction of government business and allocation of that business among ministers."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "What is the minimum age required to become a member of the Rajya Sabha?",
+    "options": [
+      "35 years",
+      "21 years",
+      "30 years",
+      "25 years"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Article 84, a candidate must be at least 30 years old to contest for the Rajya Sabha and at least 25 years old for the Lok Sabha."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "What fraction of Rajya Sabha members retire every second year?",
+    "options": [
+      "One-fourth",
+      "One-half",
+      "One-third",
+      "Two-thirds"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Rajya Sabha is a permanent House not subject to dissolution; one-third of its members retire every two years, giving each member a six-year term."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Who presides over a joint sitting of both Houses of Parliament under Article 108?",
+    "options": [
+      "Prime Minister of India",
+      "President of India",
+      "Chairman of the Rajya Sabha",
+      "Speaker of the Lok Sabha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 118(4), the Speaker of the Lok Sabha presides over a joint sitting; in the Speaker's absence, the Deputy Speaker of Lok Sabha, then the Deputy Chairman of Rajya Sabha presides."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "What is the maximum permissible gap between two consecutive sessions of Parliament?",
+    "options": [
+      "Three months",
+      "Four months",
+      "Nine months",
+      "Six months"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 85(1) mandates that six months shall not intervene between the last sitting of one session and the date appointed for the first sitting of the next session."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "What is the quorum required to constitute a meeting of either House of Parliament under Article 100(3)?",
+    "options": [
+      "50 members in Lok Sabha and 25 in Rajya Sabha",
+      "One-fifth of the members present",
+      "One-fourth of the total number of members",
+      "One-tenth of the total number of members of the House"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 100(3) fixes the quorum at one-tenth of the total membership of each House (including the presiding officer)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "How many members are nominated by the President to the Rajya Sabha for special knowledge or practical experience?",
+    "options": [
+      "8",
+      "10",
+      "14",
+      "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 80(1)(a), the President nominates 12 members to the Rajya Sabha from the fields of literature, science, art, and social service."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Constitutional Amendment discontinued the nomination of two Anglo-Indian members to the Lok Sabha?",
+    "options": [
+      "102nd Amendment Act, 2018",
+      "103rd Amendment Act, 2019",
+      "105th Amendment Act, 2021",
+      "104th Amendment Act, 2019"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 104th Constitutional Amendment Act (effective January 2020) extended SC/ST reservation for another 10 years but did not extend the nomination of Anglo-Indians under Articles 331 and 333."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Who is the parliamentary officer appointed temporarily by the President to administer oaths to newly elected Lok Sabha members and oversee the Speaker's election?",
+    "options": [
+      "Secretary-General of Lok Sabha",
+      "Speaker Pro Tem",
+      "Deputy Speaker",
+      "Leader of the House"
+    ],
+    "correctIndex": 1,
+    "explanation": "After a general election, the President appoints the senior-most member of the new Lok Sabha as Speaker Pro Tem to administer oaths and preside over the election of the regular Speaker."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "What is 'Zero Hour' in the Indian Parliament?",
+    "options": [
+      "The mandatory first hour of every sitting devoted to starred questions",
+      "The final hour before sine die adjournment reserved for private members' bills",
+      "An informal Indian innovation right after Question Hour to raise urgent matters without prior notice",
+      "A constitutional session summoned exclusively during emergencies"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zero Hour is not mentioned in the Rules of Procedure; it is an Indian parliamentary innovation since 1962 allowing MPs to raise urgent matters immediately after Question Hour."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Under Article 312, what special power belongs exclusively to the Rajya Sabha?",
+    "options": [
+      "Approving a Proclamation of Financial Emergency alone",
+      "Passing a no-confidence motion against the Union Cabinet",
+      "Authorising Parliament to create a new All-India Service by a two-thirds majority of members present and voting",
+      "Initiating Money Bills during a financial crisis"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Article 312, Parliament can create a new All-India Service only if the Rajya Sabha passes a resolution supported by not less than two-thirds of members present and voting."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "After how many days of continuous absence from all meetings of a House without permission can an MP's seat be declared vacant under Article 101(4)?",
+    "options": [
+      "30 days",
+      "45 days",
+      "60 days",
+      "90 days"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 101(4) allows a House to declare a member's seat vacant if absent without permission for 60 days (excluding periods when the House is prorogued or adjourned for more than four consecutive days)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which of the following motions does NOT require stating the specific reasons for its adoption in the Lok Sabha?",
+    "options": [
+      "Censure Motion",
+      "Privilege Motion",
+      "Adjournment Motion",
+      "No-Confidence Motion"
+    ],
+    "correctIndex": 3,
+    "explanation": "A No-Confidence Motion need not state the reasons for moving it and can only be moved against the entire Council of Ministers in the Lok Sabha (Rule 198), whereas a Censure Motion must state reasons."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Who has the final authority to decide whether a Bill is a Money Bill or not?",
+    "options": [
+      "Speaker of the Lok Sabha",
+      "Chairman of the Rajya Sabha",
+      "Finance Minister",
+      "President of India"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 110(3), if any question arises whether a Bill is a Money Bill, the decision of the Speaker of the Lok Sabha shall be final."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "For how many days can the Rajya Sabha withhold a Money Bill after receiving it from the Lok Sabha?",
+    "options": [
+      "14 days",
+      "60 days",
+      "30 days",
+      "6 months"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 109, the Rajya Sabha cannot reject or amend a Money Bill; it must return it with or without recommendations within 14 days, failing which it is deemed passed."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "A joint sitting of both Houses of Parliament under Article 108 CANNOT be summoned for which category of Bill?",
+    "options": [
+      "Private Members' Ordinary Bills",
+      "Ordinary Bills originating in the Rajya Sabha",
+      "Financial Bills of Category II (Article 117(3))",
+      "Money Bills and Constitutional Amendment Bills"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 108 joint sittings apply only to ordinary bills and Financial Bills of Category II—never to Money Bills or Constitutional Amendment Bills."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Parliamentary Committee is the largest committee, consisting entirely of 30 members elected from the Lok Sabha?",
+    "options": [
+      "Public Accounts Committee",
+      "Committee on Public Undertakings",
+      "Departmentally Related Standing Committee on Finance",
+      "Estimates Committee"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Estimates Committee has 30 members drawn exclusively from the Lok Sabha (no Rajya Sabha representation and no ministers) elected annually by proportional representation."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "How many total members comprise the Public Accounts Committee (PAC) of Parliament?",
+    "options": [
+      "30 (all Lok Sabha)",
+      "15 (10 Lok Sabha + 5 Rajya Sabha)",
+      "20 (10 Lok Sabha + 10 Rajya Sabha)",
+      "22 (15 Lok Sabha + 7 Rajya Sabha)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Public Accounts Committee consists of 22 members—15 from the Lok Sabha and 7 from the Rajya Sabha—and examines the annual audit reports of the CAG."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "What does the 'Consolidated Fund of India' fall under in the Constitution?",
+    "options": [
+      "Article 112",
+      "Article 267",
+      "Article 280",
+      "Article 266(1)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 266(1) establishes the Consolidated Fund of India, into which all revenues, loans raised, and loan repayments received by the Government of India flow."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "What term does the Indian Constitution use for the Union Budget presented under Article 112?",
+    "options": [
+      "Union Fiscal Estimate",
+      "Appropriation Account",
+      "Annual Financial Statement",
+      "Consolidated Expenditure Bill"
+    ],
+    "correctIndex": 2,
+    "explanation": "The word 'Budget' does not appear in the Constitution; Article 112 refers to it as the 'Annual Financial Statement'."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "What is the purpose of a 'Vote on Account' passed by the Lok Sabha under Article 116?",
+    "options": [
+      "To grant advance money for government expenditure pending passing of the Appropriation Bill",
+      "To reduce a ministry's demand for grant by one rupee as a policy protest",
+      "To approve supplementary expenditure incurred during a natural calamity",
+      "To ratify borrowing from the Reserve Bank of India"
+    ],
+    "correctIndex": 0,
+    "explanation": "A Vote on Account allows the government to withdraw money from the Consolidated Fund of India for part of the financial year (typically two months) until the full budget is passed."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which parliamentary motion reduces a demand for grant by a token sum of Rs. 100 to ventilate a specific grievance?",
+    "options": [
+      "Economy Cut Motion",
+      "Policy Cut Motion",
+      "Guillotine Motion",
+      "Token Cut Motion"
+    ],
+    "correctIndex": 3,
+    "explanation": "A Token Cut reduces the demand by Rs. 100 to raise a specific grievance; Policy Cut reduces it to Re. 1, and Economy Cut reduces it by a specified amount."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "What distinguishes a Financial Bill (I) under Article 117(1) from a Money Bill under Article 110?",
+    "options": [
+      "Financial Bill (I) requires certification by the Attorney General rather than the Speaker",
+      "Financial Bill (I) cannot be referred to a joint sitting under Article 108",
+      "Financial Bill (I) can be introduced in the Rajya Sabha without Presidential recommendation",
+      "Financial Bill (I) contains additional non-money matters and can be rejected or amended by the Rajya Sabha"
+    ],
+    "correctIndex": 3,
+    "explanation": "A Financial Bill (I) shares introduction rules with a Money Bill (Lok Sabha only, Presidential recommendation) but also includes general legislative matters, so it follows ordinary bill procedure thereafter, including joint sitting."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which fund is placed at the disposal of the President under Article 267 to meet unforeseen expenditure pending parliamentary authorisation?",
+    "options": [
+      "Consolidated Fund of India",
+      "Contingency Fund of India",
+      "National Calamity Reserve Fund",
+      "Public Account of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Contingency Fund of India (Article 267) is an imprest account held by the Finance Secretary on behalf of the President to meet urgent unforeseen expenditures."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "When is a Bill pending in Parliament considered to have lapsed upon dissolution of the Lok Sabha?",
+    "options": [
+      "A Bill passed by both Houses and awaiting the President's assent",
+      "A Bill pending in the Rajya Sabha but not yet passed by the Lok Sabha",
+      "A Bill passed by the Lok Sabha but pending in the Rajya Sabha",
+      "A Bill for which the President has already notified a joint sitting"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Article 107(5), a Bill passed by Lok Sabha and pending in Rajya Sabha lapses on dissolution, whereas Bills pending solely in Rajya Sabha, awaiting Presidential assent, or notified for joint sitting do not lapse."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "What is the retirement age of a Judge of the Supreme Court of India?",
+    "options": [
+      "62 years",
+      "60 years",
+      "68 years",
+      "65 years"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 124(2), a Supreme Court judge holds office until attaining the age of 65 years, while High Court judges retire at 62."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which writ literally means 'we command' and directs a public official to perform a mandatory legal duty?",
+    "options": [
+      "Mandamus",
+      "Prohibition",
+      "Certiorari",
+      "Quo Warranto"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mandamus ('we command') is issued to compel a public authority or inferior court to perform a legal duty it has refused or failed to perform."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which writ questions the legal authority of a person holding a public office to prevent illegal usurpation?",
+    "options": [
+      "Mandamus",
+      "Habeas Corpus",
+      "Quo Warranto",
+      "Prohibition"
+    ],
+    "correctIndex": 2,
+    "explanation": "Quo Warranto ('by what authority') enables a court to inquire into the legality of a person's claim to a substantive public office."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Article declares that the law declared by the Supreme Court shall be binding on all courts within India?",
+    "options": [
+      "Article 141",
+      "Article 136",
+      "Article 131",
+      "Article 142"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 141 gives constitutional force to the doctrine of precedent by making Supreme Court rulings binding on all lower courts in India."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Under which Article can the President seek the advisory opinion of the Supreme Court on a question of law or fact of public importance?",
+    "options": [
+      "Article 143",
+      "Article 137",
+      "Article 132",
+      "Article 142"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 143 confers advisory jurisdiction on the Supreme Court; its opinion is advisory and not strictly binding on the President."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "What is the difference between the writs of 'Prohibition' and 'Certiorari'?",
+    "options": [
+      "Prohibition is issued only against private bodies, while Certiorari applies only to ministries",
+      "Prohibition enforces Fundamental Rights, while Certiorari only enforces statutory duties",
+      "Prohibition is preventive during ongoing proceedings, while Certiorari is both preventive and curative to quash an order",
+      "Prohibition can be issued only by the Supreme Court, while Certiorari only by High Courts"
+    ],
+    "correctIndex": 2,
+    "explanation": "Prohibition halts a lower court/tribunal from exceeding jurisdiction while proceedings are pending; Certiorari can also quash an order already passed without jurisdiction or suffering from error of law."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Article defines the Supreme Court as a 'Court of Record' with the power to punish for contempt of itself?",
+    "options": [
+      "Article 129",
+      "Article 139",
+      "Article 124",
+      "Article 130"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 129 designates the Supreme Court as a Court of Record whose judgments have perpetual evidentiary value and gives it power to punish for contempt."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Article grants the Supreme Court discretionary power to grant 'Special Leave to Appeal' from any judgment of any court or tribunal (except armed forces)?",
+    "options": [
+      "Article 140",
+      "Article 133",
+      "Article 136",
+      "Article 134"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 136 vests extraordinary discretionary appellate jurisdiction in the Supreme Court via Special Leave Petitions (SLPs), excluding military courts/tribunals."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment created the National Judicial Appointments Commission (NJAC) that was later struck down in the Fourth Judges Case (2015)?",
+    "options": [
+      "98th Amendment Act, 2012",
+      "97th Amendment Act, 2011",
+      "99th Amendment Act, 2014",
+      "100th Amendment Act, 2015"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 99th Amendment sought to replace the Collegium system with the NJAC, but a Constitution Bench struck it down in 2015 as violating judicial independence, part of the Basic Structure."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "What is the minimum number of judges required to sit on a Supreme Court bench deciding a substantial question of law as to the interpretation of the Constitution?",
+    "options": [
+      "Five judges",
+      "Three judges",
+      "Seven judges",
+      "Nine judges"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 145(3), any case involving a substantial question of law as to the interpretation of the Constitution, or a Presidential reference under Article 143, must be heard by at least five judges."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Article empowers the Supreme Court to pass any decree or order necessary for doing 'complete justice' in any cause or matter pending before it?",
+    "options": [
+      "Article 137",
+      "Article 142",
+      "Article 141",
+      "Article 144"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 142 vests extraordinary plenary power in the Supreme Court to do 'complete justice'—widely used in landmark environmental, constitutional, and family-law rulings."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Under Article 131 (Original Jurisdiction), which type of dispute is EXCLUDED from the Supreme Court's exclusive original jurisdiction?",
+    "options": [
+      "Inter-state river water disputes",
+      "Dispute between Government of India plus a State against another State",
+      "Dispute between two or more States on legal rights",
+      "Dispute between Government of India and one or more States"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inter-state water disputes (Article 262), pre-constitutional treaties/agreements, Finance Commission matters, and ordinary commercial disputes are excluded from Article 131."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "How many High Courts currently function in India?",
+    "options": [
+      "28",
+      "24",
+      "25",
+      "22"
+    ],
+    "correctIndex": 2,
+    "explanation": "India has 25 High Courts serving 28 States and 8 Union Territories; the Andhra Pradesh High Court at Amaravati (2019) is the newest."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Union Territory is the only one with its own dedicated High Court?",
+    "options": [
+      "Chandigarh",
+      "Delhi",
+      "Ladakh",
+      "Puducherry"
+    ],
+    "correctIndex": 1,
+    "explanation": "Delhi has had its own High Court since 1966, whereas Jammu & Kashmir and Ladakh share a common High Court established earlier under J&K's history."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Under which Article can a High Court issue writs for the enforcement of Fundamental Rights as well as 'any other purpose'?",
+    "options": [
+      "Article 32",
+      "Article 227",
+      "Article 214",
+      "Article 226"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 226 gives High Courts wider writ jurisdiction than the Supreme Court under Article 32, because High Courts can issue writs for ordinary legal rights too ('for any other purpose')."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Who appoints the judges of a High Court in India?",
+    "options": [
+      "President of India",
+      "Chief Justice of the High Court",
+      "Governor of the concerned State",
+      "Union Law Minister"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 217, High Court judges are appointed by the President after consultation with the Chief Justice of India, the Governor of the State, and (for other judges) the Chief Justice of the High Court."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Who administers the oath of office to a newly appointed Judge of a High Court?",
+    "options": [
+      "President of India",
+      "Chief Minister of the State",
+      "Governor of the State",
+      "Chief Justice of India"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Article 219, a High Court judge is appointed by the President, yet takes the oath of office before the Governor of the State (or a person appointed by the Governor)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Article grants a High Court the power of superintendence over all courts and tribunals throughout its territorial jurisdiction (except armed forces)?",
+    "options": [
+      "Article 226",
+      "Article 227",
+      "Article 235",
+      "Article 228"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 227 confers both administrative and judicial superintendence on High Courts over subordinate courts and tribunals within their territory."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Who appoints District Judges in a State under Article 233?",
+    "options": [
+      "Chief Justice of the High Court independently",
+      "President on recommendation of the Collegium",
+      "State Public Service Commission with CM's approval",
+      "Governor in consultation with the High Court"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 233, appointments, postings, and promotions of District Judges are made by the Governor of the State in consultation with the High Court exercising jurisdiction in that State."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "By which authority can the jurisdiction of a High Court be extended to or excluded from a Union Territory?",
+    "options": [
+      "President by executive order",
+      "Parliament by law",
+      "Supreme Court via Article 142",
+      "Respective State Legislature by resolution"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Article 230, Parliament—and not the President or State Legislature—may by law extend the jurisdiction of a High Court to, or exclude it from, any Union Territory."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "How many Indian states currently have a bicameral legislature with a Legislative Council (Vidhan Parishad)?",
+    "options": [
+      "7",
+      "8",
+      "5",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "Six states have a Vidhan Parishad: Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana, and Uttar Pradesh."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Who appoints the Chief Minister of a State?",
+    "options": [
+      "Governor of the State",
+      "President of India",
+      "Chief Justice of the High Court",
+      "Speaker of the Legislative Assembly"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 164(1), the Chief Minister is appointed by the Governor, who then appoints other ministers on the advice of the Chief Minister."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "What is the minimum age required to become a Governor of an Indian State?",
+    "options": [
+      "35 years",
+      "30 years",
+      "40 years",
+      "25 years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 157, a person must be a citizen of India and have completed the age of 35 years to be eligible for appointment as Governor."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Under which Article can a Governor reserve a Bill passed by the State Legislature for the consideration of the President?",
+    "options": [
+      "Article 213",
+      "Article 163",
+      "Article 200",
+      "Article 174"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Article 200, the Governor may assent, withhold assent, return a non-money bill for reconsideration, or reserve a Bill for the President's consideration (dealt with under Article 201)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "What is the maximum strength of a State Legislative Council (Vidhan Parishad) under Article 171?",
+    "options": [
+      "One-half of the total strength of the State Legislative Assembly",
+      "One-third of the total strength of the State Legislative Assembly",
+      "Fixed uniformly at 100 members",
+      "One-fourth of the total strength of the State Legislative Assembly"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 171 caps a Legislative Council's strength at one-third of the State Assembly's total membership, with a constitutional minimum of 40 members."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "How can a State Legislative Council be created or abolished under Article 169?",
+    "options": [
+      "By a Constitutional Amendment under Article 368 requiring ratification by half the states",
+      "By the State Legislative Assembly alone through a simple majority",
+      "By the President on the Governor's recommendation alone",
+      "By Parliament by simple majority after the State Assembly passes a special majority resolution"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 169, the State Assembly must pass a resolution by a special majority (majority of total membership and two-thirds present and voting), after which Parliament may create or abolish the Council by an ordinary law."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Who is the chief legal advisor to a State Government, appointed by the Governor under Article 165?",
+    "options": [
+      "State Law Secretary",
+      "Advocate General of the State",
+      "Solicitor General",
+      "Attorney General of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Advocate General (Article 165) is the highest law officer in a State and holds office during the pleasure of the Governor."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which fraction of members of a State Legislative Council is nominated by the Governor?",
+    "options": [
+      "One-twelfth",
+      "One-third",
+      "One-fourth",
+      "One-sixth"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 171(3), 1/3 are elected by local bodies, 1/3 by MLAs, 1/12 by graduates, 1/12 by teachers, and 1/6 are nominated by the Governor."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment permitted the same person to be appointed as Governor of two or more States?",
+    "options": [
+      "1st Amendment Act, 1951",
+      "7th Amendment Act, 1956",
+      "14th Amendment Act, 1962",
+      "42nd Amendment Act, 1976"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 7th Constitutional Amendment Act, 1956 added a proviso to Article 153 allowing the appointment of the same person as Governor for two or more States."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Can a State Governor pardon a death sentence?",
+    "options": [
+      "Yes, provided the High Court concurs",
+      "No, only the President can pardon a death sentence, though a Governor may suspend, remit, or commute it",
+      "Yes, under Article 161 for offences against State laws",
+      "No, neither the Governor nor President can commute a death sentence"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Article 161, a Governor cannot pardon a death sentence (or court-martial sentences), even though he can suspend, remit, or commute a death sentence under State law."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Schedule of the Constitution divides legislative subjects into the Union List, State List, and Concurrent List?",
+    "options": [
+      "Seventh Schedule",
+      "Eighth Schedule",
+      "Sixth Schedule",
+      "Fifth Schedule"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Seventh Schedule (under Article 246) distributes legislative powers between Parliament and State Legislatures through List I (Union), List II (State), and List III (Concurrent)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "In whom are the residuary legislative powers vested in India?",
+    "options": [
+      "State Legislatures",
+      "President of India",
+      "Parliament of India",
+      "Inter-State Council"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Article 248, Parliament has exclusive power to make any law with respect to any matter not enumerated in the Concurrent List or State List—reflecting the Canadian federal model."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Commission appointed in 1983 extensively reviewed Centre-State relations and submitted its report in 1988?",
+    "options": [
+      "Sarkaria Commission",
+      "Punchhi Commission",
+      "Fazl Ali Commission",
+      "Rajamannar Committee"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Sarkaria Commission (chaired by Justice R.S. Sarkaria) gave 247 recommendations on Centre-State relations, leading to the creation of the permanent Inter-State Council in 1990."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Under which Article can Parliament legislate on a matter in the State List in the national interest if the Rajya Sabha passes a resolution by two-thirds present and voting?",
+    "options": [
+      "Article 253",
+      "Article 250",
+      "Article 252",
+      "Article 249"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 249 permits Parliament to legislate on State List matters in the national interest for one year at a time after a Rajya Sabha resolution; Article 253 covers implementing international treaties."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Article empowers the President to establish an Inter-State Council?",
+    "options": [
+      "Article 279A",
+      "Article 262",
+      "Article 263",
+      "Article 280"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 263 provides for the establishment of an Inter-State Council to promote coordination, inquire into disputes, and discuss subjects of common interest among States and the Centre."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "What constitutional body was created by the 101st Amendment Act, 2016 to recommend GST rates, exemptions, and laws?",
+    "options": [
+      "GST Council (Article 279A)",
+      "Central Excise Commission (Article 246A)",
+      "Indirect Tax Board (Article 269A)",
+      "National Fiscal Council (Article 280A)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 279A creates the Goods and Services Tax Council chaired by the Union Finance Minister, with the Centre holding one-third and States holding two-thirds of the total voting weight."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "How many total Zonal Councils exist in India, and under which law were the first five created?",
+    "options": [
+      "Five created by the Sarkaria Commission recommendations of 1990",
+      "Six created directly under Article 263 of the Constitution",
+      "Four created by the 7th Constitutional Amendment Act, 1956",
+      "Five under the States Reorganisation Act, 1956, plus the North-Eastern Council under a separate 1971 Act"
+    ],
+    "correctIndex": 3,
+    "explanation": "Zonal Councils are statutory (not constitutional): Northern, Central, Eastern, Western, and Southern were created by the States Reorganisation Act, 1956, and the North-Eastern Council by the NEC Act, 1971."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Under Article 262, who is empowered to bar the jurisdiction of the Supreme Court in disputes relating to inter-state river waters?",
+    "options": [
+      "River Water Tribunal directly",
+      "Parliament by law",
+      "Chief Justice of India",
+      "President by notification"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 262(2) allows Parliament by law to exclude the jurisdiction of the Supreme Court or any other court regarding inter-state river water disputes (exercised via the Inter-State Water Disputes Act, 1956)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which of the following subjects was NOT transferred from the State List to the Concurrent List by the 42nd Amendment Act, 1976?",
+    "options": [
+      "Public Health and Sanitation",
+      "Weights and Measures",
+      "Education",
+      "Forests"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 42nd Amendment transferred five subjects to the Concurrent List: education, forests, weights and measures, protection of wild animals and birds, and administration of justice. Public health remains on the State List."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Under Article 254, if a State law on a Concurrent List subject conflicts with a Central law, when can the State law still prevail within that State?",
+    "options": [
+      "If two-thirds of the State Legislative Council approves it",
+      "If the Governor independently exempts it under Article 163",
+      "If the State law was passed before the Central law by a unanimous vote",
+      "If the State law was reserved for the President's consideration and received Presidential assent"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 254(2), a repugnant State law on a Concurrent List item prevails in that State if reserved for and assented to by the President—though Parliament retains power to override it later."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Under which Article can the President proclaim a National Emergency in India?",
+    "options": [
+      "Article 352",
+      "Article 356",
+      "Article 360",
+      "Article 365"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 352 empowers the President to declare a National Emergency on grounds of war, external aggression, or armed rebellion."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "By what popular name is the emergency proclaimed under Article 356 known?",
+    "options": [
+      "Cabinet Emergency",
+      "National Emergency",
+      "President's Rule (State Emergency)",
+      "Financial Emergency"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 356 allows the President to assume state government functions when the constitutional machinery in a State fails—popularly called President's Rule."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which two Fundamental Rights can NEVER be suspended even during a National Emergency?",
+    "options": [
+      "Articles 21 and 32",
+      "Articles 14 and 19",
+      "Articles 20 and 21",
+      "Articles 19 and 21"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 44th Constitutional Amendment Act, 1978 amended Article 359 so that the enforcement of Articles 20 and 21 cannot be suspended even during a National Emergency."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which ground for proclaiming a National Emergency under Article 352 was substituted with 'armed rebellion' by the 44th Amendment Act, 1978?",
+    "options": [
+      "Internal disturbance",
+      "Civil disobedience",
+      "Economic breakdown",
+      "Constitutional deadlock"
+    ],
+    "correctIndex": 0,
+    "explanation": "To prevent misuse as in 1975, the 44th Amendment replaced the vague phrase 'internal disturbance' with 'armed rebellion'."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Within what period must a Proclamation of National Emergency (Article 352) be approved by both Houses of Parliament by a special majority?",
+    "options": [
+      "One month",
+      "Two months",
+      "Six months",
+      "Fourteen days"
+    ],
+    "correctIndex": 0,
+    "explanation": "Following the 44th Amendment, a National Emergency proclamation must be approved within one month by a special majority (majority of total membership and two-thirds present and voting); President's Rule and Financial Emergency require approval within two months by simple majority."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Under Article 358, when are the six freedoms under Article 19 automatically suspended?",
+    "options": [
+      "During President's Rule under Article 356",
+      "Only when National Emergency is proclaimed on grounds of war or external aggression",
+      "During any National Emergency including armed rebellion",
+      "During a Financial Emergency under Article 360"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 44th Amendment restricted automatic suspension under Article 358 strictly to emergencies declared on grounds of war or external aggression—not armed rebellion."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Constitutional Amendment Act gave constitutional status to Panchayati Raj Institutions (PRIs)?",
+    "options": [
+      "42nd Amendment Act, 1976",
+      "74th Amendment Act, 1992",
+      "73rd Amendment Act, 1992",
+      "64th Amendment Bill, 1989"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 73rd Amendment Act, 1992 added Part IX (Articles 243 to 243-O) and the Eleventh Schedule, establishing a three-tier Panchayati Raj system."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "How many functional items/subjects are listed in the Eleventh Schedule for Panchayats?",
+    "options": [
+      "32",
+      "18",
+      "29",
+      "22"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Eleventh Schedule lists 29 subjects for Panchayats under Article 243G, while the Twelfth Schedule lists 18 subjects for Municipalities under Article 243W."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Indian state was the first to inaugurate Panchayati Raj in October 1959?",
+    "options": [
+      "Rajasthan",
+      "Gujarat",
+      "Andhra Pradesh",
+      "Maharashtra"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rajasthan inaugurated Panchayati Raj on 2 October 1959 at Nagaur district, followed shortly by Andhra Pradesh the same year."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "What is the minimum fraction of seats reserved for women in Panchayats and Municipalities?",
+    "options": [
+      "One-fourth",
+      "One-half",
+      "One-third",
+      "One-fifth"
+    ],
+    "correctIndex": 2,
+    "explanation": "Articles 243D and 243T mandate at least one-third reservation for women (including SC/ST women), though several states have enacted 50% reservation."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which committee recommended the three-tier Panchayati Raj system in 1957?",
+    "options": [
+      "Ashok Mehta Committee",
+      "Balwant Rai Mehta Committee",
+      "G.V.K. Rao Committee",
+      "L.M. Singhvi Committee"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Balwant Rai Mehta Committee (1957) recommended democratic decentralisation via a three-tier structure: Gram Panchayat, Panchayat Samiti, and Zila Parishad."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which committee first explicitly recommended giving constitutional recognition to Panchayati Raj Institutions?",
+    "options": [
+      "L.M. Singhvi Committee (1986)",
+      "Balwant Rai Mehta Committee (1957)",
+      "Ashok Mehta Committee (1977)",
+      "Santhanam Committee (1963)"
+    ],
+    "correctIndex": 0,
+    "explanation": "The L.M. Singhvi Committee (1986) recommended constitutional recognition for PRIs and establishment of Nyaya Panchayats."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Who conducts elections to Panchayats and Municipalities?",
+    "options": [
+      "Election Commission of India",
+      "District Magistrate independently",
+      "State Election Commission",
+      "Ministry of Panchayati Raj"
+    ],
+    "correctIndex": 2,
+    "explanation": "Articles 243K and 243ZA vest superintendence, direction, and control of local body elections in an independent State Election Commission appointed by the Governor."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "If a Panchayat is dissolved prematurely, within what period must fresh elections be held?",
+    "options": [
+      "Two months",
+      "Three months",
+      "One year",
+      "Six months"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 243E(3), fresh elections must be completed within six months of premature dissolution, unless the remaining term is less than six months."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "States with a population not exceeding what threshold are exempt from constituting Panchayats at the intermediate level under Article 243B(2)?",
+    "options": [
+      "20 lakh",
+      "50 lakh",
+      "30 lakh",
+      "10 lakh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 243B(2) exempts states having a population not exceeding 20 lakh from establishing the intermediate tier of Panchayati Raj."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "What is the minimum age prescribed to contest Panchayat elections under Article 243F?",
+    "options": [
+      "25 years",
+      "21 years",
+      "30 years",
+      "18 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 243F(1)(a) stipulates that a person cannot be disqualified merely on the ground of being less than 25 years old if they have attained the age of 21 years."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Article provides for the office of the Comptroller and Auditor General (CAG) of India?",
+    "options": [
+      "Article 315",
+      "Article 148",
+      "Article 280",
+      "Article 76"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 148 establishes the independent office of the CAG, described by Dr. Ambedkar as perhaps the most important officer under the Constitution."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Who is the highest law officer of the Government of India under Article 76?",
+    "options": [
+      "Union Law Minister",
+      "Solicitor General of India",
+      "Attorney General of India",
+      "Chief Justice of India"
+    ],
+    "correctIndex": 2,
+    "explanation": "Appointed by the President under Article 76, the Attorney General advises the Union Government on legal matters and has the right to speak in Parliament without voting."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Article mandates the constitution of the Finance Commission every five years?",
+    "options": [
+      "Article 275",
+      "Article 266",
+      "Article 279A",
+      "Article 280"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 280 empowers the President to constitute a Finance Commission consisting of a Chairman and four other members every five years (or earlier)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Who was appointed as the Chairman of the 16th Finance Commission of India?",
+    "options": [
+      "N.K. Singh",
+      "Dr. Vijay Kelkar",
+      "Dr. Y.V. Reddy",
+      "Dr. Arvind Panagariya"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dr. Arvind Panagariya, former Vice-Chairman of NITI Aayog, was appointed Chairman of the 16th Finance Commission covering the award period 2026–27 to 2030–31."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "What is the tenure of the Comptroller and Auditor General (CAG) of India?",
+    "options": [
+      "6 years or up to 65 years of age, whichever is earlier",
+      "4 years or up to 65 years of age, whichever is earlier",
+      "5 years or up to 65 years of age, whichever is earlier",
+      "6 years or up to 62 years of age, whichever is earlier"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under the CAG's (Duties, Powers and Conditions of Service) Act, 1971, the CAG serves for six years or until age 65, whichever is earlier, and is ineligible for further government office."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Constitutional Amendment created the National Commission for Backward Classes (NCBC) as a constitutional body under Article 338B?",
+    "options": [
+      "89th Amendment Act, 2003",
+      "102nd Amendment Act, 2018",
+      "103rd Amendment Act, 2019",
+      "105th Amendment Act, 2021"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 102nd Amendment Act, 2018 accorded constitutional status to NCBC by inserting Article 338B (parallel to Article 338 for NCSC and Article 338A for NCST)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Who appoints the Chairman and members of a State Public Service Commission (SPSC), and who alone can remove them?",
+    "options": [
+      "Appointed by the Governor; removed only by the President",
+      "Appointed and removed by the Governor",
+      "Appointed by the Chief Minister; removed by the High Court",
+      "Appointed by the President; removed by the Governor"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Articles 316 and 317, SPSC members are appointed by the Governor, but only the President can remove them (following a Supreme Court inquiry for misbehaviour)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "How many members comprise the Election Commission of India at present (a multi-member body since 1993)?",
+    "options": [
+      "One Chief Election Commissioner and four Election Commissioners",
+      "One Chief Election Commissioner and three Election Commissioners",
+      "One Chief Election Commissioner and two Election Commissioners",
+      "One Chief Election Commissioner only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Since 1993, the Election Commission has functioned as a three-member body with the Chief Election Commissioner and two Election Commissioners enjoying equal powers and salaries."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Article created the separate National Commission for Scheduled Tribes (NCST) bifurcating it from the earlier combined SC/ST Commission?",
+    "options": [
+      "Article 338A (89th Amendment Act, 2003)",
+      "Article 338 (65th Amendment Act, 1990)",
+      "Article 338B (102nd Amendment Act, 2018)",
+      "Article 340 (1st Amendment Act, 1951)"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 89th Constitutional Amendment Act, 2003 split the combined commission into the NCSC (Article 338) and a separate NCST (Article 338A)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "What right does the Attorney General of India enjoy in Parliament under Article 88?",
+    "options": [
+      "Right to speak and take part in proceedings of both Houses and their committees, without the right to vote",
+      "No right to attend Parliament unless summoned by the Speaker",
+      "Right to preside over joint sittings if both Speaker and Deputy Speaker are absent",
+      "Right to vote in Lok Sabha on legal bills only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 88 grants the Attorney General (and Union Ministers) the right to speak and take part in proceedings of either House, joint sittings, and committees they are named to—without the right to vote."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment established the office of Special Officer for Linguistic Minorities under Article 350B?",
+    "options": [
+      "7th Amendment Act, 1956",
+      "21st Amendment Act, 1967",
+      "42nd Amendment Act, 1976",
+      "65th Amendment Act, 1990"
+    ],
+    "correctIndex": 0,
+    "explanation": "Following the States Reorganisation Commission's recommendation, the 7th Amendment (1956) inserted Article 350B creating the Special Officer for Linguistic Minorities."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which of the following statements about the removal of Election Commissioners (other than the CEC) under Article 324(5) is correct?",
+    "options": [
+      "They can be removed only by parliamentary impeachment like Supreme Court judges",
+      "They hold office strictly during the pleasure of the President without conditions",
+      "They can be removed by the Prime Minister directly with Cabinet approval",
+      "They cannot be removed from office except on the recommendation of the Chief Election Commissioner"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 324(5), the CEC is removed in the same manner as a Supreme Court judge, whereas other Election Commissioners cannot be removed except on the recommendation of the CEC."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which body replaced the Planning Commission of India on 1 January 2015?",
+    "options": [
+      "Inter-State Council",
+      "Economic Advisory Council",
+      "Finance Commission",
+      "NITI Aayog"
+    ],
+    "correctIndex": 3,
+    "explanation": "NITI Aayog (National Institution for Transforming India) replaced the Planning Commission via a Union Cabinet resolution as a non-constitutional, non-statutory executive think tank."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "What is the term of office of the Chairperson and members of the National Human Rights Commission (NHRC) after the 2019 Amendment?",
+    "options": [
+      "5 years or up to 65 years of age, whichever is earlier",
+      "6 years or up to 65 years of age, whichever is earlier",
+      "3 years or up to 70 years of age, whichever is earlier",
+      "5 years or up to 70 years of age, whichever is earlier"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Protection of Human Rights (Amendment) Act, 2019 reduced the tenure of the NHRC Chairperson and members from 5 years to 3 years (or age 70, whichever is earlier) and made them eligible for reappointment."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "What is the tenure of the Central Vigilance Commissioner (CVC) under the CVC Act, 2003?",
+    "options": [
+      "6 years or up to 65 years of age, whichever is earlier",
+      "4 years or up to 65 years of age, whichever is earlier",
+      "5 years or up to 65 years of age, whichever is earlier",
+      "3 years or up to 70 years of age, whichever is earlier"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Central Vigilance Commissioner and Vigilance Commissioners hold office for 4 years or until attaining age 65, whichever is earlier, and are ineligible for reappointment."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which committee recommended the creation of the Central Vigilance Commission (CVC) in 1964?",
+    "options": [
+      "K. Santhanam Committee",
+      "First Administrative Reforms Commission",
+      "Kothari Committee",
+      "Sarkaria Commission"
+    ],
+    "correctIndex": 0,
+    "explanation": "The CVC was established in 1964 by an executive resolution based on the Santhanam Committee on Prevention of Corruption, and gained statutory status via the CVC Act, 2003."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Under the Protection of Human Rights (Amendment) Act, 2019, who became eligible to serve as Chairperson of the NHRC?",
+    "options": [
+      "Any sitting judge of the Supreme Court",
+      "Any former Chief Justice of a High Court",
+      "Only a former Chief Justice of India",
+      "Either a former Chief Justice of India or a former Judge of the Supreme Court"
+    ],
+    "correctIndex": 3,
+    "explanation": "Prior to 2019 only a former CJI was eligible; the 2019 amendment expanded eligibility to include any former Judge of the Supreme Court."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Who is NOT a member of the selection committee that recommends the appointment of the Lokpal Chairperson and members?",
+    "options": [
+      "Speaker of the Lok Sabha",
+      "Leader of Opposition in the Lok Sabha",
+      "Leader of the House in the Rajya Sabha",
+      "Prime Minister"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Lokpal selection committee comprises the PM (Chair), Speaker of Lok Sabha, Leader of Opposition in Lok Sabha, CJI (or nominee SC judge), and an eminent jurist nominated by the President."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "How many official languages are currently recognised in the Eighth Schedule of the Indian Constitution?",
+    "options": [
+      "14",
+      "24",
+      "18",
+      "22"
+    ],
+    "correctIndex": 3,
+    "explanation": "Originally containing 14 languages, the Eighth Schedule now recognises 22 languages after the 21st, 71st, and 92nd Constitutional Amendments."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Schedule of the Constitution contains provisions on disqualification of legislators on the ground of defection (Anti-Defection Law)?",
+    "options": [
+      "Eleventh Schedule",
+      "Ninth Schedule",
+      "Seventh Schedule",
+      "Tenth Schedule"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Tenth Schedule was inserted by the 52nd Constitutional Amendment Act, 1985 to curb political defections."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "Which Constitutional Amendment lowered the voting age from 21 years to 18 years?",
+    "options": [
+      "44th Amendment Act, 1978",
+      "61st Amendment Act, 1988",
+      "69th Amendment Act, 1991",
+      "52nd Amendment Act, 1985"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 61st Amendment Act, 1988 (effective March 1989) amended Article 326 to lower the voting age for Lok Sabha and State Assembly elections from 21 to 18."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which four tribal states are covered under the Sixth Schedule of the Constitution for Autonomous District Councils?",
+    "options": [
+      "Meghalaya, Sikkim, Tripura and Arunachal Pradesh",
+      "Arunachal Pradesh, Nagaland, Manipur and Tripura",
+      "Assam, Manipur, Nagaland and Mizoram",
+      "Assam, Meghalaya, Tripura and Mizoram"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Sixth Schedule provides special administration for tribal areas in Assam, Meghalaya, Tripura, and Mizoram (AMTM)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which Amendment designated the Union Territory of Delhi as the 'National Capital Territory of Delhi' and inserted Article 239AA?",
+    "options": [
+      "70th Amendment Act, 1992",
+      "61st Amendment Act, 1988",
+      "69th Amendment Act, 1991",
+      "74th Amendment Act, 1992"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 69th Amendment Act, 1991 conferred special status on Delhi by creating a Legislative Assembly and Council of Ministers under Article 239AA."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which four languages were added to the Eighth Schedule by the 92nd Constitutional Amendment Act, 2003?",
+    "options": [
+      "Konkani, Manipuri, Nepali and Sindhi",
+      "Bodo, Dogri, Maithili and Santhali",
+      "Maithili, Nepali, Santhali and Manipuri",
+      "Sindhi, Dogri, Konkani and Bodo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sindhi was added by the 21st Amendment (1967); Konkani, Manipuri, and Nepali by the 71st (1992); and Bodo, Dogri, Maithili, and Santhali by the 92nd (2003)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment restored the power of State Governments and UTs to maintain their own separate lists of Socially and Educationally Backward Classes (SEBCs)?",
+    "options": [
+      "103rd Amendment Act, 2019",
+      "102nd Amendment Act, 2018",
+      "105th Amendment Act, 2021",
+      "104th Amendment Act, 2019"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 105th Amendment Act, 2021 amended Articles 338B, 342A, and 366(26C) to clarify that States and UTs retain power to prepare their own SEBC/OBC lists."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Articles were inserted into the Constitution by the 106th Amendment Act, 2023 (Nari Shakti Vandan Adhiniyam)?",
+    "options": [
+      "Articles 338C, 342B and 366(26D)",
+      "Articles 330A, 332A and 334A (alongside amending Article 239AA)",
+      "Articles 331A, 333A and 335A",
+      "Articles 15(7), 16(7) and 243DA"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 106th Amendment added Articles 330A (Lok Sabha), 332A (State Assemblies), and 334A (sunset/delimitation clause) and amended Article 239AA for Delhi."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment added the Ninth Schedule to protect land-reform laws from judicial review?",
+    "options": [
+      "4th Amendment Act, 1955",
+      "1st Amendment Act, 1951",
+      "24th Amendment Act, 1971",
+      "17th Amendment Act, 1964"
+    ],
+    "correctIndex": 1,
+    "explanation": "The very first Constitutional Amendment Act, 1951 (enacted by the Provisional Parliament) added Article 31B and the Ninth Schedule, initially containing 13 land-reform laws."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment implemented the Land Boundary Agreement between India and Bangladesh?",
+    "options": [
+      "98th Amendment Act, 2012",
+      "101st Amendment Act, 2016",
+      "100th Amendment Act, 2015",
+      "96th Amendment Act, 2011"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 100th Amendment Act, 2015 amended the First Schedule to give effect to the exchange of enclaves and territories under the 1974 India-Bangladesh Land Boundary Agreement and its 2011 Protocol."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "easy",
+    "questionText": "In which 2017 landmark judgment did a nine-judge bench unanimously declare the Right to Privacy a Fundamental Right under Article 21?",
+    "options": [
+      "Shreya Singhal v. Union of India",
+      "K.S. Puttaswamy v. Union of India",
+      "Maneka Gandhi v. Union of India",
+      "Navtej Singh Johar v. Union of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "In Justice K.S. Puttaswamy v. Union of India (2017), nine judges unanimously held privacy to be an intrinsic part of life and personal liberty under Article 21, overruling M.P. Sharma and Kharak Singh."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which landmark 1978 judgment linked Articles 14, 19, and 21 into a 'Golden Triangle' and ruled that procedure under Article 21 must be fair, just, and reasonable?",
+    "options": [
+      "Maneka Gandhi v. Union of India",
+      "Golaknath v. State of Punjab",
+      "Minerva Mills v. Union of India",
+      "A.K. Gopalan v. State of Madras"
+    ],
+    "correctIndex": 0,
+    "explanation": "Maneka Gandhi (1978) overruled A.K. Gopalan (1950), holding that 'procedure established by law' must not be arbitrary, unfair, or unreasonable."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which 1994 judgment established strict judicial review limits on President's Rule under Article 356 and declared secularism part of the Basic Structure?",
+    "options": [
+      "S.R. Bommai v. Union of India",
+      "Kihoto Hollohan v. Zachillhu",
+      "Minerva Mills v. Union of India",
+      "Indra Sawhney v. Union of India"
+    ],
+    "correctIndex": 0,
+    "explanation": "In S.R. Bommai (1994), the Supreme Court held that Presidential proclamations under Article 356 are subject to judicial review and that floor-testing is the true measure of majority."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "medium",
+    "questionText": "Which 1992 judgment upheld 27% OBC reservation, introduced the 'creamy layer' concept, and set a general 50% ceiling on reservations?",
+    "options": [
+      "Champakam Dorairajan v. State of Madras",
+      "Indra Sawhney v. Union of India",
+      "M. Nagaraj v. Union of India",
+      "Janhit Abhiyan v. Union of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "Indra Sawhney v. Union of India (1992), known as the Mandal case, upheld OBC reservation subject to creamy-layer exclusion and a general 50% cap (save extraordinary circumstances)."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "In which 1980 case did the Supreme Court strike down parts of the 42nd Amendment and hold that harmony and balance between Fundamental Rights and DPSPs is a Basic Structure feature?",
+    "options": [
+      "Indira Nehru Gandhi v. Raj Narain",
+      "Kesavananda Bharati v. State of Kerala",
+      "Waman Rao v. Union of India",
+      "Minerva Mills v. Union of India"
+    ],
+    "correctIndex": 3,
+    "explanation": "Minerva Mills (1980) struck down Clauses (4) and (5) of Article 368 and held that Fundamental Rights and DPSPs constitute the core balance of the Constitution."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "In which 2007 case did a nine-judge bench hold that laws placed in the Ninth Schedule after 24 April 1973 are open to judicial review if they violate the Basic Structure?",
+    "options": [
+      "Rupa Ashok Hurra v. Ashok Hurra",
+      "I.R. Coelho v. State of Tamil Nadu",
+      "Waman Rao v. Union of India",
+      "L. Chandra Kumar v. Union of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "I.R. Coelho (2007) confirmed that the Ninth Schedule does not grant blanket immunity: post-Kesavananda Bharati additions violating the Basic Structure (the 'golden triangle') can be struck down."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which 1992 judgment upheld the validity of the Tenth Schedule (Anti-Defection Law) while striking down Paragraph 7 that barred judicial review of the Speaker's decision?",
+    "options": [
+      "Kihoto Hollohan v. Zachillhu",
+      "Shihabuddin Thangal v. Union of India",
+      "Ravi S. Naik v. Union of India",
+      "Nabam Rebia v. Deputy Speaker"
+    ],
+    "correctIndex": 0,
+    "explanation": "In Kihoto Hollohan (1992), the Court ruled the Speaker acts as a tribunal under the Tenth Schedule and his/her disqualification orders are amenable to judicial review."
+  },
+  {
+    "topicId": "polity",
+    "difficulty": "hard",
+    "questionText": "Which 2015 judgment struck down Section 66A of the Information Technology Act, 2000 as unconstitutional for violating freedom of speech under Article 19(1)(a)?",
+    "options": [
+      "Anuradha Bhasin v. Union of India",
+      "Romesh Thappar v. State of Madras",
+      "Shreya Singhal v. Union of India",
+      "Common Cause v. Union of India"
+    ],
+    "correctIndex": 2,
+    "explanation": "In Shreya Singhal (2015), the Supreme Court held Section 66A of the IT Act vague, overbroad, and chilling of free speech beyond the permissible grounds in Article 19(2)."
+  }
+]

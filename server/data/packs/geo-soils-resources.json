@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "What is the scientific study of soils in their natural environment called?",
+    "options": [
+      "Pedology",
+      "Petrology",
+      "Geomorphology",
+      "Speleology"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pedology studies soil formation, morphology, and classification, whereas petrology studies rocks."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "In India’s Northern Plains, what is the older alluvial soil found above the floodplain and rich in calcareous nodules called?",
+    "options": [
+      "Regur",
+      "Bhangar",
+      "Kari",
+      "Terai"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bhangar consists of older, less fertile alluvium deposited on raised terraces above active floodplains."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which soil conservation method involves ploughing along lines of equal elevation on a hillside to slow water runoff?",
+    "options": [
+      "Mono-cropping",
+      "Shifting cultivation",
+      "Contour ploughing",
+      "Flood irrigation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Contour ploughing creates small ridges perpendicular to the slope, trapping rainwater and reducing sheet erosion."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Cutting broad flat steps into steep mountain slopes to cultivate crops and check soil erosion is known as:",
+    "options": [
+      "Shelter-belt planting",
+      "Strip mining",
+      "Gully plugging",
+      "Terrace farming"
+    ],
+    "correctIndex": 3,
+    "explanation": "Terrace farming breaks steep slopes into level steps, drastically reducing runoff velocity and soil loss."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which amendment is commonly added to reclaim acidic soils for agriculture?",
+    "options": [
+      "Ammonium sulfate",
+      "Agricultural lime",
+      "Sulfur powder",
+      "Sodium chloride"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lime (calcium carbonate or hydroxide) neutralizes excess hydrogen ions and raises the pH of acidic soils."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which mineral soil amendment is widely used in India to reclaim alkaline (sodic) soils like Usar lands?",
+    "options": [
+      "Quartz sand",
+      "Limestone",
+      "Gypsum",
+      "Pyrite ore"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gypsum (calcium sulfate) replaces exchangeable sodium ions with calcium ions, restoring soil structure and drainage."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Rows of trees planted across the direction of prevailing winds in arid regions to curb wind erosion are called:",
+    "options": [
+      "Check dams",
+      "Alluvial fans",
+      "Levees",
+      "Shelter belts"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shelter belts act as windbreaks that reduce surface wind speed and protect topsoil from deflation."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "The topsoil layer rich in decaying organic matter and minerals, designated as the topmost mineral horizon, is the:",
+    "options": [
+      "A horizon",
+      "R horizon",
+      "D horizon",
+      "C horizon"
+    ],
+    "correctIndex": 0,
+    "explanation": "The A horizon (topsoil) contains a mixture of humus and weathered mineral particles vital for plant roots."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which three elements are classified as the primary macronutrients represented by NPK fertilizers?",
+    "options": [
+      "Sodium, Phosphorus, Calcium",
+      "Nickel, Platinum, Krypton",
+      "Nitrogen, Phosphorus, Potassium",
+      "Nitrogen, Lead, Potassium"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nitrogen, phosphorus, and potassium are required in the largest quantities by crops for vegetative, root, and fruit growth."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "What is the wind-blown, fine, fertile silt deposit extensively found in northern China’s Yellow River basin called?",
+    "options": [
+      "Till",
+      "Scree",
+      "Laterite",
+      "Loess"
+    ],
+    "correctIndex": 3,
+    "explanation": "Loess consists of wind-transported silt-sized particles that form deep, porous, and highly fertile soils."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which Indian institution has formally classified India’s soils into eight major groups?",
+    "options": [
+      "ICAR",
+      "NABARD",
+      "IMD",
+      "ISRO"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Indian Council of Agricultural Research (ICAR) divides Indian soils into eight major categories, including alluvial, black, and red soils."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "On which date is World Soil Day observed globally every year?",
+    "options": [
+      "March 21",
+      "December 5",
+      "April 22",
+      "June 5"
+    ],
+    "correctIndex": 1,
+    "explanation": "The UN observes World Soil Day on December 5 to highlight the importance of healthy soil and sustainable land management."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "According to Hans Jenny’s CLORPT model, soil formation depends on climate, organisms, relief, parent material, and:",
+    "options": [
+      "Tides",
+      "Troposphere",
+      "Tourism",
+      "Time"
+    ],
+    "correctIndex": 3,
+    "explanation": "Time determines how deeply weathering and horizon differentiation progress under the other four soil-forming factors."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "In a soil profile, what does the C horizon primarily represent?",
+    "options": [
+      "Weathered parent rock material",
+      "Accumulated clay and iron",
+      "Solid unweathered bedrock",
+      "Unconsolidated leaf litter"
+    ],
+    "correctIndex": 0,
+    "explanation": "The C horizon (regolith) consists of partially broken parent rock lacking significant organic matter or biological activity."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Peaty and marshy soils known locally as \"Kari\" are predominantly found in which Indian state?",
+    "options": [
+      "Haryana",
+      "Kerala",
+      "Rajasthan",
+      "Punjab"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kari soils are dark, acidic, organic-rich marshy soils found in coastal lowlands of Kerala such as Kuttanad."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which soil horizon is designated as the uppermost organic layer composed of fresh and partially decomposed leaf litter?",
+    "options": [
+      "B horizon",
+      "E horizon",
+      "O horizon",
+      "R horizon"
+    ],
+    "correctIndex": 2,
+    "explanation": "The O horizon sits above the mineral topsoil and is especially thick in forest ecosystems."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Why do Red and Yellow soils of peninsular India take on a yellowish color in certain patches?",
+    "options": [
+      "Hydration of iron oxides",
+      "Accumulation of basaltic ash",
+      "Excess volcanic sulfur",
+      "High gypsum content"
+    ],
+    "correctIndex": 0,
+    "explanation": "Iron oxides appear reddish in dry form but turn yellow when chemically hydrated."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which clay mineral group is chiefly responsible for the swelling when wet and deep cracking when dry in black soils?",
+    "options": [
+      "Quartzite",
+      "Montmorillonite",
+      "Kaolinite",
+      "Muscovite"
+    ],
+    "correctIndex": 1,
+    "explanation": "Montmorillonite (a smectite clay) absorbs water between its structural layers, driving black soil’s shrink-swell behavior."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which major nutrient trio is typically abundant in alluvial soils of the Indo-Gangetic Plains?",
+    "options": [
+      "Nitrogen, humus, and iodine",
+      "Sodium, chlorine, and boron",
+      "Potash, lime, and phosphoric acid",
+      "Cobalt, nickel, and manganese"
+    ],
+    "correctIndex": 2,
+    "explanation": "Alluvial soils are generally rich in potash and lime but deficient in nitrogen and organic humus."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Acidic, ash-grey soils developed under cool coniferous (Taiga) forests due to strong leaching are called:",
+    "options": [
+      "Chernozems",
+      "Karewas",
+      "Vertisols",
+      "Podzols"
+    ],
+    "correctIndex": 3,
+    "explanation": "Podzols lose iron, aluminium, and bases from the upper horizon, leaving a bleached silica-rich E layer."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which reddish clayey soil develops over weathered limestone in Mediterranean karst regions?",
+    "options": [
+      "Permafrost",
+      "Terra Rossa",
+      "Regolith",
+      "Solonetz"
+    ],
+    "correctIndex": 1,
+    "explanation": "Terra Rossa forms from the insoluble iron-rich clay residue left behind as limestone dissolves."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "What term describes the uniform removal of a thin layer of topsoil across a gently sloping field by surface runoff?",
+    "options": [
+      "Rill erosion",
+      "Splash creep",
+      "Sheet erosion",
+      "Deflation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sheet erosion strips fertile topsoil almost invisibly over wide areas before concentrated channels develop."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which soil conservation practice involves covering bare soil between crop rows with straw or plant residue to retain moisture?",
+    "options": [
+      "Calcination",
+      "Fallowing",
+      "Leaching",
+      "Mulching"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mulching reduces evaporation, suppresses weeds, moderates soil temperature, and shields aggregates from raindrop impact."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "In which region of India are saline-alkaline soils locally known as Reh, Kallar, and Usar most widespread?",
+    "options": [
+      "Semi-arid plains of UP, Haryana, and Punjab",
+      "Humid hills of Meghalaya",
+      "High-altitude Ladakh plateau",
+      "Coastal mangrove islands of Andaman"
+    ],
+    "correctIndex": 0,
+    "explanation": "High evaporation and poor drainage in canal-irrigated semi-arid plains bring soluble salts to the surface."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which soil formation process involves intense leaching of silica and accumulation of iron and aluminium oxides in wet tropics?",
+    "options": [
+      "Calcification",
+      "Gleization",
+      "Laterization (Desilication)",
+      "Salinization"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under heavy tropical rainfall and high heat, silica is washed out while sesquioxides of iron and aluminium remain."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "In USDA Soil Taxonomy, which soil order corresponds to the dark, shrink-swell clay-rich black cotton soils (Regur) of India?",
+    "options": [
+      "Spodosols",
+      "Histosols",
+      "Oxisols",
+      "Vertisols"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vertisols are clay-rich soils that form deep seasonal cracks and undergo self-mixing (pedoturbation)."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which soil order in USDA Soil Taxonomy represents deeply weathered, nutrient-poor tropical soils dominated by iron and aluminium oxides?",
+    "options": [
+      "Oxisols",
+      "Inceptisols",
+      "Mollisols",
+      "Aridisols"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oxisols occur on ancient humid tropical surfaces where prolonged weathering has depleted most weatherable minerals."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which soil-forming process operates in waterlogged, anaerobic conditions, producing bluish-grey mottled subsoils?",
+    "options": [
+      "Podzolization",
+      "Gleization",
+      "Calcification",
+      "Humification"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under oxygen-poor waterlogging, iron is chemically reduced from ferric to ferrous states, imparting grey-blue hues."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "In the classic zonal classification of soils popularized by Dokuchaev and Marbut, which category includes young alluvial and loess soils?",
+    "options": [
+      "Intrazonal soils",
+      "Calcic soils",
+      "Zonal soils",
+      "Azonal soils"
+    ],
+    "correctIndex": 3,
+    "explanation": "Azonal soils lack well-developed horizons because they are recently deposited or occur on steep, constantly eroding slopes."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "What is the specific horizon letter in a soil profile marking the zone of maximum eluviation (washing out of clay, iron, and organic matter)?",
+    "options": [
+      "E horizon",
+      "R horizon",
+      "O horizon",
+      "C horizon"
+    ],
+    "correctIndex": 0,
+    "explanation": "The E horizon typically lies beneath the A horizon and appears lighter in color due to leached pigments and clays."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "What wind erosion mechanism accounts for the bouncing movement of sand-sized soil particles across a dry surface?",
+    "options": [
+      "Suspension",
+      "Saltation",
+      "Illuviation",
+      "Solifluction"
+    ],
+    "correctIndex": 1,
+    "explanation": "During saltation, particles hop short distances near the ground, dislodging finer dust into suspension on impact."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "In India, black soils of the Deccan Trap are generally deficient in which combination of nutrients?",
+    "options": [
+      "Potash, magnesium, and lime",
+      "Calcium carbonate and clay",
+      "Nitrogen, phosphorus, and organic matter",
+      "Iron, aluminium, and calcium"
+    ],
+    "correctIndex": 2,
+    "explanation": "Despite high moisture retention and lime content, Indian black soils lack nitrogen, phosphorus, and humus."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which USDA soil order is the direct taxonomic equivalent of the fertile steppe and prairie Chernozems?",
+    "options": [
+      "Mollisols",
+      "Entisols",
+      "Ultisols",
+      "Alfisols"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mollisols feature a thick, dark, base-rich surface horizon (mollic epipedon) ideal for cereal cultivation."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "In arid and semi-arid climates where evaporation exceeds precipitation, which process deposits calcium carbonate in the B horizon?",
+    "options": [
+      "Desilication",
+      "Calcification",
+      "Gleization",
+      "Leaching"
+    ],
+    "correctIndex": 1,
+    "explanation": "Calcification concentrates carbonates in the subsoil because scarce rainwater does not flush them out of the profile."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which agricultural revolution in India is associated with boosting fish production and aquaculture?",
+    "options": [
+      "Round Revolution",
+      "Brown Revolution",
+      "Blue Revolution",
+      "Silver Revolution"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Blue Revolution promoted modern freshwater and marine fisheries to expand protein supply and farmer incomes."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "The \"Silver Revolution\" in India aimed to dramatically increase the production of:",
+    "options": [
+      "Chemical fertilizers",
+      "Cotton fibre",
+      "Dairy milk",
+      "Eggs and poultry"
+    ],
+    "correctIndex": 3,
+    "explanation": "Led by Indira Gandhi’s policy push, the Silver Revolution expanded commercial poultry farming and egg output."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "The \"Round Revolution\" in Indian agriculture is linked to which staple tuber crop?",
+    "options": [
+      "Onion",
+      "Potato",
+      "Garlic",
+      "Turnip"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Round Revolution focused on boosting potato yields and cold-storage infrastructure across India."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which agricultural revolution in India focused on accelerating horticulture and honey production?",
+    "options": [
+      "White Revolution",
+      "Pink Revolution",
+      "Golden Revolution",
+      "Black Revolution"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Golden Revolution (1991–2003) significantly raised production of fruits, vegetables, and honey."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which Indian scientist is widely hailed as the \"Father of the Green Revolution in India\"?",
+    "options": [
+      "Salim Ali",
+      "Verghese Kurien",
+      "Homi J. Bhabha",
+      "M. S. Swaminathan"
+    ],
+    "correctIndex": 3,
+    "explanation": "M. S. Swaminathan spearheaded the introduction and adaptation of high-yielding wheat and rice varieties in India."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which dairy pioneer led India’s Operation Flood and is celebrated as the \"Father of the White Revolution\"?",
+    "options": [
+      "Verghese Kurien",
+      "M. S. Swaminathan",
+      "Sunderlal Bahuguna",
+      "P. C. Mahalanobis"
+    ],
+    "correctIndex": 0,
+    "explanation": "Verghese Kurien built the Anand cooperative model (Amul) and turned India into the world’s largest milk producer."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which of the following is a classic Rabi (winter) crop sown between October and December in India?",
+    "options": [
+      "Jowar",
+      "Cotton",
+      "Wheat",
+      "Paddy (Rice)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wheat grows during the cool winter season and is harvested in spring between March and May."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Watermelon, muskmelon, and cucumber are predominantly cultivated in India during which cropping season?",
+    "options": [
+      "Winter monsoon",
+      "Rabi",
+      "Kharif",
+      "Zaid"
+    ],
+    "correctIndex": 3,
+    "explanation": "Short-duration cucurbit crops thrive in the warm, dry Zaid season between the Rabi harvest and Kharif sowing."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which Indian state is traditionally nicknamed the \"Sugar Bowl of India\" due to its massive sugarcane belt?",
+    "options": [
+      "Uttar Pradesh",
+      "Rajasthan",
+      "Himachal Pradesh",
+      "Assam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Uttar Pradesh historically leads India in total sugarcane area and production across its fertile Doab plains."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which Indian state is the leading producer of soybean and is often called the \"Soybean State\"?",
+    "options": [
+      "Punjab",
+      "Madhya Pradesh",
+      "Odisha",
+      "Kerala"
+    ],
+    "correctIndex": 1,
+    "explanation": "Madhya Pradesh’s black-soil Malwa plateau accounts for a large share of India’s soybean output."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which Indian state is the largest producer of coffee?",
+    "options": [
+      "Gujarat",
+      "Assam",
+      "West Bengal",
+      "Karnataka"
+    ],
+    "correctIndex": 3,
+    "explanation": "Karnataka produces roughly two-thirds of India’s coffee, concentrated in Kodagu, Chikkamagaluru, and Hassan."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "The practice of rearing silkworms for the commercial production of raw silk is known as:",
+    "options": [
+      "Sericulture",
+      "Pisciculture",
+      "Apiculture",
+      "Floriculture"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sericulture involves cultivating mulberry leaves and raising silkworms such as Bombyx mori to harvest silk cocoons."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which Indian state became the first in the country to be officially declared 100% organic in 2016?",
+    "options": [
+      "Meghalaya",
+      "Sikkim",
+      "Uttarakhand",
+      "Kerala"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sikkim phased out synthetic chemical fertilizers and pesticides statewide over more than a decade to achieve organic status."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "The \"Red Revolution\" in India targeted higher production of which pair of commodities?",
+    "options": [
+      "Copper and iron",
+      "Apples and saffron",
+      "Meat and tomato",
+      "Chillies and saffron"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Red Revolution was led by Vishal Tewari to modernize India’s meat processing and tomato production sectors."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "The \"Silver Fibre Revolution\" in Indian agriculture is specifically linked to which commercial crop?",
+    "options": [
+      "Cotton",
+      "Jute",
+      "Silk",
+      "Flax"
+    ],
+    "correctIndex": 0,
+    "explanation": "Silver Fibre refers to cotton, distinguishing it from the Golden Fibre Revolution associated with jute."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "The \"Pink Revolution\" in India is primarily associated with boosting the production of:",
+    "options": [
+      "Roses and tulips",
+      "Onions and prawns",
+      "Strawberries and cherries",
+      "Sugarcane and beet"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Pink Revolution is commonly linked to onion production, prawn aquaculture, and meat/poultry processing."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which pair of high-yielding semi-dwarf Mexican wheat varieties sparked India’s early Green Revolution in the 1960s?",
+    "options": [
+      "Ratna and Padma",
+      "Pusa Basmati and Jaya",
+      "Lerma Rojo and Sonora 64",
+      "Kalyan Sona and IR-8"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lerma Rojo and Sonora 64 were imported from CIMMYT in Mexico and formed the basis of India’s wheat breakthrough."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which three distinct paddy crops are grown within a single agricultural year in Assam, West Bengal, and Odisha?",
+    "options": [
+      "Rabi, Kharif, and Zaid",
+      "Kankar, Bhangar, and Terai",
+      "Drip, Furrow, and Basin",
+      "Aus, Aman, and Boro"
+    ],
+    "correctIndex": 3,
+    "explanation": "Aus (autumn), Aman (winter), and Boro (summer) take advantage of ample moisture and warm temperatures year-round."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "In which hilly region of Karnataka was coffee first introduced to India in the 17th century?",
+    "options": [
+      "Biligiriranga Hills",
+      "Baba Budan Hills",
+      "Shevaroy Hills",
+      "Nandi Hills"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sufi saint Baba Budan is credited with planting the first coffee beans brought from Yemen on these hills in Chikkamagaluru."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "In which country is shifting (slash-and-burn) cultivation locally referred to as \"Ladang\"?",
+    "options": [
+      "Madagascar",
+      "Brazil",
+      "Indonesia",
+      "Sri Lanka"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ladang is the traditional term for shifting cultivation in Indonesia and parts of Malaysia."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which regional term denotes shifting cultivation practiced in Brazil’s forested interiors?",
+    "options": [
+      "Chena",
+      "Ray",
+      "Tavy",
+      "Roca"
+    ],
+    "correctIndex": 3,
+    "explanation": "Roca is the Portuguese-Brazilian term for slash-and-burn clearing, while Chena is used in Sri Lanka and Ray in Vietnam."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "In Andhra Pradesh and Odisha, shifting cultivation practiced by tribal communities is widely known as:",
+    "options": [
+      "Podu",
+      "Kuruwa",
+      "Valre",
+      "Kumari"
+    ],
+    "correctIndex": 0,
+    "explanation": "Podu refers to rotational hillside clearing in the Eastern Ghats of Andhra Pradesh and Odisha."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which climatic threshold generally defines \"dryland farming\" in India?",
+    "options": [
+      "Summer temperature below 15°C",
+      "Annual rainfall below 200 cm",
+      "Annual rainfall below 75 cm",
+      "Annual rainfall above 120 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dryland farming relies on drought-hardy crops like bajra, jowar, and pulses where annual rainfall is under 75 cm."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which statutory advisory body recommends the Minimum Support Prices (MSP) for major crops in India?",
+    "options": [
+      "FCI",
+      "APEDA",
+      "TRAI",
+      "CACP"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Commission for Agricultural Costs and Prices (CACP) evaluates input costs and market trends to recommend MSPs to the government."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "What is the ideal frost-free period typically required for successful cotton cultivation?",
+    "options": [
+      "Around 210 frost-free days",
+      "Around 100 frost-free days",
+      "Around 30 frost-free days",
+      "Around 60 frost-free days"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cotton needs a long warm season with about 210 frost-free days and bright sunshine during boll opening."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Why is jute widely known as the \"Golden Fibre\" and heavily concentrated in the Ganga–Brahmaputra delta?",
+    "options": [
+      "Volcanic basaltic soils and frost",
+      "Rich annual alluvial silt and humid climate",
+      "Arid desert soils and high winds",
+      "Cool alpine winters and limestone beds"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jute needs high temperatures, heavy rainfall, and fertile floodplain silt replenished annually by floods."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which American agronomist won the 1970 Nobel Peace Prize for developing disease-resistant dwarf wheat varieties?",
+    "options": [
+      "Arthur Young",
+      "Gregor Mendel",
+      "Justus von Liebig",
+      "Norman Borlaug"
+    ],
+    "correctIndex": 3,
+    "explanation": "Norman Borlaug’s breeding work at CIMMYT averted widespread famines across Mexico, India, and Pakistan."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Who coined the term \"Evergreen Revolution\" to advocate sustainable productivity gains without ecological harm?",
+    "options": [
+      "M. S. Swaminathan",
+      "Amartya Sen",
+      "G. D. Birla",
+      "Verghese Kurien"
+    ],
+    "correctIndex": 0,
+    "explanation": "Swaminathan proposed the Evergreen Revolution to balance higher farm output with soil health, biodiversity, and water conservation."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which formula correctly calculates the Cropping Intensity of a region?",
+    "options": [
+      "(Total Yield ÷ Cultivable Waste) × 100",
+      "(Gross Cropped Area ÷ Net Sown Area) × 100",
+      "(Net Sown Area ÷ Gross Cropped Area) × 100",
+      "(Irrigated Area ÷ Total Forest Area) × 100"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cropping intensity measures how many times a parcel of net sown land is cropped within a single agricultural year."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "In which year was India’s Operation Flood programme officially launched?",
+    "options": [
+      "1951",
+      "1962",
+      "1970",
+      "1984"
+    ],
+    "correctIndex": 2,
+    "explanation": "Launched in 1970 by the National Dairy Development Board (NDDB), Operation Flood linked rural milk producers to urban consumers."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "In India, the \"Rainbow Revolution\" signifies:",
+    "options": [
+      "Integrated growth of all agricultural sectors",
+      "Exclusive focus on pulses and millets",
+      "Transition to hydroponic farming",
+      "Floriculture exports of tulips only"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Rainbow Revolution unifies the Green, White, Blue, Yellow, and other sector-specific revolutions under a holistic policy framework."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which local name is given to shifting cultivation practiced in Sri Lanka?",
+    "options": [
+      "Masole",
+      "Chena",
+      "Roca",
+      "Ladang"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chena is the traditional slash-and-burn system in Sri Lanka’s dry zone, whereas Masole is used in Central Africa."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which commercial farming system specializes in intensive vegetable and flower production for nearby urban markets?",
+    "options": [
+      "Extensive grain farming",
+      "Nomadic herding",
+      "Truck farming (Market gardening)",
+      "Ranching"
+    ],
+    "correctIndex": 2,
+    "explanation": "Truck farming earns its name from overnight truck transport of perishable produce from suburban farms to city consumers."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Why do southern states like Maharashtra and Tamil Nadu generally achieve higher sugarcane sucrose recovery than northern India?",
+    "options": [
+      "Highly saline desert soils",
+      "Shorter crushing season",
+      "Frequent winter frost",
+      "Equable tropical maritime climate"
+    ],
+    "correctIndex": 3,
+    "explanation": "Warm, frost-free tropical climates with moderate humidity prolong the crushing season and raise sucrose accumulation."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which type of farming integrates crop cultivation and livestock rearing on the same farm for mutual sustainability?",
+    "options": [
+      "Monoculture",
+      "Mixed farming",
+      "Mixed cropping",
+      "Relay cropping"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mixed farming balances income and recycles nutrients by pairing crops with cattle, poultry, or sheep, unlike mixed cropping which grows two crops simultaneously."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which famous high-yielding semi-dwarf rice variety introduced from IRRI Philippines helped trigger Asia’s Green Revolution?",
+    "options": [
+      "Sonora 64",
+      "Lerma Rojo",
+      "IR-8",
+      "Himgiri"
+    ],
+    "correctIndex": 2,
+    "explanation": "IR-8 (\"Miracle Rice\"), released in 1966 by the International Rice Research Institute, dramatically raised paddy yields across tropical Asia."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which plateau in eastern India holds the highest concentration of metallic and energy minerals and is nicknamed the \"Ruhr of India\"?",
+    "options": [
+      "Shillong Plateau",
+      "Ladakh Plateau",
+      "Malwa Plateau",
+      "Chotanagpur Plateau"
+    ],
+    "correctIndex": 3,
+    "explanation": "Spanning Jharkhand, Odisha, and parts of West Bengal and Chhattisgarh, the Chotanagpur belt hosts rich coal, iron, mica, and bauxite."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which Indian state holds the largest reserves and is the leading producer of bauxite?",
+    "options": [
+      "Odisha",
+      "Goa",
+      "Punjab",
+      "Kerala"
+    ],
+    "correctIndex": 0,
+    "explanation": "Odisha’s Eastern Ghats belt, including Panchpatmali in Koraput district, dominates India’s bauxite supply."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which type of iron ore is reddish in color and constitutes the largest share of India’s commercial iron ore production?",
+    "options": [
+      "Magnetite",
+      "Siderite",
+      "Hematite",
+      "Pyrite"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hematite (Fe2O3) contains about 60–70% iron and accounts for the bulk of output from Odisha, Jharkhand, and Chhattisgarh."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which district of Jharkhand is widely acclaimed as the \"Mica Capital of India\"?",
+    "options": [
+      "Ranchi",
+      "Dumka",
+      "Dhanbad",
+      "Koderma"
+    ],
+    "correctIndex": 3,
+    "explanation": "Koderma forms the heart of India’s historic sheet-mica mining belt stretching into Gaya and Hazaribagh."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which mines in Madhya Pradesh are famous as India’s only major diamond-producing center?",
+    "options": [
+      "Panna mines",
+      "Hutti mines",
+      "Khetri mines",
+      "Zawar mines"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Majhgawan kimberlite pipe near Panna in Madhya Pradesh has produced diamonds for centuries."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "The Zawar mines near Udaipur in Rajasthan are renowned primarily for which pair of metals?",
+    "options": [
+      "Gold and silver",
+      "Lead and zinc",
+      "Tin and nickel",
+      "Uranium and thorium"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zawar is one of the world’s oldest known underground zinc-smelting and lead-zinc mining complexes."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which sedimentary rock serves as the primary raw material for the cement industry and acts as a flux in blast furnaces?",
+    "options": [
+      "Basalt",
+      "Obsidian",
+      "Granite",
+      "Limestone"
+    ],
+    "correctIndex": 3,
+    "explanation": "Calcium carbonate in limestone binds cement clinker and removes silica impurities during iron smelting."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "What is the lowest-grade coal representing the earliest stage of plant matter decomposition with high moisture?",
+    "options": [
+      "Peat",
+      "Anthracite",
+      "Lignite",
+      "Bituminous"
+    ],
+    "correctIndex": 0,
+    "explanation": "Peat has very low carbon content and high moisture, generating little heat when burned."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Galena is the principal commercial ore of which metal?",
+    "options": [
+      "Copper",
+      "Lead",
+      "Aluminium",
+      "Tin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Galena (lead sulfide, PbS) is dense, metallic grey, and serves as the primary global source of lead."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Cinnabar is the bright-red mineral ore used to extract which liquid metal?",
+    "options": [
+      "Platinum",
+      "Magnesium",
+      "Mercury",
+      "Zinc"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cinnabar (mercury sulfide, HgS) is roasted to condense elemental mercury vapor."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which South African city grew into a world-famous diamond-mining hub?",
+    "options": [
+      "Kimberley",
+      "Cape Town",
+      "Durban",
+      "Pretoria"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kimberley gave its name to kimberlite, the volcanic rock pipe in which primary diamond deposits occur."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which Indian state hosts the largest operating primary gold mine in the country, Hutti Gold Mines?",
+    "options": [
+      "Jharkhand",
+      "Karnataka",
+      "Rajasthan",
+      "Bihar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located in Raichur district, Hutti Gold Mines has been India’s leading active gold producer since Kolar closed."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Roughly 98% of India’s coal reserves belong to which geological age?",
+    "options": [
+      "Quaternary coal",
+      "Proterozoic coal",
+      "Gondwana coal",
+      "Tertiary coal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gondwana coal fields in peninsular river valleys (Damodar, Son, Mahanadi, Godavari) supply nearly all of India’s metallurgical and thermal coal."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which coalfield in West Bengal holds the distinction of being the oldest operating coalfield in India (started in 1774)?",
+    "options": [
+      "Singrauli",
+      "Jharia",
+      "Talcher",
+      "Raniganj"
+    ],
+    "correctIndex": 3,
+    "explanation": "Coal mining in India first began commercially at Raniganj along the Damodar valley under the East India Company."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which coalfield in Jharkhand is India’s single largest source of prime coking coal used in steel blast furnaces?",
+    "options": [
+      "Korba",
+      "Jharia",
+      "Neyveli",
+      "Makum"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jharia in Dhanbad district supplies high-grade bituminous coking coal essential for India’s iron and steel sector."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "The Bailadila iron ore range, famous for high-grade hematite exported to Japan via Visakhapatnam, lies in which state?",
+    "options": [
+      "Karnataka",
+      "Maharashtra",
+      "Chhattisgarh",
+      "Odisha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bailadila in Dantewada district produces premium lump iron ore shipped through the Visakhapatnam port."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which massive open-cast mine in Balaghat district of Madhya Pradesh is India’s largest copper-producing mine?",
+    "options": [
+      "Kudremukh",
+      "Mosabani",
+      "Singhbhum",
+      "Malanjkhand"
+    ],
+    "correctIndex": 3,
+    "explanation": "Malanjkhand accounts for the majority of India’s domestic copper ore output."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "The Sukinda Valley in Odisha contains more than 90% of India’s reserves of which metallic mineral?",
+    "options": [
+      "Chromite",
+      "Copper",
+      "Gold",
+      "Tungsten"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chromite from Sukinda is crucial for manufacturing stainless steel and ferrochrome alloys."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which site in Andhra Pradesh was discovered to hold one of India’s largest carbonate-hosted uranium reserves?",
+    "options": [
+      "Panna",
+      "Zawar",
+      "Tummalapalle",
+      "Kolar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tummalapalle in YSR Kadapa district significantly expanded India’s domestic uranium resource base."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which Indian state holds the dominant share of the country’s gypsum reserves, mined around Bikaner, Hanumangarh, and Jaisalmer?",
+    "options": [
+      "Chhattisgarh",
+      "Gujarat",
+      "Tamil Nadu",
+      "Rajasthan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Arid western Rajasthan hosts extensive evaporite beds of gypsum used in cement and soil reclamation."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which mineral is mined at Jhamarkotra near Udaipur in Rajasthan, supplying India’s fertilizer industry?",
+    "options": [
+      "Rock phosphate",
+      "Bauxite",
+      "Chromite",
+      "Kyanite"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jhamarkotra is India’s premier rock phosphate deposit used to produce phosphatic fertilizers."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which Chilean mine in the Atacama Desert is one of the world’s largest open-pit copper mines?",
+    "options": [
+      "Witwatersrand",
+      "Chuquicamata",
+      "Broken Hill",
+      "Sudbury"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chile’s northern Andes belt hosts giant porphyry copper deposits led by Chuquicamata and Escondida."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Cassiterite is the primary commercial ore of which metal?",
+    "options": [
+      "Cobalt",
+      "Zinc",
+      "Nickel",
+      "Tin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cassiterite (tin dioxide, SnO2) often accumulates in heavy alluvial placer deposits due to its resistance to weathering."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which Australian town pairs with Coolgardie as a historic gold-mining center in Western Australia?",
+    "options": [
+      "Kalgoorlie",
+      "Pilbara",
+      "Newman",
+      "Darwin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kalgoorlie’s \"Super Pit\" on the Golden Mile remains one of Australia’s most famous gold deposits."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which Canadian geological basin in Ontario is globally renowned for nickel, copper, and platinum-group metals?",
+    "options": [
+      "Hudson Platform",
+      "Sudbury Basin",
+      "Yukon Flat",
+      "Alberta Basin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Formed by a massive ancient meteorite impact, the Sudbury Basin is one of the world’s richest nickel-copper camps."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which iron ore type is a yellowish-brown hydrated iron oxide containing roughly 40–60% iron?",
+    "options": [
+      "Pyrolusite",
+      "Magnetite",
+      "Limonite",
+      "Hematite"
+    ],
+    "correctIndex": 2,
+    "explanation": "Limonite forms in bog and weathered surface environments and holds lower iron content than magnetite or hematite."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Pyrolusite and psilomelane are important commercial ores of which metal essential for making tough alloy steel?",
+    "options": [
+      "Manganese",
+      "Titanium",
+      "Vanadium",
+      "Mercury"
+    ],
+    "correctIndex": 0,
+    "explanation": "Manganese acts as a deoxidizer and desulfurizer in steelmaking, with major Indian mines in Balaghat and Nagpur-Bhandara."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which iron ore belt spans the border region of Sundargarh, Keonjhar, and Mayurbhanj in Odisha and Singhbhum in Jharkhand?",
+    "options": [
+      "Ballari–Chitradurga belt",
+      "Odisha–Jharkhand belt",
+      "Maharashtra–Goa belt",
+      "Durg–Bastar–Chandrapur belt"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mines like Badampahar, Gua, and Noamundi make this belt one of India’s premier high-grade hematite corridors."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "The Witwatersrand basin in South Africa is historically unmatched worldwide for its cumulative output of:",
+    "options": [
+      "Bauxite",
+      "Silver",
+      "Gold",
+      "Copper"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ancient conglomerate reefs of the Witwatersrand supplied a huge fraction of all gold ever mined on Earth."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "The Katanga Copperbelt straddles the border between which two Central African nations?",
+    "options": [
+      "Kenya and Tanzania",
+      "Angola and Namibia",
+      "Ghana and Ivory Coast",
+      "DR Congo and Zambia"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Central African Copperbelt is also the world’s leading source of cobalt, a key battery metal."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which major coal-producing basin lies in the Kuzbass region of south-central Siberia, Russia?",
+    "options": [
+      "Appalachian Basin",
+      "Kuznetsk Basin",
+      "Bowen Basin",
+      "Donbas Basin"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Kuznetsk (Kuzbass) Basin supplies immense reserves of bituminous and coking coal to Russian heavy industry."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which major Ukrainian industrial basin is famous historically for extensive coal deposits?",
+    "options": [
+      "Sylhet Basin",
+      "Lorraine Basin",
+      "Donbas (Donets Basin)",
+      "Saar Basin"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Donbas powered much of Eastern Europe’s heavy metallurgy and coal-based industry."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which geological term describes mineral deposits formed when heavy, chemically resistant metals like gold or tin concentrate in river gravels?",
+    "options": [
+      "Evaporite beds",
+      "Skarn veins",
+      "Kimberlite pipes",
+      "Placer deposits"
+    ],
+    "correctIndex": 3,
+    "explanation": "Flowing water washes away lighter quartz sand while leaving denser grains of gold, platinum, or cassiterite behind."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "What is the chemical composition of Siderite, the lowest-grade carbonate iron ore?",
+    "options": [
+      "Iron carbonate (FeCO3)",
+      "Iron silicate (FeSiO3)",
+      "Iron phosphate (FePO4)",
+      "Iron sulfide (FeS2)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Siderite contains roughly 30–40% iron and is found in sedimentary beds often associated with coal measures."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Sphalerite (zinc blende) is the primary commercial ore of which metal?",
+    "options": [
+      "Cadmium",
+      "Lead",
+      "Zinc",
+      "Silver"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sphalerite (ZnS) frequently occurs alongside galena in hydrothermal veins such as Rajasthan’s Zawar deposits."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "The Broken Hill deposit in New South Wales, Australia, is globally famous as a giant orebody of:",
+    "options": [
+      "Gold and diamonds",
+      "Coal and uranium",
+      "Bauxite and nickel",
+      "Lead, zinc, and silver"
+    ],
+    "correctIndex": 3,
+    "explanation": "Broken Hill gave rise to the mining giant BHP and remains a classic world silver-lead-zinc district."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which source of power contributes the largest share of India’s total electricity generation?",
+    "options": [
+      "Coal-based thermal power",
+      "Geothermal power",
+      "Tidal power",
+      "Nuclear power"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thermal plants burning domestic and imported coal still supply the majority of India’s grid electricity."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the International Solar Alliance (ISA), co-founded by India and France, located?",
+    "options": [
+      "Nairobi, Kenya",
+      "Gurugram, India",
+      "Paris, France",
+      "Geneva, Switzerland"
+    ],
+    "correctIndex": 1,
+    "explanation": "The ISA secretariat is headquartered in Gurugram (Haryana), promoting solar deployment across tropical nations."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which dam in Uttarakhand is India’s tallest dam, built across the Bhagirathi River?",
+    "options": [
+      "Hirakud Dam",
+      "Bhakra Dam",
+      "Sardar Sarovar Dam",
+      "Tehri Dam"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tehri Dam stands approximately 260.5 meters high and generates major hydroelectric power while regulating floods."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which dam across the Mahanadi River in Odisha is recognized as one of the longest earthen dams in the world?",
+    "options": [
+      "Hirakud Dam",
+      "Nagarjuna Sagar Dam",
+      "Koyna Dam",
+      "Idukki Dam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hirakud stretches over 25 km across its main and flanking sections, supporting irrigation and hydroelectricity."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which power station in Maharashtra, commissioned in 1969, is India’s oldest commercial nuclear power plant?",
+    "options": [
+      "Kaiga Generating Station",
+      "Tarapur Atomic Power Station",
+      "Kudankulam Nuclear Plant",
+      "Narora Atomic Power Station"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tarapur began commercial operation in 1969 with boiling water reactors, marking India’s entry into grid nuclear power."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which nuclear power station in Tamil Nadu is India’s largest by installed capacity?",
+    "options": [
+      "Kalpakkam (MAPS)",
+      "Kakrapar (KAPS)",
+      "Kudankulam Nuclear Power Plant",
+      "Rawatbhata (RAPS)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Built in technical cooperation with Russia, Kudankulam hosts high-capacity VVER-1000 reactors."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Bombay High (Mumbai High), India’s largest historic offshore petroleum field, lies in which water body?",
+    "options": [
+      "Arabian Sea",
+      "Andaman Sea",
+      "Gulf of Mannar",
+      "Bay of Bengal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Discovered in 1974 off the coast of Mumbai, Mumbai High has been India’s premier offshore crude oil and gas producer."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which gas forms the primary combustible component of biogas (Gobar gas)?",
+    "options": [
+      "Oxygen",
+      "Methane",
+      "Carbon dioxide",
+      "Nitrogen"
+    ],
+    "correctIndex": 1,
+    "explanation": "Anaerobic bacteria digest organic waste to produce biogas consisting largely of methane (55–70%) and carbon dioxide."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which renewable energy source converts the kinetic energy of moving air directly into electricity via turbines?",
+    "options": [
+      "Geothermal energy",
+      "Tidal energy",
+      "Wind energy",
+      "Biomass energy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wind turbines turn aerodynamic rotor blades connected to generators, producing zero direct emissions."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "The Bhakra Nangal multipurpose hydroelectric project is constructed on which Himalayan river?",
+    "options": [
+      "Beas",
+      "Ravi",
+      "Yamuna",
+      "Sutlej"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located at the border of Himachal Pradesh and Punjab, Bhakra Dam impounds the Gobind Sagar reservoir on the Sutlej."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which state hosts the giant Pavagada Solar Park (\"Shakti Sthala\")?",
+    "options": [
+      "Maharashtra",
+      "Karnataka",
+      "Rajasthan",
+      "Gujarat"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pavagada Solar Park in Tumakuru district ranks among India’s largest operational utility-scale solar parks."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Where is the Rewa Ultra Mega Solar Park, known for supplying electricity to the Delhi Metro, located?",
+    "options": [
+      "Uttar Pradesh",
+      "Telangana",
+      "Madhya Pradesh",
+      "Bihar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rewa Solar Park achieved landmark low solar tariffs and became a major interstate clean-power supplier."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which nuclear power plant in India is situated in Uttar Pradesh along the banks of the Ganga?",
+    "options": [
+      "Kakrapar Atomic Power Station",
+      "Rawatbhata Atomic Power Station",
+      "Kaiga Generating Station",
+      "Narora Atomic Power Station"
+    ],
+    "correctIndex": 3,
+    "explanation": "Narora in Bulandshahr district uses two pressurized heavy water reactors (PHWRs) with seismic-safe design."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which state is home to the Kakrapar Atomic Power Station (KAPS)?",
+    "options": [
+      "Gujarat",
+      "Maharashtra",
+      "Rajasthan",
+      "Karnataka"
+    ],
+    "correctIndex": 0,
+    "explanation": "Located near Surat on the Tapi River, Kakrapar operates India’s indigenous 700 MWe PHWR units."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which state hosts the Kaiga Nuclear Generating Station on the Kali River?",
+    "options": [
+      "Kerala",
+      "Tamil Nadu",
+      "Karnataka",
+      "Andhra Pradesh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kaiga in Uttara Kannada district is well known for setting world-class continuous reactor operation records."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "What role does heavy water (deuterium oxide, D2O) perform in India’s Pressurized Heavy Water Reactors?",
+    "options": [
+      "Radiation shield concrete",
+      "Radioactive waste absorber",
+      "Primary fissile fuel",
+      "Neutron moderator and coolant"
+    ],
+    "correctIndex": 3,
+    "explanation": "Heavy water slows fast neutrons without absorbing too many of them, allowing the use of natural (unenriched) uranium."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which renowned physicist architected India’s three-stage nuclear power programme?",
+    "options": [
+      "Homi J. Bhabha",
+      "S. Chandrasekhar",
+      "Vikram Sarabhai",
+      "C. V. Raman"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bhabha designed the staged programme to move from natural uranium PHWRs toward fast breeders and abundant thorium fuel."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which historic oilfield in Gujarat, discovered in 1958, became famous as the \"Fountain of Prosperity\"?",
+    "options": [
+      "Naharkatiya",
+      "Ankleshwar",
+      "Digboi",
+      "Moran"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ankleshwar in Bharuch district unlocked major onshore crude oil and gas reserves in western India."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which three sites host India’s first-phase underground Strategic Petroleum Reserves (SPR)?",
+    "options": [
+      "Kandla, Paradip, and Haldia",
+      "Jaisalmer, Jamnagar, and Panipat",
+      "Mumbai, Chennai, and Kochi",
+      "Visakhapatnam, Mangaluru, and Padur"
+    ],
+    "correctIndex": 3,
+    "explanation": "ISPRL built underground rock caverns at these coastal locations to safeguard emergency crude oil supplies."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which dam in Kerala is famous as India’s first double-curvature concrete arch dam?",
+    "options": [
+      "Idukki Dam",
+      "Hirakud Dam",
+      "Mullaperiyar Dam",
+      "Sardar Sarovar Dam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Constructed between Kuravan and Kurathi hills on the Periyar River, Idukki is a major hydroelectric anchor for Kerala."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "In which year and place was India’s very first hydroelectric power station (Sidrapong) commissioned?",
+    "options": [
+      "1902, Shivanasamudra",
+      "1897, Darjeeling",
+      "1921, Shimla",
+      "1935, Mysuru"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sidrapong in Darjeeling hills began generating hydropower in 1897, followed shortly by Shivanasamudra in 1902."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which three coastal gulfs/regions in India possess the highest potential for tidal energy development?",
+    "options": [
+      "Chilika Lake, Pulicat Lake, and Kolleru",
+      "Vembanad, Ashtamudi, and Mumbai Harbour",
+      "Gulf of Khambhat, Gulf of Kutch, and Sundarbans",
+      "Gulf of Mannar, Palk Bay, and Lakshadweep"
+    ],
+    "correctIndex": 2,
+    "explanation": "Extreme tidal ranges along Gujarat’s western gulfs make them India’s prime tidal power sites."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "In a typical anticlinal petroleum trap, what is the vertical order of fluids from top to bottom?",
+    "options": [
+      "Natural gas, crude oil, water",
+      "Natural gas, water, crude oil",
+      "Crude oil, natural gas, water",
+      "Water, crude oil, natural gas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fluids stratify by density inside porous trap rocks sealed by an impermeable caprock above."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which facility in Tuscany, Italy, became the world’s first geothermal electric power plant in 1904?",
+    "options": [
+      "The Geysers",
+      "Larderello",
+      "Svartsengi",
+      "Wairakei"
+    ],
+    "correctIndex": 1,
+    "explanation": "Prince Piero Ginori Conti powered the first geothermal generator using dry steam at Larderello."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which tidal power plant in Brittany, France, pioneered large-scale commercial tidal barrage electricity in 1966?",
+    "options": [
+      "Annapolis Royal",
+      "MeyGen",
+      "La Rance",
+      "Sihwa Lake"
+    ],
+    "correctIndex": 2,
+    "explanation": "La Rance operated as the world’s largest tidal station for 45 years until South Korea’s Sihwa Lake surpassed it."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "What minimum temperature difference between warm surface water and cold deep seawater is typically needed for OTEC plants?",
+    "options": [
+      "About 80°C",
+      "About 5°C",
+      "About 50°C",
+      "About 20°C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ocean Thermal Energy Conversion relies on roughly a 20°C thermal gradient across about 1,000 m of tropical ocean depth."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which engineering technique is used commercially to extract shale gas trapped inside low-permeability rock formations?",
+    "options": [
+      "In-situ coal gasification",
+      "Hydraulic fracturing (fracking)",
+      "Smelting",
+      "Heap leaching"
+    ],
+    "correctIndex": 1,
+    "explanation": "High-pressure water, sand, and additives crack dense shale rock, propping open fissures so trapped gas flows out."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which Indian thermal power station in Madhya Pradesh operated by NTPC is among the country’s largest coal-fired plants?",
+    "options": [
+      "Farakka Thermal Station",
+      "Ramagundam Station",
+      "Vindhyachal Super Thermal Power Station",
+      "Talcher Kaniha Station"
+    ],
+    "correctIndex": 2,
+    "explanation": "Located in Singrauli district, Vindhyachal has an installed capacity exceeding 4,700 MW."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "The Krishna–Godavari (KG-D6) offshore basin off the coast of Andhra Pradesh is primarily renowned for:",
+    "options": [
+      "Oil shale cliffs",
+      "Lignite coal seams",
+      "Anthracite deposits",
+      "Natural gas reserves"
+    ],
+    "correctIndex": 3,
+    "explanation": "Deepwater discoveries in the KG Basin boosted India’s domestic natural gas production for power and fertilizer plants."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which major Indian geothermal prospect lies in Balrampur district of Chhattisgarh?",
+    "options": [
+      "Tattapani",
+      "Bakreshwar",
+      "Surajkund",
+      "Unai"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tattapani’s high-temperature hot springs have been extensively studied by GSI and NTPC for binary geothermal power."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which famous hydropower project on the Chenab River is one of several run-of-the-river projects in Jammu & Kashmir?",
+    "options": [
+      "Rihand",
+      "Mettur",
+      "Baglihar",
+      "Koyna"
+    ],
+    "correctIndex": 2,
+    "explanation": "Baglihar, along with Salal and Dulhasti, utilizes the steep drop and glacial flow of the Chenab River."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which stage of India’s three-stage nuclear power programme is specifically engineered to utilize the country’s vast Thorium-232 reserves?",
+    "options": [
+      "Fourth stage",
+      "First stage",
+      "Second stage",
+      "Third stage"
+    ],
+    "correctIndex": 3,
+    "explanation": "The third stage deploys advanced reactors using Uranium-233 bred from Thorium-232 blankets."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which city in southern India is famously nicknamed the \"Manchester of South India\" for its cotton textile mills?",
+    "options": [
+      "Coimbatore",
+      "Madurai",
+      "Kochi",
+      "Tirupati"
+    ],
+    "correctIndex": 0,
+    "explanation": "Coimbatore earned the title due to its dense cluster of spinning mills, textile machinery, and cotton-growing hinterland."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which Japanese industrial city earned the historic nickname \"Manchester of Japan\"?",
+    "options": [
+      "Nagasaki",
+      "Osaka",
+      "Sapporo",
+      "Tokyo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Osaka’s historic dominance in cotton spinning and weaving mirrors Manchester’s role during Britain’s Industrial Revolution."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which US city was historically nicknamed the \"Motor City\" due to its concentration of automobile manufacturing?",
+    "options": [
+      "Denver",
+      "Seattle",
+      "Miami",
+      "Detroit"
+    ],
+    "correctIndex": 3,
+    "explanation": "Detroit became the global center of mass-produced automobiles led by Ford, General Motors, and Chrysler."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which Indian city is popularly known as the \"Silicon Valley of India\" for its IT and software ecosystem?",
+    "options": [
+      "Bengaluru",
+      "Indore",
+      "Jaipur",
+      "Patna"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bengaluru hosts major software exporters, research labs, and startups, leveraging strong engineering talent and mild climate."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "The Tata Iron and Steel Company (TISCO) established India’s first modern integrated steel plant in 1907 at:",
+    "options": [
+      "Rourkela",
+      "Jamshedpur (Sakchi)",
+      "Durgapur",
+      "Bhilai"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jamshedpur enjoys ideal proximity to Noamundi iron ore, Jharia coal, and water from the Subarnarekha and Kharkai rivers."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which raw material is added in small quantities to cement clinker to slow down (retard) its setting time?",
+    "options": [
+      "Coal",
+      "Bauxite",
+      "Gypsum",
+      "Limestone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Without gypsum, Portland cement would flash-set almost immediately upon mixing with water."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which city in Maharashtra is known as the \"Cottonopolis of India\"?",
+    "options": [
+      "Mumbai",
+      "Nagpur",
+      "Pune",
+      "Solapur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mumbai’s humid coastal climate, deep port, and access to Deccan black-soil cotton fostered India’s early mill boom."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which classic industrial category covers iron and steel manufacturing because all other industries depend on its output?",
+    "options": [
+      "Sunrise industry",
+      "Basic (key) industry",
+      "Cottage industry",
+      "Footloose industry"
+    ],
+    "correctIndex": 1,
+    "explanation": "Basic industries supply foundational metals, chemicals, and machinery to downstream manufacturing sectors."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which term describes rapidly growing, innovation-driven sectors like IT, biotechnology, and clean-energy manufacturing?",
+    "options": [
+      "Smokestack industries",
+      "Sunset industries",
+      "Sunrise industries",
+      "Heavy extractive industries"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sunrise industries exhibit fast growth rates, high R&D intensity, and strong future market demand."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "The Rourkela Steel Plant in Odisha was set up during the Second Five-Year Plan with technical assistance from which country?",
+    "options": [
+      "United Kingdom",
+      "Soviet Union",
+      "Japan",
+      "West Germany"
+    ],
+    "correctIndex": 3,
+    "explanation": "West German firms Krupp and Demag collaborated in building Rourkela, India’s first public-sector steel plant."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "The Durgapur Steel Plant in West Bengal was established with technical assistance from which nation?",
+    "options": [
+      "United States",
+      "United Kingdom",
+      "France",
+      "West Germany"
+    ],
+    "correctIndex": 1,
+    "explanation": "A British consortium assisted India in commissioning Durgapur alongside the Damodar Valley coalfields."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which integrated steel plant in Andhra Pradesh was designed as India’s first shore-based integrated steel plant?",
+    "options": [
+      "IISCO Burnpur",
+      "Bokaro Steel Plant",
+      "Visakhapatnam Steel Plant",
+      "Salem Steel Plant"
+    ],
+    "correctIndex": 2,
+    "explanation": "Its coastal location facilitates direct import of high-grade coking coal and export of finished steel products."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Where was India’s first modern power-driven jute mill established in 1855?",
+    "options": [
+      "Bhubaneswar, Odisha",
+      "Patna, Bihar",
+      "Surat, Gujarat",
+      "Rishra, West Bengal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Built near Serampore along the Hooghly River, Rishra launched the organized Indian jute industry."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which site in Jharkhand hosted independent India’s first large-scale public-sector fertilizer factory, inaugurated in 1951?",
+    "options": [
+      "Sindri",
+      "Dhanbad",
+      "Ranchi",
+      "Bokaro"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sindri symbolized Nehruvian industrialization by producing ammonium sulfate to raise foodgrain output."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which city in Uttar Pradesh is known historically as the \"Manchester of North India\" for its textile and leather trade?",
+    "options": [
+      "Lucknow",
+      "Varanasi",
+      "Kanpur",
+      "Agra"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kanpur developed vast cotton, woolen, and leather factories along the Ganga during the colonial period."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Why is aluminium smelting tightly linked to locations with abundant, inexpensive electricity?",
+    "options": [
+      "Aluminium ore oxidizes spontaneously in dark warehouses",
+      "Coal cannot be shipped by rail",
+      "Bauxite melts only under ultraviolet light",
+      "The Hall–Héroult electrolytic process is highly power-intensive"
+    ],
+    "correctIndex": 3,
+    "explanation": "Separating aluminium from alumina requires massive continuous electric current, making power cost a dominant location factor."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which industrial town in Gujarat hosts the world’s largest single-location petroleum refining complex?",
+    "options": [
+      "Jamnagar",
+      "Rajkot",
+      "Anand",
+      "Vadodara"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jamnagar’s mega refineries enjoy deepwater coastal access for crude tanker imports and refined fuel exports."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Where is the Integral Coach Factory (ICF), famous for building Vande Bharat trainsets, located?",
+    "options": [
+      "Varanasi, Uttar Pradesh",
+      "Perambur, Chennai",
+      "Kapurthala, Punjab",
+      "Chittaranjan, West Bengal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Commissioned in 1955, ICF Chennai is one of the world’s largest railway passenger-coach manufacturing units."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which US city earned the classic title \"Steel City of the World\" due to its confluence of Appalachian coal and Great Lakes iron ore?",
+    "options": [
+      "Boston",
+      "Houston",
+      "Phoenix",
+      "Pittsburgh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pittsburgh dominated global steelmaking along the Allegheny, Monongahela, and Ohio rivers throughout the late 19th and 20th centuries."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which English city became globally famous for fine cutlery, toolmaking, and stainless steel innovation?",
+    "options": [
+      "Sheffield",
+      "Oxford",
+      "Cambridge",
+      "Liverpool"
+    ],
+    "correctIndex": 0,
+    "explanation": "Harry Brearley developed rustless (stainless) steel in Sheffield in 1913, cementing its metallurgical reputation."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which cooperative federation stands as one of the world’s largest fertilizer cooperatives operating out of India?",
+    "options": [
+      "ONGC",
+      "IFFCO",
+      "SAIL",
+      "BHEL"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Indian Farmers Fertiliser Cooperative (IFFCO) operates modern urea and DAP plants owned jointly by agricultural cooperatives."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which German economist formulated the \"Least Cost Theory\" of industrial location using locational triangles and the material index?",
+    "options": [
+      "Johann von Thünen",
+      "Walter Christaller",
+      "Alfred Weber",
+      "August Lösch"
+    ],
+    "correctIndex": 2,
+    "explanation": "Weber argued that industries locate where combined transport, labor, and agglomeration costs are minimized."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "In Weber’s theory, an industry whose Material Index (weight of localized raw materials ÷ weight of finished product) is greater than 1 is:",
+    "options": [
+      "Raw-material oriented",
+      "Footloose",
+      "Power exempt",
+      "Market oriented"
+    ],
+    "correctIndex": 0,
+    "explanation": "Weight-losing industries such as sugar, steel, and copper smelting locate close to raw materials to avoid hauling waste weight."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which steel plant in Tamil Nadu is specially dedicated to producing stainless and special-alloy steels?",
+    "options": [
+      "Durgapur Steel Plant",
+      "Salem Steel Plant",
+      "Bhilai Steel Plant",
+      "Bokaro Steel Plant"
+    ],
+    "correctIndex": 1,
+    "explanation": "Operated by SAIL, Salem Steel Plant uses high-purity raw materials and electric furnaces for stainless steel sheets."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which two rivers meet near Jamshedpur, supplying crucial cooling water to the Tata Steel complex?",
+    "options": [
+      "Damodar and Barakar",
+      "Mahanadi and Brahmani",
+      "Subarnarekha and Kharkai",
+      "Son and Rihand"
+    ],
+    "correctIndex": 2,
+    "explanation": "The confluence of the Subarnarekha and Kharkai rivers directly dictated Sakchi’s selection by Jamsetji Tata’s team."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which historic textile region of northwestern England dominated global cotton spinning during the 18th and 19th centuries?",
+    "options": [
+      "Kent",
+      "Norfolk",
+      "Cornwall",
+      "Lancashire"
+    ],
+    "correctIndex": 3,
+    "explanation": "Damp winds, soft Pennine streams, nearby coalfields, and Liverpool’s cotton port made Lancashire a textile powerhouse."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which two major cities form Japan’s \"Hanshin\" industrial region, famous for shipbuilding, steel, and electrical machinery?",
+    "options": [
+      "Fukuoka and Nagasaki",
+      "Osaka and Kobe",
+      "Tokyo and Yokohama",
+      "Nagoya and Toyota"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hanshin sits around Osaka Bay, contrasting with the Keihin region formed by Tokyo, Kawasaki, and Yokohama."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which northeastern Chinese city serves as one of China’s oldest and largest iron-and-steel manufacturing centers?",
+    "options": [
+      "Shenzhen",
+      "Kunming",
+      "Anshan",
+      "Lhasa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Located in Liaoning province beside rich Manchurian iron ore and coal deposits, Anshan earned the nickname \"Steel Capital of China.\""
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Why is the sugar industry described as a highly perishable, raw-material-oriented industry?",
+    "options": [
+      "Refined sugar weighs more than raw cane",
+      "Mills only run beside coastal ports",
+      "Sugarcane requires sub-zero refrigeration",
+      "Sucrose content drops rapidly within 24–48 hours of harvest"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because roughly 9–10 tonnes of cane yield 1 tonne of sugar and dry out quickly, mills must sit inside cane belts."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Where is the Chittaranjan Locomotive Works (CLW), one of the world’s largest electric locomotive manufacturers, situated?",
+    "options": [
+      "West Bengal",
+      "Odisha",
+      "Jharkhand",
+      "Bihar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Located in Paschim Bardhaman district near Asansol, CLW produces high-horsepower electric locomotives for Indian Railways."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "In which year did India’s first passenger train run between Bombay (Bori Bunder) and Thane?",
+    "options": [
+      "1869",
+      "1842",
+      "1853",
+      "1885"
+    ],
+    "correctIndex": 2,
+    "explanation": "On April 16, 1853, a 34-km passenger train pulled by three locomotives (Sahib, Sindh, Sultan) inaugurated Indian Railways."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "What is the track width (distance between inner rail edges) of Broad Gauge on Indian Railways?",
+    "options": [
+      "0.762 meters",
+      "1.435 meters",
+      "1.000 meter",
+      "1.676 meters"
+    ],
+    "correctIndex": 3,
+    "explanation": "Broad Gauge carries the vast majority of India’s freight and passenger traffic with greater speed and stability."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which highway is the longest National Highway in India, linking Srinagar in the north to Kanyakumari in the south?",
+    "options": [
+      "NH 44",
+      "NH 16",
+      "NH 27",
+      "NH 48"
+    ],
+    "correctIndex": 0,
+    "explanation": "NH 44 forms the spine of India’s North–South Corridor, spanning over 3,700 km across 11 states and UTs."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "India’s East–West Highway Corridor connects Porbandar in Gujarat to which town in Assam?",
+    "options": [
+      "Guwahati",
+      "Silchar",
+      "Dibrugarh",
+      "Tezpur"
+    ],
+    "correctIndex": 1,
+    "explanation": "Primarily following NH 27, the East–West Corridor stretches roughly 3,300 km from Saurashtra to the Barak Valley."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which waterway is India’s longest operational National Waterway (NW-1)?",
+    "options": [
+      "West Coast Canal (Kerala)",
+      "Krishna–Godavari canal system",
+      "Brahmaputra (Sadiya to Dhubri)",
+      "Ganga–Bhagirathi–Hooghly (Prayagraj to Haldia)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Covering 1,620 km, NW-1 links inland terminals like Varanasi, Patna, and Sahibganj to the sea port of Haldia."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which major port in Navi Mumbai is India’s largest container-handling port?",
+    "options": [
+      "Jawaharlal Nehru Port (JNPT)",
+      "New Mangalore Port",
+      "Mumbai Port",
+      "Mormugao Port"
+    ],
+    "correctIndex": 0,
+    "explanation": "Also called Nhava Sheva, JNPT handles a dominant share of India’s containerized sea trade via automated terminals."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which major port on the Hooghly River is India’s only major riverine port?",
+    "options": [
+      "Paradip Port",
+      "Kolkata (Syama Prasad Mookerjee Port)",
+      "Chennai Port",
+      "Cochin Port"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located ~126 km inland from the sea, Kolkata faces heavy siltation and operates Haldia as a downstream dock complex."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which natural harbor in Kerala is fondly nicknamed the \"Queen of the Arabian Sea\"?",
+    "options": [
+      "Kandla Port",
+      "Mormugao Port",
+      "Cochin Port",
+      "New Mangalore Port"
+    ],
+    "correctIndex": 2,
+    "explanation": "Located on Willingdon Island at the entrance to Vembanad lagoon, Cochin enjoys calm deep-water shelter year-round."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which canal connects the Mediterranean Sea directly to the Red Sea, dramatically shortening Europe–Asia voyages?",
+    "options": [
+      "Suez Canal",
+      "Erie Canal",
+      "Panama Canal",
+      "Kiel Canal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Opened in 1869, the sea-level Suez Canal bypasses the long voyage around Africa’s Cape of Good Hope."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "easy",
+    "questionText": "Which transcontinental railway line runs from Moscow to Vladivostok and is the longest single continuous railway in the world?",
+    "options": [
+      "Trans-Canadian Railway",
+      "Trans-Siberian Railway",
+      "Orient Express",
+      "Indian Pacific Railway"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stretching over 9,200 km across Eurasia, the Trans-Siberian Railway links European Russia with the Pacific coast."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which pair of terminals anchors India’s Western Dedicated Freight Corridor (WDFC)?",
+    "options": [
+      "Chennai (Tamil Nadu) and Bengaluru (Karnataka)",
+      "Kolkata (WB) and Guwahati (Assam)",
+      "Dadri (UP) and JNPT (Maharashtra)",
+      "Ludhiana (Punjab) and Dankuni (WB)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The electrified WDFC handles double-stack container trains linking NCR industrial hubs to JNPT and Gujarat ports."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which coastal engineering railway connects Roha in Maharashtra to Mangaluru in Karnataka through the Western Ghats?",
+    "options": [
+      "Coastal Andhra Line",
+      "Nilgiri Mountain Railway",
+      "Darjeeling Himalayan Railway",
+      "Konkan Railway"
+    ],
+    "correctIndex": 3,
+    "explanation": "Completed in 1998, the Konkan Railway crosses hundreds of rivers and deep valleys via spectacular tunnels and viaducts."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "The Atal Tunnel (9.02 km long) cuts beneath which Himalayan mountain pass in Himachal Pradesh?",
+    "options": [
+      "Zoji La",
+      "Rohtang Pass",
+      "Nathu La",
+      "Banihal Pass"
+    ],
+    "correctIndex": 1,
+    "explanation": "Connecting Manali with the Lahaul–Spiti valley, the Atal Tunnel provides year-round connectivity north of the Pir Panjal range."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which Indian government organization, established in 1960, builds and maintains strategic highways in border areas?",
+    "options": [
+      "RITES",
+      "IWAI",
+      "Border Roads Organisation (BRO)",
+      "NHAI"
+    ],
+    "correctIndex": 2,
+    "explanation": "Operating under the Ministry of Defence, BRO maintains high-altitude roads like the Manali–Leh Highway."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "National Waterway 2 (NW-2) spans which major river in Northeastern India?",
+    "options": [
+      "Subansiri",
+      "Barak",
+      "Lohit",
+      "Brahmaputra (Sadiya to Dhubri)"
+    ],
+    "correctIndex": 3,
+    "explanation": "NW-2 stretches 891 km across Assam, providing a vital inland freight corridor connected to the Indo-Bangladesh Protocol Route."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "National Waterway 3 (NW-3) operates through the West Coast Canal along with Champakara and Udyogamandal canals in which state?",
+    "options": [
+      "Kerala",
+      "Goa",
+      "Karnataka",
+      "Tamil Nadu"
+    ],
+    "correctIndex": 0,
+    "explanation": "NW-3 connects Kottapuram to Kollam through Kerala’s scenic backwaters."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which port in Tamil Nadu became the first major port in India to be registered as a public corporate entity?",
+    "options": [
+      "V. O. Chidambaranar Port",
+      "Paradip Port",
+      "Kamarajar Port (Ennore)",
+      "Chennai Port"
+    ],
+    "correctIndex": 2,
+    "explanation": "Commissioned north of Chennai primarily to handle thermal coal, Kamarajar Port pioneered India’s landlord/corporate port model."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which is the oldest artificial harbor along India’s east coast?",
+    "options": [
+      "Haldia Dock",
+      "Paradip Port",
+      "Visakhapatnam Port",
+      "Chennai Port"
+    ],
+    "correctIndex": 3,
+    "explanation": "Constructed with massive breakwaters in the late 19th century, Chennai Port handles automobiles, containers, and bulk cargo."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which major port in Goa situated at the mouth of the Zuari River is historically renowned for iron ore exports?",
+    "options": [
+      "Mormugao Port",
+      "Karwar Port",
+      "JNPT",
+      "Tuticorin Port"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mormugao leverages inland Mandovi and Zuari barge networks to move iron ore from Goan mines to ocean carriers."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which ambitious Government of India initiative focuses on port-led economic development and coastal shipping?",
+    "options": [
+      "Ude Desh ka Aam Naagrik (UDAN)",
+      "Sagarmala Programme",
+      "PMGSY",
+      "Bharatmala Pariyojana"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sagarmala modernizes ports, builds coastal industrial clusters, and upgrades rail-road connectivity to Indian harbors."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "What was India’s first cross-country natural gas pipeline connecting Gujarat to Uttar Pradesh?",
+    "options": [
+      "Jagdishpur–Haldia Pipeline",
+      "Naharkatiya–Barauni Pipeline",
+      "Salaya–Mathura Pipeline",
+      "HVJ / HBJ Pipeline"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Hazira–Vijaipur–Jagdishpur pipeline triggered a boom in gas-based fertilizer and power plants across central and northern India."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which lock-operated canal in Central America links the Atlantic (Caribbean) and Pacific Oceans?",
+    "options": [
+      "Panama Canal",
+      "Suez Canal",
+      "Kiel Canal",
+      "Corinth Canal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Opened in 1914, the Panama Canal raises ships over the continental divide via Gatun Lake and massive locks."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "medium",
+    "questionText": "Which European river is considered the busiest inland waterway in the world, terminating near Rotterdam port?",
+    "options": [
+      "Danube River",
+      "Rhine River",
+      "Seine River",
+      "Volga River"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Rhine links the industrial heartlands of Switzerland, Germany, and France directly with North Sea deep-draft shipping."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which railway zone of Indian Railways has its headquarters in Hubballi, Karnataka?",
+    "options": [
+      "Southern Railway",
+      "South Central Railway",
+      "South Western Railway",
+      "Central Railway"
+    ],
+    "correctIndex": 2,
+    "explanation": "South Western Railway serves major freight routes across Karnataka, Goa, and parts of Andhra Pradesh and Maharashtra."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which railway zone of Indian Railways is headquartered at Maligaon in Guwahati?",
+    "options": [
+      "Northeast Frontier Railway",
+      "Eastern Railway",
+      "East Coast Railway",
+      "East Central Railway"
+    ],
+    "correctIndex": 0,
+    "explanation": "Northeast Frontier Railway manages operations across the seven northeastern states as well as parts of West Bengal and Bihar."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Where is the headquarters of the East Coast Railway zone located?",
+    "options": [
+      "Visakhapatnam",
+      "Bhubaneswar",
+      "Raipur",
+      "Kolkata"
+    ],
+    "correctIndex": 1,
+    "explanation": "East Coast Railway serves Odisha’s mineral belt and ports like Paradip and Dhamra, making it a top freight-loading zone."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which three Indian mountain railways collectively hold UNESCO World Heritage status?",
+    "options": [
+      "Kalka–Shimla, Konkan, and Nilgiri Mountain",
+      "Konkan, Matheran, and Kangra Valley",
+      "Darjeeling Himalayan, Nilgiri Mountain, and Kalka–Shimla",
+      "Darjeeling Himalayan, Matheran, and Kangra Valley"
+    ],
+    "correctIndex": 2,
+    "explanation": "Recognized for extraordinary 19th–early 20th-century hill engineering, these three lines remain operational heritage icons."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which two water bodies are connected by Germany’s Kiel Canal?",
+    "options": [
+      "Black Sea and Aegean Sea",
+      "English Channel and Mediterranean",
+      "Red Sea and Persian Gulf",
+      "North Sea and Baltic Sea"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Kiel Canal saves ships hundreds of nautical miles by avoiding the Jutland Peninsula route between northern Europe’s seas."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which major inland navigation route links North America’s Great Lakes directly to the Atlantic Ocean?",
+    "options": [
+      "Erie Canal",
+      "St. Lawrence Seaway",
+      "Mackenzie Route",
+      "Mississippi Waterway"
+    ],
+    "correctIndex": 1,
+    "explanation": "Opened jointly by Canada and the US in 1959, the Seaway lets ocean-going vessels reach ports as far inland as Duluth."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which pipeline built in the early 1960s from Assam to Bihar became India’s first cross-country crude oil pipeline?",
+    "options": [
+      "Paradip–Haldia pipeline",
+      "Salaya–Mathura pipeline",
+      "Naharkatiya–Nunmati–Barauni pipeline",
+      "Mumbai High–Uran pipeline"
+    ],
+    "correctIndex": 2,
+    "explanation": "Commissioned by Oil India, it transported Assam crude over 1,150 km across the Brahmaputra valley into Bihar’s Barauni refinery."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "Which southern Tamil Nadu major port is known formerly as Tuticorin Port?",
+    "options": [
+      "Kamarajar Port",
+      "Kandla Port",
+      "New Mangalore Port",
+      "V. O. Chidambaranar Port"
+    ],
+    "correctIndex": 3,
+    "explanation": "Renamed in honor of freedom fighter V. O. Chidambaranar, this artificial port sits on the Gulf of Mannar near India’s southern tip."
+  },
+  {
+    "topicId": "geo-soils-resources",
+    "difficulty": "hard",
+    "questionText": "What is the track width of standard Narrow Gauge predominantly used on Indian hill railways such as Darjeeling and Kalka–Shimla?",
+    "options": [
+      "0.762 m (or 0.610 m)",
+      "1.435 m",
+      "1.676 m",
+      "1.000 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "Narrow gauges of 0.762 m (2 ft 6 in) and 0.610 m (2 ft) allow sharp curves across steep Himalayan gradients."
+  }
+]

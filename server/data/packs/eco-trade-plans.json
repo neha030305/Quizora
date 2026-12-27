@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "In Balance of Payments accounting, exports and imports of physical merchandise goods are also referred to as:",
+    "options": [
+      "Autonomous capital flows",
+      "Unilateral transfers",
+      "Visible items",
+      "Accommodating items"
+    ],
+    "correctIndex": 2,
+    "explanation": "Physical merchandise goods can be seen crossing customs borders, so they are called visible items under the Current Account."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Under the IMF's BPM6 Balance of Payments classification, a foreign company's dividend paid to an Indian shareholder is recorded under:",
+    "options": [
+      "Primary income in the Current Account",
+      "Secondary income in the Current Account",
+      "Errors and Omissions",
+      "Official Reserves Account"
+    ],
+    "correctIndex": 0,
+    "explanation": "Investment returns such as dividends, interest, and reinvested earnings are recorded under primary income inside the Current Account."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "When a country runs a Current Account Deficit (CAD), how must it be matched in a floating exchange rate economy without reserve intervention?",
+    "options": [
+      "By raising import tariffs immediately",
+      "By a corresponding Capital and Financial Account surplus",
+      "By printing more domestic currency",
+      "By lowering its fiscal surplus"
+    ],
+    "correctIndex": 1,
+    "explanation": "In double-entry BoP accounting, a Current Account Deficit must be financed by net capital inflows or a drawdown of official reserves."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which component of India's foreign exchange reserves represents a member country's withdrawable quota portion at the IMF?",
+    "options": [
+      "Foreign Currency Assets",
+      "Gold bullion held in vaults",
+      "Forward dollar swaps",
+      "Reserve Tranche Position (RTP)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Reserve Tranche Position is the portion of a member's IMF quota payable in reserve assets that can be drawn virtually unconditionally."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "What does 'import cover' measure when evaluating the adequacy of a country's foreign exchange reserves?",
+    "options": [
+      "Average customs duty charged on imported goods",
+      "Percentage of imports covered by export credit insurance",
+      "Share of domestic GDP spent on oil imports",
+      "Number of months of imports the reserves can finance without new inflows"
+    ],
+    "correctIndex": 3,
+    "explanation": "Import cover divides total forex reserves by average monthly imports to show how long a country can sustain imports if inflows stop."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "In India's Balance of Payments, gifts, donations, and foreign government grants with no quid pro quo are classified as:",
+    "options": [
+      "Merchandise credits",
+      "Portfolio debt inflows",
+      "External commercial borrowings",
+      "Secondary income (unilateral transfers)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Transfers that do not involve an exchange of goods, services, or financial assets are recorded as secondary income in the Current Account."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which institution manages and holds custody of India's official foreign exchange reserves?",
+    "options": [
+      "Export-Import Bank of India",
+      "Department of Commerce",
+      "Securities and Exchange Board of India (SEBI)",
+      "Reserve Bank of India (RBI)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under the RBI Act, 1934, the Reserve Bank of India acts as the custodian and active manager of India's foreign exchange reserves."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "In BoP theory, what distinguishes 'accommodating items' from 'autonomous items'?",
+    "options": [
+      "Accommodating items occur solely for private profit maximization",
+      "Autonomous items are conducted exclusively by central banks",
+      "Accommodating items are undertaken specifically to finance a BoP surplus or deficit",
+      "Autonomous items never appear in the Current Account"
+    ],
+    "correctIndex": 2,
+    "explanation": "Autonomous ('above-the-line') transactions happen for independent economic motives, whereas accommodating ('below-the-line') ones close the resulting BoP gap."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What is the 'Twin Deficits' hypothesis in open-economy macroeconomics?",
+    "options": [
+      "A fiscal deficit tends to spill over into a Current Account Deficit",
+      "High inflation always accompanies high unemployment",
+      "A trade deficit automatically causes a banking liquidity deficit",
+      "Capital flight simultaneously lowers both exports and tariffs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Using the national income identity (S - I) + (T - G) = NX, lower public saving (fiscal deficit) can push the economy into a Current Account Deficit."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "During India's 1991 Balance of Payments crisis, India pledged physical gold reserves abroad primarily to the:",
+    "options": [
+      "Federal Reserve and Bank of Japan",
+      "Bank of England and Union Bank of Switzerland (UBS)",
+      "European Central Bank and Bank of Canada",
+      "World Bank and Asian Development Bank"
+    ],
+    "correctIndex": 1,
+    "explanation": "In July 1991, the RBI airlifted roughly 46.9 tonnes of gold to pledge with the Bank of England and Union Bank of Switzerland to raise urgent forex."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "In the Balance of Payments statement, what is the purpose of the 'Errors and Omissions' entry?",
+    "options": [
+      "To record tax evasion by multinational corporations",
+      "To report projected exports for the upcoming fiscal year",
+      "To adjust for exchange rate depreciation on foreign aid",
+      "To reconcile statistical discrepancies so total debits equal total credits"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because BoP data come from diverse sources with timing and valuation gaps, Errors and Omissions acts as the balancing residual entry."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which of the following is recorded as a debit entry in India's Balance of Payments Current Account?",
+    "options": [
+      "Foreign tourists spending money in Jaipur",
+      "An Indian firm buying freight shipping services from a Singaporean carrier",
+      "Software exports billed by Bengaluru IT firms to US clients",
+      "Remittances sent home by Indian workers in the Gulf"
+    ],
+    "correctIndex": 1,
+    "explanation": "Purchasing foreign shipping services creates an outflow of foreign exchange, so it is recorded as a debit under invisibles."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "In India's BoP Capital Account, which banking deposit scheme is maintained by Non-Resident Indians (NRIs) purely in designated foreign currencies?",
+    "options": [
+      "NRO (Non-Resident Ordinary) account",
+      "PPF (Public Provident Fund) account",
+      "FCNR(B) (Foreign Currency Non-Resident Bank) deposit",
+      "EEFC domestic savings account"
+    ],
+    "correctIndex": 2,
+    "explanation": "FCNR(B) deposits are fixed-term deposits held in freely convertible foreign currencies, protecting NRIs from rupee exchange-rate risk."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "According to the Guidotti-Greenspan rule of reserve adequacy, a developing economy's forex reserves should at least equal its:",
+    "options": [
+      "Annual total fiscal deficit",
+      "Total stock of foreign direct investment",
+      "Two years of merchandise export earnings",
+      "Short-term external debt maturing within one year"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Guidotti-Greenspan rule states reserves should cover at least 100% of external debt falling due within 12 months to guard against rollover crises."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Historically, India has offset a persistent merchandise trade deficit largely through surplus earnings from:",
+    "options": [
+      "Services exports and private remittances",
+      "Foreign government grants and military aid",
+      "Coal and crude oil exports",
+      "Capital account tariff collections"
+    ],
+    "correctIndex": 0,
+    "explanation": "India's strong IT/business services exports and world-leading personal remittances generate a large invisibles surplus that cushions the merchandise gap."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "When the RBI reports changes in foreign exchange reserves, what causes a 'valuation change' even without any BoP transaction occurring?",
+    "options": [
+      "Parliament passing a higher import duty in the Union Budget",
+      "Commercial banks changing their savings deposit rates",
+      "Fluctuations in global gold prices and cross-currency rates against the US dollar",
+      "Revision of India's CPI base year by MoSPI"
+    ],
+    "correctIndex": 2,
+    "explanation": "Non-USD reserve assets (EUR, GBP, JPY) and gold are revalued in USD terms; price or cross-currency shifts alter reported reserves without BoP flows."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What does the 'Basic Balance' in Balance of Payments analysis sum together?",
+    "options": [
+      "Current Account balance plus long-term capital flows (such as FDI and long-term debt)",
+      "Merchandise trade balance plus central bank gold purchases",
+      "Portfolio equity inflows plus Errors and Omissions",
+      "Official reserves change plus primary fiscal balance"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Basic Balance isolates structural external sustainability by combining the Current Account with stable, long-term capital flows, excluding volatile short-term money."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "How does the RBI perform 'sterilized intervention' after buying large volumes of US dollars to prevent rupee appreciation?",
+    "options": [
+      "By imposing a mandatory 100% reserve requirement on export firms",
+      "By selling government securities or MSS bonds to absorb the extra rupee liquidity",
+      "By pegging the rupee permanently to gold",
+      "By banning all foreign portfolio debt outflows"
+    ],
+    "correctIndex": 1,
+    "explanation": "Buying dollars injects rupees into the banking system; sterilization offsets this liquidity using open market sales or Market Stabilisation Scheme (MSS) bonds."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Under IMF BPM6 methodology, what is recorded inside the narrow 'Capital Account' (distinct from the Financial Account)?",
+    "options": [
+      "Foreign Direct Investment in manufacturing plants",
+      "Foreign Portfolio Investment in sovereign bonds",
+      "External commercial bank loans and trade credits",
+      "Capital transfers (like debt forgiveness) and acquisition/disposal of non-produced non-financial assets"
+    ],
+    "correctIndex": 3,
+    "explanation": "BPM6 separates the narrow Capital Account (debt forgiveness, copyrights/patents transfers) from the Financial Account (FDI, FPI, loans, reserves)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Which metric measures the difference between a country's external financial assets and its external financial liabilities at a point in time?",
+    "options": [
+      "Gross Domestic Savings Ratio",
+      "Trade Openness Ratio",
+      "Net International Investment Position (NIIP)",
+      "Real Effective Exchange Rate (REER)"
+    ],
+    "correctIndex": 2,
+    "explanation": "NIIP is a stock concept showing whether a country is a net creditor (positive NIIP) or net debtor (negative NIIP) to the rest of the world."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "A country's external debt sustainability is commonly assessed using the ratio of total external debt to GDP alongside which debt-burden ratio?",
+    "options": [
+      "Debt Service Ratio (debt repayments plus interest as a share of current receipts)",
+      "Capital-Output Ratio (ICOR)",
+      "Credit-Deposit Ratio of regional rural banks",
+      "Tax-to-GDP Elasticity"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Debt Service Ratio captures the share of current foreign exchange earnings needed to pay scheduled principal and interest on external debt."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "In India's BoP statistics, a 'plus' (+) sign in the RBI's Overall Balance means what happened to foreign exchange reserves (excluding valuation)?",
+    "options": [
+      "Reserves were drawn down to cover a deficit",
+      "Reserves increased (shown as an accretion on a BoP basis)",
+      "Reserves remained strictly frozen at zero change",
+      "Only gold reserves were transferred to the Treasury"
+    ],
+    "correctIndex": 1,
+    "explanation": "In RBI summary presentation, a positive overall balance represents a net accretion (increase) to forex reserves, whereas standard BPM6 shows reserve additions as a negative accounting debit."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "In a floating exchange rate market, when the Indian rupee moves from ₹80 per US dollar to ₹84 per US dollar, the rupee has experienced:",
+    "options": [
+      "Revaluation",
+      "Demonetization",
+      "Appreciation",
+      "Depreciation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because more rupees are now required to buy one US dollar, the market value of the rupee has fallen, which is called depreciation."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "What is the official term for a central bank deliberately raising the fixed value of its currency against a benchmark currency?",
+    "options": [
+      "Currency swap",
+      "Depreciation",
+      "Devaluation",
+      "Revaluation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Revaluation is an official upward adjustment of a currency's parity under a fixed or pegged exchange rate regime, the opposite of devaluation."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "What happens to the domestic price of imports in India when the rupee appreciates significantly against foreign currencies?",
+    "options": [
+      "Foreign exporters earn fewer dollars per unit",
+      "Imports become costlier in rupee terms",
+      "Import tariffs automatically drop to zero",
+      "Imports become cheaper in rupee terms"
+    ],
+    "correctIndex": 3,
+    "explanation": "An appreciating rupee buys more foreign currency per rupee, reducing the rupee cost of imported crude oil, electronics, and capital goods."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which informal indicator popularized by *The Economist* compares the price of a standardized fast-food burger across countries to test Purchasing Power Parity (PPP)?",
+    "options": [
+      "Hamburger Trade Index",
+      "Global Meal Ratio",
+      "Big Mac Index",
+      "Fast-Food Parity Gauge"
+    ],
+    "correctIndex": 2,
+    "explanation": "Launched in 1986, the Big Mac Index applies the Law of One Price to McDonald's Big Mac burger to gauge currency overvaluation or undervaluation."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "An exchange rate agreed today for the delivery and settlement of foreign currency at a specified future date is called the:",
+    "options": [
+      "Spot exchange rate",
+      "Forward exchange rate",
+      "Nominal parity rate",
+      "Cross-subsidy rate"
+    ],
+    "correctIndex": 1,
+    "explanation": "A forward exchange rate locks in the conversion price today for future settlement, enabling importers and exporters to hedge currency risk."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "How is a 'crawling peg' exchange rate regime defined?",
+    "options": [
+      "A currency backed 100% by physical silver reserves",
+      "A currency allowed to float with zero central bank intervention",
+      "A fixed peg adjusted periodically in small, pre-announced or indicator-based steps",
+      "A complete replacement of domestic currency with the US dollar"
+    ],
+    "correctIndex": 2,
+    "explanation": "A crawling peg combines stability with flexibility by shifting the pegged rate gradually, often to offset inflation differentials with trading partners."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which pair of currency baskets does the Reserve Bank of India (RBI) publish for tracking India's NEER and REER?",
+    "options": [
+      "6-currency and 40-currency baskets",
+      "5-currency and 25-currency baskets",
+      "10-currency and 60-currency baskets",
+      "8-currency and 30-currency baskets"
+    ],
+    "correctIndex": 0,
+    "explanation": "The RBI publishes NEER and REER indices for a 6-currency basket (USD, EUR, CNY, GBP, JPY, HKD) and a broader 40-currency basket covering about 88% of India's trade."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What is the base year for the RBI's 40-currency trade-weighted NEER and REER indices?",
+    "options": [
+      "2004-05",
+      "2011-12",
+      "2019-20",
+      "2015-16"
+    ],
+    "correctIndex": 3,
+    "explanation": "The RBI transitioned its 40-currency and 6-currency NEER/REER series to the 2015-16 = 100 base year (expanding from the earlier 36-currency basket)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What does an RBI REER reading significantly above 100 (relative to its base year) typically indicate about the rupee?",
+    "options": [
+      "The rupee is undervalued and exports are strongly boosted",
+      "The rupee is overvalued in real terms, reducing export price competitiveness",
+      "India has shifted to a fixed gold standard",
+      "Domestic inflation has fallen to negative territory"
+    ],
+    "correctIndex": 1,
+    "explanation": "A REER above 100 means domestic goods have become relatively costlier than trading partners' goods after adjusting for both exchange rates and inflation."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Under India's 1992 Liberalized Exchange Rate Management System (LERMS), what dual exchange rate split applied to export proceeds?",
+    "options": [
+      "50% at official rate, 50% at market rate",
+      "70% at official rate, 30% at market rate",
+      "40% at official rate, 60% at market rate",
+      "25% at official rate, 75% at market rate"
+    ],
+    "correctIndex": 2,
+    "explanation": "LERMS (March 1992) required exporters to surrender 40% of forex earnings at the official RBI rate while converting 60% at the market-determined rate."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which committee's recommendations guided India's phased roadmap toward full Capital Account Convertibility (CAC) in 1997 and 2006?",
+    "options": [
+      "Tendulkar Committee",
+      "Tarapore Committee",
+      "Malhotra Committee",
+      "Kapur Committee"
+    ],
+    "correctIndex": 1,
+    "explanation": "Headed by former RBI Deputy Governor S.S. Tarapore, both the 1997 and 2006 committees set fiscal, inflation, and NPA preconditions for fuller CAC."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "In which year did India abolish the dual exchange rate under LERMS and adopt a unified, market-determined exchange rate?",
+    "options": [
+      "1999",
+      "1991",
+      "1997",
+      "1993"
+    ],
+    "correctIndex": 3,
+    "explanation": "Effective March 1, 1993, India moved from LERMS to a unified market-determined exchange rate system on the trade/current account."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which extreme fixed-rate regime legally requires a country's monetary authority to back every unit of domestic base money with foreign reserve currency?",
+    "options": [
+      "Managed float",
+      "Crawling band",
+      "Currency swap agreement",
+      "Currency board"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under a currency board (such as Hong Kong's HKMA), domestic currency issuance is strictly backed by foreign exchange reserves at a fixed parity."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "According to the Balassa-Samuelson effect, why do richer economies tend to exhibit higher overall price levels than poorer economies under PPP?",
+    "options": [
+      "Higher productivity in tradable sectors pushes up wages and prices in non-tradable services",
+      "Richer countries always impose higher import duties on agricultural goods",
+      "Developing countries fix their nominal exchange rates above market value",
+      "Poorer countries experience strictly deflationary money supply growth"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wage equalization across sectors means strong tradable-sector productivity lifts non-tradable service prices (haircuts, housing) in high-income nations."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Under the standard Bilateral Real Exchange Rate formula q = (e × P*) / P, where e is domestic currency per unit of foreign currency, what happens if domestic inflation P rises faster than P* with e fixed?",
+    "options": [
+      "Real exchange rate q rises, signaling real depreciation",
+      "Real exchange rate q falls, signaling real appreciation and weaker competitiveness",
+      "Nominal exchange rate e automatically drops proportionally",
+      "Purchasing power parity holds strictly unchanged"
+    ],
+    "correctIndex": 1,
+    "explanation": "Higher domestic inflation raises the denominator P, lowering q so domestic goods become costlier relative to foreign goods—a real appreciation."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What does 'Covered Interest Rate Parity' (CIRP) imply about the difference between domestic and foreign risk-free interest rates?",
+    "options": [
+      "Higher-interest currencies must trade at a forward premium equal to the rate gap",
+      "Central banks must maintain identical repo rates worldwide",
+      "The forward premium or discount eliminates risk-free arbitrage between the two rates",
+      "Spot exchange rates never fluctuate over the maturity horizon"
+    ],
+    "correctIndex": 2,
+    "explanation": "CIRP states that the forward exchange contract discount on the higher-yielding currency offsets its interest rate advantage, preventing covered arbitrage."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What is 'Exchange Rate Pass-Through' (ERPT)?",
+    "options": [
+      "The fee charged by banks for wiring money abroad",
+      "The speed at which foreign remittances reach rural bank branches",
+      "The degree to which import and domestic consumer prices adjust after an exchange rate change",
+      "The automatic conversion of SDR holdings into sovereign gold"
+    ],
+    "correctIndex": 2,
+    "explanation": "High ERPT means a currency depreciation quickly raises imported input prices and headline domestic inflation, whereas low ERPT reflects pricing-to-market."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Why is 'Relative Purchasing Power Parity' considered more realistic than 'Absolute PPP' in empirical macroeconomics?",
+    "options": [
+      "Relative PPP assumes zero inflation in every trading partner",
+      "Relative PPP ignores all changes in foreign price levels",
+      "Absolute PPP applies only to gold and silver bullion",
+      "Relative PPP accounts for persistent transport costs, tariffs, and non-tradables by comparing inflation rates instead of price levels"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rather than asserting identical absolute prices worldwide, relative PPP predicts exchange rate changes equal the inflation differential between two countries."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Under the IMF's Exchange Arrangements framework, what distinguishes 'full dollarization' from a 'currency board'?",
+    "options": [
+      "A currency board abolishes domestic banknotes altogether",
+      "Dollarization retains a domestic central bank as lender of last resort",
+      "Dollarization eliminates seigniorage and replaces domestic currency entirely with a foreign legal tender",
+      "Currency boards permit independent expansionary monetary policy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under full dollarization (e.g., Ecuador), a country adopts a foreign currency outright, giving up both monetary policy autonomy and seigniorage revenue."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Which 1944 international agreement created the post-WWII fixed-but-adjustable exchange rate system anchored to the US dollar convertible into gold at $35 per ounce?",
+    "options": [
+      "Plaza Accord",
+      "Louvre Accord",
+      "Smithsonian Agreement",
+      "Bretton Woods Agreement"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Bretton Woods Conference (1944) established the par-value gold-exchange system along with the IMF and IBRD (World Bank)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "When a multinational corporation builds a brand-new factory and hires workers from scratch in another country, this investment is known as:",
+    "options": [
+      "Brownfield FDI",
+      "Greenfield FDI",
+      "Portfolio debt inflow",
+      "Sovereign guarantee"
+    ],
+    "correctIndex": 1,
+    "explanation": "Greenfield investment creates new productive capacity and physical facilities from the ground up, unlike brownfield acquisitions of existing firms."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "What is the standard ownership threshold used in India (per IMF/OECD and Mayaram Committee norms) to classify a foreign equity stake in a listed company as FDI rather than FPI?",
+    "options": [
+      "1% or more",
+      "5% or more",
+      "25% or more",
+      "10% or more"
+    ],
+    "correctIndex": 3,
+    "explanation": "Foreign investment holding 10% or more of a listed company's post-issue paid-up equity capital is classified as FDI; below 10% is treated as FPI."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Under India's FDI policy, what does the 'Automatic Route' allow a foreign investor to do?",
+    "options": [
+      "Invest without prior approval from the Government of India or RBI, subject to reporting norms",
+      "Bypass all domestic corporate income taxes permanently",
+      "Operate exclusively inside Special Economic Zones",
+      "Convert rupee profits into foreign loans with zero GST"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under the automatic route, foreign investors only need to notify/report the investment to the RBI within prescribed timelines without prior ministerial clearance."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "What are 'Masala Bonds' in India's international capital market?",
+    "options": [
+      "Foreign currency bonds issued only by spice exporters",
+      "Domestic treasury bills reserved for agricultural cooperatives",
+      "Rupee-denominated bonds issued outside India to raise foreign funds",
+      "Zero-interest IMF bonds allocated to SAARC countries"
+    ],
+    "correctIndex": 2,
+    "explanation": "Masala Bonds are Indian rupee-denominated bonds issued in offshore markets, shifting the currency exchange-rate risk from the Indian issuer to the foreign investor."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which of the following sectors is completely PROHIBITED from receiving FDI in India?",
+    "options": [
+      "Renewable energy generation",
+      "Single-brand product retail trading",
+      "Telecom services",
+      "Lottery business and gambling/betting"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lottery, gambling/betting, chit funds, Nidhi companies, atomic energy, and tobacco/cigar manufacturing remain strictly prohibited for FDI in India."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Under India's Insurance Laws amendment and Press Note 1 (2026 Series), what is the permitted FDI limit in the Indian insurance sector under the automatic route?",
+    "options": [
+      "49%",
+      "51%",
+      "74%",
+      "100%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Following the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act and early 2026 FEMA notifications, FDI up to 100% is permitted in Indian insurers."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which body was abolished by the Government of India in 2017 to streamline government-route FDI approvals via administrative ministries and DPIIT?",
+    "options": [
+      "Capital Issues Controller Office",
+      "Foreign Exchange Management Tribunal",
+      "Cabinet Committee on Economic Affairs",
+      "Foreign Investment Promotion Board (FIPB)"
+    ],
+    "correctIndex": 3,
+    "explanation": "FIPB was abolished in 2017 and replaced by the Foreign Investment Facilitation Portal (FIFP), routing proposals directly to concerned ministries."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "In India's defence manufacturing sector, what is the FDI cap allowed under the Automatic Route for companies seeking new industrial licences?",
+    "options": [
+      "26%",
+      "49%",
+      "74%",
+      "100%"
+    ],
+    "correctIndex": 2,
+    "explanation": "India allows up to 74% FDI under the automatic route for new defence industrial licences, and up to 100% under the government route where modern technology is transferred."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Why are 'Participatory Notes' (P-Notes) closely monitored by SEBI in India's capital markets?",
+    "options": [
+      "They allow unregistered overseas investors indirect exposure to Indian stocks, creating opacity risks",
+      "They guarantee fixed sovereign interest paid by the RBI",
+      "They require domestic banks to hold extra CRR",
+      "They exclusively finance state government fiscal deficits"
+    ],
+    "correctIndex": 0,
+    "explanation": "P-Notes are offshore derivative instruments issued by registered FPIs against underlying Indian securities, raising KYC and beneficial-ownership scrutiny."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What is the key difference between 'Horizontal FDI' and 'Vertical FDI'?",
+    "options": [
+      "Horizontal FDI occurs only in services, while vertical FDI occurs only in agriculture",
+      "Horizontal FDI duplicates the same production stage abroad, while vertical FDI locates different supply-chain stages abroad",
+      "Vertical FDI is short-term portfolio debt, while horizontal FDI is equity",
+      "Horizontal FDI applies only to state-owned enterprises"
+    ],
+    "correctIndex": 1,
+    "explanation": "Horizontal FDI replicates home operations near foreign consumers (saving tariffs/freight), whereas vertical FDI fragments production across countries for cost advantages."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "In External Commercial Borrowings (ECBs), what does 'MAMP' stand for?",
+    "options": [
+      "Monetary Asset Management Pool",
+      "Multilateral Aid Matching Program",
+      "Minimum Average Maturity Period",
+      "Maximum Annual Margin Percentage"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Minimum Average Maturity Period sets the shortest allowable tenor for foreign loans raised by Indian corporates so external debt stays predominantly longer-term."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which instrument lets an Indian company raise equity capital from US investors by listing receipts denominated in US dollars on a US stock exchange?",
+    "options": [
+      "External Commercial Borrowing (ECB)",
+      "Commercial Paper (CP)",
+      "Indian Depository Receipt (IDR)",
+      "American Depositary Receipt (ADR)"
+    ],
+    "correctIndex": 3,
+    "explanation": "ADRs represent shares of a non-US company held by a US custodian bank and traded on US exchanges in dollars; GDRs serve European/global exchanges."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Under the RBI's revised External Commercial Borrowing (ECB) framework effective February 2026, eligible non-financial borrowers can raise ECBs under the automatic route up to the higher of:",
+    "options": [
+      "USD 2 billion outstanding or 50% of annual export turnover",
+      "USD 500 million per year or 100% of paid-up equity",
+      "USD 750 million per financial year with no net-worth option",
+      "USD 1 billion outstanding or 300% of net worth in total outstanding borrowings"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 2026 FEM (Borrowing and Lending) Amendment replaced the rigid USD 750 million annual cap with the higher of USD 1 billion outstanding or 300% of net worth."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Which three components constitute total FDI inflows reported by India under standard international balance-of-payments accounting?",
+    "options": [
+      "Equity capital, NRI savings deposits, and ECB trade credit",
+      "Greenfield projects, import tariffs, and Masala Bonds",
+      "Equity capital, P-Notes, and foreign sovereign bonds",
+      "Equity capital, reinvested earnings, and other capital (intra-company debt)"
+    ],
+    "correctIndex": 3,
+    "explanation": "DPIIT/RBI compute total FDI inflows as the sum of equity flows, reinvested earnings of foreign subsidiaries, and other capital (such as parent-to-subsidiary loans)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What is 'round-tripping' in the context of India's cross-border investment flows?",
+    "options": [
+      "Exporting raw cotton and re-importing finished garments under a free trade pact",
+      "Borrowing simultaneously from both the IMF and World Bank",
+      "Routing domestic funds out through offshore jurisdictions and reinvesting them back into India disguised as FDI",
+      "Hedging dollar receivables with forward rupee contracts"
+    ],
+    "correctIndex": 2,
+    "explanation": "Round-tripping uses offshore shell entities—often in low-tax treaties—to recycle resident capital back into the home economy for tax benefits or anonymity."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What is a 'sudden stop' in international macroeconomics?",
+    "options": [
+      "A statutory pause on trading when a stock index hits its circuit breaker",
+      "A central bank halting repo auctions on public holidays",
+      "An abrupt cessation or reversal of net foreign capital inflows into an emerging economy",
+      "The cancellation of bilateral tariff concessions under WTO rules"
+    ],
+    "correctIndex": 2,
+    "explanation": "A sudden stop forces a sharp, painful contraction in the current account deficit, currency depreciation, and often recession in capital-dependent economies."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Under RBI's ECB regulations, which of the following uses is traditionally placed on the 'negative list' (prohibited end-use) for ECB proceeds?",
+    "options": [
+      "Modernizing manufacturing machinery",
+      "Building power transmission infrastructure",
+      "Refinancing eligible existing foreign loans",
+      "Speculative investment in real estate and capital markets"
+    ],
+    "correctIndex": 3,
+    "explanation": "ECB end-use restrictions bar deploying low-cost foreign debt into real estate speculation, equity/capital market trading, and prohibited chit-fund activities."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What was introduced by India's Press Note 3 (2020) regarding FDI policy?",
+    "options": [
+      "Mandatory government-route approval for investments from countries sharing a land border with India",
+      "Complete ban on foreign investments in Indian pharmaceutical firms",
+      "Elimination of reporting norms for Foreign Portfolio Investors",
+      "Reduction of corporate tax on foreign branches to zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "Press Note 3 (2020) requires prior government approval for FDI from entities—or beneficial owners—situated in countries sharing a land border with India to curb opportunistic takeovers."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "A customs duty charged as a fixed monetary amount per physical unit imported (e.g., ₹500 per tonne of steel) is called a:",
+    "options": [
+      "Ad valorem tariff",
+      "Specific tariff",
+      "Countervailing duty",
+      "Import quota"
+    ],
+    "correctIndex": 1,
+    "explanation": "A specific tariff levies a flat currency charge per physical unit (weight, volume, or count), unlike an ad valorem tariff which uses a percentage of value."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which multilateral trade body preceded the World Trade Organization (WTO) from 1948 to 1994?",
+    "options": [
+      "UNCTAD",
+      "OECD",
+      "GATT",
+      "Bank for International Settlements"
+    ],
+    "correctIndex": 2,
+    "explanation": "The General Agreement on Tariffs and Trade (GATT), signed in 1947 and effective 1948, governed multilateral goods trade until the WTO began in 1995."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Where are the headquarters of the World Trade Organization (WTO) located?",
+    "options": [
+      "Geneva, Switzerland",
+      "Vienna, Austria",
+      "Washington, D.C., USA",
+      "Brussels, Belgium"
+    ],
+    "correctIndex": 0,
+    "explanation": "The WTO is headquartered in Geneva, Switzerland, and formally commenced operations on January 1, 1995 under the Marrakesh Agreement."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "In international trade agreements, what does a 'Free Trade Agreement' (FTA) primarily abolish between member countries?",
+    "options": [
+      "All domestic income and corporate taxes",
+      "Visa requirements for every citizen",
+      "Separate national central banks",
+      "Customs tariffs and quotas on most goods traded between members"
+    ],
+    "correctIndex": 3,
+    "explanation": "Members of an FTA remove tariffs and trade barriers among themselves while each member retains its own independent external tariff against non-members."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which trade remedy duty is imposed to offset subsidies granted by a foreign government to its exporters?",
+    "options": [
+      "Anti-dumping duty",
+      "Social welfare surcharge",
+      "Basic customs duty",
+      "Countervailing duty (CVD)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Countervailing duties neutralize unfair price advantages caused by foreign government subsidies, whereas anti-dumping duties target private sales below normal value."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which major Asia-Pacific mega-trade pact (RCEP) did India decide NOT to join in November 2019?",
+    "options": [
+      "Regional Comprehensive Economic Partnership",
+      "South Asian Free Trade Area",
+      "Bay of Bengal Free Trade Initiative",
+      "Asia-Africa Growth Corridor"
+    ],
+    "correctIndex": 0,
+    "explanation": "India opted out of RCEP citing concerns over trade deficits, inadequate protection against import surges, and insufficient market access for services."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Under WTO's 'National Treatment' principle, imported goods that have already cleared customs must be treated:",
+    "options": [
+      "With a mandatory 10% domestic surcharge",
+      "Exclusively in Special Economic Zones",
+      "No less favourably than locally produced like goods",
+      "With lower taxes than domestic goods"
+    ],
+    "correctIndex": 2,
+    "explanation": "National Treatment bars discriminatory internal taxes or regulations against foreign goods, services, or IP once they have legitimately entered the domestic market."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What is an 'Inverted Duty Structure' in India's trade and tax policy?",
+    "options": [
+      "Exports being taxed at twice the rate of imports",
+      "Higher GST levied on domestic services than foreign goods",
+      "Identical customs duty charged on luxury and essential goods",
+      "Import tariffs charged on raw materials/inputs being higher than those on the finished product"
+    ],
+    "correctIndex": 3,
+    "explanation": "An inverted duty structure discourages domestic value addition and manufacturing because importing finished goods ends up cheaper than importing inputs to assemble them."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Why are 'Rules of Origin' strictly enforced inside Free Trade Agreements (FTAs)?",
+    "options": [
+      "To track tourist visas at international airports",
+      "To determine which nation pays the WTO membership fee",
+      "To collect GST on domestic interstate shipments",
+      "To prevent non-member goods from entering duty-free via trans-shipment through a member country"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rules of Origin verify substantial domestic value addition or tariff-shift transformation so third countries cannot exploit FTA concessions ('trade deflection')."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which stage of regional economic integration removes internal tariffs AND enforces a Common External Tariff (CET) against non-members?",
+    "options": [
+      "Customs Union",
+      "Preferential Trade Area",
+      "Free Trade Area",
+      "Bilateral Investment Treaty"
+    ],
+    "correctIndex": 0,
+    "explanation": "A Customs Union builds on an FTA by adopting a unified external tariff schedule toward non-members (e.g., Mercosur or the EU's customs union)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which landmark trade agreement signed by India in March 2024 entered into force on October 1, 2025, featuring a binding $100 billion FDI commitment over 15 years?",
+    "options": [
+      "India–UK CETA",
+      "India–Australia ECTA",
+      "India–EFTA TEPA",
+      "India–UAE CEPA"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Trade and Economic Partnership Agreement (TEPA) with the four EFTA nations (Switzerland, Norway, Iceland, Liechtenstein) links tariff cuts to $100B FDI and 1M jobs."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which export remission scheme replaced India's MEIS (Merchandise Exports from India Scheme) in 2021 to comply with WTO subsidy rules?",
+    "options": [
+      "DEPB",
+      "RoDTEP",
+      "FEMA",
+      "SEIS"
+    ],
+    "correctIndex": 1,
+    "explanation": "RoDTEP (Remission of Duties and Taxes on Exported Products) refunds embedded non-credited central, state, and local taxes so exports remain WTO-compliant."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What is the key difference between a 'Safeguard Duty' and an 'Anti-Dumping Duty' under WTO rules?",
+    "options": [
+      "Safeguard duty is permanent while anti-dumping duty lasts one month",
+      "Safeguard duty applies only to digital software downloads",
+      "Anti-dumping duty targets exports exclusively from landlocked nations",
+      "Safeguard duty addresses a sudden surge in fairly traded imports causing serious injury, while anti-dumping addresses unfair low pricing"
+    ],
+    "correctIndex": 3,
+    "explanation": "Safeguard measures apply broadly (usually non-discriminatorily) to temporary import surges regardless of unfairness, giving domestic industry adjustment time."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Under India's trade governance, which Directorate under the Ministry of Commerce and Industry investigates anti-dumping and countervailing duty complaints?",
+    "options": [
+      "DGTR (Directorate General of Trade Remedies)",
+      "CBIC (Central Board of Indirect Taxes and Customs)",
+      "DGCA (Directorate General of Civil Aviation)",
+      "DPIIT (Department for Promotion of Industry and Internal Trade)"
+    ],
+    "correctIndex": 0,
+    "explanation": "DGTR serves as the single quasi-judicial authority conducting anti-dumping, CVD, and safeguard investigations before recommending duties to the Finance Ministry."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which WTO Agreement established the framework for international trade in services (such as IT outsourcing, banking, and tourism)?",
+    "options": [
+      "TRIPS",
+      "GATS",
+      "TRIMS",
+      "AoA"
+    ],
+    "correctIndex": 1,
+    "explanation": "The General Agreement on Trade in Services (GATS) classifies cross-border services delivery into four modes, from digital delivery (Mode 1) to movement of people (Mode 4)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which round of GATT multilateral trade negotiations (1986–1994) culminated in the Marrakesh Agreement that created the WTO?",
+    "options": [
+      "Tokyo Round",
+      "Kennedy Round",
+      "Uruguay Round",
+      "Doha Round"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Uruguay Round brought agriculture, textiles, services (GATS), and intellectual property (TRIPS) under the multilateral trading system via the 1994 Marrakesh Agreement."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Economist Jacob Viner distinguished 'trade creation' from 'trade diversion' when analysing customs unions. What occurs in 'trade diversion'?",
+    "options": [
+      "Imports shift from a lower-cost non-member country to a higher-cost member country due to preferential tariffs",
+      "Domestic monopolies lose pricing power to global competitors",
+      "Global tariffs rise uniformly on all countries simultaneously",
+      "Exports double after switching to a floating exchange rate"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trade diversion can lower economic welfare because tariff preferences distort sourcing away from the world's most efficient producer toward a less efficient partner."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What does the 'Effective Rate of Protection' (ERP) measure compared to a nominal tariff on a finished good?",
+    "options": [
+      "The total customs revenue collected as a percentage of GDP",
+      "The percentage increase in domestic value added made possible by the tariff structure on both final goods and inputs",
+      "The average delay in clearing imported containers at major ports",
+      "The fraction of imports covered by bilateral currency swaps"
+    ],
+    "correctIndex": 1,
+    "explanation": "When tariffs on final goods exceed tariffs on imported intermediates, ERP is higher than the nominal tariff rate because domestic value added is disproportionately shielded."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Under the WTO's Agreement on Agriculture (AoA), what are the three foundational pillars?",
+    "options": [
+      "Tariff Binding, Exchange Rates, and Dumping Remedies",
+      "Food Aid, Biofuel Mandates, and Fertiliser Pricing",
+      "Market Access, Domestic Support, and Export Competition",
+      "Seeds Patents, Labour Mobility, and Green Credit"
+    ],
+    "correctIndex": 2,
+    "explanation": "The AoA disciplines farm trade across Market Access (tariffs/TRQs), Domestic Support (Amber/Blue/Green boxes), and Export Competition (export subsidies)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What did the WTO's 2013 Bali 'Peace Clause' temporarily shield developing countries like India from regarding public stockholding programs for food security?",
+    "options": [
+      "Dispute-settlement legal challenges when MSP-based procurement exceeds the 10% Amber Box de minimis cap",
+      "Obligations to report trade statistics to the IMF",
+      "Anti-dumping investigations on steel and aluminium",
+      "TRIPS patent terms on essential medicines"
+    ],
+    "correctIndex": 0,
+    "explanation": "Subject to transparency and anti-export conditions, the interim Peace Clause prevents WTO members from challenging existing developing-country food security stockholding subsidies."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Under the WTO Agreement on Agriculture, how is the 'Amber Box' value of market price support calculated for comparison against the 10% de minimis ceiling?",
+    "options": [
+      "Using current world spot freight rates",
+      "Difference between domestic administered support price and fixed 1986–88 External Reference Price (ERP), multiplied by eligible production",
+      "Total annual government spending on rural roads and irrigation",
+      "Average retail CPI price minus farmer transportation costs"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because the AoA uses an outdated 1986–88 External Reference Price without inflation indexing, developing nations argue it artificially inflates their measured Amber Box support."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Under GATS, an Indian software engineer travelling temporarily to Germany to install software onsite represents which Mode of service supply?",
+    "options": [
+      "Mode 1 (Cross-border supply)",
+      "Mode 2 (Consumption abroad)",
+      "Mode 3 (Commercial presence)",
+      "Mode 4 (Presence of natural persons)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mode 4 covers temporary cross-border movement of natural persons to deliver services, a major negotiating priority for India in FTAs."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Why is there technically NO formal 'Red Box' in the WTO Agreement on Agriculture?",
+    "options": [
+      "Agricultural trade is exempt from all WTO dispute rules",
+      "All domestic support exceeding de minimis must be reduced under Amber Box rules rather than being placed in a separate AoA Red Box",
+      "Only least-developed countries are allowed to use Red Box subsidies",
+      "The Red Box was replaced entirely by the Blue Box in 1995"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike the SCM Agreement for industrial goods (which had prohibited subsidies), the AoA classifies trade-distorting domestic support under Amber Box limits without creating a separate Red Box."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What is a 'Tariff-Rate Quota' (TRQ) commonly used in agricultural trade?",
+    "options": [
+      "A total ban on all imports of a crop during harvest months",
+      "A tax levied exclusively on goods shipped by air freight",
+      "A two-tier system applying a lower tariff up to a specified import quantity and a higher tariff above that quota",
+      "An export subsidy tied to currency depreciation"
+    ],
+    "correctIndex": 2,
+    "explanation": "TRQs allow a set volume of imports at a preferential low in-quota tariff while charging a steep out-of-quota tariff on any additional volume."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Who served as the first Chairman of India's Planning Commission when it was established in March 1950?",
+    "options": [
+      "Jawaharlal Nehru",
+      "P.C. Mahalanobis",
+      "Gulzarilal Nanda",
+      "C.D. Deshmukh"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Prime Minister always chaired the Planning Commission ex officio, making Jawaharlal Nehru its first Chairman and Gulzarilal Nanda its first Deputy Chairman."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which constitutional status did India's erstwhile Planning Commission hold?",
+    "options": [
+      "A constitutional body created under Article 280",
+      "A statutory body created by an Act of Parliament",
+      "A judicial tribunal attached to the Supreme Court",
+      "An extra-constitutional, non-statutory advisory body created by Cabinet Resolution"
+    ],
+    "correctIndex": 3,
+    "explanation": "Set up by a Union Cabinet resolution on March 15, 1950, the Planning Commission was neither mentioned in the Constitution nor established by statute."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which growth model formed the analytical backbone of India's First Five-Year Plan (1951–1956)?",
+    "options": [
+      "Harrod–Domar model",
+      "Solow–Swan model",
+      "Lewis dual-sector model",
+      "Heckscher–Ohlin model"
+    ],
+    "correctIndex": 0,
+    "explanation": "The First Five-Year Plan adapted the Harrod–Domar model, emphasizing savings, capital accumulation, and incremental output to revive agriculture and irrigation."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which major river-valley hydroelectric/irrigation projects were initiated or accelerated during India's First Five-Year Plan?",
+    "options": [
+      "Sardar Sarovar and Tehri",
+      "Bhakra-Nangal, Hirakud, and Damodar Valley",
+      "Kaleshwaram and Polavaram",
+      "Subansiri and Kishanganga"
+    ],
+    "correctIndex": 1,
+    "explanation": "The First Plan prioritized large multipurpose irrigation and power projects like Bhakra-Nangal, Hirakud, and Damodar Valley, which Nehru famously called 'temples of modern India'."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "During India's Second Five-Year Plan (1956–1961), the Rourkela Steel Plant in Odisha was built with technical collaboration from which country?",
+    "options": [
+      "Soviet Union (USSR)",
+      "United Kingdom",
+      "West Germany",
+      "United States"
+    ],
+    "correctIndex": 2,
+    "explanation": "During the Second Plan, Rourkela was built with West German aid, Bhilai with Soviet aid, and Durgapur with British aid."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which apex body, established on August 6, 1952, gave final approval to India's Five-Year Plans with representation from all State Chief Ministers?",
+    "options": [
+      "National Development Council (NDC)",
+      "Finance Commission of India",
+      "Inter-State Council",
+      "Zonal Council Secretariat"
+    ],
+    "correctIndex": 0,
+    "explanation": "The National Development Council (NDC) brought together the PM, Union Ministers, and Chief Ministers to foster consensus and approve Five-Year Plans."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "What was the exact tenure of India's Twelfth (and final) Five-Year Plan?",
+    "options": [
+      "2007–2012",
+      "2010–2015",
+      "2014–2019",
+      "2012–2017"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Twelfth Five-Year Plan ran from April 1, 2012 to March 31, 2017, outlasting the Planning Commission itself after NITI Aayog replaced it in 2015."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Who served as the very first Vice-Chairperson of NITI Aayog upon its formation in 2015?",
+    "options": [
+      "Rajiv Kumar",
+      "Arvind Panagariya",
+      "Suman Bery",
+      "Amitabh Kant"
+    ],
+    "correctIndex": 1,
+    "explanation": "Columbia University economist Arvind Panagariya became NITI Aayog's first Vice-Chairperson, while Sindhushree Khullar served as its first CEO."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Who makes up NITI Aayog's Governing Council, embodying its mandate of 'cooperative federalism'?",
+    "options": [
+      "Only Union Cabinet Ministers and the RBI Governor",
+      "Chief Ministers of all States/UTs with legislatures and Lieutenant Governors of other UTs",
+      "Heads of all public sector commercial banks",
+      "Members of Parliament from the Rajya Sabha"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chaired by the Prime Minister, NITI Aayog's Governing Council includes all State CMs, UTs with legislatures' CMs, and LGs of other Union Territories."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which 1934 book by engineer-statesman M. Visvesvaraya is widely considered the earliest blueprint for economic planning in India?",
+    "options": [
+      "India's Unfinished Agenda",
+      "Economic History of British India",
+      "Planned Economy for India",
+      "Wealth of Hindustan"
+    ],
+    "correctIndex": 2,
+    "explanation": "M. Visvesvaraya published 'Planned Economy for India' in 1934, proposing a 10-year plan to double national income through industrialization."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which major flagship initiative was launched on October 2, 1952 during the First Five-Year Plan to promote holistic village development?",
+    "options": [
+      "Community Development Programme (CDP)",
+      "Integrated Rural Development Programme (IRDP)",
+      "Jawahar Rozgar Yojana",
+      "Swarnjayanti Gram Swarozgar Yojana"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Community Development Programme started in 1952 as India's first structured rural extension effort; its review later inspired Panchayati Raj via the Balwant Rai Mehta Committee."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which Indian National Congress session in 1955 formally adopted the 'Socialistic Pattern of Society' as the guiding goal of planning?",
+    "options": [
+      "Nagpur Session",
+      "Haripura Session",
+      "Tripuri Session",
+      "Avadi Session"
+    ],
+    "correctIndex": 3,
+    "explanation": "At the Avadi Session (Madras, January 1955), the Congress formally endorsed a 'socialistic pattern of society', shaping the Second Plan and IPR 1956."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which Five-Year Plan is remembered as the 'Gadgil Yojana' and suffered major setbacks from the 1962 China war, 1965 Pakistan war, and severe droughts?",
+    "options": [
+      "Second Five-Year Plan",
+      "Third Five-Year Plan (1961–1966)",
+      "Fourth Five-Year Plan (1969–1974)",
+      "Fifth Five-Year Plan (1974–1978)"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Third Plan aimed for a 5.6% annual growth rate to achieve a self-reliant 'take-off', but wars and consecutive droughts held actual growth to roughly 2.8%."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which Five-Year Plan explicitly introduced the 'Minimum Needs Programme' (MNP) to improve elementary education, rural health, water, and roads?",
+    "options": [
+      "Third Five-Year Plan",
+      "Fourth Five-Year Plan",
+      "Fifth Five-Year Plan (1974–1978)",
+      "Sixth Five-Year Plan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Drafted by D.P. Dhar, the Fifth Plan launched the Minimum Needs Programme; it was terminated a year early in 1978 by the incoming Janata Party government."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "During which Five-Year Plan were major poverty-alleviation programmes such as IRDP, NREP, and RLEGP scaled up alongside the creation of NABARD?",
+    "options": [
+      "Sixth Five-Year Plan (1980–1985)",
+      "Fourth Five-Year Plan (1969–1974)",
+      "Seventh Five-Year Plan (1985–1990)",
+      "Ninth Five-Year Plan (1997–2002)"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Sixth Plan marked a shift toward direct anti-poverty asset/wage schemes (IRDP, NREP, RLEGP) and created NABARD and EXIM Bank in 1982."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What was the central slogan/focus of India's Seventh Five-Year Plan (1985–1990)?",
+    "options": [
+      "Self-Reliance and Zero Net Foreign Aid",
+      "Faster, More Inclusive and Sustainable Growth",
+      "Growth with Social Justice and Equality",
+      "Food, Work and Productivity"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Seventh Plan emphasized 'Food, Work and Productivity', launching Jawahar Rozgar Yojana (1989) and initiating early modernization in telecom and technology."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which Five-Year Plan marked India's decisive shift from centralized 'imperative planning' toward decentralized 'indicative planning'?",
+    "options": [
+      "Sixth Five-Year Plan",
+      "Eighth Five-Year Plan (1992–1997)",
+      "Tenth Five-Year Plan",
+      "Eleventh Five-Year Plan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Following the 1991 reforms, the Eighth Plan (based on the John W. Miller model) pivoted to indicative planning with a stronger role for private enterprise and human development."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What was the overarching theme of India's Eleventh Five-Year Plan (2007–2012)?",
+    "options": [
+      "Faster and More Inclusive Growth",
+      "Growth with Stability",
+      "Faster, More Inclusive and Sustainable Growth",
+      "Garibi Hatao and Heavy Industry"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Eleventh Plan targeted 'Faster and More Inclusive Growth'; the Twelfth Plan later added the word 'Sustainable'."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What fundamental financial power did the Planning Commission possess that NITI Aayog explicitly does NOT hold?",
+    "options": [
+      "Regulating commercial bank deposit rates",
+      "Auditing Consolidated Fund disbursements",
+      "Allocating discretionary Plan funds to Union Ministries and State Governments",
+      "Levying GST on inter-state supplies"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unlike the Planning Commission, NITI Aayog is purely a policy think tank with no authority to allocate central funds to states, ending the Plan/Non-Plan expenditure split."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Launched by NITI Aayog in January 2018, the 'Aspirational Districts Programme' (ADP) tracks district progress across how many core socio-economic themes?",
+    "options": [
+      "3 themes",
+      "5 themes",
+      "8 themes",
+      "12 themes"
+    ],
+    "correctIndex": 1,
+    "explanation": "ADP monitors 49 key performance indicators across five themes: Health & Nutrition, Education, Agriculture & Water Resources, Financial Inclusion & Skill Development, and Basic Infrastructure."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Who formulated the 1945 'People's Plan' that advocated prioritizing agriculture and consumer goods alongside state-led collectivization?",
+    "options": [
+      "Jayaprakash Narayan",
+      "Shriman Narayan Agarwal",
+      "M.N. Roy",
+      "Subhas Chandra Bose"
+    ],
+    "correctIndex": 2,
+    "explanation": "M.N. Roy drafted the Marxist-leaning 'People's Plan' (1945), while S.N. Agarwal authored the Gandhian Plan (1944) and J.P. Narayan presented the Sarvodaya Plan (1950)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Whose economic concept originally inspired India's brief Rolling Plan approach (1978–1980)?",
+    "options": [
+      "Gunnar Myrdal",
+      "Wassily Leontief",
+      "Ragnar Nurkse",
+      "Paul Rosenstein-Rodan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Swedish Nobel laureate Gunnar Myrdal proposed rolling plans for developing economies in his book 'Asian Drama'; D.T. Lakdawala oversaw India's attempt."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "India's Fourth Five-Year Plan (1969–1974), themed 'Growth with Stability and Progressive Achievement of Self-Reliance', drew on which consistency model?",
+    "options": [
+      "Feldman–Mahalanobis two-sector model",
+      "Ashok Rudra–Allen Manne model",
+      "Kaldor–Mirrlees growth model",
+      "Mundell–Fleming open economy model"
+    ],
+    "correctIndex": 1,
+    "explanation": "Economists Ashok Rudra and Alan S. Manne built the multi-sector consistency model that underpinned India's Fourth Five-Year Plan."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Under the revised Gadgil–Mukherjee Formula (1991) for allocating Central Assistance to non-special-category States, which criterion carried the single highest weight of 60%?",
+    "options": [
+      "Per capita income distance/deviation",
+      "Tax effort and fiscal performance",
+      "Forest and ecological area",
+      "Population (1971 Census)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Gadgil–Mukherjee Formula assigned 60% to population, 25% to per capita income, 7.5% to fiscal performance, and 7.5% to special problems."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Which three strategic documents replaced the single Five-Year Plan framework under NITI Aayog?",
+    "options": [
+      "Annual Action Plan, Five-Year Budget, and Twenty-Year Vision",
+      "Two-Year Reform Note, Ten-Year Strategy, and Fifty-Year Charter",
+      "Three-Year Action Agenda, Seven-Year Strategy, and Fifteen-Year Vision",
+      "Monthly Fiscal Tracker, Quarterly Policy Brief, and Ten-Year Plan"
+    ],
+    "correctIndex": 2,
+    "explanation": "NITI Aayog shifted planning to a layered horizon consisting of a 15-year Vision, a 7-year Strategy, and a 3-year Action Agenda."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "In 1938, the Indian National Congress set up the National Planning Committee (NPC). Who appointed it as Congress President and who chaired the committee?",
+    "options": [
+      "Appointed by Subhas Chandra Bose; chaired by Jawaharlal Nehru",
+      "Appointed by Mahatma Gandhi; chaired by Sardar Patel",
+      "Appointed by Rajendra Prasad; chaired by G.D. Birla",
+      "Appointed by Abul Kalam Azad; chaired by C. Rajagopalachari"
+    ],
+    "correctIndex": 0,
+    "explanation": "During the 1938 Haripura Congress presidency, Subhas Chandra Bose constituted the National Planning Committee and appointed Jawaharlal Nehru as its Chairman."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Who was the Prime Minister of India when the historic 1991 LPG economic reforms were unveiled?",
+    "options": [
+      "V.P. Singh",
+      "P.V. Narasimha Rao",
+      "Chandra Shekhar",
+      "Atal Bihari Vajpayee"
+    ],
+    "correctIndex": 1,
+    "explanation": "Prime Minister P.V. Narasimha Rao provided the political backing for Finance Minister Manmohan Singh's landmark 1991 structural reforms."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "On which date was India's landmark New Industrial Policy of 1991 announced, dismantling the 'License-Permit Raj'?",
+    "options": [
+      "August 15, 1991",
+      "June 21, 1991",
+      "July 24, 1991",
+      "January 1, 1992"
+    ],
+    "correctIndex": 2,
+    "explanation": "Announced on July 24, 1991—the same day as the landmark Union Budget—the New Industrial Policy abolished compulsory industrial licensing for most sectors."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "What is the term for selling a portion of the government's equity shareholding in a Public Sector Enterprise (PSE) to private investors or the public?",
+    "options": [
+      "Nationalization",
+      "Disinvestment",
+      "Crowding out",
+      "Securitization"
+    ],
+    "correctIndex": 1,
+    "explanation": "Disinvestment reduces government equity in state-owned firms; when accompanied by transfer of management control, it is called strategic disinvestment."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which 1999 legislation replaced the stringent Foreign Exchange Regulation Act (FERA) of 1973 to focus on 'managing' rather than 'policing' foreign exchange?",
+    "options": [
+      "FEMA (Foreign Exchange Management Act)",
+      "FCRA (Foreign Contribution Regulation Act)",
+      "PMLA (Prevention of Money Laundering Act)",
+      "SARFAESI Act"
+    ],
+    "correctIndex": 0,
+    "explanation": "FEMA, 1999 replaced criminal penalties under FERA with civil penalties, aiming to facilitate external trade and orderly foreign exchange markets."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which Act replaced the Monopolies and Restrictive Trade Practices (MRTP) Act of 1969 to curb anti-competitive practices rather than mere firm size?",
+    "options": [
+      "Companies Act, 1956",
+      "Insolvency and Bankruptcy Code, 2016",
+      "Consumer Protection Act, 1986",
+      "Competition Act, 2002"
+    ],
+    "correctIndex": 3,
+    "explanation": "Following the Raghavan Committee's advice, the Competition Act, 2002 shifted India's framework from curbing asset size to preventing abuse of dominance and cartels."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "What was the approximate level of India's foreign exchange reserves at the peak of the June 1991 crisis?",
+    "options": [
+      "Around $1.1 billion (barely 2–3 weeks of imports)",
+      "Around $25 billion (6 months of imports)",
+      "Around $100 billion (1 year of imports)",
+      "Around $5 billion (4 months of imports)"
+    ],
+    "correctIndex": 0,
+    "explanation": "In mid-1991, India's liquid foreign exchange reserves plunged to roughly $1.1 billion, enough to finance only about two to three weeks of essential imports."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Under the New Industrial Policy of July 1991, how many industries were initially retained under compulsory industrial licensing (later narrowed to 5)?",
+    "options": [
+      "5 industries",
+      "12 industries",
+      "18 industries",
+      "28 industries"
+    ],
+    "correctIndex": 2,
+    "explanation": "Industrial licensing was scrapped for all but 18 strategic, safety, or environmental industries in 1991; subsequent waves reduced the list to 5."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which two-stage exchange rate measure did the RBI execute in early July 1991 to restore export competitiveness?",
+    "options": [
+      "Pegging the rupee exclusively to the Japanese yen",
+      "Devaluing the rupee by about 18–19% across July 1 and July 3, 1991",
+      "Revaluing the rupee upward by 15% against the dollar",
+      "Suspending all foreign currency trade for 90 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "The RBI executed a two-step devaluation on July 1 (~9%) and July 3 (~11%, ~18–19% cumulative against major currencies), famously dubbed 'Hop, Skip and Jump'."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which committee chaired by Raja Chelliah (1991–1993) shaped India's post-1991 direct and indirect tax reforms?",
+    "options": [
+      "Malhotra Committee",
+      "Abid Hussain Committee",
+      "Kelkar Committee",
+      "Tax Reforms Committee (Chelliah Committee)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Raja Chelliah Committee recommended broadening the tax base, moderating high marginal income/corporate tax rates, lowering peak customs duties, and moving toward VAT."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which 1993 committee laid the blueprint for liberalizing India's insurance sector and led to the creation of IRDAI?",
+    "options": [
+      "R.N. Malhotra Committee",
+      "Rangarajan Committee on Disinvestment",
+      "Urjit Patel Committee",
+      "Sarkaria Commission"
+    ],
+    "correctIndex": 0,
+    "explanation": "The R.N. Malhotra Committee (1993) recommended ending LIC/GIC monopolies, admitting private and foreign insurers, and creating an independent regulator (IRDAI)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Under the 1991 New Industrial Policy, the number of industries exclusively reserved for the public sector was reduced from 17 to how many initially?",
+    "options": [
+      "3",
+      "8",
+      "12",
+      "5"
+    ],
+    "correctIndex": 1,
+    "explanation": "De-reservation slashed the public-sector monopoly list from 17 industries (IPR 1956) down to 8 in 1991, and later mainly to atomic energy and railway operations."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which department under the Ministry of Finance manages the Central Government's disinvestment and strategic sale programme today?",
+    "options": [
+      "DEA (Department of Economic Affairs)",
+      "DFS (Department of Financial Services)",
+      "DIPAM (Department of Investment and Public Asset Management)",
+      "DPE (Department of Public Enterprises)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Originally the Department of Disinvestment, it was renamed DIPAM in 2016 to manage both equity disinvestment and broader public asset monetization."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which body was abolished in May 1992 so Indian companies could freely price their equity issues in the primary market under SEBI's disclosure-based regime?",
+    "options": [
+      "Controller of Capital Issues (CCI)",
+      "Board for Industrial and Financial Reconstruction (BIFR)",
+      "Company Law Board",
+      "Tariff Commission"
+    ],
+    "correctIndex": 0,
+    "explanation": "Repealing the Capital Issues (Control) Act, 1947 abolished the CCI, ending government micromanagement of IPO pricing and volumes."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "To qualify for 'Maharatna' status, a Central Public Sector Enterprise (CPSE) must first hold Navratna status and achieve an average annual net profit (over 3 years) exceeding:",
+    "options": [
+      "₹1,000 crore",
+      "₹2,500 crore",
+      "₹5,000 crore",
+      "₹15,000 crore"
+    ],
+    "correctIndex": 2,
+    "explanation": "Maharatna criteria require >₹25,000 crore turnover, >₹15,000 crore net worth, and >₹5,000 crore net profit after tax averaged over the preceding three years."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What did the IMF and World Bank distinguish as 'Macroeconomic Stabilization' versus 'Structural Reforms' in India's 1991 reform package?",
+    "options": [
+      "Stabilization = short-term BoP/inflation control; Structural = long-term supply-side deregulation",
+      "Stabilization = privatization of railways; Structural = devaluing gold",
+      "Stabilization = GST rollout; Structural = farm loan waivers",
+      "Stabilization = increasing tariffs; Structural = fixing repo rates"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stabilization policies (fiscal tightening, devaluation, liquidity control) address immediate imbalances, while structural reforms (de-licensing, trade/FDI opening) raise long-run efficiency."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Which 1997 committee chaired by Abid Hussain recommended abolishing product 'reservation' exclusively for Small-Scale Industries (SSIs) and shifting to promotional support?",
+    "options": [
+      "Karve Committee",
+      "Abid Hussain Committee",
+      "Nariman Committee",
+      "Kelkar Task Force"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Abid Hussain Committee argued that SSI reservation stunted scale economies and export competitiveness, advocating phased de-reservation and credit/technology support."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Which 1993 committee recommended that the government retain 51% equity in strategic PSEs while divesting up to 74% (or even 100%) in non-strategic sectors?",
+    "options": [
+      "P.J. Nayak Committee",
+      "S.S. Tarapore Committee",
+      "C. Rangarajan Committee on Disinvestment",
+      "Arjun Sengupta Committee"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Rangarajan Committee on Disinvestment (1993) proposed target ceilings for public sector divestment and recommended autonomous board oversight."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Which external shock in 1990–91 sharply widened India's oil import bill and squeezed remittance inflows from West Asia just before the BoP crisis?",
+    "options": [
+      "Asian Financial Crisis",
+      "Dissolution of the Bretton Woods system",
+      "Oil embargo of 1973",
+      "First Gulf War (Iraq's invasion of Kuwait)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Iraq's August 1990 invasion of Kuwait spiked global crude oil prices and forced the evacuation of over 100,000 Indian workers, hitting both imports and remittances."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which pre-independence leader made the first systematic poverty line estimate in India using a 'jail cost of living' approach in *Poverty and Un-British Rule in India*?",
+    "options": [
+      "Dadabhai Naoroji",
+      "Gopal Krishna Gokhale",
+      "Bal Gangadhar Tilak",
+      "R.C. Dutt"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dadabhai Naoroji used prisoner dietary costs adjusted for children's consumption to estimate the first Indian poverty line between ₹16 and ₹35 per capita per year."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "What daily calorie intake norms were recommended by the Y.K. Alagh Task Force (1979) for rural and urban areas respectively?",
+    "options": [
+      "2100 kcal rural and 2400 kcal urban",
+      "2400 kcal rural and 2100 kcal urban",
+      "2250 kcal uniform for both rural and urban",
+      "2800 kcal rural and 2200 kcal urban"
+    ],
+    "correctIndex": 1,
+    "explanation": "Assuming heavier manual labour in villages, the Alagh Task Force set 2400 kcal/person/day for rural areas and 2100 kcal/person/day for urban areas."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "In poverty economics, what does the 'Headcount Ratio' (HCR) measure?",
+    "options": [
+      "Total income shortfall required to lift the poor above the poverty line",
+      "The percentage of a country's population living below the poverty line",
+      "Average lifespan of households in the bottom wealth quintile",
+      "Number of districts lacking primary health centres"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Headcount Ratio expresses the incidence of poverty simply as the number of poor divided by total population."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "What is the key conceptual difference between 'absolute poverty' and 'relative poverty'?",
+    "options": [
+      "Absolute poverty tracks deprivation against a fixed minimum subsistence threshold; relative poverty compares households to society's average income",
+      "Relative poverty applies only to rural farming households",
+      "Absolute poverty ignores food consumption completely",
+      "Relative poverty counts only people with zero assets"
+    ],
+    "correctIndex": 0,
+    "explanation": "Absolute poverty reflects inability to meet basic needs regardless of peers, whereas relative poverty measures inequality relative to prevailing median or mean standards."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which two organizations jointly compute and publish the Global Multidimensional Poverty Index (MPI)?",
+    "options": [
+      "IMF and World Bank",
+      "WHO and ILO",
+      "UNDP and Oxford Poverty and Human Development Initiative (OPHI)",
+      "OECD and WTO"
+    ],
+    "correctIndex": 2,
+    "explanation": "Since 2010, the Global MPI has been published jointly by UNDP and OPHI across three dimensions (health, education, living standards) and 10 indicators."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "In June 2025, the World Bank updated its global Extreme Poverty Line (using 2021 PPPs) from $2.15 per day to:",
+    "options": [
+      "$2.50 per day",
+      "$3.65 per day",
+      "$4.20 per day",
+      "$3.00 per day"
+    ],
+    "correctIndex": 3,
+    "explanation": "Transitioning to 2021 Purchasing Power Parities in June 2025, the World Bank revised the extreme poverty line to $3.00/day (and $4.20 / $8.30 for lower-/upper-middle-income economies)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which poverty estimation committee (1993) recommended constructing state-specific poverty lines updated using CPI-AL for rural areas and CPI-IW for urban areas?",
+    "options": [
+      "Lakdawala Expert Group",
+      "Alagh Task Force",
+      "Dandekar–Rath Committee",
+      "Rangarajan Committee"
+    ],
+    "correctIndex": 0,
+    "explanation": "The D.T. Lakdawala Committee rejected uniform national adjustments and tied state-specific poverty lines to Consumer Price Index for Agricultural Labourers (rural) and Industrial Workers (urban)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Using the Tendulkar Committee methodology, what was India's estimated all-India poverty ratio for 2011–12?",
+    "options": [
+      "37.2%",
+      "21.9%",
+      "29.5%",
+      "14.8%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under the Tendulkar methodology (Rs 27.2 rural / Rs 33.3 urban per day at 2011-12 prices), 21.9% of Indians lived below the poverty line; Rangarajan estimated 29.5%."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which two extra indicators does India's National Multidimensional Poverty Index (MPI) include beyond the Global MPI's 10 indicators?",
+    "options": [
+      "Smartphone ownership and broadband speed",
+      "Life insurance coverage and crop yield",
+      "Maternal health and bank account",
+      "Solar lighting and paved highways"
+    ],
+    "correctIndex": 2,
+    "explanation": "India's National MPI tracks 12 indicators across the same 3 equally weighted dimensions, adding Maternal Health (under Health) and Bank Account (under Living Standards)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which 1971 study by V.M. Dandekar and Nilakantha Rath pioneered the use of NSS consumption expenditure data with a uniform 2,250 kcal/day benchmark across rural and urban India?",
+    "options": [
+      "Planning for the Poor",
+      "Growth and Social Exclusion",
+      "Rural Welfare in India",
+      "Poverty in India"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dandekar and Rath's 'Poverty in India' (1971) laid the empirical foundation for calorie-linked poverty lines using National Sample Survey household expenditure data."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What per capita daily expenditure thresholds (at 2011–12 prices) did the C. Rangarajan Committee (2014) recommend as India's poverty lines?",
+    "options": [
+      "₹32 rural and ₹47 urban",
+      "₹27.2 rural and ₹33.3 urban",
+      "₹50 rural and ₹75 urban",
+      "₹20 rural and ₹28 urban"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Rangarajan panel set monthly thresholds of ₹972 rural (~₹32/day) and ₹1,407 urban (~₹47/day), raising the 2011–12 poverty estimate to 29.5%."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which major household survey replaced the earlier quinquennial Consumer Expenditure Survey (CES) in India, with 2022–23 and 2023–24 factsheets released by MoSPI/NSO?",
+    "options": [
+      "Annual Survey of Industries (ASI)",
+      "Household Consumption Expenditure Survey (HCES)",
+      "All-India Debt and Investment Survey",
+      "National Family Health Survey (NFHS)"
+    ],
+    "correctIndex": 1,
+    "explanation": "HCES gathers detailed Monthly Per Capita Consumption Expenditure (MPCE) data to assess inequality, poverty, and updated CPI weighting baskets."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "How does the 'Modified Mixed Recall Period' (MMRP) adopted by the Rangarajan Committee differ from 'Mixed Recall Period' (MRP)?",
+    "options": [
+      "MMRP uses a 7-day recall for perishable food items (edible oil, meat, fish, vegetables, fruits), 30-day for cereals/fuel, and 365-day for five non-food items",
+      "MMRP tracks spending over a single 24-hour window for all goods",
+      "MMRP uses a uniform 365-day recall for every household expense",
+      "MMRP excludes all durable goods from household surveys"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike MRP (30 days for food, 365 days for 5 rare non-food items), MMRP adds a shorter 7-day recall for frequently bought perishables to cut memory bias."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "In the Foster–Greer–Thorbecke (FGT) class of poverty measures, what does setting the poverty-aversion parameter α = 2 calculate?",
+    "options": [
+      "Headcount Ratio (incidence)",
+      "Poverty Gap Ratio (depth)",
+      "Squared Poverty Gap (severity / inequality among the poor)",
+      "Gini Coefficient of total population"
+    ],
+    "correctIndex": 2,
+    "explanation": "FGT gives Headcount Ratio at α = 0, Poverty Gap at α = 1, and Squared Poverty Gap at α = 2, placing heavier weight on the poorest of the poor."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "In the Global Multidimensional Poverty Index (MPI), a household is officially classified as 'multidimensionally poor' if its weighted deprivation score equals or exceeds:",
+    "options": [
+      "1/5 (20%)",
+      "1/2 (50%)",
+      "1/4 (25%)",
+      "1/3 (33.3%)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Alkire–Foster methodology, deprivation in at least one-third (33.3%) of weighted indicators qualifies as multidimensionally poor; 50%+ denotes severe poverty."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What key nutritional refinement did the Rangarajan Committee introduce compared with the earlier Alagh calorie-only benchmark?",
+    "options": [
+      "Requiring separate daily minimums for calories, proteins, AND fats",
+      "Measuring strictly vitamin D intake in rural zones",
+      "Eliminating all food requirements in favour of housing area",
+      "Setting higher calorie norms for urban desk workers than farm labourers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Drawing on ICMR guidelines, Rangarajan anchored its food basket to normative calorie, protein, and fat requirements alongside essential non-food outlays."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Which single composite index, introduced by Amartya Sen in 1976, incorporates incidence, depth, AND inequality among the poor (using the Gini coefficient of the poor)?",
+    "options": [
+      "Palma Ratio",
+      "Sen Index of Poverty",
+      "Theil Entropy Index",
+      "Lorenz Spread"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Sen Index combines H (headcount), I (income gap), and G_p (Gini among the poor) to satisfy transfer sensitivity axioms missing in the simple headcount ratio."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What is the 'poverty line cut-off' problem often highlighted about India's Tendulkar Committee transition from URP to MRP data?",
+    "options": [
+      "MRP only sampled metropolitan cities with over 10 million residents",
+      "Tendulkar lowered the rural poverty line below Rs 5 per day",
+      "Tendulkar abandoned the uniform 2400/2100 calorie anchor and adopted the urban poverty-line basket for both rural and urban India",
+      "MRP banned collecting health and education expenditures"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tendulkar moved away from calorie anchors, adopted the urban poverty-line basket (PLB) across rural areas too, and explicitly factored in private health and education costs."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Unemployment occurring because agricultural labourers lack work during off-harvest months of the year is called:",
+    "options": [
+      "Cyclical unemployment",
+      "Seasonal unemployment",
+      "Educated unemployment",
+      "Technological unemployment"
+    ],
+    "correctIndex": 1,
+    "explanation": "Seasonal unemployment arises predictably when labour demand dips during off-peak seasons in agriculture, tourism, or construction."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "What type of unemployment rises sharply across an economy during a recession due to inadequate aggregate demand?",
+    "options": [
+      "Frictional unemployment",
+      "Disguised unemployment",
+      "Cyclical unemployment",
+      "Seasonal unemployment"
+    ],
+    "correctIndex": 2,
+    "explanation": "Keynesian or cyclical unemployment mirrors the business cycle: firms lay off workers when economy-wide spending drops."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "How is the 'Unemployment Rate' (UR) mathematically defined in standard labour surveys like India's PLFS?",
+    "options": [
+      "(Unemployed persons ÷ Total Labour Force) × 100",
+      "(Unemployed persons ÷ Total Population) × 100",
+      "(Working persons ÷ Total Labour Force) × 100",
+      "(Inactive adults ÷ Working-age Population) × 100"
+    ],
+    "correctIndex": 0,
+    "explanation": "The denominator of UR is the Labour Force (employed + actively seeking work), excluding students, homemakers, and retirees outside the labour force."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "What does 'LFPR' stand for in India's Periodic Labour Force Survey (PLFS)?",
+    "options": [
+      "Local Fiscal Performance Rating",
+      "Labour Force Poverty Ratio",
+      "Long-term Factor Productivity Rate",
+      "Labour Force Participation Rate"
+    ],
+    "correctIndex": 3,
+    "explanation": "LFPR measures the percentage of persons in the population (commonly aged 15+) who are either working or actively seeking/available for work."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Under India's MGNREGA (enacted 2005), how many days of guaranteed unskilled wage employment per financial year are promised to each eligible rural household?",
+    "options": [
+      "60 days",
+      "100 days",
+      "150 days",
+      "180 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "MGNREGA provides a legal guarantee of at least 100 days of unskilled manual work annually per rural household whose adult members volunteer (with extra days in notified drought/forest areas)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "In which year did the National Sample Survey Office (NSSO/NSO) launch India's Periodic Labour Force Survey (PLFS)?",
+    "options": [
+      "2014",
+      "2015",
+      "2017",
+      "2020"
+    ],
+    "correctIndex": 2,
+    "explanation": "Launched in April 2017 following the Amitabh Kundu Committee's recommendation, PLFS replaced the older five-yearly Employment and Unemployment Surveys."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "In PLFS terminology, what is the reference period for 'Current Weekly Status' (CWS)?",
+    "options": [
+      "Last 7 days preceding the date of survey",
+      "Last 30 days preceding the date of survey",
+      "Last 365 days preceding the date of survey",
+      "Last 24 hours only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under CWS, a person is considered employed if they worked at least one hour on at least one day during the preceding 7 days."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What major high-frequency enhancement did MoSPI introduce to the PLFS starting January 2025 (with inaugural bulletin for April 2025)?",
+    "options": [
+      "Replacing household interviews with income-tax filings only",
+      "Publishing Monthly Bulletins covering both rural and urban areas on a CWS basis",
+      "Eliminating female LFPR tracking from national tables",
+      "Moving the survey back to a 5-year cycle"
+    ],
+    "correctIndex": 1,
+    "explanation": "From 2025 onward, MoSPI revamped PLFS sampling to release monthly CWS estimates covering both rural and urban India, instead of urban-only quarterly snapshots."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What is a 'discouraged worker' in labour-market statistics?",
+    "options": [
+      "A worker penalized for missing factory shifts",
+      "An employed graduate paid below minimum wage",
+      "A jobless person who stops actively looking for work because they believe no jobs are available",
+      "A gig-economy driver working across two apps simultaneously"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because discouraged workers stop searching, they exit the labour force—meaning the headline unemployment rate can look artificially lower during prolonged slumps."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What does 'Jobless Growth' describe in a developing economy?",
+    "options": [
+      "High unemployment accompanied by negative GDP growth",
+      "Fast expansion in rural employment paired with zero GDP growth",
+      "Equal growth in wages across agriculture and software sectors",
+      "Rapid real GDP expansion accompanied by stagnant or sluggish formal employment creation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jobless growth arises when output expands mainly through capital-intensive or high-productivity sectors that absorb relatively few additional workers."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What does the 'Worker Population Ratio' (WPR) directly measure?",
+    "options": [
+      "Percentage of employed persons in the total population",
+      "Number of migrants working overseas per 1,000 citizens",
+      "Share of workers employed exclusively in manufacturing",
+      "Ratio of male workers to female workers"
+    ],
+    "correctIndex": 0,
+    "explanation": "WPR equals (employed persons ÷ total population) × 100, and mathematically equals LFPR × (1 − Unemployment Rate)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which Indian unemployment metric—measured in older NSSO surveys in person-days—captures both open joblessness and short-term underemployment, though discontinued in PLFS?",
+    "options": [
+      "Usual Principal Status (PS)",
+      "Usual Subsidiary Status (SS)",
+      "Current Daily Status (CDS)",
+      "Labour Participation Index (LPI)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Current Daily Status tracked activity intensity for each half-day over the 7-day reference week, making it the most sensitive measure of underemployment."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What does the 'Beveridge Curve' plot to diagnose labour-market matching efficiency?",
+    "options": [
+      "Inflation rate against money supply growth",
+      "Job vacancy rate against the unemployment rate",
+      "Corporate tax rate against FDI inflows",
+      "Productivity against average worker age"
+    ],
+    "correctIndex": 1,
+    "explanation": "The downward-sloping Beveridge Curve links higher vacancies with lower unemployment; an outward shift indicates deteriorating skill/job matching efficiency."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "In macroeconomics, what is 'NAIRU'?",
+    "options": [
+      "National Agricultural Index for Rural Unemployment",
+      "Net Average Income of Rural Underemployed",
+      "Non-Accelerating Inflation Rate of Unemployment",
+      "Normal Annual Industrial Replacement of Units"
+    ],
+    "correctIndex": 2,
+    "explanation": "NAIRU is the lowest unemployment rate consistent with stable inflation; pushing unemployment below it tends to trigger rising wage-price inflation."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What does 'hysteresis' imply in unemployment theory?",
+    "options": [
+      "Temporary high unemployment can permanently raise the natural rate via skill erosion and discouragement",
+      "Every worker automatically switches sectors within 30 days",
+      "Rising real wages eliminate all structural unemployment immediately",
+      "Inflation permanently stays at zero during recessions"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hysteresis explains 'scarring': prolonged joblessness causes skills to atrophy and firms to view long-term unemployed applicants unfavourably, lifting equilibrium unemployment."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "According to 'Efficiency Wage Theory', why might firms voluntarily pay wages above the market-clearing level even when unemployment exists?",
+    "options": [
+      "To increase their corporate income tax liability",
+      "To reduce employee turnover, deter shirking, and boost worker productivity",
+      "Because central banks set private corporate wage floors",
+      "To force rivals to hire fewer skilled engineers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Paying above-equilibrium wages raises the cost of losing a job, reducing absenteeism and turnover while improving morale and effort—leaving involuntary unemployment persistent."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "On a Lorenz Curve diagram, what does the 45-degree diagonal line starting from the origin represent?",
+    "options": [
+      "Perfect income inequality",
+      "Zero economic growth",
+      "Perfect income equality",
+      "Maximum tax collection"
+    ],
+    "correctIndex": 2,
+    "explanation": "Along the 45-degree line of equality, any X% of the population earns exactly X% of total income; the further the Lorenz Curve bows away, the higher the inequality."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "A Gini coefficient value of 1 (or 100%) denotes:",
+    "options": [
+      "Perfect income inequality, where one individual holds all income",
+      "Perfect income equality across every household",
+      "Zero inflation with full employment",
+      "Balanced fiscal revenue and spending"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Gini coefficient spans 0 (perfect equality) to 1 (extreme inequality where a single person captures 100% of income)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which four specific indicators are combined inside the UNDP's Human Development Index (HDI)?",
+    "options": [
+      "Infant mortality, GDP growth, literacy, and inflation",
+      "Life expectancy at birth, Expected Years of Schooling, Mean Years of Schooling, and GNI per capita (PPP)",
+      "Access to internet, unemployment rate, CO2 emissions, and savings rate",
+      "Poverty headcount, calorie intake, maternal mortality, and Gini coefficient"
+    ],
+    "correctIndex": 1,
+    "explanation": "HDI evaluates health via life expectancy at birth, education via mean and expected years of schooling, and standard of living via GNI per capita in PPP dollars."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which Himalayan nation famously pioneered 'Gross National Happiness' (GNH) as a holistic alternative to GDP?",
+    "options": [
+      "Nepal",
+      "Tibet",
+      "Laos",
+      "Bhutan"
+    ],
+    "correctIndex": 3,
+    "explanation": "King Jigme Singye Wangchuck of Bhutan coined Gross National Happiness in the 1970s to balance material progress with cultural, environmental, and psychological well-being."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Who developed the 'Capability Approach' to human development and welfare economics, arguing development is the expansion of real human freedoms?",
+    "options": [
+      "Milton Friedman",
+      "Amartya Sen",
+      "Paul Krugman",
+      "Jagdish Bhagwati"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nobel laureate Amartya Sen shifted development thinking from income alone to 'capabilities'—what people are actually able to do and be."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "In a Lorenz Curve graph where A is the area between the 45° line and the Lorenz Curve, and B is the area beneath the Lorenz Curve, the Gini coefficient equals:",
+    "options": [
+      "B ÷ A",
+      "A ÷ B",
+      "A ÷ (A + B)",
+      "(A − B) ÷ (A + B)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because the triangle beneath the 45° line has area (A + B) = 0.5, the Gini coefficient is simply the ratio A / (A + B)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "How is the 'Palma Ratio' defined as an inequality indicator?",
+    "options": [
+      "Income share of the richest 10% divided by the income share of the poorest 40%",
+      "Income share of the richest 1% divided by total GDP",
+      "Median income divided by the national poverty line",
+      "Urban average income minus rural average income"
+    ],
+    "correctIndex": 0,
+    "explanation": "Proposed by José Gabriel Palma, the ratio spotlights the tails of the income distribution because the middle 50% tends to hold a stable share across countries."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Starting in 2010, the UNDP switched the aggregation formula for the Human Development Index (HDI) from an arithmetic mean to a:",
+    "options": [
+      "Weighted harmonic mean",
+      "Median score",
+      "Mode of regional scores",
+      "Geometric mean"
+    ],
+    "correctIndex": 3,
+    "explanation": "Switching to a geometric mean reduces perfect substitutability across dimensions, so exceptionally high income cannot fully mask poor health or schooling."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What does the 'Environmental Kuznets Curve' (EKC) hypothesize about pollution as per capita income grows?",
+    "options": [
+      "Environmental degradation rises indefinitely with GDP growth",
+      "Degradation initially rises during early industrialization, then declines after income crosses a turning point",
+      "Rich nations always generate higher air pollution per dollar than poor ones",
+      "Pollution falls only when population declines to zero"
+    ],
+    "correctIndex": 1,
+    "explanation": "The EKC mirrors Kuznets's inverted-U shape: clean technology, stricter regulation, and service-sector shifts reduce certain local pollutants at higher income levels."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which three indicators formed the 'Physical Quality of Life Index' (PQLI) developed by Morris David Morris in the 1970s?",
+    "options": [
+      "GDP per capita, inflation, and unemployment",
+      "Literacy, calorie intake, and electricity access",
+      "Infant mortality rate, life expectancy at age 1, and basic literacy rate",
+      "Gini index, school enrolment, and life expectancy at birth"
+    ],
+    "correctIndex": 2,
+    "explanation": "Before HDI existed, PQLI combined Infant Mortality Rate, Life Expectancy at age one, and basic literacy on a 0–100 scale, excluding income."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "In the UNDP's suite of composite reports, what does the 'Inequality-Adjusted HDI' (IHDI) measure?",
+    "options": [
+      "The actual level of human development accounting for inequality across health, education, and income",
+      "Only the HDI score of the richest 20% of citizens",
+      "Pure income inequality excluding education and health",
+      "Gender pay gap inside manufacturing firms"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under perfect equality, IHDI equals HDI; the percentage gap between HDI and IHDI represents the 'loss' in human development caused by inequality."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "In *Capital in the Twenty-First Century* (2013), economist Thomas Piketty argues wealth inequality tends to widen steadily whenever:",
+    "options": [
+      "g > r (economic growth exceeds return on capital)",
+      "r > g (the net rate of return on capital exceeds the economic growth rate)",
+      "Inflation exceeds nominal interest rates",
+      "Import tariffs exceed corporate tax rates"
+    ],
+    "correctIndex": 1,
+    "explanation": "Piketty's central relation r > g suggests inherited wealth compounds faster than labour incomes and overall output, concentrating wealth over generations."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What key limitation of the Gini coefficient explains why economists often supplement it with the Theil Index or Atkinson Index?",
+    "options": [
+      "Two very different income distributions (Lorenz Curves that cross) can yield the exact same Gini value",
+      "The Gini coefficient cannot be computed for populations over 1 million",
+      "The Gini coefficient always rises when every citizen's income doubles equally",
+      "Gini can only be calculated for wealth, never for income or consumption"
+    ],
+    "correctIndex": 0,
+    "explanation": "Crossing Lorenz Curves can share identical areas under the equality line, hiding whether inequality sits at the top or bottom; Theil is also cleanly decomposable across subgroups."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Which inequality measure incorporates an explicit societal 'inequality aversion parameter' (ε) measuring how much welfare society is willing to trade for greater equality?",
+    "options": [
+      "Kuznets Ratio",
+      "Hoover Index",
+      "Atkinson Index",
+      "Pareto Ratio"
+    ],
+    "correctIndex": 2,
+    "explanation": "Anthony Atkinson's welfare-based index varies ε from 0 (indifference to distribution) to higher values reflecting stronger concern for low-income households."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Which three dimensions make up the UNDP's Gender Inequality Index (GII), where a score of 0 means full equality between men and women?",
+    "options": [
+      "GDP share, corporate boards, and military service",
+      "Infant nutrition, home ownership, and tax contribution",
+      "Digital literacy, pension coverage, and voting turnout",
+      "Reproductive health, empowerment, and labour market participation"
+    ],
+    "correctIndex": 3,
+    "explanation": "GII combines maternal mortality and adolescent birth rates (reproductive health), parliamentary seats and secondary schooling (empowerment), and female vs male LFPR."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "In HDI calculation, what maximum goalpost is used for Gross National Income (GNI) per capita (2017/2021 PPP) when normalizing the logarithmic income dimension?",
+    "options": [
+      "$75,000",
+      "$40,000",
+      "$100,000",
+      "$150,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "UNDP sets goalposts of $100 minimum and $75,000 maximum (natural log scale) for GNI per capita so diminishing marginal returns to income are captured."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which high-level body gives the FINAL official approval to Minimum Support Prices (MSP) in India after considering CACP recommendations?",
+    "options": [
+      "Ministry of Rural Development",
+      "Cabinet Committee on Economic Affairs (CCEA)",
+      "Food Corporation of India (FCI)",
+      "Reserve Bank of India (RBI)"
+    ],
+    "correctIndex": 1,
+    "explanation": "CACP submits price policy recommendations, and the Cabinet Committee on Economic Affairs (chaired by the Prime Minister) takes the final decision on MSPs."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Under the National Food Security Act (NFSA), 2013, how much subsidized foodgrain is each Priority Household (PHH) beneficiary entitled to per month?",
+    "options": [
+      "5 kg per person per month",
+      "10 kg per person per month",
+      "25 kg per family per month",
+      "35 kg per person per month"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under NFSA, Priority Households receive 5 kg per person per month, while the poorest Antyodaya Anna Yojana (AAY) households get 35 kg per family per month."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Which statutory corporation, established in 1965, handles central procurement, storage, and inter-state distribution of foodgrains in India?",
+    "options": [
+      "NABARD",
+      "NAFED",
+      "APEDA",
+      "Food Corporation of India (FCI)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Set up under the Food Corporations Act, 1964 (commencing operations in January 1965), FCI executes price-support procurement and maintains India's central buffer stocks."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Who is hailed as the 'Father of the White Revolution' (Operation Flood) in India's dairy sector?",
+    "options": [
+      "M.S. Swaminathan",
+      "Verghese Kurien",
+      "Hiralal Chaudhuri",
+      "Sam Pitroda"
+    ],
+    "correctIndex": 1,
+    "explanation": "Verghese Kurien spearheaded Amul and the National Dairy Development Board's Operation Flood (1970), transforming India into the world's largest milk producer."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Under the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) scheme, what annual direct income support is transferred to eligible landholding farmer families?",
+    "options": [
+      "₹4,000 in two instalments",
+      "₹12,000 in four instalments",
+      "₹6,000 in three equal instalments",
+      "₹9,000 in three equal instalments"
+    ],
+    "correctIndex": 2,
+    "explanation": "PM-KISAN provides ₹6,000 per year directly into farmers' bank accounts in three four-monthly instalments of ₹2,000 each."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "In India's agricultural 'colour revolutions', what does the 'Yellow Revolution' specifically refer to?",
+    "options": [
+      "Oilseeds production",
+      "Fisheries and aquaculture",
+      "Poultry and egg output",
+      "Potato production"
+    ],
+    "correctIndex": 0,
+    "explanation": "Yellow Revolution boosted oilseeds (led by Sam Pitroda); Blue stands for fisheries, Silver for eggs, Golden for horticulture/honey, and Round for potatoes."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "Under the Pradhan Mantri Fasal Bima Yojana (PMFBY), what maximum uniform premium rate do farmers pay for Kharif foodgrain and oilseed crops?",
+    "options": [
+      "1.5% of sum insured",
+      "5.0% of sum insured",
+      "3.5% of sum insured",
+      "2.0% of sum insured"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under PMFBY, farmers pay capped premiums of 2% for Kharif crops, 1.5% for Rabi crops, and 5% for annual commercial/horticultural crops, with governments subsidizing the balance."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "easy",
+    "questionText": "What does 'e-NAM' stand for in Indian agricultural marketing reforms?",
+    "options": [
+      "Essential Nutrition Allocation Mission",
+      "Electronic National Agriculture Market",
+      "Export Network for Agricultural Machinery",
+      "Enhanced National Aquaculture Model"
+    ],
+    "correctIndex": 1,
+    "explanation": "Launched in April 2016, e-NAM is a pan-India electronic trading portal networking existing APMC mandis into a unified national market for agricultural commodities."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "How do India's mandated MSP crops break down across cropping seasons (excluding sugarcane's FRP)?",
+    "options": [
+      "14 Kharif, 6 Rabi, and 2 commercial crops",
+      "10 Kharif, 10 Rabi, and 2 commercial crops",
+      "12 Kharif, 8 Rabi, and 4 commercial crops",
+      "16 Kharif, 4 Rabi, and 2 commercial crops"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Centre announces MSP for 22 mandated crops: 14 Kharif, 6 Rabi, and 2 commercial crops (copra and raw jute), alongside FRP for sugarcane (plus toria/de-husked coconut derived)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "In CACP cost-of-production formulas, what exactly is included in 'A2 + FL'?",
+    "options": [
+      "Only hired machine charges and land tax",
+      "Actual paid-out costs (seeds, fertilizers, hired labour, fuel, leased-in land rent) plus imputed value of unpaid family labour",
+      "Total retail market price minus state GST",
+      "Paid-out costs plus imputed interest on owned land and fixed capital"
+    ],
+    "correctIndex": 1,
+    "explanation": "A2 captures all out-of-pocket expenses, FL adds imputed unpaid family labour, and C2 further adds imputed rent on owned land and interest on owned capital."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What did the National Commission on Farmers (chaired by M.S. Swaminathan) recommend as the benchmark formula for fixing MSP?",
+    "options": [
+      "A2 + 25%",
+      "A2 + FL + 50%",
+      "C2 + 50%",
+      "Global market price + 10%"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Swaminathan Commission (2006) proposed setting MSP at least 50% above the comprehensive C2 cost of production (whereas current government policy benchmarks 1.5× A2+FL)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "In which year was India's Agricultural Prices Commission (APC) established, and when was it renamed the Commission for Agricultural Costs and Prices (CACP)?",
+    "options": [
+      "Established 1955; renamed 1975",
+      "Established 1972; renamed 1991",
+      "Established 1980; renamed 2000",
+      "Established 1965; renamed 1985"
+    ],
+    "correctIndex": 3,
+    "explanation": "APC was created in January 1965 to advise on foodgrain incentives and was renamed CACP in 1985 to reflect its broader cost-and-price mandate."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Under the National Food Security Act (NFSA), 2013, who is legally designated as the 'head of the household' for issuing ration cards?",
+    "options": [
+      "The eldest woman aged 18 years or above",
+      "The eldest earning male member",
+      "The local Gram Panchayat sarpanch",
+      "The youngest adult literacy holder"
+    ],
+    "correctIndex": 0,
+    "explanation": "NFSA empowers women by mandating that the eldest woman in the household (aged 18+) be designated head of the household for ration-card purposes."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which 2000 initiative introduced under India's Targeted Public Distribution System (TPDS) specifically serves the poorest 2.5 crore families with 35 kg of foodgrains monthly?",
+    "options": [
+      "Revamped PDS (RPDS)",
+      "Antyodaya Anna Yojana (AAY)",
+      "Mid-Day Meal Scheme",
+      "Annapurna Scheme"
+    ],
+    "correctIndex": 1,
+    "explanation": "Launched in December 2000, Antyodaya Anna Yojana targeted the 'poorest of the poor' inside BPL lists, offering grain at heavily subsidized rates (₹3 rice / ₹2 wheat)."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "What is the 'Open Market Sale Scheme' (OMSS) operated by the Food Corporation of India?",
+    "options": [
+      "Exporting excess buffer stocks to neighbouring countries at zero cost",
+      "Buying vegetables directly from urban supermarkets",
+      "Selling surplus wheat and rice via e-auctions at predetermined prices to cool domestic retail inflation",
+      "Allowing foreign retailers to lease government silos"
+    ],
+    "correctIndex": 2,
+    "explanation": "Through OMSS (Domestic), FCI releases surplus wheat and rice into the open market during lean seasons or price spikes to enhance supply and stabilize prices."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "medium",
+    "questionText": "Which committee recommended the 1998 launch of the Kisan Credit Card (KCC) scheme to give farmers hassle-free short-term crop credit?",
+    "options": [
+      "B. Sivaraman Committee",
+      "Shanta Kumar Committee",
+      "Ashok Dalwai Committee",
+      "R.V. Gupta Committee"
+    ],
+    "correctIndex": 3,
+    "explanation": "Introduced in 1998 on the R.V. Gupta Committee's recommendation, KCC provides revolving credit for inputs, post-harvest needs, and allied activities."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What is the legal status of Minimum Support Price (MSP) announcements for mandated crops in India?",
+    "options": [
+      "An executive policy announcement without a statutory guarantee compelling private buyers to pay MSP",
+      "Enforceable under the Essential Commodities Act with mandatory jail for private traders",
+      "A constitutional right guaranteed under Article 48",
+      "Binding only on private exporters, not on FCI"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike sugarcane's FRP (backed by the Sugarcane Control Order, 1966), general MSP is a non-statutory floor price supported via public procurement rather than criminal enforcement."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Which major 2015 high-level committee recommended restructuring FCI, shifting procurement toward eastern states, reducing NFSA coverage from ~67% to ~40%, and piloting Direct Benefit Transfers (DBT) for food subsidies?",
+    "options": [
+      "Abhijit Sen Committee",
+      "Shanta Kumar Committee",
+      "H.R. Khan Committee",
+      "Rangarajan Sugar Deregulation Committee"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Shanta Kumar Committee (2015) audited FCI's high economic cost and leakages, advocating decentralized procurement, end-to-end computerization, and DBT pilots."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "How does the Centre's 'Price Stabilization Fund' (PSF) differ from the 'Market Intervention Scheme' (MIS)?",
+    "options": [
+      "PSF covers only rice and wheat, while MIS covers sugarcane exclusively",
+      "PSF provides export subsidies to private mills, while MIS lends to foreign buyers",
+      "PSF buffers retail volatility in key agri-horticultural essentials (pulses, onion, potato, tomato), while MIS handles distress procurement of non-MSP perishables at state request",
+      "PSF is funded solely by the World Bank"
+    ],
+    "correctIndex": 2,
+    "explanation": "PSF builds strategic buffer stocks of volatile staples like pulses and TOP vegetables to curb consumer inflation; MIS protects growers of perishable non-MSP crops during gluts."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "What statutory instrument gave Fair and Remunerative Price (FRP) for sugarcane legal backing, obligating sugar mills to pay farmers within 14 days of delivery?",
+    "options": [
+      "Agricultural Produce Market Committee Act, 2003",
+      "Food Safety and Standards Act, 2006",
+      "National Food Security Act, 2013",
+      "Sugarcane (Control) Order, 1966 (under the Essential Commodities Act, 1955)"
+    ],
+    "correctIndex": 3,
+    "explanation": "FRP replaced the Statutory Minimum Price (SMP) in 2009 via amendment to the Sugarcane (Control) Order, 1966, making timely payment legally enforceable."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "Under the 'One Nation One Ration Card' (ONORC) scheme, how are migrant NFSA beneficiaries enabled to draw subsidized rations from any Fair Price Shop nationwide?",
+    "options": [
+      "Biometric/Aadhaar-authenticated portability via integrated electronic Point-of-Sale (ePoS) devices",
+      "Issuing physical passports to every rural household",
+      "Transferring land titles across state borders",
+      "Replacing Fair Price Shops exclusively with post offices"
+    ],
+    "correctIndex": 0,
+    "explanation": "ONORC leverages Aadhaar seeding and networked ePoS terminals (Annavitran/IM-PDS portals) so interstate migrants can lift entitlements anywhere in India."
+  },
+  {
+    "topicId": "eco-trade-plans",
+    "difficulty": "hard",
+    "questionText": "In FCI financial accounting, what are the three components that sum up to determine the 'Economic Cost of Foodgrains'?",
+    "options": [
+      "MSP, retail GST, and consumer subsidy",
+      "Pooled cost of grain, procurement incidentals, and distribution cost",
+      "Bank CRR, warehouse rent, and farmer crop insurance",
+      "Export tariff, mandi fee, and railway freight rebate"
+    ],
+    "correctIndex": 1,
+    "explanation": "The food subsidy bill largely equals the gap between FCI's Economic Cost (pooled MSP cost + procurement incidentals + distribution/storage costs) and the Central Issue Price (CIP)."
+  }
+]

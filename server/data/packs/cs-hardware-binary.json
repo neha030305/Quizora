@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which generation of computers first replaced vacuum tubes with transistors?",
+    "options": [
+      "Second generation",
+      "Third generation",
+      "Fourth generation",
+      "First generation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Second-generation computers (late 1950s–mid 1960s) used discrete transistors, making them smaller, faster, cooler, and far more reliable than vacuum-tube machines."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the main circuit board inside a desktop computer that connects the CPU, memory, and expansion cards?",
+    "options": [
+      "Motherboard",
+      "Optical drive",
+      "Heat sink",
+      "Power supply unit"
+    ],
+    "correctIndex": 0,
+    "explanation": "The motherboard (system board) houses the CPU socket, RAM slots, chipset, firmware chip, and buses connecting all internal components."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which component converts alternating current (AC) from a wall outlet into regulated direct current (DC) for PC components?",
+    "options": [
+      "Power Supply Unit (PSU)",
+      "Uninterruptible Power Supply (UPS)",
+      "Southbridge chipset",
+      "Voltage Regulator Module (VRM)"
+    ],
+    "correctIndex": 0,
+    "explanation": "The PSU converts mains AC voltage into stable +3.3V, +5V, and +12V DC rails used by the motherboard, drives, and graphics card."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which specialized expansion card is primarily designed to render 3D graphics and accelerate parallel compute workloads?",
+    "options": [
+      "Graphics Processing Unit (GPU)",
+      "Sound card",
+      "Network Interface Card (NIC)",
+      "RAID controller card"
+    ],
+    "correctIndex": 0,
+    "explanation": "GPUs contain thousands of small cores optimized for SIMD parallel rendering, video encoding, and machine-learning workloads."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What does the acronym CMOS stand for in PC hardware?",
+    "options": [
+      "Configurable Motherboard Output Slot",
+      "Central Memory Operating System",
+      "Clocked Magnetic Optical Storage",
+      "Complementary Metal-Oxide-Semiconductor"
+    ],
+    "correctIndex": 3,
+    "explanation": "CMOS is a low-power semiconductor technology used for integrated circuits and historically for the battery-backed RAM storing BIOS settings."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which standard motherboard form factor is larger than Micro-ATX and commonly used in full-size desktop towers?",
+    "options": [
+      "Nano-ITX",
+      "ATX",
+      "Pico-ITX",
+      "Mini-ITX"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard ATX measures 305 × 244 mm, providing more PCIe expansion slots and RAM slots than smaller Micro-ATX or Mini-ITX boards."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the purpose of thermal paste applied between a CPU heat spreader and a cooler?",
+    "options": [
+      "Electrically insulate the CPU pins from the motherboard",
+      "Fill microscopic air gaps to improve heat transfer",
+      "Lubricate the cooling fan bearings",
+      "Absorb static electricity during installation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because air is a poor thermal conductor, thermal paste displaces microscopic air pockets between metal surfaces to conduct heat efficiently into the heat sink."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "In modern PC motherboards, which high-speed point-to-point serial expansion bus replaced legacy PCI and AGP slots?",
+    "options": [
+      "VESA Local Bus",
+      "PCI Express (PCIe)",
+      "ISA",
+      "PS/2"
+    ],
+    "correctIndex": 1,
+    "explanation": "PCIe uses dedicated full-duplex serial lanes (×1, ×4, ×8, ×16) to deliver vastly higher bandwidth and lower latency than shared parallel PCI buses."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the approximate unidirectional bandwidth of a single PCIe 4.0 lane (×1)?",
+    "options": [
+      "About 250 MB/s",
+      "About 8 GB/s",
+      "About 500 MB/s",
+      "About 2 GB/s"
+    ],
+    "correctIndex": 3,
+    "explanation": "PCIe 4.0 operates at 16 GT/s with 128b/130b encoding, giving roughly 1.969 GB/s per lane in each direction (~32 GB/s for ×16)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Which component of a traditional motherboard chipset handled high-speed communication between the CPU, RAM, and graphics slot?",
+    "options": [
+      "Super I/O chip",
+      "Southbridge",
+      "Northbridge",
+      "Watchdog timer"
+    ],
+    "correctIndex": 2,
+    "explanation": "Historically, the Northbridge linked the CPU to RAM and AGP/PCIe graphics; modern CPUs integrate the memory controller and PCIe lanes directly on-die."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What distinguishes third-generation computers from second-generation computers?",
+    "options": [
+      "Microprocessors on a single chip",
+      "Magnetic drum memory",
+      "Vacuum tubes",
+      "Integrated circuits (ICs)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Third-generation systems (mid 1960s–1970s) packed multiple transistors onto silicon integrated circuits, dramatically improving density and cost."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Which voltage rail on a modern ATX power supply delivers the vast majority of power to the CPU and discrete GPU?",
+    "options": [
+      "-12 V",
+      "+3.3 V",
+      "+12 V",
+      "+5 V"
+    ],
+    "correctIndex": 2,
+    "explanation": "Modern CPUs, VRMs, and high-power GPUs draw almost all their wattage from the +12 V rail, while +3.3 V and +5 V supply logic and smaller peripherals."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What does TDP (Thermal Design Power) specify for a processor?",
+    "options": [
+      "Minimum idle power draw during deep sleep",
+      "Nominal voltage supplied to DDR memory slots",
+      "Maximum sustained heat output for cooler sizing",
+      "Total energy stored in the CMOS battery"
+    ],
+    "correctIndex": 2,
+    "explanation": "TDP guides cooling-solution design in watts; actual short-term boost power draw can temporarily exceed a CPU’s rated TDP."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Which motherboard connector supplies low-level hardware access for a discrete Trusted Platform Module (TPM) or case intrusion sensor?",
+    "options": [
+      "DIMM slot",
+      "M.2 Key-M slot",
+      "PCIe ×16 slot",
+      "Dedicated pin header"
+    ],
+    "correctIndex": 3,
+    "explanation": "Motherboards expose small pin headers for peripherals such as front-panel switches, USB ports, fans, LEDs, and discrete TPM modules."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What encoding scheme did PCIe 3.0 and PCIe 4.0 adopt to reduce overhead compared to PCIe 2.0’s 8b/10b encoding?",
+    "options": [
+      "64b/66b",
+      "128b/130b",
+      "Manchester encoding",
+      "4b/5b"
+    ],
+    "correctIndex": 1,
+    "explanation": "PCIe 3.0+ replaced 8b/10b (20% overhead) with 128b/130b scrambling and a 2-bit sync header, cutting framing overhead to about 1.5%."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In a CPU motherboard VRM (Voltage Regulator Module), what is the primary advantage of using multiple power phases?",
+    "options": [
+      "Increases the maximum size of addressable RAM",
+      "Converts serial PCIe lanes into parallel signals",
+      "Distributes current and heat while reducing output voltage ripple",
+      "Allows two CPUs to share one socket simultaneously"
+    ],
+    "correctIndex": 2,
+    "explanation": "Interleaved multi-phase buck converters share current across MOSFETs and inductors, lowering thermal stress and smoothing voltage transients for the CPU."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "Which line-encoding/signaling change did PCIe 6.0 introduce to double transfer rate to 64 GT/s without doubling the clock frequency?",
+    "options": [
+      "Tri-state TTL logic",
+      "PAM4 (4-level Pulse Amplitude Modulation)",
+      "NRZ (Non-Return-to-Zero) with 8b/10b",
+      "Differential Manchester signaling"
+    ],
+    "correctIndex": 1,
+    "explanation": "PCIe 6.0 moved from binary NRZ to PAM4, encoding 2 bits per symbol across four voltage levels, paired with low-latency FEC."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the phenomenon called \"bus contention\" in a shared parallel bus architecture?",
+    "options": [
+      "Bus clock drifts out of phase with the RTC",
+      "Memory module misses its 64 ms refresh window",
+      "Interrupt handler exceeds the timer quantum",
+      "Multiple devices drive the bus at the same time"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bus contention causes electrical conflicts when multiple drivers assert different logic levels on the same shared line, requiring arbitration or tri-state buffers."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which CPU register temporarily stores the actual instruction currently being decoded and executed?",
+    "options": [
+      "Instruction Register (IR)",
+      "Program Counter (PC)",
+      "Stack Pointer (SP)",
+      "Memory Address Register (MAR)"
+    ],
+    "correctIndex": 0,
+    "explanation": "After fetching from memory, the CPU places the instruction bits into the IR so the Control Unit can decode the opcode and operands."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which CPU register holds the data just read from memory or about to be written to memory?",
+    "options": [
+      "Memory Data Register (MDR)",
+      "Instruction Register (IR)",
+      "Memory Address Register (MAR)",
+      "Base Register (BR)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Also called the Memory Buffer Register (MBR), the MDR buffers data values traveling between the CPU and main memory over the data bus."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which unit inside the CPU generates timing and control signals to coordinate instruction execution?",
+    "options": [
+      "L2 Cache",
+      "Control Unit (CU)",
+      "Floating-Point Unit (FPU)",
+      "Arithmetic Logic Unit (ALU)"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Control Unit decodes instructions and asserts control lines that steer registers, ALU operations, and memory/I/O transfers."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What does the Stack Pointer (SP) register track?",
+    "options": [
+      "The next free sector on the hard drive",
+      "The number of CPU cores currently active",
+      "The address of the top of the current call stack in memory",
+      "The base frequency of the system clock"
+    ],
+    "correctIndex": 2,
+    "explanation": "The SP automatically increments or decrements on push/pop operations and function calls to track active stack frames."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which status flag in a CPU’s flags register is set to 1 when an ALU operation produces a result of zero?",
+    "options": [
+      "Overflow Flag (OF)",
+      "Parity Flag (PF)",
+      "Carry Flag (CF)",
+      "Zero Flag (ZF)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Conditional branch instructions inspect ZF (for example, JE/JZ in x86) to decide whether two compared operands were equal."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What does a processor clock speed of 4.0 GHz indicate?",
+    "options": [
+      "Four million instructions guaranteed per second",
+      "Four gigabytes of onboard L1 cache",
+      "Four billion clock cycles per second",
+      "Four billion transistors on the die"
+    ],
+    "correctIndex": 2,
+    "explanation": "One gigahertz equals 10^9 cycles per second; actual instructions completed per second also depend on IPC (Instructions Per Cycle)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the difference between the Carry Flag (CF) and the Overflow Flag (OF) after binary addition?",
+    "options": [
+      "CF tracks parity errors; OF tracks division by zero",
+      "CF applies only to subtraction; OF applies only to addition",
+      "CF is updated by logical ops only; OF is updated by shifts only",
+      "CF detects unsigned overflow; OF detects signed two’s complement overflow"
+    ],
+    "correctIndex": 3,
+    "explanation": "For example, adding 0111 + 0001 = 1000 in 4-bit arithmetic sets OF (signed +7+1 = -8) while leaving CF = 0 (unsigned 7+1 = 8 fits)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Which component inside a CPU core is responsible for performing arithmetic on IEEE 754 fractional numbers?",
+    "options": [
+      "Interrupt Controller (APIC)",
+      "Branch Target Buffer (BTB)",
+      "Memory Management Unit (MMU)",
+      "Floating-Point Unit (FPU)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Modern FPUs execute scalar and vector floating-point operations such as addition, multiplication, square root, and fused multiply-add (FMA)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "How does a hardwired control unit differ from a microprogrammed control unit?",
+    "options": [
+      "Logic gates vs control words stored in memory",
+      "Dedicated SRAM vs shared L3 cache arrays",
+      "Host OS drivers vs external disk firmware",
+      "No clock input vs variable PLL clock input"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hardwired control is faster and suits RISC CPUs, whereas microprogrammed control is easier to modify and suits complex CISC instructions."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the CPU’s \"word size\" (e.g., 32-bit or 64-bit)?",
+    "options": [
+      "Diagonal width of the silicon die in mm",
+      "Total pin count on the processor socket",
+      "Maximum width of a printed ASCII character",
+      "Native width of registers and ALU operations"
+    ],
+    "correctIndex": 3,
+    "explanation": "Word size determines the amount of integer data processed per native operation and typically bounds the virtual address space."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Which register holds the return address during a subroutine call in ARM architectures?",
+    "options": [
+      "Segment Register (DS)",
+      "Link Register (LR)",
+      "Accumulator (ACC)",
+      "Index Register (IX)"
+    ],
+    "correctIndex": 1,
+    "explanation": "ARM’s BL (Branch with Link) instruction saves PC+4 into the Link Register so leaf functions can return without touching memory."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is a \"Non-Maskable Interrupt\" (NMI) on a CPU?",
+    "options": [
+      "Low-priority timer tick deferred until idle",
+      "Interrupt routed only through a USB controller",
+      "Software trap caused by a user-space loop",
+      "Critical interrupt ignoring standard disable flags"
+    ],
+    "correctIndex": 3,
+    "explanation": "NMIs are reserved for critical unrecoverable events such as hardware parity errors, watchdog timeouts, or severe power failures."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "In a DMA transfer mode called \"cycle stealing\", how does the DMA controller share the system bus with the CPU?",
+    "options": [
+      "Transfers blocks only during system shutdown",
+      "Borrows one bus cycle at a time during transfers",
+      "Copies each word through CPU ALU registers",
+      "Halts the CPU until the full block finishes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cycle stealing interleaves DMA transfers with CPU memory accesses, reducing latency impact compared to full burst-mode lockouts."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the \"CPI\" metric in CPU performance analysis?",
+    "options": [
+      "Average clock cycles per executed instruction",
+      "Control pins per packaged integrated circuit",
+      "Clock pulses counted per idle scheduler tick",
+      "Cache misses per hardware interrupt request"
+    ],
+    "correctIndex": 0,
+    "explanation": "The classic CPU execution time equation is: Time = Instruction Count × CPI × Clock Cycle Time."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "If a CPU runs at 2.5 GHz and executes a program of 5 × 10^9 instructions with an average CPI of 1.5, how long does execution take?",
+    "options": [
+      "2.0 seconds",
+      "3.0 seconds",
+      "1.5 seconds",
+      "4.5 seconds"
+    ],
+    "correctIndex": 1,
+    "explanation": "CPU Time = (5×10^9 × 1.5) / (2.5×10^9 Hz) = 7.5 / 2.5 = 3.0 seconds."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "Which technique allows a single physical CPU core to maintain two independent architectural thread states and share execution units dynamically?",
+    "options": [
+      "Direct Memory Access (DMA)",
+      "Simultaneous Multithreading (SMT)",
+      "Symmetric Multiprocessing (SMP)",
+      "Speculative Page Faulting"
+    ],
+    "correctIndex": 1,
+    "explanation": "SMT (branded as Hyper-Threading by Intel) duplicates architectural registers per thread so unused ALU/FPU slots can be fed by another thread."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the role of the Reorder Buffer (ROB) in an out-of-order superscalar processor?",
+    "options": [
+      "Commits completed instructions in program order",
+      "Predicts targets for backward loop branches",
+      "Stores signed firmware images during boot",
+      "Translates virtual addresses to DRAM banks"
+    ],
+    "correctIndex": 0,
+    "explanation": "Even when instructions execute out of order for performance, the ROB retires them sequentially to preserve precise exceptions and correctness."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What does \"register renaming\" eliminate inside a modern out-of-order CPU?",
+    "options": [
+      "DRAM row-buffer conflicts",
+      "False data dependencies (WAR and WAW hazards)",
+      "TLB shootdown interrupts across cores",
+      "True read-after-write (RAW) data dependencies"
+    ],
+    "correctIndex": 1,
+    "explanation": "By mapping architectural registers to a larger pool of physical registers, renaming removes write-after-read and write-after-write stalls."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In a CPU with a 64-bit architectural virtual address space using 4-level paging on x86-64, how many virtual address bits are actually implemented for canonical addresses?",
+    "options": [
+      "48 bits",
+      "56 bits",
+      "32 bits",
+      "64 bits"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard 4-level x86-64 paging translates 48-bit virtual addresses (256 TiB), sign-extending bits 47 into bits 48–63; 5-level paging extends this to 57 bits."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "Which internal structure predicts the target address of indirect or taken branches during the instruction fetch stage?",
+    "options": [
+      "Translation Lookaside Buffer (TLB)",
+      "Write-Combining Buffer (WCB)",
+      "Load-Store Queue (LSQ)",
+      "Branch Target Buffer (BTB)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The BTB caches PC-to-target mappings so the fetch unit can redirect immediately before the branch instruction is even decoded."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which type of RAM uses flip-flops instead of capacitors, requiring no periodic refresh, and is used to build CPU caches?",
+    "options": [
+      "VRAM",
+      "DRAM (Dynamic RAM)",
+      "DDR SDRAM",
+      "SRAM (Static RAM)"
+    ],
+    "correctIndex": 3,
+    "explanation": "SRAM stores each bit using typically 6 transistors in a latch circuit, making it faster and refresh-free but larger and costlier than DRAM."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which type of ROM can be erased using ultraviolet (UV) light shone through a quartz window on the chip?",
+    "options": [
+      "EPROM",
+      "Mask ROM",
+      "OTP ROM",
+      "PROM"
+    ],
+    "correctIndex": 0,
+    "explanation": "EPROM (Erasable Programmable ROM) is cleared by UV exposure and reprogrammed electrically, unlike EEPROM which erases electrically."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which CPU cache level is typically smallest, fastest, and split into separate instruction (L1i) and data (L1d) caches?",
+    "options": [
+      "L2 cache",
+      "L3 cache",
+      "L1 cache",
+      "L4 victim cache"
+    ],
+    "correctIndex": 2,
+    "explanation": "L1 sits closest to the execution units with ~1–4 cycle latency and is split so instruction fetch and data loads do not contend for the same port."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What does \"ECC\" stand for in server-grade memory modules?",
+    "options": [
+      "Error-Correcting Code",
+      "Enhanced Clock Control",
+      "Extended Cache Capacity",
+      "External Chipset Controller"
+    ],
+    "correctIndex": 0,
+    "explanation": "ECC RAM stores extra parity bits (e.g., 72 bits per 64-bit word) to detect and automatically correct single-bit memory errors."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which principle explains why accessing array elements sequentially (like a[0], a[1], a[2]) benefits heavily from CPU cache lines?",
+    "options": [
+      "Speculative execution",
+      "Temporal locality",
+      "Virtual paging",
+      "Spatial locality"
+    ],
+    "correctIndex": 3,
+    "explanation": "When one byte is fetched, the CPU loads an entire contiguous cache line (typically 64 bytes), so neighboring elements hit in cache immediately."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which type of memory retains its contents when power is removed, making it suitable for storing system firmware?",
+    "options": [
+      "L1 data cache",
+      "Volatile memory (DRAM)",
+      "CPU general-purpose register",
+      "Non-volatile memory (ROM/Flash)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Non-volatile technologies like NOR flash, EEPROM, and Mask ROM preserve stored bits without continuous power."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "In a CPU cache with a \"write-back\" policy, when is modified data written to main memory?",
+    "options": [
+      "Immediately on every single CPU write instruction",
+      "Only when the CPU executes a jump instruction",
+      "Only when the modified (\"dirty\") cache line is evicted or flushed",
+      "Once per millisecond during DRAM refresh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Write-back uses a dirty bit per line to batch multiple writes inside the cache, cutting memory bandwidth compared to write-through."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Which cache mapping scheme allows any memory block to be placed into ANY line of the cache?",
+    "options": [
+      "Direct mapping",
+      "Fully associative mapping",
+      "Pinned segment mapping",
+      "2-way set-associative mapping"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fully associative caches minimize conflict misses by allowing unrestricted placement, but require parallel tag comparators across all lines (higher cost/power)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the standard cache line (block) size on almost all modern x86-64 and ARM desktop/server processors?",
+    "options": [
+      "1024 bytes",
+      "8 bytes",
+      "64 bytes",
+      "4096 bytes"
+    ],
+    "correctIndex": 2,
+    "explanation": "A 64-byte line balances spatial locality benefits against bus transfer latency and false-sharing penalties."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Which memory chip feature in DRAM requires reading a row into a sense-amplifier array before individual column reads can happen?",
+    "options": [
+      "Branch prediction",
+      "Row/column multiplexed addressing (RAS/CAS)",
+      "Hardware prefetching",
+      "Double-sided DIMM interleaving"
+    ],
+    "correctIndex": 1,
+    "explanation": "DRAM multiplexes address pins using Row Address Strobe (RAS) and Column Address Strobe (CAS) signals to reduce package pin count."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Which cache replacement policy evicts the line that has gone unused for the longest period of time?",
+    "options": [
+      "LRU (Least Recently Used)",
+      "MRU (Most Recently Used)",
+      "Random replacement",
+      "FIFO (First In, First Out)"
+    ],
+    "correctIndex": 0,
+    "explanation": "LRU approximates optimal replacement by exploiting temporal locality, though high-associativity hardware often uses cheaper pseudo-LRU approximations."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Compared to DDR4, what is the standard nominal operating voltage of DDR5 memory modules?",
+    "options": [
+      "1.5 V",
+      "1.1 V",
+      "1.2 V",
+      "1.8 V"
+    ],
+    "correctIndex": 1,
+    "explanation": "DDR voltage stepped down over generations: DDR2 (1.8 V), DDR3 (1.5 V), DDR4 (1.2 V), and DDR5 (1.1 V) with on-DIMM PMIC regulation."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What distinguishes NOR flash memory from NAND flash memory?",
+    "options": [
+      "NOR is volatile; NAND is fully non-volatile",
+      "NOR enables fast XIP reads; NAND boosts density",
+      "NOR runs inside SSDs; NAND holds legacy BIOS",
+      "NOR stores charge; NAND uses magnetic domains"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because NOR cells sit in parallel, firmware can execute directly from NOR; NAND’s series strings achieve compact high-capacity storage."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the \"memory wall\" problem in computer architecture?",
+    "options": [
+      "Security fence separating kernel and user memory",
+      "Growing speed gap between CPUs and DRAM latency",
+      "Hardware block disabling dual-channel bandwidth",
+      "Physical cap stopping DIMMs from exceeding 16 GB"
+    ],
+    "correctIndex": 1,
+    "explanation": "Deep cache hierarchies, prefetchers, and out-of-order execution exist largely to hide DRAM latency behind the memory wall."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "A 32-bit byte-addressed system uses a 4-way set-associative cache with 256 sets and 64-byte blocks. How many bits are in the tag field?",
+    "options": [
+      "16 bits",
+      "20 bits",
+      "18 bits",
+      "22 bits"
+    ],
+    "correctIndex": 2,
+    "explanation": "Block offset = log2(64) = 6 bits; set index = log2(256) = 8 bits; tag = 32 − 8 − 6 = 18 bits."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In a direct-mapped cache, what is the total data capacity of a cache with 128 lines and 32-byte blocks?",
+    "options": [
+      "4 KiB",
+      "8 KiB",
+      "16 KiB",
+      "2 KiB"
+    ],
+    "correctIndex": 0,
+    "explanation": "Total data = 128 × 32 bytes = 4,096 bytes = 4 KiB (excluding tag, valid, and dirty metadata bits)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In the MESI cache coherence protocol, what does the \"E\" (Exclusive) state indicate?",
+    "options": [
+      "Multiple caches share identical read-only copies",
+      "Line was invalidated by a write on another core",
+      "Line is modified and differs from main memory",
+      "Only cached copy exists and matches main memory"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because an Exclusive line is not shared elsewhere, the core can silently upgrade it to Modified on a write without broadcasting an invalidation."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is \"false sharing\" in multicore cache coherence?",
+    "options": [
+      "Processes map the same read-only shared library",
+      "One thread evicts its own L1 instruction cache",
+      "Cores edit unrelated data in one cache line",
+      "Prefetcher fetches code from a neighboring page"
+    ],
+    "correctIndex": 2,
+    "explanation": "Even without logical data sharing, hardware coherence operates at cache-line granularity (64 bytes), causing ping-ponging across cores."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In a 32-bit system, a 2-way set-associative cache has 128 sets and 32-byte blocks. How many bits are used for the tag field?",
+    "options": [
+      "21 bits",
+      "18 bits",
+      "19 bits",
+      "20 bits"
+    ],
+    "correctIndex": 3,
+    "explanation": "Offset = log2(32) = 5 bits; set index = log2(128) = 7 bits; tag = 32 − 7 − 5 = 20 bits."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the \"Effective Access Time\" of a memory system with a 75% cache hit rate, 1 ns cache hit time, and 20 ns miss penalty (parallel/serial extra cost)?",
+    "options": [
+      "6 ns",
+      "5 ns",
+      "15 ns",
+      "21 ns"
+    ],
+    "correctIndex": 0,
+    "explanation": "EMAT = Hit Time + Miss Rate × Miss Penalty = 1 + (0.25 × 20) = 1 + 5 = 6 ns."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "Which DRAM error-correction scheme can correct any single-bit error and detect any double-bit error in a word?",
+    "options": [
+      "Manchester code",
+      "CRC-8",
+      "SECDED",
+      "Parity-1"
+    ],
+    "correctIndex": 2,
+    "explanation": "SECDED (Single Error Correction, Double Error Detection) uses an extended Hamming code (e.g., 8 check bits for 64 data bits = 72-bit ECC DIMM) to fix 1-bit flips and flag 2-bit errors."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the difference between a VIPT (Virtually Indexed, Physically Tagged) cache and a PIPT cache?",
+    "options": [
+      "VIPT is only used for external USB flash drives",
+      "PIPT cannot work with virtual memory operating systems",
+      "VIPT starts indexing in parallel with TLB lookup to reduce hit latency",
+      "VIPT stores no physical tags at all and never checks the TLB"
+    ],
+    "correctIndex": 2,
+    "explanation": "VIPT overlaps set indexing with address translation; if the index+offset fits within a page offset (e.g., 4 KiB page), it also avoids aliasing."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "In a mechanical hard disk drive (HDD), what is the term for the concentric circular paths on a platter surface where data is recorded?",
+    "options": [
+      "Clusters",
+      "Cylinders",
+      "Sectors",
+      "Tracks"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each spinning platter is divided into concentric tracks, which are further subdivided into sectors (traditionally 512 bytes or 4096 bytes)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which RAID level duplicates (mirrors) identical data across two drives for redundancy without striping?",
+    "options": [
+      "RAID 0",
+      "RAID 6",
+      "RAID 1",
+      "RAID 5"
+    ],
+    "correctIndex": 2,
+    "explanation": "RAID 1 provides 100% fault tolerance against a single drive failure at the cost of 50% usable storage efficiency."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What does the abbreviation \"RPM\" measure on a mechanical hard disk drive?",
+    "options": [
+      "Registers Per Module on the cache chip",
+      "Reads Per Millisecond by the SATA controller",
+      "Revolutions Per Minute of the spinning platters",
+      "RAID Parity Mirrors across the array"
+    ],
+    "correctIndex": 2,
+    "explanation": "Higher RPM (e.g., 7200 RPM vs 5400 RPM) reduces rotational latency and improves sequential transfer rates."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which storage interface protocol was designed specifically for flash SSDs over PCIe lanes, replacing SATA/AHCI bottlenecks?",
+    "options": [
+      "eSATA",
+      "SCSI-1",
+      "NVMe",
+      "IDE (PATA)"
+    ],
+    "correctIndex": 2,
+    "explanation": "NVMe (Non-Volatile Memory Express) dramatically cuts command overhead and supports up to 64,000 queues with 64,000 commands per queue over low-latency PCIe links."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which compact M.2 keying is typically used for high-speed PCIe NVMe SSDs on modern motherboards?",
+    "options": [
+      "F-key",
+      "M-key",
+      "E-key",
+      "A-key"
+    ],
+    "correctIndex": 1,
+    "explanation": "M-key M.2 slots carry up to four PCIe lanes (×4) for storage SSDs, whereas A/E-key slots are generally used for Wi-Fi/Bluetooth cards."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which optical disc format uses a blue-violet laser (~405 nm) to store 25 GB on a single layer?",
+    "options": [
+      "CD-ROM",
+      "LaserDisc",
+      "Blu-ray Disc (BD)",
+      "DVD-R"
+    ],
+    "correctIndex": 2,
+    "explanation": "A shorter blue-violet wavelength allows a tighter laser spot and smaller pits, yielding ~5× the capacity of a single-layer DVD."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the maximum theoretical data transfer rate of the SATA III (6 Gbps) interface in real-world payload megabytes per second?",
+    "options": [
+      "About 3,500 MB/s",
+      "About 600 MB/s",
+      "About 750 MB/s",
+      "About 1,500 MB/s"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because SATA III uses 8b/10b encoding (10 bits per byte), 6 Gbps yields a practical ceiling of 600 MB/s (usually ~550 MB/s after protocol overhead)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the minimum number of drives required to implement RAID 6, which tolerates two simultaneous drive failures?",
+    "options": [
+      "2 drives",
+      "4 drives",
+      "5 drives",
+      "3 drives"
+    ],
+    "correctIndex": 1,
+    "explanation": "RAID 6 uses two independent parity blocks (P and Q) per stripe; with 4 drives, usable capacity equals 2 drives (50%)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "If you configure a RAID 5 array using four identical 4 TB hard drives, how much usable storage capacity do you get?",
+    "options": [
+      "8 TB",
+      "16 TB",
+      "12 TB",
+      "10 TB"
+    ],
+    "correctIndex": 2,
+    "explanation": "RAID 5 sacrifices the equivalent of one drive’s capacity for distributed parity: (N − 1) × size = (4 − 1) × 4 TB = 12 TB."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the average rotational latency of a 7200 RPM hard disk drive?",
+    "options": [
+      "About 8.33 ms",
+      "About 4.17 ms",
+      "About 12.50 ms",
+      "About 1.25 ms"
+    ],
+    "correctIndex": 1,
+    "explanation": "One full rotation takes 60,000 / 7200 = 8.33 ms; average rotational latency is half a revolution, or ≈ 4.17 ms."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Which NAND flash cell type stores 4 bits per cell, offering the highest density but lowest write endurance?",
+    "options": [
+      "TLC (Triple-Level Cell)",
+      "QLC (Quad-Level Cell)",
+      "SLC (Single-Level Cell)",
+      "MLC (Multi-Level Cell)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Storing 4 bits requires distinguishing 16 distinct voltage levels per cell, slowing writes and reducing program/erase (P/E) cycle endurance."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the purpose of the TRIM command sent by an OS to a SATA or NVMe SSD?",
+    "options": [
+      "Powers down idle NAND dies to conserve battery",
+      "Repairs physically damaged flash cells in place",
+      "Compresses stored files to double raw capacity",
+      "Marks deleted blocks free for garbage collection"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because NAND must be erased in large blocks before rewriting, TRIM prevents wasted copying of deleted file data during garbage collection."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Why can a mechanical hard drive fail to perform well when accessed randomly for tiny 4 KB files?",
+    "options": [
+      "Seek time and rotational latency dominate I/O",
+      "Heads demagnetize entire tracks on every read",
+      "SATA controllers drop packets below 4 KB size",
+      "Platters cannot index files smaller than 1 MB"
+    ],
+    "correctIndex": 0,
+    "explanation": "Moving the actuator arm (seek) and waiting for the platter sector to spin under the head takes milliseconds, limiting HDDs to ~75–200 IOPS."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is \"wear leveling\" in an SSD controller?",
+    "options": [
+      "Scales controller clock speed with drive temp",
+      "Encrypts flash pages with rotating AES-256 keys",
+      "Spreads write/erase cycles evenly across blocks",
+      "Keeps sequential file clusters adjacent on die"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because NAND flash cells endure a finite number of P/E cycles, wear leveling ensures heavily updated files do not burn out the same physical blocks."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In a RAID 6 array of six 6 TB drives, what is the total usable storage capacity?",
+    "options": [
+      "24 TB",
+      "30 TB",
+      "36 TB",
+      "18 TB"
+    ],
+    "correctIndex": 0,
+    "explanation": "RAID 6 dedicates the equivalent of two drives to dual parity: (6 − 2) × 6 TB = 24 TB usable."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the \"RAID 5 write hole\" vulnerability?",
+    "options": [
+      "Parity strips can only be read sequentially from track zero",
+      "RAID 5 cannot store files larger than 4 GB",
+      "A single failing drive permanently deletes every file header",
+      "A power loss mid-stripe write can leave data and parity inconsistent on disk"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because data and parity blocks update non-atomically across drives, a sudden crash can corrupt parity unless protected by a battery-backed cache or journaling."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "Why does \"Advanced Format\" (4Kn) HDD storage improve capacity efficiency over legacy 512-byte sectors?",
+    "options": [
+      "Fewer inter-sector gaps and header overhead",
+      "Double-sided optical readout on each platter",
+      "Removal of hardware error-correction codes",
+      "Doubled spindle RPM on the exact same motor"
+    ],
+    "correctIndex": 0,
+    "explanation": "Consolidating eight 512-byte sectors into one 4 KiB sector recovers wasted inter-sector gaps and allows stronger ECC."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What are the three components summed to compute total HDD single-sector access time?",
+    "options": [
+      "Seek time + Rotational latency + Data transfer time",
+      "Cache hit time + TLB miss penalty + Bus width",
+      "Erase time + Program time + Wear-leveling time",
+      "Spin-up time + Defrag time + Parity rebuild time"
+    ],
+    "correctIndex": 0,
+    "explanation": "The read/write head first moves to the target track (seek), waits for the sector to rotate underneath (rotational latency), then transfers the bytes."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In SSDs, what is the fundamental structural difference between a \"page\" and a \"block\"?",
+    "options": [
+      "Pages use magnetics; blocks use optical pits",
+      "Blocks are volatile; pages stay non-volatile",
+      "Pages are larger and hold 64–256 tiny blocks",
+      "Written by page, erased only by larger block"
+    ],
+    "correctIndex": 3,
+    "explanation": "A NAND block typically contains dozens to hundreds of pages (e.g., 4–16 KiB each); overwriting a page requires copying live pages and erasing the whole block."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In an HDD with 16 surfaces, 1024 tracks per surface, 64 sectors per track, and 512 bytes per sector, what is its total capacity?",
+    "options": [
+      "256 MiB",
+      "512 MiB",
+      "128 MiB",
+      "1 GiB"
+    ],
+    "correctIndex": 1,
+    "explanation": "16 × 1024 × 64 × 512 bytes = 2^4 × 2^10 × 2^6 × 2^9 = 2^29 bytes = 512 MiB."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which input device reads printed black-and-white vertical bars using a laser or LED sensor to identify products?",
+    "options": [
+      "Barcode scanner",
+      "Optical disc drive",
+      "Plotter",
+      "Digitizer tablet"
+    ],
+    "correctIndex": 0,
+    "explanation": "A barcode scanner detects the reflected light pattern from alternating dark bars and white spaces and translates it into a numeric code."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which output device is specialized for drawing crisp, large-scale vector graphics such as architectural blueprints?",
+    "options": [
+      "Plotter",
+      "Thermal receipt printer",
+      "Webcam",
+      "Dot-matrix printer"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike raster printers, plotters move pens (or high-precision wide-format printheads) to render accurate engineering drawings and maps."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which common display connector carries both uncompressed digital video and multi-channel digital audio over a single cable?",
+    "options": [
+      "VGA",
+      "RS-232",
+      "PS/2",
+      "HDMI"
+    ],
+    "correctIndex": 3,
+    "explanation": "HDMI (High-Definition Multimedia Interface) replaced analog video plus separate audio cables for TVs and monitors."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which legacy 15-pin D-sub connector transmits only analog RGB video signals?",
+    "options": [
+      "DVI-D",
+      "VGA",
+      "HDMI",
+      "DisplayPort"
+    ],
+    "correctIndex": 1,
+    "explanation": "VGA (Video Graphics Array) uses analog voltage levels for red, green, and blue channels and does not carry audio."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which technology allows banks to read account numbers printed in special magnetic ink along the bottom of paper checks?",
+    "options": [
+      "MICR (Magnetic Ink Character Recognition)",
+      "OCR (Optical Character Recognition)",
+      "RFID (Radio-Frequency Identification)",
+      "OMR (Optical Mark Recognition)"
+    ],
+    "correctIndex": 0,
+    "explanation": "MICR readers magnetize and sense the iron-oxide ink characters so smudged or stamped checks remain accurately machine-readable."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which input technology is commonly used to grade standardized multiple-choice answer sheets filled with pencil bubbles?",
+    "options": [
+      "NFC",
+      "OMR",
+      "MICR",
+      "OCR"
+    ],
+    "correctIndex": 1,
+    "explanation": "OMR (Optical Mark Recognition) detects the presence or absence of dark marks in predefined grid positions rather than recognizing full character shapes."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which small reversible connector shape is used by USB4 and Thunderbolt 4?",
+    "options": [
+      "USB Micro-B",
+      "USB Type-A",
+      "USB Type-C",
+      "Mini-HDMI"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 24-pin symmetrical USB-C plug can be inserted either way up and supports high-speed data, video alternate modes, and power delivery."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which printer type is considered an \"impact printer\" that physically strikes an ink ribbon against paper?",
+    "options": [
+      "Thermal printer",
+      "Inkjet printer",
+      "Dot-matrix printer",
+      "Laser printer"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dot-matrix pins strike an inked ribbon, making them noisy but able to print multi-part carbon-copy forms."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which standard connector port is used for wired Ethernet network cables?",
+    "options": [
+      "RJ-45",
+      "USB-B",
+      "TRS 3.5 mm",
+      "RJ-11"
+    ],
+    "correctIndex": 0,
+    "explanation": "RJ-45 (8P8C) terminates 8-conductor twisted-pair Ethernet cables, whereas smaller RJ-11 is used for analog telephone lines."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the maximum power delivery supported by the USB Power Delivery (USB PD) 3.1 Extended Power Range specification?",
+    "options": [
+      "140 W",
+      "240 W",
+      "100 W",
+      "60 W"
+    ],
+    "correctIndex": 1,
+    "explanation": "USB PD 3.0 capped at 100 W (20 V × 5 A); USB PD 3.1 raised the ceiling to 240 W (48 V × 5 A) over EPR-rated cables."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Which key advantage does DisplayPort offer over standard HDMI for multi-monitor PC setups?",
+    "options": [
+      "Passive copper cable runs beyond 100 meters",
+      "Native analog composite video transmission",
+      "Direct compatibility with PS/2 keyboards",
+      "MST daisy-chaining of multiple displays"
+    ],
+    "correctIndex": 3,
+    "explanation": "DisplayPort Multi-Stream Transport (MST) lets multiple monitors share a single DP output either via daisy-chaining or a simple hub."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "In a laser printer, what component uses heat and pressure to permanently bond toner powder onto the paper?",
+    "options": [
+      "Printhead nozzle",
+      "Fuser assembly",
+      "Corona wire",
+      "Optical scanner mirror"
+    ],
+    "correctIndex": 1,
+    "explanation": "After toner is electrostatically transferred from the drum to the paper, heated fuser rollers melt the polymer toner particles into the fibers."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "How does \"programmed I/O\" (polling) differ from \"interrupt-driven I/O\"?",
+    "options": [
+      "Polling checks status loops; interrupts signal ready",
+      "Polling uses DMA chips; interrupts omit hardware pins",
+      "Polling runs on PCIe; interrupts travel over HDMI",
+      "Polling drives printers; interrupts drive keyboards"
+    ],
+    "correctIndex": 0,
+    "explanation": "Busy-wait polling wastes CPU cycles waiting for slow peripherals, whereas interrupts free the CPU to run other tasks until alerted."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the maximum theoretical data bandwidth of Thunderbolt 4 (bi-directional/lane spec)?",
+    "options": [
+      "40 Gbps",
+      "20 Gbps",
+      "10 Gbps",
+      "80 Gbps"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thunderbolt 4 delivers a mandatory 40 Gbps over USB-C, supporting dual 4K displays or one 8K display plus PCIe tunneling."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What distinguishes DVI-D from DVI-I connectors?",
+    "options": [
+      "DVI-D is digital only; DVI-I adds analog VGA",
+      "DVI-D adds audio; DVI-I adds Ethernet lanes",
+      "DVI-D uses fiber optics; DVI-I uses wireless",
+      "DVI-D is reversible; DVI-I uses circular pins"
+    ],
+    "correctIndex": 0,
+    "explanation": "DVI-I adds four analog pins around the flat ground blade so a passive adapter can drive a legacy VGA monitor."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In computer I/O addressing, what is the key difference between Memory-Mapped I/O (MMIO) and Port-Mapped I/O (PMIO)?",
+    "options": [
+      "Direct user-space access vs kernel-only interrupts",
+      "Keyboard-only access vs GPU-only memory mapping",
+      "Separate DMA cabling vs direct L1 cache attachment",
+      "Shared RAM space/loads vs separate IN/OUT port space"
+    ],
+    "correctIndex": 3,
+    "explanation": "RISC architectures typically rely purely on MMIO, while x86 supports both MMIO and a 64 KiB legacy I/O port space."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is \"USB Alternate Mode\" on a USB Type-C connector?",
+    "options": [
+      "Routes DisplayPort or HDMI over USB-C data lanes",
+      "Reverses signaling inside a USB 2.0 Type-A hub",
+      "Switches port voltage from 5 V DC to 240 V AC",
+      "Disables encryption for serial debug consoles"
+    ],
+    "correctIndex": 0,
+    "explanation": "USB-C Alt Mode lets a single cable drive external monitors natively while retaining USB data and Power Delivery."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "Which handshake protocol in RS-232 serial communication uses dedicated hardware lines to pause and resume transmission?",
+    "options": [
+      "CSMA/CD",
+      "RTS/CTS",
+      "SYN/ACK",
+      "XON/XOFF"
+    ],
+    "correctIndex": 1,
+    "explanation": "RTS/CTS (Request to Send / Clear to Send) performs hardware flow control via physical wires, unlike XON/XOFF which inserts software control bytes into the data stream."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the decimal equivalent of the binary number 110101?",
+    "options": [
+      "55",
+      "53",
+      "49",
+      "51"
+    ],
+    "correctIndex": 1,
+    "explanation": "110101₂ = 32 + 16 + 0 + 4 + 0 + 1 = 53₁₀."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the binary equivalent of the decimal number 173?",
+    "options": [
+      "10110101",
+      "10101101",
+      "10101011",
+      "11001101"
+    ],
+    "correctIndex": 1,
+    "explanation": "173 = 128 + 32 + 8 + 4 + 1, which corresponds to 10101101₂."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the hexadecimal equivalent of the binary number 11101011?",
+    "options": [
+      "EB",
+      "DB",
+      "EA",
+      "EC"
+    ],
+    "correctIndex": 0,
+    "explanation": "Group into 4-bit nibbles: 1110 = E (14) and 1011 = B (11), giving EB₁₆."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the octal equivalent of the binary number 101110110?",
+    "options": [
+      "556",
+      "564",
+      "566",
+      "656"
+    ],
+    "correctIndex": 2,
+    "explanation": "Group into 3-bit chunks from the right: 101 = 5, 110 = 6, 110 = 6, giving 566₈."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the decimal equivalent of the binary number 101010?",
+    "options": [
+      "42",
+      "38",
+      "44",
+      "40"
+    ],
+    "correctIndex": 0,
+    "explanation": "101010₂ = 32 + 8 + 2 = 42₁₀."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "How many bytes are in 4 kibibytes (4 KiB) using the IEC binary prefix standard?",
+    "options": [
+      "4,000 bytes",
+      "4,096 bytes",
+      "8,192 bytes",
+      "2,048 bytes"
+    ],
+    "correctIndex": 1,
+    "explanation": "One kibibyte (KiB) equals 2¹⁰ = 1,024 bytes, so 4 KiB = 4 × 1,024 = 4,096 bytes."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the binary equivalent of the hexadecimal number 1C?",
+    "options": [
+      "00011010",
+      "00011100",
+      "00011110",
+      "00101100"
+    ],
+    "correctIndex": 1,
+    "explanation": "1₁₆ = 0001₂ and C₁₆ (12) = 1100₂, giving 00011100₂."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the decimal equivalent of the octal number 752?",
+    "options": [
+      "498",
+      "474",
+      "482",
+      "490"
+    ],
+    "correctIndex": 3,
+    "explanation": "7×8² + 5×8¹ + 2×8⁰ = 7×64 + 5×8 + 2 = 448 + 40 + 2 = 490₁₀."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the decimal equivalent of the hexadecimal number 3A7?",
+    "options": [
+      "895",
+      "919",
+      "935",
+      "943"
+    ],
+    "correctIndex": 2,
+    "explanation": "3×256 + 10×16 + 7 = 768 + 160 + 7 = 935₁₀."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the hexadecimal equivalent of the decimal number 2,748?",
+    "options": [
+      "BAC",
+      "ABD",
+      "ABC",
+      "ACB"
+    ],
+    "correctIndex": 2,
+    "explanation": "2748 ÷ 16 = 171 R12 (C); 171 ÷ 16 = 10 (A) R11 (B), reading bottom-up gives ABC₁₆."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "How is the decimal number −18 represented in 8-bit two’s complement binary?",
+    "options": [
+      "10010010",
+      "11101101",
+      "11101110",
+      "11110010"
+    ],
+    "correctIndex": 2,
+    "explanation": "+18 = 00010010; invert bits → 11101101; add 1 → 11101110."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What decimal integer does the 8-bit signed two’s complement value 10110100 represent?",
+    "options": [
+      "−75",
+      "−76",
+      "−52",
+      "180"
+    ],
+    "correctIndex": 1,
+    "explanation": "MSB is 1 (negative): invert → 01001011, add 1 → 01001100 = 64 + 8 + 4 = 76, so −76."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the 8-bit one’s complement of the decimal number 42 (00101010)?",
+    "options": [
+      "11001011",
+      "11010101",
+      "11010110",
+      "10101010"
+    ],
+    "correctIndex": 1,
+    "explanation": "One’s complement flips every bit: 00101010 becomes 11010101."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the binary sum of 101101₂ and 11011₂?",
+    "options": [
+      "1010000",
+      "1001010",
+      "1001000",
+      "1000100"
+    ],
+    "correctIndex": 2,
+    "explanation": "101101₂ (45) + 11011₂ (27) = 72₁₀ = 64 + 8 = 1001000₂."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the maximum unsigned integer value representable with 16 bits?",
+    "options": [
+      "32,768",
+      "65,535",
+      "65,536",
+      "32,767"
+    ],
+    "correctIndex": 1,
+    "explanation": "An n-bit unsigned integer spans 0 to 2ⁿ − 1; for n = 16, 2¹⁶ − 1 = 65,535."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the result of the binary subtraction 11010₂ − 1011₂?",
+    "options": [
+      "1111",
+      "1001",
+      "1101",
+      "10111"
+    ],
+    "correctIndex": 0,
+    "explanation": "11010₂ (26) − 1011₂ (11) = 15₁₀ = 1111₂."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the hexadecimal sum of 4D₁₆ and 28₁₆?",
+    "options": [
+      "7D",
+      "75",
+      "6F",
+      "76"
+    ],
+    "correctIndex": 1,
+    "explanation": "D (13) + 8 = 21 = 15₁₆ (write 5, carry 1); 4 + 2 + 1 = 7, yielding 75₁₆."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the octal sum of 67₈ and 15₈?",
+    "options": [
+      "84",
+      "102",
+      "104",
+      "74"
+    ],
+    "correctIndex": 2,
+    "explanation": "7 + 5 = 12₁₀ = 14₈ (write 4, carry 1); 6 + 1 + 1 = 8₁₀ = 10₈, giving 104₈."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the IEEE 754 single-precision (32-bit) hexadecimal representation of −6.5?",
+    "options": [
+      "40D00000",
+      "C1D00000",
+      "C0D00000",
+      "C0C00000"
+    ],
+    "correctIndex": 2,
+    "explanation": "−6.5 = −1.101₂ × 2² → sign=1, exponent=127+2=129 (10000001), mantissa=101000… → 1100 0000 1101 0000… = C0D00000."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the IEEE 754 single-precision (32-bit) hexadecimal representation of +12.25?",
+    "options": [
+      "42440000",
+      "41420000",
+      "41480000",
+      "41440000"
+    ],
+    "correctIndex": 3,
+    "explanation": "12.25 = 1100.01₂ = 1.10001₂ × 2³ → sign=0, exp=130 (10000010), mantissa=100010… → 0100 0001 0100 0100… = 41440000."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the binary product of 1011₂ × 110₂?",
+    "options": [
+      "1010010",
+      "1000110",
+      "1100010",
+      "1000010"
+    ],
+    "correctIndex": 3,
+    "explanation": "1011₂ (11) × 110₂ (6) = 66₁₀ = 64 + 2 = 1000010₂."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In 8-bit arithmetic, what is the result of applying a logical right shift by 2 bits (>> 2) to 10110101₂?",
+    "options": [
+      "11101101",
+      "10110100",
+      "01101101",
+      "00101101"
+    ],
+    "correctIndex": 3,
+    "explanation": "Logical right shift discards the 2 rightmost bits (01) and fills the vacated leftmost bits with zeros, giving 00101101₂."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "How many decimal digits does one BCD (Binary-Coded Decimal) byte (8 bits) store in packed BCD format?",
+    "options": [
+      "1 decimal digit",
+      "8 decimal digits",
+      "2 decimal digits",
+      "4 decimal digits"
+    ],
+    "correctIndex": 2,
+    "explanation": "Packed BCD assigns one 4-bit nibble (0000–1001) to each decimal digit, so 8 bits hold two digits (00–99)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "Why does adding two positive 8-bit two’s complement numbers 01100100 (100) and 00110010 (50) produce an incorrect signed result?",
+    "options": [
+      "Two’s complement caps operands strictly at 64",
+      "Signed overflow: 150 exceeds the +127 limit",
+      "Carry-out bit is dropped past bit position 7",
+      "Sign bit is ignored during binary addition"
+    ],
+    "correctIndex": 1,
+    "explanation": "100 + 50 = 150, whose bit pattern 10010110 interprets as −106 in signed 8-bit two’s complement, setting the Overflow Flag (OF)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which logic gate outputs 1 only when ALL of its inputs are 0?",
+    "options": [
+      "XOR gate",
+      "XNOR gate",
+      "NAND gate",
+      "NOR gate"
+    ],
+    "correctIndex": 3,
+    "explanation": "A NOR gate is an OR gate followed by an inverter, so output is 1 solely when every input is 0."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which logic gate is also called an \"equivalence gate\" because it outputs 1 whenever its two inputs match?",
+    "options": [
+      "NAND gate",
+      "XOR gate",
+      "XNOR gate",
+      "OR gate"
+    ],
+    "correctIndex": 2,
+    "explanation": "XNOR yields 1 for (0,0) and (1,1), making it ideal for single-bit equality comparators."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "In Boolean algebra, what does the expression A + A·B simplify to by the Absorption Law?",
+    "options": [
+      "A",
+      "B",
+      "1",
+      "A·B"
+    ],
+    "correctIndex": 0,
+    "explanation": "Factor out A: A·(1 + B) = A·1 = A."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the output of a 2-input NAND gate when both inputs are 1?",
+    "options": [
+      "Undefined",
+      "High-Z",
+      "1",
+      "0"
+    ],
+    "correctIndex": 3,
+    "explanation": "NAND computes NOT(A AND B); when A = 1 and B = 1, A AND B = 1, so NAND outputs 0."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "In Boolean algebra, what is the result of A ⊕ A (A XOR A)?",
+    "options": [
+      "0",
+      "A′",
+      "1",
+      "A"
+    ],
+    "correctIndex": 0,
+    "explanation": "XOR outputs 1 only when inputs differ; identical inputs always produce 0."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "According to De Morgan’s second theorem, NOT(A OR B) is logically equivalent to which expression?",
+    "options": [
+      "A′ XOR B",
+      "A′ OR B′",
+      "A′ AND B′",
+      "A AND B′"
+    ],
+    "correctIndex": 2,
+    "explanation": "Negating an OR flips the operator to AND and inverts each input: (A + B)′ = A′·B′."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the MINIMUM number of 2-input NAND gates required to implement an XOR gate?",
+    "options": [
+      "5",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Using A⊕B = (A·(A·B)′)′ · (B·(A·B)′)′ inverted, four 2-input NAND gates suffice (five are needed with NOR)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "In Boolean algebra, what does the expression A + A′·B simplify to?",
+    "options": [
+      "A·B",
+      "1",
+      "A + B",
+      "B"
+    ],
+    "correctIndex": 2,
+    "explanation": "By distributivity, A + A′·B = (A + A′)(A + B) = 1·(A + B) = A + B."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "How many cells are in a Karnaugh map (K-map) for a 4-variable Boolean function?",
+    "options": [
+      "32",
+      "8",
+      "16",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "An n-variable K-map has 2ⁿ cells; for n = 4, 2⁴ = 16 cells arranged in a 4×4 Gray-code grid."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is a \"minterm\" in Sum-of-Products (SOP) canonical Boolean expressions?",
+    "options": [
+      "Logic gate with lowest propagation delay",
+      "OR term false for exactly one input row",
+      "AND term true for exactly one input row",
+      "Single literal dropped in K-map folding"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each row of a truth table where output is 1 contributes one minterm containing every variable once to the canonical SOP expression."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "How many distinct Boolean functions can be defined on n = 2 binary variables?",
+    "options": [
+      "32",
+      "8",
+      "16",
+      "4"
+    ],
+    "correctIndex": 2,
+    "explanation": "There are 2ⁿ input rows (4) and 2 choices per row, giving 2^(2ⁿ) = 2⁴ = 16 possible functions."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What does \"fan-out\" measure for a digital logic gate?",
+    "options": [
+      "Max gate inputs an output can reliably drive",
+      "Propagation delay from input to output (ns)",
+      "Total input pins attached to a single gate",
+      "Static power consumed while holding steady"
+    ],
+    "correctIndex": 0,
+    "explanation": "Exceeding fan-out degrades output voltage margins and increases rise/fall times."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Which Boolean law states that A·B + A′·C + B·C = A·B + A′·C?",
+    "options": [
+      "Involution Law",
+      "Consensus Theorem",
+      "Absorption Law",
+      "Idempotent Law"
+    ],
+    "correctIndex": 1,
+    "explanation": "The redundant term B·C (the consensus of A·B and A′·C) can always be eliminated without changing the function."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "In CMOS logic technology, why is static power dissipation extremely low compared to older TTL logic?",
+    "options": [
+      "No direct VDD-to-ground path in steady state",
+      "Optical fibers replace silicon interconnects",
+      "CMOS gates operate with zero supply voltage",
+      "Outputs stay floating in high-impedance mode"
+    ],
+    "correctIndex": 0,
+    "explanation": "In steady state either the PMOS pull-up or NMOS pull-down network is off, so CMOS burns power mainly while switching."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the minimum number of 2-input NOR gates required to construct a 2-input AND gate?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "By De Morgan, A·B = (A′ + B′)′: use two NOR gates tied as inverters for A′ and B′, then feed both into a third NOR gate."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In Karnaugh map minimization, what is an \"essential prime implicant\"?",
+    "options": [
+      "Isolated single 1-cell with zero neighbors",
+      "Largest rectangular group of zeros on map",
+      "Redundant loop fully covered by two others",
+      "Prime implicant covering a unique minterm"
+    ],
+    "correctIndex": 3,
+    "explanation": "Every essential prime implicant must appear in any minimal SOP realization of the Boolean function."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "Which logic hazard causes a brief unwanted 0-pulse (glitch) in a combinational output that should stay constantly at 1 during a single-input transition?",
+    "options": [
+      "Dynamic hazard",
+      "Static-1 hazard",
+      "Metastability hazard",
+      "Static-0 hazard"
+    ],
+    "correctIndex": 1,
+    "explanation": "Static-1 hazards occur when two adjacent product terms covering the transition lack a consensus (bridging) term to hold the output high."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the bitwise result of 1010₂ XOR 1100₂ followed by AND 1001₂?",
+    "options": [
+      "0000",
+      "0110",
+      "1000",
+      "0010"
+    ],
+    "correctIndex": 0,
+    "explanation": "1010 ⊕ 1100 = 0110; then 0110 & 1001 = 0000."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the dual of the Boolean expression A·(B + 0) = A?",
+    "options": [
+      "A′ + (B′·0) = A′",
+      "A·(B′ + 1) = A",
+      "A + (B·1) = A",
+      "A + (B + 0) = A"
+    ],
+    "correctIndex": 2,
+    "explanation": "To form a Boolean dual, swap AND ↔ OR and constants 0 ↔ 1 while keeping literals unchanged."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "Which property defines a \"functionally complete\" set of logic gates?",
+    "options": [
+      "Contains strictly symmetric logic gates",
+      "Can build any arbitrary Boolean function",
+      "Consumes zero static leakage power",
+      "Shares identical gate propagation delays"
+    ],
+    "correctIndex": 1,
+    "explanation": "Examples of functionally complete sets include {NAND}, {NOR}, {AND, NOT}, and {OR, NOT}."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the key difference between a combinational logic circuit and a sequential logic circuit?",
+    "options": [
+      "Sequential output depends on inputs and state",
+      "Combinational circuits retain prior bytes",
+      "Combinational circuits always require a clock",
+      "Sequential circuits omit AND and OR gates"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adders and multiplexers are combinational; latches, flip-flops, counters, and registers are sequential."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "How many binary inputs and outputs does a basic half adder have?",
+    "options": [
+      "4 inputs, 2 outputs",
+      "3 inputs, 2 outputs",
+      "2 inputs, 1 output",
+      "2 inputs, 2 outputs"
+    ],
+    "correctIndex": 3,
+    "explanation": "A half adder adds two single bits (A, B) without carry-in, producing Sum = A ⊕ B and Carry = A · B."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which digital circuit performs the inverse of a multiplexer by routing a single input line to one of 2ⁿ output lines?",
+    "options": [
+      "Shift register",
+      "Demultiplexer (DEMUX)",
+      "Priority encoder",
+      "Magnitude comparator"
+    ],
+    "correctIndex": 1,
+    "explanation": "Select lines determine which of the 2ⁿ outputs receives the incoming data bit."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "How many select lines are required by an 8-to-1 multiplexer (MUX)?",
+    "options": [
+      "4",
+      "3",
+      "8",
+      "2"
+    ],
+    "correctIndex": 1,
+    "explanation": "An N-to-1 MUX needs log₂(N) select lines; for N = 8, log₂(8) = 3 select lines."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the characteristic equation of a D (Data/Delay) flip-flop?",
+    "options": [
+      "Q(next) = D",
+      "Q(next) = D′",
+      "Q(next) = D ⊕ Q",
+      "Q(next) = D + Q"
+    ],
+    "correctIndex": 0,
+    "explanation": "On each triggering clock edge, a D flip-flop simply captures and holds the value present at its D input."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "How does a latch differ from a flip-flop in sequential digital design?",
+    "options": [
+      "Latch needs no power; flip-flop needs a clock",
+      "Latch stores 8 bits; flip-flop stores 1 bit only",
+      "Latch is level-triggered; flip-flop is edge-triggered",
+      "Latch omits feedback; flip-flop uses feedback"
+    ],
+    "correctIndex": 2,
+    "explanation": "Edge-triggered flip-flops prevent race-around feedback loops within synchronous clock domains."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the Boolean expression for the Carry-out (Cout) of a full adder with inputs A, B, and Cin?",
+    "options": [
+      "A + B + Cin",
+      "A ⊕ B ⊕ Cin",
+      "A·B·Cin",
+      "A·B + Cin·(A ⊕ B)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Carry-out is 1 whenever at least two of the three inputs A, B, and Cin are 1."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What happens in a T (Toggle) flip-flop when its input T = 1 on a triggering clock edge?",
+    "options": [
+      "The output Q flips to its complement (Q′)",
+      "The output Q resets unconditionally to 0",
+      "The output Q stays unchanged",
+      "The output Q sets unconditionally to 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "When T = 0, it holds state; when T = 1, it toggles—making T flip-flops ideal for binary frequency dividers and ripple counters."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "How many flip-flops are required to build a synchronous MOD-16 binary counter?",
+    "options": [
+      "3",
+      "16",
+      "4",
+      "5"
+    ],
+    "correctIndex": 2,
+    "explanation": "With n flip-flops, a counter can represent 2ⁿ states; 2⁴ = 16 distinct states (0000 to 1111)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Which sequential circuit converts serial input data arriving one bit per clock cycle into parallel multi-bit output?",
+    "options": [
+      "SIPO shift register",
+      "Ripple-carry adder",
+      "PISO shift register",
+      "BCD-to-7-segment decoder"
+    ],
+    "correctIndex": 0,
+    "explanation": "Serial-In, Parallel-Out (SIPO) shifts bits down a chain of D flip-flops on each clock edge so all Q outputs can be read simultaneously."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the main advantage of a \"priority encoder\" over a regular binary encoder?",
+    "options": [
+      "Uses zero dynamic power during switching",
+      "Corrects single-bit parity errors inline",
+      "Multiplies two 4-bit integers in one cycle",
+      "Encodes highest-priority active input on ties"
+    ],
+    "correctIndex": 3,
+    "explanation": "Standard encoders produce invalid outputs if two input lines go high at once; priority encoders resolve ties deterministically."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the \"race-around condition\" in a level-triggered JK flip-flop?",
+    "options": [
+      "Two CPU cores modify one shared cache line together",
+      "Q toggles repeatedly while J=K=1 and clock stays high",
+      "Setup time exceeds the full system clock period",
+      "Multiplexer select lines float disconnected"
+    ],
+    "correctIndex": 1,
+    "explanation": "Master-slave or edge-triggered JK flip-flops solve race-around by sampling inputs only once per clock edge."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "Why is a Carry-Lookahead Adder (CLA) dramatically faster than a Ripple-Carry Adder (RCA) for wide integers?",
+    "options": [
+      "Computes carries in parallel using G and P terms",
+      "Skips adding the upper half of wide integers",
+      "Needs only half the transistors of a full RCA",
+      "Converts binary operands into BCD before adding"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a CLA, Gᵢ = Aᵢ·Bᵢ and Pᵢ = Aᵢ ⊕ Bᵢ let carry logic compute in O(log n) levels instead of O(n) delay."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the \"setup time\" (t_su) requirement of an edge-triggered flip-flop?",
+    "options": [
+      "The minimum time the data input must stay stable after the clock edge",
+      "The time required for the output Q to settle after the clock edge",
+      "The minimum time the data input must remain stable BEFORE the active clock edge",
+      "The minimum width of a reset pulse"
+    ],
+    "correctIndex": 2,
+    "explanation": "Violating setup or hold time can push the flip-flop into metastability, causing unpredictable output delays or oscillation."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the excitation input (J, K) required to transition a JK flip-flop from current state Q = 1 to next state Q(next) = 0?",
+    "options": [
+      "J = 1, K = X",
+      "J = 1, K = 0",
+      "J = 0, K = X",
+      "J = X (don’t care), K = 1"
+    ],
+    "correctIndex": 3,
+    "explanation": "From Q = 1 to 0, either reset (J=0, K=1) or toggle (J=1, K=1) works, so K must be 1 and J is don’t care (X)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the minimum number of 2-to-1 multiplexers required to implement any 4-to-1 multiplexer?",
+    "options": [
+      "2",
+      "5",
+      "3",
+      "4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Two 2-to-1 MUXes select between the four data inputs in the first stage, and a third 2-to-1 MUX picks between their two outputs."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In a 4-bit ripple counter with each flip-flop propagation delay of 10 ns, what is the worst-case maximum operating clock frequency limited by full ripple settling?",
+    "options": [
+      "25 MHz",
+      "100 MHz",
+      "50 MHz",
+      "12.5 MHz"
+    ],
+    "correctIndex": 0,
+    "explanation": "Total worst-case propagation = 4 × 10 ns = 40 ns, so maximum clock frequency = 1 / 40 ns = 25 MHz."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "How many half adders and OR gates are needed to build one full adder?",
+    "options": [
+      "1 half adder and 2 OR gates",
+      "2 half adders and 1 AND gate",
+      "3 half adders and 1 XOR gate",
+      "2 half adders and 1 OR gate"
+    ],
+    "correctIndex": 3,
+    "explanation": "HA1 adds A and B; HA2 adds that sum with Cin; an OR gate combines both carry outputs to produce Cout."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which pipeline hazard occurs when two instructions in different pipeline stages try to use the same hardware unit simultaneously?",
+    "options": [
+      "Control hazard",
+      "Thermal hazard",
+      "Data hazard",
+      "Structural hazard"
+    ],
+    "correctIndex": 3,
+    "explanation": "For example, if a single-ported unified memory serves both instruction fetch and data load in the same cycle, a structural hazard arises."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which instruction set philosophy uses variable-length instructions and complex operations that may directly access memory operands?",
+    "options": [
+      "SIMD",
+      "CISC",
+      "MISD",
+      "RISC"
+    ],
+    "correctIndex": 1,
+    "explanation": "CISC (Complex Instruction Set Computer) like x86 contrasts with load/store fixed-width RISC architectures like ARM and RISC-V."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "Which classic RISC pipeline has the five canonical stages IF, ID, EX, MEM, and WB?",
+    "options": [
+      "x86 real-mode pipeline",
+      "5-stage MIPS pipeline",
+      "Harvard drum pipeline",
+      "GPU warp scheduler"
+    ],
+    "correctIndex": 1,
+    "explanation": "Instructions pass sequentially through Instruction Fetch, Decode, Execute, Memory Access, and Write Back."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is a \"control hazard\" (branch hazard) in a pipelined processor?",
+    "options": [
+      "A cache miss stalls the final write-back stage",
+      "An external peripheral asserts the NMI line",
+      "Next fetch waits on an unresolved branch outcome",
+      "Two ALU ops write one register out of order"
+    ],
+    "correctIndex": 2,
+    "explanation": "Branch prediction, delayed branching, and speculative execution are used to reduce control-hazard pipeline flushes."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Which characteristic defines a \"load/store\" architecture?",
+    "options": [
+      "All instructions stay locked in L1 data cache",
+      "Only load/store access RAM; ALU uses registers",
+      "Every ALU op writes directly to a RAM address",
+      "Main memory is omitted from the CPU system"
+    ],
+    "correctIndex": 1,
+    "explanation": "Load/store design simplifies instruction encoding, decoding, and pipelining in RISC processors such as ARM and RISC-V."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "In Flynn’s taxonomy, how is a classic single-core sequential Von Neumann processor classified?",
+    "options": [
+      "MIMD",
+      "MISD",
+      "SIMD",
+      "SISD"
+    ],
+    "correctIndex": 3,
+    "explanation": "Single Instruction, Single Data (SISD): one control unit fetches a single instruction stream operating on one data item at a time."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What distinguishes a VLIW (Very Long Instruction Word) processor from a superscalar processor?",
+    "options": [
+      "Floating-point ops only vs integer ops only",
+      "Register-free execution vs deep L1 caches",
+      "In-order pipeline only vs non-pipelined core",
+      "Static compiler bundling vs dynamic hardware"
+    ],
+    "correctIndex": 3,
+    "explanation": "VLIW relies on the compiler to statically bundle independent operations; superscalar hardware dynamically schedules them at runtime."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "In a CPU pipeline, what is a \"bubble\" (pipeline stall)?",
+    "options": [
+      "Inserted NOP cycle delaying a dependent op",
+      "Unused bandwidth burst on a PCIe link lane",
+      "Overheating hotspot on the silicon processor die",
+      "Corrupted bit inside an external EEPROM chip"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stalls preserve correctness when forwarding cannot resolve a hazard—for example, on a classic load-use dependency."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the main drawback of making a CPU instruction pipeline extremely deep (e.g., 20–30 stages)?",
+    "options": [
+      "Steeper mispredict penalty and latch overhead",
+      "Loss of compatibility with L1/L2 RAM caches",
+      "Inability to execute 64-bit operating systems",
+      "Inability to perform native integer addition"
+    ],
+    "correctIndex": 0,
+    "explanation": "Flushing a 30-stage pipeline on a mispredicted branch wastes far more cycles than flushing a short 5-stage pipeline (seen in Pentium 4 NetBurst)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "A non-pipelined processor takes 120 ns per instruction. It is split into a 6-stage pipeline with balanced stages and 0 ns latch overhead (ideal). What is the theoretical throughput speedup?",
+    "options": [
+      "6×",
+      "4×",
+      "5×",
+      "12×"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ideal stage time is 120 / 6 = 20 ns, completing 1 instruction every 20 ns once full—a 6× speedup over 120 ns."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "A 5-stage pipeline has stage delays of 10, 12, 18, 14, and 11 ns, plus 2 ns register latch overhead per stage. What is its minimum clock cycle time?",
+    "options": [
+      "20 ns",
+      "18 ns",
+      "15 ns",
+      "67 ns"
+    ],
+    "correctIndex": 0,
+    "explanation": "The clock period is bounded by the slowest stage plus latch overhead: max(10,12,18,14,11) + 2 = 18 + 2 = 20 ns."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "According to Amdahl’s Law, if 60% of a program can be parallelized across 4 processors with zero overhead, what is the overall speedup?",
+    "options": [
+      "2.50×",
+      "1.60×",
+      "1.82×",
+      "2.00×"
+    ],
+    "correctIndex": 2,
+    "explanation": "Speedup = 1 / ((1 − 0.6) + 0.6/4) = 1 / (0.4 + 0.15) = 1 / 0.55 ≈ 1.82×."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In a classic 5-stage MIPS pipeline WITH full EX/MEM forwarding, how many stall cycles are still required between a `LW` instruction and an immediately following `ADD` using the loaded register?",
+    "options": [
+      "1 stall cycle",
+      "0 stall cycles",
+      "3 stall cycles",
+      "2 stall cycles"
+    ],
+    "correctIndex": 0,
+    "explanation": "Loaded data only becomes available after the MEM stage, so the immediately following ADD must stall 1 cycle before forwarding reaches EX."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "Which data hazard occurs when instruction i writes to a register before an earlier instruction j reads it, potentially overwriting j’s source value?",
+    "options": [
+      "WAW (Write-After-Write) output dependency",
+      "Structural hazard",
+      "WAR (Write-After-Read) anti-dependency",
+      "RAW (Read-After-Write) true dependency"
+    ],
+    "correctIndex": 2,
+    "explanation": "WAR is a false (name) dependency eliminated in modern CPUs via register renaming."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is \"loop unrolling\" as a compiler optimization for pipelined processors?",
+    "options": [
+      "Pins loop variables inside the L3 victim cache",
+      "Duplicates loop body to cut branch overhead",
+      "Offloads loop iterations directly to the GPU",
+      "Replaces conditional branches with interrupts"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unrolling amortizes loop-counter increments and branch instructions while giving schedulers more independent instructions to hide latency."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What does \"predicated execution\" (conditional move/ARM IT blocks) help avoid in deeply pipelined processors?",
+    "options": [
+      "DRAM refresh cycles during active workloads",
+      "Bus contention between attached USB devices",
+      "Flushes from hard-to-predict short branches",
+      "TLB misses when crossing large page bounds"
+    ],
+    "correctIndex": 2,
+    "explanation": "Executing both paths or suppressing writes via predicate bits converts a risky control hazard into harmless data flow."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In Flynn’s taxonomy, how is a multi-core CPU where different cores independently run different programs on different data classified?",
+    "options": [
+      "SIMD",
+      "MISD",
+      "SISD",
+      "MIMD"
+    ],
+    "correctIndex": 3,
+    "explanation": "Multiple Instruction, Multiple Data (MIMD): each core maintains its own instruction stream and dataset."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "What is the speedup of a pipeline with k stages executing n instructions with no stalls, compared to a non-pipelined processor taking k cycles per instruction?",
+    "options": [
+      "(k + n − 1) / n",
+      "n·k / (k + n − 1)",
+      "k² / n",
+      "k / n"
+    ],
+    "correctIndex": 1,
+    "explanation": "Non-pipelined takes n·k cycles; pipelined takes k + (n − 1) cycles to fill and complete, approaching k as n grows large."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the decimal ASCII code for the uppercase letter \"A\"?",
+    "options": [
+      "48",
+      "97",
+      "65",
+      "32"
+    ],
+    "correctIndex": 2,
+    "explanation": "In ASCII, uppercase A–Z span 65–90, lowercase a–z span 97–122, and digits 0–9 span 48–57."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the decimal ASCII code for the space character (\" \")?",
+    "options": [
+      "32",
+      "48",
+      "13",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "Code 32 (0x20) is the first printable ASCII character; codes 0–31 and 127 are control characters."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "How many distinct characters can standard 7-bit ASCII represent?",
+    "options": [
+      "256",
+      "128",
+      "64",
+      "65,536"
+    ],
+    "correctIndex": 1,
+    "explanation": "With 7 bits, 2⁷ = 128 code points (0–127) cover English letters, digits, punctuation, and control codes."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "What is the decimal ASCII code for the digit character \"0\"?",
+    "options": [
+      "96",
+      "0",
+      "48",
+      "65"
+    ],
+    "correctIndex": 2,
+    "explanation": "Digits \"0\" through \"9\" occupy consecutive ASCII codes 48–57 (0x30–0x39), so subtracting 48 converts a digit character to its integer value."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "How does the bit difference between uppercase \"A\" (65) and lowercase \"a\" (97) behave in ASCII?",
+    "options": [
+      "They differ only in bit 5 (value 32 = 0x20)",
+      "They differ only in the most significant bit (bit 7)",
+      "They differ only in bit 0 (value 1)",
+      "They are exact bitwise complements of each other"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adding or clearing 32 (0x20) toggles ASCII case between A–Z (65–90) and a–z (97–122)."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "Why is UTF-8 strictly backward-compatible with standard 7-bit ASCII?",
+    "options": [
+      "UTF-8 strips all non-ASCII characters automatically",
+      "UTF-8 uses fixed 16-bit units matching ASCII exactly",
+      "UTF-8 stores ASCII characters in big-endian order only",
+      "Every ASCII character (0x00–0x7F) encodes as the exact same single byte in UTF-8"
+    ],
+    "correctIndex": 3,
+    "explanation": "Single-byte UTF-8 sequences start with leading bit 0, matching legacy ASCII files byte for byte."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What is the fixed byte size of every single character code unit in UTF-32?",
+    "options": [
+      "4 bytes (32 bits)",
+      "1 byte (8 bits)",
+      "2 bytes (16 bits)",
+      "8 bytes (64 bits)"
+    ],
+    "correctIndex": 0,
+    "explanation": "UTF-32 maps every Unicode code point directly to one 32-bit integer, making indexing O(1) at the cost of high memory usage."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "What does the acronym BOM stand for at the beginning of a UTF-16 or UTF-8 text file?",
+    "options": [
+      "Bit Overflow Monitor",
+      "Byte Order Mark",
+      "Binary Offset Mask",
+      "Block Output Marker"
+    ],
+    "correctIndex": 1,
+    "explanation": "The BOM (U+FEFF) lets readers distinguish UTF-16LE (FF FE) from UTF-16BE (FE FF) and identify UTF-8 encoding."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "How does UTF-16 encode Unicode code points above U+FFFF (such as emojis like 😀 at U+1F600)?",
+    "options": [
+      "It cannot represent code points above U+FFFF",
+      "Using a 4-byte UTF-8 prefix sequence",
+      "Using a single 16-bit unit with a parity bit",
+      "Using a pair of 16-bit code units called a surrogate pair"
+    ],
+    "correctIndex": 3,
+    "explanation": "High surrogates (U+D800–U+DBFF) and low surrogates (U+DC00–U+DFFF) combine to address up to U+10FFFF."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In a Hamming(7,4) error-correcting code, how many parity bits are added to 4 data bits to detect and correct any single-bit error?",
+    "options": [
+      "1 parity bit",
+      "4 parity bits",
+      "2 parity bits",
+      "3 parity bits"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hamming codes require p parity bits where 2ᵖ ≥ m + p + 1; for m = 4 data bits, p = 3 satisfies 8 ≥ 8."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "In Microsoft Word, which keyboard shortcut justifies paragraph text so both left and right margins align cleanly?",
+    "options": [
+      "Ctrl + R",
+      "Ctrl + L",
+      "Ctrl + E",
+      "Ctrl + J"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ctrl+E centers, Ctrl+L left-aligns, Ctrl+R right-aligns, and Ctrl+J justifies text."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "In Microsoft PowerPoint, which shortcut starts the slide show from the CURRENT slide instead of the first slide?",
+    "options": [
+      "F5",
+      "Alt + F5",
+      "Shift + F5",
+      "Ctrl + F5"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pressing F5 starts from slide 1, whereas Shift+F5 launches presentation mode directly from the active slide."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "In Microsoft Windows, which shortcut opens File Explorer directly?",
+    "options": [
+      "Win + I",
+      "Win + D",
+      "Win + R",
+      "Win + E"
+    ],
+    "correctIndex": 3,
+    "explanation": "Win+E opens File Explorer, Win+R opens the Run dialog, Win+D shows the desktop, and Win+I opens Settings."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "In Microsoft Excel, which default file extension is used by modern standard (non-macro) workbooks since Office 2007?",
+    "options": [
+      ".xlsm",
+      ".csv",
+      ".xls",
+      ".xlsx"
+    ],
+    "correctIndex": 3,
+    "explanation": "Office Open XML workbooks use .xlsx, replacing the older binary .xls format; macro-enabled workbooks use .xlsm."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "In Microsoft Word, which keyboard shortcut opens the Spelling and Grammar / Editor check pane?",
+    "options": [
+      "F2",
+      "F1",
+      "F12",
+      "F7"
+    ],
+    "correctIndex": 3,
+    "explanation": "F7 invokes proofing tools, F1 opens Help, F2 renames items in Windows/edits cells in Excel, and F12 opens Save As."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "easy",
+    "questionText": "In Microsoft Windows, which shortcut minimizes or restores all open windows to reveal the desktop immediately?",
+    "options": [
+      "Win + D",
+      "Alt + F4",
+      "Win + Tab",
+      "Win + L"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pressing Win+D toggles showing the desktop; pressing it again restores the minimized windows."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "In Microsoft Excel, which shortcut inserts the current system date statically into the active cell?",
+    "options": [
+      "Ctrl + Shift + ; (colon)",
+      "Ctrl + ; (semicolon)",
+      "Alt + D",
+      "Ctrl + T"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ctrl+; enters a static date, while Ctrl+Shift+; enters the current static time (unlike volatile =TODAY() or =NOW())."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "In Microsoft Excel, which shortcut wraps selected tabular data into a formal Excel Table object?",
+    "options": [
+      "Ctrl + K",
+      "Ctrl + E",
+      "Ctrl + Q",
+      "Ctrl + T"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ctrl+T (or Ctrl+L) opens the Create Table dialog, unlocking structured references and automatic styling/filtering."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "In Microsoft Word, which feature automatically combines a template letter with a spreadsheet of recipient names and addresses?",
+    "options": [
+      "SmartArt",
+      "Macros",
+      "Mail Merge",
+      "Track Changes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mail Merge links a main document to a data source to produce personalized letters, envelopes, labels, or emails in bulk."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "In Microsoft Windows, which keyboard shortcut opens the Clipboard History panel (when enabled)?",
+    "options": [
+      "Win + C",
+      "Ctrl + Shift + V",
+      "Alt + V",
+      "Win + V"
+    ],
+    "correctIndex": 3,
+    "explanation": "Win+V displays multiple recently copied text/image items and lets you pin frequently used snippets."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "medium",
+    "questionText": "In Microsoft Excel, which key combination automatically sums a contiguous column or row of numbers using AutoSum?",
+    "options": [
+      "Shift + =",
+      "Ctrl + Shift + S",
+      "Ctrl + =",
+      "Alt + ="
+    ],
+    "correctIndex": 3,
+    "explanation": "Pressing Alt+= inserts =SUM(...) targeting the adjacent numeric range directly above or to the left of the active cell."
+  },
+  {
+    "topicId": "cs-hardware-binary",
+    "difficulty": "hard",
+    "questionText": "In Microsoft Excel, what distinguishes `INDEX/MATCH` from classic `VLOOKUP` when looking up values?",
+    "options": [
+      "Pulls dynamic arrays from closed CSV workbooks",
+      "Works exclusively on text strings, never numbers",
+      "Supports left-lookups and inserted columns",
+      "Recalculates automatically every single second"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because `VLOOKUP` relies on a fixed positive column index relative to the leftmost column, `INDEX/MATCH` (and modern `XLOOKUP`) is far more flexible and resilient."
+  }
+]

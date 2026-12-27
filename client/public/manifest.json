@@ -1,0 +1,17 @@
+{
+  "name": "CompWorld — Competitive MCQ Quiz Arena",
+  "short_name": "CompWorld",
+  "description": "Competitive exam MCQ quiz arena with Ludo King-style private multiplayer rooms, sub-blocks, timer, negative marking, and progress tracking.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

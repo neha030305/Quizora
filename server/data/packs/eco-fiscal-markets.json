@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Who presented the first Union Budget of independent India in November 1947?",
+    "options": [
+      "R. K. Shanmukham Chetty",
+      "John Mathai",
+      "C. D. Deshmukh",
+      "T. T. Krishnamachari"
+    ],
+    "correctIndex": 0,
+    "explanation": "R. K. Shanmukham Chetty, India's first Finance Minister, presented independent India's first Union Budget on November 26, 1947."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which former Finance Minister holds the record for presenting the highest number of Union Budgets in India (10 budgets)?",
+    "options": [
+      "P. Chidambaram",
+      "Morarji Desai",
+      "Pranab Mukherjee",
+      "Manmohan Singh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Morarji Desai presented 10 Union Budgets (eight full and two interim), including two on his birthday (February 29)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "From which financial year did the Government of India advance the presentation date of the Union Budget to February 1?",
+    "options": [
+      "2014-15",
+      "2016-17",
+      "2017-18",
+      "2019-20"
+    ],
+    "correctIndex": 2,
+    "explanation": "Starting with Union Budget 2017-18, the presentation date moved from the last working day of February to February 1 so appropriations could pass before April 1."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which division within the Ministry of Finance is primarily responsible for preparing the Union Budget of India?",
+    "options": [
+      "Department of Revenue",
+      "Department of Financial Services",
+      "Department of Disinvestment",
+      "Budget Division, Department of Economic Affairs"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Budget Division inside the Department of Economic Affairs (DEA) coordinates and prepares the annual Union Budget."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which Article of the Indian Constitution defines a 'Money Bill' in Parliament?",
+    "options": [
+      "Article 110",
+      "Article 111",
+      "Article 114",
+      "Article 117"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 110 defines Money Bills, covering matters like taxation, borrowing, and custody of the Consolidated and Contingency Funds."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which parliamentary document is traditionally tabled a day before the Union Budget to review the economy's performance?",
+    "options": [
+      "Comptroller's Audit Report",
+      "Economic Survey",
+      "Finance Commission Report",
+      "Monetary Policy Statement"
+    ],
+    "correctIndex": 1,
+    "explanation": "Prepared by the Chief Economic Adviser's team in the Department of Economic Affairs, the Economic Survey reviews the past year's economic performance."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which fund of the Government of India holds money held by the government in trust, such as provident fund deposits and small savings?",
+    "options": [
+      "Consolidated Fund of India",
+      "Contingency Fund of India",
+      "Public Account of India",
+      "Sovereign Wealth Fund of India"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Article 266(2), the Public Account holds fiduciary receipts such as provident funds and judicial deposits where the government acts as a banker."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which constitutional fund is placed at the disposal of the President of India to meet unforeseen urgent expenditures?",
+    "options": [
+      "Consolidated Fund of India",
+      "Reserve Stabilization Fund",
+      "National Calamity Fund",
+      "Contingency Fund of India"
+    ],
+    "correctIndex": 3,
+    "explanation": "Constituted under Article 267(1), the Contingency Fund acts as an imprest account at the President's disposal for urgent unforeseen spending, pending parliamentary approval."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Receipts of the government that neither create a liability nor reduce an asset (such as taxes and dividends) are called:",
+    "options": [
+      "Revenue Receipts",
+      "Capital Receipts",
+      "Non-Debt Capital Receipts",
+      "Contingent Receipts"
+    ],
+    "correctIndex": 0,
+    "explanation": "Revenue receipts consist of tax and non-tax revenues (like interest, dividends, and fees) that do not alter the government's asset-liability position."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which Article of the Indian Constitution mandates that no tax shall be levied or collected except by authority of law?",
+    "options": [
+      "Article 266",
+      "Article 265",
+      "Article 268",
+      "Article 275"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 265 prohibits the executive from levying or collecting any tax without legislative authority enacted by Parliament or a State Legislature."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which Bill gives legal effect to the Government of India's taxation proposals for the upcoming financial year?",
+    "options": [
+      "Appropriation Bill",
+      "Demands for Grants Bill",
+      "Finance Bill",
+      "Fiscal Consolidation Bill"
+    ],
+    "correctIndex": 2,
+    "explanation": "Introduced alongside the Budget under Article 117, the Finance Bill implements new taxes, rate modifications, and continuation of existing tax laws."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Under Article 114 of the Constitution, what is the purpose of an Appropriation Bill?",
+    "options": [
+      "To amend income tax slabs",
+      "To authorize state borrowing",
+      "To transfer funds to the RBI",
+      "To authorize withdrawal of funds from the Consolidated Fund of India"
+    ],
+    "correctIndex": 3,
+    "explanation": "No money can be withdrawn from the Consolidated Fund of India except under appropriation made by law through the Appropriation Bill passed by Parliament."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "In India's budgetary classification, the formal distinction between 'Plan' and 'Non-Plan' expenditure was abolished starting from which financial year?",
+    "options": [
+      "2017-18",
+      "2015-16",
+      "2016-17",
+      "2018-19"
+    ],
+    "correctIndex": 0,
+    "explanation": "Following the abolition of the Planning Commission, Union Budget 2017-18 replaced the Plan/Non-Plan split with a Revenue/Capital classification."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which committee recommended separating the Railway Budget from the General Budget in 1924?",
+    "options": [
+      "Hilton Young Commission",
+      "Acworth Committee",
+      "Babington Smith Committee",
+      "Lee Commission"
+    ],
+    "correctIndex": 1,
+    "explanation": "Based on the Acworth Committee's recommendations (1920-21), the Railway Budget was separated from the General Budget starting in 1924."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which committee recommended merging the Railway Budget back into the General Union Budget?",
+    "options": [
+      "Rangarajan Committee",
+      "Vijay Kelkar Committee",
+      "Bibek Debroy Committee",
+      "Bimal Jalan Committee"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Bibek Debroy Committee (2015) on railway restructuring recommended ending the separate Railway Budget, implemented in 2017-18."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Disinvestment proceeds from selling shares in Public Sector Enterprises (PSEs) are classified in the Union Budget as:",
+    "options": [
+      "Tax Revenue Receipts",
+      "Non-Tax Revenue Receipts",
+      "Debt-Creating Capital Receipts",
+      "Non-Debt Capital Receipts"
+    ],
+    "correctIndex": 3,
+    "explanation": "Disinvestment reduces the government's equity assets without adding debt liability, so it is recorded under Non-Debt Capital Receipts."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "In parliamentary budget discussions, what does 'Charged Expenditure' on the Consolidated Fund of India mean?",
+    "options": [
+      "It can be discussed but not voted upon by the Lok Sabha",
+      "It is strictly excluded from parliamentary discussion",
+      "It requires a two-thirds majority in both Houses",
+      "It is financed solely through external borrowing"
+    ],
+    "correctIndex": 0,
+    "explanation": "Charged items—such as salaries of the President, Supreme Court judges, and CAG—are non-votable, though Parliament may discuss them."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which type of cut motion in the Lok Sabha proposes reducing the amount of a demand to Rs. 1 to express disapproval of the underlying policy?",
+    "options": [
+      "Economy Cut Motion",
+      "Policy Cut Motion",
+      "Token Cut Motion",
+      "Closure Motion"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Policy Cut Motion asks that the demand be reduced to Rs. 1, signaling total disapproval of the government policy behind the demand."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which budget practice tracks public spending specifically aimed at the welfare and empowerment of women?",
+    "options": [
+      "Zero-Based Budgeting",
+      "Line-Item Budgeting",
+      "Gender Budgeting",
+      "Incremental Budgeting"
+    ],
+    "correctIndex": 2,
+    "explanation": "Introduced in India's Union Budget in 2005-06, Gender Budgeting presents a Gender Budget Statement showing allocations benefiting women."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which grant is moved under Article 115 when money already spent on a service during a financial year exceeds the amount granted by Parliament?",
+    "options": [
+      "Supplementary Grant",
+      "Additional Grant",
+      "Token Grant",
+      "Excess Grant"
+    ],
+    "correctIndex": 3,
+    "explanation": "An Excess Grant is voted by the Lok Sabha after the financial year closes, following review by the Public Accounts Committee, to regularize overspending."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "When a government proposes transferring funds from one already-approved head of expenditure to a new service, which grant of Rs. 1 is moved in the Lok Sabha?",
+    "options": [
+      "Token Grant",
+      "Exceptional Grant",
+      "Vote of Credit",
+      "Excess Grant"
+    ],
+    "correctIndex": 0,
+    "explanation": "A Token Grant requests a nominal sum of Rs. 1 for a new service whose full cost is met by reappropriation from savings within existing grants."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which parliamentary device acts as a 'blank cheque' granted to the executive for meeting an unexpected demand when service details cannot be stated in advance?",
+    "options": [
+      "Vote on Account",
+      "Vote of Credit",
+      "Supplementary Grant",
+      "Economy Cut"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Article 116(1)(b), a Vote of Credit allows the Lok Sabha to grant funds without detailed estimates during emergencies like wars."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Under the FRBM Act, 2003, which three policy statements must be laid before Parliament along with the Annual Financial Statement?",
+    "options": [
+      "Monetary Policy, Debt Policy, and Trade Balance Statements",
+      "Revenue Audit, Cash Reserve, and Subsidy Statements",
+      "Macro-Economic Framework, Medium-Term Fiscal Policy, and Fiscal Policy Strategy Statements",
+      "Asset Monetization, Capital Account, and Tax Expenditure Statements"
+    ],
+    "correctIndex": 2,
+    "explanation": "Section 3 of the FRBM Act requires tabling the Macro-Economic Framework, Medium-Term Fiscal Policy, and Fiscal Policy Strategy statements with the Budget."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which form of budgeting evaluates government schemes primarily on measurable outputs and deliverables rather than merely inputs spent?",
+    "options": [
+      "Incremental Budgeting",
+      "Traditional Line-Item Budgeting",
+      "Sunset Budgeting",
+      "Outcome Budgeting"
+    ],
+    "correctIndex": 3,
+    "explanation": "First introduced in India in 2005-06, Outcome Budgeting links financial outlays to physical outputs and tangible developmental outcomes."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In parliamentary procedure, what is the 'Guillotine' during the passing of the Union Budget?",
+    "options": [
+      "Voting on all remaining undisposed Demands for Grants at the end of the allotted time without further discussion",
+      "Referring the entire Finance Bill to a Joint Parliamentary Committee",
+      "Canceling a Tax Proposal introduced in the Rajya Sabha",
+      "Automatically extending the previous year's budget by six months"
+    ],
+    "correctIndex": 0,
+    "explanation": "On the final day fixed for voting on Demands for Grants, the Speaker puts all remaining demands to vote at once—a procedure called the Guillotine."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What is the key procedural difference between a 'Vote on Account' and a full 'Interim Budget' in India?",
+    "options": [
+      "A Vote on Account includes major tax overhauls, while an Interim Budget cannot",
+      "A Vote on Account only seeks approval for short-term expenditure, whereas an Interim Budget presents both receipts and expenditures",
+      "An Interim Budget is passed only by the Rajya Sabha",
+      "A Vote on Account remains valid for two full financial years"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Vote on Account covers essential short-term spending until the new government passes a full budget, whereas an Interim Budget presents complete estimates of receipts and outlays."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What does a 'Zero Primary Deficit' signify for a government's finances?",
+    "options": [
+      "Total revenue equals total expenditure",
+      "The government has zero outstanding public debt",
+      "Current borrowing is used entirely to pay interest on past debt",
+      "Tax collections are equal to capital expenditure"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because Primary Deficit = Fiscal Deficit minus interest payments, a zero primary deficit means new borrowing only covers existing interest obligations."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Fiscal policy that cuts taxes and raises government spending during a recession to stimulate demand is called:",
+    "options": [
+      "Contractionary fiscal policy",
+      "Austerity policy",
+      "Pro-cyclical policy",
+      "Expansionary fiscal policy"
+    ],
+    "correctIndex": 3,
+    "explanation": "Expansionary fiscal policy boosts aggregate demand during downturns through higher public spending, lower taxes, or both."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "In India's Union Budget 2026-27, what was the Budget Estimate (BE) target for the fiscal deficit as a percentage of GDP?",
+    "options": [
+      "4.3%",
+      "3.0%",
+      "5.1%",
+      "6.4%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Union Budget 2026-27 pegged the fiscal deficit target at 4.3% of GDP, down from the 4.4% revised estimate for 2025-26."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What does a persistent 'Revenue Deficit' indicate about a government's budget?",
+    "options": [
+      "Capital expenditure exceeds capital receipts",
+      "Regular operating expenditure exceeds recurring revenue, implying borrowing to finance consumption",
+      "Imports exceed exports in the current account",
+      "State transfers exceed Union tax revenue"
+    ],
+    "correctIndex": 1,
+    "explanation": "A revenue deficit means the government is dissaving—its day-to-day revenues fail to cover recurring revenue expenses like salaries, subsidies, and interest."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "A government budget in which total receipts equal total expenditures is known as a:",
+    "options": [
+      "Surplus Budget",
+      "Deficit Budget",
+      "Balanced Budget",
+      "Zero-Coupon Budget"
+    ],
+    "correctIndex": 2,
+    "explanation": "A balanced budget occurs when projected total revenues match total planned spending, resulting in zero net budgetary deficit."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which fiscal rule originally required India's Central Government to eliminate its revenue deficit and cap the fiscal deficit at 3% of GDP?",
+    "options": [
+      "GST Compensation Act, 2017",
+      "Finance Commission Act, 1951",
+      "Fiscal Consolidation Ordinance, 1991",
+      "FRBM Act, 2003"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Fiscal Responsibility and Budget Management (FRBM) Act, 2003 originally set targets of 3% fiscal deficit and zero revenue deficit by 2008-09."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "When a government increases spending during a boom and cuts spending during a recession, its fiscal policy is described as:",
+    "options": [
+      "Pro-cyclical",
+      "Counter-cyclical",
+      "Neutral",
+      "Monetized"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pro-cyclical fiscal policy reinforces the business cycle—amplifying booms and deepening downturns—unlike stabilizing counter-cyclical policy."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "On which date did the FRBM Act, 2003 officially come into force in India?",
+    "options": [
+      "April 1, 2003",
+      "July 5, 2004",
+      "January 1, 2005",
+      "August 26, 2003"
+    ],
+    "correctIndex": 1,
+    "explanation": "Enacted in August 2003, the FRBM Act and its accompanying Rules officially came into effect on July 5, 2004."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which concept of deficit was formally discontinued by the Government of India in 1997 following the discontinuation of ad-hoc Treasury Bills?",
+    "options": [
+      "Primary Deficit",
+      "Revenue Deficit",
+      "Conventional Budgetary Deficit",
+      "Effective Revenue Deficit"
+    ],
+    "correctIndex": 2,
+    "explanation": "Until 1997, the Budgetary Deficit tracked short-term financing via ad-hoc T-bills; replacing them with Ways and Means Advances ended its use."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Effective Revenue Deficit (ERD) was introduced into the Indian Union Budget documents starting in which financial year?",
+    "options": [
+      "2004-05",
+      "2008-09",
+      "2014-15",
+      "2011-12"
+    ],
+    "correctIndex": 3,
+    "explanation": "Effective Revenue Deficit—Revenue Deficit minus grants for creation of capital assets—was first introduced in Union Budget 2011-12 and inserted into FRBM in 2012."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Under the FRBM Act's 'escape clause' (added via the 2018 amendment), up to what maximum percentage point deviation from the annual fiscal deficit target is allowed in exceptional circumstances?",
+    "options": [
+      "0.5 percentage points of GDP",
+      "1.0 percentage point of GDP",
+      "1.5 percentage points of GDP",
+      "2.0 percentage points of GDP"
+    ],
+    "correctIndex": 0,
+    "explanation": "Section 4(2) permits a deviation of up to 0.5% of GDP during specified events like national security crises, calamities, or severe output slowdowns."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which metric did the N. K. Singh FRBM Review Committee propose setting as a combined general government (Centre + States) debt ceiling?",
+    "options": [
+      "50% of GDP (30% Centre, 20% States)",
+      "60% of GDP (40% Centre, 20% States)",
+      "70% of GDP (45% Centre, 25% States)",
+      "80% of GDP (50% Centre, 30% States)"
+    ],
+    "correctIndex": 1,
+    "explanation": "The N. K. Singh Committee recommended a 60% combined debt-to-GDP anchor, split 40% for the Centre and 20% for the States, adopted via the 2018 FRBM amendment."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Under the updated fiscal consolidation roadmap presented in India's Union Budget 2026-27, what is the Centre's targeted debt-to-GDP ratio by March 2031?",
+    "options": [
+      "40% (±1%) of GDP",
+      "45% (±1%) of GDP",
+      "50% (±1%) of GDP",
+      "55% (±1%) of GDP"
+    ],
+    "correctIndex": 2,
+    "explanation": "With Central debt estimated at 55.6% of GDP in 2026-27 BE, the medium-term roadmap aims to bring it down to roughly 50% (±1%) by March 2031."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "The concept of 'Monetized Deficit' was formally recommended to be tracked by which RBI-appointed committee in 1985?",
+    "options": [
+      "Narasimham Committee",
+      "Rangarajan Committee",
+      "Tarapore Committee",
+      "Sukhamoy Chakravarty Committee"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Sukhamoy Chakravarty Committee (1985) highlighted the inflationary risk of automatic deficit monetization and defined the Monetized Deficit."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "When government infrastructure spending boosts private sector productivity and encourages additional private investment, it is termed:",
+    "options": [
+      "Crowding-in effect",
+      "Crowding-out effect",
+      "Fiscal drag",
+      "Liquidity trap"
+    ],
+    "correctIndex": 0,
+    "explanation": "Productive public capital expenditure (roads, power, ports) lowers private business costs and raises expected returns, crowding in private investment."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Using initial small doses of government spending during a depression to trigger self-sustaining private-sector recovery is called:",
+    "options": [
+      "Fiscal austerity",
+      "Pump priming",
+      "Tax smoothing",
+      "Monetarism"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pump priming refers to targeted temporary public expenditure designed to stimulate consumer demand and restore private business confidence."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In a simple closed Keynesian model with constant Marginal Propensity to Consume (MPC), how does the magnitude of the lump-sum tax multiplier compare to the government spending multiplier?",
+    "options": [
+      "The tax multiplier is larger in absolute value",
+      "Both multipliers are identical in absolute value and sign",
+      "The tax multiplier is smaller in absolute value by exactly 1",
+      "The tax multiplier is always zero"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spending multiplier is 1/(1-MPC) while the tax multiplier is -MPC/(1-MPC), so the absolute difference is exactly 1 (giving a balanced-budget multiplier of 1)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What is the 'Golden Rule' of public finance regarding government borrowing?",
+    "options": [
+      "Borrowing must never exceed export earnings",
+      "Governments must maintain a primary surplus at all times",
+      "Borrowing should finance only external debt repayments",
+      "Over the economic cycle, governments should borrow only to invest, not to fund current spending"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Golden Rule holds that recurring expenditure should be covered by taxes, restricting borrowing strictly to productive capital investments that benefit future taxpayers."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In public debt sustainability analysis, what happens to the debt-to-GDP ratio when the nominal interest rate on debt (r) exceeds the nominal GDP growth rate (g) and the primary balance is zero?",
+    "options": [
+      "The debt-to-GDP ratio rises over time",
+      "The debt-to-GDP ratio falls automatically",
+      "The debt-to-GDP ratio remains constant",
+      "The primary balance turns into a surplus automatically"
+    ],
+    "correctIndex": 0,
+    "explanation": "The debt dynamics equation shows Δ(D/Y) ≈ (r - g)(D/Y) - pb; when r > g and primary balance (pb) is zero, the debt ratio snowballs upward."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What does a 'Cyclically Adjusted (Structural) Fiscal Deficit' measure?",
+    "options": [
+      "Fiscal deficit including only interest payments",
+      "The underlying fiscal deficit that would exist if the economy were operating at potential GDP",
+      "Total deficit of public sector enterprises alone",
+      "The deficit financed strictly by foreign sovereign bonds"
+    ],
+    "correctIndex": 1,
+    "explanation": "It strips out temporary revenue and spending swings driven by the business cycle to reveal the structural, policy-driven fiscal stance."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which key institution did the N. K. Singh FRBM Review Committee recommend establishing to provide independent fiscal forecasts and monitor compliance?",
+    "options": [
+      "Public Debt Management Office",
+      "Monetary Stabilization Board",
+      "Fiscal Council",
+      "National Expenditure Commission"
+    ],
+    "correctIndex": 2,
+    "explanation": "The committee recommended a three-member independent Fiscal Council to prepare macro forecasts and advise on triggering the FRBM escape clause."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What does 'Fiscal Consolidation' mean in macroeconomic policy?",
+    "options": [
+      "Merging central and state tax departments into one ministry",
+      "Replacing all direct taxes with a flat indirect consumption tax",
+      "Increasing public borrowing to finance long-term deficits",
+      "Policy measures aimed at reducing government fiscal deficits and stabilizing public debt accumulation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fiscal consolidation combines revenue mobilization and expenditure rationalization to narrow deficits and put the debt-to-GDP ratio on a sustainable path."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What is the term 'Fiscal Cliff' used to describe?",
+    "options": [
+      "An abrupt combination of expiring tax cuts and automatic spending cuts that sharply contracts the economy",
+      "A sudden drop in sovereign gold reserves held by the central bank",
+      "The maximum statutory borrowing limit set by a municipal body",
+      "The gap between projected and actual corporate dividend tax receipts"
+    ],
+    "correctIndex": 0,
+    "explanation": "Coined prominently in the US in 2012, a fiscal cliff occurs when simultaneous tax hikes and spending cuts suddenly withdraw stimulus and risk recession."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Under the 2018 amendment to the FRBM Act, what became the primary operational target replacing the eliminated revenue deficit target?",
+    "options": [
+      "Effective Revenue Deficit of 0%",
+      "Fiscal Deficit of 3% of GDP alongside Debt-to-GDP ratio targets",
+      "Primary Surplus of 2% of GDP",
+      "Current Account Deficit below 1.5% of GDP"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Finance Act 2018 amended FRBM to omit the revenue deficit elimination mandate and anchor policy on debt-to-GDP ratios (40% Centre, 60% combined) and a 3% fiscal deficit goal."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "How many total members comprise the Finance Commission of India, including its Chairperson?",
+    "options": [
+      "3 members",
+      "4 members",
+      "5 members",
+      "7 members"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Article 280(1), the Finance Commission consists of a Chairperson and four other members appointed by the President of India."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Who was the Chairman of the First Finance Commission of India (constituted in 1951 for 1952-57)?",
+    "options": [
+      "K. Santhanam",
+      "A. K. Chanda",
+      "P. V. Rajamannar",
+      "K. C. Neogy"
+    ],
+    "correctIndex": 3,
+    "explanation": "K. C. Neogy chaired the First Finance Commission, constituted in November 1951 to cover the award period 1952-57."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Who chaired the 15th Finance Commission of India (covering the extended period 2020-26)?",
+    "options": [
+      "N. K. Singh",
+      "Y. V. Reddy",
+      "Vijay Kelkar",
+      "C. Rangarajan"
+    ],
+    "correctIndex": 0,
+    "explanation": "N. K. Singh chaired the 15th Finance Commission, which submitted reports for 2020-21 and the five-year period 2021-26."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What percentage of the Central divisible tax pool was recommended for vertical devolution to the States by the 14th Finance Commission?",
+    "options": [
+      "32%",
+      "42%",
+      "41%",
+      "30.5%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chaired by Y. V. Reddy, the 14th Finance Commission raised states' share sharply by 10 percentage points from 32% to 42% for 2015-20."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What percentage of the divisible tax pool did the 16th Finance Commission recommend for vertical devolution to the States for 2026-31?",
+    "options": [
+      "39%",
+      "40%",
+      "41%",
+      "45%"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 16th Finance Commission (tabled February 1, 2026) retained the states' vertical share in central taxes at 41%, unchanged from the 15th FC."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Are the recommendations made by the Finance Commission of India legally binding on the Union Government?",
+    "options": [
+      "Yes, binding under Article 281",
+      "Yes, binding unless rejected by the Supreme Court",
+      "Yes, binding only for GST collections",
+      "No, they are advisory in nature"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Finance Commission is a constitutional advisory body; the government is not legally bound to accept its recommendations, though conventions strongly favor acceptance."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "To whom does the Finance Commission of India submit its recommendations report?",
+    "options": [
+      "The President of India",
+      "The Prime Minister of India",
+      "The Speaker of the Lok Sabha",
+      "The Comptroller and Auditor General"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Finance Commission submits its report to the President, who under Article 281 causes it to be laid before each House of Parliament with an explanatory memorandum."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which Chairman headed the 12th Finance Commission (2005-2010), which raised states' vertical share to 30.5%?",
+    "options": [
+      "A. M. Khusro",
+      "C. Rangarajan",
+      "Vijay L. Kelkar",
+      "K. C. Pant"
+    ],
+    "correctIndex": 1,
+    "explanation": "Former RBI Governor Dr. C. Rangarajan chaired the 12th Finance Commission (2005-10), setting vertical devolution at 30.5% and advancing fiscal responsibility reforms."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Who chaired the 13th Finance Commission (2010-2015), which raised states' share in central taxes to 32%?",
+    "options": [
+      "Y. V. Reddy",
+      "N. K. P. Salve",
+      "Vijay L. Kelkar",
+      "K. Brahmananda Reddy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dr. Vijay L. Kelkar chaired the 13th Finance Commission (2010-15), recommending 32% devolution and proposing a 'Grand Bargain' framework for GST."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Why did the 15th Finance Commission adjust vertical devolution down from 42% (14th FC) to 41%?",
+    "options": [
+      "To finance the creation of new national highways",
+      "To compensate for GST revenue shortfalls",
+      "To fund the Monetary Policy Committee",
+      "To account for the reorganization of Jammu & Kashmir into the UTs of J&K and Ladakh"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 1 percentage point reduction from 42% to 41% directly reflected the fiscal needs of the newly formed Union Territories of Jammu & Kashmir and Ladakh."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which new horizontal devolution criterion was introduced by the 16th Finance Commission with a 10% weightage for 2026-31?",
+    "options": [
+      "Contribution to GDP",
+      "Urbanization Index",
+      "Digital Infrastructure Readiness",
+      "Export Share"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 16th Finance Commission introduced 'Contribution to GDP' (10% weight) to reward economic performance alongside equity criteria."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which horizontal devolution parameter carried a 2.5% weight in the 15th Finance Commission but was removed (0%) by the 16th Finance Commission?",
+    "options": [
+      "Forest and Ecology",
+      "Tax and Fiscal Efforts",
+      "Demographic Performance",
+      "Area"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 16th Finance Commission dropped the 'Tax and Fiscal Efforts' parameter (2.5% under the 15th FC) and introduced a 10% weight for Contribution to GDP."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Under the 16th Finance Commission's horizontal devolution formula (2026-31), what weight was assigned to 'Income Distance'?",
+    "options": [
+      "45.0%",
+      "40.0%",
+      "42.5%",
+      "37.5%"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 16th Finance Commission lowered Income Distance slightly from 45.0% (under the 15th FC) to 42.5%."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which Article of the Indian Constitution governs statutory Grants-in-Aid to States recommended by the Finance Commission?",
+    "options": [
+      "Article 269",
+      "Article 270",
+      "Article 282",
+      "Article 275"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 275 provides for statutory grants-in-aid from the Consolidated Fund of India to states in need of assistance, based on Finance Commission recommendations."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which Articles mandate the constitution of a State Finance Commission every five years to review local bodies' finances?",
+    "options": [
+      "Articles 243-I and 243-Y",
+      "Articles 280 and 281",
+      "Articles 265 and 266",
+      "Articles 275 and 282"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inserted by the 73rd and 74th Constitutional Amendments, Articles 243-I (Panchayats) and 243-Y (Municipalities) provide for State Finance Commissions."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Who served as the Chairman of the 10th Finance Commission (1995-2000), which proposed the 'Alternative Scheme of Devolution'?",
+    "options": [
+      "Mahavir Tyagi",
+      "K. C. Pant",
+      "A. M. Khusro",
+      "Y. B. Chavan"
+    ],
+    "correctIndex": 1,
+    "explanation": "K. C. Pant chaired the 10th FC, proposing that states receive a pooled share of all central taxes—later enacted by the 80th Constitutional Amendment (2000)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which Finance Commission was chaired by Dr. P. V. Rajamannar (award period 1966-1969)?",
+    "options": [
+      "2nd Finance Commission",
+      "3rd Finance Commission",
+      "4th Finance Commission",
+      "5th Finance Commission"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dr. P. V. Rajamannar chaired the 4th Finance Commission (1966-69); he also later headed Tamil Nadu's famous Centre-State relations committee."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which Finance Commission Chairman led the 9th Finance Commission (1989-1995), notable for adopting a 'normative approach' to assessing state revenues and spending?",
+    "options": [
+      "J. M. Shelat",
+      "Y. B. Chavan",
+      "K. Brahmananda Reddy",
+      "N. K. P. Salve"
+    ],
+    "correctIndex": 3,
+    "explanation": "N. K. P. Salve chaired the 9th Finance Commission, shifting away from the traditional 'gap-filling' approach toward normative revenue/expenditure projections."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which Statute prescribes the exact qualifications required for appointment as Chairperson and members of the Finance Commission of India?",
+    "options": [
+      "Finance Commission (Miscellaneous Provisions) Act, 1951",
+      "Constitution (First Amendment) Act, 1951",
+      "FRBM Act, 2003",
+      "Inter-State Council Order, 1990"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 280(2) empowers Parliament to determine member qualifications, laid down in the Finance Commission (Miscellaneous Provisions) Act, 1951."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment Act gave effect to the 10th Finance Commission's proposal by pooling virtually all central taxes into a single divisible pool under Article 270?",
+    "options": [
+      "73rd Amendment Act, 1992",
+      "80th Amendment Act, 2000",
+      "88th Amendment Act, 2003",
+      "101st Amendment Act, 2016"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 80th Constitutional Amendment Act, 2000 amended Article 270 to create a common divisible pool of central taxes (excluding cesses and surcharges)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which Census population data was used by the 15th Finance Commission as the primary population base for horizontal devolution?",
+    "options": [
+      "1971 Census",
+      "1991 Census",
+      "2011 Census",
+      "2001 Census"
+    ],
+    "correctIndex": 2,
+    "explanation": "Moving away from the long-standing 1971 Census freeze, the 15th FC was mandated to use 2011 Census data, balancing it with a 12.5% 'Demographic Performance' weight."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Who served as the Secretary to the 16th Finance Commission of India?",
+    "options": [
+      "Arvind Mehta",
+      "T. V. Somanathan",
+      "Ajay Seth",
+      "Ritvik Ranjanam Pandey"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shri Ritvik Ranjanam Pandey served as Secretary to the 16th Finance Commission, constituted on December 31, 2023."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which pair correctly lists the two full-time members serving on the 16th Finance Commission (alongside part-time members T. Rabi Sankar and Soumya Kanti Ghosh)?",
+    "options": [
+      "Annie George Mathew and Manoj Panda",
+      "Anoop Singh and Ashok Lahiri",
+      "Ramesh Chand and Abhijit Sen",
+      "Bibek Debroy and Surjit Bhalla"
+    ],
+    "correctIndex": 0,
+    "explanation": "Annie George Mathew and Dr. Manoj Panda served as full-time members of the 16th Finance Commission, chaired by Dr. Arvind Panagariya."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "How do 'Article 282' grants differ from 'Article 275' grants in Indian fiscal federalism?",
+    "options": [
+      "Article 282 grants are strictly recommended by the Finance Commission",
+      "Article 282 empowers the Union or a State to make discretionary grants for any public purpose, outside the Finance Commission's statutory framework",
+      "Article 282 applies only to municipal corporations",
+      "Article 275 grants are voluntary loans rather than transfers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike statutory Article 275 grants, Article 282 grants are discretionary and can be made by the Union or States for any public purpose (historically used for Plan/Centrally Sponsored Schemes)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In the 16th Finance Commission's horizontal devolution weights (2026-31), how was the weight for 'Area' adjusted compared to the 15th Finance Commission?",
+    "options": [
+      "Increased from 10% to 15%",
+      "Kept unchanged at 15%",
+      "Reduced from 15% to 10%",
+      "Reduced from 15% to 5%"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 16th FC cut Area from 15% to 10% and Demographic Performance from 12.5% to 10%, while raising Population (2011) from 15% to 17.5%."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which Chairman headed the 11th Finance Commission (2000-2005), the first to recommend devolution under the pooled divisible pool created by the 80th Amendment?",
+    "options": [
+      "Y. B. Chavan",
+      "K. Santhanam",
+      "J. M. Shelat",
+      "A. M. Khusro"
+    ],
+    "correctIndex": 3,
+    "explanation": "Prof. A. M. Khusro chaired the 11th Finance Commission (2000-05), which set vertical devolution at 29.5% (28% general + 1.5% in lieu of additional excise duties)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which tax system takes a larger percentage of income from lower-income earners than from higher-income earners?",
+    "options": [
+      "Regressive tax",
+      "Progressive tax",
+      "Proportional tax",
+      "Pigouvian tax"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under a regressive tax (such as uniform flat sales taxes on essentials), the tax burden represents a larger share of income for poorer households."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "In India's taxation structure, which statutory board administers direct taxes such as personal income tax and corporate tax?",
+    "options": [
+      "CBIC",
+      "CBDT",
+      "GST Council",
+      "SEBI"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Central Board of Direct Taxes (CBDT), under the Department of Revenue, administers direct taxes under India's income-tax statutes."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which board under the Ministry of Finance administers customs duties, GST, and central excise?",
+    "options": [
+      "CBDT",
+      "CAG",
+      "CBIC",
+      "DEA"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Central Board of Indirect Taxes and Customs (CBIC) oversees levy and collection of GST, customs duties, and central excise."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Under GST in India, which tax is levied on inter-state supplies of goods and services?",
+    "options": [
+      "CGST",
+      "SGST",
+      "UTGST",
+      "IGST"
+    ],
+    "correctIndex": 3,
+    "explanation": "Integrated GST (IGST) is levied and collected by the Centre on inter-state supplies and imports under Article 269A, then apportioned to the destination state."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which of the following commodities is constitutionally kept outside the ambit of GST in India?",
+    "options": [
+      "Alcoholic liquor for human consumption",
+      "Cement",
+      "Gold jewelry",
+      "Automobiles"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Article 366(12A), alcoholic liquor for human consumption is permanently excluded from GST and remains taxed by states via State Excise and VAT."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "GST in India is fundamentally designed as a:",
+    "options": [
+      "Origin-based production tax",
+      "Destination-based consumption tax",
+      "Direct wealth tax",
+      "Flat import tariff"
+    ],
+    "correctIndex": 1,
+    "explanation": "GST accrues to the state or Union Territory where goods or services are finally consumed, eliminating origin-state tax cascading."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which mechanism under GST prevents 'tax on tax' (the cascading effect) by letting businesses subtract taxes paid on inputs?",
+    "options": [
+      "Reverse Charge Mechanism",
+      "Advance Ruling",
+      "Input Tax Credit (ITC)",
+      "Composition Levy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Input Tax Credit allows registered taxpayers to claim credit for GST paid on business inputs against their output GST liability."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which Act replaced India's Income-tax Act, 1961 starting April 1, 2026?",
+    "options": [
+      "Direct Taxes Code, 2019",
+      "Unified Taxation Act, 2024",
+      "Fiscal Revenue Act, 2025",
+      "Income-tax Act, 2025"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Income-tax Act, 2025 took effect on April 1, 2026, streamlining the 1961 law into simpler language and introducing a unified 'Tax Year'."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Under the Income-tax Act, 2025, which single unified term replaces the old dual concepts of 'Previous Year' and 'Assessment Year'?",
+    "options": [
+      "Tax Year",
+      "Fiscal Year",
+      "Billing Year",
+      "Filing Window"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Income-tax Act, 2025 eliminates the confusion between Previous Year and Assessment Year by consolidating them into one 'Tax Year'."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which direct tax is levied specifically on the net profits earned by domestic and foreign companies operating in India?",
+    "options": [
+      "Securities Transaction Tax",
+      "Corporate Income Tax",
+      "Minimum Sales Tax",
+      "Excise Duty"
+    ],
+    "correctIndex": 1,
+    "explanation": "Corporate tax is levied directly on the net taxable profits of corporations and firms registered or earning income in India."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "In the GST Council, what majority of weighted votes of members present and voting is required to pass any decision?",
+    "options": [
+      "Simple majority (more than 50%)",
+      "Two-thirds (66.7%)",
+      "Three-fourths (75%)",
+      "Unanimous consent (100%)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Article 279A(9), every GST Council decision requires at least a three-fourths majority of the weighted votes of members present and voting."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What constitutes the quorum for a valid meeting of the GST Council under Article 279A?",
+    "options": [
+      "One-third of total members",
+      "One-fourth of total members",
+      "Two-thirds of total members",
+      "One-half of total members"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Article 279A(7), one-half of the total number of members of the GST Council forms the quorum for its meetings."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Following the landmark 56th GST Council reforms (effective September 2025), how were GST rates streamlined for everyday goods and general items?",
+    "options": [
+      "A dual-rate core of 5% (merit) and 18% (standard), plus a 40% special demerit/sin slab",
+      "A single flat 15% GST rate across all products",
+      "Four slabs of 3%, 10%, 20%, and 35%",
+      "Elimination of GST on all services"
+    ],
+    "correctIndex": 0,
+    "explanation": "GST 2.0 replaced the older four-tier 5/12/18/28% structure with a streamlined 5% merit rate, 18% standard rate, and 40% special rate for luxury and sin goods."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Under the 56th GST Council decisions (effective September 22, 2025), what GST treatment was granted to individual life and health insurance policies?",
+    "options": [
+      "Raised to 28%",
+      "Made exempt (Nil-rated) from 18%",
+      "Moved to 12%",
+      "Subjected to a 40% demerit cess"
+    ],
+    "correctIndex": 1,
+    "explanation": "To improve insurance affordability, the 56th GST Council exempted individual life and health insurance policies (including family floaters and senior citizen covers) from GST."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which constitutional Article empowers both Parliament and State Legislatures simultaneously to make laws regarding GST?",
+    "options": [
+      "Article 245",
+      "Article 248",
+      "Article 246A",
+      "Article 254"
+    ],
+    "correctIndex": 2,
+    "explanation": "Inserted by the 101st Amendment Act, 2016, Article 246A grants concurrent taxing power over intra-state GST, while Parliament holds exclusive power over inter-state GST."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What is the key difference between 'Tax Evasion' and 'Tax Avoidance'?",
+    "options": [
+      "Both are illegal criminal offenses",
+      "Tax evasion applies only to indirect taxes",
+      "Tax avoidance involves concealing income using fake invoices",
+      "Tax evasion illegally conceals income or fakes records, while tax avoidance legally minimizes tax using loopholes in the law"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tax evasion breaks the law (fraud, under-reporting), whereas tax avoidance exploits statutory loopholes—lawful in form, though sometimes targeted by GAAR."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which direct tax applies to profits made by 'zero-tax' companies that report high book profits and pay dividends while claiming large statutory exemptions?",
+    "options": [
+      "Minimum Alternate Tax (MAT)",
+      "Securities Transaction Tax (STT)",
+      "Equalisation Levy",
+      "Dividend Distribution Tax (DDT)"
+    ],
+    "correctIndex": 0,
+    "explanation": "MAT ensures profitable companies paying low normal tax due to incentives still contribute a minimum tax calculated on their 'book profits'."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which tax, levied at a tiny fraction of transaction value, applies to purchases and sales of listed equity shares on recognized Indian stock exchanges?",
+    "options": [
+      "Goods and Services Tax",
+      "Securities Transaction Tax (STT)",
+      "Capital Formation Duty",
+      "Stamp Excise Levy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Introduced in 2004, STT is a direct tax collected by exchanges at the point of trade on equity shares, equity mutual funds, and equity derivatives."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "In international taxation, what does 'DTAA' stand for?",
+    "options": [
+      "Direct Tariff Adjustment Agreement",
+      "Domestic Tax Audit Authority",
+      "Double Taxation Avoidance Agreement",
+      "Digital Trade Assessment Act"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bilateral DTAAs prevent taxpayers earning cross-border income from being taxed twice on the same income in both source and residence countries."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Under the Constitution (Article 271), proceeds from central cesses and surcharges levied for Union purposes are:",
+    "options": [
+      "Shared 41% with the States",
+      "Deposited exclusively into the GST Compensation Fund",
+      "Distributed based on population via NITI Aayog",
+      "Excluded from the divisible pool shared with the States"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 271 keeps surcharges and earmarked cesses exclusively with the Centre, which is why Finance Commissions exclude them from the divisible pool."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which committee (1991) laid the blueprint for modernizing India's direct and indirect tax system during economic liberalization?",
+    "options": [
+      "Raja Chelliah Committee",
+      "Malhotra Committee",
+      "Pherwani Committee",
+      "Abid Hussain Committee"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Raja Chelliah Tax Reforms Committee recommended lowering peak income/corporate tax rates, broadening the tax base, and simplifying customs duties."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "On the Laffer Curve, what is the region to the right of the revenue-maximizing tax rate (t*) called?",
+    "options": [
+      "Optimal range",
+      "Prohibitive range",
+      "Elastic range",
+      "Neutral range"
+    ],
+    "correctIndex": 1,
+    "explanation": "In the prohibitive range beyond t*, tax rates are so high that cutting the rate actually increases total tax revenue by reviving work, investment, and compliance."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What is the conceptual difference between 'Tax Elasticity' and 'Tax Buoyancy'?",
+    "options": [
+      "Tax elasticity ignores GDP growth entirely",
+      "Tax buoyancy applies only to GST, whereas elasticity applies to income tax",
+      "Tax elasticity isolates automatic revenue changes holding tax rates constant, whereas tax buoyancy includes discretionary rate/base changes",
+      "Both always produce identical numerical values"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tax buoyancy captures total revenue growth relative to GDP (including policy changes), while elasticity isolates only automatic built-in responsiveness."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What is an 'Inverted Duty Structure' under GST?",
+    "options": [
+      "A system where export tariffs exceed import tariffs",
+      "A regime where state GST exceeds central GST",
+      "A tax system charging lower rates on luxury goods than necessities",
+      "A situation where the GST rate on raw material inputs is higher than the GST rate on the finished output"
+    ],
+    "correctIndex": 3,
+    "explanation": "An inverted duty structure causes unutilized input tax credits to pile up for manufacturers (historically seen in textiles and footwear), hurting working capital."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "According to the 'Ramsey Rule' (inverse elasticity rule) of optimal commodity taxation, how should goods be taxed to minimize deadweight loss?",
+    "options": [
+      "Tax goods with more inelastic demand at higher rates",
+      "Tax luxury goods uniformly at zero percent",
+      "Tax all commodities at identical ad valorem rates",
+      "Tax goods with perfectly elastic demand exclusively"
+    ],
+    "correctIndex": 0,
+    "explanation": "Assuming independent demands, Ramsey's rule states efficiency loss is minimized when tax rates are inversely proportional to price elasticity of demand."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In which year did India abolish the Dividend Distribution Tax (DDT) payable by companies, shifting dividend taxation to the hands of shareholders?",
+    "options": [
+      "2016",
+      "2020",
+      "2022",
+      "2024"
+    ],
+    "correctIndex": 1,
+    "explanation": "Union Budget 2020-21 abolished DDT effective April 1, 2020, making dividends taxable directly in shareholders' hands at their applicable slab rates."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Under the OECD/G20 Inclusive Framework's BEPS Pillar Two agreement, what is the agreed Global Minimum Corporate Tax rate for large multinational enterprises?",
+    "options": [
+      "10%",
+      "12.5%",
+      "15%",
+      "21%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pillar Two sets a 15% global minimum effective corporate tax on multinationals with annual consolidated revenues exceeding EUR 750 million to curb profit shifting."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which Indian anti-avoidance provision, effective from April 1, 2017, empowers tax authorities to disregard 'impermissible avoidance arrangements' lacking commercial substance?",
+    "options": [
+      "MAT",
+      "TDS",
+      "FEMA",
+      "GAAR"
+    ],
+    "correctIndex": 3,
+    "explanation": "General Anti-Avoidance Rules (GAAR) target aggressive tax-planning structures created solely to obtain a tax benefit without genuine commercial substance."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which customs duty is imposed on imported goods specifically to offset subsidies provided by the exporting country's government?",
+    "options": [
+      "Countervailing Duty (CVD)",
+      "Anti-Dumping Duty (ADD)",
+      "Basic Customs Duty (BCD)",
+      "Safeguard Duty"
+    ],
+    "correctIndex": 0,
+    "explanation": "Countervailing Duty neutralizes foreign export subsidies, whereas Anti-Dumping Duty targets goods sold below fair home-market value."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In Adam Smith's 'Four Canons of Taxation' in The Wealth of Nations, which four principles did he propose?",
+    "options": [
+      "Elasticity, Simplicity, Secrecy, and Neutrality",
+      "Equity (Equality), Certainty, Convenience, and Economy",
+      "Progressivity, Buoyancy, Transparency, and Uniformity",
+      "Adequacy, Flexibility, Productivity, and Neutrality"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adam Smith outlined Equality (ability to pay), Certainty (non-arbitrary rules), Convenience (easy payment timing), and Economy (low collection cost)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which apex institution regulates India's money market?",
+    "options": [
+      "SEBI",
+      "IRDAI",
+      "Reserve Bank of India (RBI)",
+      "Ministry of Corporate Affairs"
+    ],
+    "correctIndex": 2,
+    "explanation": "The RBI regulates India's money market (funds with maturities up to one year), while SEBI oversees the securities and capital markets."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which three standard maturity tenors are auctioned by the RBI for Government of India Treasury Bills (T-bills)?",
+    "options": [
+      "30, 60, and 90 days",
+      "14, 28, and 56 days",
+      "180, 270, and 720 days",
+      "91, 182, and 364 days"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Central Government issues marketable T-bills in three standard maturities: 91 days, 182 days, and 364 days."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "In India's interbank money market, borrowing or lending of funds for strictly overnight (1 day) duration is called:",
+    "options": [
+      "Call Money",
+      "Notice Money",
+      "Term Money",
+      "Forward Money"
+    ],
+    "correctIndex": 0,
+    "explanation": "Interbank transactions are classified as Call Money (1 day), Notice Money (2 to 14 days), and Term Money (15 days to 1 year)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "How do Treasury Bills (T-bills) generate returns for investors since they pay no periodic coupon interest?",
+    "options": [
+      "Through annual equity dividends",
+      "They are issued at a discount to face value and redeemed at par",
+      "Through CPI-linked bonus payouts",
+      "Through tax-free cash coupons"
+    ],
+    "correctIndex": 1,
+    "explanation": "T-bills are zero-coupon short-term instruments issued below face value (e.g., Rs. 98 for Rs. 100 par) and repaid at full face value on maturity."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What is the maximum maturity period of instruments traded in the 'Money Market'?",
+    "options": [
+      "90 days",
+      "182 days",
+      "1 year (364/365 days)",
+      "5 years"
+    ],
+    "correctIndex": 2,
+    "explanation": "Money markets trade highly liquid, short-term debt instruments maturing within one year; longer-term securities belong to the capital market."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which money market instrument refers specifically to unsecured, negotiable, short-term promissory notes issued by scheduled commercial banks and AIFIs?",
+    "options": [
+      "Treasury Bills",
+      "Commercial Paper",
+      "Cash Management Bills",
+      "Certificates of Deposit (CDs)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Certificates of Deposit are dematerialized negotiable money market instruments issued by banks and select financial institutions—unlike CPs, which are issued by corporates."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "In India's money market, 'Notice Money' refers to interbank lending for what exact maturity range?",
+    "options": [
+      "2 to 14 days",
+      "1 day only",
+      "15 to 90 days",
+      "91 to 364 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "Notice Money covers funds lent/borrowed without collateral between 2 days and 14 days; beyond 14 days it becomes Term Money."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What is the maturity period of 'Cash Management Bills' (CMBs) introduced in India in 2010 to handle temporary cash-flow mismatches of the Centre?",
+    "options": [
+      "182 to 364 days",
+      "Less than 91 days",
+      "1 to 3 years",
+      "Exactly 365 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "CMBs are short-term zero-coupon instruments sharing T-bill features but with maturities strictly under 91 days, addressing temporary cash mismatches."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What are the minimum and maximum maturity limits for Commercial Paper (CP) issued by eligible corporates in India?",
+    "options": [
+      "1 day to 90 days",
+      "30 days to 2 years",
+      "7 days to 1 year",
+      "91 days to 5 years"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under RBI guidelines, Commercial Paper can be issued for maturities between a minimum of 7 days and a maximum of 1 year from issuance."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "In what minimum denomination (and multiples thereof) are Commercial Papers (CPs) and Certificates of Deposit (CDs) issued in India?",
+    "options": [
+      "Rs. 1,000",
+      "Rs. 10,000",
+      "Rs. 1 lakh",
+      "Rs. 5 lakh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both Commercial Paper and Certificates of Deposit are wholesale money market instruments issued in denominations of Rs. 5 lakh and multiples thereof."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which temporary overdraft/advance facility did the RBI introduce in 1997 to help Central and State Governments bridge short-term mismatches between receipts and expenditures?",
+    "options": [
+      "Ways and Means Advances (WMA)",
+      "Standing Deposit Facility",
+      "Marginal Standing Facility",
+      "Long-Term Repo Operation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Created under Section 17(5) of the RBI Act, Ways and Means Advances replaced ad-hoc T-bills to provide temporary liquidity bridges (typically up to 90 days)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Can State Governments in India issue their own Treasury Bills (T-bills)?",
+    "options": [
+      "Yes, up to 364 days",
+      "No, only the Central Government can issue T-bills",
+      "Yes, only for disaster relief",
+      "Yes, through SEBI auctions"
+    ],
+    "correctIndex": 1,
+    "explanation": "In India, T-bills are issued exclusively by the Government of India; State Governments raise market debt through longer-term State Development Loans (SDLs)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What does 'MIBOR' stand for in India's money market?",
+    "options": [
+      "Monetary Interbank Base Overnight Rate",
+      "Mumbai Index Bond Offer Rate",
+      "Mumbai Interbank Offered Rate",
+      "Market Interest Benchmark Operational Rate"
+    ],
+    "correctIndex": 2,
+    "explanation": "MIBOR (published by Financial Benchmarks India Ltd.) is the benchmark overnight interest rate at which banks lend unsecured funds to each other in Mumbai."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which online RBI platform launched in 2021 lets individual retail investors directly open gilt accounts and buy T-bills and G-Secs without intermediaries?",
+    "options": [
+      "e-Kuber Lite",
+      "SEBI Direct",
+      "NPCI Gilt Portal",
+      "RBI Retail Direct Scheme"
+    ],
+    "correctIndex": 3,
+    "explanation": "Launched in November 2021, the RBI Retail Direct Scheme allows retail investors to maintain Retail Direct Gilt (RDG) accounts directly with the RBI."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which tri-party repo instrument replaced Collateralized Borrowing and Lending Obligations (CBLO) in India's money market in November 2018?",
+    "options": [
+      "TREPS (Tri-party Repo Dealing System)",
+      "MSF",
+      "OIS",
+      "SDF"
+    ],
+    "correctIndex": 0,
+    "explanation": "Developed by CCIL, TREPS replaced CBLO in 2018, enabling banks, mutual funds, and insurers to borrow/lend against government securities with a tri-party agent."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which agency acts as the clearing counterparty and tri-party agent for India's government securities and TREPS market?",
+    "options": [
+      "NSDL",
+      "CCIL (Clearing Corporation of India Ltd.)",
+      "CDSL",
+      "NSCCL"
+    ],
+    "correctIndex": 1,
+    "explanation": "Established in 2001, CCIL provides guaranteed clearing and settlement for money market, government securities, and forex transactions in India."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which entity was set up in 1988 on the recommendation of the Vaghul Working Group to inject liquidity into India's secondary money market?",
+    "options": [
+      "NABARD",
+      "NHB",
+      "DFHI (Discount and Finance House of India)",
+      "PFRDA"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Discount and Finance House of India (now SBI DFHI) was created in 1988 to develop an active secondary market in money market instruments."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What is the key difference between a 'Commercial Bill' (Bill of Exchange) and a 'Commercial Paper'?",
+    "options": [
+      "Commercial bills are issued only by foreign banks",
+      "Commercial papers carry sovereign guarantees",
+      "Commercial bills have maturities exceeding 10 years",
+      "Commercial bills arise directly from underlying trade/sale of goods, whereas CPs are standalone unsecured borrowings"
+    ],
+    "correctIndex": 3,
+    "explanation": "Commercial bills (trade bills) are backed by genuine underlying credit sales of goods, whereas CPs are unsecured corporate promissory notes for general working capital."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What is an 'Overnight Index Swap' (OIS) in the Indian money market?",
+    "options": [
+      "An interest rate derivative swapping a fixed rate against a floating overnight benchmark such as MIBOR",
+      "An exchange of rupee cash for US dollars overnight",
+      "An equity swap tied to Nifty 50 closing prices",
+      "A sovereign bond auction held exclusively after market hours"
+    ],
+    "correctIndex": 0,
+    "explanation": "An OIS is a hedging and rate-expectation tool where counterparties exchange fixed cash flows for floating cash flows linked to the daily compounded MIBOR."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which RBI committee (1987) recommended creating Commercial Papers, Certificates of Deposit, and DFHI to deepen India's money market?",
+    "options": [
+      "Narasimham Committee",
+      "Vaghul Working Group",
+      "K. B. Chore Committee",
+      "Rangarajan Committee"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Vaghul Working Group on the Money Market (1987) catalyzed India's modern money market by proposing DFHI, 182-day T-bills, CDs, and CPs."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Where are the headquarters of the Securities and Exchange Board of India (SEBI) located?",
+    "options": [
+      "New Delhi",
+      "Hyderabad",
+      "Mumbai",
+      "Kolkata"
+    ],
+    "correctIndex": 2,
+    "explanation": "SEBI is headquartered in Mumbai (Bandra-Kurla Complex), with regional offices in New Delhi, Kolkata, Chennai, and Ahmedabad."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Where are the headquarters of the Insurance Regulatory and Development Authority of India (IRDAI) located?",
+    "options": [
+      "Mumbai",
+      "New Delhi",
+      "Bengaluru",
+      "Hyderabad"
+    ],
+    "correctIndex": 3,
+    "explanation": "Originally opened in New Delhi, IRDAI shifted its headquarters to Hyderabad, Telangana in 2001."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which statutory body regulates the pension sector and administers the National Pension System (NPS) in India?",
+    "options": [
+      "PFRDA",
+      "EPFO",
+      "IRDAI",
+      "SEBI"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Pension Fund Regulatory and Development Authority (PFRDA), headquartered in New Delhi, regulates NPS and the Atal Pension Yojana (APY)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Where are the headquarters of PFRDA (Pension Fund Regulatory and Development Authority) located?",
+    "options": [
+      "Mumbai",
+      "New Delhi",
+      "Hyderabad",
+      "Gandhinagar"
+    ],
+    "correctIndex": 1,
+    "explanation": "PFRDA is headquartered in New Delhi, distinct from SEBI (Mumbai) and IRDAI (Hyderabad)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "In capital markets, the market where new securities are issued for the first time to raise fresh capital is called the:",
+    "options": [
+      "Secondary Market",
+      "Money Market",
+      "Primary Market",
+      "Spot Forex Market"
+    ],
+    "correctIndex": 2,
+    "explanation": "Corporates and governments raise fresh funds directly from investors in the primary market; subsequent trading happens in the secondary market."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "In which year was the Insurance Regulatory and Development Authority (IRDA) Act enacted?",
+    "options": [
+      "1992",
+      "1995",
+      "2003",
+      "1999"
+    ],
+    "correctIndex": 3,
+    "explanation": "The IRDA Act was enacted in 1999 following the Malhotra Committee's reforms, establishing IRDA as a statutory body in 2000."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which unified regulator oversees financial services institutions operating inside India's GIFT City International Financial Services Centre (IFSC)?",
+    "options": [
+      "IFSCA",
+      "SEBI-IFSC Wing",
+      "EXIM Regulator",
+      "RBI Offshore Board"
+    ],
+    "correctIndex": 0,
+    "explanation": "The International Financial Services Centres Authority (IFSCA), headquartered in GIFT City, Gandhinagar, acts as a unified regulator combining RBI, SEBI, IRDAI, and PFRDA roles there."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "In which year was SEBI originally established as a non-statutory body by an executive resolution?",
+    "options": [
+      "1982",
+      "1988",
+      "1992",
+      "1996"
+    ],
+    "correctIndex": 1,
+    "explanation": "SEBI was initially constituted as a non-statutory body on April 12, 1988, before receiving statutory status under the SEBI Act, 1992."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which online grievance redressal portal is operated by SEBI for investors to file complaints against listed companies and market intermediaries?",
+    "options": [
+      "CPGRAMS",
+      "CMS Portal",
+      "SCORES",
+      "SAKSHAM"
+    ],
+    "correctIndex": 2,
+    "explanation": "SCORES (SEBI Complaints Redress System) is SEBI's centralized web-based investor grievance tracking and resolution platform."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "On which committee's recommendation (1993-94) was India's insurance sector opened to private players and IRDA created?",
+    "options": [
+      "Narasimham Committee",
+      "Kelkar Committee",
+      "Pherwani Committee",
+      "Malhotra Committee"
+    ],
+    "correctIndex": 3,
+    "explanation": "The R. N. Malhotra Committee (1993-94) recommended ending public monopoly in insurance, allowing private firms, and creating an independent regulator."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "When did the PFRDA Act, 2013 come into force, giving PFRDA full statutory authority?",
+    "options": [
+      "February 1, 2014",
+      "August 23, 2003",
+      "January 1, 2010",
+      "April 1, 2015"
+    ],
+    "correctIndex": 0,
+    "explanation": "Though initially set up as an interim body in August 2003, PFRDA became a statutory authority on February 1, 2014 under the PFRDA Act, 2013."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which quasi-judicial body hears appeals against orders passed by SEBI, IRDAI, and PFRDA?",
+    "options": [
+      "National Company Law Tribunal (NCLT)",
+      "Securities Appellate Tribunal (SAT)",
+      "Debt Recovery Tribunal (DRT)",
+      "Competition Appellate Board"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located in Mumbai, the Securities Appellate Tribunal (SAT) serves as the statutory appellate body for orders of SEBI, IRDAI, and PFRDA."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which non-statutory apex council, chaired by the Union Finance Minister, coordinates financial stability among RBI, SEBI, IRDAI, PFRDA, and IFSCA?",
+    "options": [
+      "Monetary Policy Committee",
+      "Economic Advisory Council",
+      "Financial Stability and Development Council (FSDC)",
+      "National Financial Reporting Authority"
+    ],
+    "correctIndex": 2,
+    "explanation": "Set up in 2010 on the Raghuram Rajan Committee's recommendation, the FSDC brings together all financial regulators under the Finance Minister."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "In insurance economics, what does 'Insurance Penetration' specifically measure?",
+    "options": [
+      "Total premium divided by total population",
+      "Percentage of households holding term life policies",
+      "Ratio of claims settled to claims filed",
+      "Total insurance premiums as a percentage of GDP"
+    ],
+    "correctIndex": 3,
+    "explanation": "Insurance Penetration = (Total Insurance Premium / GDP) × 100, whereas Insurance Density = Total Premium / Total Population."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which partnership arrangement allows banks to distribute insurance products of insurance companies to banking customers for a commission?",
+    "options": [
+      "Bancassurance",
+      "Underwriting",
+      "Reinsurance",
+      "Factoring"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bancassurance leverages a bank's wide branch network and customer trust to sell life, health, and general insurance policies."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "In the National Pension System (NPS), what is the key difference between a Tier-I account and a Tier-II account?",
+    "options": [
+      "Tier-I is optional while Tier-II is mandatory",
+      "Tier-I is the core retirement account with withdrawal restrictions and tax benefits, whereas Tier-II is a voluntary, flexible savings account",
+      "Tier-II invests solely in sovereign gold bonds",
+      "Tier-I is available only to NRIs"
+    ],
+    "correctIndex": 1,
+    "explanation": "NPS Tier-I restricts withdrawals until retirement and carries dedicated income-tax deductions; Tier-II permits anytime withdrawals without mandatory lock-ins for most subscribers."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which Act provides the statutory legal framework for dematerialized electronic holding of securities via NSDL and CDSL?",
+    "options": [
+      "SEBI Act, 1992",
+      "Companies Act, 1956",
+      "Depositories Act, 1996",
+      "Negotiable Instruments Act, 1881"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Depositories Act, 1996 enabled dematerialization of physical share certificates, leading to the creation of NSDL (1996) and CDSL (1999)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which entity serves as India's sole domestic national reinsurer, also known as the 'Indian Reinsurer'?",
+    "options": [
+      "LIC of India",
+      "New India Assurance",
+      "ECGC Ltd.",
+      "General Insurance Corporation of India (GIC Re)"
+    ],
+    "correctIndex": 3,
+    "explanation": "GIC Re insures the risk portfolios of primary insurance companies (reinsurance) and operates as India's flagship domestic reinsurer."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Under the SEBI Act, 1992, how many members (including the Chairperson) constitute SEBI's governing board?",
+    "options": [
+      "9 members (Chairperson + 8 members)",
+      "6 members (Chairperson + 5 members)",
+      "7 members (Chairperson + 6 members)",
+      "12 members (Chairperson + 11 members)"
+    ],
+    "correctIndex": 0,
+    "explanation": "SEBI's Board comprises a Chairperson, 2 officials from the Union Finance Ministry, 1 RBI nominee, and 5 other members (at least 3 full-time)—9 in total."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which foundational 1956 statute governs recognition of stock exchanges, listing agreements, and trading in securities contracts in India?",
+    "options": [
+      "Capital Issues (Control) Act, 1956",
+      "Securities Contracts (Regulation) Act (SCRA), 1956",
+      "Foreign Exchange Regulation Act, 1956",
+      "Reserve Bank Securities Act, 1956"
+    ],
+    "correctIndex": 1,
+    "explanation": "SCRA, 1956 prevents undesirable securities speculation by regulating stock exchanges and contract trading across India."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Under SEBI's Substantial Acquisition of Shares and Takeovers (SAST) Regulations ('Takeover Code'), acquiring what minimum percentage of voting rights triggers a mandatory open offer?",
+    "options": [
+      "10%",
+      "15%",
+      "25%",
+      "51%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under SEBI's 2011 SAST Regulations, an acquirer crossing 25% voting rights (or control) must make an open offer for at least an additional 26% stake."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In India's equity markets, market-wide index circuit breakers are triggered at which three percentage movement thresholds of either Sensex or Nifty 50?",
+    "options": [
+      "5%, 10%, and 15%",
+      "3%, 6%, and 10%",
+      "8%, 12%, and 20%",
+      "10%, 15%, and 20%"
+    ],
+    "correctIndex": 3,
+    "explanation": "SEBI's index-wide circuit breakers halt trading temporarily across all equity and derivative markets at 10%, 15%, and 20% swings in either direction."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which older government office was abolished in 1992 to allow free market-based pricing of corporate IPOs under SEBI oversight?",
+    "options": [
+      "Controller of Capital Issues (CCI)",
+      "Registrar of Joint Stock Companies",
+      "Board for Industrial and Financial Reconstruction",
+      "Tariff Commission of India"
+    ],
+    "correctIndex": 0,
+    "explanation": "Repealing the Capital Issues (Control) Act, 1947 abolished the CCI, transitioning India from government-fixed issue prices to free pricing under SEBI."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which minimum guaranteed age-cohort scheme administered by PFRDA targets unorganized-sector workers aged 18-40 for monthly pensions of Rs. 1,000 to Rs. 5,000?",
+    "options": [
+      "PM-SYM",
+      "Atal Pension Yojana (APY)",
+      "PMJJBY",
+      "Unified Pension Scheme"
+    ],
+    "correctIndex": 1,
+    "explanation": "Launched in 2015 and administered by PFRDA, APY offers guaranteed monthly pensions from age 60 for non-income-tax-paying subscribers aged 18-40."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "In which year was the Bombay Stock Exchange (BSE), Asia's oldest stock exchange, originally established?",
+    "options": [
+      "1857",
+      "1892",
+      "1875",
+      "1947"
+    ],
+    "correctIndex": 2,
+    "explanation": "BSE began in 1875 as the 'Native Share & Stock Brokers' Association' on Mumbai's Dalal Street, making it Asia's oldest stock exchange."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What is the base year and base value of the BSE Sensex?",
+    "options": [
+      "1991-92, base value 1000",
+      "1985-86, base value 100",
+      "1995-96, base value 1000",
+      "1978-79, base value 100"
+    ],
+    "correctIndex": 3,
+    "explanation": "Launched on January 1, 1986, the BSE Sensex uses 1978-79 as its base year (base date April 1, 1979) with a base value of 100."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What is the base value of NSE's benchmark index Nifty 50 (with base date November 3, 1995)?",
+    "options": [
+      "1,000",
+      "100",
+      "500",
+      "10,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "Officially launched on April 22, 1996, Nifty 50 tracks 50 liquid large-cap companies with a base value of 1,000 as of November 3, 1995."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which Indian stock exchange pioneered nationwide, fully automated screen-based electronic trading (NEAT) in 1994?",
+    "options": [
+      "BSE",
+      "NSE (National Stock Exchange)",
+      "Calcutta Stock Exchange",
+      "OTCEI"
+    ],
+    "correctIndex": 1,
+    "explanation": "Incorporated in 1992, the National Stock Exchange launched electronic equity trading in November 1994 via its NEAT system, ending open-outcry floors."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "Which index published by the NSE measures expected short-term (30-day) market volatility and is popularly called India's 'fear gauge'?",
+    "options": [
+      "Nifty Next 50",
+      "Nifty Alpha 50",
+      "India VIX",
+      "BSE Dollex"
+    ],
+    "correctIndex": 2,
+    "explanation": "India VIX computes implied volatility from Nifty 50 index options order books over the next 30 calendar days; high values signal heightened uncertainty."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What is a 'blue-chip stock'?",
+    "options": [
+      "A newly listed technology startup stock",
+      "A thinly traded penny stock priced under Rs. 10",
+      "A government bond traded on BSE",
+      "Shares of a large, financially sound, well-established company with reliable earnings"
+    ],
+    "correctIndex": 3,
+    "explanation": "Borrowed from high-value poker chips, blue-chip stocks represent market-leading firms known for stability, strong balance sheets, and consistent performance."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "In stock market terminology, what does 'Market Capitalization' of a listed company equal?",
+    "options": [
+      "Current share price multiplied by total outstanding shares",
+      "Annual net profit multiplied by share price",
+      "Total book assets minus total liabilities",
+      "Total annual revenue plus reserves"
+    ],
+    "correctIndex": 0,
+    "explanation": "Market Cap = Market Price per Share × Total Number of Outstanding Shares, reflecting the equity market's valuation of the company."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which high-powered committee (1991) recommended establishing the National Stock Exchange (NSE) in India?",
+    "options": [
+      "Rangarajan Committee",
+      "Pherwani Committee",
+      "Narasimham Committee",
+      "Shankar Acharya Committee"
+    ],
+    "correctIndex": 1,
+    "explanation": "The M. J. Pherwani Committee (1991) proposed setting up a modern, transparent, screen-based national exchange—leading to NSE's incorporation in 1992."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Under SEBI's mutual fund categorization rules, how are 'Large-Cap', 'Mid-Cap', and 'Small-Cap' companies defined by full market capitalization?",
+    "options": [
+      "Top 50 Large, 51-150 Mid, 151+ Small",
+      "Top 30 Large, 31-100 Mid, 101+ Small",
+      "Top 100 Large, 101-250 Mid, 251+ Small",
+      "Top 200 Large, 201-500 Mid, 501+ Small"
+    ],
+    "correctIndex": 2,
+    "explanation": "SEBI defines companies ranked 1-100 by average market cap as large-cap, 101-250 as mid-cap, and 251st onward as small-cap."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which weighting methodology is used by both the BSE Sensex and the NSE Nifty 50 to compute index levels?",
+    "options": [
+      "Equal weighting",
+      "Price weighting (like the Dow Jones)",
+      "Total revenue weighting",
+      "Free-float market capitalization weighting"
+    ],
+    "correctIndex": 3,
+    "explanation": "Free-float weighting counts only shares readily available for public trading (excluding locked-in promoter and government holdings)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "On which date did SEBI launch the beta version of the optional T+0 same-day settlement cycle in India's equity cash market?",
+    "options": [
+      "March 28, 2024",
+      "January 27, 2023",
+      "April 1, 2022",
+      "July 15, 2025"
+    ],
+    "correctIndex": 0,
+    "explanation": "After completing the full T+1 shift in January 2023, SEBI launched an optional T+0 beta cycle for 25 scrips on March 28, 2024."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What is 'Short Selling' in equity markets?",
+    "options": [
+      "Buying a stock and selling it within 5 minutes",
+      "Selling a stock that the seller does not currently own, hoping to buy it back later at a lower price",
+      "Selling shares exclusively during the IPO window",
+      "Canceling a limit buy order before execution"
+    ],
+    "correctIndex": 1,
+    "explanation": "Short sellers borrow (or sell intraday) shares expecting a price decline, profiting from the spread if they repurchase them cheaper."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What does the 'Buffett Indicator' measure to assess whether a country's stock market is broadly overvalued or undervalued?",
+    "options": [
+      "Corporate dividend yield divided by CPI",
+      "Sensex P/E ratio divided by Repo Rate",
+      "Total Stock Market Capitalization divided by GDP",
+      "Foreign portfolio inflows divided by forex reserves"
+    ],
+    "correctIndex": 2,
+    "explanation": "Popularized by Warren Buffett, the Market-Cap-to-GDP ratio compares aggregate equity valuation with the overall size of the economy."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which sectors are typically classified as 'Defensive Stocks' because consumer demand stays relatively steady even during recessions?",
+    "options": [
+      "Luxury automobiles and real estate",
+      "Metals, mining, and airlines",
+      "Construction machinery and tourism",
+      "FMCG (consumer staples), pharmaceuticals, and utilities"
+    ],
+    "correctIndex": 3,
+    "explanation": "People continue buying food staples, medicines, and electricity regardless of economic downturns, making defensive stocks less cyclical."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What does 'Demutualization' of a stock exchange refer to?",
+    "options": [
+      "Separating ownership and management of the exchange from the trading rights of its broker-members",
+      "Converting a public company into a mutual fund",
+      "Transferring exchange ownership entirely to the RBI",
+      "Merging regional stock exchanges into commodities boards"
+    ],
+    "correctIndex": 0,
+    "explanation": "Demutualization eliminates broker conflicts of interest by turning exchanges from member-owned clubs into corporate, publicly accountable entities."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In stock market jargon, what is a 'Stag'?",
+    "options": [
+      "A broker who executes trades strictly on behalf of institutions",
+      "A speculator who applies for IPO shares hoping to sell immediately upon listing for a quick profit",
+      "A pessimistic trader who only takes short positions",
+      "A long-term passive index investor"
+    ],
+    "correctIndex": 1,
+    "explanation": "A stag subscribes to new primary issues strictly to capture listing-day gains rather than holding shares long-term."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "Which subsidiary acts as the central counterparty guaranteeing clearing and settlement of trades executed on the National Stock Exchange (NSE)?",
+    "options": [
+      "ICCL",
+      "CCIL",
+      "NCL (NSE Clearing Limited, formerly NSCCL)",
+      "CDSL"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCL (formerly NSCCL) handles clearing, settlement, and counterparty risk for NSE; ICCL performs the equivalent role for BSE."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In what years did the BSE Sensex and NSE Nifty 50 transition from full market-capitalization weighting to free-float market-capitalization weighting?",
+    "options": [
+      "1996 and 2001",
+      "2000 and 2005",
+      "2008 and 2012",
+      "2003 (Sensex) and 2009 (Nifty 50)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sensex switched to free-float weighting on September 1, 2003; Nifty 50 followed on June 26, 2009 to align with global indexing standards."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In India's secondary stock market, what does the 'Securities Lending and Borrowing' (SLB) mechanism enable?",
+    "options": [
+      "Temporary borrowing of idle shares for a fee to settle short sales without defaulting on delivery",
+      "Using equity shares as collateral for housing mortgages",
+      "Issuing bonus shares directly by SEBI",
+      "Converting preference shares into equity bonds"
+    ],
+    "correctIndex": 0,
+    "explanation": "Approved by SEBI in 2008, SLB allows institutions and retail investors to earn lending fees while facilitating settlement of legitimate short sales."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What is 'Wash Trading' in securities markets (strictly prohibited as market manipulation by SEBI)?",
+    "options": [
+      "Selling loss-making stocks in March to offset capital gains",
+      "Simultaneously buying and selling the same security to create artificial, misleading trading volume with no real change in ownership",
+      "Settling trades in foreign currency offshore",
+      "Rebalancing an index fund quarterly"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wash trading generates fake liquidity to lure other investors, unlike tax-loss harvesting which involves genuine ownership transfers."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What is a key difference between Preference Shares and Equity Shares?",
+    "options": [
+      "Preference shareholders always carry double voting rights",
+      "Equity shareholders receive fixed dividends before everyone else",
+      "Preference shareholders get priority in fixed dividends and liquidation payouts, generally without normal voting rights",
+      "Equity shares have a mandatory maturity date"
+    ],
+    "correctIndex": 2,
+    "explanation": "Preference shareholders enjoy senior claims over equity holders on fixed dividends and winding-up proceeds, but typically do not vote on routine resolutions."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What does an 'Exchange-Traded Fund' (ETF) typically do?",
+    "options": [
+      "Lend exclusively to commercial real estate developers",
+      "Offer guaranteed fixed returns higher than bank deposits",
+      "Trade only once a month at net asset value",
+      "Track an index, commodity, or asset basket while trading continuously on stock exchanges like a share"
+    ],
+    "correctIndex": 3,
+    "explanation": "ETFs combine mutual-fund diversification with intraday stock-exchange liquidity and generally lower expense ratios than actively managed funds."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "In mutual funds, what does 'NAV' (Net Asset Value) represent?",
+    "options": [
+      "Total market value of scheme assets minus liabilities, divided by total outstanding units",
+      "The annual commission paid to distributors",
+      "The maximum price a fund can charge during an IPO",
+      "Total historical dividends ever paid"
+    ],
+    "correctIndex": 0,
+    "explanation": "NAV is the per-unit market value of a mutual fund scheme calculated at the end of each trading day: (Assets − Liabilities) / Number of Units."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What is the mandatory lock-in period for investments in an Equity Linked Savings Scheme (ELSS) mutual fund?",
+    "options": [
+      "1 year",
+      "3 years",
+      "5 years",
+      "15 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "ELSS funds carry a 3-year statutory lock-in—the shortest lock-in among traditional tax-saving instruments under Section 80C of the 1961 regime."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What is the primary benefit of investing via a 'Systematic Investment Plan' (SIP) in mutual funds over time?",
+    "options": [
+      "Eliminates all stock market risk completely",
+      "Guarantees a minimum 12% annual return",
+      "Achieves rupee-cost averaging by buying more units when prices fall and fewer when prices rise",
+      "Exempts all equity capital gains from taxation forever"
+    ],
+    "correctIndex": 2,
+    "explanation": "SIPs enforce disciplined periodic investing and smooth out purchase costs across market cycles through rupee-cost averaging."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What are rupee-denominated bonds issued by Indian entities outside India to raise funds from overseas investors called?",
+    "options": [
+      "Samurai Bonds",
+      "Yankee Bonds",
+      "Eurobonds",
+      "Masala Bonds"
+    ],
+    "correctIndex": 3,
+    "explanation": "Masala Bonds are issued abroad in Indian rupees, shifting currency depreciation risk from the Indian issuer to the foreign investor."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "When an existing listed company issues free additional shares proportionally to its current shareholders out of accumulated reserves, it is called a:",
+    "options": [
+      "Bonus Issue",
+      "Rights Issue",
+      "Follow-on Public Offer",
+      "Private Placement"
+    ],
+    "correctIndex": 0,
+    "explanation": "A bonus issue capitalizes retained reserves into free shares (e.g., 1:1) without raising fresh cash, whereas a rights issue asks shareholders to pay for new shares."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What is the main difference between a 'Debenture' and an 'Equity Share'?",
+    "options": [
+      "Debenture holders are owners of the company",
+      "Debenture holders are creditors entitled to fixed interest regardless of profit, without ownership voting rights",
+      "Equity shares always carry a fixed coupon rate",
+      "Debentures can never be traded publicly"
+    ],
+    "correctIndex": 1,
+    "explanation": "A debenture is a corporate debt instrument creating a creditor-debtor relationship with contractual interest, whereas equity represents ownership capital."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "What are long-term debt securities issued by State Governments in India to finance development and fiscal deficits called?",
+    "options": [
+      "Treasury Bills",
+      "Sovereign Gold Bonds",
+      "State Development Loans (SDLs)",
+      "Municipal Debentures"
+    ],
+    "correctIndex": 2,
+    "explanation": "State Development Loans (SDLs) are dated government securities auctioned by the RBI on behalf of State Governments."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "easy",
+    "questionText": "In derivatives markets, what distinguishes a 'Futures Contract' from a 'Forward Contract'?",
+    "options": [
+      "Forwards are traded exclusively on NSE",
+      "Futures have no expiration date",
+      "Forwards require daily mark-to-market margins",
+      "Futures are standardized and exchange-traded with clearinghouse guarantees, while forwards are customized OTC agreements"
+    ],
+    "correctIndex": 3,
+    "explanation": "Futures eliminate counterparty default risk via standardized exchange contracts and daily margining, unlike privately negotiated over-the-counter forwards."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What is the standard tenure and fixed annual coupon rate (paid semi-annually) of India's Sovereign Gold Bonds (SGBs)?",
+    "options": [
+      "8 years tenure with 2.5% per annum fixed interest",
+      "5 years tenure with 4.0% per annum interest",
+      "10 years tenure with zero coupon interest",
+      "3 years tenure with 6.0% per annum interest"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGBs carry an 8-year maturity (with exit options after the 5th year), pay 2.5% p.a. on initial nominal value, and exempt capital gains tax if held to maturity."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "In an IPO, what is a 'Red Herring Prospectus' (RHP)?",
+    "options": [
+      "A final post-listing annual audit report",
+      "A preliminary filing submitted to SEBI detailing company financials and risks, omitting the exact final issue price and number of shares",
+      "A bond brochure reserved only for foreign pension funds",
+      "A circular rejecting an IPO application"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a book-building IPO, the RHP discloses business fundamentals and risk factors before the price band and final offer price are discovered."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What is a 'Rights Issue'?",
+    "options": [
+      "Mandatory buyback of shares from promoters",
+      "Free allotment of shares to company employees",
+      "An invitation to existing shareholders to purchase additional new shares proportionally, usually at a discount to market price",
+      "Selling promoter holdings through an Offer for Sale"
+    ],
+    "correctIndex": 2,
+    "explanation": "A rights issue lets existing shareholders preserve their ownership stake by buying newly issued shares before outsiders can."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What does an 'Inverted Yield Curve'—where short-term government bond yields exceed long-term yields—traditionally signal?",
+    "options": [
+      "Rapid economic overheating ahead",
+      "Guaranteed deflation-free boom",
+      "Imminent sovereign debt cancellation",
+      "Market expectations of an economic slowdown or recession and future interest-rate cuts"
+    ],
+    "correctIndex": 3,
+    "explanation": "Normally long-term yields exceed short-term yields; inversion reflects investor pessimism about near-term growth and expectations of future monetary easing."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What is a 'Close-Ended Mutual Fund'?",
+    "options": [
+      "A fund with a fixed maturity period that accepts subscriptions only during its initial NFO and trades units on stock exchanges afterward",
+      "A fund open only to government employees",
+      "A fund that guarantees principal protection on demand",
+      "A fund that allows fresh purchases and redemptions directly with the AMC on any business day"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike open-ended schemes, close-ended funds lock in their corpus at launch for a fixed tenor; investors exit early by selling units on an exchange."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What does the 'Expense Ratio' of a mutual fund indicate?",
+    "options": [
+      "The tax rate charged on dividend payouts",
+      "The annual percentage of a fund's average assets deducted to cover management, administrative, and distribution costs",
+      "The exit penalty for redeeming units within 30 days",
+      "The percentage of cash kept uninvested in the fund"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total Expense Ratio (TER) directly reduces net returns; SEBI caps TER slabs depending on fund category and AUM size."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What is the key difference between a 'Call Option' and a 'Put Option' from the buyer's perspective?",
+    "options": [
+      "A Call Option obligates buying, while a Put Option obligates selling",
+      "Both profit only when underlying prices stay completely unchanged",
+      "A Call buyer has the right to buy the underlying at the strike price, whereas a Put buyer has the right to sell at the strike price",
+      "Calls are used only for bonds and Puts only for commodities"
+    ],
+    "correctIndex": 2,
+    "explanation": "Call buyers benefit when prices rise above the strike plus premium; Put buyers benefit when prices fall below the strike minus premium."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "Which financial vehicle pools investor money to own and operate income-generating completed commercial properties (like office parks and malls), distributing most cash flows?",
+    "options": [
+      "InvIT (Infrastructure Investment Trust)",
+      "AIF Category I",
+      "Venture Capital Fund",
+      "REIT (Real Estate Investment Trust)"
+    ],
+    "correctIndex": 3,
+    "explanation": "REITs hold rent-generating real estate assets and must distribute at least 90% of Net Distributable Cash Flows to unitholders."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What is an 'Offer for Sale' (OFS) in Indian equity markets?",
+    "options": [
+      "A mechanism letting existing promoters or large shareholders dilute their stake publicly on stock exchanges without issuing new shares",
+      "A fresh IPO by an unlisted private startup",
+      "A forced liquidation of insolvent company shares",
+      "An exchange auction of defaulted corporate bonds"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike a fresh issue, OFS proceeds go to the selling shareholders (such as the Government during disinvestment), not into the company's balance sheet."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "What is a 'Sovereign Green Bond' (SGrB)?",
+    "options": [
+      "A bond denominated exclusively in foreign agricultural commodities",
+      "A government debt security whose proceeds are earmarked exclusively for public-sector projects reducing carbon intensity and advancing sustainability",
+      "A short-term T-bill traded only by solar firms",
+      "A zero-interest bond reserved for farmers"
+    ],
+    "correctIndex": 1,
+    "explanation": "First issued by the Government of India in January 2023, SGrBs fund environmentally sustainable public projects across renewable energy, clean transit, and green buildings."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "medium",
+    "questionText": "In India, what is the role of Credit Rating Agencies like CRISIL, ICRA, and CARE?",
+    "options": [
+      "To set RBI monetary policy rates",
+      "To audit stock exchange brokers' tax returns",
+      "To evaluate the creditworthiness and default risk of debt issuers and instruments",
+      "To fix listing prices for equity IPOs"
+    ],
+    "correctIndex": 2,
+    "explanation": "SEBI-regulated Credit Rating Agencies assign letter grades (e.g., AAA down to D) signaling debt issuers' capacity to repay interest and principal on time."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What is a 'Greenshoe Option' (Over-Allotment Option) in an IPO?",
+    "options": [
+      "An obligation to invest 10% of IPO proceeds in renewable energy",
+      "A clause allowing retail buyers to cancel allotted shares within 7 days",
+      "A discount reserved for anchor investors in the first 30 minutes",
+      "A price-stabilization clause allowing underwriters/stabilizing agents to sell up to 15% extra shares to curb post-listing volatility"
+    ],
+    "correctIndex": 3,
+    "explanation": "Permitted under SEBI ICDR regulations, a Greenshoe Option lets the stabilizing agent buy back shares if prices dip below the issue price during the first 30 days."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What does 'STRIPS' stand for in India's Government Securities (G-Sec) market?",
+    "options": [
+      "Separate Trading of Registered Interest and Principal of Securities",
+      "Short-Term Repo Interest Pricing System",
+      "Sovereign Treasury Reserve Investment Pool Scheme",
+      "Standardized Trading of Risk-Free Indexed Preferred Stocks"
+    ],
+    "correctIndex": 0,
+    "explanation": "STRIPS detaches each coupon payment and the final principal repayment of a dated G-Sec, turning them into individual zero-coupon bonds."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In fixed-income analysis, what does a bond's 'Modified Duration' measure?",
+    "options": [
+      "The exact number of days until the next coupon date",
+      "The approximate percentage change in a bond's price for a 100-basis-point (1%) change in yield",
+      "The difference between coupon rate and inflation rate",
+      "The probability of issuer bankruptcy over 10 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "Modified Duration quantifies interest-rate sensitivity: higher-duration bonds (longer maturities, lower coupons) experience steeper price swings when yields shift."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In a 'Qualified Institutional Placement' (QIP), which investors are eligible to buy newly issued equity or convertible securities from a listed Indian company?",
+    "options": [
+      "Only retail investors investing under Rs. 2 lakh",
+      "Only promoter family trusts",
+      "Qualified Institutional Buyers (QIBs) such as mutual funds, banks, insurers, and FPIs",
+      "Only foreign central banks"
+    ],
+    "correctIndex": 2,
+    "explanation": "Introduced by SEBI in 2006, QIPs allow listed companies to raise equity capital quickly from registered QIBs without filing full retail-IPO paperwork."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In futures markets, what is 'Contango'?",
+    "options": [
+      "When the futures price is lower than the current spot price",
+      "When trading halts after a 20% index drop",
+      "When spot prices remain frozen across exchanges",
+      "When the futures price is higher than the current spot price (upward-sloping forward curve)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Contango reflects carrying costs (storage, financing, insurance) pushing futures above spot; the opposite condition is called Backwardation."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "In portfolio performance evaluation, what does the 'Sharpe Ratio' measure?",
+    "options": [
+      "Excess return earned per unit of total volatility (standard deviation)",
+      "Total dividend yield relative to market capitalization",
+      "Sensitivity of a stock's earnings to GDP growth",
+      "Net profit margin adjusted for corporate tax"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sharpe Ratio = (Portfolio Return − Risk-Free Rate) / Portfolio Standard Deviation, quantifying risk-adjusted performance."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "When is a 'Call Option' classified as 'In-the-Money' (ITM)?",
+    "options": [
+      "When the spot price is below the strike price",
+      "When the underlying spot price is strictly above the strike price",
+      "When the option premium equals zero",
+      "When volatility exceeds 50%"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Call Option has positive intrinsic value (ITM) whenever the current market price exceeds the strike price; a Put Option is ITM when market price is below strike."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What is the key difference between 'Stock Split' and 'Share Buyback'?",
+    "options": [
+      "A stock split reduces the number of shares, while a buyback increases it",
+      "Both require raising fresh equity capital from the public",
+      "A stock split divides existing shares into more shares of lower face value without changing equity capital, whereas a buyback repurchases shares to reduce outstanding share count",
+      "A buyback is strictly prohibited for listed companies in India"
+    ],
+    "correctIndex": 2,
+    "explanation": "A stock split improves liquidity by cutting face value and price proportionally, while a buyback returns surplus cash and boosts Earnings Per Share (EPS)."
+  },
+  {
+    "topicId": "eco-fiscal-markets",
+    "difficulty": "hard",
+    "questionText": "What risk faces an investor buying a fixed-rate bond at a yield of 7% if future coupon payments can only be invested at 5% when rates fall?",
+    "options": [
+      "Sovereign default risk",
+      "Currency translation risk",
+      "Settlement counterparty risk",
+      "Reinvestment risk"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reinvestment risk arises when falling market rates reduce the yield earned by reinvesting interim coupon cash flows, opposing price risk."
+  }
+]

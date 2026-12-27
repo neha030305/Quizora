@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which component of the CPU performs arithmetic calculations and logical comparisons?",
+    "options": [
+      "Arithmetic Logic Unit (ALU)",
+      "Control Unit (CU)",
+      "Memory Address Register (MAR)",
+      "Program Counter (PC)"
+    ],
+    "correctIndex": 0,
+    "explanation": "The ALU executes arithmetic operations like addition and subtraction as well as logical operations like AND, OR, and comparisons. The Control Unit directs overall instruction flow."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What does BIOS stand for in computer hardware?",
+    "options": [
+      "Basic Instruction Override System",
+      "Bootable Internal Operating Software",
+      "Basic Input/Output System",
+      "Binary Integrated Operating Service"
+    ],
+    "correctIndex": 2,
+    "explanation": "BIOS is firmware stored on the motherboard that initializes hardware during startup and loads the operating system bootloader."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which type of bus carries memory addresses from the CPU to RAM?",
+    "options": [
+      "Data bus",
+      "Address bus",
+      "Control bus",
+      "Expansion bus"
+    ],
+    "correctIndex": 1,
+    "explanation": "The address bus is unidirectional and specifies which memory location or I/O port the CPU wants to read from or write to."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which of the following is an example of an output device?",
+    "options": [
+      "Barcode reader",
+      "Digitizing tablet",
+      "Optical Mark Reader (OMR)",
+      "Plotter"
+    ],
+    "correctIndex": 3,
+    "explanation": "A plotter draws vector graphics onto paper, making it an output device. Barcode readers, digitizing tablets, and OMRs are all input devices."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which motherboard firmware standard replaced legacy BIOS to support GPT disks larger than 2 TB and Secure Boot?",
+    "options": [
+      "POST",
+      "UEFI",
+      "ACPI",
+      "CMOS"
+    ],
+    "correctIndex": 1,
+    "explanation": "UEFI (Unified Extensible Firmware Interface) replaces legacy BIOS with a modular 64-bit interface, GPT support for drives over 2 TB, and cryptographic Secure Boot."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What is the main purpose of the Power-On Self-Test (POST) during booting?",
+    "options": [
+      "Check that essential hardware components are functioning properly",
+      "Download operating system updates",
+      "Assign a dynamic IP address to the computer",
+      "Defragment the primary storage drive"
+    ],
+    "correctIndex": 0,
+    "explanation": "POST runs immediately after power-on to verify critical hardware such as RAM, CPU, and graphics before handing control to the bootloader."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "In the Von Neumann architecture, what is shared by both program instructions and data?",
+    "options": [
+      "A single main memory and bus",
+      "Dedicated read-only secondary drives",
+      "Two independent arithmetic logic units",
+      "Separate instruction and data caches only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Von Neumann architecture stores instructions and data in the same memory space accessed over a shared bus, which creates the well-known Von Neumann bottleneck."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which CPU register holds the memory address of the next instruction to be fetched?",
+    "options": [
+      "Memory Buffer Register (MBR)",
+      "Accumulator (AC)",
+      "Program Counter (PC)",
+      "Instruction Register (IR)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Program Counter tracks the address of the next instruction to execute and automatically increments after each fetch cycle (or changes on branches)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the correct sequence of stages in the classic CPU instruction cycle?",
+    "options": [
+      "Decode, Fetch, Store, Execute",
+      "Execute, Fetch, Decode, Store",
+      "Fetch, Decode, Execute, Store",
+      "Fetch, Store, Decode, Execute"
+    ],
+    "correctIndex": 2,
+    "explanation": "The CPU first fetches an instruction from memory, decodes its opcode, executes the operation in the ALU or control logic, and stores/writes back the result."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which technique allows peripheral devices to transfer data directly to and from RAM without continuous CPU intervention?",
+    "options": [
+      "Cycle Stealing Suppression",
+      "Direct Memory Access (DMA)",
+      "Programmed I/O",
+      "Polling"
+    ],
+    "correctIndex": 1,
+    "explanation": "DMA uses a dedicated controller to move blocks of data between I/O devices and main memory, freeing the CPU to perform other work until an interrupt signals completion."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which processor design philosophy emphasizes a small set of simple, fixed-length instructions executed in a single clock cycle?",
+    "options": [
+      "CISC",
+      "VLIW",
+      "EPIC",
+      "RISC"
+    ],
+    "correctIndex": 3,
+    "explanation": "RISC (Reduced Instruction Set Computer) architectures like ARM and RISC-V use streamlined, uniform instructions to simplify decoding and enable efficient pipelining."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What does the term \"endianness\" describe in computer architecture?",
+    "options": [
+      "The byte order used to store multi-byte words in memory",
+      "The voltage level representing a binary 1",
+      "The bit width of the system address bus",
+      "The maximum clock frequency of a processor core"
+    ],
+    "correctIndex": 0,
+    "explanation": "Little-endian systems store the least significant byte at the lowest memory address, while big-endian systems store the most significant byte first."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which signal immediately notifies the CPU that a hardware device or software event needs urgent attention?",
+    "options": [
+      "Chip select",
+      "Parity bit",
+      "Clock pulse",
+      "Interrupt"
+    ],
+    "correctIndex": 3,
+    "explanation": "An interrupt temporarily suspends normal instruction execution so the CPU can jump to an Interrupt Service Routine (ISR) and handle the event."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which type of pipeline hazard occurs when an instruction depends on the result of a previous instruction still in the pipeline?",
+    "options": [
+      "Control hazard",
+      "Thermal hazard",
+      "Structural hazard",
+      "Data hazard"
+    ],
+    "correctIndex": 3,
+    "explanation": "A data hazard (such as Read-After-Write) happens when a subsequent instruction needs a value that an earlier pipelined instruction has not yet produced or written back."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In a CPU pipeline, what technique passes an ALU result directly to a dependent instruction before it is written back to the register file?",
+    "options": [
+      "Operand forwarding (bypassing)",
+      "Dynamic frequency scaling",
+      "Loop unrolling",
+      "Speculative paging"
+    ],
+    "correctIndex": 0,
+    "explanation": "Forwarding routes computed results directly from later pipeline registers to earlier execution inputs, reducing or eliminating stalls caused by RAW data hazards."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "According to Amdahl's Law, if 20% of a program is strictly serial and cannot be parallelized, what is the maximum theoretical speedup with infinite processors?",
+    "options": [
+      "20x",
+      "4x",
+      "10x",
+      "5x"
+    ],
+    "correctIndex": 3,
+    "explanation": "Amdahl's Law states max speedup approaches 1 / s as processors approach infinity, where s is the serial fraction; 1 / 0.20 equals 5x."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which memory architecture physically separates instruction memory and data memory with independent buses?",
+    "options": [
+      "Harvard architecture",
+      "Von Neumann architecture",
+      "NUMA architecture",
+      "SISD architecture"
+    ],
+    "correctIndex": 0,
+    "explanation": "Harvard architecture allows simultaneous instruction fetches and data accesses over separate pathways, commonly used in microcontrollers and DSPs (and modern CPU L1 caches)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What is Flynn's classification for a modern GPU executing the same shader instruction across thousands of different pixels simultaneously?",
+    "options": [
+      "MISD",
+      "SIMD",
+      "SISD",
+      "MIMD"
+    ],
+    "correctIndex": 1,
+    "explanation": "SIMD (Single Instruction, Multiple Data) applies one instruction stream in parallel across multiple data elements, ideal for graphics and vector workloads."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "How many bits make up one nibble?",
+    "options": [
+      "2 bits",
+      "4 bits",
+      "16 bits",
+      "8 bits"
+    ],
+    "correctIndex": 1,
+    "explanation": "A nibble is half of an 8-bit byte, equal to 4 bits, which can represent exactly one hexadecimal digit (0–F)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which type of memory is fastest to access directly by the CPU?",
+    "options": [
+      "L2 cache",
+      "DRAM",
+      "NVMe SSD",
+      "CPU registers"
+    ],
+    "correctIndex": 3,
+    "explanation": "Registers live inside the processor core itself and are accessed within a fraction of a clock cycle, making them faster than cache, RAM, and secondary storage."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which storage technology uses flash memory and has no moving mechanical parts?",
+    "options": [
+      "Hard Disk Drive (HDD)",
+      "Optical Blu-ray disc",
+      "Solid-State Drive (SSD)",
+      "Magnetic tape"
+    ],
+    "correctIndex": 2,
+    "explanation": "SSDs store data in NAND flash memory chips rather than spinning platters, delivering faster random access, lower latency, and better shock resistance."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "How many megabytes (MB) equal 1 gigabyte (GB) in the decimal (SI) standard?",
+    "options": [
+      "1,000 MB",
+      "512 MB",
+      "1,024 MB",
+      "2,048 MB"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under the decimal SI standard, 1 GB = 1,000 MB. In the binary IEC standard, 1 GiB (gibibyte) = 1,024 MiB."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which type of RAM needs to be refreshed periodically to retain its stored data?",
+    "options": [
+      "Mask ROM",
+      "SRAM",
+      "DRAM",
+      "EEPROM"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dynamic RAM (DRAM) stores each bit as charge in a tiny capacitor that leaks over time, requiring periodic refresh cycles; SRAM uses flip-flops and needs no refresh."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What does EEPROM stand for?",
+    "options": [
+      "Extended Electronic Primary Read-Only Module",
+      "Electrically Erasable Programmable Read-Only Memory",
+      "Enhanced Embedded Programmable Random Memory",
+      "Electrically Encoded Persistent Read-Only Memory"
+    ],
+    "correctIndex": 1,
+    "explanation": "EEPROM retains data without power and can be erased and reprogrammed using electrical signals rather than ultraviolet light (unlike EPROM)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which principle explains why CPU caches are effective when a program repeatedly accesses the same memory address within a short time?",
+    "options": [
+      "Temporal locality",
+      "Spatial locality",
+      "Sequential fragmentation",
+      "Write amplification"
+    ],
+    "correctIndex": 0,
+    "explanation": "Temporal locality means recently accessed data is likely to be accessed again soon, whereas spatial locality refers to accessing nearby memory addresses."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which RAID level strips data across at least two drives for maximum speed but provides zero fault tolerance?",
+    "options": [
+      "RAID 5",
+      "RAID 0",
+      "RAID 6",
+      "RAID 1"
+    ],
+    "correctIndex": 1,
+    "explanation": "RAID 0 uses pure striping with no mirroring or parity. If a single drive fails in a RAID 0 array, all data in the array is lost."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the minimum number of hard drives required to configure RAID 5?",
+    "options": [
+      "3 drives",
+      "4 drives",
+      "2 drives",
+      "5 drives"
+    ],
+    "correctIndex": 0,
+    "explanation": "RAID 5 uses block-level striping with single distributed parity, requiring at least 3 drives so it can tolerate the failure of any single drive."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the primary purpose of the Translation Lookaside Buffer (TLB)?",
+    "options": [
+      "Buffer outgoing network packets in the kernel",
+      "Store unexecuted branch instructions",
+      "Compress data before writing to an SSD",
+      "Cache recent virtual-to-physical page address translations"
+    ],
+    "correctIndex": 3,
+    "explanation": "The TLB is a fast hardware cache inside the MMU that accelerates virtual memory translation by avoiding repeated page-table walks in main memory."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which cache write policy updates both the cache line and the backing main memory immediately on every write?",
+    "options": [
+      "Write-through",
+      "Write-allocate",
+      "Lazy flush",
+      "Write-back"
+    ],
+    "correctIndex": 0,
+    "explanation": "Write-through keeps main memory strictly consistent with the cache at the cost of higher write latency, whereas write-back defers memory updates until eviction."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the maximum size of a single file on a FAT32-formatted drive?",
+    "options": [
+      "4 GB (minus 1 byte)",
+      "16 GB",
+      "2 GB",
+      "64 GB"
+    ],
+    "correctIndex": 0,
+    "explanation": "FAT32 stores file sizes as a 32-bit unsigned integer in bytes, capping any individual file at 2³² − 1 bytes (just under 4 GB)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which RAID configuration combines mirroring and striping (RAID 1+0) and requires at least four drives?",
+    "options": [
+      "RAID 6",
+      "RAID 01",
+      "RAID 10",
+      "RAID 3"
+    ],
+    "correctIndex": 2,
+    "explanation": "RAID 10 stripes data across mirrored pairs of drives, providing both high read/write performance and strong redundancy across a minimum of 4 disks."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "If a cache has a 90% hit rate, a cache access time of 2 ns, and a main memory access time of 100 ns, what is the Effective Memory Access Time (EMAT) assuming serial lookup on a miss?",
+    "options": [
+      "20 ns",
+      "12 ns",
+      "10 ns",
+      "11.8 ns"
+    ],
+    "correctIndex": 1,
+    "explanation": "Using EMAT = hit_time + miss_rate × miss_penalty: 2 ns + (0.10 × 100 ns) = 2 + 10 = 12 ns."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In a direct-mapped cache with 64 cache lines and 32-byte blocks on a 32-bit byte-addressed system, how many bits are used for the tag field?",
+    "options": [
+      "22 bits",
+      "20 bits",
+      "21 bits",
+      "19 bits"
+    ],
+    "correctIndex": 2,
+    "explanation": "Block offset takes log2(32) = 5 bits, index takes log2(64) = 6 bits, leaving 32 − 5 − 6 = 21 bits for the tag."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which phenomenon in SSDs occurs when the amount of physical data written to NAND flash exceeds the logical data written by the host due to garbage collection?",
+    "options": [
+      "Bus contention",
+      "Read disturb",
+      "Write amplification",
+      "Wear leveling"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because NAND flash must erase entire blocks before rewriting pages, moving valid pages during garbage collection causes extra internal writes known as write amplification."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What is the difference between a 3-C cache miss classified as a \"conflict miss\" versus a \"capacity miss\"?",
+    "options": [
+      "A capacity miss happens only in direct-mapped caches",
+      "A conflict miss occurs when too many blocks map to the same cache set even though free lines exist elsewhere",
+      "A conflict miss is caused by DMA writes bypassing the cache",
+      "A conflict miss happens only on the first-ever access to a memory block"
+    ],
+    "correctIndex": 1,
+    "explanation": "Conflict misses arise from limited associativity when distinct blocks compete for the same set, while capacity misses happen because the working set exceeds total cache size."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which DDR memory feature transfers data on both the rising and falling edges of the clock signal?",
+    "options": [
+      "Double Data Rate (DDR)",
+      "Error-Correcting Code (ECC)",
+      "Dual-channel interleaving",
+      "Burst length prefetch"
+    ],
+    "correctIndex": 0,
+    "explanation": "DDR doubles the transfer rate relative to single data rate (SDR) SDRAM at the same clock frequency by latching data on both rising and falling clock edges."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What is the decimal equivalent of the binary number 10110?",
+    "options": [
+      "24",
+      "26",
+      "20",
+      "22"
+    ],
+    "correctIndex": 3,
+    "explanation": "10110 in binary equals 1×16 + 0×8 + 1×4 + 1×2 + 0×1 = 16 + 4 + 2 = 22."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which logic gate outputs 1 only when all of its inputs are 1?",
+    "options": [
+      "NAND gate",
+      "XOR gate",
+      "OR gate",
+      "AND gate"
+    ],
+    "correctIndex": 3,
+    "explanation": "An AND gate implements logical conjunction, producing 1 exclusively when every input is 1."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What is the hexadecimal equivalent of the decimal number 255?",
+    "options": [
+      "100",
+      "FF",
+      "FE",
+      "EF"
+    ],
+    "correctIndex": 1,
+    "explanation": "255 = 15×16 + 15 = 0xFF, which is also the largest value representable by an unsigned 8-bit byte."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which two logic gates are known as universal gates because any Boolean function can be built using only one of them?",
+    "options": [
+      "NOT and AND",
+      "AND and OR",
+      "NAND and NOR",
+      "XOR and XNOR"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both NAND and NOR are functionally complete: any combination of AND, OR, and NOT operations can be constructed solely from NAND gates or solely from NOR gates."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What is the base (radix) of the octal number system?",
+    "options": [
+      "8",
+      "16",
+      "2",
+      "10"
+    ],
+    "correctIndex": 0,
+    "explanation": "The octal number system uses base 8 with digits 0 through 7, where each octal digit maps neatly to 3 binary bits."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What is the output of an XOR gate when both of its inputs are 1?",
+    "options": [
+      "Undefined",
+      "High impedance",
+      "0",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "XOR (Exclusive OR) outputs 1 only when its inputs differ; when both inputs are equal (0,0 or 1,1), it outputs 0."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "How is the decimal number -5 represented in 8-bit two's complement binary?",
+    "options": [
+      "11111010",
+      "11111011",
+      "11110110",
+      "10000101"
+    ],
+    "correctIndex": 1,
+    "explanation": "+5 is 00000101. Inverting all bits gives 11111010 (one's complement), and adding 1 yields 11111011."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "According to De Morgan's Theorem, the expression NOT(A AND B) is logically equivalent to which of the following?",
+    "options": [
+      "(NOT A) AND (NOT B)",
+      "A OR (NOT B)",
+      "(NOT A) OR (NOT B)",
+      "NOT(A OR B)"
+    ],
+    "correctIndex": 2,
+    "explanation": "De Morgan's law states that complementing an AND gives the OR of the complements: ¬(A · B) = ¬A + ¬B."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the range of integers representable by an 8-bit signed two's complement number?",
+    "options": [
+      "-127 to +127",
+      "0 to +255",
+      "-256 to +255",
+      "-128 to +127"
+    ],
+    "correctIndex": 3,
+    "explanation": "An n-bit two's complement integer covers −2^(n−1) to +2^(n−1) − 1; for n = 8, that is −128 to +127, with a single representation of zero."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "How many bytes are needed to encode an ASCII character (standard 7-bit) vs the maximum size of a single UTF-8 character?",
+    "options": [
+      "1 byte for ASCII; up to 2 bytes for UTF-8",
+      "1 byte for ASCII; up to 6 bytes for UTF-8",
+      "1 byte for standard ASCII; up to 4 bytes for UTF-8",
+      "2 bytes for ASCII; up to 4 bytes for UTF-8"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard ASCII fits in 7 bits (stored in 1 byte) and is a direct subset of UTF-8, which uses variable-length encoding of 1 to 4 bytes for Unicode code points."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the octal equivalent of the hexadecimal number 2F?",
+    "options": [
+      "57",
+      "47",
+      "67",
+      "55"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hex 2F is binary 0010 1111. Grouping from the right into 3-bit chunks gives 000 101 111 = octal 57 (decimal 47)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which property defines Gray code, commonly used in rotary encoders?",
+    "options": [
+      "Two successive values differ by only a single bit",
+      "Addition requires no carry propagation",
+      "Zero has two distinct binary representations",
+      "Every number has an even number of 1 bits"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gray code is a reflected binary code where adjacent values differ in exactly one bit, preventing spurious transient readings during state transitions."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which combinational circuit selects one of several input data lines and forwards it to a single output line based on select bits?",
+    "options": [
+      "Half adder",
+      "Demultiplexer (DEMUX)",
+      "Multiplexer (MUX)",
+      "Encoder"
+    ],
+    "correctIndex": 2,
+    "explanation": "A multiplexer acts as a digitally controlled switch, routing one of 2^n data inputs to a single output according to n select lines."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In IEEE 754 single-precision (32-bit) floating-point format, how many bits are allocated to the sign, exponent, and fraction (mantissa) respectively?",
+    "options": [
+      "2 sign, 8 exponent, 22 fraction",
+      "1 sign, 11 exponent, 20 fraction",
+      "1 sign, 7 exponent, 24 fraction",
+      "1 sign, 8 exponent, 23 fraction"
+    ],
+    "correctIndex": 3,
+    "explanation": "IEEE 754 binary32 uses 1 sign bit, 8 biased exponent bits (bias 127), and 23 explicit fraction bits (24 bits of precision with the implicit leading 1)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What is the exponent bias used in IEEE 754 double-precision (64-bit) floating-point numbers?",
+    "options": [
+      "1023",
+      "511",
+      "127",
+      "2047"
+    ],
+    "correctIndex": 0,
+    "explanation": "Double precision allocates 11 exponent bits, giving a bias of 2^(11−1) − 1 = 1023 so exponents can represent both very small and very large magnitudes."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which Boolean expression correctly represents the Sum (S) output of a full adder with inputs A, B, and carry-in Cin?",
+    "options": [
+      "A XOR B XOR Cin",
+      "(A AND B) OR (Cin AND (A XOR B))",
+      "(A XOR B) AND Cin",
+      "A OR B OR Cin"
+    ],
+    "correctIndex": 0,
+    "explanation": "A full adder's Sum bit is 1 when an odd number of inputs are 1 (A ⊕ B ⊕ Cin), while its Carry-out is AB + Cin(A ⊕ B)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What is the main advantage of a Karnaugh map (K-map) when designing digital logic circuits?",
+    "options": [
+      "Automatically verifies VHDL timing constraints",
+      "Visually minimizes Boolean expressions to reduce gate count",
+      "Converts sequential circuits into combinational circuits",
+      "Eliminates propagation delay completely"
+    ],
+    "correctIndex": 1,
+    "explanation": "K-maps arrange truth table entries using Gray code so adjacent 1s can be grouped in powers of two to obtain simplified sum-of-products or product-of-sums expressions."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which flip-flop eliminates the invalid/forbidden input state present in an SR flip-flop by toggling its output when both inputs are 1?",
+    "options": [
+      "D flip-flop",
+      "Transparent latch",
+      "JK flip-flop",
+      "SR latch"
+    ],
+    "correctIndex": 2,
+    "explanation": "In a JK flip-flop, setting J = K = 1 cleanly toggles the stored state Q on the active clock edge instead of entering an indeterminate condition."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What is the core component of an operating system that manages hardware resources and runs in privileged mode?",
+    "options": [
+      "Compiler",
+      "Kernel",
+      "Firmware",
+      "Shell"
+    ],
+    "correctIndex": 1,
+    "explanation": "The kernel sits directly above the hardware, handling CPU scheduling, memory management, device drivers, and system calls in kernel mode."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which Linux command displays the absolute path of the current working directory?",
+    "options": [
+      "cd",
+      "whereami",
+      "ls",
+      "pwd"
+    ],
+    "correctIndex": 3,
+    "explanation": "pwd stands for \"print working directory\" and outputs the full path of the directory your shell is currently inside."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which key difference distinguishes a process from a thread?",
+    "options": [
+      "Processes do not have their own Program Counter",
+      "Threads of the same process share the same address space, while processes have separate address spaces",
+      "Processes cannot execute on multiple CPU cores",
+      "Threads cannot share open files"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each process owns an isolated virtual address space and resources, whereas threads within a process share heap, code, and file descriptors while keeping private stacks and registers."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What does the Linux command `chmod 755 script.sh` set for the file owner, group, and others?",
+    "options": [
+      "Owner: r-x, Group: rwx, Others: r--",
+      "Owner: rwx, Group: r-x, Others: r-x",
+      "Owner: rwx, Group: rwx, Others: r-x",
+      "Owner: rw-, Group: r--, Others: r--"
+    ],
+    "correctIndex": 1,
+    "explanation": "In octal permissions, r=4, w=2, x=1. So 7 (4+2+1) is rwx for the owner, and 5 (4+1) is r-x for both group and others."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which open-source OS kernel was originally created by Linus Torvalds in 1991?",
+    "options": [
+      "Mach",
+      "FreeBSD",
+      "Linux",
+      "Minix"
+    ],
+    "correctIndex": 2,
+    "explanation": "Linus Torvalds announced the Linux kernel in 1991, which combined with GNU utilities and other open-source tools powers servers, Android, and desktops worldwide."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which OS mechanism allows a user program to safely request a privileged service such as reading a file from disk?",
+    "options": [
+      "System call",
+      "Busy wait",
+      "Page fault",
+      "Context leak"
+    ],
+    "correctIndex": 0,
+    "explanation": "A system call (syscall) transitions execution from user mode to kernel mode through a controlled trap so the OS can validate and execute the request."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which of the following is NOT one of Coffman's four necessary conditions for deadlock?",
+    "options": [
+      "Hold and Wait",
+      "Mutual Exclusion",
+      "Circular Wait",
+      "Preemption"
+    ],
+    "correctIndex": 3,
+    "explanation": "Deadlock requires Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait. Allowing preemption actually prevents deadlock."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which CPU scheduling algorithm allocates a fixed time quantum to each ready process in cyclic order?",
+    "options": [
+      "First-Come, First-Served (FCFS)",
+      "Highest Response Ratio Next",
+      "Shortest Job First (SJF)",
+      "Round Robin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Round Robin gives every runnable process an equal time slice (quantum) and rotates preempted processes to the back of the ready queue, improving responsiveness."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is \"thrashing\" in a virtual memory operating system?",
+    "options": [
+      "Running out of open file descriptors",
+      "Overheating the CPU due to an infinite loop",
+      "Spending more time swapping pages between RAM and disk than executing actual instructions",
+      "Fragmenting hard disk sectors during deletion"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thrashing occurs when active processes need more frames than physical RAM holds, causing constant page faults and collapsing system throughput."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which data structure inside the OS kernel stores a process's state, PID, registers, scheduling priority, and memory map?",
+    "options": [
+      "Interrupt Vector Table (IVT)",
+      "Master Boot Record (MBR)",
+      "File Allocation Table (FAT)",
+      "Process Control Block (PCB)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The PCB (often called task_struct in Linux) holds everything the OS needs to pause, resume, schedule, and account for a process."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is a \"zombie process\" in Unix/Linux systems?",
+    "options": [
+      "A process whose parent terminated before it finished",
+      "A terminated child process whose exit status has not yet been read by its parent",
+      "A background daemon consuming 100% CPU permanently",
+      "A locked process waiting on a network socket"
+    ],
+    "correctIndex": 1,
+    "explanation": "A zombie (defunct) process keeps a minimal entry in the process table until its parent calls wait() to collect its exit status; an orphan process is one whose parent exited first."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "In Unix/Linux file systems, what does an inode store?",
+    "options": [
+      "Only the human-readable filename and extension",
+      "Cached copies of recently executed shell commands",
+      "The encrypted password hashes of system users",
+      "File metadata and pointers to data blocks, excluding the filename"
+    ],
+    "correctIndex": 3,
+    "explanation": "An inode tracks permissions, ownership, size, timestamps, and block locations; filenames are mapped to inode numbers inside directory entries."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which Linux command is used to search for lines matching a text pattern inside files?",
+    "options": [
+      "touch",
+      "find",
+      "awk",
+      "grep"
+    ],
+    "correctIndex": 3,
+    "explanation": "grep scans input streams or files for lines matching a literal string or regular expression, while find searches the directory tree by file attributes."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which synchronization primitive is an integer variable accessed atomically via wait (P) and signal (V) operations to control access to shared resources?",
+    "options": [
+      "Pipe",
+      "Semaphore",
+      "Spinlock",
+      "Barrier"
+    ],
+    "correctIndex": 1,
+    "explanation": "Invented by Edsger Dijkstra, a semaphore tracks available resource counts; counting semaphores allow up to N concurrent accesses, while binary semaphores behave similarly to locks."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which algorithm is used for deadlock avoidance by checking whether granting a resource request keeps the system in a \"safe state\"?",
+    "options": [
+      "Peterson's Algorithm",
+      "Belady's Algorithm",
+      "Banker's Algorithm",
+      "Lamport's Bakery Algorithm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dijkstra's Banker's Algorithm simulates resource allocation against declared maximum process needs to verify a safe execution sequence exists before granting a request."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What is Belady's Anomaly in page replacement algorithms?",
+    "options": [
+      "Increasing the number of allocated page frames can cause more page faults under FIFO",
+      "Optimal replacement always needs double the physical memory",
+      "Smaller page sizes always cause more internal fragmentation",
+      "LRU replacement degrades into random replacement on sequential scans"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under non-stack algorithms like FIFO, adding extra frames can unexpectedly increase the total page-fault count for certain reference strings."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which scheduling anomaly occurs when a low-priority task holds a lock needed by a high-priority task while a medium-priority task preempts the low-priority one?",
+    "options": [
+      "Starvation",
+      "Priority inversion",
+      "Race condition",
+      "Convoy effect"
+    ],
+    "correctIndex": 1,
+    "explanation": "Priority inversion blocks the high-priority task indefinitely behind an unrelated medium-priority task; priority inheritance mitigates it by temporarily boosting the lock holder's priority."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In Linux, what system call creates a new child process that is an almost exact copy of the parent process?",
+    "options": [
+      "mmap()",
+      "exec()",
+      "kill()",
+      "fork()"
+    ],
+    "correctIndex": 3,
+    "explanation": "fork() duplicates the calling process (using copy-on-write pages for efficiency) and returns 0 to the child and the child's PID to the parent."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What is the difference between internal fragmentation and external fragmentation?",
+    "options": [
+      "Internal wastes unused space inside an allocated block; external wastes free space scattered between allocated blocks",
+      "External is caused by fixed-size paging; internal is caused by variable-size segmentation",
+      "Internal happens only on disks; external happens only in RAM",
+      "Internal refers to CPU cache misses; external refers to TLB misses"
+    ],
+    "correctIndex": 0,
+    "explanation": "Paging eliminates external fragmentation because frames are equal-sized, though it leaves internal fragmentation in a process's last partially filled page."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In a two-level page table system with 4 KB pages and 4-byte page table entries on a 32-bit machine, what is the offset size in bits?",
+    "options": [
+      "10 bits",
+      "12 bits",
+      "20 bits",
+      "16 bits"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because each page holds 4 KB = 2¹² bytes, the lowest 12 bits of the 32-bit virtual address always specify the byte offset within the page."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which networking device operates at Layer 2 (Data Link) of the OSI model and forwards frames based on MAC addresses?",
+    "options": [
+      "Repeater",
+      "Router",
+      "Hub",
+      "Switch"
+    ],
+    "correctIndex": 3,
+    "explanation": "A switch learns MAC addresses on each port and sends frames only to the intended destination port, reducing collisions compared to a Layer 1 hub."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What is the default port number used by DNS for standard queries?",
+    "options": [
+      "53",
+      "67",
+      "25",
+      "110"
+    ],
+    "correctIndex": 0,
+    "explanation": "DNS listens on port 53 (primarily UDP for standard queries and TCP for zone transfers and oversized responses)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "How many bits are in an IPv4 address versus an IPv6 address?",
+    "options": [
+      "16 bits vs 64 bits",
+      "32 bits vs 128 bits",
+      "48 bits vs 128 bits",
+      "32 bits vs 64 bits"
+    ],
+    "correctIndex": 1,
+    "explanation": "IPv4 uses 32-bit addresses (~4.3 billion unique values), while IPv6 expands to 128 bits to provide an astronomically larger address space."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which protocol is used to send email from a client or between mail servers across the Internet?",
+    "options": [
+      "IMAP",
+      "SMTP",
+      "SNMP",
+      "POP3"
+    ],
+    "correctIndex": 1,
+    "explanation": "SMTP (Simple Mail Transfer Protocol) handles outbound and server-to-server email delivery, while IMAP and POP3 retrieve mail from a server."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which network command-line utility sends ICMP Echo Request packets to test reachability and round-trip latency?",
+    "options": [
+      "arp",
+      "ping",
+      "netstat",
+      "nslookup"
+    ],
+    "correctIndex": 1,
+    "explanation": "ping sends ICMP Echo Requests to a target host and measures whether Echo Replies return along with packet loss and round-trip time."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "How many layers are in the OSI reference model?",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctIndex": 2,
+    "explanation": "The OSI model defines seven layers from bottom to top: Physical, Data Link, Network, Transport, Session, Presentation, and Application."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which IPv4 address is reserved as the standard loopback address referring to the local machine itself?",
+    "options": [
+      "192.168.1.1",
+      "255.255.255.255",
+      "0.0.0.0",
+      "127.0.0.1"
+    ],
+    "correctIndex": 3,
+    "explanation": "The entire 127.0.0.0/8 block is reserved for loopback, with 127.0.0.1 (localhost) used to test local network stacks without sending traffic on the wire."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the default port number for SSH (Secure Shell)?",
+    "options": [
+      "23",
+      "22",
+      "21",
+      "3389"
+    ],
+    "correctIndex": 1,
+    "explanation": "SSH uses TCP port 22 to provide encrypted remote login and command execution, replacing plaintext Telnet (port 23)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which protocol resolves a known IPv4 address into its corresponding Layer 2 MAC address on a local network segment?",
+    "options": [
+      "RARP",
+      "DNS",
+      "ICMP",
+      "ARP"
+    ],
+    "correctIndex": 3,
+    "explanation": "ARP (Address Resolution Protocol) broadcasts a request on the local LAN asking which host owns a given IPv4 address so it can learn its MAC address."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "How many usable host IP addresses are available in a /26 IPv4 subnet?",
+    "options": [
+      "62",
+      "126",
+      "30",
+      "64"
+    ],
+    "correctIndex": 0,
+    "explanation": "A /26 leaves 32 − 26 = 6 host bits, yielding 2⁶ = 64 total addresses. Subtracting the network and broadcast addresses leaves 62 usable hosts."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which key difference separates TCP from UDP at the Transport layer?",
+    "options": [
+      "UDP uses a 20-byte header while TCP uses an 8-byte header",
+      "TCP runs only over IPv6 while UDP runs only over IPv4",
+      "UDP guarantees packet ordering while TCP does not",
+      "TCP is connection-oriented and guarantees reliable ordered delivery, while UDP is connectionless and faster with lower overhead"
+    ],
+    "correctIndex": 3,
+    "explanation": "TCP performs a handshake, sequence tracking, acknowledgments, and retransmission; UDP skips these mechanisms for low-latency traffic like streaming, DNS, and VoIP."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the exact sequence of packets in the TCP three-way handshake?",
+    "options": [
+      "SYN → SYN-ACK → ACK",
+      "SYN → ACK → SYN-ACK",
+      "HELLO → SYN → ACK",
+      "ACK → SYN → FIN"
+    ],
+    "correctIndex": 0,
+    "explanation": "The client sends SYN, the server replies with SYN-ACK, and the client completes the connection setup with an ACK."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which of the following IPv4 address ranges is NOT reserved for private networks under RFC 1918?",
+    "options": [
+      "172.32.0.0/12",
+      "10.0.0.0/8",
+      "192.168.0.0/16",
+      "172.16.0.0/12"
+    ],
+    "correctIndex": 0,
+    "explanation": "RFC 1918 private blocks are 10.0.0.0–10.255.255.255, 172.16.0.0–172.31.255.255, and 192.168.0.0–192.168.255.255; 172.32.x.x is public space."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which DNS record type maps a domain name to an IPv6 address?",
+    "options": [
+      "CNAME",
+      "AAAA",
+      "MX",
+      "A"
+    ],
+    "correctIndex": 1,
+    "explanation": "An A record maps a hostname to a 32-bit IPv4 address, whereas an AAAA (quad-A) record maps it to a 128-bit IPv6 address."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the size of a fixed IPv6 base header compared to the minimum IPv4 header?",
+    "options": [
+      "40 bytes for IPv6 vs 20 bytes for IPv4",
+      "32 bytes for IPv6 vs 24 bytes for IPv4",
+      "20 bytes for IPv6 vs 40 bytes for IPv4",
+      "64 bytes for IPv6 vs 20 bytes for IPv4"
+    ],
+    "correctIndex": 0,
+    "explanation": "IPv6 streamlines routing with a fixed 40-byte header (moving optional fields into extension headers), while an IPv4 header starts at 20 bytes without options."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which exterior gateway routing protocol connects Autonomous Systems (ASes) across the global Internet?",
+    "options": [
+      "BGP",
+      "RIP",
+      "OSPF",
+      "EIGRP"
+    ],
+    "correctIndex": 0,
+    "explanation": "BGP (Border Gateway Protocol) is a path-vector protocol used between ISPs and major networks to exchange reachability information across Autonomous Systems."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In TCP congestion control, what happens to the congestion window (cwnd) during the Slow Start phase upon receiving acknowledgments?",
+    "options": [
+      "It grows exponentially (roughly doubles each RTT)",
+      "It stays constant at 1 MSS",
+      "It grows logarithmically with packet size",
+      "It decreases linearly by 1 MSS per RTT"
+    ],
+    "correctIndex": 0,
+    "explanation": "Despite its name, Slow Start ramps cwnd up exponentially—adding 1 MSS per ACK, which effectively doubles cwnd every round-trip time until reaching ssthresh."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which protocol uses CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance) because stations cannot reliably detect collisions while transmitting?",
+    "options": [
+      "Classic Ethernet (IEEE 802.3)",
+      "Token Ring (IEEE 802.5)",
+      "Wi-Fi (IEEE 802.11)",
+      "Bluetooth BR/EDR"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wireless radios cannot listen to the medium while transmitting at full power, so IEEE 802.11 relies on collision avoidance (backoff timers and optional RTS/CTS) rather than CSMA/CD."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What is the subnet mask corresponding to CIDR notation /21?",
+    "options": [
+      "255.255.224.0",
+      "255.255.248.0",
+      "255.255.252.0",
+      "255.255.240.0"
+    ],
+    "correctIndex": 1,
+    "explanation": "A /21 has 16 bits in the first two octets plus 5 bits in the third octet (11111000 = 128+64+32+16+8 = 248), giving 255.255.248.0."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What does the Time-To-Live (TTL) field in an IPv4 header prevent?",
+    "options": [
+      "Unauthorized decryption of packet payloads",
+      "Duplicate MAC address assignment",
+      "Fragmentation over Ethernet frames",
+      "Packets circulating endlessly in routing loops"
+    ],
+    "correctIndex": 3,
+    "explanation": "Every router decrements a packet's TTL (called Hop Limit in IPv6) by 1; when it reaches 0, the router drops the packet and sends an ICMP Time Exceeded message."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which routing algorithm does OSPF use internally to compute shortest paths?",
+    "options": [
+      "Bellman-Ford distance-vector algorithm",
+      "Dijkstra's Shortest Path First (SPF) algorithm",
+      "Floyd-Warshall all-pairs algorithm",
+      "Kruskal's spanning tree algorithm"
+    ],
+    "correctIndex": 1,
+    "explanation": "OSPF is a link-state protocol where each router shares topology LSAs and runs Dijkstra's algorithm to build a loop-free shortest-path tree."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which port number is the default for RDP (Remote Desktop Protocol) on Windows systems?",
+    "options": [
+      "3306",
+      "3389",
+      "5432",
+      "1433"
+    ],
+    "correctIndex": 1,
+    "explanation": "RDP listens on port 3389 by default, whereas 3306 is MySQL, 5432 is PostgreSQL, and 1433 is Microsoft SQL Server."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which SQL clause is used to filter rows returned by a SELECT query before grouping?",
+    "options": [
+      "HAVING",
+      "WHERE",
+      "ORDER BY",
+      "GROUP BY"
+    ],
+    "correctIndex": 1,
+    "explanation": "WHERE filters individual rows before aggregation occurs, whereas HAVING filters grouped results after GROUP BY."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which database key uniquely identifies each row in a table and cannot contain NULL values?",
+    "options": [
+      "Composite index",
+      "Foreign key",
+      "Alternate attribute",
+      "Primary key"
+    ],
+    "correctIndex": 3,
+    "explanation": "A primary key enforces entity integrity by guaranteeing uniqueness and non-nullability for every record in the relation."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What does the \"A\" stand for in the ACID properties of database transactions?",
+    "options": [
+      "Availability",
+      "Atomicity",
+      "Aggregation",
+      "Authentication"
+    ],
+    "correctIndex": 1,
+    "explanation": "Atomicity ensures a transaction executes as an all-or-nothing unit: either every operation commits or all changes are rolled back."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which SQL command adds new rows of data into an existing table?",
+    "options": [
+      "INSERT INTO",
+      "CREATE ROW",
+      "UPDATE ADD",
+      "ALTER TABLE"
+    ],
+    "correctIndex": 0,
+    "explanation": "INSERT INTO is a DML command used to add one or more new records to a table; ALTER TABLE modifies table schema."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which SQL aggregate function returns the total number of rows matching a query?",
+    "options": [
+      "SUM()",
+      "COUNT()",
+      "TOTAL()",
+      "LENGTH()"
+    ],
+    "correctIndex": 1,
+    "explanation": "COUNT(*) counts all rows in a result set, while COUNT(column) counts only non-NULL values in that column."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What is the main role of a foreign key in a relational database?",
+    "options": [
+      "Enforce referential integrity by linking a column to a primary or unique key in another table",
+      "Prevent duplicate usernames without indexing",
+      "Speed up full-text searches on large blobs",
+      "Encrypt sensitive column values automatically"
+    ],
+    "correctIndex": 0,
+    "explanation": "A foreign key ensures that values referencing a parent table correspond to an existing row (or NULL if permitted), preventing orphaned references."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which type of SQL JOIN returns all rows from the left table and matched rows from the right table, filling unmatched right columns with NULL?",
+    "options": [
+      "LEFT OUTER JOIN",
+      "INNER JOIN",
+      "RIGHT OUTER JOIN",
+      "CROSS JOIN"
+    ],
+    "correctIndex": 0,
+    "explanation": "A LEFT JOIN preserves every row from the left table regardless of whether a matching key exists in the right table."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which normal form requires that every non-prime attribute is fully functionally dependent on the entire composite primary key (eliminating partial dependencies)?",
+    "options": [
+      "Third Normal Form (3NF)",
+      "Second Normal Form (2NF)",
+      "Fourth Normal Form (4NF)",
+      "First Normal Form (1NF)"
+    ],
+    "correctIndex": 1,
+    "explanation": "A table in 1NF reaches 2NF when no non-key column depends on only a proper subset of a composite candidate key."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which SQL command category do GRANT and REVOKE belong to?",
+    "options": [
+      "DML (Data Manipulation Language)",
+      "DCL (Data Control Language)",
+      "DDL (Data Definition Language)",
+      "TCL (Transaction Control Language)"
+    ],
+    "correctIndex": 1,
+    "explanation": "DCL manages user permissions and access control in a DBMS, while TCL handles COMMIT, ROLLBACK, and SAVEPOINT."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the main difference between DELETE and TRUNCATE in SQL?",
+    "options": [
+      "DELETE removes the table schema while TRUNCATE keeps it",
+      "TRUNCATE can use a WHERE clause while DELETE cannot",
+      "DELETE removes rows selectively with a WHERE clause and logs each row; TRUNCATE removes all rows quickly as a DDL operation",
+      "TRUNCATE can only remove one row at a time"
+    ],
+    "correctIndex": 2,
+    "explanation": "DELETE is a row-by-row DML command that fires delete triggers and supports WHERE filtering; TRUNCATE deallocates all data pages at once and resets identity counters in most DBMSs."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which data structure do most relational databases use by default to implement balanced ordered indexes?",
+    "options": [
+      "Adjacency Matrix",
+      "Disjoint Set",
+      "B+ Tree",
+      "Circular Queue"
+    ],
+    "correctIndex": 2,
+    "explanation": "B+ trees keep all data pointers in linked leaf nodes, making both point lookups and range scans fast with minimal disk I/O."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which transaction property ensures that once a transaction is committed, its changes survive crashes and power failures?",
+    "options": [
+      "Atomicity",
+      "Isolation",
+      "Consistency",
+      "Durability"
+    ],
+    "correctIndex": 3,
+    "explanation": "Durability is typically achieved via write-ahead logging (WAL) and persistent storage flushes before acknowledging COMMIT."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "In a SQL query containing all of these clauses, which is logically evaluated FIRST by the database engine?",
+    "options": [
+      "SELECT",
+      "ORDER BY",
+      "FROM (and JOIN)",
+      "WHERE"
+    ],
+    "correctIndex": 2,
+    "explanation": "Logical SQL evaluation proceeds: FROM/JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What does the acronym CRUD stand for in database-backed applications?",
+    "options": [
+      "Compile, Run, Undo, Debug",
+      "Connect, Route, Unlock, Disconnect",
+      "Copy, Restore, Upload, Drop",
+      "Create, Read, Update, Delete"
+    ],
+    "correctIndex": 3,
+    "explanation": "CRUD maps the four basic persistent data lifecycle operations directly to SQL INSERT, SELECT, UPDATE, and DELETE."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which normal form is strictly stronger than 3NF and requires that for every non-trivial functional dependency X → Y, X must be a superkey?",
+    "options": [
+      "1NF",
+      "2NF",
+      "5NF",
+      "BCNF (Boyce-Codd Normal Form)"
+    ],
+    "correctIndex": 3,
+    "explanation": "BCNF closes the rare edge case where 3NF allows a dependency whose determinant is not a superkey when the right-hand side is a prime attribute."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which concurrency anomaly occurs when Transaction A reads a row modified by uncommitted Transaction B, which later rolls back?",
+    "options": [
+      "Non-repeatable read",
+      "Dirty read",
+      "Lost update",
+      "Phantom read"
+    ],
+    "correctIndex": 1,
+    "explanation": "A dirty read exposes uncommitted data that may never become permanent; the Read Committed isolation level prevents dirty reads."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which SQL isolation level prevents dirty reads, non-repeatable reads, AND phantom reads?",
+    "options": [
+      "Repeatable Read",
+      "Read Uncommitted",
+      "Read Committed",
+      "Serializable"
+    ],
+    "correctIndex": 3,
+    "explanation": "Serializable is the strictest ANSI SQL isolation level, guaranteeing transaction outcomes equivalent to executing them one after another sequentially."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Under the CAP theorem for distributed data stores, what three properties cannot all be simultaneously guaranteed during a network partition?",
+    "options": [
+      "Caching, Authentication, and Privacy",
+      "Compression, Accuracy, and Performance",
+      "Consistency, Availability, and Partition Tolerance",
+      "Concurrency, Atomicity, and Persistence"
+    ],
+    "correctIndex": 2,
+    "explanation": "When a network partition (P) occurs, a distributed system must choose between returning consistent up-to-date data (C) or remaining available to serve every request (A)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In Strict Two-Phase Locking (Strict 2PL), when does a transaction release its exclusive (write) locks?",
+    "options": [
+      "Before acquiring any shared read locks",
+      "Only after it commits or aborts",
+      "When another transaction requests the same row",
+      "Immediately after finishing the single write operation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Holding exclusive locks until commit or abort prevents cascading aborts and guarantees strict serializable recoverability."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which normal form specifically eliminates multi-valued dependencies?",
+    "options": [
+      "Third Normal Form (3NF)",
+      "Second Normal Form (2NF)",
+      "Fourth Normal Form (4NF)",
+      "Boyce-Codd Normal Form (BCNF)"
+    ],
+    "correctIndex": 2,
+    "explanation": "4NF extends BCNF by removing independent multi-valued dependencies that otherwise create Cartesian-product redundancy within a single table."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which data structure follows the FIFO (First In, First Out) principle?",
+    "options": [
+      "Queue",
+      "Hash Set",
+      "Stack",
+      "Binary Heap"
+    ],
+    "correctIndex": 0,
+    "explanation": "A queue inserts items at the rear (enqueue) and removes them from the front (dequeue), making it ideal for scheduling and buffering."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What is the time complexity to access an element by index in a standard contiguous array?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n log n)",
+      "O(1)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because arrays store elements contiguously in memory, the address of index i is computed directly as base + i × element_size in constant time."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which traversal order of a Binary Search Tree (BST) visits nodes in sorted ascending order?",
+    "options": [
+      "Postorder (Left, Right, Root)",
+      "Inorder (Left, Root, Right)",
+      "Preorder (Root, Left, Right)",
+      "Level-order (BFS)"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a BST, all left-subtree keys are smaller and all right-subtree keys are larger, so visiting Left → Root → Right produces ascending order."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which data structure is primarily used internally to implement recursion and function call frames?",
+    "options": [
+      "B-tree",
+      "Priority queue",
+      "Circular queue",
+      "Call stack"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each function call pushes a stack frame holding local variables and the return address onto the call stack and pops it when the function returns."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What is the worst-case time complexity of linear search on an unsorted array of length n?",
+    "options": [
+      "O(n)",
+      "O(n²)",
+      "O(1)",
+      "O(log n)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Without ordering or auxiliary indexes, linear search may have to inspect every single element in the worst case."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "In a graph, what are the individual nodes and the connections between them called?",
+    "options": [
+      "Blocks and sectors",
+      "Vertices and edges",
+      "Pages and frames",
+      "Rows and columns"
+    ],
+    "correctIndex": 1,
+    "explanation": "A graph G = (V, E) consists of a set of vertices (nodes) connected by edges (links), which may be directed or undirected."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which of the following sorting algorithms repeatedly compares adjacent elements and swaps them if they are out of order?",
+    "options": [
+      "Heap Sort",
+      "Bubble Sort",
+      "Radix Sort",
+      "Merge Sort"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bubble Sort sweeps through the list swapping adjacent inversions so larger values gradually \"bubble\" to the end, taking O(n²) time on average and worst case."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which data structure is used to explore a graph level by level in Breadth-First Search (BFS)?",
+    "options": [
+      "Max-Heap",
+      "Trie",
+      "Queue",
+      "Stack"
+    ],
+    "correctIndex": 2,
+    "explanation": "BFS places discovered neighbors at the back of a FIFO queue, ensuring nodes are visited in non-decreasing order of edge distance from the source."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the average-case time complexity of searching for a key in a well-implemented hash table with a low load factor?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "correctIndex": 0,
+    "explanation": "A good hash function distributes keys uniformly across buckets so lookups inspect only a constant expected number of entries."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the worst-case time complexity of Merge Sort?",
+    "options": [
+      "O(n log n)",
+      "O(n)",
+      "O(n²)",
+      "O(log n)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Merge Sort always splits the array in half (log n levels) and merges in linear time per level, guaranteeing O(n log n) in best, average, and worst cases."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which sorting algorithm is NOT stable in its standard in-place implementation?",
+    "options": [
+      "Heap Sort",
+      "Timsort",
+      "Merge Sort",
+      "Insertion Sort"
+    ],
+    "correctIndex": 0,
+    "explanation": "Heap Sort swaps distant elements to restore the heap property, which can reorder equal keys; Merge Sort, Insertion Sort, and Timsort preserve relative order."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the maximum number of nodes in a binary tree of height h (where the root is at height 0)?",
+    "options": [
+      "2^(h+1) - 1",
+      "2h + 1",
+      "2^h - 1",
+      "h² + 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Summing 2⁰ + 2¹ + ... + 2^h gives 2^(h+1) − 1 nodes (for example, height 2 holds up to 1 + 2 + 4 = 7 nodes)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which collision-resolution technique in hash tables stores colliding items in a linked list at each bucket index?",
+    "options": [
+      "Linear probing",
+      "Double hashing",
+      "Separate chaining",
+      "Quadratic probing"
+    ],
+    "correctIndex": 2,
+    "explanation": "Separate chaining attaches a dynamic list or bucket structure to each table slot, whereas probing methods are open-addressing techniques inside the array itself."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which data structure is ideal for implementing a priority queue with O(log n) insertion and O(log n) extract-min?",
+    "options": [
+      "Sorted hash table",
+      "Circular array",
+      "Binary heap",
+      "Doubly linked list"
+    ],
+    "correctIndex": 2,
+    "explanation": "A binary heap maintains partial order inside a compact array, allowing both push and pop of the extreme element in logarithmic time."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which data structure stores strings character by character along shared prefixes, making autocomplete lookups fast?",
+    "options": [
+      "AVL Tree",
+      "Skip List",
+      "Trie (Prefix Tree)",
+      "Adjacency List"
+    ],
+    "correctIndex": 2,
+    "explanation": "A trie shares common prefixes across keys so searching for a prefix or word of length m takes O(m) time, independent of dictionary size."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Why can Dijkstra's shortest-path algorithm fail when a graph contains negative edge weights?",
+    "options": [
+      "It greedily finalizes a vertex's shortest distance assuming future paths can only add non-negative weight",
+      "It requires the graph to be acyclic",
+      "It uses a stack instead of a priority queue",
+      "It cannot represent directed edges"
+    ],
+    "correctIndex": 0,
+    "explanation": "Once Dijkstra pops a vertex from the min-priority queue, it assumes no alternate path through remaining vertices can produce a shorter distance—which negative edges violate."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What is the worst-case time complexity of Quick Sort when a poor pivot (such as always the smallest element in a sorted array) is repeatedly chosen?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n²)",
+      "O(n log n)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unbalanced partitions of size 0 and n − 1 produce recursion depth n, degrading Quick Sort to quadratic time; randomized or median-of-three pivot selection avoids this."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What balance-factor invariant must every node in an AVL tree satisfy?",
+    "options": [
+      "Every leaf must be colored black",
+      "Left child value must be strictly half of the parent value",
+      "Height difference between left and right subtrees is in {-1, 0, +1}",
+      "Every node has either 0 or 2 children"
+    ],
+    "correctIndex": 2,
+    "explanation": "AVL trees trigger single or double rotations whenever any node's height difference exceeds 1, keeping tree height strictly O(log n)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which algorithm finds a Minimum Spanning Tree (MST) by sorting all edges by weight and adding each edge that does not form a cycle (using Union-Find)?",
+    "options": [
+      "Kahn's algorithm",
+      "Prim's algorithm",
+      "Kruskal's algorithm",
+      "Bellman-Ford algorithm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kruskal's greedy MST algorithm processes edges globally in ascending weight order, using a Disjoint Set Union (DSU) structure to skip cycle-forming edges."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which prerequisite must a directed graph satisfy in order to have a valid topological sorting?",
+    "options": [
+      "Every vertex must have equal in-degree and out-degree",
+      "Every edge must have positive weight",
+      "It must be strongly connected",
+      "It must be a Directed Acyclic Graph (DAG)"
+    ],
+    "correctIndex": 3,
+    "explanation": "If a graph contains a directed cycle, no linear ordering can place every vertex before all vertices it points to."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What is the time complexity of the Bellman-Ford single-source shortest path algorithm on a graph with V vertices and E edges?",
+    "options": [
+      "O(V³)",
+      "O(V + E)",
+      "O(V · E)",
+      "O(E log V)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bellman-Ford relaxes all E edges V − 1 times (plus an extra pass to detect negative cycles), giving O(V · E) time."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which problem-solving paradigm solves complex problems by storing results of overlapping subproblems to avoid redundant recomputation?",
+    "options": [
+      "Divide and Conquer",
+      "Backtracking",
+      "Las Vegas Randomization",
+      "Dynamic Programming"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dynamic Programming relies on optimal substructure and overlapping subproblems, implemented via top-down memoization or bottom-up tabulation."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What are the three pillars of the CIA triad in information security?",
+    "options": [
+      "Cryptography, Isolation, Authentication",
+      "Control, Identity, Auditing",
+      "Confidentiality, Integrity, Availability",
+      "Compliance, Inspection, Access"
+    ],
+    "correctIndex": 2,
+    "explanation": "The CIA triad defines core security objectives: keeping data secret (Confidentiality), accurate and untampered (Integrity), and reliably accessible (Availability)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which type of malware secretly encrypts a victim's files and demands payment for the decryption key?",
+    "options": [
+      "Rootkit",
+      "Adware",
+      "Ransomware",
+      "Keylogger"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ransomware locks down user data or systems via strong encryption and extorts victims for the recovery key."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which security mechanism protects against brute-force logins by requiring something you know plus something you have or are?",
+    "options": [
+      "Role-Based Access Control (RBAC)",
+      "Port knocking",
+      "Password salting",
+      "Multi-Factor Authentication (MFA)"
+    ],
+    "correctIndex": 3,
+    "explanation": "MFA combines at least two distinct authentication factors—knowledge (password), possession (token/phone), or inherence (biometrics)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which attack floods a target server or network with overwhelming traffic from many compromised machines to disrupt service?",
+    "options": [
+      "SQL Injection",
+      "Buffer Overflow",
+      "Phishing",
+      "DDoS (Distributed Denial of Service)"
+    ],
+    "correctIndex": 3,
+    "explanation": "A DDoS attack harnesses botnets to exhaust bandwidth, CPU, or connection tables so legitimate users cannot reach the service."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What is the primary role of a network firewall?",
+    "options": [
+      "Filter incoming and outgoing traffic based on security rules",
+      "Boost Wi-Fi signal strength across floors",
+      "Compile web application source code",
+      "Encrypt local hard drives automatically"
+    ],
+    "correctIndex": 0,
+    "explanation": "Firewalls inspect packet headers (and optionally payloads/state) to allow or block traffic according to configured policy rules."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which social engineering technique tricks users into revealing credentials via deceptive emails impersonating trusted organizations?",
+    "options": [
+      "ARP spoofing",
+      "Clickjacking",
+      "DNS poisoning",
+      "Phishing"
+    ],
+    "correctIndex": 3,
+    "explanation": "Phishing relies on psychological deception—often urgent spoofed messages and lookalike login pages—to steal passwords or deliver malware."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the key difference between symmetric and asymmetric encryption?",
+    "options": [
+      "Asymmetric does not require mathematical keys",
+      "Symmetric uses one shared key for both encryption and decryption; asymmetric uses a public/private key pair",
+      "Asymmetric is always faster than symmetric for bulk data",
+      "Symmetric cannot encrypt binary files"
+    ],
+    "correctIndex": 1,
+    "explanation": "Algorithms like AES use a single shared secret key and excel at bulk speed, while RSA/ECC use mathematically linked public and private keys for key exchange and signatures."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which output size does the cryptographic hash function SHA-256 produce?",
+    "options": [
+      "256 bits (64 hexadecimal characters)",
+      "160 bits (40 hexadecimal characters)",
+      "512 bits (128 hexadecimal characters)",
+      "128 bits (32 hexadecimal characters)"
+    ],
+    "correctIndex": 0,
+    "explanation": "SHA-256 always emits a fixed 256-bit (32-byte) digest, displayed as 64 hex characters regardless of input length."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Why should passwords be combined with a unique random \"salt\" before hashing?",
+    "options": [
+      "To speed up brute-force verification",
+      "To shorten the password to 8 characters",
+      "To prevent identical passwords from producing the same hash and defeat precomputed rainbow tables",
+      "To allow the server to decrypt the password back to plaintext"
+    ],
+    "correctIndex": 2,
+    "explanation": "A per-user random salt ensures every stored hash is unique, neutralizing precomputed lookup tables and preventing attackers from spotting shared passwords."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which vulnerability occurs when untrusted user input is concatenated directly into a database query without parameterization?",
+    "options": [
+      "SQL Injection (SQLi)",
+      "Session Fixation",
+      "Path Traversal",
+      "Cross-Site Scripting (XSS)"
+    ],
+    "correctIndex": 0,
+    "explanation": "SQL Injection lets attackers alter query syntax to bypass logins or exfiltrate data; prepared statements (parameterized queries) neutralize it."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which attack injects malicious client-side JavaScript into a web page viewed by other users?",
+    "options": [
+      "Server-Side Request Forgery (SSRF)",
+      "Cross-Site Scripting (XSS)",
+      "Cross-Site Request Forgery (CSRF)",
+      "Man-in-the-Middle (MitM)"
+    ],
+    "correctIndex": 1,
+    "explanation": "XSS executes attacker-supplied scripts in a victim's browser under the trusted site's origin, potentially stealing session cookies or hijacking the UI."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which block size does AES (Advanced Encryption Standard) always use, regardless of whether the key is 128, 192, or 256 bits?",
+    "options": [
+      "512 bits",
+      "128 bits",
+      "64 bits",
+      "256 bits"
+    ],
+    "correctIndex": 1,
+    "explanation": "AES operates on a fixed 128-bit (16-byte) block size while supporting key lengths of 128, 192, or 256 bits."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the Principle of Least Privilege?",
+    "options": [
+      "Encrypt every database table with the same master key",
+      "Disable logging for administrative accounts",
+      "Require every user to change passwords every 7 days",
+      "Grant users and processes only the minimum permissions necessary to perform their tasks"
+    ],
+    "correctIndex": 3,
+    "explanation": "Minimizing granted privileges reduces the blast radius if an account is compromised or contains a software bug."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which cryptographic primitive allows two parties to agree on a shared secret key over an insecure public channel without ever transmitting the secret itself?",
+    "options": [
+      "MD5 hashing",
+      "AES-ECB encryption",
+      "Diffie-Hellman key exchange",
+      "Base64 encoding"
+    ],
+    "correctIndex": 2,
+    "explanation": "Diffie-Hellman (and ECDH) relies on the hardness of the discrete logarithm problem so both peers independently derive the same shared secret."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In a digital signature scheme, which key does the sender use to sign a message digest, and which key does the recipient use to verify it?",
+    "options": [
+      "Sender signs with their private key; recipient verifies with the sender's public key",
+      "Both share a single plaintext nonce",
+      "Sender signs with their public key; recipient verifies with their own private key",
+      "Both use the recipient's public key"
+    ],
+    "correctIndex": 0,
+    "explanation": "Signing with the private key proves authenticity and non-repudiation because only the key holder could create a signature valid under the matching public key."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Why is the ECB (Electronic Codebook) block cipher mode considered insecure for encrypting structured data like images?",
+    "options": [
+      "It transmits the encryption key in the first block",
+      "Identical plaintext blocks produce identical ciphertext blocks, leaking patterns",
+      "It cannot decrypt messages longer than 16 bytes",
+      "It uses a key size shorter than 32 bits"
+    ],
+    "correctIndex": 1,
+    "explanation": "ECB encrypts each block independently with no initialization vector (IV), preserving visual and structural repetitions from the plaintext."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What does \"Perfect Forward Secrecy (PFS)\" guarantee in TLS 1.3?",
+    "options": [
+      "Packets can never be dropped by intermediate routers",
+      "Browsers bypass Certificate Authority validation",
+      "Compromising a server's long-term private key does not expose previously recorded session traffic",
+      "Certificates never expire once issued"
+    ],
+    "correctIndex": 2,
+    "explanation": "TLS 1.3 achieves PFS by mandating ephemeral Diffie-Hellman key exchanges so each session uses a unique temporary key that is discarded afterward."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which security defense mitigates CSRF (Cross-Site Request Forgery) attacks alongside SameSite cookies?",
+    "options": [
+      "Disabling TLS compression",
+      "Base64-encoding all URL query parameters",
+      "Unpredictable anti-CSRF synchronizer tokens verified server-side",
+      "Using GET requests for password changes"
+    ],
+    "correctIndex": 2,
+    "explanation": "CSRF tokens are secret per-session/request values embedded in forms or headers that a malicious third-party origin cannot read or forge."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which Git command downloads commits, files, and refs from a remote repository and immediately merges them into the current branch?",
+    "options": [
+      "git push",
+      "git pull",
+      "git clone",
+      "git fetch"
+    ],
+    "correctIndex": 1,
+    "explanation": "git pull is essentially git fetch followed by git merge (or rebase if configured), updating your local branch in one step."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which HTTP status code indicates that a requested resource was not found on the server?",
+    "options": [
+      "301",
+      "500",
+      "200",
+      "404"
+    ],
+    "correctIndex": 3,
+    "explanation": "HTTP 404 Not Found is a 4xx client error meaning the server could not locate anything matching the requested URI."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which HTTP method is conventionally used to retrieve data from a server without modifying server state?",
+    "options": [
+      "GET",
+      "PATCH",
+      "DELETE",
+      "POST"
+    ],
+    "correctIndex": 0,
+    "explanation": "GET is safe and idempotent—it requests a representation of a resource without intending side effects."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What does JSON stand for?",
+    "options": [
+      "Java Standard Output Network",
+      "Joined Serial Object Naming",
+      "JavaScript Object Notation",
+      "JavaScript Ordered Nodes"
+    ],
+    "correctIndex": 2,
+    "explanation": "JSON is a lightweight, language-independent text format for structured data interchange built on key-value objects and ordered arrays."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which software development methodology delivers working software in short iterative sprints (typically 1–4 weeks) with daily stand-ups?",
+    "options": [
+      "V-Model",
+      "Waterfall",
+      "Big Bang model",
+      "Scrum (Agile)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Scrum is an Agile framework structured around fixed-length sprints, sprint planning, daily scrums, reviews, and retrospectives."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which HTTP status code indicates a permanent redirect to a new URL?",
+    "options": [
+      "301",
+      "401",
+      "403",
+      "302"
+    ],
+    "correctIndex": 0,
+    "explanation": "301 Moved Permanently tells clients and search engines the resource has permanently relocated; 302 signals a temporary redirect."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the difference between HTTP 401 Unauthorized and HTTP 403 Forbidden?",
+    "options": [
+      "They are strictly identical synonyms",
+      "401 means authentication is missing or invalid; 403 means the client is known but lacks permission",
+      "401 is used only for POST; 403 is used only for GET",
+      "403 means the server crashed; 401 means the URL is invalid"
+    ],
+    "correctIndex": 1,
+    "explanation": "401 challenges the client to authenticate, whereas 403 refuses access even when valid credentials were supplied."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which Git command temporarily saves uncommitted working directory changes on a stack so you can switch branches cleanly?",
+    "options": [
+      "git revert",
+      "git tag",
+      "git stash",
+      "git reset"
+    ],
+    "correctIndex": 2,
+    "explanation": "git stash shelves modified tracked files (and optionally untracked ones) without committing them, allowing later restoration via git stash pop."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which SOLID design principle states that software entities should be open for extension but closed for modification?",
+    "options": [
+      "Single Responsibility Principle (SRP)",
+      "Liskov Substitution Principle (LSP)",
+      "Interface Segregation Principle (ISP)",
+      "Open/Closed Principle (OCP)"
+    ],
+    "correctIndex": 3,
+    "explanation": "OCP encourages extending behavior through new subclasses, plugins, or strategies rather than altering stable, tested existing code."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which design pattern ensures a class has only one instance and provides a global access point to it?",
+    "options": [
+      "Observer",
+      "Factory Method",
+      "Singleton",
+      "Decorator"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Singleton pattern restricts instantiation to a single shared object, commonly used for configuration managers or connection pools (though used cautiously for testability)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the purpose of CORS (Cross-Origin Resource Sharing) headers in web APIs?",
+    "options": [
+      "Encrypt browser cookies stored on disk",
+      "Compress HTML pages with gzip before sending",
+      "Allow servers to explicitly permit browsers on other origins to read API responses",
+      "Convert XML payloads into JSON automatically"
+    ],
+    "correctIndex": 2,
+    "explanation": "Browsers enforce the Same-Origin Policy by default; CORS headers like Access-Control-Allow-Origin specify which external origins are authorized to access responses."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What is the key difference between `git revert` and `git reset --hard` on a shared branch?",
+    "options": [
+      "git reset --hard creates a merge commit",
+      "git revert deletes the remote repository",
+      "git revert only works on untracked files",
+      "git revert creates a new commit that undoes changes while preserving history; git reset --hard moves the branch pointer and discards commits/changes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because revert appends a compensating commit without rewriting history, it is safe for public shared branches where force-pushing reset commits breaks collaborators."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What makes an HTTP method \"idempotent\" according to the HTTP specification?",
+    "options": [
+      "Making the exact same request multiple times has the same server-side effect as making it once",
+      "It encrypts payloads automatically",
+      "It executes in under 10 milliseconds",
+      "It always returns a 200 OK status code"
+    ],
+    "correctIndex": 0,
+    "explanation": "GET, PUT, and DELETE are idempotent: repeating a DELETE leaves the resource deleted, whereas repeating POST can create duplicate resources."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In software testing, what is the purpose of a unit test compared to an integration test?",
+    "options": [
+      "Unit tests require a live production database",
+      "Integration tests only run before code compiles",
+      "Unit tests check UI pixel colors exclusively",
+      "Unit tests verify an isolated function or class with dependencies mocked; integration tests verify interactions across multiple modules or services"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unit tests run fast and pinpoint bugs in small logic units, while integration tests confirm that components, databases, and APIs work together properly."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What does the REST architectural constraint \"Stateless\" require?",
+    "options": [
+      "Servers cannot store any data in databases",
+      "Clients cannot cache HTTP responses",
+      "API URLs must use query parameters instead of paths",
+      "Every client request must contain all information needed for the server to understand and process it without relying on stored server session context"
+    ],
+    "correctIndex": 3,
+    "explanation": "Statelessness allows any backend server instance to handle any request independently, improving horizontal scalability and reliability."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "What is the core difference between `git merge` and `git rebase` when integrating commits from a main branch into a feature branch?",
+    "options": [
+      "Rebase always compresses all commits into one single commit",
+      "Merge deletes the source branch automatically",
+      "Rebase cannot resolve merge conflicts",
+      "Merge preserves both branches with a merge commit; rebase replays feature commits on top of main for a linear history"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rebase rewrites commit hashes to create a clean linear sequence, whereas merge preserves the exact branching topology of history."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "In cloud computing, what service model provides ready-to-use software over the Internet such as Gmail or Microsoft 365?",
+    "options": [
+      "IaaS (Infrastructure as a Service)",
+      "FaaS (Function as a Service)",
+      "PaaS (Platform as a Service)",
+      "SaaS (Software as a Service)"
+    ],
+    "correctIndex": 3,
+    "explanation": "With SaaS, the provider manages servers, runtime, data storage, and application code; end users simply subscribe and use the app."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which popular open-source platform packages applications and their dependencies into lightweight, portable containers?",
+    "options": [
+      "Docker",
+      "VMware vCenter",
+      "Hadoop",
+      "VirtualBox"
+    ],
+    "correctIndex": 0,
+    "explanation": "Docker containers share the host OS kernel while isolating processes and filesystems, making them much faster to start and lighter than full virtual machines."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which type of machine learning trains a model on labeled input-output pairs to predict values or categories?",
+    "options": [
+      "Supervised learning",
+      "Unsupervised learning",
+      "Genetic clustering",
+      "Reinforcement learning"
+    ],
+    "correctIndex": 0,
+    "explanation": "Supervised learning algorithms (such as linear regression, decision trees, and SVMs) learn mappings from annotated training examples."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "What does CDN stand for in web and cloud infrastructure?",
+    "options": [
+      "Central Data Node",
+      "Content Delivery Network",
+      "Core Distribution Network",
+      "Cloud DNS Namespace"
+    ],
+    "correctIndex": 1,
+    "explanation": "A CDN caches static and edge content on geographically distributed servers close to users, reducing latency and offloading origin servers."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which cloud service model provides raw virtual machines, virtual networks, and block storage while leaving OS patching to the customer?",
+    "options": [
+      "PaaS (Platform as a Service)",
+      "IaaS (Infrastructure as a Service)",
+      "SaaS (Software as a Service)",
+      "DBaaS (Database as a Service)"
+    ],
+    "correctIndex": 1,
+    "explanation": "IaaS (like AWS EC2 or Azure VMs) delivers virtualized compute, networking, and storage infrastructure with maximum OS-level control."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What distinguishes a Type 1 (bare-metal) hypervisor from a Type 2 (hosted) hypervisor?",
+    "options": [
+      "Type 2 provides zero hardware isolation",
+      "Type 1 runs directly on physical hardware; Type 2 runs on top of a host operating system",
+      "Type 2 is exclusively for cloud data centers",
+      "Type 1 cannot run Linux guest VMs"
+    ],
+    "correctIndex": 1,
+    "explanation": "Type 1 hypervisors like VMware ESXi and KVM achieve lower overhead and stronger isolation for production servers, while Type 2 (like VirtualBox) suits desktop testing."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the primary role of Kubernetes in container-based architectures?",
+    "options": [
+      "Compile C++ source code into Docker images",
+      "Orchestrate deployment, scaling, networking, and self-healing of containers across clusters",
+      "Replace relational databases with flat files",
+      "Provide hardware antivirus scanning"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kubernetes schedules containerized Pods onto cluster nodes, restarts failed containers, balances load, and automates rolling updates."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "In machine learning, what is \"overfitting\"?",
+    "options": [
+      "A model memorizes noise in the training data and performs poorly on unseen test data",
+      "Features are normalized to have zero mean",
+      "Training stops before the first epoch finishes",
+      "A model is too simple to capture basic trends in training data"
+    ],
+    "correctIndex": 0,
+    "explanation": "Overfitting produces very low training error alongside high generalization error; regularization, dropout, cross-validation, and more data help prevent it."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "What is the difference between vertical scaling (scaling up) and horizontal scaling (scaling out)?",
+    "options": [
+      "They are identical terms in cloud billing",
+      "Vertical adds more CPU/RAM to one machine; horizontal adds more machines to a pool",
+      "Horizontal replaces SSDs with HDDs; vertical adds fiber cables",
+      "Vertical adds load balancers; horizontal upgrades a single motherboard"
+    ],
+    "correctIndex": 1,
+    "explanation": "Horizontal scaling removes single-node hardware ceilings and improves fault tolerance, though it requires stateless or distributed architectures."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which machine learning paradigm trains an agent to maximize cumulative reward by interacting with an environment via actions and feedback?",
+    "options": [
+      "Supervised classification",
+      "Anomaly detection",
+      "Dimensionality reduction",
+      "Reinforcement learning"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reinforcement learning optimizes a policy through trial-and-error exploration and reward signals, powering game-playing AI and robotics control."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In binary classification, what does the Precision metric measure?",
+    "options": [
+      "TP / (TP + FP) — the proportion of predicted positives that are actually positive",
+      "(TP + TN) / Total — overall fraction of correct predictions",
+      "TN / (TN + FP) — the true negative rate",
+      "TP / (TP + FN) — the proportion of actual positives correctly identified"
+    ],
+    "correctIndex": 0,
+    "explanation": "Precision measures exactness of positive predictions (low false alarms), whereas Recall measures completeness of detecting true positives."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which neural network mechanism allows Transformer architectures to weigh the relevance of every token relative to every other token in a sequence in parallel?",
+    "options": [
+      "Batch normalization",
+      "Max pooling",
+      "Self-attention",
+      "Gradient clipping"
+    ],
+    "correctIndex": 2,
+    "explanation": "Self-attention computes query-key-value relationships across all positions simultaneously, eliminating the sequential bottleneck of recurrent neural networks (RNNs)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In cloud computing, what does a \"blue-green deployment\" strategy achieve?",
+    "options": [
+      "Automatically downgrading CPU cores at night",
+      "Running databases only during off-peak hours",
+      "Zero-downtime releases and instant rollback by switching traffic between two identical environments",
+      "Encrypting half of the database rows with a separate key"
+    ],
+    "correctIndex": 2,
+    "explanation": "New code is deployed and verified on the idle \"green\" environment before a router/load balancer cuts live traffic over from \"blue\"; reverting is instant if issues appear."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "Which gradient descent issue causes weights in deep neural networks to stop learning because gradients shrink exponentially during backpropagation?",
+    "options": [
+      "Curse of dimensionality",
+      "Label leakage",
+      "Vanishing gradient problem",
+      "Mode collapse"
+    ],
+    "correctIndex": 2,
+    "explanation": "Saturating activations like sigmoid can multiply small derivatives (< 1) repeatedly across layers; ReLU activations and residual skip connections mitigate vanishing gradients."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which keyboard shortcut opens the Windows Task Manager directly without showing the intermediate lock screen?",
+    "options": [
+      "Ctrl + Alt + Tab",
+      "Win + E",
+      "Ctrl + Shift + Esc",
+      "Alt + F4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ctrl + Shift + Esc launches Task Manager immediately, whereas Ctrl + Alt + Del opens a security menu first."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "In Microsoft Excel, which symbol must every formula begin with?",
+    "options": [
+      "@",
+      "$",
+      "#",
+      "="
+    ],
+    "correctIndex": 3,
+    "explanation": "An equals sign (=) tells Excel to evaluate the cell contents as a formula rather than plain text."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "Which keyboard shortcut locks a Windows computer screen immediately?",
+    "options": [
+      "Win + X",
+      "Win + D",
+      "Win + R",
+      "Win + L"
+    ],
+    "correctIndex": 3,
+    "explanation": "Win + L secures your active session immediately by returning to the lock screen."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "In Microsoft Word, Excel, and PowerPoint, which shortcut opens the Find and Replace dialog box?",
+    "options": [
+      "Ctrl + G",
+      "Ctrl + J",
+      "Ctrl + F",
+      "Ctrl + H"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ctrl + H jumps straight to the Replace tab (Find and Replace), while Ctrl + F opens standard Find."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "easy",
+    "questionText": "In Microsoft PowerPoint, which function key starts a slide show from the very first slide?",
+    "options": [
+      "F5",
+      "F12",
+      "F7",
+      "F2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pressing F5 launches the presentation from Slide 1, while Shift + F5 begins from the currently selected slide."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "In Microsoft Excel, what does the dollar sign in the cell reference `$B$5` indicate?",
+    "options": [
+      "That the cell is formatted as US currency",
+      "A reference to another open workbook",
+      "An absolute reference that stays fixed when copied or filled",
+      "That the formula is locked with a password"
+    ],
+    "correctIndex": 2,
+    "explanation": "Placing $ before both the column letter and row number locks the reference so it does not shift relative to where the formula is copied."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which Excel function looks up a value in the leftmost column of a table and returns a corresponding value from a specified column?",
+    "options": [
+      "HLOOKUP",
+      "CONCAT",
+      "VLOOKUP",
+      "COUNTIF"
+    ],
+    "correctIndex": 2,
+    "explanation": "VLOOKUP searches vertically down the first column of a range; modern Excel also offers the more flexible XLOOKUP function."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "In Microsoft Excel, which shortcut fills the selected cell(s) with the contents or formula of the cell directly above?",
+    "options": [
+      "Ctrl + R",
+      "Ctrl + E",
+      "Ctrl + L",
+      "Ctrl + D"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ctrl + D performs Fill Down (and Ctrl + R performs Fill Right), saving time when propagating formulas or values across ranges."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "In Microsoft Word, which keyboard shortcut inserts a manual page break at the cursor position?",
+    "options": [
+      "Shift + Enter",
+      "Ctrl + Enter",
+      "Ctrl + Space",
+      "Alt + Enter"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ctrl + Enter starts a new page immediately, whereas Shift + Enter inserts a soft line break within the same paragraph."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "medium",
+    "questionText": "Which default file extension is used by modern macro-enabled Microsoft Excel workbooks?",
+    "options": [
+      ".xlsb",
+      ".xltx",
+      ".xlsm",
+      ".xlsx"
+    ],
+    "correctIndex": 2,
+    "explanation": ".xlsx blocks embedded VBA macros for security; workbooks containing macros use .xlsm (and templates use .xltx)."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In Microsoft Excel, which function key toggles between relative, absolute, and mixed cell references (e.g., A1 → $A$1 → A$1 → $A1) while editing a formula?",
+    "options": [
+      "F2",
+      "F9",
+      "F4",
+      "F11"
+    ],
+    "correctIndex": 2,
+    "explanation": "When the cursor is inside a cell reference in the formula bar, pressing F4 cycles through all four reference anchoring combinations."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In Microsoft Excel, which keyboard shortcut toggles AutoFilter drop-down arrows on or off for a selected data table?",
+    "options": [
+      "Ctrl + Shift + L",
+      "Ctrl + Shift + F",
+      "Ctrl + T",
+      "Alt + Shift + A"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ctrl + Shift + L activates or removes filter headers on a range, while Ctrl + T converts the range into a structured Excel Table."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In Microsoft Excel, what is the key difference between `COUNT` and `COUNTA`?",
+    "options": [
+      "COUNT works only on rows; COUNTA works only on columns",
+      "COUNT counts only numeric cells; COUNTA counts all non-empty cells including text and errors",
+      "COUNTA ignores formulas completely",
+      "COUNTA counts only blank cells; COUNT counts all cells"
+    ],
+    "correctIndex": 1,
+    "explanation": "Use COUNT to tally numbers and dates, and COUNTA when you need the number of populated cells regardless of data type."
+  },
+  {
+    "topicId": "computer-basics",
+    "difficulty": "hard",
+    "questionText": "In Microsoft Windows, what does pressing `Ctrl + Shift + T` do in major web browsers like Chrome, Edge, and Firefox?",
+    "options": [
+      "Opens a new incognito/private window",
+      "Toggles the bookmarks toolbar",
+      "Hard-reloads the page bypassing the cache",
+      "Reopens the most recently closed browser tab"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ctrl + Shift + T restores recently closed tabs in reverse order; Ctrl + Shift + N opens incognito/private mode in Chrome and Edge, and Ctrl + F5 hard-reloads."
+  }
+]

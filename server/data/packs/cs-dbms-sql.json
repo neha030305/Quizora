@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "In the relational data model, what is the term for a single row in a relation?",
+    "options": [
+      "Tuple",
+      "Attribute",
+      "Domain",
+      "Schema"
+    ],
+    "correctIndex": 0,
+    "explanation": "A tuple is a single ordered record (row) in a relation, while an attribute is a column and a domain is the set of allowed atomic values."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What does the \"degree\" (or arity) of a relation refer to?",
+    "options": [
+      "The number of rows currently stored in the table",
+      "The number of attributes (columns) in the relation",
+      "The number of foreign keys referencing the table",
+      "The total byte size of the table on disk"
+    ],
+    "correctIndex": 1,
+    "explanation": "Degree (arity) is the count of attributes in a relation's schema, whereas cardinality is the count of tuples (rows) in a relation instance."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What does the \"cardinality\" of a relation instance measure?",
+    "options": [
+      "The number of candidate keys in the schema",
+      "The maximum length of a VARCHAR column",
+      "The number of tuples (rows) currently in the relation",
+      "The depth of its primary B+ tree index"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cardinality refers to the number of tuples present in a relation at a given point in time; it changes as rows are inserted or deleted."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which computer scientist introduced the relational model for database management in 1970?",
+    "options": [
+      "Peter Chen",
+      "Jim Gray",
+      "Michael Stonebraker",
+      "Edgar F. Codd"
+    ],
+    "correctIndex": 3,
+    "explanation": "Edgar F. Codd published the seminal 1970 paper introducing the relational model, relational algebra, and data independence."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "In relational algebra, which unary operator selects specific columns from a relation and removes duplicate tuples?",
+    "options": [
+      "Projection (π)",
+      "Selection (σ)",
+      "Rename (ρ)",
+      "Cartesian product (×)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Projection (π) picks a subset of attributes (vertical slice) and, under pure set semantics, eliminates duplicate rows. Selection (σ) filters rows horizontally."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Which requirement must two relations R and S satisfy to be \"union-compatible\" in relational algebra?",
+    "options": [
+      "They must share the exact same attribute names and primary key",
+      "They must have the same degree and corresponding attributes must share compatible domains",
+      "They must contain the exact same number of tuples",
+      "One relation must hold a foreign key referencing the other"
+    ],
+    "correctIndex": 1,
+    "explanation": "Union-compatibility requires equal arity (same number of columns) and matching compatible domains in each positional column; attribute names need not match."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Which fundamental distinction separates a database schema from a database instance?",
+    "options": [
+      "A schema holds query results while an instance holds indexes",
+      "A schema is stored in RAM while an instance is stored on disk",
+      "A schema is the logical structure definition while an instance is the actual data at a moment in time",
+      "A schema exists only in NoSQL databases while an instance exists only in SQL databases"
+    ],
+    "correctIndex": 2,
+    "explanation": "The schema (intension) defines tables, attributes, and constraints and changes rarely, whereas the instance (extension) is the current snapshot of rows."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Under SQL three-valued logic, what does the expression `UNKNOWN AND FALSE` evaluate to?",
+    "options": [
+      "TRUE",
+      "UNKNOWN",
+      "NULL error",
+      "FALSE"
+    ],
+    "correctIndex": 3,
+    "explanation": "In three-valued logic, FALSE AND anything (including UNKNOWN) is always FALSE because the conjunction cannot become true regardless of the unknown operand."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "In relational algebra, if relation R has 4 attributes and 10 tuples, and relation S has 3 attributes and 6 tuples, what are the degree and cardinality of R × S?",
+    "options": [
+      "Degree 7, cardinality 60",
+      "Degree 12, cardinality 16",
+      "Degree 7, cardinality 16",
+      "Degree 4, cardinality 60"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Cartesian product combines every tuple of R with every tuple of S, so degree adds (4 + 3 = 7) and cardinality multiplies (10 × 6 = 60)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What is the key semantic difference between pure relational algebra relations and SQL tables?",
+    "options": [
+      "SQL tables prohibit NULL values whereas pure relations allow them",
+      "SQL tables use bag (multiset) semantics allowing duplicate rows, whereas pure relations use set semantics",
+      "Pure relations support ordering of tuples whereas SQL tables are strictly unordered",
+      "SQL tables forbid composite keys whereas pure relations require them"
+    ],
+    "correctIndex": 1,
+    "explanation": "In pure relational algebra, every relation is a mathematical set with no duplicate tuples. SQL tables are multisets (bags) that permit duplicate rows unless constrained by a key or DISTINCT."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Which relational algebra operator directly answers \"find students enrolled in ALL courses offered by the CS department\"?",
+    "options": [
+      "Natural join (⋈)",
+      "Left outer join (⟕)",
+      "Division (÷)",
+      "Set intersection (∩)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Relational division (R ÷ S) finds all values in R's non-S attributes that are paired with every single tuple in S, matching universal quantification queries."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Which set of relational algebra operators forms a minimal (independent) basis capable of expressing standard core queries including division?",
+    "options": [
+      "{σ, π, ⋈, ∩, ÷}",
+      "{σ, π, ∪, ∩, ⋈}",
+      "{π, ∪, -, ⋈, ρ}",
+      "{σ, π, ∪, -, ×, ρ}"
+    ],
+    "correctIndex": 3,
+    "explanation": "Selection, projection, union, set difference, Cartesian product, and rename are fundamental; intersection, natural join, theta join, and division can all be derived from them."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "According to Codd's theorem, what is the expressive power relationship between relational algebra and safe Tuple Relational Calculus (TRC)?",
+    "options": [
+      "They are equivalent in expressive power",
+      "Relational algebra is strictly more expressive than safe TRC",
+      "Safe TRC can express transitive closure while relational algebra cannot",
+      "Safe TRC cannot express set difference whereas relational algebra can"
+    ],
+    "correctIndex": 0,
+    "explanation": "Codd proved that relational algebra, safe tuple relational calculus, and safe domain relational calculus all have identical expressive power, defining \"relational completeness.\""
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Which relational algebra operation is NOT expressible using the basic five operators {σ, π, ∪, -, ×} without adding an extension?",
+    "options": [
+      "Set intersection (R ∩ S)",
+      "Transitive closure of a parent-child graph",
+      "Natural join (R ⋈ S)",
+      "Relational division (R ÷ S)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Basic relational algebra cannot express recursive queries such as transitive closure (arbitrary-depth reachability); SQL adds recursive CTEs to overcome this limitation."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "In standard Chen ER diagram notation, how is a weak entity set visually represented?",
+    "options": [
+      "A dashed oval",
+      "A double diamond",
+      "A double-bordered rectangle",
+      "A triangle"
+    ],
+    "correctIndex": 2,
+    "explanation": "Weak entities are drawn as double rectangles, their identifying relationship as a double diamond, and their partial key (discriminator) with a dashed underline."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "In an ER diagram, what does a double-bordered oval attached to an entity represent?",
+    "options": [
+      "A derived attribute",
+      "A composite attribute",
+      "A primary key attribute",
+      "A multivalued attribute"
+    ],
+    "correctIndex": 3,
+    "explanation": "A double oval denotes a multivalued attribute (such as multiple phone numbers for one person). A dashed oval denotes a derived attribute like age from birthdate."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "In an ER diagram, how is a derived attribute such as `Age` (computed from `DateOfBirth`) shown?",
+    "options": [
+      "A dashed oval",
+      "A double-bordered oval",
+      "A solid rectangle",
+      "An underlined oval"
+    ],
+    "correctIndex": 0,
+    "explanation": "A dashed ellipse indicates a derived attribute whose value is calculated from other stored attributes rather than stored directly."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What is a \"recursive\" (unary) relationship in an ER diagram?",
+    "options": [
+      "A relationship connecting three distinct entity sets",
+      "A relationship in which the same entity set participates more than once in different roles",
+      "A relationship that has no attributes",
+      "A relationship that always maps to a weak entity"
+    ],
+    "correctIndex": 1,
+    "explanation": "A recursive relationship links entities of the same type—for example, Employee \"manages\" Employee, where role labels distinguish manager and subordinate."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What does \"total participation\" of an entity set E in a relationship R mean?",
+    "options": [
+      "Every attribute of E is part of the primary key",
+      "Every entity in E participates in at most one instance of R",
+      "Every entity in E must participate in at least one instance of R",
+      "The relationship R is always many-to-many"
+    ],
+    "correctIndex": 2,
+    "explanation": "Total participation (drawn with a double line) enforces that no entity in E can exist without being linked to at least one instance of R."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "When mapping a binary many-to-many (M:N) relationship between tables A and B to a relational schema, what is the standard design?",
+    "options": [
+      "Add B's primary key as a foreign key column in A",
+      "Merge A and B into a single table",
+      "Store a comma-separated list of B's IDs in A",
+      "Create a separate junction (associative) table containing foreign keys to both A and B"
+    ],
+    "correctIndex": 3,
+    "explanation": "An M:N relationship cannot be stored cleanly with a single foreign key without violating 1NF; a bridge/junction table uses the composite of both foreign keys (and stores any relationship attributes)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "When converting a weak entity set W (with owner entity set O) into a relational table, what forms the primary key of W's table?",
+    "options": [
+      "The composite of O's primary key and W's partial key (discriminator)",
+      "W's partial key alone",
+      "O's primary key alone",
+      "Only the attributes of the identifying relationship"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because a weak entity cannot be uniquely identified on its own, its table includes the owner's primary key as a foreign key combined with its partial key to form the primary key."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "How is a multivalued attribute M of entity set E mapped into a normalized relational schema?",
+    "options": [
+      "By concatenating values with semicolons in a single column of E",
+      "By creating a separate table with E's primary key (FK) and attribute M",
+      "By creating a new view over E",
+      "By making M the primary key of E"
+    ],
+    "correctIndex": 1,
+    "explanation": "To satisfy 1NF, a multivalued attribute becomes its own relation containing the owner's primary key and the attribute value; together they typically form the primary key."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "In Enhanced ER (EER) modeling, what does a \"disjoint\" specialization constraint require?",
+    "options": [
+      "Every superclass entity must belong to at least one subclass",
+      "Subclasses cannot have any local attributes of their own",
+      "An entity in the superclass can belong to at most one subclass in that specialization",
+      "Two subclasses must share identical primary keys from different tables"
+    ],
+    "correctIndex": 2,
+    "explanation": "A disjoint constraint (marked with \"d\") means subclass membership is mutually exclusive, unlike an overlapping constraint (\"o\") where an entity may belong to multiple subclasses."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "In a binary 1:1 relationship between entities A (total participation) and B (partial participation), which table should receive the foreign key to minimize NULL values?",
+    "options": [
+      "Table B, referencing A's primary key",
+      "Both tables should carry redundant foreign keys to each other",
+      "A mandatory third junction table is always required for 1:1 relationships",
+      "Table A, referencing B's primary key with a UNIQUE constraint"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because every row in A participates, placing B's primary key (with NOT NULL and UNIQUE) inside A avoids NULL foreign keys that would occur if the key were placed in partially participating B."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "When mapping a binary 1:N relationship where side \"1\" is A and side \"N\" is B, why might you still create a separate relationship table instead of placing A's FK in B?",
+    "options": [
+      "When B has very sparse (partial) participation in the relationship and you want to avoid many NULLs",
+      "Because SQL foreign keys cannot represent 1:N relationships",
+      "Because primary keys cannot be referenced more than once",
+      "To enforce total participation automatically without triggers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adding A's FK to B is usually optimal, but if only a tiny fraction of B rows participate, a separate table containing B's PK (as PK/FK) and A's FK eliminates widespread NULLs."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What distinguishes a candidate key from a general superkey?",
+    "options": [
+      "A candidate key can contain NULL values",
+      "A candidate key is minimal—no proper subset of its attributes is also a superkey",
+      "A candidate key must always consist of exactly one attribute",
+      "A candidate key must be numeric"
+    ],
+    "correctIndex": 1,
+    "explanation": "Every candidate key is a superkey, but a candidate key has no redundant attributes; removing any attribute destroys its uniqueness property."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What is an \"alternate key\" in a relational table?",
+    "options": [
+      "Any foreign key that references a different database",
+      "A non-unique attribute used for sorting",
+      "Any candidate key that was not chosen as the table's primary key",
+      "A column that stores backup values of the primary key"
+    ],
+    "correctIndex": 2,
+    "explanation": "If a table has multiple candidate keys, the designer picks one as the primary key; the remaining candidate keys are alternate keys (usually enforced with UNIQUE NOT NULL)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What is a \"surrogate key\"?",
+    "options": [
+      "A natural attribute such as an email address or SSN used as the key",
+      "A key derived from hashing all columns of the row",
+      "A key that exists only in temporary views",
+      "An artificial, system-generated identifier (such as an auto-increment integer or UUID) with no business meaning"
+    ],
+    "correctIndex": 3,
+    "explanation": "Surrogate keys remain immutable even when business attributes change, unlike natural keys such as phone numbers or emails."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What happens when a parent row referenced by a foreign key with `ON DELETE CASCADE` is deleted?",
+    "options": [
+      "All child rows referencing that parent row are automatically deleted as well",
+      "The child rows' foreign key columns are set to NULL",
+      "The database rejects the deletion with an error",
+      "The parent table is dropped"
+    ],
+    "correctIndex": 0,
+    "explanation": "ON DELETE CASCADE propagates deletion from parent to dependent child rows to preserve referential integrity. SET NULL clears the FK instead, and RESTRICT/NO ACTION aborts the delete."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What is a \"composite key\"?",
+    "options": [
+      "A key that references two different parent tables",
+      "A key made up of two or more attributes combined to uniquely identify each tuple",
+      "A key created by concatenating text columns with a trigger",
+      "A key that allows duplicate tuples"
+    ],
+    "correctIndex": 1,
+    "explanation": "When no single column uniquely identifies a row—as in a junction table like `(student_id, course_id)`—two or more columns together form a composite key."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "According to the ANSI SQL standard (and PostgreSQL/MySQL InnoDB behavior), how does a single-column `UNIQUE` constraint treat multiple `NULL` values?",
+    "options": [
+      "It forbids any NULL value in the column",
+      "It allows at most one NULL value and rejects a second NULL",
+      "It allows multiple NULL values because NULL is not considered equal to NULL",
+      "It automatically converts NULL values to empty strings or zero"
+    ],
+    "correctIndex": 2,
+    "explanation": "In standard SQL (and PostgreSQL/MySQL), NULL represents an unknown value and two NULLs are not treated as duplicates, so multiple NULLs are permitted unless DISTINCT constraints override it."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "In a relation R(A, B, C, D) with functional dependencies `{A → B, B → C, C → D}`, which attribute set is the only candidate key?",
+    "options": [
+      "{B}",
+      "{C}",
+      "{A, B}",
+      "{A}"
+    ],
+    "correctIndex": 3,
+    "explanation": "Computing the attribute closure {A}+ gives {A, B, C, D}, covering all attributes, and {A} is minimal. None of B, C, or D can determine A."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "In relational theory, what defines a \"prime attribute\"?",
+    "options": [
+      "An attribute that is part of at least one candidate key",
+      "An attribute whose data type is an integer or prime number",
+      "The first column declared in CREATE TABLE",
+      "An attribute that participates only in the chosen primary key, never in alternate keys"
+    ],
+    "correctIndex": 0,
+    "explanation": "An attribute is prime if it appears in ANY candidate key of the relation; otherwise it is non-prime. This distinction matters for 2NF and 3NF definitions."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "A relation R(A, B, C, D) has a single candidate key `{A}`. How many distinct superkeys does R have?",
+    "options": [
+      "4",
+      "8",
+      "15",
+      "16"
+    ],
+    "correctIndex": 1,
+    "explanation": "Any superkey must contain A, while the remaining 3 attributes (B, C, D) can each be included or excluded independently, giving 2^3 = 8 superkeys."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "For relation R(A, B, C, D) with candidate keys `{A}` and `{B}`, how many distinct superkeys exist?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "correctIndex": 2,
+    "explanation": "Superkeys containing A: 2^3 = 8. Superkeys containing B: 2^3 = 8. Overlap containing both A and B: 2^2 = 4. By inclusion-exclusion, 8 + 8 - 4 = 12."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Given relation R(A, B, C, D, E) with FDs `{AB → C, C → D, D → B, D → E}`, how many candidate keys does R have?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "A never appears on the right-hand side, so every key must contain A. Checking closures: {AB}+ = ABCDE, {AC}+ = ABCDE, and {AD}+ = ABCDE. All three are minimal, so there are 3 candidate keys."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which SQL DDL command modifies the structure of an existing table, such as adding a column or changing a constraint?",
+    "options": [
+      "ALTER TABLE",
+      "UPDATE TABLE",
+      "MODIFY SCHEMA",
+      "CHANGE ROW"
+    ],
+    "correctIndex": 0,
+    "explanation": "ALTER TABLE changes a table's definition (adding/dropping columns or constraints), whereas UPDATE modifies the row data inside the table."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which SQL constraint ensures that every value inserted into a column satisfies a boolean condition (for example, `salary > 0`)?",
+    "options": [
+      "DEFAULT",
+      "CHECK",
+      "INDEX",
+      "UNIQUE"
+    ],
+    "correctIndex": 1,
+    "explanation": "A CHECK constraint enforces a row-level predicate; rows for which the condition evaluates to FALSE are rejected (UNKNOWN from NULL passes unless paired with NOT NULL)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What is the storage difference between `CHAR(10)` and `VARCHAR(10)`?",
+    "options": [
+      "CHAR(10) stores only digits while VARCHAR(10) stores letters",
+      "VARCHAR(10) allows up to 10 MB while CHAR(10) allows 10 bytes",
+      "CHAR(10) is fixed-length (space-padded), while VARCHAR(10) is variable-length storing only the characters plus length metadata",
+      "CHAR(10) is case-insensitive while VARCHAR(10) is always case-sensitive"
+    ],
+    "correctIndex": 2,
+    "explanation": "CHAR(10) pads shorter strings with spaces to a fixed width, making it suited for fixed codes like ISO country codes, whereas VARCHAR(10) stores variable-length strings efficiently."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which numeric data type should you choose for exact monetary amounts like bank balances to avoid binary floating-point rounding errors?",
+    "options": [
+      "FLOAT",
+      "DOUBLE",
+      "REAL",
+      "DECIMAL / NUMERIC"
+    ],
+    "correctIndex": 3,
+    "explanation": "DECIMAL(p, s) (or NUMERIC) stores base-10 exact fixed-point numbers, preventing rounding inaccuracies like 0.1 + 0.2 ≠ 0.3 that affect binary FLOAT/DOUBLE types."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What happens if a column has `CHECK (age >= 18)` and a row is inserted with `age = NULL` (without `NOT NULL`)?",
+    "options": [
+      "The row is accepted because the predicate evaluates to UNKNOWN, and CHECK rejects only FALSE",
+      "The row is rejected with a constraint violation error",
+      "The database sets age to 18 automatically",
+      "The table locks until age is updated"
+    ],
+    "correctIndex": 0,
+    "explanation": "In SQL, CHECK constraints pass if the condition evaluates to TRUE or UNKNOWN; to forbid NULLs, you must explicitly add a NOT NULL constraint."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "How does `TIMESTAMP WITH TIME ZONE` (`TIMESTAMPTZ`) in PostgreSQL differ from `TIMESTAMP` (without time zone)?",
+    "options": [
+      "TIMESTAMPTZ stores only the calendar date without clock time",
+      "TIMESTAMPTZ represents an absolute instant in time (stored in UTC) and converts on display for the session's time zone",
+      "TIMESTAMPTZ uses 16 bytes while TIMESTAMP uses 2 bytes",
+      "TIMESTAMPTZ cannot be indexed by a B+ tree"
+    ],
+    "correctIndex": 1,
+    "explanation": "TIMESTAMPTZ converts input to UTC internally and renders it in the client session's time zone, whereas plain TIMESTAMP stores a literal wall-clock value with no time zone context."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Which ANSI SQL standard syntax defines an auto-incrementing surrogate primary key column in modern RDBMS (PostgreSQL, Oracle, DB2, SQL Server)?",
+    "options": [
+      "SERIAL AUTO",
+      "SEQUENCE KEY",
+      "GENERATED ALWAYS AS IDENTITY",
+      "UNIQUE COUNTER"
+    ],
+    "correctIndex": 2,
+    "explanation": "SQL:2003 introduced identity columns (`GENERATED {ALWAYS | BY DEFAULT} AS IDENTITY`), replacing vendor-specific dialects like AUTO_INCREMENT and SERIAL."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "In PostgreSQL and SQL Server, how does DDL (`CREATE`, `ALTER`, `DROP`, `TRUNCATE`) behave inside an explicit transaction block compared to MySQL?",
+    "options": [
+      "Neither PostgreSQL nor MySQL allows DDL statements to be rolled back",
+      "MySQL rolls back DDL statements automatically while PostgreSQL commits them immediately",
+      "PostgreSQL forbids running DDL inside BEGIN...COMMIT blocks",
+      "PostgreSQL and SQL Server support transactional DDL that can be rolled back, whereas MySQL implicitly commits before/after most DDL"
+    ],
+    "correctIndex": 3,
+    "explanation": "PostgreSQL and SQL Server keep DDL changes atomic and rollback-safe within a transaction, whereas MySQL triggers an implicit commit for statements like CREATE/ALTER/DROP/TRUNCATE."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What is the key difference between a `STORED` generated column and a `VIRTUAL` generated column?",
+    "options": [
+      "STORED is computed on write and persists on disk; VIRTUAL is computed on read and takes no row storage",
+      "VIRTUAL columns persist on disk while STORED columns are computed only in views",
+      "STORED columns can reference rows from other tables while VIRTUAL columns cannot",
+      "VIRTUAL columns automatically create a clustered index"
+    ],
+    "correctIndex": 0,
+    "explanation": "A STORED generated column occupies disk space and updates on INSERT/UPDATE (like a materialized expression), while a VIRTUAL column computes its value dynamically when queried."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Why does standard SQL allow a `DEFERRABLE INITIALLY DEFERRED` foreign key constraint?",
+    "options": [
+      "To skip referential integrity checks permanently for faster bulk loads",
+      "To delay constraint checking until COMMIT so mutually referencing rows can be inserted within one transaction",
+      "To allow child rows to reference tables in a different database server",
+      "To convert a foreign key into a trigger automatically"
+    ],
+    "correctIndex": 1,
+    "explanation": "Deferred constraints validate at transaction commit rather than per statement, solving chicken-and-egg cycles such as inserting an employee and department that reference each other."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which SQL keyword removes duplicate rows from the result set of a `SELECT` query?",
+    "options": [
+      "UNIQUE",
+      "SINGLE",
+      "DISTINCT",
+      "ONLY"
+    ],
+    "correctIndex": 2,
+    "explanation": "SELECT DISTINCT eliminates duplicate result tuples across the projected columns; UNIQUE is a DDL constraint keyword."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which SQL clause filters groups produced by `GROUP BY` based on aggregate conditions like `COUNT(*) > 5`?",
+    "options": [
+      "WHERE",
+      "FILTER BY",
+      "ORDER BY",
+      "HAVING"
+    ],
+    "correctIndex": 3,
+    "explanation": "WHERE filters individual rows before grouping and cannot reference aggregate functions; HAVING filters grouped rows after aggregation."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which wildcard characters are used with the SQL `LIKE` operator to match any sequence of characters and any single character, respectively?",
+    "options": [
+      "`%` for any sequence, `_` for a single character",
+      "`*` for any sequence, `?` for a single character",
+      "`.*` for any sequence, `.` for a single character",
+      "`#` for any sequence, `$` for a single character"
+    ],
+    "correctIndex": 0,
+    "explanation": "In standard SQL LIKE patterns, `%` matches zero or more characters and `_` matches exactly one character."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which SQL expression properly checks whether the `discount` column has a missing (NULL) value?",
+    "options": [
+      "`discount = NULL`",
+      "`discount IS NULL`",
+      "`discount == NULL`",
+      "`discount EQUALS NULL`"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because NULL represents an unknown value, `discount = NULL` always evaluates to UNKNOWN (never TRUE). Always use `IS NULL` or `IS NOT NULL`."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "How does the `BETWEEN 10 AND 20` operator evaluate boundary values in SQL?",
+    "options": [
+      "Exclusive on both ends (11 through 19)",
+      "Inclusive on 10, exclusive on 20",
+      "Inclusive on both ends (10 through 20)",
+      "Exclusive on 10, inclusive on 20"
+    ],
+    "correctIndex": 2,
+    "explanation": "`x BETWEEN a AND b` is shorthand for `x >= a AND x <= b`, so both endpoints are included."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What is the difference between `UNION` and `UNION ALL`?",
+    "options": [
+      "UNION joins tables horizontally while UNION ALL stacks them vertically",
+      "UNION ALL requires indexes while UNION does not",
+      "UNION keeps duplicate rows while UNION ALL removes them",
+      "UNION removes duplicate rows while UNION ALL retains all rows including duplicates"
+    ],
+    "correctIndex": 3,
+    "explanation": "UNION deduplicates the combined result (usually via sort or hash), whereas UNION ALL simply concatenates both result sets and is faster when duplicates are absent or acceptable."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which SQL function returns the first non-NULL value from its list of arguments?",
+    "options": [
+      "COALESCE",
+      "NULLIF",
+      "CONCAT",
+      "COUNT"
+    ],
+    "correctIndex": 0,
+    "explanation": "COALESCE(a, b, c) evaluates arguments left to right and returns the first non-NULL value (or NULL if all are NULL)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "A table `scores` has 4 rows with values `[10, 20, NULL, 30]`. What does `SELECT AVG(score) FROM scores;` return?",
+    "options": [
+      "15",
+      "20",
+      "NULL",
+      "60"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard aggregate functions like AVG, SUM, MIN, and MAX ignore NULLs, so AVG computes (10 + 20 + 30) / 3 = 20 rather than dividing by 4."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What does `NULLIF(x, y)` return when `x` equals `y`?",
+    "options": [
+      "x",
+      "0",
+      "NULL",
+      "FALSE"
+    ],
+    "correctIndex": 2,
+    "explanation": "NULLIF(x, y) returns NULL if x = y and returns x otherwise; it is commonly used as `a / NULLIF(b, 0)` to prevent division-by-zero errors."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Which SQL set operator returns rows that appear in the first query result but NOT in the second?",
+    "options": [
+      "INTERSECT",
+      "UNION",
+      "CROSS",
+      "EXCEPT (or MINUS in Oracle)"
+    ],
+    "correctIndex": 3,
+    "explanation": "EXCEPT (called MINUS in Oracle) computes set difference A − B, returning distinct rows from the first query absent from the second."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Why does standard SQL reject `SELECT dept_id, COUNT(*) AS cnt FROM emp WHERE cnt > 5 GROUP BY dept_id;`?",
+    "options": [
+      "WHERE is logically evaluated before GROUP BY and SELECT, so the alias `cnt` and aggregate do not exist yet",
+      "COUNT(*) cannot be compared against integer literals",
+      "Column aliases are never allowed anywhere in queries containing GROUP BY",
+      "GROUP BY requires ORDER BY to be present in the same query"
+    ],
+    "correctIndex": 0,
+    "explanation": "Logical evaluation order runs FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY. Filter aggregates in HAVING instead of WHERE."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What is the key difference between `COUNT(*)` and `COUNT(email)` on a table with 100 rows where 15 rows have `email IS NULL`?",
+    "options": [
+      "COUNT(*) returns 85 and COUNT(email) returns 100",
+      "COUNT(*) returns 100 and COUNT(email) returns 85",
+      "Both return 85",
+      "COUNT(email) throws an error when NULLs are encountered"
+    ],
+    "correctIndex": 1,
+    "explanation": "COUNT(*) counts all rows regardless of NULLs, whereas COUNT(column) counts only rows where that column's value is non-NULL."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "In SQL, what does `GROUP BY ROLLUP (region, category)` produce beyond a normal `GROUP BY region, category`?",
+    "options": [
+      "Only the single grand total row",
+      "Subtotals for every subset including category alone (ignoring region)",
+      "Hierarchical subtotals per region plus a grand total across all rows",
+      "A pivoted cross-tabulation with category values as columns"
+    ],
+    "correctIndex": 2,
+    "explanation": "ROLLUP(a, b) generates grouping sets (a, b), (a), and (). CUBE(a, b) additionally includes (b)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What is the major performance pitfall of deep `OFFSET 1000000 LIMIT 20` pagination on a large table?",
+    "options": [
+      "OFFSET returns unsorted random rows",
+      "OFFSET disables primary key constraints temporarily",
+      "SQL forbids OFFSET values greater than 10000",
+      "The database must typically scan and discard the first 1,000,000 matching rows before returning 20"
+    ],
+    "correctIndex": 3,
+    "explanation": "OFFSET-based pagination scales linearly with page depth. Keyset (cursor/seek) pagination using `WHERE id > last_seen_id ORDER BY id LIMIT 20` stays fast via index lookup."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which SQL TCL command permanently saves all changes made during the current transaction?",
+    "options": [
+      "COMMIT",
+      "SAVEPOINT",
+      "GRANT",
+      "CHECKPOINT"
+    ],
+    "correctIndex": 0,
+    "explanation": "COMMIT ends the active transaction and makes its modifications durable and visible to other transactions."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which SQL command undoes all uncommitted changes made in the current transaction since it began?",
+    "options": [
+      "REVOKE",
+      "ROLLBACK",
+      "DELETE",
+      "RESET TABLE"
+    ],
+    "correctIndex": 1,
+    "explanation": "ROLLBACK aborts the active transaction and restores modified rows to their pre-transaction state."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What is the purpose of a `SAVEPOINT sp1;` inside a SQL transaction?",
+    "options": [
+      "It permanently commits the transaction up to that line",
+      "It creates a full physical backup of the database on disk",
+      "It sets a named marker allowing partial rollback with `ROLLBACK TO SAVEPOINT sp1` without aborting the entire transaction",
+      "It releases all locks held by the transaction"
+    ],
+    "correctIndex": 2,
+    "explanation": "Savepoints allow rolling back just the work performed after the marker while keeping earlier changes in the same transaction intact."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which SQL statement removes a previously granted `SELECT` privilege from user `alice`?",
+    "options": [
+      "`DELETE SELECT ON emp FROM alice;`",
+      "`DROP GRANT SELECT ON emp FROM alice;`",
+      "`DENY PRIVILEGE alice;`",
+      "`REVOKE SELECT ON emp FROM alice;`"
+    ],
+    "correctIndex": 3,
+    "explanation": "REVOKE takes back privileges previously assigned via GRANT."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What does appending `WITH GRANT OPTION` to a `GRANT` statement allow the recipient to do?",
+    "options": [
+      "Pass that same privilege on to other users or roles",
+      "Drop the underlying database table",
+      "Bypass row-level security policies",
+      "Read tables without holding a transaction lock"
+    ],
+    "correctIndex": 0,
+    "explanation": "WITH GRANT OPTION delegates the ability to grant the specified privilege further, forming a grant authorization graph."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Why do database administrators prefer granting table privileges to SQL `ROLE`s instead of individual user accounts?",
+    "options": [
+      "Roles bypass query optimization overhead",
+      "Roles simplify Role-Based Access Control (RBAC) so permissions can be managed consistently for groups of users",
+      "Individual users cannot hold INSERT or UPDATE privileges directly",
+      "Roles automatically encrypt table data at rest"
+    ],
+    "correctIndex": 1,
+    "explanation": "Grouping privileges into roles (e.g., `analyst_ro`, `app_rw`) reduces administrative errors and makes onboarding or revoking access atomic."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "If user A grants SELECT on table T to user B `WITH GRANT OPTION`, and B grants it to C, what happens when A runs `REVOKE SELECT ON T FROM B CASCADE`?",
+    "options": [
+      "Only B loses SELECT; C automatically keeps it",
+      "The entire table T is dropped",
+      "Both B and C lose SELECT unless C has another independent grant chain from A",
+      "The database rejects the REVOKE until C logs in"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cascading revocation removes dependent privileges along the authorization graph if no alternate valid grant path remains from the owner."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Under the SQL standard `RESTRICT` vs `CASCADE` option on `REVOKE`, what happens when you execute `REVOKE SELECT ON T FROM B RESTRICT` if B has already granted SELECT to C?",
+    "options": [
+      "C loses SELECT silently while B keeps it",
+      "B's privilege is revoked and C's grant is reassigned directly to the DBA",
+      "The privilege is converted to a temporary read-only view",
+      "The REVOKE statement fails because dependent privileges exist"
+    ],
+    "correctIndex": 3,
+    "explanation": "RESTRICT prevents leaving orphaned dependent grants by aborting the REVOKE when other users hold privileges derived from the grantee."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which SQL join returns only rows that have matching values in BOTH tables?",
+    "options": [
+      "INNER JOIN",
+      "LEFT OUTER JOIN",
+      "CROSS JOIN",
+      "FULL OUTER JOIN"
+    ],
+    "correctIndex": 0,
+    "explanation": "INNER JOIN keeps only pairs of rows that satisfy the join condition; unmatched rows from either table are excluded."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which SQL join preserves all unmatched rows from BOTH the left table and the right table, filling missing columns with NULL?",
+    "options": [
+      "INNER JOIN",
+      "FULL OUTER JOIN",
+      "RIGHT OUTER JOIN",
+      "NATURAL JOIN"
+    ],
+    "correctIndex": 1,
+    "explanation": "FULL OUTER JOIN combines the behavior of LEFT and RIGHT outer joins so every row from both sides appears at least once."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "If table A has 5 rows and table B has 8 rows, how many rows does `SELECT * FROM A CROSS JOIN B;` return?",
+    "options": [
+      "8",
+      "13",
+      "40",
+      "5"
+    ],
+    "correctIndex": 2,
+    "explanation": "CROSS JOIN computes the Cartesian product of the two tables, yielding 5 × 8 = 40 rows."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "When querying an `employees(id, name, manager_id)` table to pair each employee with their manager's name, which join pattern is used?",
+    "options": [
+      "CROSS JOIN",
+      "NATURAL JOIN",
+      "UNION JOIN",
+      "Self-join (joining the table to itself using two distinct aliases)"
+    ],
+    "correctIndex": 3,
+    "explanation": "A self-join aliases the same table twice (e.g., `e` for employee, `m` for manager) and joins `e.manager_id = m.id`."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What does `RIGHT JOIN` return?",
+    "options": [
+      "All rows from the right table, plus matching rows from the left table (NULL where no match exists)",
+      "Only rows from the right table that have no match in the left table",
+      "All rows from the left table and only matched rows from the right table",
+      "Rows sorted in descending order from right to left"
+    ],
+    "correctIndex": 0,
+    "explanation": "RIGHT (OUTER) JOIN is the mirror image of LEFT JOIN: it keeps every row from the right table and pads unmatched left columns with NULL."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What is the main hazard of using `NATURAL JOIN` in production SQL queries?",
+    "options": [
+      "It always executes as a Cartesian product",
+      "It implicitly joins on ALL columns sharing the same name (like `updated_at`), so adding a column later can silently break query logic",
+      "It cannot be combined with a WHERE clause",
+      "It deletes unmatched rows from the source table"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because NATURAL JOIN matches every identically named column automatically, schema evolution can silently change join semantics and drop valid rows."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Which query pattern finds all customers who have NEVER placed an order (an anti-join)?",
+    "options": [
+      "`SELECT c.* FROM customers c INNER JOIN orders o ON c.id = o.customer_id;`",
+      "`SELECT c.* FROM customers c RIGHT JOIN orders o ON c.id = o.customer_id WHERE c.id IS NULL;`",
+      "`SELECT c.* FROM customers c LEFT JOIN orders o ON c.id = o.customer_id WHERE o.customer_id IS NULL;`",
+      "`SELECT c.* FROM customers c CROSS JOIN orders o WHERE c.id <> o.customer_id;`"
+    ],
+    "correctIndex": 2,
+    "explanation": "A LEFT JOIN keeps every customer and sets `o.*` to NULL when no order matches; filtering `o.customer_id IS NULL` isolates customers with zero orders."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What happens in `SELECT c.name, o.id FROM customers c LEFT JOIN orders o ON c.id = o.customer_id WHERE o.status = 'SHIPPED';`?",
+    "options": [
+      "Customers without orders are still kept with NULL `o.id`",
+      "The query fails with a syntax error because `o.status` is in WHERE",
+      "Unshipped orders appear with NULL `c.name`",
+      "Filtering `o.status = 'SHIPPED'` in WHERE discards the NULL-extended rows, effectively turning the LEFT JOIN into an INNER JOIN"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because NULL = 'SHIPPED' evaluates to UNKNOWN, WHERE drops unmatched customers. Moving `AND o.status = 'SHIPPED'` into the ON clause preserves all customers."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "In SQL, how does `JOIN ... USING (dept_id)` differ from `JOIN ... ON a.dept_id = b.dept_id` when projecting `SELECT *`?",
+    "options": [
+      "`USING` coalesces the join column so `dept_id` appears only once in the output instead of twice",
+      "`USING` works only for non-equality conditions like `<`",
+      "`USING` allows joining columns with different names",
+      "`USING` performs a FULL OUTER JOIN by default"
+    ],
+    "correctIndex": 0,
+    "explanation": "USING requires the same column name in both tables, matches them on equality, and emits a single merged column in SELECT * output."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Which join condition defines a \"non-equi join\"?",
+    "options": [
+      "Joining two tables on `a.id = b.id`",
+      "Joining tables with a comparison other than equality, such as `salary BETWEEN min_sal AND max_sal`",
+      "Joining a table with NULL keys using `IS NOT DISTINCT FROM`",
+      "Joining three or more tables in a single SELECT"
+    ],
+    "correctIndex": 1,
+    "explanation": "A non-equi (theta) join uses inequality or range predicates (`<`, `>`, `<=`, `BETWEEN`, `<>`) rather than pure equality."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What does a \"semi-join\" between R and S return?",
+    "options": [
+      "Every column of R and S for matched pairs, plus unmatched rows of R",
+      "Only half of the matching rows sampled randomly",
+      "Rows of R that have at least one matching row in S, without duplicating R rows for multiple matches",
+      "The symmetric difference of R and S"
+    ],
+    "correctIndex": 2,
+    "explanation": "A semi-join (typically written with `WHERE EXISTS (...)` or `IN`) checks existence of a match in S without multiplying rows from R or projecting S's columns."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Which physical join algorithm builds an in-memory hash table on the smaller input for an equi-join and typically runs in linear time when it fits in memory?",
+    "options": [
+      "Block nested-loop join",
+      "Cartesian product join",
+      "Index skip scan join",
+      "Hash join"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hash join hashes the smaller (build) relation on the join key, then probes it with the larger (probe) relation in O(M + N) I/O when memory suffices."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "When is a Sort-Merge Join often preferred over a Hash Join by a query optimizer?",
+    "options": [
+      "When both inputs are already sorted on the join key or the output must be returned in sorted order",
+      "When the join predicate uses `<>` (not equal)",
+      "When one table has 10 rows and the other has 10 billion with an index",
+      "When memory is unlimited and no sorting is ever requested"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sort-merge join skips the sort step if inputs come pre-sorted (e.g., from clustered indexes), handles large memory-constrained datasets gracefully, and emits sorted output."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "For a Block Nested-Loop Join with outer relation having `M` pages, inner relation having `N` pages, and `B` buffer pages, why should the smaller relation be the outer input?",
+    "options": [
+      "Because inner relations cannot use buffer pool memory",
+      "Because I/O cost is approximately M + ceil(M / (B - 2)) × N, so making M smaller reduces scans of the inner relation",
+      "Because SQL syntax requires the smaller table on the left of INNER JOIN",
+      "Because hash collisions decrease for smaller outer relations"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fewer chunks of the outer relation mean fewer full passes over the inner relation, minimizing total disk page reads."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What is a \"scalar subquery\" in SQL?",
+    "options": [
+      "A subquery that returns multiple rows and multiple columns",
+      "A subquery that must always use an ORDER BY clause",
+      "A subquery that returns at most one single value (one row and one column)",
+      "A subquery used only inside DELETE statements"
+    ],
+    "correctIndex": 2,
+    "explanation": "A scalar subquery yields a single cell (one row, one column) and can appear anywhere a single expression is expected, such as SELECT or WHERE."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which SQL clause defines a Common Table Expression (CTE), a named temporary result set scoped to a single query?",
+    "options": [
+      "DEFINE",
+      "TEMP",
+      "ALIAS",
+      "WITH"
+    ],
+    "correctIndex": 3,
+    "explanation": "A CTE begins with `WITH cte_name AS (SELECT ...)` and improves readability while enabling recursive queries."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which operator tests whether a subquery returns at least one row?",
+    "options": [
+      "EXISTS",
+      "COUNT",
+      "ANYROW",
+      "MATCHES"
+    ],
+    "correctIndex": 0,
+    "explanation": "EXISTS returns TRUE as soon as the subquery yields its first row (short-circuiting), and FALSE if the subquery returns zero rows."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What distinguishes a \"correlated subquery\" from a non-correlated subquery?",
+    "options": [
+      "It always uses a FULL OUTER JOIN",
+      "It references columns from the outer query, so it logically depends on each outer row",
+      "It returns results sorted in ascending order",
+      "It can run only inside INSERT statements"
+    ],
+    "correctIndex": 1,
+    "explanation": "A correlated subquery references an outer table alias (e.g., `WHERE e2.dept_id = e1.dept_id`), coupling its evaluation to the current row of the outer query."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What does `salary > ALL (SELECT salary FROM emp WHERE dept = 'Sales')` mean?",
+    "options": [
+      "salary is greater than at least one Sales salary",
+      "salary equals the average Sales salary",
+      "salary is strictly greater than every salary returned by the subquery (i.e., greater than the maximum)",
+      "salary is less than the minimum Sales salary"
+    ],
+    "correctIndex": 2,
+    "explanation": "ALL requires the comparison to hold for every returned value. If the subquery is empty, `> ALL (empty)` vacuously evaluates to TRUE."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What does `salary > ANY (SELECT salary FROM emp WHERE dept = 'Sales')` evaluate to if Sales has salaries `[40000, 60000, 90000]`?",
+    "options": [
+      "True only when salary > 90000",
+      "True only when salary = 60000",
+      "True when salary > 0",
+      "True when salary > 40000 (greater than at least one value, i.e., the minimum)"
+    ],
+    "correctIndex": 3,
+    "explanation": "ANY (synonym SOME) succeeds if the condition holds for at least one row from the subquery. On an empty subquery, `> ANY (empty)` evaluates to FALSE."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What is a \"derived table\" in SQL?",
+    "options": [
+      "A subquery placed in the FROM clause and given an alias so it behaves like a table",
+      "A physical table created automatically by a trigger",
+      "A materialized view refreshed every midnight",
+      "A backup copy created by ALTER TABLE"
+    ],
+    "correctIndex": 0,
+    "explanation": "A derived table (inline view) is a subquery inside FROM, e.g., `FROM (SELECT ... ) AS sub`, allowing further filtering, joining, or aggregation."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Which two components are required inside a `WITH RECURSIVE` CTE to traverse hierarchical data such as an org chart?",
+    "options": [
+      "A trigger and a stored procedure",
+      "An anchor (base case) query and a recursive member referencing the CTE, combined via UNION ALL (or UNION)",
+      "Two nested window functions with LAG and LEAD",
+      "A FULL OUTER JOIN and a CROSS JOIN"
+    ],
+    "correctIndex": 1,
+    "explanation": "The anchor produces the initial rows (e.g., CEO), and the recursive term repeatedly joins against the CTE itself until no new rows are produced."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Suppose subquery `S` returns `(1, 2, NULL)`. What does `SELECT x FROM t WHERE x NOT IN (1, 2, NULL);` return?",
+    "options": [
+      "All rows where x is neither 1 nor 2",
+      "Only rows where x IS NULL",
+      "Zero rows (empty set)",
+      "All rows in table t"
+    ],
+    "correctIndex": 2,
+    "explanation": "`x NOT IN (1, 2, NULL)` expands to `x <> 1 AND x <> 2 AND x <> NULL`. Because `x <> NULL` is UNKNOWN, the whole AND expression is never TRUE, returning no rows. Use `NOT EXISTS` instead."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Why is `NOT EXISTS` generally safer than `NOT IN` when the subquery column can contain NULL values?",
+    "options": [
+      "NOT EXISTS automatically deletes NULL rows before executing",
+      "NOT EXISTS ignores indexes for consistency",
+      "NOT EXISTS converts NULL values to 0",
+      "NOT EXISTS tests row existence rather than equality comparisons, so NULLs in the subquery never poison the predicate to UNKNOWN"
+    ],
+    "correctIndex": 3,
+    "explanation": "If the inner query finds no matching row (even when other rows have NULL), NOT EXISTS cleanly evaluates to TRUE for the outer row."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What capability does a `LATERAL` join (or `CROSS APPLY` in SQL Server) provide that a standard subquery in `FROM` cannot?",
+    "options": [
+      "It allows the subquery in FROM to reference columns from preceding tables in the same FROM clause",
+      "It guarantees parallel execution across multiple CPU cores",
+      "It locks rows exclusively without needing a transaction",
+      "It automatically caches query results across sessions"
+    ],
+    "correctIndex": 0,
+    "explanation": "A LATERAL derived table acts like a correlated subquery in FROM—ideal for top-N-per-group lookups such as fetching the 3 most recent orders for each customer."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What does \"subquery decorrelation\" (flattening) mean inside a query optimizer?",
+    "options": [
+      "Removing ORDER BY clauses from outer queries",
+      "Rewriting a correlated subquery into an equivalent join or semi-join/anti-join to avoid executing it once per outer row",
+      "Storing subquery results permanently as a new base table",
+      "Splitting a single SQL query into two client network round-trips"
+    ],
+    "correctIndex": 1,
+    "explanation": "Decorrelation converts nested-loop row-by-row correlated execution into set-based join plans (like hash semi-join), dramatically improving performance on large tables."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "How do SQL window functions differ from `GROUP BY` aggregate functions?",
+    "options": [
+      "Window functions always sort the entire table permanently on disk",
+      "Window functions cannot use SUM or AVG",
+      "Window functions compute values across related rows while preserving each individual row in the result set",
+      "Window functions run only inside triggers"
+    ],
+    "correctIndex": 2,
+    "explanation": "GROUP BY collapses multiple rows into one summary row per group, whereas window functions (`OVER (...)`) attach computed values alongside every original row."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which clause inside `OVER (...)` splits the result set into independent groups over which the window function resets?",
+    "options": [
+      "GROUP BY",
+      "SPLIT BY",
+      "WINDOW BY",
+      "PARTITION BY"
+    ],
+    "correctIndex": 3,
+    "explanation": "PARTITION BY defines the logical partitions for a window function without collapsing rows."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which window function accesses a column value from the PREVIOUS row within the same partition?",
+    "options": [
+      "LAG()",
+      "LEAD()",
+      "PREV()",
+      "PRIOR()"
+    ],
+    "correctIndex": 0,
+    "explanation": "LAG(col, offset, default) looks backward by `offset` rows (default 1); LEAD() looks forward."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Given scores `[100, 90, 90, 80]` ordered descending, what values does `RANK()` assign?",
+    "options": [
+      "1, 2, 3, 4",
+      "1, 2, 2, 4",
+      "1, 2, 2, 3",
+      "1, 3, 3, 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "RANK() gives tied rows the same rank and skips the next number (leaving a gap: 1, 2, 2, 4). ROW_NUMBER gives 1, 2, 3, 4, and DENSE_RANK gives 1, 2, 2, 3."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "For the same descending scores `[100, 90, 90, 80]`, what values does `DENSE_RANK()` assign?",
+    "options": [
+      "1, 2, 3, 4",
+      "1, 2, 2, 4",
+      "1, 2, 2, 3",
+      "1, 1, 2, 3"
+    ],
+    "correctIndex": 2,
+    "explanation": "DENSE_RANK() assigns identical ranks to ties without leaving gaps in the numbering sequence."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What does `NTILE(4) OVER (ORDER BY revenue DESC)` do?",
+    "options": [
+      "Returns only the top 4 rows",
+      "Multiplies each row's revenue by 4",
+      "Computes a 4-row moving average",
+      "Divides the ordered partition into 4 buckets (quartiles) as evenly as possible, labeling rows 1 to 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "NTILE(n) assigns bucket numbers from 1 through n across the ordered partition; if rows don't divide evenly, earlier buckets get one extra row."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Which expression computes a running total of `amount` ordered by `sale_date` within each `store_id`?",
+    "options": [
+      "`SUM(amount) OVER (PARTITION BY store_id ORDER BY sale_date)`",
+      "`SUM(amount) GROUP BY store_id ORDER BY sale_date`",
+      "`TOTAL(amount) BY (store_id, sale_date)`",
+      "`SUM(amount) OVER (PARTITION BY store_id)`"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adding ORDER BY inside OVER() introduces a running frame from the start of the partition through the current row (or peer group)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Why does `SELECT id, ROW_NUMBER() OVER (ORDER BY salary DESC) AS rn FROM emp WHERE rn = 1;` fail in standard SQL?",
+    "options": [
+      "ROW_NUMBER() cannot be used with DESC ordering",
+      "Window functions are logically evaluated after WHERE, so you must wrap the query in a CTE or subquery first (or use QUALIFY where supported)",
+      "rn is a reserved SQL keyword",
+      "WHERE only accepts string comparisons"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because WHERE runs before SELECT/window evaluation, window expressions cannot appear directly in WHERE; filter them in an outer query over a CTE/subquery."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "When `ORDER BY` is specified inside `OVER (...)` without an explicit frame clause, what is the default SQL window frame?",
+    "options": [
+      "`ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING`",
+      "`ROWS BETWEEN 1 PRECEDING AND 1 FOLLOWING`",
+      "`RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW`",
+      "`ROWS BETWEEN CURRENT ROW AND UNBOUNDED FOLLOWING`"
+    ],
+    "correctIndex": 2,
+    "explanation": "The default frame with ORDER BY is `RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW`, which groups all peer rows tied on the ORDER BY value together."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Why does `LAST_VALUE(salary) OVER (ORDER BY salary ASC)` often unexpectedly return the current row's own salary instead of the partition's maximum salary?",
+    "options": [
+      "LAST_VALUE is an alias for CURRENT_VALUE",
+      "ASC sorting disables LAST_VALUE",
+      "LAST_VALUE skips the last row of every partition",
+      "Because the default frame ends at CURRENT ROW; you must specify `ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING`"
+    ],
+    "correctIndex": 3,
+    "explanation": "Without expanding the frame end to UNBOUNDED FOLLOWING, LAST_VALUE can only see up to the current row (or peer group), not the end of the partition."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What is the key difference between `ROWS` and `RANGE` in a window frame specification such as `BETWEEN 1 PRECEDING AND CURRENT ROW`?",
+    "options": [
+      "`ROWS` counts exact physical row positions, while `RANGE` operates on logical value offsets from the ORDER BY expression (including ties)",
+      "`ROWS` requires integers while `RANGE` works only on dates",
+      "`ROWS` ignores PARTITION BY while `RANGE` honors it",
+      "`RANGE` is always faster and prohibits ties"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a running sum with duplicate dates, `RANGE` includes all tied peers at once (creating step jumps), whereas `ROWS` adds strictly one row at a time."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Which window frame computes a 3-row trailing moving average including the current row and the two preceding rows?",
+    "options": [
+      "`ROWS BETWEEN 3 PRECEDING AND CURRENT ROW`",
+      "`ROWS BETWEEN 2 PRECEDING AND CURRENT ROW`",
+      "`RANGE BETWEEN 2 PRECEDING AND 2 FOLLOWING`",
+      "`ROWS BETWEEN UNBOUNDED PRECEDING AND 2 PRECEDING`"
+    ],
+    "correctIndex": 1,
+    "explanation": "Two preceding rows plus the current row equals 3 rows total (`2 PRECEDING` through `CURRENT ROW`)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What is a standard (virtual) SQL view?",
+    "options": [
+      "A physical duplicate copy of a table stored on a separate disk",
+      "An automated daily CSV export of a query",
+      "A stored SELECT query presented as a virtual table without storing its own copy of the data",
+      "A temporary cache created only for INSERT statements"
+    ],
+    "correctIndex": 2,
+    "explanation": "A standard view saves only the query definition in the data dictionary; each reference executes or merges the definition against current base table data."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "How does a materialized view differ from a standard virtual view?",
+    "options": [
+      "A materialized view cannot contain JOINs",
+      "A materialized view hides all columns from users",
+      "A materialized view is deleted after every query",
+      "A materialized view physically stores the query's result set on disk and must be refreshed to reflect base table changes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Materialized views trade storage space and refresh staleness for much faster read performance on expensive aggregations and joins."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which security benefit do SQL views commonly provide?",
+    "options": [
+      "Exposing only a restricted subset of rows and columns (e.g., hiding salary or SSN) while revoking direct access to the base table",
+      "Replacing TLS encryption over the network",
+      "Preventing hardware disk failures",
+      "Automatically hashing user passwords inside tables"
+    ],
+    "correctIndex": 0,
+    "explanation": "Views act as fine-grained access filters so users can query authorized columns or rows without direct SELECT privileges on sensitive base tables."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What does appending `WITH CHECK OPTION` to an updatable view definition enforce?",
+    "options": [
+      "It automatically creates a CHECK constraint on the base table's primary key",
+      "It rejects INSERT or UPDATE statements through the view if the resulting row would no longer satisfy the view's WHERE clause",
+      "It prevents anyone from running SELECT on the view",
+      "It converts the virtual view into a materialized view"
+    ],
+    "correctIndex": 1,
+    "explanation": "WITH CHECK OPTION stops \"vanishing row\" updates—preventing a user from inserting or modifying a row through a view such that it disappears from that view."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Which feature typically makes a SQL view NON-updatable through simple `INSERT`/`UPDATE`/`DELETE` statements?",
+    "options": [
+      "Selecting a subset of columns from a single table including its primary key",
+      "Including a simple `WHERE status = 'active'` filter",
+      "Containing `GROUP BY`, aggregate functions, `DISTINCT`, or `UNION`",
+      "Using column aliases on a single-table SELECT"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because aggregated, deduplicated, or unioned rows do not map unambiguously back to a single base-table row, standard SQL forbids direct updates on them."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "In PostgreSQL, what advantage does `REFRESH MATERIALIZED VIEW CONCURRENTLY mv;` provide over a plain refresh?",
+    "options": [
+      "It skips checking base table data and reuses the old snapshot",
+      "It updates the view in memory without writing to disk",
+      "It allows refreshing without any indexes on the view",
+      "It avoids taking an exclusive read lock, allowing SELECT queries to continue while the view refreshes (requires a UNIQUE index)"
+    ],
+    "correctIndex": 3,
+    "explanation": "A plain refresh blocks concurrent readers with an exclusive lock; CONCURRENTLY computes a diff against a UNIQUE index so readers stay unblocked."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What is \"view merging\" (query rewrite) performed by a relational query optimizer?",
+    "options": [
+      "Folding the view's SQL definition directly into the outer query so predicates can be pushed down and indexes on base tables utilized",
+      "Combining two separate materialized views into a single backup file",
+      "Deleting unused views automatically at shutdown",
+      "Replicating a view across multiple network shards"
+    ],
+    "correctIndex": 0,
+    "explanation": "Merging prevents materializing the entire view unnecessarily, letting the optimizer push outer WHERE filters down into base table scans."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What is \"incremental view maintenance\" (IVM) for materialized views?",
+    "options": [
+      "Rebuilding the materialized view from scratch on every SELECT",
+      "Computing and applying only the delta changes from modified base rows rather than re-executing the entire view query",
+      "Compressing old view rows with gzip after 30 days",
+      "Dropping indexes on the view before running INSERT"
+    ],
+    "correctIndex": 1,
+    "explanation": "IVM propagates only row deltas (insertions/updates/deletions) to keep materialized views fresh at lower cost than full recomputation."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What is a database trigger?",
+    "options": [
+      "A manual backup command run by a DBA",
+      "A special index optimized for text search",
+      "Procedural code stored in the database that automatically executes in response to specific table events (INSERT, UPDATE, DELETE)",
+      "A client-side JavaScript event listener in the browser"
+    ],
+    "correctIndex": 2,
+    "explanation": "Triggers fire automatically when data-modification events occur on a target table or view, commonly used for auditing or complex integrity checks."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "In a row-level `UPDATE` trigger, what do the `OLD` and `NEW` transition references represent?",
+    "options": [
+      "The oldest and newest rows in the entire table",
+      "The previous and current database schema versions",
+      "The user's previous and current password",
+      "The row's column values before the update (`OLD`) and after the update (`NEW`)"
+    ],
+    "correctIndex": 3,
+    "explanation": "For UPDATE triggers, both OLD and NEW are available; INSERT has only NEW, and DELETE has only OLD."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What is a key difference between a SQL `BEFORE` trigger and an `AFTER` trigger?",
+    "options": [
+      "A BEFORE trigger fires before the row modification is applied (allowing validation or modification of `NEW`), while an AFTER trigger fires once the change has occurred",
+      "A BEFORE trigger runs only on SELECT statements",
+      "An AFTER trigger cannot read column values",
+      "A BEFORE trigger runs outside the transaction"
+    ],
+    "correctIndex": 0,
+    "explanation": "BEFORE triggers can normalize or reject incoming data before writing it; AFTER triggers are preferred for writing audit logs or cascading actions to other tables."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What distinguishes a `FOR EACH ROW` trigger from a `FOR EACH STATEMENT` trigger?",
+    "options": [
+      "Statement triggers run once per database startup",
+      "A row-level trigger fires once per affected row (even 0 times if no rows match), while a statement-level trigger fires once per SQL statement",
+      "Row-level triggers cannot use IF statements",
+      "Statement-level triggers can access individual `OLD` and `NEW` row values directly"
+    ],
+    "correctIndex": 1,
+    "explanation": "If an UPDATE modifies 500 rows, a row-level trigger executes 500 times while a statement-level trigger executes just once."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What is the primary purpose of an `INSTEAD OF` trigger?",
+    "options": [
+      "To skip database authentication during bulk imports",
+      "To execute a backup instead of dropping a database",
+      "To intercept DML operations on a non-updatable view and translate them into custom writes on the underlying base tables",
+      "To replace primary key indexes with hash indexes"
+    ],
+    "correctIndex": 2,
+    "explanation": "INSTEAD OF triggers replace the attempted INSERT/UPDATE/DELETE on a view with custom logic, making complex multi-table views updatable."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "In standard SQL and PostgreSQL, what is a major behavioral distinction between a stored procedure (`PROCEDURE`) and a user-defined function (`FUNCTION`)?",
+    "options": [
+      "Functions cannot accept parameters",
+      "Procedures cannot execute SELECT statements",
+      "Functions run only on the client machine",
+      "Procedures are invoked via CALL and can manage transactions (COMMIT/ROLLBACK), whereas functions can be embedded directly inside SQL expressions like SELECT/WHERE"
+    ],
+    "correctIndex": 3,
+    "explanation": "SQL functions compute and return values inline inside queries and cannot issue COMMIT/ROLLBACK; stored procedures run with CALL and support transaction control."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "When should you prefer a declarative `CHECK` or `FOREIGN KEY` constraint over a trigger?",
+    "options": [
+      "Whenever the rule can be expressed declaratively, because constraints are simpler, optimizer-visible, faster, and harder to accidentally bypass",
+      "Only when the table has fewer than 100 rows",
+      "Only for cross-database replication rules",
+      "Never—triggers are always faster than constraints"
+    ],
+    "correctIndex": 0,
+    "explanation": "Declarative constraints are understood by the query optimizer, self-documenting, and atomic; reserve triggers for cross-table or procedural invariants that SQL constraints cannot express."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What hazard arises from \"cascading\" or \"recursive\" triggers (for example, an UPDATE trigger on table A updating table B whose trigger updates table A)?",
+    "options": [
+      "Automatic conversion of B+ trees into hash indexes",
+      "Infinite trigger loops, hidden side effects, and hard-to-diagnose performance degradation or stack-depth errors",
+      "Immediate loss of ACID atomicity for single-row queries",
+      "Bypassing of foreign key constraints permanently"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unbounded mutual or self-triggering chains hit recursion limits or cause unexpected writes; RDBMSs enforce maximum nesting/recursion depths to prevent runaway execution."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What is the main trade-off of creating additional indexes on a database table?",
+    "options": [
+      "Reads become slower while writes become faster",
+      "Storage usage drops significantly",
+      "Read queries using the index get faster, while INSERT/UPDATE/DELETE operations incur extra overhead to maintain the index",
+      "Indexes prevent tables from using foreign keys"
+    ],
+    "correctIndex": 2,
+    "explanation": "Every write that modifies an indexed column must also update the corresponding index structure and consume extra disk space and buffer memory."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "How many clustered indexes can a single database table have?",
+    "options": [
+      "One per column",
+      "Up to five",
+      "Zero—only views can be clustered",
+      "At most one, because a clustered index determines the physical storage order of the table's rows"
+    ],
+    "correctIndex": 3,
+    "explanation": "Table rows can only be physically sorted on disk in one order at a time, so only one clustered index is possible; all other indexes are non-clustered (secondary)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which type of index is optimized for exact-match equality lookups (`=`) in O(1) average time but does NOT efficiently support range queries (`<`, `>`, `BETWEEN`)?",
+    "options": [
+      "Hash index",
+      "B+ tree index",
+      "B-tree index",
+      "R-tree spatial index"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hashing scatters adjacent keys uniformly across buckets, destroying sort order and preventing efficient range scans or ORDER BY acceleration."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What structural advantage does a B+ tree have over a classic B-tree for database range queries?",
+    "options": [
+      "B+ trees store data records in every internal node for faster splits",
+      "B+ trees store all data records (or row pointers) only in leaf nodes and link leaf nodes sequentially, enabling higher fanout and fast range scans",
+      "B+ trees are unbalanced trees that avoid page splits",
+      "B+ trees eliminate the need for disk blocks"
+    ],
+    "correctIndex": 1,
+    "explanation": "Excluding payload data from internal nodes maximizes branching factor (reducing tree height), and linked leaf pages turn range scans into sequential leaf traversal."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Suppose a table has a composite B+ tree index on `(last_name, first_name, birth_date)`. Which query can use this index effectively under the leftmost prefix rule?",
+    "options": [
+      "`WHERE first_name = 'Alice'`",
+      "`WHERE birth_date = '1990-01-01'`",
+      "`WHERE last_name = 'Patel' AND first_name = 'Ravi'`",
+      "`WHERE first_name = 'Ravi' AND birth_date = '1990-01-01'`"
+    ],
+    "correctIndex": 2,
+    "explanation": "A composite B+ tree sorts keys lexicographically starting from the leftmost column; skipping `last_name` prevents a direct range seek from the root."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What is a \"covering index\" (enabling an index-only scan)?",
+    "options": [
+      "An index that encrypts every row in the table",
+      "An index automatically created on every single column separately",
+      "An index spanning multiple databases simultaneously",
+      "An index that contains all columns needed to satisfy a query so the engine never needs to fetch the base table heap pages"
+    ],
+    "correctIndex": 3,
+    "explanation": "By including lookup keys plus projected columns (e.g., via `INCLUDE`), the database answers the query strictly from the index (and visibility map in MVCC)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What distinguishes a \"dense\" index from a \"sparse\" index?",
+    "options": [
+      "A dense index has an entry for every search key value in the file, whereas a sparse index stores entries only for some values (typically one per sorted data block)",
+      "A sparse index can only be used on unsorted heap files",
+      "A dense index works only on primary keys",
+      "A sparse index uses more disk space than a dense index"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sparse indexes are smaller and faster to update, but require the underlying data file to be physically sorted on the search key (clustering)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "For which type of column is a \"bitmap index\" (commonly used in data warehouses/OLAP) especially effective?",
+    "options": [
+      "High-cardinality unique UUID columns",
+      "Low-cardinality columns with few distinct values (such as `gender`, `region`, or `order_status`) on mostly read-heavy tables",
+      "Free-form JSON text blobs",
+      "Rapidly updated OLTP counter columns"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bitmap indexes represent each distinct value as a bit vector, allowing ultra-fast bitwise AND/OR/NOT filtering across multiple columns, though writes suffer lock contention."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What is a \"partial\" (or filtered) index in SQL databases like PostgreSQL and SQL Server?",
+    "options": [
+      "An index that only stores the first 3 characters of every string",
+      "An index split across half of a table's columns randomly",
+      "An index built only over the subset of rows satisfying a `WHERE` predicate (e.g., `WHERE status = 'pending'`)",
+      "An index corrupted by a power failure"
+    ],
+    "correctIndex": 2,
+    "explanation": "Partial indexes dramatically shrink index size and write overhead when queries frequently target a small hot subset of rows."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "A B+ tree has internal node fanout (order) `p = 200` and leaf nodes holding up to 100 entries each. Approximately how many leaf entries can a 3-level tree (root → internal → leaf) hold?",
+    "options": [
+      "20,000",
+      "200,000",
+      "2,000,000",
+      "4,000,000"
+    ],
+    "correctIndex": 3,
+    "explanation": "1 root points to up to 200 internal nodes, each pointing to up to 200 leaf nodes (40,000 leaves). At 100 entries per leaf, capacity is 40,000 × 100 = 4,000,000 entries."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "In Extendible Hashing, what triggers a \"directory doubling\" event?",
+    "options": [
+      "A bucket overflows when its local depth equals the global depth",
+      "A bucket becomes completely empty after a deletion",
+      "Any hash collision occurs even when the bucket has free space",
+      "The total number of records exceeds 1,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "If local depth < global depth, only the overflowing bucket splits and directory pointers are redirected. Only when local depth == global depth must the directory double and global depth increment."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Why does a query optimizer often choose a full Sequential (Table) Scan over an existing secondary B+ tree index when a predicate matches 40% of rows?",
+    "options": [
+      "B+ trees cannot handle predicates matching more than 10% of rows logically",
+      "Random disk I/O from jumping between index leaves and heap pages can cost more than a sequential scan of all table pages",
+      "Indexes are disabled whenever a table has over 10,000 rows",
+      "Sequential scans bypass WHERE filtering automatically"
+    ],
+    "correctIndex": 1,
+    "explanation": "Low selectivity means many heap pages would be visited repeatedly via random seeks; sequential scans read each page once with OS/buffer prefetching."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "In MySQL InnoDB, what does every secondary index leaf entry store alongside the indexed column value to locate the full row?",
+    "options": [
+      "A raw physical disk sector offset",
+      "A full copy of every column in the table",
+      "The row's clustered index key (primary key value)",
+      "A hash digest of the entire table"
+    ],
+    "correctIndex": 2,
+    "explanation": "InnoDB stores the primary key inside secondary index leaves, avoiding updating every secondary index on page moves but requiring a PK lookup if the query is not covered."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What is the purpose of configuring a B+ tree index `fill factor` below 100% (e.g., 70–80%)?",
+    "options": [
+      "To compress index keys using run-length encoding",
+      "To prevent duplicate values from being inserted",
+      "To keep internal nodes completely empty",
+      "To leave free space in leaf pages so future random inserts and updates trigger fewer costly page splits and reduce fragmentation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reserving slack space absorbs incoming writes smoothly within existing pages instead of splitting full pages and fragmenting leaf order."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What does First Normal Form (1NF) require for every attribute value in a relational table?",
+    "options": [
+      "Atomic (indivisible) values—no repeating groups, arrays, or nested tables inside a single cell",
+      "Every non-key column must be numeric",
+      "Zero NULL values anywhere in the table",
+      "No foreign keys referencing other tables"
+    ],
+    "correctIndex": 0,
+    "explanation": "1NF eliminates repeating groups and multi-valued cells so each column holds a single atomic value from its domain."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which anomaly occurs when you CANNOT record information about a new department until at least one employee is assigned to it in an unnormalized combined table?",
+    "options": [
+      "Update anomaly",
+      "Insertion anomaly",
+      "Deletion anomaly",
+      "Phantom anomaly"
+    ],
+    "correctIndex": 1,
+    "explanation": "Insertion anomalies happen when unrelated entity facts share a table whose primary key requires missing data before a row can be inserted."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which anomaly occurs when deleting the last employee of a department unintentionally erases the department's name and budget too?",
+    "options": [
+      "Insertion anomaly",
+      "Update anomaly",
+      "Deletion anomaly",
+      "Dirty read anomaly"
+    ],
+    "correctIndex": 2,
+    "explanation": "Deletion anomalies arise when removing one fact destroys other independent facts bundled into the same unnormalized row."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Which three inference rules constitute Armstrong's Axioms for functional dependencies?",
+    "options": [
+      "Commutativity, Associativity, Distributivity",
+      "Atomicity, Consistency, Durability",
+      "Union, Decomposition, Pseudotransitivity",
+      "Reflexivity, Augmentation, Transitivity"
+    ],
+    "correctIndex": 3,
+    "explanation": "Armstrong's axioms (Reflexivity, Augmentation, Transitivity) are sound and complete—all valid FDs (including Union, Decomposition, and Pseudotransitivity) derive from them."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What is the exact formal condition for a relation R to be in Boyce-Codd Normal Form (BCNF)?",
+    "options": [
+      "For every non-trivial functional dependency X → Y holding in R, X must be a superkey of R",
+      "Every non-prime attribute must depend on at least one candidate key",
+      "No two attributes may share the same data type",
+      "Every table must have a single-column surrogate key"
+    ],
+    "correctIndex": 0,
+    "explanation": "BCNF eliminates all FD-based redundancy by requiring every determinant of a non-trivial FD to be a superkey (stricter than 3NF, which also permits Y to be prime)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What property does a relation in Third Normal Form (3NF) permit that Boyce-Codd Normal Form (BCNF) forbids?",
+    "options": [
+      "Partial dependency of a non-prime attribute on part of a composite key",
+      "A non-trivial FD X → A where X is NOT a superkey, provided A is a prime attribute",
+      "Repeating comma-separated lists in a single column",
+      "Transitive dependency from a key to a non-prime attribute"
+    ],
+    "correctIndex": 1,
+    "explanation": "3NF allows X → A when A is part of some candidate key (prime); BCNF forbids even that exception, eliminating remaining redundancy at the possible cost of dependency preservation."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "When decomposing relation R into R1 and R2, what is the sufficient and necessary condition for the decomposition to be a \"lossless-join\" decomposition (under FDs)?",
+    "options": [
+      "R1 and R2 must share no common attributes",
+      "R1 and R2 must have the exact same number of columns",
+      "The common attributes (R1 ∩ R2) must form a superkey of at least R1 or R2",
+      "Both R1 and R2 must be in BCNF"
+    ],
+    "correctIndex": 2,
+    "explanation": "If R1 ∩ R2 functionally determines all attributes of R1 or all attributes of R2, joining R1 ⋈ R2 reconstructs exactly R without spurious tuples."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Which type of dependency does Fourth Normal Form (4NF) eliminate (when not implied by a superkey)?",
+    "options": [
+      "Partial functional dependency",
+      "Transitive functional dependency",
+      "Cyclic join dependency",
+      "Non-trivial multivalued dependency (MVD)"
+    ],
+    "correctIndex": 3,
+    "explanation": "4NF removes independent multi-valued facts stored together (e.g., an employee's skills AND languages in one table causing Cartesian-product redundancy), denoted X ↠ Y."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "In which scenario is controlled \"denormalization\" intentionally applied in production databases?",
+    "options": [
+      "Read-heavy analytics/OLAP or hot-path queries where eliminating expensive multi-table joins outweighs extra storage and update-sync overhead",
+      "To enforce strict foreign key constraints automatically",
+      "Whenever a table has more than 3 columns",
+      "To eliminate the need for backups"
+    ],
+    "correctIndex": 0,
+    "explanation": "Denormalization duplicates selected data (e.g., star schemas or cached counters) to speed up reads, at the cost of extra write maintenance and update-anomaly risk."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Which major theorem compares 3NF and BCNF decomposition guarantees for ANY given relational schema and FD set?",
+    "options": [
+      "BCNF always preserves both lossless join and all dependencies, while 3NF may lose lossless join",
+      "3NF always admits a lossless-join AND dependency-preserving decomposition; BCNF always admits a lossless-join decomposition but may NOT preserve all dependencies",
+      "Neither 3NF nor BCNF guarantees lossless-join decomposition",
+      "BCNF is strictly weaker than 3NF and allows partial dependencies"
+    ],
+    "correctIndex": 1,
+    "explanation": "The classic example `R(City, Street, Zip)` with `{Zip → City, (City, Street) → Zip}` is in 3NF (since City is prime) but not BCNF; decomposing to BCNF breaks `(City, Street) → Zip` across tables."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "For relation `R(A, B, C)` with FDs `{AB → C, C → B}`, which is the HIGHEST normal form satisfied by R?",
+    "options": [
+      "1NF only",
+      "2NF only",
+      "3NF (not BCNF)",
+      "BCNF"
+    ],
+    "correctIndex": 2,
+    "explanation": "Candidate keys are `{AB}` and `{AC}`, so all attributes A, B, C are prime. There are no non-prime attributes, satisfying 3NF; however, in `C → B`, `C` is not a superkey, violating BCNF."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Fifth Normal Form (5NF), also known as Project-Join Normal Form (PJNF), eliminates redundancy caused by which type of dependency?",
+    "options": [
+      "Partial dependencies",
+      "Transitive dependencies",
+      "Trivial functional dependencies",
+      "Non-trivial join dependencies (JD) not implied by candidate keys"
+    ],
+    "correctIndex": 3,
+    "explanation": "A relation is in 5NF when it cannot be losslessly decomposed into three or more smaller projections without a constraint implied by candidate keys—classic ternary supplier-part-project cycles."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What is a \"canonical cover\" (minimal cover) `F_c` of a functional dependency set `F`?",
+    "options": [
+      "An equivalent FD set with singleton right-hand sides, no extraneous attributes on the left, and no redundant dependencies",
+      "The set of all possible FDs implied by F (its full closure F+)",
+      "The subset of FDs involving only primary keys",
+      "A single FD joining every column together"
+    ],
+    "correctIndex": 0,
+    "explanation": "Canonical cover is used in Bernstein's 3NF synthesis algorithm to produce minimal, dependency-preserving, lossless 3NF schemas."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Why is every binary relation `R(A, B)` (only two attributes) automatically guaranteed to be in BCNF (and even 4NF)?",
+    "options": [
+      "Because binary tables cannot have primary keys",
+      "Because any non-trivial FD must be `A → B` or `B → A`, making the determinant a candidate key (superkey)",
+      "Because SQL automatically drops duplicate columns",
+      "Because binary relations cannot contain NULL values"
+    ],
+    "correctIndex": 1,
+    "explanation": "With just two attributes, no partial, transitive, or non-trivial MVD can exist; every non-trivial determinant is necessarily a superkey."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Which FD anomaly check determines if attribute `X` is \"extraneous\" in the left-hand side of FD `XY → Z` within set `F`?",
+    "options": [
+      "Check whether Z appears in Y",
+      "Check whether X is NULL in any row",
+      "Check whether `Y → Z` can be logically derived from F (equivalently, whether Z is in `{Y}+` under F)",
+      "Check whether XY contains a foreign key"
+    ],
+    "correctIndex": 2,
+    "explanation": "If `{Y}+` under F already contains Z, then X is unnecessary on the LHS and can be dropped without changing the closure of F."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Which strict containment hierarchy accurately orders normal forms from weakest to strongest?",
+    "options": [
+      "1NF ⊂ 2NF ⊂ 3NF ⊂ BCNF ⊂ 4NF ⊂ 5NF (meaning every 1NF schema is in 5NF)",
+      "1NF ⊂ 2NF ⊂ BCNF ⊂ 3NF ⊂ 4NF ⊂ 5NF",
+      "1NF ⊂ 3NF ⊂ 2NF ⊂ BCNF ⊂ 5NF ⊂ 4NF",
+      "Every 5NF schema is in 4NF, which is in BCNF, which is in 3NF, which is in 2NF, which is in 1NF"
+    ],
+    "correctIndex": 3,
+    "explanation": "As constraints tighten, the set of valid schemas shrinks: 5NF ⊆ 4NF ⊆ BCNF ⊆ 3NF ⊆ 2NF ⊆ 1NF."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "In the ACID properties, what does \"Consistency\" guarantee?",
+    "options": [
+      "Each transaction transforms the database from one valid state satisfying all integrity constraints to another valid state",
+      "Every replica returns the exact same value at the exact same nanosecond",
+      "All queries run faster than 10 milliseconds",
+      "Disk sectors are written in alphabetical order"
+    ],
+    "correctIndex": 0,
+    "explanation": "ACID consistency preserves database invariants (keys, CHECK, foreign keys, application rules) across commits; distributed CAP consistency means linearizability."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What does \"Isolation\" mean in ACID transactions?",
+    "options": [
+      "Each table must reside on its own physical server",
+      "Concurrent transactions execute so that intermediate uncommitted effects are hidden, appearing as if run serially",
+      "Only one user can connect to the database per day",
+      "Backups are isolated in a separate cloud region"
+    ],
+    "correctIndex": 1,
+    "explanation": "Isolation prevents concurrent transactions from corrupting each other's view of data; SQL offers configurable isolation levels trading safety for concurrency."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which transaction state occurs immediately after the final statement of a transaction executes, before changes are safely flushed to disk?",
+    "options": [
+      "Active",
+      "Aborted",
+      "Partially committed",
+      "Terminated"
+    ],
+    "correctIndex": 2,
+    "explanation": "A transaction moves Active → Partially Committed once its last operation finishes; only after commit logs are flushed durably does it reach Committed."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which concurrency anomaly happens when Transaction T1 reads a row twice and gets two DIFFERENT values because T2 updated and committed that row in between?",
+    "options": [
+      "Dirty read",
+      "Lost update",
+      "Write skew",
+      "Non-repeatable (fuzzy) read"
+    ],
+    "correctIndex": 3,
+    "explanation": "A non-repeatable read involves reading an already-committed row whose value changes mid-transaction due to another committed UPDATE/DELETE."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What is a \"phantom read\" anomaly?",
+    "options": [
+      "T1 re-executes a range query (e.g., `WHERE salary > 50000`) and sees newly inserted or deleted matching rows committed by T2",
+      "T1 reads uncommitted changes from T2 that later roll back",
+      "Two transactions update the exact same disk block simultaneously causing corruption",
+      "A query returns cached data from a dropped view"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike non-repeatable reads (modified existing rows), phantoms involve entire rows appearing or disappearing from a repeated predicate query."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Which concurrency anomaly is prevented by `READ COMMITTED` compared to `READ UNCOMMITTED`?",
+    "options": [
+      "Phantom reads",
+      "Dirty reads",
+      "Non-repeatable reads",
+      "Write skew"
+    ],
+    "correctIndex": 1,
+    "explanation": "READ COMMITTED ensures transactions only see committed data (eliminating dirty reads), though non-repeatable reads and phantoms remain possible under standard SQL rules."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What is the \"lost update\" anomaly?",
+    "options": [
+      "A crash deletes the backup tape before midnight",
+      "A query omits a WHERE clause and updates all rows",
+      "T1 and T2 both read the same initial value, compute updates independently, and T2's write silently overwrites T1's committed update",
+      "A foreign key cascade deletes a parent row"
+    ],
+    "correctIndex": 2,
+    "explanation": "Classic lost update occurs in read-modify-write cycles (e.g., incrementing a counter without `UPDATE ... SET x = x + 1` or locking)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Which famous anomaly can still occur under Snapshot Isolation (and PostgreSQL's `REPEATABLE READ`) even though dirty reads, non-repeatable reads, and phantoms are prevented?",
+    "options": [
+      "Dirty read",
+      "Non-repeatable read",
+      "Cascade abort",
+      "Write skew"
+    ],
+    "correctIndex": 3,
+    "explanation": "In write skew, two transactions read overlapping snapshots and concurrently modify DISJOINT rows (e.g., two doctors both going off-call when at least one must remain), violating an invariant. Serializable Snapshot Isolation (SSI) detects this."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Under the ANSI SQL-92 standard, which isolation level explicitly permits dirty reads?",
+    "options": [
+      "READ UNCOMMITTED",
+      "READ COMMITTED",
+      "REPEATABLE READ",
+      "SERIALIZABLE"
+    ],
+    "correctIndex": 0,
+    "explanation": "ANSI SQL-92 allows dirty reads only at READ UNCOMMITTED. (Note: PostgreSQL treats READ UNCOMMITTED as READ COMMITTED internally.)"
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "When do two operations from DIFFERENT transactions \"conflict\" in schedule analysis?",
+    "options": [
+      "Whenever both operations read the same data item",
+      "When they access the same data item and at least one of them is a WRITE",
+      "Whenever they access different tables simultaneously",
+      "Whenever both transactions execute on the same CPU core"
+    ],
+    "correctIndex": 1,
+    "explanation": "Read-Read commutes; the three conflicting pairs on the same item are Read-Write, Write-Read, and Write-Write, because swapping their order can alter outcomes."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "How do you test whether a concurrent schedule S is \"conflict serializable\"?",
+    "options": [
+      "Verify that every transaction writes only once",
+      "Check whether all transactions begin in alphabetical order",
+      "Build the precedence (serialization) graph of conflicting operations and check that it contains NO cycles (it is a DAG)",
+      "Verify that no transaction contains a DELETE statement"
+    ],
+    "correctIndex": 2,
+    "explanation": "A schedule is conflict serializable if and only if its precedence graph is acyclic; any topological sort yields an equivalent serial schedule."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What defines a \"recoverable\" schedule?",
+    "options": [
+      "Every transaction commits before any other transaction begins",
+      "Every transaction releases locks before writing",
+      "The precedence graph contains at least one cycle",
+      "If transaction T2 reads a data item written by T1, then T1 must commit before T2 commits"
+    ],
+    "correctIndex": 3,
+    "explanation": "Recoverability guarantees that once a transaction commits, it will never have to be rolled back due to reading uncommitted data from an aborted transaction (preserving durability)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What defines a \"cascadeless\" (ACA — Avoids Cascading Aborts) schedule?",
+    "options": [
+      "Transactions are allowed to read only data items written by already-COMMITTED transactions",
+      "Transactions can overwrite uncommitted writes from other transactions",
+      "Transactions never fail or abort",
+      "Transactions hold no shared locks"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because no transaction reads uncommitted data, aborting T1 never forces dependent transactions to abort in a chain reaction."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Which extra constraint distinguishes a \"strict\" schedule from a merely \"cascadeless\" schedule?",
+    "options": [
+      "A strict schedule forbids parallel execution entirely",
+      "In a strict schedule, a transaction may neither READ nor OVERWRITE (write) a data item until the transaction that last wrote it has committed or aborted",
+      "A strict schedule allows blind writes without locking",
+      "A strict schedule requires all reads to occur before all writes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Disallowing overwrites of uncommitted writes makes undo recovery trivial—just restore the item's before-image without clobbering another transaction's changes."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What is the exact containment relationship among Strict, Cascadeless (ACA), and Recoverable schedules?",
+    "options": [
+      "Recoverable ⊂ Cascadeless ⊂ Strict",
+      "Cascadeless ⊂ Strict ⊂ Recoverable",
+      "Strict ⊂ Cascadeless ⊂ Recoverable",
+      "Strict, Cascadeless, and Recoverable are mutually disjoint"
+    ],
+    "correctIndex": 2,
+    "explanation": "Every strict schedule is cascadeless, and every cascadeless schedule is recoverable, making strict the strongest (and safest) recoverability guarantee."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "When can a schedule be \"view serializable\" WITHOUT being \"conflict serializable\"?",
+    "options": [
+      "When it has no write operations at all",
+      "When every transaction reads the same item once",
+      "When the schedule contains an abort",
+      "When it contains \"blind writes\" (a transaction writes an item without reading it first)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Every conflict-serializable schedule is view serializable; the reverse can fail only when blind writes create cycles in the precedence graph that still preserve initial reads, reads-from, and final writes."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What is the computational complexity of deciding whether an arbitrary schedule is view serializable (in general, with blind writes)?",
+    "options": [
+      "NP-complete",
+      "O(1) constant time",
+      "O(n log n)",
+      "O(n + e) linear time using DFS"
+    ],
+    "correctIndex": 0,
+    "explanation": "While conflict serializability is easily checked in polynomial time via cycle detection, general view serializability testing is NP-complete, so DBMSs enforce conflict serializability."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Consider the schedule `R1(A), W2(A), W1(A), W3(A)`. Assuming T1, T2, T3 commit, is it conflict serializable?",
+    "options": [
+      "Yes—equivalent to T1 → T2 → T3",
+      "No—the precedence graph has a cycle between T1 and T2 (R1→W2 gives T1→T2, W2→W1 gives T2→T1)",
+      "Yes—equivalent to T2 → T1 → T3",
+      "Cannot be determined without knowing the value of A"
+    ],
+    "correctIndex": 1,
+    "explanation": "There is a bidirectional cycle T1 ↔ T2, so it is NOT conflict serializable. (However, because W2 and W3 are blind writes and W3 overwrites A last, it IS view serializable to T1→T2→T3!)"
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "In standard lock-based concurrency control, which two lock requests are COMPATIBLE on the same data item simultaneously?",
+    "options": [
+      "Exclusive (X) and Shared (S)",
+      "Exclusive (X) and Exclusive (X)",
+      "Shared (S) and Shared (S)",
+      "Exclusive (X) and Intention Exclusive (IX)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Multiple transactions may safely hold Shared (read) locks together, whereas an Exclusive (write) lock conflicts with both S and X locks."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What are the two phases of Basic Two-Phase Locking (2PL)?",
+    "options": [
+      "Parse phase and Execute phase",
+      "Read phase and Validate phase",
+      "Log phase and Flush phase",
+      "Growing phase (locks acquired, none released) and Shrinking phase (locks released, none acquired)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Once a transaction releases its first lock in 2PL, it enters the shrinking phase and may never acquire another lock, guaranteeing conflict serializability."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What key limitation does Basic 2PL fail to prevent?",
+    "options": [
+      "Deadlocks (and cascading aborts)",
+      "Non-conflict-serializable schedules",
+      "Dirty page flushing",
+      "Disk fragmentation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Basic 2PL guarantees conflict serializability, yet transactions waiting for each other's locks can deadlock, and early lock releases can cause cascading aborts."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "How does Rigorous 2PL differ from Strict 2PL?",
+    "options": [
+      "Rigorous 2PL releases all locks before executing any writes",
+      "Strict 2PL holds exclusive (X) locks until commit/abort; Rigorous 2PL holds BOTH shared (S) and exclusive (X) locks until commit/abort",
+      "Strict 2PL is deadlock-free while Rigorous 2PL is not",
+      "Rigorous 2PL allows reading uncommitted rows"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rigorous 2PL simplifies lock managers (no shrinking phase before commit/abort) and guarantees the commit order matches the serialization order."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "How does Conservative (Static) 2PL prevent deadlocks?",
+    "options": [
+      "By aborting every transaction lasting over 10 milliseconds",
+      "By banning all write operations",
+      "By requiring each transaction to pre-declare and acquire ALL locks it will need before starting execution",
+      "By replacing locks with hash indexes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pre-locking eliminates the \"hold and wait\" condition for deadlock, though it is often impractical when lock sets depend on data read dynamically."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What is the primary concurrency benefit of Multi-Version Concurrency Control (MVCC), used by PostgreSQL, InnoDB, and Oracle?",
+    "options": [
+      "Transactions never need disk storage",
+      "Two writers updating the exact same row never conflict",
+      "Indexes no longer need maintenance on INSERT",
+      "Readers do not block writers, and writers do not block readers, because readers inspect a consistent older row version snapshot"
+    ],
+    "correctIndex": 3,
+    "explanation": "MVCC retains multiple row versions tagged with transaction metadata so read queries never wait on write locks or acquire S locks on rows."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "In deadlock prevention using transaction timestamps, how do \"Wait-Die\" and \"Wound-Wait\" treat an older transaction T_old requesting a lock held by a younger transaction T_young?",
+    "options": [
+      "In Wait-Die, T_old waits; in Wound-Wait, T_old wounds (preempts/aborts) T_young",
+      "In Wait-Die, T_old aborts; in Wound-Wait, T_old waits",
+      "In both schemes, T_old always aborts immediately",
+      "In both schemes, both transactions wait indefinitely"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wait-Die is non-preemptive (old waits, young dies). Wound-Wait is preemptive (old wounds/aborts young, young waits). Both prevent cycles and avoid starvation by keeping original timestamps on restart."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What data structure does a DBMS deadlock detector inspect to find deadlocks among waiting transactions?",
+    "options": [
+      "B+ tree",
+      "Wait-for graph (directed graph checked for cycles)",
+      "Hash table",
+      "Bloom filter"
+    ],
+    "correctIndex": 1,
+    "explanation": "An edge T1 → T2 means T1 waits for a lock held by T2; a cycle indicates deadlock, resolved by aborting a chosen victim transaction."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "In multiple-granularity locking (table → page → row), what is the purpose of an Intention Exclusive (`IX`) lock on a table?",
+    "options": [
+      "It locks the entire table exclusively so no other transaction can read any row",
+      "It grants read-only access to the table's schema",
+      "It signals that the transaction intends to acquire exclusive locks on lower-level nodes (pages/rows) inside that table, enabling fast conflict checks without scanning every row lock",
+      "It disables MVCC temporarily"
+    ],
+    "correctIndex": 2,
+    "explanation": "Intention locks (IS, IX, SIX) placed from root downward allow a transaction requesting a table-level S or X lock to detect row-level conflicts immediately at the table level."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What does the \"Thomas Write Rule\" allow in timestamp-ordering protocols?",
+    "options": [
+      "Rolling back transactions even after they commit",
+      "Allowing two older transactions to deadlock safely",
+      "Converting all writes into reads during peak traffic",
+      "Ignoring an obsolete write whose timestamp is older than the item's current write timestamp `W-TS(X)`, instead of aborting the transaction"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because a newer transaction has already overwritten the value, silently ignoring the stale write preserves view serializability while reducing unnecessary aborts."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "Why does PostgreSQL's MVCC require background `VACUUM` processing?",
+    "options": [
+      "To reclaim dead tuple versions no longer visible to any active snapshot and prevent transaction ID (XID) wraparound",
+      "To re-sort all heap tables alphabetically every night",
+      "To drop unused foreign keys automatically",
+      "To delete committed rows older than 7 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because UPDATE and DELETE create new row versions or mark old ones dead instead of overwriting in place, VACUUM cleans up obsolete versions and freezes old XIDs."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What are the three execution phases of Optimistic Concurrency Control (OCC)?",
+    "options": [
+      "Acquire, Execute, Release",
+      "Read (buffer writes privately), Validation (check for conflicts), Write (apply if valid, else abort)",
+      "Analysis, Redo, Undo",
+      "Parse, Optimize, Materialize"
+    ],
+    "correctIndex": 1,
+    "explanation": "OCC avoids locking overhead during execution, assuming conflicts are rare; at commit time it validates serializability before publishing buffered writes."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What does the Write-Ahead Logging (WAL) rule mandate before a modified (dirty) data page can be written to disk?",
+    "options": [
+      "The entire database must be backed up to tape",
+      "All active transactions must commit first",
+      "The corresponding log record describing the change must first be flushed to stable storage",
+      "All secondary indexes must be dropped"
+    ],
+    "correctIndex": 2,
+    "explanation": "Writing the log before dirty pages guarantees that after a crash the DBMS always has the undo/redo records needed to restore atomicity and durability."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Under buffer pool management policies, which combination requires BOTH `UNDO` AND `REDO` during crash recovery (the standard approach in modern RDBMS like ARIES)?",
+    "options": [
+      "NO-STEAL and FORCE",
+      "STEAL and FORCE",
+      "NO-STEAL and NO-FORCE",
+      "STEAL and NO-FORCE"
+    ],
+    "correctIndex": 3,
+    "explanation": "STEAL lets uncommitted dirty pages hit disk (requiring UNDO on crash), while NO-FORCE avoids flushing all pages at commit (requiring REDO for committed changes)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Why is a `FORCE` buffer policy rarely used in high-throughput OLTP databases?",
+    "options": [
+      "Flushing every modified data page randomly to disk on every commit causes heavy I/O latency",
+      "It prevents transactions from ever rolling back",
+      "It disables all secondary indexes",
+      "It loses durability after power failures"
+    ],
+    "correctIndex": 0,
+    "explanation": "NO-FORCE flushes only small sequential WAL records on commit, letting large dirty data pages flush lazily and sequentially in the background."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "In crash recovery, what is the purpose of a \"checkpoint\"?",
+    "options": [
+      "To convert a relational table into JSON",
+      "To record a recovery starting point in the log so recovery does not have to replay the entire log from the beginning of time",
+      "To encrypt database user passwords",
+      "To reset all primary key counters to 1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Checkpointing flushes or tracks dirty pages and active transactions, bounding the amount of log scanned during crash recovery."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What is the key advantage of \"fuzzy checkpointing\" over a stop-the-world sharp checkpoint?",
+    "options": [
+      "It skips recording log sequence numbers entirely",
+      "It ignores all uncommitted transactions permanently",
+      "It lets normal transaction processing continue concurrently while writing checkpoint state (transaction table and dirty page table)",
+      "It deletes the WAL immediately after starting"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fuzzy checkpoints avoid stalling live traffic while flushing dirty pages, logging active metadata that ARIES uses to reconstruct state."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What are the three recovery phases of the ARIES algorithm, in exact execution order?",
+    "options": [
+      "Undo → Redo → Analysis",
+      "Redo → Analysis → Undo",
+      "Checkpoint → Flush → Commit",
+      "Analysis → Redo → Undo"
+    ],
+    "correctIndex": 3,
+    "explanation": "ARIES first scans forward (Analysis) to rebuild dirty page and active transaction tables, replays all logged history forward (Redo, \"repeating history\"), then rolls back loser transactions backward (Undo)."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "In ARIES, why does the Undo phase write Compensation Log Records (CLRs) containing an `undoNextLSN` pointer?",
+    "options": [
+      "To ensure that if the system crashes again during recovery, already-undone steps are never undone twice and recovery makes forward progress",
+      "To compress the transaction table",
+      "To skip the Redo phase on future crashes",
+      "To promote loser transactions into committed transactions"
+    ],
+    "correctIndex": 0,
+    "explanation": "CLRs log each undo action as a redo-only record with `undoNextLSN` jumping directly past the undone record, making crash recovery during recovery idempotent."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "During ARIES's Redo phase, when does the engine skip reapplying a logged update to a data page?",
+    "options": [
+      "Whenever the page belongs to a committed transaction",
+      "When the page's on-disk `pageLSN` is already greater than or equal to the log record's LSN (indicating the update is already present on disk)",
+      "Whenever the log record contains a DELETE",
+      "When the database uses SSD storage"
+    ],
+    "correctIndex": 1,
+    "explanation": "Comparing `pageLSN >= record.LSN` (and checking the dirty page table) ensures idempotent redo and avoids unnecessary page writes."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What does \"repeating history\" mean in the ARIES recovery algorithm?",
+    "options": [
+      "Re-running all SELECT queries from the past 24 hours",
+      "Restoring two identical backups in a row",
+      "During Redo, ARIES replays logged changes from BOTH winning (committed) AND losing (uncommitted) transactions to reach the exact pre-crash state before Undo rolls back losers",
+      "Converting MVCC rows back to 1NF"
+    ],
+    "correctIndex": 2,
+    "explanation": "Repeating history faithfully restores the physical database state at crash time (including prior CLRs), which greatly simplifies subsequent logical/physical Undo."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which NoSQL database category stores data primarily as flexible, self-describing JSON/BSON documents (e.g., MongoDB)?",
+    "options": [
+      "Column-family store",
+      "Graph database",
+      "Key-value store",
+      "Document database"
+    ],
+    "correctIndex": 3,
+    "explanation": "Document databases store semi-structured nested documents organized into collections, allowing heterogeneous schemas per record."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "Which NoSQL database type models entities as nodes and relationships as edges, excelling at multi-hop traversals like social networks and fraud detection (e.g., Neo4j)?",
+    "options": [
+      "Graph database",
+      "Key-value store",
+      "Wide-column store",
+      "Time-series database"
+    ],
+    "correctIndex": 0,
+    "explanation": "Graph databases provide index-free adjacency so traversing relationships stays fast regardless of total graph size."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What does the acronym BASE stand for in distributed NoSQL databases (contrasted with ACID)?",
+    "options": [
+      "Binary, Atomic, Serial, Encrypted",
+      "Basically Available, Soft state, Eventual consistency",
+      "Balanced, Asynchronous, Sharded, Elastic",
+      "Buffered, Consistent, Durable, Exact"
+    ],
+    "correctIndex": 1,
+    "explanation": "BASE embraces high availability and partition tolerance by allowing replicas to converge asynchronously rather than enforcing strict immediate consistency."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "easy",
+    "questionText": "What is horizontal scaling (\"sharding\") in a distributed database?",
+    "options": [
+      "Adding more CPU and RAM to a single database server",
+      "Creating more indexes on the same table",
+      "Partitioning a table's rows across multiple independent database nodes so each node stores and serves a subset of the data",
+      "Compressing old columns using dictionary encoding"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sharding distributes both storage and write/read throughput horizontally across nodes, unlike vertical scaling which hits single-machine hardware limits."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "In a Dynamo-style leaderless replicated store with `N` replicas, write quorum `W`, and read quorum `R`, which inequality guarantees that every read sees at least one replica holding the latest write (strong quorum overlap)?",
+    "options": [
+      "`R + W < N`",
+      "`R × W = N`",
+      "`W = 1` and `R = 1`",
+      "`R + W > N`"
+    ],
+    "correctIndex": 3,
+    "explanation": "By the pigeonhole principle, if R + W > N, the read set and write set must overlap by at least one replica carrying the newest version."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "Why do distributed caches and NoSQL systems (like Cassandra and DynamoDB) use \"consistent hashing\" instead of `hash(key) % N`?",
+    "options": [
+      "Consistent hashing minimizes key reshuffling (only ~K/N keys move) when a node is added or removed, instead of remapping nearly all keys",
+      "Consistent hashing prevents any two keys from ever hitting the same node",
+      "Consistent hashing encrypts keys with SHA-512 automatically",
+      "Consistent hashing eliminates network latency between regions"
+    ],
+    "correctIndex": 0,
+    "explanation": "Placing nodes and keys on a hash ring (often with virtual nodes for balance) ensures cluster resizing affects only adjacent ring segments."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "medium",
+    "questionText": "What happens in a CP (Consistency + Partition Tolerance) system during a network partition?",
+    "options": [
+      "Both sides accept all writes and silently diverge forever",
+      "The minority/unreachable side rejects or blocks requests to avoid serving stale or conflicting data",
+      "All indexes are automatically dropped",
+      "Data is broadcast using UDP multicast"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under partition, a CP system sacrifices availability on the isolated side to preserve linearizable consistency, whereas an AP system stays available and reconciles later."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "How does the PACELC theorem extend the CAP theorem for distributed data stores?",
+    "options": [
+      "It replaces Consistency with Encryption and adds Logging",
+      "It states that distributed databases can never support SQL joins",
+      "It notes that during a Partition (P) you choose Availability (A) vs Consistency (C); Else (E, normal operation) you trade off Latency (L) vs Consistency (C)",
+      "It proves that eventual consistency is impossible without atomic clocks"
+    ],
+    "correctIndex": 2,
+    "explanation": "PACELC captures real-world behavior even without partitions: coordinating strongly consistent replication adds network round-trip latency even when the network is healthy."
+  },
+  {
+    "topicId": "cs-dbms-sql",
+    "difficulty": "hard",
+    "questionText": "What is the well-known flaw of the classic Two-Phase Commit (2PC) protocol for distributed transactions?",
+    "options": [
+      "It cannot commit transactions involving more than 2 rows",
+      "It allows participants to ignore PREPARE votes silently",
+      "It skips durability on participant nodes",
+      "It is a blocking protocol—if the coordinator crashes after participants vote YES, participants must hold locks and wait indefinitely until the coordinator recovers"
+    ],
+    "correctIndex": 3,
+    "explanation": "Participants that promised YES cannot unilaterally decide to commit or abort without knowing the coordinator's global decision, causing indefinite lock holding during coordinator failure."
+  }
+]

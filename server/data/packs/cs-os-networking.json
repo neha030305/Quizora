@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "In the five-state process model, which event transitions a process directly from the Running state to the Waiting (Blocked) state?",
+    "options": [
+      "Requesting an I/O operation such as reading from disk",
+      "Expiring its allocated CPU time quantum",
+      "Being created by a parent process",
+      "Receiving a higher-priority process in the ready queue"
+    ],
+    "correctIndex": 0,
+    "explanation": "A running process moves to Waiting/Blocked when it must wait for an external event like I/O completion or a lock. Preemption or quantum expiry moves it to Ready instead."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What is the PID (Process ID) assigned to the first user-space process (`init` or `systemd`) launched by the Linux kernel at boot?",
+    "options": [
+      "0",
+      "1",
+      "100",
+      "1024"
+    ],
+    "correctIndex": 1,
+    "explanation": "PID 1 is the ancestor of all other user-space processes on Linux and adopts orphaned processes whose parents exit early."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which region of a process's virtual address space stores memory dynamically allocated at runtime via `malloc()` or `new`?",
+    "options": [
+      "Text (code) segment",
+      "Data segment",
+      "Heap",
+      "Interrupt vector table"
+    ],
+    "correctIndex": 2,
+    "explanation": "The heap grows dynamically during execution to hold runtime allocations, whereas the text segment holds machine code and the stack holds function call frames."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "In Unix/Linux operating systems, what is an \"orphan process\"?",
+    "options": [
+      "A process consuming zero bytes of RAM",
+      "A process stuck permanently waiting for a keyboard key",
+      "A kernel thread that never executes user code",
+      "A running child process whose parent process has already terminated"
+    ],
+    "correctIndex": 3,
+    "explanation": "When a parent exits before its child, the OS reparents the orphan child to PID 1 (or a subreaper) so its exit status can eventually be reaped."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which of the following is an indirect performance cost of a full process context switch?",
+    "options": [
+      "Cold CPU caches and TLB invalidations causing extra misses after switching",
+      "Recompiling the process's executable binary from source",
+      "Re-formatting the swap partition on disk",
+      "Assigning a brand-new MAC address to the network interface"
+    ],
+    "correctIndex": 0,
+    "explanation": "Beyond the direct cost of saving and restoring registers in the PCB, switching address spaces degrades locality by flushing or polluting CPU caches and TLB entries."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "In Unix/Linux, what does calling `exec()` do to the calling process?",
+    "options": [
+      "Spawns a second duplicate process with a new PID",
+      "Replaces the current process's memory image with a new program while keeping the same PID",
+      "Suspends the process until a signal arrives",
+      "Deletes the executable file from disk after loading"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike `fork()`, `exec()` does not create a new process; it overlays the caller's code, data, heap, and stack with the specified executable while preserving its PID."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which Inter-Process Communication (IPC) mechanism is generally fastest for exchanging large volumes of data between processes on the same machine?",
+    "options": [
+      "Anonymous pipes",
+      "Message queues",
+      "Shared memory",
+      "TCP loopback sockets"
+    ],
+    "correctIndex": 2,
+    "explanation": "Shared memory maps the same physical pages into multiple address spaces, allowing processes to read and write directly without copying data through the kernel on every transfer."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "How does a named pipe (FIFO) differ from an anonymous pipe in Unix/Linux?",
+    "options": [
+      "A named pipe only works over Ethernet",
+      "A named pipe encrypts data with AES automatically",
+      "A named pipe allows bidirectional full-duplex writes without blocking",
+      "A named pipe has a filesystem path so unrelated processes can communicate"
+    ],
+    "correctIndex": 3,
+    "explanation": "Anonymous pipes exist only in memory for related processes (such as parent and child), whereas a FIFO created with `mkfifo` appears in the directory tree for any authorized process to open."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What is the primary purpose of the `wait()` or `waitpid()` system call in Unix/Linux?",
+    "options": [
+      "Reap a terminated child process's exit status and remove its zombie entry",
+      "Pause the entire OS kernel for a fixed number of seconds",
+      "Lock a shared file against concurrent writes",
+      "Flush dirty pages from RAM to the SSD"
+    ],
+    "correctIndex": 0,
+    "explanation": "A parent calls `wait()`/`waitpid()` to collect its child's termination status, allowing the kernel to free the child's remaining process table entry."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Which transition moves a process directly from the Running state to the Ready state without passing through Waiting?",
+    "options": [
+      "Calling `exit()` normally",
+      "Preemption by the scheduler due to timer interrupt or higher-priority arrival",
+      "Executing a blocking disk read syscall",
+      "Waiting on an unavailable mutex lock"
+    ],
+    "correctIndex": 1,
+    "explanation": "A preempted process is still runnable—it only lost the CPU temporarily—so the OS returns it straight to the Ready queue."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Which section of a compiled Unix/Linux executable layout holds uninitialized global and static variables that the OS zero-fills at program load time?",
+    "options": [
+      "`.text` segment",
+      "`.rodata` segment",
+      "`.bss` segment",
+      "Call stack"
+    ],
+    "correctIndex": 2,
+    "explanation": "The BSS (Block Started by Symbol) segment records only the size of zero-initialized static/global data, avoiding wasting disk space storing zeroes in the binary."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "If a C program executes three consecutive unconditional `fork();` calls (with no errors), how many total processes exist at the end, including the original parent?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each `fork()` doubles the number of executing processes: 1 → 2 → 4 → 8 (2^n total processes for n sequential `fork()` calls)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which resource is kept private to each individual thread rather than shared across all threads inside the same process?",
+    "options": [
+      "Call stack and CPU registers",
+      "Heap memory",
+      "Open file descriptor table",
+      "Global variables"
+    ],
+    "correctIndex": 0,
+    "explanation": "Threads share code, data, heap, and open files, but each thread requires its own stack and saved register state to execute independently."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What is a major advantage of kernel-level threads over pure user-level threads?",
+    "options": [
+      "Zero context-switch time ever",
+      "True parallel execution across multiple CPU cores",
+      "They require no memory for stacks",
+      "They bypass hardware interrupts entirely"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because the kernel is aware of kernel-level threads, it can schedule them simultaneously onto separate CPU cores and continue running other threads if one blocks in a syscall."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which standard C threading API is defined by POSIX for Unix and Linux systems?",
+    "options": [
+      "Win32 Fibers",
+      "MPI",
+      "pthreads",
+      "POSIX Sockets"
+    ],
+    "correctIndex": 2,
+    "explanation": "`pthreads` (IEEE POSIX 1003.1c) provides portable functions like `pthread_create`, `pthread_join`, and `pthread_mutex_lock`."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "In the Many-to-One (M:1) multithreading model, what happens when a single user thread executes a blocking system call?",
+    "options": [
+      "Only the calling user thread sleeps while others run on extra cores",
+      "The OS spawns an emergency kernel thread automatically",
+      "The thread is promoted to PID 1",
+      "The entire process blocks because the kernel sees only one thread"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under M:1 mapping, all user threads multiplex onto one kernel thread, so a blocking syscall stalls the entire process and prevents multicore parallelism."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What does Thread-Local Storage (TLS) allow programmers to define?",
+    "options": [
+      "Variables with static/global lifetime that hold a separate instance per thread",
+      "Read-only constants stored inside the CPU ALU",
+      "Encrypted files shared only across remote hosts",
+      "Shared memory segments restricted to root processes"
+    ],
+    "correctIndex": 0,
+    "explanation": "TLS gives each thread its own private copy of a variable (like `errno` in C) so concurrent threads avoid locking or overwriting one another's state."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which multithreading model maps every user-level thread directly to its own kernel thread, as used by modern Linux (NPTL) and Windows?",
+    "options": [
+      "Many-to-One (M:1)",
+      "One-to-One (1:1)",
+      "One-to-Many (1:M)",
+      "Two-Level Static"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 1:1 model enables full multicore concurrency and prevents one blocked thread from freezing siblings, at a modest kernel-thread creation cost."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Why is switching between two threads of the same process faster than switching between two different processes?",
+    "options": [
+      "Threads never use CPU registers",
+      "Threads always run in kernel mode",
+      "The OS does not need to switch page tables or flush the TLB",
+      "Threads skip saving the Program Counter"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sibling threads share the same virtual address space, so the MMU page table base register and TLB entries remain valid across the switch."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "In the Many-to-Many (M:N) multithreading model, what abstraction acts as a virtual processor linking user-level threads to kernel threads?",
+    "options": [
+      "Interrupt Descriptor Table (IDT)",
+      "Inode table entry",
+      "Translation Lookaside Buffer (TLB)",
+      "Lightweight Process (LWP)"
+    ],
+    "correctIndex": 3,
+    "explanation": "An LWP sits between the user-space thread library and the kernel scheduler, allowing the library to multiplex many user threads across a pool of kernel-schedulable units."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What subtle hazard occurs when calling POSIX `fork()` inside a multithreaded process?",
+    "options": [
+      "Only the calling thread is cloned in the child, so mutexes held by vanished threads may stay permanently locked",
+      "All threads are merged into a single kernel driver",
+      "The parent process immediately terminates with SIGKILL",
+      "The child loses access to its own stack pointer"
+    ],
+    "correctIndex": 0,
+    "explanation": "POSIX specifies that `fork()` duplicates only the calling thread; calling non-async-signal-safe functions before `exec()` in the child can deadlock on orphaned locks."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which CPU scheduling algorithm is provably optimal for minimizing average waiting time when all job burst times are known in advance?",
+    "options": [
+      "Round Robin (RR)",
+      "Shortest Job First (SJF)",
+      "First-Come, First-Served (FCFS)",
+      "Random Scheduling"
+    ],
+    "correctIndex": 1,
+    "explanation": "Running shorter jobs ahead of longer ones minimizes the cumulative waiting time added to subsequent jobs, though true future CPU bursts are hard to predict in practice."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "In CPU scheduling metrics, how is \"turnaround time\" defined for a process?",
+    "options": [
+      "First CPU response time minus Arrival time",
+      "Waiting time minus Burst time",
+      "Completion time minus Arrival time",
+      "Burst time divided by Time quantum"
+    ],
+    "correctIndex": 2,
+    "explanation": "Turnaround time measures the total elapsed time from when a process enters the system until it finishes execution, including waiting, CPU bursts, and I/O."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which OS module actually performs the context switch, returns the CPU to user mode, and jumps to the newly scheduled process's next instruction?",
+    "options": [
+      "Linker",
+      "Assembler",
+      "Swap daemon",
+      "Dispatcher"
+    ],
+    "correctIndex": 3,
+    "explanation": "While the scheduler chooses which process runs next, the dispatcher transfers control of the CPU to it; the delay involved is called dispatch latency."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which technique prevents starvation (indefinite blocking) of low-priority processes in priority scheduling?",
+    "options": [
+      "Aging — gradually increasing the priority of waiting processes over time",
+      "Thrashing — swapping low-priority pages to disk",
+      "Pinning — locking processes permanently to core 0",
+      "Masking — disabling all timer interrupts"
+    ],
+    "correctIndex": 0,
+    "explanation": "Aging ensures that even the lowest-priority process eventually accumulates enough priority to be scheduled and completed."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What is the preemptive variant of Shortest Job First (SJF) scheduling called?",
+    "options": [
+      "Highest Response Ratio Next (HRRN)",
+      "Shortest Remaining Time First (SRTF)",
+      "Longest Job First (LJF)",
+      "FIFO with priority"
+    ],
+    "correctIndex": 1,
+    "explanation": "SRTF preempts the currently running process whenever a newly arrived process has a strictly shorter remaining CPU burst."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "How does Round Robin scheduling behave if the time quantum is set extremely large (longer than every process's CPU burst)?",
+    "options": [
+      "It becomes Shortest Job First",
+      "It becomes strictly random",
+      "It degenerates into First-Come, First-Served (FCFS)",
+      "It stops context switching permanently after 1 job"
+    ],
+    "correctIndex": 2,
+    "explanation": "When every process completes within a single quantum, no preemption occurs and processes execute simply in arrival order."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Three processes arrive at t = 0 with burst times P1 = 6, P2 = 2, and P3 = 4. Under non-preemptive Shortest Job First (SJF), what is the average waiting time?",
+    "options": [
+      "1.50 units",
+      "4.00 units",
+      "3.33 units",
+      "2.67 units"
+    ],
+    "correctIndex": 3,
+    "explanation": "Non-preemptive SJF runs P2 (wait 0), then P3 (wait 2), then P1 (wait 6). The average waiting time is (0 + 2 + 6) / 3 = 8/3 ≈ 2.67."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which scheduling metric specifically measures the interval from job submission until the FIRST CPU response is produced (vital for interactive apps)?",
+    "options": [
+      "Response time",
+      "Throughput",
+      "CPU utilization",
+      "Dispatch latency"
+    ],
+    "correctIndex": 0,
+    "explanation": "Interactive systems optimize response time so users perceive quick feedback even if total turnaround time for the full job is longer."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "In a Multi-Level Feedback Queue (MLFQ), how are CPU-bound processes typically differentiated from I/O-bound processes?",
+    "options": [
+      "By checking the executable filename extension",
+      "Processes that consume their entire time quantum are demoted to lower-priority queues",
+      "By inspecting the process's MAC address",
+      "CPU-bound processes are always placed in the highest priority queue"
+    ],
+    "correctIndex": 1,
+    "explanation": "Interactive/I/O-bound tasks yield early before their quantum ends and stay in high-priority queues, while CPU-bound jobs use full slices and sink downward."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "In Linux's Completely Fair Scheduler (CFS), which self-balancing data structure traditionally orders runnable tasks by virtual runtime (`vruntime`)?",
+    "options": [
+      "Hash table",
+      "Doubly linked circular list",
+      "Red-Black Tree",
+      "Max-heap"
+    ],
+    "correctIndex": 2,
+    "explanation": "CFS stores runnable tasks in a Red-Black Tree keyed by `vruntime`, allowing the scheduler to pick the leftmost task (least CPU time so far) efficiently."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Under Rate Monotonic Scheduling (RMS) for periodic real-time tasks, how are static priorities assigned?",
+    "options": [
+      "Longer execution time gets higher priority",
+      "Alphabetically by task name",
+      "Round Robin rotation every tick",
+      "Shorter period (higher frequency) gets higher priority"
+    ],
+    "correctIndex": 3,
+    "explanation": "RMS assigns fixed priorities inversely proportional to task period so frequent tasks preempt less frequent ones and meet tight deadlines."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "For independent, preemptible periodic tasks whose deadlines equal their periods on a single CPU, what is the exact schedulability test for Earliest Deadline First (EDF)?",
+    "options": [
+      "Total utilization Σ(Ci / Ti) ≤ 1",
+      "Total utilization Σ(Ci / Ti) ≤ 0.50",
+      "Total utilization Σ(Ci / Ti) ≤ ln(2)",
+      "Total utilization Σ(Ci / Ti) ≤ 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike RMS (whose bound converges to ln(2) ≈ 0.693), dynamic-priority EDF can achieve up to 100% single-CPU utilization while meeting all deadlines."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What is a \"race condition\" in concurrent programming?",
+    "options": [
+      "A benchmark measuring CPU clock speed",
+      "A situation where the final outcome depends on the unpredictable scheduling order of threads accessing shared data",
+      "A network loop caused by duplicate switches",
+      "A disk head failing to reach track zero"
+    ],
+    "correctIndex": 1,
+    "explanation": "Without proper synchronization, interleaved reads and writes to shared state can silently corrupt data depending on execution timing."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "How does a mutex differ from a binary semaphore in terms of ownership?",
+    "options": [
+      "A semaphore can only be used inside Python",
+      "A mutex allows 10 threads inside a critical section simultaneously",
+      "A mutex enforces ownership so only the locking thread should unlock it, whereas any thread can signal a semaphore",
+      "A mutex cannot protect global variables"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mutexes provide mutual exclusion with thread ownership (enabling priority inheritance), while semaphores are signaling counters usable across different threads."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which type of lock repeatedly checks a flag in a tight loop (busy-waiting) instead of putting the waiting thread to sleep?",
+    "options": [
+      "Sleeping mutex",
+      "Condition variable",
+      "Read-write file lock",
+      "Spinlock"
+    ],
+    "correctIndex": 3,
+    "explanation": "Spinlocks avoid context-switch overhead when lock hold times are very short on multicore CPUs, but waste CPU cycles if held for long durations."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which three conditions must ANY correct solution to the Critical Section problem satisfy?",
+    "options": [
+      "Mutual Exclusion, Progress, and Bounded Waiting",
+      "Atomicity, Isolation, and Durability",
+      "Paging, Segmentation, and Swapping",
+      "Hold and Wait, Preemption, and Fairness"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mutual Exclusion prevents simultaneous entry, Progress prevents uninvolved threads from blocking entry, and Bounded Waiting limits how long a waiter can be bypassed."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "In the classic Bounded-Buffer Producer-Consumer problem with buffer capacity N, what are the correct initial values of semaphores `empty`, `full`, and `mutex`?",
+    "options": [
+      "empty = 0, full = N, mutex = 1",
+      "empty = N, full = 0, mutex = 1",
+      "empty = N, full = N, mutex = 0",
+      "empty = 1, full = 0, mutex = N"
+    ],
+    "correctIndex": 1,
+    "explanation": "Initially all N slots are empty (`empty = N`), zero items are present (`full = 0`), and the buffer lock is unlocked (`mutex = 1`)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What is a \"monitor\" in concurrent programming languages?",
+    "options": [
+      "A hardware clock oscillator for DRAM refresh",
+      "An external kernel debugger over serial port",
+      "A high-level synchronization construct encapsulating shared data, mutually exclusive methods, and condition variables",
+      "A background process that kills idle tabs"
+    ],
+    "correctIndex": 2,
+    "explanation": "Monitors (such as synchronized classes/objects in Java) ensure at most one thread executes inside the monitor at a time, reducing manual locking bugs."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Why should a thread waiting on a condition variable (e.g., `pthread_cond_wait`) re-check its predicate inside a `while` loop instead of an `if` statement?",
+    "options": [
+      "Condition variables only work with integer loops",
+      "Because `if` statements automatically unlock all global mutexes",
+      "To force a disk flush before resuming",
+      "To guard against spurious wakeups and another thread changing the condition before the waiter reacquires the lock"
+    ],
+    "correctIndex": 3,
+    "explanation": "POSIX allows spurious wakeups, and a competing thread may consume the condition between signal and lock reacquisition, so re-testing in a `while` loop ensures safety."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Which atomic CPU primitive updates a memory location to a new value ONLY if its current value equals an expected value, forming the basis of lock-free data structures?",
+    "options": [
+      "Compare-and-Swap (CAS)",
+      "Software interrupt (INT)",
+      "No-operation (NOP)",
+      "Logical Shift Left (SHL)"
+    ],
+    "correctIndex": 0,
+    "explanation": "CAS executes atomically in hardware, returning whether the swap succeeded so threads can retry optimistically without blocking locks."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Why can the classic textbook Peterson's algorithm fail on modern multicore processors unless explicit memory barriers are added?",
+    "options": [
+      "Modern CPUs cannot execute Boolean variables",
+      "Compilers and CPU store buffers may reorder loads and stores across threads",
+      "Peterson's algorithm only works on 16-bit addresses",
+      "Hardware caches reject alternating turn variables"
+    ],
+    "correctIndex": 1,
+    "explanation": "Out-of-order execution and store buffering can make both threads see the other's flag as false simultaneously unless memory fences enforce ordering."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "In the Dining Philosophers problem, requiring every philosopher to pick up their lower-numbered fork before their higher-numbered fork prevents deadlock by breaking which Coffman condition?",
+    "options": [
+      "Mutual Exclusion",
+      "Hold and Wait",
+      "Circular Wait",
+      "No Preemption"
+    ],
+    "correctIndex": 2,
+    "explanation": "Imposing a strict global acquisition order makes it mathematically impossible for a cycle of philosophers to each hold one fork and wait for the next."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What is the \"ABA problem\" in lock-free programming with Compare-and-Swap (CAS)?",
+    "options": [
+      "Two CPUs failing to agree on byte endianness",
+      "A thread calling unlock twice on an unowned mutex",
+      "A deadlock between exactly three threads named A, B, and A",
+      "A shared location changes from A to B and back to A before CAS executes, tricking CAS into succeeding despite the intermediate mutation"
+    ],
+    "correctIndex": 3,
+    "explanation": "CAS checks only value equality, so tagged/versioned pointers or hazard pointers are used to detect that the memory location was recycled or modified in between."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What is the \"Ostrich algorithm\" in operating system deadlock handling?",
+    "options": [
+      "Ignoring the problem on the assumption that deadlocks are rare and prevention costs exceed occasional recovery",
+      "Killing the oldest user process every hour",
+      "Disabling multitasking permanently",
+      "Allocating double the RAM to every job"
+    ],
+    "correctIndex": 0,
+    "explanation": "General-purpose OSs like Linux and Windows often use the Ostrich approach for application-level deadlocks because strict global prevention severely hurts performance."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "In a Resource Allocation Graph (RAG), what does a directed cycle indicate when every resource type has only ONE instance?",
+    "options": [
+      "No deadlock can possibly exist",
+      "A deadlock definitely exists",
+      "The CPU is running in single-user mode",
+      "Memory compaction is urgently required"
+    ],
+    "correctIndex": 1,
+    "explanation": "For single-instance resources, a cycle in the RAG is both a necessary and sufficient condition for deadlock."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Forcing a process to request and acquire ALL of its required resources atomically before beginning execution eliminates which Coffman condition?",
+    "options": [
+      "Mutual Exclusion",
+      "No Preemption",
+      "Hold and Wait",
+      "Priority Inversion"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because a process either holds everything it needs or holds nothing while waiting, it can never hold one resource while requesting another."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "How does \"livelock\" differ from \"deadlock\"?",
+    "options": [
+      "Livelock only occurs in single-threaded scripts",
+      "Deadlock consumes 100% CPU while livelock consumes 0% CPU",
+      "Livelock cannot happen with mutexes",
+      "Deadlocked threads stay blocked waiting; livelocked threads keep executing and changing state in response to each other without making progress"
+    ],
+    "correctIndex": 3,
+    "explanation": "A classic analogy for livelock is two people repeatedly stepping aside into each other's path in a hallway—both stay active, yet neither advances."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "In a Resource Allocation Graph (RAG) where resource types have MULTIPLE instances, what does a cycle signify?",
+    "options": [
+      "Deadlock is possible, because a cycle is necessary but NOT sufficient",
+      "Deadlock is guaranteed immediately",
+      "Zero processes are currently blocked",
+      "All resource instances are idle"
+    ],
+    "correctIndex": 0,
+    "explanation": "If another instance of a resource in the cycle is held by an external process that finishes and releases it, the cycle can resolve without deadlock."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Assigning a unique integer rank to every resource type and requiring processes to request resources strictly in ascending rank order prevents deadlock by eliminating:",
+    "options": [
+      "Mutual Exclusion",
+      "Circular Wait",
+      "Hold and Wait",
+      "Thrashing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Strict ordering guarantees no chain of requests can ever loop back to a lower-ranked resource already held."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "In Dijkstra's Banker's Algorithm, how is the `Need` matrix entry for process `i` and resource `j` calculated?",
+    "options": [
+      "`Need[i][j] = Max[i][j] + Allocation[i][j]`",
+      "`Need[i][j] = Available[j] - Max[i][j]`",
+      "`Need[i][j] = Max[i][j] - Allocation[i][j]`",
+      "`Need[i][j] = Allocation[i][j] - Available[j]`"
+    ],
+    "correctIndex": 2,
+    "explanation": "`Need` represents how many additional units of each resource a process may still request before completing, equal to its declared `Max` minus what it currently holds (`Allocation`)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Which simplified graph derived from a single-instance Resource Allocation Graph contains only process nodes and directed edges indicating one process is waiting for another?",
+    "options": [
+      "Control Flow Graph",
+      "Spanning Tree",
+      "Bipartite Routing Graph",
+      "Wait-For Graph"
+    ],
+    "correctIndex": 3,
+    "explanation": "Collapsing resource nodes yields a wait-for graph where standard cycle detection runs periodically to detect deadlocks."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which hardware component translates virtual (logical) memory addresses generated by the CPU into physical RAM addresses?",
+    "options": [
+      "Memory Management Unit (MMU)",
+      "Arithmetic Logic Unit (ALU)",
+      "DMA Controller",
+      "Northbridge Clock Generator"
+    ],
+    "correctIndex": 0,
+    "explanation": "The MMU works alongside page tables and the TLB to perform transparent runtime address translation and enforce memory protection."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "In contiguous dynamic memory partitioning, which allocation strategy selects the SMALLEST free hole that is large enough to satisfy the request?",
+    "options": [
+      "First Fit",
+      "Best Fit",
+      "Worst Fit",
+      "Next Fit"
+    ],
+    "correctIndex": 1,
+    "explanation": "Best Fit scans the free list (or keeps it sorted by size) to minimize immediate wasted space, though it tends to create many tiny unusable sliver holes."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What is \"memory compaction\" used for in contiguous memory allocation?",
+    "options": [
+      "Encrypting swap files on disk",
+      "Compressing JPEG images inside RAM",
+      "Relocating allocated blocks together to merge scattered free holes into one large contiguous block",
+      "Doubling the page size during boot"
+    ],
+    "correctIndex": 2,
+    "explanation": "Compaction reduces external fragmentation so large allocations can succeed, though it is expensive because processes must be moved while paused."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which memory management scheme divides a program's logical address space into variable-sized units reflecting logical sections like code, stack, and data?",
+    "options": [
+      "Pure paging",
+      "Spooling",
+      "Disk striping",
+      "Segmentation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Segmentation matches the programmer's view of a program with logical variable-length segments, each addressed by a `(segment_number, offset)` pair."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which contiguous memory placement strategy deliberately picks the LARGEST available free block so the leftover remainder stays large enough to be useful?",
+    "options": [
+      "Worst Fit",
+      "Best Fit",
+      "First Fit",
+      "Buddy Split"
+    ],
+    "correctIndex": 0,
+    "explanation": "Worst Fit avoids creating tiny fragments from medium requests, though it breaks up the largest contiguous holes needed by very big processes."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "How do hardware base and limit registers protect memory across concurrent processes?",
+    "options": [
+      "They encrypt every byte written to DRAM",
+      "Base holds the lowest legal physical address and limit specifies range length, trapping out-of-bounds accesses",
+      "Base stores the BIOS version and limit stores the CPU temperature threshold",
+      "They prevent processes from opening network ports"
+    ],
+    "correctIndex": 1,
+    "explanation": "On every memory access, hardware verifies `base ≤ address < base + limit`; any violation triggers an OS protection trap."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "In a Page Table Entry (PTE), what does the \"valid/invalid\" (present) bit indicate?",
+    "options": [
+      "Whether the page contains executable machine code",
+      "Whether the page has been backed up to the cloud",
+      "Whether the page is currently resident in physical RAM and belongs to the process's legal address space",
+      "Whether the CPU cache line is write-through"
+    ],
+    "correctIndex": 2,
+    "explanation": "Accessing a page with its present/valid bit cleared raises a page fault so the OS can fetch it from backing store or terminate an illegal access."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Why do page table entries include a \"dirty\" (modified) bit?",
+    "options": [
+      "To flag pages infected by malware",
+      "To count how many times the page was read",
+      "To prevent a process from executing instructions on the stack",
+      "To indicate a page was written to and must be flushed to disk before eviction"
+    ],
+    "correctIndex": 3,
+    "explanation": "Clean pages can simply be discarded on eviction because an identical copy already exists on disk, saving costly write I/O."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "How does an inverted page table reduce memory overhead compared to per-process conventional page tables on 64-bit machines?",
+    "options": [
+      "It maintains one entry per physical frame in RAM rather than one entry per virtual page per process",
+      "It compresses all user data with gzip",
+      "It eliminates physical frames completely",
+      "It stores page tables inside CPU registers only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because physical RAM is far smaller than a 64-bit virtual address space, indexing globally by physical frame keeps page-table memory bounded."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "On a 32-bit virtual address system with 4 KB pages and 4-byte page table entries, what is the maximum size of a single-level page table for one process?",
+    "options": [
+      "2 MB",
+      "4 MB",
+      "8 MB",
+      "16 MB"
+    ],
+    "correctIndex": 1,
+    "explanation": "A 32-bit space with 4 KB (2^12) pages has 2^20 = 1,048,576 entries. Multiplying by 4 bytes per entry yields 4 MB per process."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "How does the Linux Buddy System allocator manage contiguous physical memory pages?",
+    "options": [
+      "Allocates strictly 1-byte chunks inside a hash table",
+      "Copies every page to swap before splitting",
+      "Splits and coalesces blocks in powers of two using adjacent \"buddy\" blocks",
+      "Sorts free pages alphabetically by owning process name"
+    ],
+    "correctIndex": 2,
+    "explanation": "When a block is freed, the buddy allocator checks if its power-of-two sibling block is also free and merges them rapidly back into a larger contiguous block."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What is the purpose of the Linux kernel's Slab allocator (e.g., SLAB/SLUB) layered on top of the Buddy System?",
+    "options": [
+      "Schedule user-space GPU shaders",
+      "Defragment NVMe SSD flash blocks",
+      "Replace TCP socket buffers with UDP",
+      "Cache pre-sized pools of frequently used kernel objects (like inodes and PCBs) to minimize internal fragmentation and initialization cost"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because the buddy allocator hands out full 4 KB pages, slab caches carve pages into exact object sizes and recycle them cleanly without repeated allocation setup."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "A paged system with a single-level page table has a TLB lookup time of 10 ns, main memory access time of 100 ns, and a 95% TLB hit rate. What is the Effective Access Time (EAT)?",
+    "options": [
+      "115 ns",
+      "105 ns",
+      "120 ns",
+      "110 ns"
+    ],
+    "correctIndex": 0,
+    "explanation": "A hit costs 10 + 100 = 110 ns; a miss needs an extra memory read for the page table (10 + 100 + 100 = 210 ns). EAT = 0.95(110) + 0.05(210) = 104.5 + 10.5 = 115 ns."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What is \"demand paging\" in virtual memory systems?",
+    "options": [
+      "Loading an entire program into RAM before the first instruction runs",
+      "Loading a page into physical memory only when the program actually references it",
+      "Manually calling `free()` before `malloc()`",
+      "Disabling swap space on SSDs"
+    ],
+    "correctIndex": 1,
+    "explanation": "Demand paging speeds up startup and saves RAM because unused code and data pages are never loaded from disk unless referenced."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What event does the CPU trigger when a running process accesses a virtual page marked as not currently present in physical RAM?",
+    "options": [
+      "Bus parity halt",
+      "Timer interrupt",
+      "Page fault",
+      "Branch misprediction"
+    ],
+    "correctIndex": 2,
+    "explanation": "A page fault traps into the OS kernel, which checks whether the address is legal; if valid, it loads the page from disk and restarts the faulting instruction."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which page replacement algorithm evicts the resident page that has NOT been accessed for the longest period of time?",
+    "options": [
+      "FIFO (First-In, First-Out)",
+      "Random replacement",
+      "MRU (Most Recently Used)",
+      "LRU (Least Recently Used)"
+    ],
+    "correctIndex": 3,
+    "explanation": "LRU exploits temporal locality by assuming pages untouched for the longest past interval are least likely to be needed again soon."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which theoretical benchmark page replacement algorithm achieves the lowest possible page-fault rate by evicting the page that will not be used for the longest time in the future?",
+    "options": [
+      "Optimal (Belady's MIN) algorithm",
+      "Second-Chance (Clock) algorithm",
+      "Least Frequently Used (LFU)",
+      "FIFO algorithm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Optimal replacement requires knowing future memory references, making it unimplementable online, but it serves as the gold standard for evaluating practical algorithms."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "How does the Clock (Second-Chance) page replacement algorithm approximate LRU cheaply?",
+    "options": [
+      "It sorts every frame by exact nanosecond timestamp on every read",
+      "It sweeps a circular hand checking each page's reference bit, clearing 1→0 for a second chance and evicting the first page with bit 0",
+      "It keeps a full binary tree inside the ALU",
+      "It evicts pages strictly by ascending virtual address"
+    ],
+    "correctIndex": 1,
+    "explanation": "Clock uses just a single hardware-set reference bit per frame and a rotating pointer, avoiding expensive list updates on every memory reference."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "How does Copy-on-Write (CoW) optimize process creation via `fork()`?",
+    "options": [
+      "It copies the entire physical RAM twice immediately for redundancy",
+      "It writes the parent's memory to a temporary file on disk",
+      "Parent and child share the same physical pages marked read-only until either attempts a write, copying only that modified page",
+      "It skips creating a new page table for the child"
+    ],
+    "correctIndex": 2,
+    "explanation": "CoW makes `fork()`—especially when followed quickly by `exec()`—nearly instantaneous and dramatically lowers memory consumption."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What capability does the Unix/Linux `mmap()` system call provide for regular files?",
+    "options": [
+      "Compresses file contents into a `.tar.gz` archive",
+      "Translates C source code into assembly",
+      "Locks a TCP port exclusively for root",
+      "Maps a file directly into a process's virtual address space for demand-paged memory access"
+    ],
+    "correctIndex": 3,
+    "explanation": "Memory-mapped I/O lets programs read and modify files via normal pointer access and lets multiple processes share the same OS page-cache frames."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "In Peter Denning's Working Set model of virtual memory, what is a process's \"working set\"?",
+    "options": [
+      "The set of distinct pages referenced within the most recent Δ memory references",
+      "All pages currently stored on the hard disk",
+      "The total size of the compiled executable header",
+      "Only the kernel pages mapped above 3 GB"
+    ],
+    "correctIndex": 0,
+    "explanation": "Keeping each active process's entire working set in physical RAM prevents thrashing as programs shift across locality phases."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Starting with 3 empty page frames and using LRU replacement, how many page faults occur for the reference string `1, 2, 3, 4, 1, 2`?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Every access misses: 1→[1], 2→[1,2], 3→[1,2,3], 4 evicts 1→[2,3,4], 1 evicts 2→[3,4,1], 2 evicts 3→[4,1,2], totaling 6 page faults."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What is the primary performance advantage of using Huge Pages (e.g., 2 MB instead of 4 KB) for large memory-intensive workloads like databases?",
+    "options": [
+      "Zero internal fragmentation on tiny 100-byte allocations",
+      "Eliminates the need for DRAM refresh cycles",
+      "Fewer page table entries and substantially higher TLB coverage (fewer TLB misses)",
+      "Allows pages to bypass CPU caches entirely"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each TLB entry maps 512 times more memory with 2 MB pages than with 4 KB pages, slashing address-translation stalls on multi-gigabyte heaps."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which disk file allocation method makes random access to the middle of a large file slow because blocks must be followed sequentially via pointers?",
+    "options": [
+      "Contiguous allocation",
+      "Direct extent mapping",
+      "Indexed allocation",
+      "Linked allocation"
+    ],
+    "correctIndex": 3,
+    "explanation": "In linked allocation, each disk block stores a pointer to the next block, so jumping to block N requires traversing N − 1 earlier blocks."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "If a file on Linux has two hard links and you run `rm` on the first filename, what happens to the underlying file data?",
+    "options": [
+      "It remains intact and accessible through the second link because the inode link count is still 1",
+      "It is immediately overwritten with zeroes",
+      "The second link automatically turns into a broken shortcut",
+      "The kernel crashes with an inode panic"
+    ],
+    "correctIndex": 0,
+    "explanation": "POSIX removes a file's data blocks only when both its directory link count reaches 0 and no running process holds an open file descriptor to it."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which key behavior distinguishes a symbolic (soft) link from a hard link in Unix/Linux?",
+    "options": [
+      "A symbolic link cannot point to directories",
+      "A symbolic link stores a target pathname and becomes dangling if the target is moved or deleted",
+      "A hard link can span across completely separate disk partitions",
+      "A symbolic link shares the exact same inode number as its target"
+    ],
+    "correctIndex": 1,
+    "explanation": "A symlink is a separate file/inode holding a path string (so it can link directories and cross filesystems), whereas hard links bind names directly to the same inode."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What is the main benefit of \"journaling\" in modern file systems such as ext4, XFS, and NTFS?",
+    "options": [
+      "Automatically compressing all old PDF files",
+      "Doubling maximum sequential SSD read bandwidth",
+      "Logging metadata changes first so the file system recovers quickly and consistently after a sudden crash or power loss",
+      "Encrypting filenames with RSA-4096"
+    ],
+    "correctIndex": 2,
+    "explanation": "Replaying or rolling back incomplete journal transactions after a crash avoids slow full-disk integrity scans (`fsck`) and prevents structural corruption."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What role does the Virtual File System (VFS) layer play inside the Linux kernel?",
+    "options": [
+      "Runs Windows `.exe` binaries natively",
+      "Emulates optical CD-ROM drives in RAM only",
+      "Manages GPU display framebuffers",
+      "Provides a unified interface (`open`, `read`, `write`) over diverse filesystems like ext4, XFS, NFS, and procfs"
+    ],
+    "correctIndex": 3,
+    "explanation": "VFS abstracts away on-disk and network format differences behind common inode, dentry, file, and superblock objects."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which HDD disk scheduling algorithm always services the pending request closest to the current read/write head position (risking starvation for far cylinders)?",
+    "options": [
+      "SSTF (Shortest Seek Time First)",
+      "FCFS (First-Come, First-Served)",
+      "C-SCAN",
+      "C-LOOK"
+    ],
+    "correctIndex": 0,
+    "explanation": "SSTF cuts average seek distance relative to FCFS, but a steady stream of nearby requests can starve distant tracks."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which disk scheduling algorithm is nicknamed the \"elevator algorithm\" because the head sweeps continuously in one direction servicing requests before reversing?",
+    "options": [
+      "SSTF",
+      "SCAN",
+      "FCFS",
+      "LIFO"
+    ],
+    "correctIndex": 1,
+    "explanation": "SCAN moves across the platter like an elevator, serving all pending requests along the way and reversing direction at the ends to prevent starvation."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "How does C-SCAN (Circular SCAN) improve fairness compared to standard SCAN?",
+    "options": [
+      "It always jumps back to the center track after every single read",
+      "It prioritizes write requests over read requests exclusively",
+      "It services requests in one sweep direction only and resets rapidly to the opposite end without servicing on the return trip",
+      "It disables disk caches completely"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard SCAN favors middle cylinders visited twice per cycle; C-SCAN treats cylinders as a circular list to deliver more uniform wait times."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What distinguishes the LOOK disk scheduling algorithm from SCAN?",
+    "options": [
+      "LOOK sorts requests by file creation timestamp",
+      "LOOK requires solid-state drives with no platters",
+      "LOOK services requests only in reverse cylinder order",
+      "LOOK reverses direction at the outermost pending request instead of traveling all the way to the physical disk edge"
+    ],
+    "correctIndex": 3,
+    "explanation": "By avoiding unnecessary travel to empty extreme cylinders, LOOK reduces wasted seek time compared to basic SCAN."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "A Unix inode uses 4 KB disk blocks and 4-byte block pointers. How much total file data can a single-indirect block pointer address by itself?",
+    "options": [
+      "4 MB",
+      "1 MB",
+      "16 MB",
+      "4 GB"
+    ],
+    "correctIndex": 0,
+    "explanation": "One 4 KB indirect block holds 4,096 / 4 = 1,024 pointers. Each pointer references a 4 KB data block, addressing 1,024 × 4 KB = 4 MB."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What is the approximate average rotational latency for a 7,200 RPM hard disk drive (half of one full platter revolution)?",
+    "options": [
+      "8.33 ms",
+      "4.17 ms",
+      "2.08 ms",
+      "1.00 ms"
+    ],
+    "correctIndex": 1,
+    "explanation": "One revolution takes 60,000 ms / 7,200 ≈ 8.33 ms. On average, the target sector waits half a revolution: 8.33 / 2 ≈ 4.17 ms."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which Linux command outputs a snapshot of currently running processes (commonly used as `ps aux`)?",
+    "options": [
+      "top",
+      "ls",
+      "ps",
+      "pwd"
+    ],
+    "correctIndex": 2,
+    "explanation": "`ps` prints a static snapshot of active processes, whereas `top` (or `htop`) continuously refreshes a live interactive view."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which Linux command reports free and used disk space on mounted filesystems in human-readable units (KB, MB, GB)?",
+    "options": [
+      "free -h",
+      "du -h",
+      "ls -lh",
+      "df -h"
+    ],
+    "correctIndex": 3,
+    "explanation": "`df` (disk free) reports filesystem-level capacity and usage; `free -h` reports RAM and swap usage."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which Linux command moves or renames a file or directory?",
+    "options": [
+      "mv",
+      "cp",
+      "rm",
+      "ln"
+    ],
+    "correctIndex": 0,
+    "explanation": "`mv old new` renames a file within the same filesystem instantaneously (updating directory entries) or moves it across paths/filesystems."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which Linux command displays the last 10 lines of a file by default and follows newly appended log lines when run with `-f`?",
+    "options": [
+      "head",
+      "tail",
+      "cat",
+      "less"
+    ],
+    "correctIndex": 1,
+    "explanation": "`tail -f /var/log/app.log` is widely used to stream log updates live; `head` displays the beginning of a file."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which Linux command changes the user owner and/or group owner of a file?",
+    "options": [
+      "chmod",
+      "umask",
+      "chown",
+      "chgrp"
+    ],
+    "correctIndex": 2,
+    "explanation": "`chown user:group file` changes both owner and group, whereas `chmod` alters permission bits and `chgrp` changes only the group."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "In a POSIX shell such as Bash, which redirection operator sends standard output (`stdout`) to a file, overwriting its existing contents?",
+    "options": [
+      "|",
+      ">>",
+      "<",
+      ">"
+    ],
+    "correctIndex": 3,
+    "explanation": "`>` truncates and overwrites the target file, `>>` appends to it, `<` redirects standard input, and `|` pipes output to another command."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which Linux command prints kernel name, hostname, kernel release version, and hardware architecture when run with `-a`?",
+    "options": [
+      "uname",
+      "whoami",
+      "env",
+      "id"
+    ],
+    "correctIndex": 0,
+    "explanation": "`uname -a` displays full kernel and platform metadata; `whoami` prints only the current effective username."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What is the key architectural difference between a monolithic kernel (like Linux) and a microkernel (like MINIX 3 or QNX)?",
+    "options": [
+      "Microkernels cannot support networking or files",
+      "Monolithic kernels run device drivers and filesystems inside kernel space; microkernels run them as isolated user-space servers",
+      "Monolithic kernels lack virtual memory support",
+      "Microkernels run all applications in privileged ring 0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Microkernels minimize privileged code for fault isolation and security, trading some extra IPC overhead between user-space services."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What does the Linux command `du -sh /var/log` display?",
+    "options": [
+      "Available RAM inside the `/var/log` cache",
+      "Only the count of hidden dotfiles inside `/var/log`",
+      "The total summarized disk space consumed by `/var/log` in human-readable format",
+      "All active SSH sessions logging into `/var/log`"
+    ],
+    "correctIndex": 2,
+    "explanation": "`du` estimates directory and file disk usage; `-s` summarizes into a single total and `-h` formats units cleanly (K, M, G)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which POSIX signal immediately forces process termination and CANNOT be caught, blocked, or ignored by the process?",
+    "options": [
+      "SIGTERM (15)",
+      "SIGINT (2)",
+      "SIGHUP (1)",
+      "SIGKILL (9)"
+    ],
+    "correctIndex": 3,
+    "explanation": "`SIGTERM` politely asks a process to clean up and exit; `SIGKILL` is handled strictly by the kernel to terminate the process immediately."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What does the Sticky Bit permission (`chmod +t`, shown as `t` in the others-execute slot on `/tmp`) enforce on a shared directory in Linux?",
+    "options": [
+      "Only the file's owner, the directory's owner, or root can delete or rename files inside that directory",
+      "Files created inside are deleted automatically after 60 seconds",
+      "Every file inside becomes executable by all users",
+      "Users cannot create subdirectories inside it"
+    ],
+    "correctIndex": 0,
+    "explanation": "In world-writable directories like `/tmp`, the sticky bit prevents one user from deleting or renaming another user's temporary files."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What does the Linux diagnostic command `lsof` display?",
+    "options": [
+      "Kernel compiler optimization flags",
+      "Open files (including regular files, pipes, and network sockets) and the processes holding them",
+      "CPU L1/L2 cache hit ratios",
+      "Partition table UUIDs only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because \"everything is a file\" in Unix, `lsof` (list open files) is invaluable for finding which process holds a locked file or listens on a TCP port (`lsof -i`)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Which Linux command intercepts and prints the system calls invoked by a process along with any signals it receives?",
+    "options": [
+      "ldd",
+      "nm",
+      "strace",
+      "sysctl"
+    ],
+    "correctIndex": 2,
+    "explanation": "`strace` uses `ptrace` to trace kernel-boundary calls like `openat`, `read`, and `connect`, making it essential for diagnosing runtime permission or I/O failures."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Which virtual in-memory filesystem mounted at `/proc` exposes live kernel parameters and per-process runtime state as readable files?",
+    "options": [
+      "ext4",
+      "tmpfs",
+      "NFS",
+      "procfs"
+    ],
+    "correctIndex": 3,
+    "explanation": "`procfs` exists solely in memory and lets tools like `ps` and administrators inspect `/proc/<pid>/maps`, `/proc/cpuinfo`, and `/proc/meminfo` dynamically."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What are the Protocol Data Unit (PDU) names at OSI Layer 2 (Data Link) and Layer 3 (Network), respectively?",
+    "options": [
+      "Bit and Segment",
+      "Packet and Frame",
+      "Frame and Packet",
+      "Datagram and Message"
+    ],
+    "correctIndex": 2,
+    "explanation": "Layer 2 encapsulates data into frames with MAC headers, and Layer 3 encapsulates data into packets with IP headers."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "At the Transport layer (OSI Layer 4), what is the Protocol Data Unit (PDU) called for TCP versus UDP?",
+    "options": [
+      "TCP Segment and UDP Datagram",
+      "TCP Frame and UDP Packet",
+      "TCP Cell and UDP Block",
+      "TCP Beacon and UDP Stream"
+    ],
+    "correctIndex": 0,
+    "explanation": "TCP divides byte streams into segments, whereas UDP sends standalone message units called datagrams."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "How many layers make up the classic TCP/IP (DoD) reference model?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctIndex": 1,
+    "explanation": "The classic TCP/IP model consists of four layers: Network Access (Link), Internet, Transport, and Application."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which OSI layer is primarily responsible for data translation, character encoding, compression, and encryption?",
+    "options": [
+      "Network layer (Layer 3)",
+      "Transport layer (Layer 4)",
+      "Session layer (Layer 5)",
+      "Presentation layer (Layer 6)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Layer 6 handles data syntax representation so differing systems can exchange encrypted, compressed, or differently encoded payloads."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which legacy Layer 1 (Physical) networking device repeats incoming electrical signals out of every other port, placing all connected hosts in one collision domain?",
+    "options": [
+      "Router",
+      "Hub",
+      "Managed switch",
+      "Load balancer"
+    ],
+    "correctIndex": 1,
+    "explanation": "A hub has no intelligence or MAC table; because it floods bits blindly to all ports, collisions rise sharply as devices are added."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "How many bits long is a standard IEEE 802 MAC address?",
+    "options": [
+      "32 bits",
+      "64 bits",
+      "48 bits",
+      "128 bits"
+    ],
+    "correctIndex": 2,
+    "explanation": "A MAC address is 48 bits (6 bytes), typically displayed as six hexadecimal byte pairs such as `00:1A:2B:3C:4D:5E`."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What distinguishes full-duplex communication from half-duplex communication?",
+    "options": [
+      "Full-duplex allows simultaneous transmission and reception; half-duplex allows only one direction at a time",
+      "Full-duplex works only over Wi-Fi; half-duplex works only over fiber",
+      "Half-duplex supports twice the bandwidth of full-duplex",
+      "Full-duplex eliminates IP addresses completely"
+    ],
+    "correctIndex": 0,
+    "explanation": "Modern switched Ethernet uses full-duplex links with separate transmit and receive paths, eliminating collisions on point-to-point links."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which OSI layer opens, manages, synchronizes (via checkpoints), and closes communication dialogues between applications?",
+    "options": [
+      "Data Link layer (Layer 2)",
+      "Transport layer (Layer 4)",
+      "Application layer (Layer 7)",
+      "Session layer (Layer 5)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Session layer coordinates stateful dialogues, turn-taking, and checkpoint recovery between endpoints."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What is the standard Maximum Transmission Unit (MTU) payload size in bytes for a regular IEEE 802.3 Ethernet frame?",
+    "options": [
+      "576 bytes",
+      "1,500 bytes",
+      "4,096 bytes",
+      "9,000 bytes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard Ethernet carries up to 1,500 bytes of Layer 3 payload per frame (jumbo frames extend this to around 9,000 bytes on supported LANs)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What is the purpose of the 4-byte Frame Check Sequence (FCS) trailing an Ethernet frame?",
+    "options": [
+      "Encrypt the frame payload with SHA-256",
+      "Store the sender's DNS domain name",
+      "Verify frame integrity using CRC-32 so corrupted frames can be discarded",
+      "Assign a VLAN identifier automatically"
+    ],
+    "correctIndex": 2,
+    "explanation": "Receivers recompute the 32-bit Cyclic Redundancy Check over the frame and silently drop it if the checksum mismatches the FCS."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which channel access method does classic shared-medium half-duplex Ethernet (IEEE 802.3) use to handle collisions?",
+    "options": [
+      "CSMA/CD (Collision Detection)",
+      "CSMA/CA (Collision Avoidance)",
+      "Token Passing",
+      "Polling Arbitration"
+    ],
+    "correctIndex": 0,
+    "explanation": "With CSMA/CD, stations listen while transmitting, abort immediately with a jam signal on collision, and wait a random binary exponential backoff before retrying."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which IP addressing delivery mode routes a packet from one sender to the topologically NEAREST instance among multiple nodes sharing the same IP address?",
+    "options": [
+      "Unicast",
+      "Multicast",
+      "Broadcast",
+      "Anycast"
+    ],
+    "correctIndex": 3,
+    "explanation": "Anycast is widely used by root DNS servers and CDNs so BGP steers users automatically to the closest healthy point of presence."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "In packet-switched network delay analysis, which delay equals packet size in bits divided by link bandwidth in bits per second (`L / R`)?",
+    "options": [
+      "Propagation delay",
+      "Transmission (serialization) delay",
+      "Queuing delay",
+      "Processing delay"
+    ],
+    "correctIndex": 1,
+    "explanation": "Transmission delay is the time to push all packet bits onto the wire (`L / R`), whereas propagation delay is the physical travel time (`distance / signal_speed`)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "How does cut-through switching reduce latency compared to store-and-forward switching?",
+    "options": [
+      "It compresses packet headers before sending",
+      "It skips routing protocols like OSPF",
+      "It starts forwarding a frame as soon as the destination MAC address is read without buffering the entire frame or checking the CRC",
+      "It merges multiple VLANs into one port"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cut-through minimizes forwarding latency in data-center fabrics, at the tradeoff of potentially propagating corrupted frames onto the output link."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What does the Bandwidth-Delay Product (`BDP = Bandwidth × RTT`) represent for a network path?",
+    "options": [
+      "The maximum volume of unacknowledged data that can be \"in flight\" simultaneously to fully utilize the link",
+      "The exact power consumption of a fiber optic transceiver",
+      "The number of hops between client and server",
+      "The maximum length of a DNS hostname"
+    ],
+    "correctIndex": 0,
+    "explanation": "On high-bandwidth, high-latency links (long fat networks), TCP window sizes must be at least as large as the BDP to avoid stalling throughput."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Why does classic 10 Mbps CSMA/CD Ethernet enforce a minimum frame size of 64 bytes?",
+    "options": [
+      "To reserve space for IPv6 headers",
+      "To ensure transmission lasts at least one worst-case round-trip propagation time so collisions are detected before transmission ends",
+      "To match DRAM cache line alignment",
+      "To prevent ARP broadcasts from overflowing RAM"
+    ],
+    "correctIndex": 1,
+    "explanation": "If a frame finished transmitting before a collision signal returned from the far end of the cable, the sender would wrongly assume delivery succeeded."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What is the transmission delay to send a 1,000-byte packet over a 10 Mbps link?",
+    "options": [
+      "0.1 ms",
+      "1.0 ms",
+      "8.0 ms",
+      "0.8 ms"
+    ],
+    "correctIndex": 3,
+    "explanation": "1,000 bytes = 8,000 bits. Dividing by 10,000,000 bits/s gives 0.0008 seconds, or 0.8 ms."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "How do Layer 2 switches and Layer 3 routers affect collision domains and broadcast domains?",
+    "options": [
+      "Switches split collision domains per port while keeping one broadcast domain; routers split broadcast domains per interface",
+      "Switches split broadcast domains; routers merge collision domains",
+      "Both switches and routers place every host into one shared collision domain",
+      "Routers forward Layer 2 Ethernet broadcasts across every WAN link by default"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each switch port is its own collision domain (zero collisions in full-duplex), while routers halt Layer 2 broadcasts unless configured with VLANs or relays."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "In legacy classful IPv4 addressing, which address class begins with first octet values `192` through `223` and uses a default `/24` mask?",
+    "options": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Class D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Class A is 1–126 (`/8`), Class B is 128–191 (`/16`), Class C is 192–223 (`/24`), and Class D (224–239) is reserved for multicast."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "When a device fails to reach a DHCP server and self-assigns an IPv4 address from `169.254.0.0/16`, what mechanism is it using?",
+    "options": [
+      "BGP Peering",
+      "APIPA (Link-Local Addressing)",
+      "PAT Overload",
+      "Static Routing"
+    ],
+    "correctIndex": 1,
+    "explanation": "APIPA (Automatic Private IP Addressing, RFC 3927) enables local subnet communication when no DHCP lease is available, though it is non-routable."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which compressed IPv6 address represents the loopback interface (equivalent to IPv4 `127.0.0.1`)?",
+    "options": [
+      "`fe80::1`",
+      "`ff02::1`",
+      "`::`",
+      "`::1`"
+    ],
+    "correctIndex": 3,
+    "explanation": "`::1` expands to `0000:0000:0000:0000:0000:0000:0000:0001`, referencing the local host stack; `::` is the unspecified all-zeros address."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "How many usable host IPv4 addresses are available inside a `/24` subnet?",
+    "options": [
+      "254",
+      "256",
+      "255",
+      "126"
+    ],
+    "correctIndex": 0,
+    "explanation": "With 8 host bits (`2^8 = 256`), subtracting the network address (`.0`) and broadcast address (`.255`) leaves 254 usable host addresses."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What is the role of the IPv4 address `255.255.255.255`?",
+    "options": [
+      "Default Google public DNS server",
+      "Limited broadcast address targeting all hosts on the local LAN segment only",
+      "Private Class A loopback range",
+      "Global Internet multicast root address"
+    ],
+    "correctIndex": 1,
+    "explanation": "Routers never forward `255.255.255.255` packets beyond the local broadcast domain; protocols like DHCP Discover rely on it during initial startup."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What does the acronym CIDR stand for?",
+    "options": [
+      "Central Internet Domain Router",
+      "Compressed IP Data Relay",
+      "Classless Inter-Domain Routing",
+      "Cisco Internal Dynamic Routing"
+    ],
+    "correctIndex": 2,
+    "explanation": "CIDR replaced rigid Class A/B/C boundaries with variable-length prefix notation (e.g., `/22`, `/26`), slowing IPv4 exhaustion and shrinking routing tables."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What is the network ID of the IPv4 address `192.168.10.130/26`?",
+    "options": [
+      "`192.168.10.0`",
+      "`192.168.10.64`",
+      "`192.168.10.128`",
+      "`192.168.10.192`"
+    ],
+    "correctIndex": 2,
+    "explanation": "A `/26` has block size 64 in the fourth octet (`0, 64, 128, 192`). Since 130 falls between 128 and 191, the network ID is `192.168.10.128`."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What is the directed broadcast address of the subnet `10.1.4.0/22`?",
+    "options": [
+      "`10.1.4.255`",
+      "`10.1.5.255`",
+      "`10.1.6.255`",
+      "`10.1.7.255`"
+    ],
+    "correctIndex": 3,
+    "explanation": "A `/22` spans 4 contiguous `/24` blocks (`2^(24-22) = 4`): `10.1.4.0` through `10.1.7.255`, so `10.1.7.255` is the broadcast address."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "How many usable host IPv4 addresses exist in a classic `/30` point-to-point subnet?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "With 2 host bits (`2^2 = 4` total addresses), subtracting network and broadcast addresses leaves exactly 2 usable host IPs for router-to-router links."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "When multiple routes in a router's forwarding table match a packet's destination IP address, which route is selected?",
+    "options": [
+      "The route with the shortest prefix mask",
+      "The route with the longest (most specific) prefix match",
+      "The oldest route added to the table",
+      "The route with the highest numeric IP gateway"
+    ],
+    "correctIndex": 1,
+    "explanation": "Longest Prefix Match ensures a specific `/28` route always wins over a broader `/24` or default `0.0.0.0/0` route."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What is the canonical compressed form of the IPv6 address `2001:0db8:0000:0000:0000:ff00:0042:8329`?",
+    "options": [
+      "`2001:db8:0:0:0:ff00:42:8329`",
+      "`2001:0db8::ff00:0042:8329`",
+      "`2001:db8::ff00:42:8329`",
+      "`2001:db8::ff::42:8329`"
+    ],
+    "correctIndex": 2,
+    "explanation": "RFC 5952 drops leading zeros within each hextet and replaces the single longest run of consecutive all-zero hextets with `::` (used only once)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which IPv6 address prefix is reserved for link-local unicast addresses (valid only on a single network link and never routed)?",
+    "options": [
+      "`2000::/3`",
+      "`ff00::/8`",
+      "`fc00::/7`",
+      "`fe80::/10`"
+    ],
+    "correctIndex": 3,
+    "explanation": "Every IPv6-enabled interface automatically generates a `fe80::/10` link-local address used for neighbor discovery and local routing protocols."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which IPv6 prefix is designated for multicast addresses, replacing IPv4 broadcasts?",
+    "options": [
+      "`ff00::/8`",
+      "`fe80::/10`",
+      "`2001:db8::/32`",
+      "`fc00::/7`"
+    ],
+    "correctIndex": 0,
+    "explanation": "IPv6 eliminates broadcast traffic entirely, delivering one-to-many messages exclusively through `ff00::/8` multicast groups (e.g., `ff02::1` for all nodes)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What is the dotted-decimal subnet mask equivalent to CIDR prefix `/27`?",
+    "options": [
+      "`255.255.255.192`",
+      "`255.255.255.224`",
+      "`255.255.255.240`",
+      "`255.255.255.248`"
+    ],
+    "correctIndex": 1,
+    "explanation": "Three network bits in the fourth octet (`11100000`) equal `128 + 64 + 32 = 224`, yielding `255.255.255.224` (30 usable hosts)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which IPv6 protocol running over ICMPv6 replaces ARP for MAC resolution, router discovery, and duplicate address detection?",
+    "options": [
+      "RIPng",
+      "DHCPv6",
+      "NDP (Neighbor Discovery Protocol)",
+      "MLD"
+    ],
+    "correctIndex": 2,
+    "explanation": "NDP uses targeted multicast Neighbor Solicitation/Advertisement messages instead of Layer 2 broadcasts to resolve link-layer addresses securely and efficiently."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "You must split `192.168.50.0/24` into 4 equal subnets that each support at least 50 usable hosts. Which subnet prefix length should you choose?",
+    "options": [
+      "`/25`",
+      "`/27`",
+      "`/28`",
+      "`/26`"
+    ],
+    "correctIndex": 3,
+    "explanation": "A `/26` creates 4 subnets inside a `/24`, each holding 64 total addresses (62 usable hosts), cleanly meeting the 50-host requirement."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What is the exact summarized CIDR supernet representing `192.168.8.0/24`, `192.168.9.0/24`, `192.168.10.0/24`, and `192.168.11.0/24`?",
+    "options": [
+      "`192.168.8.0/22`",
+      "`192.168.8.0/23`",
+      "`192.168.8.0/21`",
+      "`192.168.0.0/20`"
+    ],
+    "correctIndex": 0,
+    "explanation": "Octets 8–11 (`00001000` to `00001011`) share the first 6 bits, giving `16 + 6 = 22` matching prefix bits: `192.168.8.0/22`."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What happens when an IPv4 packet arrives at a router with the `DF` (Don't Fragment) flag set to 1, and its size exceeds the outgoing link's MTU?",
+    "options": [
+      "The router fragments it silently into 576-byte chunks",
+      "The router drops the packet and returns an ICMP \"Fragmentation Needed\" error",
+      "The router converts it into an IPv6 packet",
+      "The router compresses the payload with DEFLATE"
+    ],
+    "correctIndex": 1,
+    "explanation": "Path MTU Discovery (PMTUD) relies on setting `DF = 1` so senders learn the bottleneck MTU from ICMP Type 3 Code 4 replies and adjust segment sizes."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "In the IPv4 header, in what unit size is the 13-bit Fragment Offset field expressed?",
+    "options": [
+      "1-byte units",
+      "4-byte (32-bit) units",
+      "8-byte (64-bit) units",
+      "16-byte units"
+    ],
+    "correctIndex": 2,
+    "explanation": "Measuring offsets in 8-byte blocks allows 13 bits to cover up to the full 65,535-byte IPv4 packet length without widening the header."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What does SLAAC (Stateless Address Autoconfiguration) allow an IPv6 host to do without a DHCPv6 server?",
+    "options": [
+      "Generate a public DNS domain name automatically",
+      "Bypass firewall ACLs for inbound HTTP traffic",
+      "Tunnel IPv6 packets inside SMTP emails",
+      "Combine a Router Advertisement network prefix with its own interface identifier to self-configure a routable IPv6 address"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hosts listen to ICMPv6 Router Advertisements (RAs) to obtain the `/64` prefix and default gateway, then form a globally unique address independently."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Why does RFC 3021 permit `/31` subnets on point-to-point IPv4 router links?",
+    "options": [
+      "It allows both addresses in the 2-address block to be assigned directly to the two link endpoints, halving address waste",
+      "It forces Ethernet frames to shrink to 31 bytes",
+      "It encrypts routing updates over IPSec",
+      "It enables multicast broadcasts across WANs"
+    ],
+    "correctIndex": 0,
+    "explanation": "On a two-node point-to-point link, separate network and broadcast addresses are unnecessary, saving 50% of IPv4 space compared to `/30`."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Which IPv6 address prefix is assigned to Unique Local Addresses (ULA), serving a similar private internal role to RFC 1918 IPv4 addresses?",
+    "options": [
+      "`fe80::/10`",
+      "`fc00::/7`",
+      "`2000::/3`",
+      "`ff02::/16`"
+    ],
+    "correctIndex": 1,
+    "explanation": "`fc00::/7` (practically `fd00::/8` with random 40-bit global IDs) supports private internal IPv6 routing without conflicting when networks merge."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What is the fixed header size of a UDP datagram?",
+    "options": [
+      "4 bytes",
+      "16 bytes",
+      "8 bytes",
+      "20 bytes"
+    ],
+    "correctIndex": 2,
+    "explanation": "UDP's minimal 8-byte header holds only four 16-bit fields: source port, destination port, length, and checksum."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What is the minimum header size of a TCP segment when no optional fields are present?",
+    "options": [
+      "8 bytes",
+      "12 bytes",
+      "40 bytes",
+      "20 bytes"
+    ],
+    "correctIndex": 3,
+    "explanation": "A standard TCP header starts at 20 bytes and can expand up to 60 bytes using TCP options (such as MSS, SACK, and window scaling)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which TCP control flag abruptly aborts a connection when an unexpected packet arrives or a port is closed?",
+    "options": [
+      "RST (Reset)",
+      "SYN (Synchronize)",
+      "PSH (Push)",
+      "URG (Urgent)"
+    ],
+    "correctIndex": 0,
+    "explanation": "`RST` tears down a connection immediately without the graceful four-way FIN exchange."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which five fields uniquely identify a single TCP connection (the socket 5-tuple) on modern IP networks?",
+    "options": [
+      "Src MAC, Dst MAC, VLAN ID, MTU, TTL",
+      "Protocol, Src IP, Src Port, Dst IP, Dst Port",
+      "Hostname, Subnet mask, Gateway, DNS, DHCP lease",
+      "Seq number, Ack number, Window, Checksum, Flags"
+    ],
+    "correctIndex": 1,
+    "explanation": "Servers distinguish thousands of simultaneous clients on port 443 because every client connection carries a unique 5-tuple."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Why does graceful TCP connection termination normally use a 4-way handshake (`FIN`, `ACK`, `FIN`, `ACK`) instead of 3 packets?",
+    "options": [
+      "To verify Ethernet CRC twice",
+      "Because routers drop every third FIN segment",
+      "Because TCP is full-duplex, so each endpoint closes its own half of the stream independently",
+      "To exchange updated TLS certificates on disconnect"
+    ],
+    "correctIndex": 2,
+    "explanation": "One peer can finish sending (`FIN`→`ACK`) while continuing to receive remaining data until the second peer sends its own `FIN`→`ACK`."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which TCP header field implements end-to-end flow control by advertising how many bytes of free buffer space the receiver currently has?",
+    "options": [
+      "Data Offset",
+      "Sequence Number",
+      "Urgent Pointer",
+      "Window Size (`rwnd`)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The receiver's advertised window prevents a fast sender from overflowing a slower receiver's socket receive buffer."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which modern transport protocol powers HTTP/3 by running multiplexed, TLS-1.3-encrypted streams over UDP to eliminate TCP head-of-line blocking?",
+    "options": [
+      "QUIC",
+      "SCTP",
+      "DCCP",
+      "GRE"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under QUIC, packet loss stalls only the affected stream rather than every multiplexed HTTP request sharing the connection, and handshakes finish in 0–1 RTT."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which port number range is classified by IANA as \"well-known\" (system) ports?",
+    "options": [
+      "1024–49151",
+      "0–1023",
+      "49152–65535",
+      "1–255"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ports 0–1023 are system/well-known (e.g., 22, 53, 80, 443), 1024–49151 are registered, and 49152–65535 are dynamic/ephemeral."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "In a cumulative TCP acknowledgment, what does `ACK = 1501` confirm to the sender?",
+    "options": [
+      "Only byte 1501 arrived safely",
+      "1,501 separate packets were dropped",
+      "All bytes sequentially up through byte 1500 arrived, and byte 1501 is expected next",
+      "The TCP window has shrunk to 1,501 bytes"
+    ],
+    "correctIndex": 2,
+    "explanation": "TCP sequence numbers count bytes, so the ACK number always specifies the next contiguous byte sequence number the receiver expects."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "During a TCP SYN flood DoS attack, which server resource is primarily exhausted?",
+    "options": [
+      "DNS zone file disk space",
+      "CPU L1 instruction cache",
+      "Routing table AS numbers",
+      "The kernel's half-open connection backlog table (`SYN_RCVD` state)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Spoofed clients send SYNs and never reply with the final ACK, filling the backlog queue so legitimate users cannot establish new TCP connections."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Why does the peer initiating TCP teardown remain in the `TIME_WAIT` state for `2 × MSL` (Maximum Segment Lifetime)?",
+    "options": [
+      "To let delayed old packets expire from the network and handle retransmission if the final ACK is lost",
+      "To flush DNS caches before accepting a new IP address",
+      "To force the client to reconnect over UDP instead",
+      "To hold exclusive locks on disk files"
+    ],
+    "correctIndex": 0,
+    "explanation": "Waiting twice the maximum segment lifetime prevents stray packets from the closed connection from corrupting a newly opened socket reusing the same 5-tuple."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Once TCP's congestion window (`cwnd`) reaches `ssthresh` and enters Congestion Avoidance, how does `cwnd` grow under AIMD when ACKs arrive without loss?",
+    "options": [
+      "Exponentially (doubles every RTT)",
+      "Linearly (roughly +1 MSS per RTT)",
+      "Drops immediately to zero",
+      "Alternates between 1 and 64 MSS"
+    ],
+    "correctIndex": 1,
+    "explanation": "Additive Increase Multiplicative Decrease (AIMD) probes conservatively for extra bandwidth (+1 MSS/RTT) and cuts back aggressively upon congestion signals."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Which condition triggers TCP Fast Retransmit before waiting for the Retransmission Timeout (RTO) timer to expire?",
+    "options": [
+      "Receiving a single FIN packet",
+      "Seeing TTL fall below 10",
+      "Receiving 3 duplicate ACKs for the same sequence number",
+      "Receiving an ICMP Echo Reply"
+    ],
+    "correctIndex": 2,
+    "explanation": "Three duplicate ACKs signal that later segments arrived out of order while one segment is missing, letting TCP resend the lost segment promptly."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "How does TCP Reno react differently to 3 duplicate ACKs versus a full retransmission timeout?",
+    "options": [
+      "Both conditions close the TCP socket permanently",
+      "A timeout halves `cwnd`, while 3 duplicate ACKs drops `cwnd` to 1 MSS",
+      "TCP Reno ignores 3 duplicate ACKs entirely",
+      "3 duplicate ACKs triggers Fast Recovery (halving `cwnd`); a timeout resets `cwnd` all the way to 1 MSS"
+    ],
+    "correctIndex": 3,
+    "explanation": "Duplicate ACKs prove packets are still flowing (mild congestion), whereas a timeout suggests severe congestion requiring a reset to Slow Start."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What problem is Nagle's algorithm designed to mitigate in TCP?",
+    "options": [
+      "Excessive header overhead caused by sending many tiny 1-byte segments while unacknowledged data is already in flight",
+      "Unauthorized spoofing of BGP Autonomous Systems",
+      "ARP cache exhaustion on Layer 2 switches",
+      "DNS amplification attacks over UDP"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nagle's algorithm coalesces small writes into a single segment until an ACK arrives or an MSS fills, though low-latency interactive apps often set `TCP_NODELAY`."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "How do SYN cookies defend a TCP server against SYN flood attacks?",
+    "options": [
+      "By dropping all TCP traffic from outside the LAN",
+      "By encoding connection state cryptographically into the server's initial sequence number so no backlog memory is allocated until the client returns a valid ACK",
+      "By switching port 443 to ICMP automatically",
+      "By doubling the Ethernet MTU to 3,000 bytes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Legitimate clients echo back the sequence number + 1 in the handshake ACK, letting the server reconstruct the state without storing half-open entries."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which pair of default TCP ports does classic active-mode FTP use for its control and data channels, respectively?",
+    "options": [
+      "Port 20 control, Port 21 data",
+      "Port 22 control, Port 23 data",
+      "Port 21 control, Port 20 data",
+      "Port 25 control, Port 110 data"
+    ],
+    "correctIndex": 2,
+    "explanation": "FTP sends commands and status replies over TCP port 21 and transfers file payloads separately (originating from port 20 in active mode)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which legacy remote-login protocol transmits commands and passwords in unencrypted plaintext over TCP port 23?",
+    "options": [
+      "SSH",
+      "SFTP",
+      "HTTPS",
+      "Telnet"
+    ],
+    "correctIndex": 3,
+    "explanation": "Telnet exposes credentials to trivial packet sniffing; modern administration uses encrypted SSH (TCP port 22) instead."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which email retrieval protocol leaves messages on the mail server and synchronizes folders and read/unread flags across multiple devices (default port 143 / 993 TLS)?",
+    "options": [
+      "IMAP",
+      "SMTP",
+      "SNMP",
+      "NTP"
+    ],
+    "correctIndex": 0,
+    "explanation": "IMAP (Internet Message Access Protocol) supports multi-device mailbox sync, unlike basic POP3 which traditionally downloads and deletes mail locally."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which protocol synchronizes system clocks accurately across networked computers over UDP port 123?",
+    "options": [
+      "DHCP",
+      "NTP (Network Time Protocol)",
+      "LDAP",
+      "Syslog"
+    ],
+    "correctIndex": 1,
+    "explanation": "Accurate timekeeping via NTP is essential for log correlation, TLS certificate validation, Kerberos tickets, and distributed databases."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which default UDP port does an SNMP agent listen on for polling queries from a network management system?",
+    "options": [
+      "123",
+      "143",
+      "161",
+      "514"
+    ],
+    "correctIndex": 2,
+    "explanation": "SNMP agents accept requests on UDP port 161, while unsolicited alert notifications (traps) are sent to managers on UDP port 162."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What does the `DORA` sequence represent during a DHCP IPv4 address lease?",
+    "options": [
+      "Dial, Open, Route, Assign",
+      "Delete, Override, Renew, Abort",
+      "DNS, Option, Request, ARP",
+      "Discover, Offer, Request, Acknowledge"
+    ],
+    "correctIndex": 3,
+    "explanation": "A client broadcasts Discover, servers send Offer, the client selects one via Request, and the chosen server finalizes the lease with Acknowledge."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which DNS record type creates an alias mapping one domain name to another canonical domain name?",
+    "options": [
+      "CNAME",
+      "MX",
+      "NS",
+      "SOA"
+    ],
+    "correctIndex": 0,
+    "explanation": "`CNAME` (Canonical Name) points e.g. `www.example.com` to `example.com`, allowing IP updates in a single `A`/`AAAA` record."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which DNS record type specifies the mail servers responsible for receiving email for a domain (along with priority weights)?",
+    "options": [
+      "PTR",
+      "MX",
+      "TXT",
+      "SRV"
+    ],
+    "correctIndex": 1,
+    "explanation": "`MX` (Mail Exchanger) records include preference numbers where lower values indicate higher-priority primary mail servers."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which diagnostic command traces every intermediate router hop and its round-trip time along the path to a remote host?",
+    "options": [
+      "arp -a",
+      "ifconfig",
+      "traceroute (`tracert` on Windows)",
+      "chmod"
+    ],
+    "correctIndex": 2,
+    "explanation": "`traceroute` sends probes with incrementing TTL/Hop Limit values (1, 2, 3...) to reveal each router along the route."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "How does a recursive DNS query differ from an iterative DNS query?",
+    "options": [
+      "Iterative queries work only for IPv6 addresses",
+      "Recursive queries bypass DNS TTL caching permanently",
+      "Iterative queries require TCP port 443",
+      "In a recursive query, the server resolves the full answer on the client's behalf; in an iterative query, the server returns its best cached answer or referral"
+    ],
+    "correctIndex": 3,
+    "explanation": "Stub clients send recursive queries to a local resolver, which then performs iterative queries against root, TLD, and authoritative nameservers."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which DNS record type is used for reverse DNS lookups, mapping an IP address back to a hostname?",
+    "options": [
+      "PTR",
+      "A",
+      "CNAME",
+      "NS"
+    ],
+    "correctIndex": 0,
+    "explanation": "`PTR` records live under special reverse zones (`in-addr.arpa` for IPv4 and `ip6.arpa` for IPv6) and are frequently checked for email anti-spam verification."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Why is Passive FTP generally preferred over Active FTP behind client-side NAT routers and firewalls?",
+    "options": [
+      "Passive FTP encrypts all file transfers with TLS automatically",
+      "In Passive FTP, the client initiates both control and data connections outbound, avoiding blocked inbound server callbacks",
+      "Passive FTP combines data and control into a single UDP packet",
+      "Passive FTP requires zero authentication"
+    ],
+    "correctIndex": 1,
+    "explanation": "In Active FTP, the server tries to open an inbound connection back to the client's ephemeral port, which firewalls commonly block."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which default TCP port is standardized for authenticated email submission from mail clients to an SMTP server (with STARTTLS)?",
+    "options": [
+      "21",
+      "110",
+      "587",
+      "993"
+    ],
+    "correctIndex": 2,
+    "explanation": "Port 25 is used primarily for server-to-server relay (and often blocked for residential clients), whereas port 587 is dedicated to authenticated client submission."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "What are the default TLS-encrypted TCP ports for POP3S and IMAPS, respectively?",
+    "options": [
+      "110 and 143",
+      "465 and 587",
+      "993 and 995",
+      "995 and 993"
+    ],
+    "correctIndex": 3,
+    "explanation": "Implicit-TLS POP3S listens on TCP 995 (plaintext POP3 is 110), and IMAPS listens on TCP 993 (plaintext IMAP is 143)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which stripped-down file transfer protocol runs over UDP port 69 with no built-in authentication, widely used for network PXE booting and router firmware?",
+    "options": [
+      "TFTP (Trivial File Transfer Protocol)",
+      "SFTP",
+      "FTPS",
+      "SMB"
+    ],
+    "correctIndex": 0,
+    "explanation": "TFTP is simple enough to fit inside small network-card ROM firmware, transferring small boot images over UDP without login credentials."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which transport protocol and default port does BGP use to establish peering sessions between routers?",
+    "options": [
+      "UDP port 520",
+      "TCP port 179",
+      "IP protocol 89 directly",
+      "TCP port 53"
+    ],
+    "correctIndex": 1,
+    "explanation": "BGP relies on TCP port 179 for reliable, ordered delivery of large global routing tables, unlike RIP (UDP 520) or OSPF (IP protocol 89)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "In RIP (Routing Information Protocol), what is the maximum valid hop count before a destination is treated as unreachable (\"infinity\")?",
+    "options": [
+      "8 hops",
+      "10 hops",
+      "15 hops",
+      "255 hops"
+    ],
+    "correctIndex": 2,
+    "explanation": "RIP sets metric 16 as unreachable infinity to bound count-to-infinity loops, limiting RIP to small networks of 15 hops or fewer."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which ICMP message type do intermediate routers send back to reveal themselves during a `traceroute` scan?",
+    "options": [
+      "ICMP Echo Reply (Type 0)",
+      "ICMP Source Quench (Type 4)",
+      "ICMP Redirect (Type 5)",
+      "ICMP Time Exceeded (Type 11)"
+    ],
+    "correctIndex": 3,
+    "explanation": "When a router decrements a probe's TTL to 0, it drops the packet and emits ICMP Time Exceeded, identifying its IP address and RTT."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What security property does DNSSEC add to standard DNS?",
+    "options": [
+      "Cryptographic origin authentication and data integrity via digital signatures (without encrypting queries)",
+      "Full end-to-end TLS encryption of DNS queries",
+      "Automatic blocking of DDoS SYN floods",
+      "Compression of IPv6 addresses into 32 bits"
+    ],
+    "correctIndex": 0,
+    "explanation": "DNSSEC prevents forged/poisoned DNS answers by validating signature chains (`RRSIG`/`DNSKEY`/`DS`); confidentiality requires DoH or DoT."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Which DNS record type stores arbitrary text strings relied upon by SPF, DKIM, DMARC email policies, and domain-ownership verification?",
+    "options": [
+      "SOA",
+      "TXT",
+      "PTR",
+      "AAAA"
+    ],
+    "correctIndex": 1,
+    "explanation": "`TXT` records attach structured metadata strings directly to DNS zones without altering address resolution records."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What is the main purpose of sending a Gratuitous ARP packet on a local LAN?",
+    "options": [
+      "Requesting a brand-new DHCP lease from an ISP",
+      "Resolving an external domain name to an IPv6 address",
+      "Unsolicitedly announcing one's own IP-to-MAC mapping to detect duplicate IPs or update peer/switch caches after failover",
+      "Closing an idle TCP connection gracefully"
+    ],
+    "correctIndex": 2,
+    "explanation": "Virtual IPs during high-availability router failover broadcast Gratuitous ARP so hosts and switches immediately learn the standby node's MAC address."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "In BGP routing, what are the two primary uses of the `AS-PATH` attribute?",
+    "options": [
+      "Encrypting BGP payloads and assigning DHCP leases",
+      "Calculating link latency in nanoseconds and electing STP root bridges",
+      "Assigning MAC addresses and fragmenting IPv4 packets",
+      "Loop prevention (ignoring routes containing one's own AS) and preferring routes with fewer AS hops"
+    ],
+    "correctIndex": 3,
+    "explanation": "If a BGP router receives a prefix whose `AS-PATH` already includes its own Autonomous System number, it drops the announcement to prevent routing loops."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What distinguishes eBGP from iBGP?",
+    "options": [
+      "eBGP exchanges routes between different Autonomous Systems; iBGP distributes routes among routers inside the same Autonomous System",
+      "eBGP runs only over UDP while iBGP runs over TCP",
+      "iBGP uses Dijkstra's algorithm exclusively",
+      "eBGP works only for IPv6 addresses"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because iBGP peers share one AS, iBGP enforces special split-horizon rules (full mesh or route reflectors) to avoid internal loops."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "How does OSPF scale cleanly across large enterprise networks without flooding every router with every link change?",
+    "options": [
+      "By dropping all routes beyond 15 hops",
+      "By dividing the topology into hierarchical Areas connected through backbone Area 0",
+      "By disabling link-state advertisements completely",
+      "By broadcasting ARP packets across WAN tunnels"
+    ],
+    "correctIndex": 1,
+    "explanation": "Area Border Routers summarize reachability between non-backbone areas and Area 0, isolating LSA flooding and SPF recalculations."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "Which modern Linux command from `iproute2` replaces legacy `netstat` to inspect open TCP/UDP sockets, states, and listening ports faster?",
+    "options": [
+      "arp",
+      "dig",
+      "ss",
+      "scp"
+    ],
+    "correctIndex": 2,
+    "explanation": "`ss -tulnp` queries kernel socket information directly via Netlink, making it far faster than `netstat` on servers with thousands of connections."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What primary problem does NAT (Network Address Translation) solve for IPv4 networks?",
+    "options": [
+      "Eliminates the need for DNS servers",
+      "Doubles Wi-Fi radio frequency range",
+      "Encrypts internal LAN traffic with AES-256",
+      "Conserves scarce public IPv4 addresses by allowing private LAN hosts to share public IP(s) at the edge router"
+    ],
+    "correctIndex": 3,
+    "explanation": "Edge routers rewrite source/destination IP headers between RFC 1918 private addresses and routable public addresses."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What does configuring VLANs (Virtual LANs) on a managed Layer 2 switch achieve?",
+    "options": [
+      "Logically partitions one physical switch into multiple isolated broadcast domains",
+      "Increases physical cable length past 10 km",
+      "Replaces all routers on the Internet",
+      "Converts copper Ethernet directly to wireless Wi-Fi"
+    ],
+    "correctIndex": 0,
+    "explanation": "VLANs improve security and reduce broadcast chatter by isolating departments or guest devices even when plugged into the same physical switch chassis."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which three unlicensed radio frequency bands are utilized by Wi-Fi 6E and Wi-Fi 7 routers?",
+    "options": [
+      "900 MHz, 1.8 GHz, and 2.4 GHz",
+      "2.4 GHz, 5 GHz, and 6 GHz",
+      "1 GHz, 3 GHz, and 10 GHz",
+      "5 GHz, 12 GHz, and 60 GHz"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wi-Fi 6E and Wi-Fi 7 extend traditional 2.4 GHz and 5 GHz bands into the wide, less congested 6 GHz spectrum."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Compared to 5 GHz Wi-Fi, what is the main physical advantage of the 2.4 GHz Wi-Fi band?",
+    "options": [
+      "Zero interference from Bluetooth or microwaves",
+      "Higher maximum gigabit peak throughput",
+      "Greater range and better penetration through walls and solid obstacles",
+      "Exclusive support for WPA3 encryption"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lower-frequency 2.4 GHz waves attenuate less through walls, though they offer narrower channels and face heavier crowding."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What does SSID stand for in wireless LANs?",
+    "options": [
+      "Secure Socket Identifier",
+      "Static Subnet ID",
+      "Switch Serial Interface Data",
+      "Service Set Identifier"
+    ],
+    "correctIndex": 3,
+    "explanation": "The SSID is the human-readable name broadcast by an access point so devices can identify and join a wireless network (while BSSID identifies the AP radio MAC)."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "What is the primary role of a reverse proxy (such as Nginx or HAProxy) placed in front of backend web servers?",
+    "options": [
+      "Accept client requests on behalf of backend servers for load balancing, TLS termination, caching, and masking backend IPs",
+      "Hide outbound employee browsing history from external websites",
+      "Assign dynamic IPv4 addresses via DHCP",
+      "Route BGP prefixes between global ISPs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike a forward proxy that represents clients, a reverse proxy represents servers and centralizes edge security, compression, and traffic distribution."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "easy",
+    "questionText": "Which modern Wi-Fi security standard replaces WPA2's PSK handshake with SAE (Simultaneous Authentication of Equals) to thwart offline dictionary attacks?",
+    "options": [
+      "WEP",
+      "WPA3",
+      "TKIP",
+      "WPS"
+    ],
+    "correctIndex": 1,
+    "explanation": "WPA3 also enforces Protected Management Frames and forward secrecy so captured handshakes cannot be brute-forced offline."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which IEEE standard inserts a 4-byte VLAN tag inside Ethernet frames so trunk links between switches can carry multiple VLANs simultaneously?",
+    "options": [
+      "IEEE 802.11ax",
+      "IEEE 802.1D",
+      "IEEE 802.1Q",
+      "IEEE 802.1X"
+    ],
+    "correctIndex": 2,
+    "explanation": "802.1Q embeds a 12-bit VLAN Identifier (supporting up to 4,094 usable VLANs) directly into the Layer 2 frame header."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which Layer 2 protocol prevents infinite broadcast storms in switch networks containing redundant physical links by blocking duplicate paths?",
+    "options": [
+      "ARP",
+      "LACP",
+      "OSPF",
+      "STP (Spanning Tree Protocol)"
+    ],
+    "correctIndex": 3,
+    "explanation": "STP (IEEE 802.1D) and faster RSTP (802.1w) build a loop-free logical tree and automatically unblock standby ports if an active link fails."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "How does PAT (Port Address Translation / NAT Overload) allow hundreds of LAN devices to share a single public IPv4 address concurrently?",
+    "options": [
+      "By translating each internal `(IP, port)` socket to a unique source port on the router's public IP address",
+      "By giving every device a unique MAC address on the ISP router",
+      "By compressing all internal payloads into one TCP connection",
+      "By disabling IPv4 checksums"
+    ],
+    "correctIndex": 0,
+    "explanation": "The NAT router keeps a translation table keyed by public port so return packets map accurately back to the originating internal host."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which optional Wi-Fi handshake mechanism mitigates the \"hidden node problem,\" where two clients cannot hear each other but collide at the access point?",
+    "options": [
+      "CSMA/CD jam signal",
+      "RTS/CTS (Request to Send / Clear to Send)",
+      "802.1Q frame tagging",
+      "DHCP Discover broadcast"
+    ],
+    "correctIndex": 1,
+    "explanation": "When the AP responds with CTS, all nearby stations—even those hidden from the sender—update their virtual carrier sense timers and defer transmitting."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "Which protocol aggregates multiple physical Ethernet switch ports into one logical high-bandwidth link with automatic failover?",
+    "options": [
+      "VRRP",
+      "SNMP",
+      "LACP (Link Aggregation Control Protocol)",
+      "ICMP"
+    ],
+    "correctIndex": 2,
+    "explanation": "LACP (IEEE 802.3ad / 802.1AX) negotiates bundled port channels dynamically so miswired links are caught safely."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "medium",
+    "questionText": "In North America, which three 20 MHz channels in the 2.4 GHz Wi-Fi band are completely non-overlapping?",
+    "options": [
+      "Channels 1, 2, and 3",
+      "Channels 2, 5, and 8",
+      "Channels 1, 5, and 10",
+      "Channels 1, 6, and 11"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because 2.4 GHz channels are spaced 5 MHz apart but occupy ~20 MHz width, placing adjacent APs on 1, 6, and 11 avoids destructive adjacent-channel interference."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "When two different routing protocols (such as OSPF and RIP) advertise a route to the exact same destination prefix, what value does a router compare to pick the more trustworthy source?",
+    "options": [
+      "Administrative Distance (lower value wins)",
+      "MTU size (higher value wins)",
+      "VLAN ID (lower value wins)",
+      "TTL field (higher value wins)"
+    ],
+    "correctIndex": 0,
+    "explanation": "By standard convention (e.g., Cisco), directly connected = 0, static = 1, eBGP = 20, OSPF = 110, and RIP = 120; the lower AD enters the routing table."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What key capability separates a Layer 7 load balancer from a Layer 4 load balancer?",
+    "options": [
+      "Layer 4 parses URL paths and HTTP cookies while Layer 7 reads only MAC addresses",
+      "Layer 4 forwards strictly on IP/port headers; Layer 7 terminates the connection to inspect HTTP URLs, headers, or cookies for smart routing",
+      "Layer 7 operates only over Ethernet hubs",
+      "Layer 4 requires TLS decryption for every packet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Layer 4 achieves ultra-low latency with minimal inspection, while Layer 7 enables path-based routing (`/api` vs `/images`), A/B tests, and header rewriting."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "On an IEEE 802.1Q VLAN trunk link between two switches, how are frames belonging to the configured \"Native VLAN\" transmitted by default?",
+    "options": [
+      "Encrypted with WPA3",
+      "Duplicated onto every VLAN simultaneously",
+      "Untagged (without an 802.1Q header)",
+      "Dropped silently unless routed through NAT"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because native VLAN frames carry no tag on the trunk, both switch ends must match native VLAN IDs to avoid VLAN hopping or misdirected traffic."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "How do switches running Spanning Tree Protocol (STP) elect the Root Bridge?",
+    "options": [
+      "The switch with the highest uptime wins",
+      "The switch with the most active RJ-45 ports wins",
+      "The switch with the highest IPv4 management address wins",
+      "The switch with the lowest Bridge ID (priority combined with base MAC address) wins"
+    ],
+    "correctIndex": 3,
+    "explanation": "Switches exchange Bridge Protocol Data Units (BPDUs); administrators explicitly lower a core switch's priority so it reliably becomes the Root Bridge."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "How does a stateful firewall improve security and usability over a stateless packet-filtering firewall?",
+    "options": [
+      "It tracks active connection state tables so legitimate return traffic is permitted automatically without opening wide inbound port rules",
+      "It eliminates the need for IP addresses",
+      "It compresses all HTTP traffic by 90%",
+      "It inspects physical fiber optic light wavelengths"
+    ],
+    "correctIndex": 0,
+    "explanation": "A stateless filter evaluates every packet in isolation, whereas a stateful firewall verifies whether inbound packets belong to an established, valid outbound flow."
+  },
+  {
+    "topicId": "cs-os-networking",
+    "difficulty": "hard",
+    "questionText": "What network design pattern does \"Router-on-a-Stick\" describe?",
+    "options": [
+      "Replacing a core switch with a single Wi-Fi repeater",
+      "Running BGP over a USB flash drive",
+      "Plugging two Ethernet cables into one RJ-45 jack",
+      "Connecting a single physical router interface to a switch trunk port and creating 802.1Q subinterfaces to route between multiple VLANs"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each subinterface serves as the default gateway for one VLAN, enabling cost-effective inter-VLAN routing in small networks at the expense of shared trunk bandwidth."
+  }
+]

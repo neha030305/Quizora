@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of Maharashtra?",
+    "options": [
+      "Mumbai",
+      "Pune",
+      "Nagpur",
+      "Nashik"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mumbai is the capital of Maharashtra and serves as India's financial and commercial hub."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of Tamil Nadu?",
+    "options": [
+      "Coimbatore",
+      "Chennai",
+      "Tiruchirappalli",
+      "Madurai"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chennai, located on the Coromandel Coast, is the capital and largest city of Tamil Nadu."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Karnataka?",
+    "options": [
+      "Mangaluru",
+      "Mysuru",
+      "Bengaluru",
+      "Hubballi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bengaluru (formerly Bangalore) is the capital of Karnataka and lies on the Deccan Plateau."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city is the capital of West Bengal?",
+    "options": [
+      "Howrah",
+      "Siliguri",
+      "Durgapur",
+      "Kolkata"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kolkata, situated along the eastern bank of the Hooghly River, is the capital of West Bengal."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "What is the capital of Uttar Pradesh?",
+    "options": [
+      "Lucknow",
+      "Varanasi",
+      "Agra",
+      "Kanpur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lucknow, situated on the banks of the Gomti River, is the capital of Uttar Pradesh."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city serves as the capital of Rajasthan?",
+    "options": [
+      "Ajmer",
+      "Jaipur",
+      "Jodhpur",
+      "Udaipur"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jaipur, founded by Maharaja Sawai Jai Singh II in 1727, is the capital of Rajasthan."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city is the summer capital of Himachal Pradesh?",
+    "options": [
+      "Manali",
+      "Dharamshala",
+      "Shimla",
+      "Solan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Shimla serves as the summer capital of Himachal Pradesh and was formerly the British summer capital of India."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "What is the winter capital of Uttarakhand?",
+    "options": [
+      "Nainital",
+      "Rishikesh",
+      "Haridwar",
+      "Dehradun"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dehradun functions as the winter capital and largest city of Uttarakhand in the Doon Valley."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "What is the capital of the Union Territory of Puducherry?",
+    "options": [
+      "Puducherry",
+      "Yanam",
+      "Karaikal",
+      "Mahe"
+    ],
+    "correctIndex": 0,
+    "explanation": "The coastal town of Puducherry serves as the capital of the Union Territory comprising four enclaves."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "What is the capital city of the Union Territory of Jammu and Kashmir in winter?",
+    "options": [
+      "Anantnag",
+      "Jammu",
+      "Baramulla",
+      "Kathua"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jammu serves as the winter capital of Jammu and Kashmir, while Srinagar serves as the summer capital."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "In which year did New Delhi officially replace Calcutta as the capital of British India?",
+    "options": [
+      "1931",
+      "1947",
+      "1911",
+      "1905"
+    ],
+    "correctIndex": 2,
+    "explanation": "King George V announced the transfer of the capital from Calcutta to Delhi at the Delhi Durbar on December 12, 1911."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "On which date is Karnataka Rajyotsava (Formation Day) celebrated every year?",
+    "options": [
+      "August 15",
+      "October 2",
+      "January 26",
+      "November 1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Karnataka was formed on November 1, 1956, under the States Reorganisation Act as Mysore State."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which state was renamed Tamil Nadu in January 1969?",
+    "options": [
+      "Madras State",
+      "Travancore State",
+      "Carnatic State",
+      "Coromandel State"
+    ],
+    "correctIndex": 0,
+    "explanation": "Madras State was officially renamed Tamil Nadu in 1969 under Chief Minister C. N. Annadurai."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "In which year was Mysore State officially renamed Karnataka?",
+    "options": [
+      "1978",
+      "1973",
+      "1981",
+      "1966"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mysore State was renamed Karnataka on November 1, 1973, during the tenure of Chief Minister D. Devaraj Urs."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "In which year was the name of Orissa officially changed to Odisha?",
+    "options": [
+      "2014",
+      "2006",
+      "2011",
+      "2009"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Orissa (Alteration of Name) Act, 2011 changed the state's English name to Odisha and its language to Odia."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which state was formerly known as the United Provinces until January 1950?",
+    "options": [
+      "Madhya Pradesh",
+      "Himachal Pradesh",
+      "Andhra Pradesh",
+      "Uttar Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "The United Provinces was renamed Uttar Pradesh on January 24, 1950, two days before the Constitution took effect."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "On which date is Gujarat Day celebrated to mark the state's formation in 1960?",
+    "options": [
+      "May 1",
+      "June 2",
+      "November 1",
+      "April 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both Maharashtra and Gujarat celebrate their formation day on May 1, marking the 1960 bifurcation of Bombay State."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which northeastern state was formed as India's 22nd state after a referendum ended its monarchy?",
+    "options": [
+      "Nagaland",
+      "Sikkim",
+      "Goa",
+      "Mizoram"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sikkim joined India as its 22nd state in 1975 after its residents voted to abolish the Chogyal monarchy."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which is the primary official language of Tamil Nadu?",
+    "options": [
+      "Telugu",
+      "Malayalam",
+      "Tamil",
+      "Kannada"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tamil, one of the world's oldest surviving classical languages, is the primary official language of Tamil Nadu."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which language is the primary official language of Odisha?",
+    "options": [
+      "Assamese",
+      "Maithili",
+      "Bengali",
+      "Odia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Odia is the official language of Odisha and was granted Classical Language status in 2014."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which is the official language of West Bengal?",
+    "options": [
+      "Bengali",
+      "Assamese",
+      "Hindi",
+      "Odia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bengali (Bangla) is the official language of West Bengal, with English also used for official purposes."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which language is the official language of Punjab?",
+    "options": [
+      "Hindi",
+      "Punjabi",
+      "Urdu",
+      "Dogri"
+    ],
+    "correctIndex": 1,
+    "explanation": "Punjabi, written in the Gurmukhi script, is the sole official language of the state of Punjab."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which script is primarily used to write the Marathi language?",
+    "options": [
+      "Grantha",
+      "Sharada",
+      "Devanagari",
+      "Modi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Marathi is written in the Devanagari script (called Balbodh), while the Modi script was used historically."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "How many languages are currently listed in the Eighth Schedule of the Indian Constitution?",
+    "options": [
+      "24",
+      "18",
+      "20",
+      "22"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Eighth Schedule currently recognizes 22 scheduled languages, up from the original 14 in 1950."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city in Kerala is nicknamed the 'Venice of the East' for its backwaters and canals?",
+    "options": [
+      "Alappuzha",
+      "Kollam",
+      "Kottayam",
+      "Kannur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Alappuzha (Alleppey) is called the 'Venice of the East' because of its dense network of canals and lagoons."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which Indian city is widely known as the 'Garden City of India'?",
+    "options": [
+      "Pune",
+      "Bengaluru",
+      "Mysuru",
+      "Chandigarh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bengaluru is nicknamed the 'Garden City of India' for its historic parks such as Lalbagh and Cubbon Park."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city is known as the 'Oxford of the East' for its concentration of educational institutions?",
+    "options": [
+      "Hyderabad",
+      "Varanasi",
+      "Pune",
+      "Aligarh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pune earned the nickname 'Oxford of the East' because of its many universities, colleges, and research institutes."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city in Jharkhand is popularly known as the 'Coal Capital of India'?",
+    "options": [
+      "Bokaro",
+      "Hazaribagh",
+      "Giridih",
+      "Dhanbad"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dhanbad is called the 'Coal Capital of India' due to the vast Jharia and surrounding coalfields."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city in Uttar Pradesh is known as the 'City of Taj'?",
+    "options": [
+      "Agra",
+      "Varanasi",
+      "Prayagraj",
+      "Mathura"
+    ],
+    "correctIndex": 0,
+    "explanation": "Agra, located on the Yamuna River, is globally famed as the 'City of Taj' after the Taj Mahal."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which Indian state is popularly known as the 'Spice Garden of India'?",
+    "options": [
+      "Assam",
+      "Kerala",
+      "Karnataka",
+      "Tamil Nadu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kerala is called the 'Spice Garden of India' for its centuries-old production of black pepper, cardamom, and cloves."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which northeastern state's name literally means 'Abode of Clouds'?",
+    "options": [
+      "Mizoram",
+      "Manipur",
+      "Meghalaya",
+      "Arunachal Pradesh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Meghalaya is derived from Sanskrit words meaning 'abode of clouds', reflecting its heavy monsoon rainfall."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city in Uttarakhand is famously called the 'Yoga Capital of the World'?",
+    "options": [
+      "Dehradun",
+      "Mussoorie",
+      "Haridwar",
+      "Rishikesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rishikesh, situated in the Himalayan foothills along the Ganga, is internationally known as the 'Yoga Capital of the World'."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city in Uttar Pradesh is famed as the 'Glass City' or 'City of Bangles'?",
+    "options": [
+      "Firozabad",
+      "Meerut",
+      "Moradabad",
+      "Aligarh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Firozabad has been the centre of India's glassmaking and bangle industry for centuries."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city in Uttar Pradesh is widely known as the 'Brass City' of India?",
+    "options": [
+      "Aligarh",
+      "Moradabad",
+      "Bareilly",
+      "Jhansi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Moradabad is renowned worldwide for its intricate brassware exports, earning the title 'Brass City'."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city in Tamil Nadu is called the 'Temple City' or 'Athens of the East'?",
+    "options": [
+      "Kanchipuram",
+      "Vellore",
+      "Madurai",
+      "Thanjavur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Madurai, home to the Meenakshi Amman Temple, has earned the sobriquets 'Athens of the East' and 'Temple City'."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which state is known as the 'Sugar Bowl of India' due to its massive sugarcane output?",
+    "options": [
+      "Bihar",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Uttar Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Uttar Pradesh has historically been the largest producer of sugarcane in India, earning the title 'Sugar Bowl of India'."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city in Karnataka is nicknamed the 'Sandalwood City of India'?",
+    "options": [
+      "Mysuru",
+      "Shivamogga",
+      "Ballari",
+      "Udupi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mysuru is known as the 'Sandalwood City' for its historic sandalwood forests, oil, and carving industry."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city in Maharashtra is known as the 'City of Seven Islands'?",
+    "options": [
+      "Ratnagiri",
+      "Mumbai",
+      "Alibaug",
+      "Thane"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mumbai originally consisted of seven islands reclaimed and merged during the colonial era into one landmass."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which Indian state has the longest mainland coastline?",
+    "options": [
+      "Maharashtra",
+      "Andhra Pradesh",
+      "Gujarat",
+      "Tamil Nadu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gujarat has the longest coastline among all Indian states, heavily indented by the Gulfs of Kutch and Khambhat."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which Indian state is the third-largest by geographical area?",
+    "options": [
+      "Uttar Pradesh",
+      "Gujarat",
+      "Karnataka",
+      "Maharashtra"
+    ],
+    "correctIndex": 3,
+    "explanation": "After Rajasthan and Madhya Pradesh, Maharashtra is India's third-largest state by land area."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which is the largest Union Territory in India by geographical area?",
+    "options": [
+      "Ladakh",
+      "Andaman and Nicobar Islands",
+      "Delhi",
+      "Jammu and Kashmir"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ladakh covers roughly 59,146 sq km under India's administration, making it the largest UT by area."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which is the most populous Union Territory in India according to the 2011 Census?",
+    "options": [
+      "Jammu and Kashmir",
+      "Delhi",
+      "Puducherry",
+      "Chandigarh"
+    ],
+    "correctIndex": 1,
+    "explanation": "The National Capital Territory of Delhi had a population of about 16.79 million in the 2011 Census."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which Indian state recorded the highest sex ratio (1,084 females per 1,000 males) in the 2011 Census?",
+    "options": [
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Kerala",
+      "Manipur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kerala led all Indian states in the 2011 Census with 1,084 females per 1,000 males."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which Indian state recorded the lowest overall literacy rate in the 2011 Census?",
+    "options": [
+      "Arunachal Pradesh",
+      "Rajasthan",
+      "Jharkhand",
+      "Bihar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bihar had the lowest literacy rate among Indian states in the 2011 Census at 61.8 percent."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "How many Indian states does the Tropic of Cancer (23.5° N) pass through?",
+    "options": [
+      "8",
+      "9",
+      "6",
+      "7"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Tropic of Cancer passes through 8 states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which Indian state is famously nicknamed the 'Apple State of India'?",
+    "options": [
+      "Uttarakhand",
+      "Himachal Pradesh",
+      "Sikkim",
+      "Meghalaya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Himachal Pradesh is widely known as the 'Apple State of India' due to its extensive apple orchards."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which is the largest district in India by geographical area?",
+    "options": [
+      "Jaisalmer",
+      "Bikaner",
+      "Kachchh",
+      "Leh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kachchh (Kutch) in Gujarat spans over 45,674 sq km, making it India's largest district by area."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which state has the shortest coastline among the nine coastal states of India?",
+    "options": [
+      "Odisha",
+      "West Bengal",
+      "Karnataka",
+      "Goa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Goa has the shortest coastline among India's coastal states, stretching just over 100 km along the Arabian Sea."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which Indian state shares its eastern border with Myanmar and its northern border with China?",
+    "options": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Sikkim",
+      "Nagaland"
+    ],
+    "correctIndex": 0,
+    "explanation": "Arunachal Pradesh borders Bhutan to the west, China to the north, and Myanmar to the east."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which group of seven northeastern states is collectively referred to as the 'Seven Sisters'?",
+    "options": [
+      "West Bengal, Assam, Sikkim, Manipur, Meghalaya, Mizoram, Tripura",
+      "Assam, Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Tripura",
+      "Assam, Arunachal, Sikkim, Meghalaya, Mizoram, Nagaland, Tripura",
+      "Assam, Sikkim, Manipur, Meghalaya, Mizoram, Nagaland, Tripura"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sikkim is called the 'Brother' state to the Seven Sisters, not one of the original seven."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which state is the only Indian state to share a land border with Nepal, Bhutan, and Bangladesh?",
+    "options": [
+      "Bihar",
+      "Sikkim",
+      "West Bengal",
+      "Assam"
+    ],
+    "correctIndex": 2,
+    "explanation": "West Bengal borders Nepal to the northwest, Bhutan to the north, and Bangladesh to the east."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which Indian state lies entirely south of the Tropic of Cancer?",
+    "options": [
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Gujarat",
+      "Maharashtra"
+    ],
+    "correctIndex": 3,
+    "explanation": "All of Maharashtra lies south of 23.5° N, whereas Gujarat, Rajasthan, and Madhya Pradesh are crossed by it."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city is served by Indira Gandhi International Airport?",
+    "options": [
+      "New Delhi",
+      "Chandigarh",
+      "Lucknow",
+      "Jaipur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Indira Gandhi International Airport serves the National Capital Region and is India's busiest airport."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city is served by Chhatrapati Shivaji Maharaj International Airport?",
+    "options": [
+      "Surat",
+      "Mumbai",
+      "Pune",
+      "Nagpur"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chhatrapati Shivaji Maharaj International Airport is the primary international airport serving Mumbai."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which Indian product became the very first to receive a Geographical Indication (GI) tag in 2004?",
+    "options": [
+      "Kanchipuram Silk",
+      "Kashmiri Saffron",
+      "Darjeeling Tea",
+      "Alphonso Mango"
+    ],
+    "correctIndex": 2,
+    "explanation": "Darjeeling Tea received India's first GI tag in 2004–05 to protect its distinct origin and reputation."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Hirakud Dam, one of the longest earthen dams in the world, is built across the Mahanadi River in which state?",
+    "options": [
+      "West Bengal",
+      "Jharkhand",
+      "Chhattisgarh",
+      "Odisha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hirakud Dam stands near Sambalpur in Odisha and controls floods in the Mahanadi delta."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "The Sardar Sarovar Dam is built on the Narmada River in which Indian state?",
+    "options": [
+      "Gujarat",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Maharashtra"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sardar Sarovar Dam is located in Narmada district, Gujarat, near the Statue of Unity."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Tehri Dam, India's tallest dam, is located in which state?",
+    "options": [
+      "Himachal Pradesh",
+      "Uttarakhand",
+      "Jammu and Kashmir",
+      "Sikkim"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tehri Dam stands on the Bhagirathi River in Uttarakhand at a height of 260.5 metres."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Visakhapatnam Port, a major natural harbour on the Bay of Bengal, is located in which state?",
+    "options": [
+      "Tamil Nadu",
+      "West Bengal",
+      "Andhra Pradesh",
+      "Odisha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Visakhapatnam is India's deepest landlocked and protected major port on the east coast."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "New Mangalore Port is located in which Indian state?",
+    "options": [
+      "Maharashtra",
+      "Kerala",
+      "Goa",
+      "Karnataka"
+    ],
+    "correctIndex": 3,
+    "explanation": "New Mangalore Port at Panambur is the only major port in Karnataka."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Which city is served by Rajiv Gandhi International Airport?",
+    "options": [
+      "Hyderabad",
+      "Visakhapatnam",
+      "Vijayawada",
+      "Bengaluru"
+    ],
+    "correctIndex": 0,
+    "explanation": "Located at Shamshabad, Rajiv Gandhi International Airport serves Hyderabad, the capital of Telangana."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Madhubani (Mithila) painting, a famous GI-tagged folk art, originates from which state?",
+    "options": [
+      "Uttar Pradesh",
+      "Bihar",
+      "Odisha",
+      "Jharkhand"
+    ],
+    "correctIndex": 1,
+    "explanation": "Madhubani painting originated in the Mithila region of Bihar and is noted for intricate geometric patterns."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Where is the Indian Agricultural Research Institute (IARI), popularly called Pusa Institute, headquartered?",
+    "options": [
+      "Pune",
+      "Karnal",
+      "New Delhi",
+      "Ludhiana"
+    ],
+    "correctIndex": 2,
+    "explanation": "IARI moved from Pusa in Bihar to New Delhi after the 1934 earthquake and leads Indian crop research."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Jawaharlal Nehru Port (Nhava Sheva), India's largest container port by volume, lies in which state?",
+    "options": [
+      "Gujarat",
+      "Goa",
+      "Tamil Nadu",
+      "Maharashtra"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located across the harbour from Mumbai in Raigad district, JNPT handles a major share of India's container traffic."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the Botanical Survey of India (BSI) located?",
+    "options": [
+      "Kolkata",
+      "Shillong",
+      "Bengaluru",
+      "Dehradun"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Botanical Survey of India, founded in 1890, is headquartered in Kolkata, West Bengal."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "In which city does the Karnataka State Legislature hold its annual winter session?",
+    "options": [
+      "Kalaburagi",
+      "Belagavi",
+      "Mysuru",
+      "Hubballi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Karnataka holds its winter session at Suvarna Vidhana Soudha in Belagavi to highlight North Karnataka issues."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city replaced Shillong as the capital of Assam in 1973?",
+    "options": [
+      "Jorhat",
+      "Dibrugarh",
+      "Dispur",
+      "Silchar"
+    ],
+    "correctIndex": 2,
+    "explanation": "After Meghalaya was carved out with Shillong as its capital, Assam shifted its capital to Dispur (a locality of Guwahati) in 1973."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which planned city adjacent to Raipur is being developed as Chhattisgarh's new administrative capital?",
+    "options": [
+      "Durg",
+      "Korba",
+      "Bilaspur",
+      "Nava Raipur Atal Nagar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nava Raipur Atal Nagar is a greenfield smart city located about 17 km southeast of old Raipur."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Where is the winter seat of the Himachal Pradesh Legislative Assembly located?",
+    "options": [
+      "Tapovan, Dharamshala",
+      "Palampur",
+      "Mandi",
+      "Kullu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Himachal Pradesh's winter assembly sessions are held at Tapovan near Dharamshala in Kangra district."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city served as the capital of British India before the 1911 announcement moved it to Delhi?",
+    "options": [
+      "Bombay",
+      "Calcutta",
+      "Madras",
+      "Simla"
+    ],
+    "correctIndex": 1,
+    "explanation": "Calcutta (now Kolkata) was the capital of British India from 1772 until the capital moved to Delhi in 1911."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city was the capital of the erstwhile state of PEPSU (Patiala and East Punjab States Union)?",
+    "options": [
+      "Ludhiana",
+      "Jalandhar",
+      "Patiala",
+      "Amritsar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Patiala served as the capital of PEPSU from 1948 until it merged with Punjab in 1956."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which ancient city on the banks of the Krishna River gives its name to Andhra Pradesh's capital?",
+    "options": [
+      "Rajahmundry",
+      "Kurnool",
+      "Vijayawada",
+      "Amaravati"
+    ],
+    "correctIndex": 3,
+    "explanation": "Amaravati takes its name from the historic Satavahana capital known for its grand Buddhist stupa."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which town serves as the joint district headquarters of the second district of Ladakh UT (besides Leh)?",
+    "options": [
+      "Kargil",
+      "Dras",
+      "Zanskar",
+      "Nubra"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Union Territory of Ladakh comprises two districts: Leh (the UT capital) and Kargil."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city served as the temporary capital of Andhra State between 1953 and 1956?",
+    "options": [
+      "Tirupati",
+      "Kurnool",
+      "Nellore",
+      "Guntur"
+    ],
+    "correctIndex": 1,
+    "explanation": "When Andhra State was carved out of Madras in 1953, Kurnool was its capital before merging into Andhra Pradesh."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which three-member commission chaired by Justice S. Fazl Ali recommended linguistic reorganization of Indian states in 1955?",
+    "options": [
+      "Punchhi Commission",
+      "Dhar Commission",
+      "States Reorganisation Commission",
+      "Sarkaria Commission"
+    ],
+    "correctIndex": 2,
+    "explanation": "Appointed in 1953, the Fazl Ali Commission (with K. M. Panikkar and H. N. Kunzru) submitted its report in 1955."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which Constitutional Amendment Act gave effect to the States Reorganisation Act of 1956?",
+    "options": [
+      "4th Amendment Act",
+      "10th Amendment Act",
+      "14th Amendment Act",
+      "7th Amendment Act"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Constitution (Seventh Amendment) Act, 1956 abolished the Part A, B, C, and D classification of states."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "In which year was the Union Territory of Pondicherry officially renamed Puducherry?",
+    "options": [
+      "2006",
+      "2004",
+      "2010",
+      "2000"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Pondicherry (Alteration of Name) Act, 2006 renamed the territory Puducherry effective October 1, 2006."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "In which year did the former Portuguese enclave of Goa, Daman and Diu come under Indian administration via Operation Vijay?",
+    "options": [
+      "1967",
+      "1961",
+      "1954",
+      "1963"
+    ],
+    "correctIndex": 1,
+    "explanation": "Indian armed forces liberated Goa, Daman and Diu from Portuguese rule in December 1961."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which committee comprising Nehru, Patel, and Pattabhi Sitaramayya rejected linguistic states in 1949?",
+    "options": [
+      "Dhar Committee",
+      "Fazl Ali Committee",
+      "JVP Committee",
+      "Balwant Rai Committee"
+    ],
+    "correctIndex": 2,
+    "explanation": "The JVP Committee report of April 1949 advised against immediate linguistic reorganization on unity grounds."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "In which year was Kerala formed by uniting Travancore-Cochin with the Malabar district?",
+    "options": [
+      "1953",
+      "1960",
+      "1950",
+      "1956"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kerala came into existence on November 1, 1956, under the States Reorganisation Act."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which state was established on November 1, 1956, by merging Madhya Bharat, Vindhya Pradesh, Bhopal, and Mahakoshal?",
+    "options": [
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Rajasthan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Madhya Pradesh was formed in 1956 with Bhopal chosen as the capital of the newly enlarged state."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "In which year did Uttaranchal officially change its name to Uttarakhand?",
+    "options": [
+      "2004",
+      "2007",
+      "2009",
+      "2011"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Uttaranchal (Alteration of Name) Act took effect on January 1, 2007, renaming the state Uttarakhand."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "In which year were Dadra and Nagar Haveli integrated into India as a Union Territory?",
+    "options": [
+      "1956",
+      "1965",
+      "1961",
+      "1954"
+    ],
+    "correctIndex": 2,
+    "explanation": "After pro-Indian groups took control in 1954, the 10th Amendment formally incorporated it as a UT in 1961."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "On which date did Puducherry formally transfer de jure from France to India?",
+    "options": [
+      "December 19, 1961",
+      "November 1, 1954",
+      "January 26, 1960",
+      "August 16, 1962"
+    ],
+    "correctIndex": 3,
+    "explanation": "France ceded de facto control in November 1954, and the Treaty of Cession took legal effect on August 16, 1962."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "In which year was the Delhi Legislative Assembly restored by the 69th Constitutional Amendment?",
+    "options": [
+      "1991",
+      "1985",
+      "1988",
+      "1995"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 69th Amendment Act of 1991 designated Delhi as the National Capital Territory with a legislative assembly."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Where is the principal seat of the High Court of Gujarat?",
+    "options": [
+      "Surat",
+      "Ahmedabad",
+      "Vadodara",
+      "Gandhinagar"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Gujarat High Court has its principal seat at Sola in Ahmedabad, established in 1960."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city hosts the principal seat of the Karnataka High Court?",
+    "options": [
+      "Kalaburagi",
+      "Mysuru",
+      "Bengaluru",
+      "Dharwad"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Karnataka High Court sits principally in Bengaluru (Attara Kacheri), with benches at Dharwad and Kalaburagi."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Where is the permanent bench of the Allahabad High Court located?",
+    "options": [
+      "Varanasi",
+      "Agra",
+      "Kanpur",
+      "Lucknow"
+    ],
+    "correctIndex": 3,
+    "explanation": "While the principal seat of the Allahabad High Court is in Prayagraj, its permanent bench sits at Lucknow."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "In which city does the Madurai Bench of the Madras High Court function?",
+    "options": [
+      "Madurai",
+      "Tiruchirappalli",
+      "Salem",
+      "Coimbatore"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inaugurated in 2004, the Madurai Bench serves southern districts of Tamil Nadu."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city is the seat of the High Court of Andhra Pradesh, established in 2019?",
+    "options": [
+      "Vijayawada",
+      "Amaravati",
+      "Visakhapatnam",
+      "Kurnool"
+    ],
+    "correctIndex": 1,
+    "explanation": "India's 25th High Court began functioning at Amaravati on January 1, 2019, after bifurcation from Hyderabad."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which Union Territory falls under the jurisdiction of the Kerala High Court?",
+    "options": [
+      "Puducherry",
+      "Goa",
+      "Lakshadweep",
+      "Daman and Diu"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Kerala High Court at Kochi exercises judicial jurisdiction over both Kerala and Lakshadweep."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "In which year was the Delhi High Court established?",
+    "options": [
+      "1956",
+      "1972",
+      "1950",
+      "1966"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Delhi High Court was established on October 31, 1966, with jurisdiction over the NCT of Delhi."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which three cities host permanent benches of the Bombay High Court besides its principal seat in Mumbai?",
+    "options": [
+      "Nagpur, Aurangabad, and Panaji",
+      "Thane, Aurangabad, and Kolhapur",
+      "Pune, Nagpur, and Surat",
+      "Nashik, Pune, and Panaji"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Bombay High Court has permanent benches at Nagpur, Aurangabad (Chhatrapati Sambhajinagar), and Panaji (Goa)."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Where are the two permanent benches of the Madhya Pradesh High Court located?",
+    "options": [
+      "Bhopal and Indore",
+      "Indore and Gwalior",
+      "Ujjain and Gwalior",
+      "Rewa and Bhopal"
+    ],
+    "correctIndex": 1,
+    "explanation": "The MP High Court's principal seat is at Jabalpur, with permanent benches in Indore and Gwalior."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which Union Territory shares a common High Court with Punjab and Haryana?",
+    "options": [
+      "Delhi",
+      "Jammu and Kashmir",
+      "Chandigarh",
+      "Ladakh"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Punjab and Haryana High Court located in Chandigarh serves Punjab, Haryana, and the UT of Chandigarh."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "How many languages in India hold 'Classical Language' status following the October 2024 Union Cabinet approval?",
+    "options": [
+      "14",
+      "6",
+      "8",
+      "11"
+    ],
+    "correctIndex": 3,
+    "explanation": "Five newly added languages (Marathi, Pali, Prakrit, Assamese, Bengali) joined Tamil, Sanskrit, Kannada, Telugu, Malayalam, and Odia to total 11."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which was the very first language in India to be accorded Classical Language status in 2004?",
+    "options": [
+      "Tamil",
+      "Sanskrit",
+      "Kannada",
+      "Telugu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tamil became the first Classical Language of India in 2004, followed by Sanskrit in 2005."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which tribal language of Tripura enjoys official status alongside Bengali and English?",
+    "options": [
+      "Santhali",
+      "Kokborok",
+      "Khasi",
+      "Bodo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kokborok, a Tibeto-Burman language spoken by the Tripuri people, has been an official language of Tripura since 1979."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which indigenous script was invented by Raghunath Murmu in 1925 for writing the Santhali language?",
+    "options": [
+      "Modi",
+      "Meitei Mayek",
+      "Ol Chiki",
+      "Warang Citi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ol Chiki was created by Pandit Raghunath Murmu and is widely used across Jharkhand, Odisha, and West Bengal."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which four languages were added to the Eighth Schedule by the 92nd Constitutional Amendment Act, 2003?",
+    "options": [
+      "Konkani, Manipuri, Nepali, and Sindhi",
+      "Bodo, Khasi, Mizo, and Santhali",
+      "Dogri, Konkani, Maithili, and Kokborok",
+      "Bodo, Dogri, Maithili, and Santhali"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 92nd Amendment increased the Eighth Schedule from 18 to 22 languages."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which language was added to the Eighth Schedule as the 15th language by the 21st Amendment Act, 1967?",
+    "options": [
+      "Sindhi",
+      "Nepali",
+      "Manipuri",
+      "Konkani"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sindhi became the first language added to the original list of 14 in the Eighth Schedule in 1967."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which script is traditionally used for the Manipuri (Meitei) language?",
+    "options": [
+      "Lepcha",
+      "Meitei Mayek",
+      "Ol Chiki",
+      "Tigalari"
+    ],
+    "correctIndex": 1,
+    "explanation": "Meitei Mayek is the indigenous script of the Meitei language of Manipur, officially revived alongside Bengali script."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which state recognizes Urdu as its second official language alongside Hindi?",
+    "options": [
+      "Rajasthan",
+      "Haryana",
+      "Uttar Pradesh",
+      "Uttarakhand"
+    ],
+    "correctIndex": 2,
+    "explanation": "Uttar Pradesh declared Urdu its second official language in 1989; Bihar, Telangana, and Jharkhand also recognize Urdu."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city in Uttar Pradesh is known as the 'Perfume Capital of India'?",
+    "options": [
+      "Moradabad",
+      "Lucknow",
+      "Aligarh",
+      "Kannauj"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kannauj has produced traditional steam-distilled natural perfumes (ittar) for over a thousand years."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city in Uttar Pradesh is nicknamed the 'Lock City of India'?",
+    "options": [
+      "Aligarh",
+      "Kanpur",
+      "Meerut",
+      "Firozabad"
+    ],
+    "correctIndex": 0,
+    "explanation": "Aligarh is nationally famous for its lock-making industry as well as Aligarh Muslim University."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city in Uttar Pradesh is known as the 'Carpet City of India'?",
+    "options": [
+      "Mirzapur",
+      "Bhadohi",
+      "Varanasi",
+      "Agra"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bhadohi is South Asia's largest hand-knotted carpet weaving hub."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city in Odisha is nicknamed the 'Silver City of India' for its filigree craft?",
+    "options": [
+      "Sambalpur",
+      "Berhampur",
+      "Cuttack",
+      "Rourkela"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cuttack is famed for Tarakasi, its intricate silver filigree handicraft tradition."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which town in Chamba district, Himachal Pradesh, is nicknamed the 'Mini Switzerland of India'?",
+    "options": [
+      "Manali",
+      "Dalhousie",
+      "Kasauli",
+      "Khajjiar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Khajjiar's saucer-shaped meadow surrounded by deodar forests earned it the official 'Mini Switzerland' tag in 1992."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city in Assam is famously known as the 'Tea City of India'?",
+    "options": [
+      "Dibrugarh",
+      "Guwahati",
+      "Silchar",
+      "Tezpur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dibrugarh in Upper Assam is surrounded by extensive tea estates and is a major hub for Assam tea."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city in Uttar Pradesh is renowned as the 'Sports Goods Capital of India'?",
+    "options": [
+      "Noida",
+      "Meerut",
+      "Ghaziabad",
+      "Jalandhar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Meerut is India's largest producer and exporter of cricket bats, balls, and sports equipment."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city in Tamil Nadu is known as the 'Pearl City' for its historic pearl fishing industry?",
+    "options": [
+      "Tirunelveli",
+      "Rameswaram",
+      "Thoothukudi",
+      "Nagercoil"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thoothukudi (Tuticorin) on the Gulf of Mannar was historically renowned for natural pearl diving."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which town in Jammu and Kashmir is famously called the 'Saffron Town of India'?",
+    "options": [
+      "Srinagar",
+      "Sopore",
+      "Anantnag",
+      "Pampore"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pampore in Pulwama district produces the famed GI-tagged Kashmiri saffron (Kesar)."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city in Maharashtra is known as the 'Banana City of India'?",
+    "options": [
+      "Jalgaon",
+      "Kolhapur",
+      "Satara",
+      "Solapur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jalgaon district produces a dominant share of Maharashtra's bananas, earning it the nickname 'Banana City'."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which five Indian states does the Indian Standard Time meridian (82.5° E) pass through?",
+    "options": [
+      "Uttarakhand, UP, MP, Chhattisgarh, Odisha",
+      "UP, MP, Chhattisgarh, Odisha, Andhra Pradesh",
+      "UP, Bihar, Jharkhand, Odisha, West Bengal",
+      "UP, MP, Maharashtra, Telangana, Andhra Pradesh"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 82.5° E meridian passes near Mirzapur (UP) and crosses MP, Chhattisgarh, Odisha, and Andhra Pradesh."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "How many Indian states are completely landlocked without any coastline OR international border?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "7"
+    ],
+    "correctIndex": 2,
+    "explanation": "Haryana, Madhya Pradesh, Chhattisgarh, Jharkhand, and Telangana neither touch the sea nor any foreign country."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which Indian state shares the longest international border with Myanmar?",
+    "options": [
+      "Mizoram",
+      "Nagaland",
+      "Manipur",
+      "Arunachal Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Arunachal Pradesh shares about 520 km of the roughly 1,643 km India–Myanmar international border."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which Indian state recorded the highest decadal population growth rate (27.95%) in the 2011 Census?",
+    "options": [
+      "Meghalaya",
+      "Jharkhand",
+      "Bihar",
+      "Arunachal Pradesh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Meghalaya topped all Indian states in decadal population growth between 2001 and 2011."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which Indian state was the only one to record a negative decadal population growth rate in the 2011 Census?",
+    "options": [
+      "Goa",
+      "Nagaland",
+      "Kerala",
+      "Sikkim"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nagaland recorded a −0.58% population change between 2001 and 2011 in the Census."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which Indian state had the highest percentage of urban population (62.17%) in the 2011 Census?",
+    "options": [
+      "Tamil Nadu",
+      "Kerala",
+      "Goa",
+      "Maharashtra"
+    ],
+    "correctIndex": 2,
+    "explanation": "Goa surpassed Mizoram and Tamil Nadu as India's most urbanized state in the 2011 Census."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which Indian state recorded the highest rural population share (nearly 90%) in the 2011 Census?",
+    "options": [
+      "Odisha",
+      "Bihar",
+      "Assam",
+      "Himachal Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Himachal Pradesh was India's most rural state in 2011, with 89.97% of residents living in villages."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which Indian state shares the longest land border with Nepal?",
+    "options": [
+      "Bihar",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bihar shares approximately 726 km of the border with Nepal, ahead of Uttar Pradesh (~551 km)."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which enclave of Puducherry is the smallest district in India by land area?",
+    "options": [
+      "Karaikal",
+      "Mahe",
+      "Diu",
+      "Yanam"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mahe, located on the Malabar Coast surrounded by Kerala, covers roughly 9 sq km."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which trio of Indian states each share land borders with exactly three foreign countries?",
+    "options": [
+      "Ladakh, Himachal Pradesh, and Sikkim",
+      "Assam, West Bengal, and Bihar",
+      "West Bengal, Sikkim, and Arunachal Pradesh",
+      "Uttarakhand, Sikkim, and Assam"
+    ],
+    "correctIndex": 2,
+    "explanation": "West Bengal (Nepal, Bhutan, Bangladesh), Sikkim (Nepal, Bhutan, China), and Arunachal Pradesh (Bhutan, China, Myanmar) each border three countries."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which Indian state has the highest number of districts among all states?",
+    "options": [
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Bihar",
+      "Uttar Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Uttar Pradesh has 75 districts, the highest count of any state in India."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which city in India is located closest to the Tropic of Cancer among major state capitals?",
+    "options": [
+      "Ranchi",
+      "Gandhinagar",
+      "Agartala",
+      "Bhopal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ranchi lies almost directly on the Tropic of Cancer (23.34° N), just kilometres south of the line."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Where is the Madras Atomic Power Station (Kalpakkam) situated?",
+    "options": [
+      "Karnataka",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Kerala"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kalpakkam, south of Chennai in Tamil Nadu, houses India's first indigenously built nuclear power plant."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Salem Steel Plant, known for stainless steel production, is located in which state?",
+    "options": [
+      "Karnataka",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Kerala"
+    ],
+    "correctIndex": 2,
+    "explanation": "Salem Steel Plant is a unit of SAIL situated in Tamil Nadu."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Bhakra Nangal Dam stands on the Sutlej River on the border of which two states?",
+    "options": [
+      "Himachal Pradesh and Uttarakhand",
+      "Punjab and Rajasthan",
+      "Punjab and Haryana",
+      "Himachal Pradesh and Punjab"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bhakra Dam is in Bilaspur district (HP) and Nangal Dam is downstream in Rupnagar district (Punjab)."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Nagarjuna Sagar Dam is built across the Krishna River between which two states?",
+    "options": [
+      "Telangana and Andhra Pradesh",
+      "Andhra Pradesh and Tamil Nadu",
+      "Karnataka and Telangana",
+      "Maharashtra and Karnataka"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nagarjuna Sagar is one of the world's largest masonry dams, straddling Nalgonda (Telangana) and Palnadu (AP)."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Idukki Arch Dam, one of the highest arch dams in Asia, is located in which state?",
+    "options": [
+      "Tamil Nadu",
+      "Kerala",
+      "Karnataka",
+      "Maharashtra"
+    ],
+    "correctIndex": 1,
+    "explanation": "Built across the Periyar River between Kuravan and Kurathi hills, Idukki Dam is Kerala's major hydroelectric project."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Where is the CSIR-Central Food Technological Research Institute (CFTRI) located?",
+    "options": [
+      "Hyderabad",
+      "Pune",
+      "Mysuru",
+      "Bengaluru"
+    ],
+    "correctIndex": 2,
+    "explanation": "CFTRI operates out of Cheluvamba Mansion in Mysuru, Karnataka."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Where is the CSIR-National Institute of Oceanography (NIO) headquartered?",
+    "options": [
+      "Mumbai, Maharashtra",
+      "Kochi, Kerala",
+      "Visakhapatnam, Andhra Pradesh",
+      "Dona Paula, Goa"
+    ],
+    "correctIndex": 3,
+    "explanation": "CSIR-NIO is headquartered at Dona Paula near Panaji in Goa."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Where is the CSIR-Central Leather Research Institute (CLRI) located?",
+    "options": [
+      "Chennai",
+      "Kanpur",
+      "Agra",
+      "Kolkata"
+    ],
+    "correctIndex": 0,
+    "explanation": "CLRI in Adyar, Chennai, is one of the largest leather research institutes in the world."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Where is the CSIR-Central Arid Zone Research Institute (CAZRI) situated?",
+    "options": [
+      "Jaisalmer",
+      "Jodhpur",
+      "Bhuj",
+      "Bikaner"
+    ],
+    "correctIndex": 1,
+    "explanation": "ICAR-CAZRI in Jodhpur conducts research on desert ecosystems and arid-zone agriculture."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which state is home to the GI-tagged Muga Silk, known for its natural golden sheen?",
+    "options": [
+      "Meghalaya",
+      "West Bengal",
+      "Assam",
+      "Manipur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Muga silk is exclusive to Assam and is prized for its durability and natural golden colour."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Pochampally Ikat, a GI-tagged geometric handloom textile, originates from which state?",
+    "options": [
+      "Odisha",
+      "Gujarat",
+      "Karnataka",
+      "Telangana"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bhoodan Pochampally in Telangana is famous for its double-ikat silk and cotton sarees."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Which state's Manohar International Airport at Mopa opened to augment air traffic?",
+    "options": [
+      "Goa",
+      "Maharashtra",
+      "Karnataka",
+      "Kerala"
+    ],
+    "correctIndex": 0,
+    "explanation": "Manohar International Airport at Mopa in North Goa complements Dabolim Airport."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Maharishi Valmiki International Airport serves which pilgrimage city in Uttar Pradesh?",
+    "options": [
+      "Mathura",
+      "Ayodhya",
+      "Varanasi",
+      "Prayagraj"
+    ],
+    "correctIndex": 1,
+    "explanation": "Inaugurated in December 2023, the airport connects Ayodhya directly with major Indian cities."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Syama Prasad Mookerjee Port (formerly Kolkata Port) is India's only major what type of port?",
+    "options": [
+      "Tidal island port",
+      "Artificial deep-sea port",
+      "Riverine port",
+      "Free-trade private port"
+    ],
+    "correctIndex": 2,
+    "explanation": "Located on the Hooghly River inland from the Bay of Bengal, it is India's oldest operating riverine major port."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "medium",
+    "questionText": "Where is the CSIR-Central Drug Research Institute (CDRI) located?",
+    "options": [
+      "Ahmedabad",
+      "Chandigarh",
+      "Hyderabad",
+      "Lucknow"
+    ],
+    "correctIndex": 3,
+    "explanation": "CSIR-CDRI, a pioneer in biomedical and drug discovery research, is located in Lucknow."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which town served as the headquarters of the North-East Frontier Agency (NEFA) before Itanagar became Arunachal Pradesh's capital?",
+    "options": [
+      "Shillong",
+      "Pasighat",
+      "Tezpur",
+      "Ziro"
+    ],
+    "correctIndex": 0,
+    "explanation": "NEFA was administered from Shillong until the capital shifted to Itanagar in 1974 after Arunachal became a UT."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which city served as the capital of Madhya Bharat state from 1948 to 1956, alternating seasonally with Gwalior?",
+    "options": [
+      "Ujjain",
+      "Indore",
+      "Bhopal",
+      "Rewa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Madhya Bharat used Gwalior as its winter capital and Indore as its summer capital before the 1956 merger."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Under which Constitutional Amendment Act was Puducherry's Legislative Assembly established?",
+    "options": [
+      "12th Amendment Act, 1962",
+      "21st Amendment Act, 1967",
+      "14th Amendment Act, 1962",
+      "10th Amendment Act, 1961"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 14th Amendment Act added Article 239A, empowering Parliament to create legislatures for UTs including Puducherry."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Article of the Indian Constitution grants special provisions to the state of Nagaland?",
+    "options": [
+      "Article 371F",
+      "Article 371B",
+      "Article 371C",
+      "Article 371A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 371A protects Naga religious/social practices, customary law, and ownership of land and resources."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Article of the Indian Constitution contains special provisions specifically for Sikkim?",
+    "options": [
+      "Article 371F",
+      "Article 371E",
+      "Article 371G",
+      "Article 371H"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inserted by the 36th Amendment Act (1975), Article 371F outlines Sikkim's special constitutional terms."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Constitutional Amendment gave Sikkim the status of a full-fledged 22nd state in 1975?",
+    "options": [
+      "38th Amendment Act",
+      "36th Amendment Act",
+      "42nd Amendment Act",
+      "35th Amendment Act"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 35th Amendment made Sikkim an 'associate state', and the 36th Amendment granted full statehood in 1975."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Union Territory was officially renamed 'Lakshadweep' in November 1973?",
+    "options": [
+      "Arabian Coral Islands",
+      "Amindivi and Kavaratti Territories",
+      "Laccadive, Minicoy and Amindivi Islands",
+      "Malabar Reef Islands"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 1973 Act replaced the older colonial-era name 'Laccadive, Minicoy and Amindivi Islands' with Lakshadweep."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "In which year was the State of Bombay created by integrating princely states, later bifurcated in 1960?",
+    "options": [
+      "1948",
+      "1952",
+      "1958",
+      "1956"
+    ],
+    "correctIndex": 3,
+    "explanation": "The States Reorganisation Act of 1956 enlarged Bombay State to include Saurashtra, Kutch, Vidarbha, and Marathwada."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Where is the Circuit Bench of the Calcutta High Court located in northern West Bengal?",
+    "options": [
+      "Jalpaiguri",
+      "Darjeeling",
+      "Cooch Behar",
+      "Siliguri"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inaugurated in 2019, the Jalpaiguri Circuit Bench serves the northern districts of West Bengal."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which two cities serve as the permanent benches of the Karnataka High Court?",
+    "options": [
+      "Shivamogga and Davanagere",
+      "Dharwad and Kalaburagi",
+      "Mysuru and Mangaluru",
+      "Hubballi and Belagavi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both Dharwad and Kalaburagi benches were made permanent in 2013 to serve northern Karnataka."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which High Court has jurisdiction over the Union Territory of Ladakh?",
+    "options": [
+      "Himachal Pradesh High Court",
+      "Punjab and Haryana High Court",
+      "High Court of Jammu & Kashmir and Ladakh",
+      "Delhi High Court"
+    ],
+    "correctIndex": 2,
+    "explanation": "Following the 2019 reorganization, the common High Court serves both J&K and Ladakh UTs."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which was the first Indian High Court to launch live-streaming of court proceedings on YouTube in 2021?",
+    "options": [
+      "Delhi High Court",
+      "Madras High Court",
+      "Karnataka High Court",
+      "Gujarat High Court"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Gujarat High Court became India's first High Court to formally adopt live-streaming of proceedings in July 2021."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which three High Courts in India were all established under the Indian High Courts Act of 1861?",
+    "options": [
+      "Calcutta, Bombay, and Madras",
+      "Calcutta, Madras, and Patna",
+      "Calcutta, Allahabad, and Bombay",
+      "Bombay, Madras, and Punjab"
+    ],
+    "correctIndex": 0,
+    "explanation": "Calcutta (July 1862), Bombay (August 1862), and Madras (August 1862) were the three Presidency High Courts."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "In which year was the High Court of Manipur, Meghalaya, and Tripura created simultaneously?",
+    "options": [
+      "2009",
+      "2013",
+      "2011",
+      "2015"
+    ],
+    "correctIndex": 1,
+    "explanation": "In March 2013, separate High Courts for Manipur, Meghalaya, and Tripura were carved out of the Gauhati High Court."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which is the smallest High Court in India in terms of sanctioned judge strength?",
+    "options": [
+      "Meghalaya High Court",
+      "Manipur High Court",
+      "Sikkim High Court",
+      "Tripura High Court"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Sikkim High Court in Gangtok has a sanctioned strength of just 3 judges, the smallest in India."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which state's High Court operates from two alternating seats at Srinagar (summer) and Jammu (winter)?",
+    "options": [
+      "Rajasthan",
+      "Himachal Pradesh",
+      "Uttarakhand",
+      "Jammu and Kashmir"
+    ],
+    "correctIndex": 3,
+    "explanation": "The High Court of Jammu & Kashmir and Ladakh shifts seasonally between Srinagar and Jammu."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "How many permanent benches does the Orissa High Court maintain outside its principal seat at Cuttack?",
+    "options": [
+      "Zero (none)",
+      "One (at Sambalpur)",
+      "Two (Sambalpur and Berhampur)",
+      "One (at Bhubaneswar)"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Orissa High Court sits solely at Cuttack and does not currently have any permanent bench elsewhere."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which three languages were added to the Eighth Schedule by the 71st Constitutional Amendment Act, 1992?",
+    "options": [
+      "Bodo, Dogri, and Santhali",
+      "Konkani, Manipuri, and Nepali",
+      "Maithili, Manipuri, and Konkani",
+      "Sindhi, Konkani, and Nepali"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 71st Amendment raised the Eighth Schedule count from 15 to 18 languages."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "In which year was Odia accorded Classical Language status, making it the sixth Indian language to receive it?",
+    "options": [
+      "2016",
+      "2011",
+      "2014",
+      "2013"
+    ],
+    "correctIndex": 2,
+    "explanation": "Odia became the sixth Classical Language in February 2014, following Malayalam in 2013."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which five languages received Classical Language status from the Union Cabinet in October 2024?",
+    "options": [
+      "Marathi, Konkani, Bodo, Assamese, and Bengali",
+      "Pali, Prakrit, Maithili, Dogri, and Marathi",
+      "Bengali, Gujarati, Marathi, Pali, and Sindhi",
+      "Marathi, Pali, Prakrit, Assamese, and Bengali"
+    ],
+    "correctIndex": 3,
+    "explanation": "The October 2024 decision expanded India's classical languages list from 6 to 11."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which indigenous language of Meghalaya is written primarily in the Roman (Latin) script and belongs to the Austroasiatic family?",
+    "options": [
+      "Khasi",
+      "Mizo",
+      "Kokborok",
+      "Garo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Khasi is an Austroasiatic (Mon-Khmer) language adopted in Meghalaya and written in Latin script since the 19th century."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "In which year was Malayalam officially declared a Classical Language of India?",
+    "options": [
+      "2014",
+      "2013",
+      "2008",
+      "2010"
+    ],
+    "correctIndex": 1,
+    "explanation": "Malayalam became the fifth Indian language to gain Classical Language status in May 2013."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Union Territory recognizes Malayalam, Tamil, Telugu, and French as official languages across its enclaves?",
+    "options": [
+      "Lakshadweep",
+      "Andaman and Nicobar Islands",
+      "Puducherry",
+      "Daman and Diu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tamil is used in Puducherry/Karaikal, Telugu in Yanam, and Malayalam in Mahe, reflecting geographic enclaves."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which traditional cursive script was historically used to write Marathi before being replaced by Devanagari in the 20th century?",
+    "options": [
+      "Sharada",
+      "Sylheti Nagri",
+      "Kaithi",
+      "Modi"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Modi script was widely used for administrative records in Maharashtra from the Maratha Empire period until 1950."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Indian state shares the shortest international border with Bangladesh?",
+    "options": [
+      "Assam",
+      "Tripura",
+      "Mizoram",
+      "Meghalaya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Among the five states bordering Bangladesh, Assam shares the shortest stretch (~263 km), compared to West Bengal (~2,217 km)."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which is the smallest state in northeastern India by geographical area?",
+    "options": [
+      "Tripura",
+      "Sikkim",
+      "Nagaland",
+      "Mizoram"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sikkim covers 7,096 sq km, smaller than Tripura (10,492 sq km) and second-smallest overall after Goa."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Union Territory had the highest literacy rate (91.85%) in the 2011 Census?",
+    "options": [
+      "Chandigarh",
+      "Puducherry",
+      "Lakshadweep",
+      "Delhi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lakshadweep led all Union Territories in literacy at 91.85% in the 2011 Census."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Union Territory had the lowest sex ratio (618 females per 1,000 males) in the 2011 Census?",
+    "options": [
+      "Delhi",
+      "Dadra and Nagar Haveli",
+      "Chandigarh",
+      "Daman and Diu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Daman and Diu recorded the lowest sex ratio among all states and UTs in 2011, largely due to male migrant workers."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Indian state had the highest population density among states with population over 1 crore? (2nd overall after Bihar)",
+    "options": [
+      "West Bengal",
+      "Kerala",
+      "Uttar Pradesh",
+      "Haryana"
+    ],
+    "correctIndex": 0,
+    "explanation": "West Bengal had 1,028 persons/sq km in the 2011 Census, second only to Bihar (1,106)."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which district in India was the least populous in the 2011 Census (8,004 residents)?",
+    "options": [
+      "Lahaul and Spiti",
+      "Dibang Valley",
+      "Nicobar",
+      "Anjaw"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dibang Valley in Arunachal Pradesh had a population of just 8,004 in the 2011 Census, with density around 1 person/sq km."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which district in Maharashtra was the most populous in India in the 2011 Census before being split in 2014?",
+    "options": [
+      "North 24 Parganas",
+      "Pune",
+      "Thane",
+      "Mumbai Suburban"
+    ],
+    "correctIndex": 2,
+    "explanation": "Undivided Thane recorded 11.06 million people in 2011; Palghar district was carved out of it in 2014."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "How many Indian states and Union Territories share a land border with China?",
+    "options": [
+      "3 states and 1 UT",
+      "4 states and 2 UTs",
+      "5 states",
+      "4 states and 1 UT"
+    ],
+    "correctIndex": 3,
+    "explanation": "Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh, and the UT of Ladakh border China."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Indian state shares the longest border with Bhutan?",
+    "options": [
+      "Assam",
+      "West Bengal",
+      "Sikkim",
+      "Arunachal Pradesh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Assam shares roughly 267 km of the 699 km India–Bhutan border, longer than Arunachal (217 km) and WB (183 km)."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which state has the highest percentage of Scheduled Tribe (ST) population in the 2011 Census?",
+    "options": [
+      "Arunachal Pradesh",
+      "Mizoram",
+      "Nagaland",
+      "Meghalaya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mizoram had an ST share of 94.4% in the 2011 Census, the highest among all Indian states."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Indian state recorded the highest percentage of Scheduled Caste (SC) population in the 2011 Census?",
+    "options": [
+      "Himachal Pradesh",
+      "West Bengal",
+      "Punjab",
+      "Uttar Pradesh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Punjab had the highest SC share at 31.9% in the 2011 Census, though UP had the largest absolute SC population."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Indian state shares its border with the fewest other Indian states (only 1)?",
+    "options": [
+      "Tripura only",
+      "Kerala only",
+      "Goa only",
+      "Meghalaya and Sikkim"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both Meghalaya (only Assam) and Sikkim (only West Bengal) border just one other Indian state."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Indian state shares the longest international border with Pakistan (1,070 km)?",
+    "options": [
+      "Rajasthan",
+      "Himachal Pradesh",
+      "Gujarat",
+      "Punjab"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rajasthan shares a 1,070 km border (Radcliffe Line) with Pakistan across these western desert districts."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Approximately how long is the Line of Actual Control (LAC) separating India and China (Indian estimate)?",
+    "options": [
+      "1,643 km",
+      "3,488 km",
+      "2,100 km",
+      "4,096 km"
+    ],
+    "correctIndex": 1,
+    "explanation": "India officially cites the border length with China as 3,488 km across western, middle, and eastern sectors."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Where is the ICAR-Sugarcane Breeding Institute headquartered?",
+    "options": [
+      "Pune",
+      "Karnal",
+      "Coimbatore",
+      "Lucknow"
+    ],
+    "correctIndex": 2,
+    "explanation": "Founded in 1912, the Sugarcane Breeding Institute in Coimbatore developed the famous 'Co' hybrid varieties."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Where is the CSIR-Central Salt and Marine Chemicals Research Institute (CSMCRI) located?",
+    "options": [
+      "Visakhapatnam",
+      "Veraval",
+      "Kochi",
+      "Bhavnagar"
+    ],
+    "correctIndex": 3,
+    "explanation": "CSMCRI in Bhavnagar, Gujarat, conducts pioneering research on salt, desalination, and marine algae."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Where is the CSIR-National Environmental Engineering Research Institute (NEERI) headquartered?",
+    "options": [
+      "Nagpur",
+      "Pune",
+      "Hyderabad",
+      "Lucknow"
+    ],
+    "correctIndex": 0,
+    "explanation": "Established in 1958, NEERI in Nagpur focuses on environmental science and pollution control."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Where is the CSIR-National Geophysical Research Institute (NGRI) located?",
+    "options": [
+      "Bengaluru",
+      "Hyderabad",
+      "Kolkata",
+      "Dehradun"
+    ],
+    "correctIndex": 1,
+    "explanation": "NGRI in Hyderabad leads Indian research in seismology, groundwater, and deep earth geophysics."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Where is the Tocklai Tea Research Institute, one of the oldest tea research centres in the world, located?",
+    "options": [
+      "Palampur, Himachal Pradesh",
+      "Darjeeling, West Bengal",
+      "Jorhat, Assam",
+      "Munnar, Kerala"
+    ],
+    "correctIndex": 2,
+    "explanation": "Founded in 1911, Tocklai Tea Research Institute is located in Jorhat, Assam."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Where is the National Institute of Rural Development and Panchayati Raj (NIRDPR) situated?",
+    "options": [
+      "Bhopal",
+      "Lucknow",
+      "Mysuru",
+      "Hyderabad"
+    ],
+    "correctIndex": 3,
+    "explanation": "NIRDPR operates under the Ministry of Rural Development at Rajendranagar in Hyderabad."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Where is the Indian Institute of Petroleum (CSIR-IIP) located?",
+    "options": [
+      "Dehradun",
+      "Mumbai",
+      "Guwahati",
+      "Vadodara"
+    ],
+    "correctIndex": 0,
+    "explanation": "Established in 1960, CSIR-IIP in Dehradun specializes in petroleum refining and petrochemical processes."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Where is the Central Fuel Research Institute (now merged into CIMFR) originally established in Jharkhand?",
+    "options": [
+      "Bokaro",
+      "Dhanbad",
+      "Ranchi",
+      "Jamshedpur"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Central Institute of Mining and Fuel Research (CIMFR) is headquartered at Barwa Road, Dhanbad."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Where is the Indian Space Research Organisation's Vikram Sarabhai Space Centre (VSSC) located?",
+    "options": [
+      "Sriharikota",
+      "Bengaluru",
+      "Thiruvananthapuram",
+      "Ahmedabad"
+    ],
+    "correctIndex": 2,
+    "explanation": "VSSC at Thumba in Thiruvananthapuram is ISRO's lead centre for launch vehicle development."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Satish Dhawan Space Centre (SHAR), India's primary rocket launch site, lies in which state?",
+    "options": [
+      "Odisha",
+      "Kerala",
+      "Tamil Nadu",
+      "Andhra Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located on Sriharikota island in Tirupati district, Andhra Pradesh, SHAR launches PSLV, GSLV, and LVM3."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Where is the ISRO Propulsion Complex (IPRC) situated?",
+    "options": [
+      "Mahendragiri, Tamil Nadu",
+      "Balasore, Odisha",
+      "Valiamala, Kerala",
+      "Hassan, Karnataka"
+    ],
+    "correctIndex": 0,
+    "explanation": "IPRC at Mahendragiri in Tirunelveli district tests liquid and cryogenic rocket engines."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "In which state is the Integrated Test Range (Chandipur / Dr. A. P. J. Abdul Kalam Island) located?",
+    "options": [
+      "Andhra Pradesh",
+      "Odisha",
+      "West Bengal",
+      "Tamil Nadu"
+    ],
+    "correctIndex": 1,
+    "explanation": "DRDO's missile testing range at Chandipur and Wheeler/Kalam Island lies off the coast of Odisha."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Where is India's first indigenous Fast Breeder Reactor (PFBR) located?",
+    "options": [
+      "Rawatbhata, Rajasthan",
+      "Kakrapar, Gujarat",
+      "Kalpakkam, Tamil Nadu",
+      "Tarapur, Maharashtra"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 500 MWe Prototype Fast Breeder Reactor is operated by BHAVINI at Kalpakkam."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which steel plant in West Bengal is known as India's oldest surviving integrated steel plant (originating from IISCO)?",
+    "options": [
+      "Bokaro",
+      "Durgapur",
+      "Rourkela",
+      "Burnpur (IISCO)"
+    ],
+    "correctIndex": 3,
+    "explanation": "IISCO's Burnpur plant traces its origins to 1918 and is now operated by SAIL."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which city houses the headquarters of the Archaeological Survey of India (ASI)?",
+    "options": [
+      "New Delhi",
+      "Kolkata",
+      "Bhopal",
+      "Jaipur"
+    ],
+    "correctIndex": 0,
+    "explanation": "ASI, founded in 1861, is headquartered at Dharohar Bhawan in New Delhi."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which GI-tagged red chilly variety from Nagaland is among the hottest chillies in the world?",
+    "options": [
+      "Byadagi",
+      "Naga Mircha (Bhut Jolokia)",
+      "Mathania",
+      "Guntur Sannam"
+    ],
+    "correctIndex": 1,
+    "explanation": "Naga Mircha (also called King Chilli / Ghost Pepper) received a GI tag for Nagaland in 2008."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which district in Andhra Pradesh is home to the GI-tagged Kondapalli wooden toys?",
+    "options": [
+      "Srikakulam",
+      "Chittoor",
+      "NTR (near Vijayawada)",
+      "Anantapur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kondapalli toys are handcrafted from soft Tella Poniki wood near Vijayawada."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which Karnataka GI-tagged handicraft uses lacquer-coated wood inlaid with ivory/wood motifs?",
+    "options": [
+      "Bidriware",
+      "Kalamkari",
+      "Kinhal craft",
+      "Channapatna toys"
+    ],
+    "correctIndex": 3,
+    "explanation": "Channapatna in Ramanagara district is famed as the 'Toy City' for its vibrant wooden toys."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Bidriware, a GI-tagged blackened alloy metalcraft inlaid with silver, originates from which city?",
+    "options": [
+      "Bidar, Karnataka",
+      "Moradabad, UP",
+      "Cuttack, Odisha",
+      "Warangal, Telangana"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bidriware originated in Bidar during the Bahmani Sultanate using a zinc-copper alloy blackened with local soil."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Koyna Dam, whose 1967 earthquake made it famous in Indian seismology, is in which state?",
+    "options": [
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Karnataka",
+      "Gujarat"
+    ],
+    "correctIndex": 1,
+    "explanation": "Built across the Koyna River in Satara district, Maharashtra, it is one of India's major hydroelectric projects."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Rihand Dam (Govind Ballabh Pant Sagar) is situated in which Indian state?",
+    "options": [
+      "Madhya Pradesh",
+      "Jharkhand",
+      "Uttar Pradesh",
+      "Chhattisgarh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Located at Pipri in Sonbhadra district, UP, its reservoir is India's largest artificial lake by volume."
+  },
+  {
+    "topicId": "sc-indian-states",
+    "difficulty": "hard",
+    "questionText": "Which state houses the National Dairy Development Board (NDDB) headquarters at Anand?",
+    "options": [
+      "Punjab",
+      "Maharashtra",
+      "Haryana",
+      "Gujarat"
+    ],
+    "correctIndex": 3,
+    "explanation": "NDDB, founded by Dr. Verghese Kurien in 1965, is headquartered in Anand, Gujarat."
+  }
+]

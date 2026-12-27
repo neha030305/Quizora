@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who led the first successful Arab invasion of Sindh in 712 CE?",
+    "options": [
+      "Muhammad bin Qasim",
+      "Muhammad Ghori",
+      "Alptigin",
+      "Mahmud of Ghazni"
+    ],
+    "correctIndex": 0,
+    "explanation": "Muhammad bin Qasim, a general of the Umayyad Caliphate, defeated Raja Dahir in 712 CE and established Arab rule over Sindh."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which ruler of Sindh was defeated by Muhammad bin Qasim at the Battle of Rewar in 712 CE?",
+    "options": [
+      "Bhoja",
+      "Raja Dahir",
+      "Anandapala",
+      "Jayapala"
+    ],
+    "correctIndex": 1,
+    "explanation": "Raja Dahir of the Brahman dynasty was killed while defending Sindh against Muhammad bin Qasim's Umayyad army in 712 CE."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which famous temple in Gujarat was plundered by Mahmud of Ghazni in 1025 CE?",
+    "options": [
+      "Modhera Sun Temple",
+      "Somnath Temple",
+      "Dwarkadhish Temple",
+      "Dilwara Temple"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mahmud of Ghazni raided the Somnath Temple in 1025 CE during the reign of Chaulukya king Bhima I, carrying away immense wealth."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which Central Asian scholar accompanied Mahmud of Ghazni to India and authored 'Kitab-ul-Hind'?",
+    "options": [
+      "Al-Utbi",
+      "Firdausi",
+      "Al-Biruni",
+      "Minhaj-us-Siraj"
+    ],
+    "correctIndex": 2,
+    "explanation": "Al-Biruni studied Sanskrit and Indian sciences during Mahmud's campaigns and composed 'Kitab-ul-Hind' (Tahqiq-i-Hind) in Arabic."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who won the First Battle of Tarain fought in 1191 CE?",
+    "options": [
+      "Jayachandra",
+      "Prithviraj Chauhan",
+      "Muhammad Ghori",
+      "Bhima II"
+    ],
+    "correctIndex": 1,
+    "explanation": "In 1191 CE, Prithviraj Chauhan defeated and wounded Muhammad Ghori at Tarain, though Ghori returned victorious the next year."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who composed 'Prithviraj Raso', the epic poem celebrating the life of Prithviraj Chauhan?",
+    "options": [
+      "Hemachandra",
+      "Kalhana",
+      "Jayanaka",
+      "Chand Bardai"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chand Bardai, the court poet and companion of Prithviraj Chauhan, is traditionally credited with composing the Brajbhasha epic 'Prithviraj Raso'."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which medieval chronicler authored 'Rajatarangini', a celebrated Sanskrit history of Kashmir?",
+    "options": [
+      "Bilhana",
+      "Kalhana",
+      "Banabhatta",
+      "Jonaraja"
+    ],
+    "correctIndex": 1,
+    "explanation": "Completed around 1148–1149 CE, Kalhana's 'Rajatarangini' (River of Kings) is considered the earliest true historical chronicle in Sanskrit."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "The 'Chachnama', a primary Persian source on the Arab conquest of Sindh, was originally written in which language?",
+    "options": [
+      "Arabic",
+      "Turkish",
+      "Sanskrit",
+      "Pali"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Chachnama is a 13th-century Persian translation by Ali Kufi of an earlier Arabic account detailing the Chach dynasty and Muhammad bin Qasim's conquest."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "In which battle of 1194 CE did Muhammad Ghori defeat Jayachandra of the Gahadavala dynasty?",
+    "options": [
+      "Battle of Chandawar",
+      "Battle of Waihind",
+      "Battle of Taraori",
+      "Battle of Kasahrada"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 1194 CE, Muhammad Ghori defeated Jayachandra of Kannauj at Chandawar (near modern Firozabad), opening the middle Ganga valley to Turkish rule."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which general of Muhammad Ghori destroyed the Buddhist monasteries of Nalanda and Vikramashila in eastern India?",
+    "options": [
+      "Taj-ud-din Yildiz",
+      "Qutb-ud-din Aibak",
+      "Nasir-ud-din Qabacha",
+      "Bakhtiyar Khilji"
+    ],
+    "correctIndex": 3,
+    "explanation": "Muhammad bin Bakhtiyar Khilji raided Bihar and Bengal around 1193–1204 CE, sacking Nalanda, Odantapuri, and Vikramashila."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "The famous Persian epic 'Shahnama' was composed by which poet in the court of Mahmud of Ghazni?",
+    "options": [
+      "Rumi",
+      "Firdausi",
+      "Nizami Ganjavi",
+      "Saadi Shirazi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Firdausi wrote the monumental Persian epic 'Shahnama' (Book of Kings) and presented it to Mahmud of Ghazni around 1010 CE."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "The medieval 'Tripartite Struggle' for control of Kannauj was fought among which three dynasties?",
+    "options": [
+      "Palas, Gurjara-Pratiharas, and Rashtrakutas",
+      "Chalukyas, Pallavas, and Hoysalas",
+      "Cholas, Cheras, and Pandyas",
+      "Chauhans, Paramaras, and Solankis"
+    ],
+    "correctIndex": 0,
+    "explanation": "From the 8th to 10th centuries, the Palas of Bengal, Pratiharas of western India, and Rashtrakutas of the Deccan fought repeatedly for Kannauj."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Gurjara-Pratihara emperor was celebrated by the Arab traveller Sulaiman and bore the title 'Adi Varaha'?",
+    "options": [
+      "Nagabhata I",
+      "Vatsaraja",
+      "Mihira Bhoja",
+      "Mahendrapala I"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mihira Bhoja (r. 836–885 CE) rebuilt the Pratihara empire with Kannauj as capital and issued silver coins inscribed 'Adi Varaha'."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Pala ruler founded the famous Vikramashila University in present-day Bihar?",
+    "options": [
+      "Devapala",
+      "Dharmapala",
+      "Gopala",
+      "Mahipala I"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dharmapala (r. c. 770–810 CE) founded Vikramashila Mahavihara, which became a premier center of Vajrayana Buddhism alongside Nalanda."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "The ornate Sun Temple at Modhera in Gujarat was constructed in 1026–1027 CE during the reign of which Solanki ruler?",
+    "options": [
+      "Siddharaja Jayasimha",
+      "Bhima I",
+      "Kumarapala",
+      "Mularaja"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bhima I of the Chaulukya (Solanki) dynasty commissioned the Modhera Sun Temple, dedicated to Surya along the Pushpavati River."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Who defeated Muhammad Ghori at the Battle of Kasahrada (Kayadara) near Mount Abu in 1178 CE?",
+    "options": [
+      "Naiki Devi and Mularaja II",
+      "Prithviraj Chauhan",
+      "Vidyadhara Chandela",
+      "Jayachandra"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Chaulukya queen regent Naiki Devi led the forces of her minor son Mularaja II to decisively repel Muhammad Ghori's first major Indian invasion in 1178 CE."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Hindu Shahi king suffered defeat by Mahmud of Ghazni in 1001 CE near Peshawar and subsequently committed self-immolation?",
+    "options": [
+      "Jayapala",
+      "Bhimapala",
+      "Anandapala",
+      "Trilochanapala"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jayapala of the Hindu Shahi dynasty fought Sabuktigin and Mahmud of Ghazni; humiliated by his 1001 CE defeat, he abdicated in favour of Anandapala and entered a funeral pyre."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Paramara ruler of Malwa, famed for scholarship, authored 'Samarangana Sutradhara' on architecture and founded Bhojpur?",
+    "options": [
+      "Munja",
+      "Sindhuraja",
+      "Upendra",
+      "Raja Bhoja"
+    ],
+    "correctIndex": 3,
+    "explanation": "Raja Bhoja of Dhar (r. c. 1010–1055 CE) was a polymath king who wrote on architecture, poetics, grammar, and astronomy, and built Bhojeshwar Temple."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Who composed the Sanskrit biography 'Prithviraja Vijaya' during Prithviraj Chauhan's own lifetime?",
+    "options": [
+      "Chand Bardai",
+      "Merutunga",
+      "Jayanaka",
+      "Somadeva"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Kashmiri poet Jayanaka wrote 'Prithviraja Vijaya' around 1191–1192 CE, making it a more contemporary source than 'Prithviraj Raso'."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Who was the court historian of Mahmud of Ghazni who wrote 'Tarikh-i-Yamini' in Arabic?",
+    "options": [
+      "Al-Masudi",
+      "Al-Utbi",
+      "Al-Biruni",
+      "Baihaqi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Abu Nasr al-Utbi served as Mahmud's secretary and authored 'Kitab-i-Yamini' (Tarikh-i-Yamini), chronicling the Ghaznavid campaigns in India."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Chandela king built the Kandariya Mahadeva Temple at Khajuraho and successfully resisted Mahmud of Ghazni's advance into Bundelkhand?",
+    "options": [
+      "Paramardi Deva",
+      "Vidyadhara",
+      "Dhanga",
+      "Yashovarman"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vidyadhara (r. c. 1003–1035 CE) defended the Chandela kingdom against Mahmud of Ghazni in 1019–1022 CE and commissioned the grandest temple at Khajuraho."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Bengali Sena ruler was driven from Nadia by Bakhtiyar Khilji around 1204 CE and patronized Jayadeva, author of 'Gita Govinda'?",
+    "options": [
+      "Ballala Sena",
+      "Lakshmana Sena",
+      "Vijaya Sena",
+      "Samanta Sena"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lakshmana Sena fled east after Bakhtiyar Khilji's surprise raid on Nadia; his court boasted renowned Sanskrit poets including Jayadeva and Dhoyi."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which Slave Dynasty ruler earned the title 'Lakh Baksh' (giver of lakhs) for his generosity?",
+    "options": [
+      "Balban",
+      "Nasir-ud-din Mahmud",
+      "Iltutmish",
+      "Qutb-ud-din Aibak"
+    ],
+    "correctIndex": 3,
+    "explanation": "Qutb-ud-din Aibak was famously called 'Lakh Baksh' by medieval chroniclers due to his liberal charitable donations."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Qutb-ud-din Aibak died in 1210 CE in Lahore while playing which sport?",
+    "options": [
+      "Chess",
+      "Wrestling",
+      "Chaugan (polo)",
+      "Archery"
+    ],
+    "correctIndex": 2,
+    "explanation": "Aibak fell fatally from his horse while playing chaugan (a medieval form of polo) in Lahore in 1210 CE."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which Delhi Sultan completed the construction of the Qutb Minar, originally started by Qutb-ud-din Aibak?",
+    "options": [
+      "Firoz Shah Tughlaq",
+      "Alauddin Khilji",
+      "Balban",
+      "Iltutmish"
+    ],
+    "correctIndex": 3,
+    "explanation": "Aibak built only the first storey of the Qutb Minar; his successor Iltutmish added three more storeys, and Firoz Shah Tughlaq later rebuilt the top."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "In which city did Qutb-ud-din Aibak convert a Sanskrit college into the mosque known as 'Adhai Din Ka Jhonpra'?",
+    "options": [
+      "Multan",
+      "Ajmer",
+      "Badaun",
+      "Delhi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located in Ajmer, Rajasthan, Adhai Din Ka Jhonpra was commissioned by Aibak around 1192–1199 CE on the site of a former Sanskrit college."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Khilji Dynasty of the Delhi Sultanate in 1290 CE?",
+    "options": [
+      "Alauddin Khilji",
+      "Malik Kafur",
+      "Qutb-ud-din Mubarak Shah",
+      "Jalal-ud-din Firuz Khilji"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jalal-ud-din Khilji overthrew the last Slave Dynasty Sultan, Kaiqubad/Kayumars, in 1290 CE to begin the Khilji Revolution."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which Rajput fort was besieged and captured by Alauddin Khilji in 1303 CE, during the reign of Rawal Ratan Singh?",
+    "options": [
+      "Gwalior",
+      "Chittor",
+      "Jodhpur",
+      "Jaisalmer"
+    ],
+    "correctIndex": 1,
+    "explanation": "Alauddin Khilji captured Chittor in 1303 CE after an eight-month siege and renamed it Khizrabad after his son Khizr Khan."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Tughlaq Dynasty in 1320 CE after defeating Khusrau Khan?",
+    "options": [
+      "Ulugh Khan",
+      "Muhammad bin Tughlaq",
+      "Firoz Shah Tughlaq",
+      "Ghiyas-ud-din Tughlaq"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ghazi Malik took the throne as Ghiyas-ud-din Tughlaq in 1320 CE and established the fortified city of Tughlaqabad."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which Central Asian conqueror invaded India and sacked Delhi in 1398 CE during the reign of Nasir-ud-din Mahmud Tughlaq?",
+    "options": [
+      "Timur",
+      "Nadir Shah",
+      "Babur",
+      "Genghis Khan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Timur the Lame (Tamerlane) crossed the Indus in 1398 CE, plundered Delhi mercilessly, and shattered the authority of the Tughlaq Dynasty."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Sayyid Dynasty of the Delhi Sultanate in 1414 CE?",
+    "options": [
+      "Khizr Khan",
+      "Alam Shah",
+      "Muhammad Shah",
+      "Mubarak Shah"
+    ],
+    "correctIndex": 0,
+    "explanation": "Appointed governor of Multan by Timur, Khizr Khan captured Delhi in 1414 CE and ruled under the modest title 'Rayat-i-Ala' rather than Sultan."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Lodi Dynasty, the first Afghan dynasty to rule Delhi, in 1451 CE?",
+    "options": [
+      "Ibrahim Lodi",
+      "Daulat Khan Lodi",
+      "Bahlul Lodi",
+      "Sikandar Lodi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bahlul Lodi ascended the throne in 1451 CE and treated Afghan nobles as equals rather than absolute subjects."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which famous gateway was built by Alauddin Khilji in 1311 CE as the southern entrance to the Quwwat-ul-Islam Mosque complex?",
+    "options": [
+      "Alai Darwaza",
+      "Khooni Darwaza",
+      "Buland Darwaza",
+      "Teen Darwaza"
+    ],
+    "correctIndex": 0,
+    "explanation": "Constructed of red sandstone and white marble, the Alai Darwaza showcases the earliest surviving true dome and refined horseshoe arches in Indo-Islamic architecture."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Delhi Sultan avoided a Mongol invasion in 1221 CE by diplomatically refusing asylum to Khwarazmian prince Jalal-ud-din Mangabarni?",
+    "options": [
+      "Balban",
+      "Qutb-ud-din Aibak",
+      "Iltutmish",
+      "Alauddin Khilji"
+    ],
+    "correctIndex": 2,
+    "explanation": "Iltutmish refused refuge to Jalal-ud-din Mangabarni while Genghis Khan pursued him to the Indus, thereby sparing the fledgling Sultanate."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which separate military department was established by Ghiyas-ud-din Balban to strengthen the Sultanate's army?",
+    "options": [
+      "Diwan-i-Arz",
+      "Diwan-i-Bandagan",
+      "Diwan-i-Kohi",
+      "Diwan-i-Mustakhraj"
+    ],
+    "correctIndex": 0,
+    "explanation": "Balban reorganized the army and created the Diwan-i-Arz (military ministry) under the Ariz-i-Mamalik to counter Mongol threats and internal rebellions."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Sultan introduced the Persian New Year festival of 'Nauroz' to the Delhi Sultanate court?",
+    "options": [
+      "Balban",
+      "Sikandar Lodi",
+      "Alauddin Khilji",
+      "Iltutmish"
+    ],
+    "correctIndex": 0,
+    "explanation": "Balban modelled his court etiquette on Sassanid Persia, introducing Nauroz, Sijda, and Paibos to elevate royal prestige."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "What was the purpose of 'Chehra' (or Huliya) introduced by Alauddin Khilji alongside 'Dagh'?",
+    "options": [
+      "Measuring grain prices in state markets",
+      "Keeping descriptive rolls of soldiers to prevent proxies",
+      "Registering landholdings of peasants",
+      "Recording genealogies of nobles"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chehra recorded each soldier's physical description to stop nobles from sending untrained substitutes during military musters."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which department was set up by Alauddin Khilji to collect arrears of land revenue from corrupt officers?",
+    "options": [
+      "Diwan-i-Insha",
+      "Diwan-i-Khairat",
+      "Diwan-i-Risalat",
+      "Diwan-i-Mustakhraj"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Diwan-i-Mustakhraj investigated and recovered uncollected land revenue balances from local officials and revenue collectors."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Sufi saint famously remarked 'Hunuz Dilli Dur Ast' (Delhi is still far away) regarding Ghiyas-ud-din Tughlaq?",
+    "options": [
+      "Baba Farid",
+      "Moinuddin Chishti",
+      "Nizamuddin Auliya",
+      "Nasiruddin Chiragh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tensions flared between Sultan Ghiyas-ud-din Tughlaq and Nizamuddin Auliya; the Sultan died when a pavilion collapsed outside Delhi before meeting the saint."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which agricultural department was created by Muhammad bin Tughlaq to expand cultivation through state loans (sondhar/takkavi)?",
+    "options": [
+      "Diwan-i-Bandagan",
+      "Diwan-i-Waqoof",
+      "Diwan-i-Arz",
+      "Diwan-i-Kohi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Muhammad bin Tughlaq established the Diwan-i-Amir-i-Kohi to bring barren land into cultivation and encourage farmers to switch to higher-value crops."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "From which two places did Firoz Shah Tughlaq transport inscribed Ashokan pillars to Delhi?",
+    "options": [
+      "Sarnath and Sanchi",
+      "Girnar and Kalsi",
+      "Rampurva and Lauriya",
+      "Topra and Meerut"
+    ],
+    "correctIndex": 3,
+    "explanation": "Firoz Shah Tughlaq had the Ashokan pillars from Topra (Haryana) and Meerut (UP) carefully carried by river and erected at Firoz Shah Kotla and Ridge in Delhi."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Sultan was the first to formally impose the Jizya tax specifically on Brahmins in the Delhi Sultanate?",
+    "options": [
+      "Alauddin Khilji",
+      "Balban",
+      "Ibrahim Lodi",
+      "Firoz Shah Tughlaq"
+    ],
+    "correctIndex": 3,
+    "explanation": "Previously exempted under earlier Sultans, Brahmins were brought under Jizya by Firoz Shah Tughlaq, who also levied the irrigation tax Haqq-i-Sharb."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which unit of land measurement, equivalent to 30 inches (39 digits), was introduced by Sikandar Lodi?",
+    "options": [
+      "Gaz-i-Sikandari",
+      "Bigha-i-Daftari",
+      "Ilahi Gaz",
+      "Jarib"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sikandar Lodi standardized land surveying using the Gaz-i-Sikandari, which remained in widespread use until Akbar introduced the Ilahi Gaz."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Who authored 'Tarikh-i-Firoz Shahi', the classic chronicle covering Sultans from Balban to Firoz Shah Tughlaq?",
+    "options": [
+      "Ziauddin Barani",
+      "Shams-i-Siraj Afif",
+      "Minhaj-us-Siraj",
+      "Amir Khusrau"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ziauddin Barani wrote 'Tarikh-i-Firoz Shahi' and 'Fatwa-i-Jahandari', offering detailed political and economic insights into the Delhi Sultanate."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "In Delhi Sultanate central administration, what was the function of the 'Diwan-i-Insha'?",
+    "options": [
+      "Handling royal correspondence and state documents",
+      "Administering religious endowments",
+      "Supervising palace slaves",
+      "Commanding the royal cavalry"
+    ],
+    "correctIndex": 0,
+    "explanation": "Headed by the Dabir-i-Khas, the Diwan-i-Insha drafted and recorded imperial farmans and diplomatic letters."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Who wrote 'Tabaqat-i-Nasiri', a major Persian chronicle dedicated to Sultan Nasir-ud-din Mahmud?",
+    "options": [
+      "Minhaj-us-Siraj",
+      "Hasan Nizami",
+      "Isami",
+      "Ziauddin Barani"
+    ],
+    "correctIndex": 0,
+    "explanation": "Completed in 1260 CE, Minhaj-us-Siraj Juzjani's 'Tabaqat-i-Nasiri' is the primary contemporary source for the early Mamluk Sultans and Razia Sultan."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Sultanate monument in Mehrauli contains the earliest surviving true arch in India?",
+    "options": [
+      "Quwwat-ul-Islam Mosque",
+      "Alai Darwaza",
+      "Tomb of Balban",
+      "Sultan Ghari Tomb"
+    ],
+    "correctIndex": 2,
+    "explanation": "Built around 1287 CE, the Tomb of Ghiyas-ud-din Balban pioneered the true voussoir arch in India, replacing corbelled arches used earlier."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "What was the title of the official market superintendent appointed by Alauddin Khilji to enforce fixed prices in Delhi?",
+    "options": [
+      "Barid",
+      "Shahna-i-Mandi",
+      "Munhiyan",
+      "Amil"
+    ],
+    "correctIndex": 1,
+    "explanation": "Alauddin appointed a Shahna-i-Mandi to oversee each market, assisted by Barids (intelligence officers) and Munhiyans (secret spies) who reported fraud."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which separate department of slaves was maintained by Firoz Shah Tughlaq, who is said to have kept around 1,80,000 slaves?",
+    "options": [
+      "Diwan-i-Bandagan",
+      "Diwan-i-Ishtiaq",
+      "Diwan-i-Qaza",
+      "Diwan-i-Khairat"
+    ],
+    "correctIndex": 0,
+    "explanation": "Firoz Shah Tughlaq created the Diwan-i-Bandagan to manage royal slaves, many of whom were trained in crafts or deployed as personal guards."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "In which 1517 CE battle did Rana Sanga of Mewar defeat Sultan Ibrahim Lodi?",
+    "options": [
+      "Battle of Khatoli",
+      "Battle of Bayana",
+      "Battle of Gagron",
+      "Battle of Sarangpur"
+    ],
+    "correctIndex": 0,
+    "explanation": "At Khatoli (near Bundi) in 1517–1518 CE, Rana Sanga defeated Ibrahim Lodi, though the Rana lost an arm and became partially crippled."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Under which pen name did Sultan Sikandar Lodi compose Persian poetry?",
+    "options": [
+      "Zafar",
+      "Saqi",
+      "Makhfi",
+      "Gulrukhi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sikandar Lodi was a patron of arts and medicine (commissioning the Sanskrit-to-Persian medical treatise Tibb-i-Sikandari) and wrote Persian verse as 'Gulrukhi'."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which chronicler authored 'Tarikh-i-Mubarak Shahi', the principal contemporary account of the Sayyid Dynasty?",
+    "options": [
+      "Firishta",
+      "Abdul Qadir Badauni",
+      "Yahya bin Ahmad Sirhindi",
+      "Ziauddin Barani"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dedicated to Sayyid Sultan Mubarak Shah, Yahya bin Ahmad Sirhindi's 'Tarikh-i-Mubarak Shahi' fills the historical gap for the early 15th century."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "What was the name of the official who headed the judicial department in the Delhi Sultanate?",
+    "options": [
+      "Wakil-i-Dar",
+      "Amir-i-Hajib",
+      "Qazi-ul-Quzat",
+      "Sadr-us-Sudur"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Qazi-ul-Quzat served as the chief judge of the Sultanate, administering Islamic law (Sharia), often combined with the office of Sadr-us-Sudur."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which architectural innovation became prominent during the Lodi Dynasty in tombs like that of Sikandar Lodi?",
+    "options": [
+      "Double dome",
+      "Chhatri kiosks on stilts",
+      "Flat beam-and-bracket roofs",
+      "Pietra dura inlay"
+    ],
+    "correctIndex": 0,
+    "explanation": "The double dome, consisting of an inner ceiling dome and a taller outer dome, appeared in India with the Tomb of Sikandar Lodi (1517–1518 CE) to enhance exterior proportion."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "In which year was the Vijayanagara Empire founded by Harihara I and Bukka I?",
+    "options": [
+      "1325 CE",
+      "1398 CE",
+      "1347 CE",
+      "1336 CE"
+    ],
+    "correctIndex": 3,
+    "explanation": "Harihara I and Bukka I established the Vijayanagara Empire on the banks of the Tungabhadra River in 1336 CE with the guidance of sage Vidyaranya."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which is the correct chronological order of the four dynasties that ruled the Vijayanagara Empire?",
+    "options": [
+      "Saluva, Sangama, Tuluva, Aravidu",
+      "Sangama, Tuluva, Saluva, Aravidu",
+      "Aravidu, Sangama, Saluva, Tuluva",
+      "Sangama, Saluva, Tuluva, Aravidu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vijayanagara was successively governed by the Sangama (1336–1485), Saluva (1485–1505), Tuluva (1505–1570), and Aravidu (1570–1646) dynasties."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "In which language did Krishnadevaraya compose his famous political treatise 'Amuktamalyada'?",
+    "options": [
+      "Telugu",
+      "Sanskrit",
+      "Tamil",
+      "Kannada"
+    ],
+    "correctIndex": 0,
+    "explanation": "Krishnadevaraya wrote 'Amuktamalyada' in Telugu, narrating the story of the Alvar saint Andal while also advising kings on statecraft."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Bahmani Kingdom in the Deccan in 1347 CE?",
+    "options": [
+      "Firoz Shah Bahmani",
+      "Mahmud Gawan",
+      "Ahmad Shah Wali",
+      "Alauddin Bahman Shah (Hasan Gangu)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Zafar Khan, known as Hasan Gangu, rebelled against Muhammad bin Tughlaq and founded the Bahmani Sultanate at Gulbarga in 1347 CE."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which magnificent monument in Bijapur is renowned for having one of the largest domes in the world and a whispering gallery?",
+    "options": [
+      "Ibrahim Rauza",
+      "Charminar",
+      "Bibi Ka Maqbara",
+      "Gol Gumbaz"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gol Gumbaz is the mausoleum of Sultan Mohammed Adil Shah of Bijapur, completed in 1656 CE, famed for its massive unsupported dome."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who built the iconic Charminar in Hyderabad in 1591 CE?",
+    "options": [
+      "Abul Hasan Tana Shah",
+      "Abdullah Qutb Shah",
+      "Muhammad Quli Qutb Shah",
+      "Quli Qutb-ul-Mulk"
+    ],
+    "correctIndex": 2,
+    "explanation": "Muhammad Quli Qutb Shah, the fifth Sultan of Golconda, founded Hyderabad and erected the Charminar in 1591 CE to mark the end of a devastating plague."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which famous wit and poet served as one of the 'Ashtadiggajas' (eight great poets) in Krishnadevaraya's court?",
+    "options": [
+      "Pampa",
+      "Ponna",
+      "Tenali Ramakrishna",
+      "Ranna"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tenali Ramakrishna was part of the famed Ashtadiggajas, alongside Allasani Peddana and Nandi Thimmana, in Krishnadevaraya's Telugu literary court."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Persian ambassador visited Vijayanagara in 1443 CE during Deva Raya II's reign and wrote that the city had no equal on earth?",
+    "options": [
+      "Ibn Battuta",
+      "Abdur Razzaq",
+      "Al-Masudi",
+      "Afanasy Nikitin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Abdur Razzaq, sent by Shah Rukh of Herat, admired Vijayanagara's seven concentric fortification walls, brisk trade, and dazzling wealth."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "What was the name of the famous stone chariot and musical pillars temple complex built at Hampi under the Vijayanagara rulers?",
+    "options": [
+      "Brihadeeswarar Temple",
+      "Vittala Temple",
+      "Virupaksha Temple",
+      "Meenakshi Temple"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Vittala Temple at Hampi features an iconic granite chariot shrine and halls with intricately carved columns that emit musical tones when tapped."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Bahmani prime minister built a famous grand Madrasa at Bidar and reorganized the kingdom into eight provinces (tarafs)?",
+    "options": [
+      "Malik Ambar",
+      "Mahmud Gawan",
+      "Khwaja Jahan",
+      "Hasan Gangu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mahmud Gawan served as Wazir under Muhammad Shah III, introduced administrative reforms, and built the grand tiled Madrasa at Bidar in 1472 CE."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Portuguese traveller visited Vijayanagara during Krishnadevaraya's reign and left a vivid physical description of the emperor?",
+    "options": [
+      "Cesare Federici",
+      "Fernão Nuniz",
+      "Duarte Barbosa",
+      "Domingo Paes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Domingo Paes visited Vijayanagara around 1520 CE, describing Krishnadevaraya as cheerful, physically fit, and commanding immense splendor."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Who founded the Aravidu dynasty after the disastrous Battle of Talikota in 1565 CE?",
+    "options": [
+      "Tirumala Deva Raya",
+      "Rama Raya",
+      "Sadasiva Raya",
+      "Venkata II"
+    ],
+    "correctIndex": 0,
+    "explanation": "After Rama Raya fell at Talikota, his brother Tirumala Deva Raya shifted the capital to Penukonda and established the Aravidu dynasty."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which famous queen of Ahmadnagar defended the fort heroically against Akbar's Mughal forces in 1595–1596 CE?",
+    "options": [
+      "Ahilyabai Holkar",
+      "Rani Durgavati",
+      "Chand Bibi",
+      "Tarabai"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chand Bibi, daughter of Hussain Nizam Shah I and regent of Ahmadnagar, bravely resisted Mughal siege efforts before internal betrayal led to her death."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Ethiopian-born prime minister of Ahmadnagar pioneered guerrilla warfare (bargigiri) and land revenue reforms later adopted by the Marathas?",
+    "options": [
+      "Mahmud Gawan",
+      "Habash Khan",
+      "Malik Ambar",
+      "Mirza Raja Jai Singh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Malik Ambar kept Mughal expansion at bay in the Deccan for decades through disciplined guerrilla tactics and fair revenue assessments."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which five successor states emerged from the breakup of the Bahmani Sultanate?",
+    "options": [
+      "Bijapur, Golconda, Ahmadnagar, Bidar, and Berar",
+      "Bijapur, Madurai, Ahmadnagar, Mysore, and Berar",
+      "Golconda, Khandesh, Gujarat, Bidar, and Malwa",
+      "Bijapur, Tanjore, Ahmadnagar, Bidar, and Golconda"
+    ],
+    "correctIndex": 0,
+    "explanation": "By the early 16th century, the Bahmani Empire fragmented into five Deccan Sultanates: Adil Shahi, Qutb Shahi, Nizam Shahi, Barid Shahi, and Imad Shahi."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Sangama ruler of Vijayanagara bore the title 'Gajabetekara' (Hunter of Elephants) and recruited Turkish archers into his army?",
+    "options": [
+      "Harihara II",
+      "Bukka I",
+      "Deva Raya II",
+      "Deva Raya I"
+    ],
+    "correctIndex": 2,
+    "explanation": "Deva Raya II (r. 1422–1446 CE) modernized Vijayanagara's cavalry and archery corps by enlisting Muslim soldiers and achieved military stability."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "What was the title given to the hereditary military chiefs who received revenue-yielding lands (amara) in Vijayanagara?",
+    "options": [
+      "Subahdars",
+      "Mansabdars",
+      "Amara-nayakas",
+      "Deshmukhs"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under the Nayankara system, Amara-nayakas collected taxes from their assigned territories, maintained troops and elephants, and paid annual tribute to the Raya."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which 1520 CE battle saw Krishnadevaraya decisively defeat Ismail Adil Shah of Bijapur?",
+    "options": [
+      "Battle of Panipat",
+      "Battle of Kondavidu",
+      "Battle of Talikota",
+      "Battle of Raichur"
+    ],
+    "correctIndex": 3,
+    "explanation": "Krishnadevaraya's capture of the strategically vital Raichur Doab in 1520 CE marked the military zenith of the Vijayanagara Empire."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Who authored the Telugu epic 'Manucharitra' and earned the title 'Andhra Kavita Pitamaha' at Krishnadevaraya's court?",
+    "options": [
+      "Dhurjati",
+      "Allasani Peddana",
+      "Pingali Suranna",
+      "Tenali Ramakrishna"
+    ],
+    "correctIndex": 1,
+    "explanation": "Allasani Peddana was the foremost among the Ashtadiggajas and wrote 'Manucharitra', widely praised as a masterpiece of Telugu Prabandha poetry."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Russian merchant travelled through the Bahmani Kingdom in 1469–1472 CE and recorded his observations in 'A Journey Beyond the Three Seas'?",
+    "options": [
+      "Niccolao Manucci",
+      "Marco Polo",
+      "Afanasy Nikitin",
+      "Abdur Razzaq"
+    ],
+    "correctIndex": 2,
+    "explanation": "Afanasy Nikitin arrived in Bidar during the reign of Muhammad Shah III and described the stark contrast between royal opulence and rural poverty."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Sultan of Bijapur authored 'Kitab-i-Nauras' in Dakhani Urdu and earned the affectionate title 'Jagadguru Badshah'?",
+    "options": [
+      "Yusuf Adil Shah",
+      "Ali Adil Shah I",
+      "Ibrahim Adil Shah II",
+      "Mohammed Adil Shah"
+    ],
+    "correctIndex": 2,
+    "explanation": "A devoted patron of music and syncretic culture, Ibrahim Adil Shah II composed songs invoking Saraswati and Ganapati alongside Islamic themes."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which gold coin of the Vijayanagara Empire was widely recognized in international trade and weighed around 52 grains?",
+    "options": [
+      "Varaha",
+      "Rupiya",
+      "Mohur",
+      "Tanka"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Vijayanagara gold coin was called the Varaha (or Pagoda/Hon by Europeans), frequently bearing depictions of deities such as Vishnu's boar avatar or Balakrishna."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Bahmani ruler shifted the sultanate's capital from Gulbarga to Bidar in the 1420s?",
+    "options": [
+      "Taj-ud-din Firoz Shah",
+      "Alauddin Bahman Shah",
+      "Muhammad Shah I",
+      "Ahmad Shah Wali"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ahmad Shah I (Wali) moved the capital to the strategically stronger and cooler plateau city of Bidar, inaugurating a Persian-influenced architectural phase."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Portuguese horse-trader chronicled the reign of Achyuta Deva Raya and traced Vijayanagara's early history?",
+    "options": [
+      "Domingo Paes",
+      "Fernão Nuniz",
+      "Afonso de Albuquerque",
+      "Vasco da Gama"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fernão Nuniz stayed in Vijayanagara from 1535 to 1537 CE, documenting the empire's origins, court rituals, and the Battle of Raichur."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "In which language did Babur originally write his autobiography 'Tuzuk-i-Baburi' (Baburnama)?",
+    "options": [
+      "Persian",
+      "Chagatai Turkic",
+      "Arabic",
+      "Urdu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Babur composed his candid memoir in his native Chagatai Turkic; it was later translated into Persian by Abdur Rahim Khan-i-Khana under Akbar."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "In 1529 CE, Babur fought the Battle of Ghaghra against which rival force?",
+    "options": [
+      "The Rajputs under Rana Sanga",
+      "The Mughals of Kabul",
+      "The Portuguese fleet",
+      "The Afghans of Bihar and Bengal"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Battle of Ghaghra (1529 CE) was Babur's last major battle in India, fought jointly on land and river boats against Mahmud Lodi's Afghan army allied with Sultan Nusrat Shah of Bengal."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who authored 'Humayun-nama', the intimate biography of Emperor Humayun?",
+    "options": [
+      "Nur Jahan",
+      "Gulbadan Begum",
+      "Hamida Banu Begum",
+      "Jahanara Begum"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gulbadan Begum, Babur's daughter and Humayun's sister, wrote 'Humayun-nama' at Emperor Akbar's request, offering a rare female perspective on royal Mughal life."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which historic highway, originally built by Sher Shah Suri as 'Sadak-i-Azam', linked Bengal to Peshawar?",
+    "options": [
+      "Grand Trunk Road",
+      "Agra-Bombay Road",
+      "Deccan Highway",
+      "Silk Road"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sher Shah Suri restored and extended the Grand Trunk Road from Sonargaon (Bengal) to the Indus, planting shade trees and building sarais along the way."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Where is the magnificent octagonal mausoleum of Sher Shah Suri situated?",
+    "options": [
+      "Agra, Uttar Pradesh",
+      "Sasaram, Bihar",
+      "Rohtas, Punjab",
+      "Delhi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Designed by Mir Muhammad Aliwal Khan, Sher Shah Suri's red sandstone tomb stands in the middle of an artificial lake at Sasaram in Bihar."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which Mughal emperor fought Maharana Pratap at the Battle of Haldighati in June 1576?",
+    "options": [
+      "Akbar",
+      "Shah Jahan",
+      "Jahangir",
+      "Humayun"
+    ],
+    "correctIndex": 0,
+    "explanation": "Akbar's imperial forces led by Raja Man Singh I clashed with Maharana Pratap of Mewar at the mountain pass of Haldighati in 1576 CE."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "What was the name of the celebrated musician in Akbar's Navaratnas whose original name was Ramtanu Pandey?",
+    "options": [
+      "Tansen",
+      "Amir Khusrau",
+      "Gopal Nayak",
+      "Baiju Bawra"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mian Tansen, trained under Swami Haridas and Muhammad Ghaus, served first under Raja Ramchandra of Rewa before becoming Akbar's premier court musician."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which syncretic ethical doctrine (meaning 'Divine Faith') was promulgated by Akbar in 1582?",
+    "options": [
+      "Wahdat-ul-Wujud",
+      "Sulh-i-kul",
+      "Din-i-Ilahi",
+      "Ekasarana Dharma"
+    ],
+    "correctIndex": 2,
+    "explanation": "Formally called Tauhid-i-Ilahi, Akbar's Din-i-Ilahi drew ethical elements from multiple faiths and had only a small circle of loyal initiates."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which famous tomb in Delhi, built for Humayun, is considered the first garden-tomb in India and a precursor to the Taj Mahal?",
+    "options": [
+      "Itimad-ud-Daulah's Tomb",
+      "Safdarjung's Tomb",
+      "Humayun's Tomb",
+      "Akbar's Tomb"
+    ],
+    "correctIndex": 2,
+    "explanation": "Commissioned by Humayun's widow Bega Begum (Haji Begum) and designed by Mirak Mirza Ghiyas, Humayun's Tomb established the Mughal charbagh-tomb template."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which Mughal emperor was popularly known as 'Zinda Pir' (Living Saint) for his austere personal lifestyle?",
+    "options": [
+      "Aurangzeb",
+      "Babur",
+      "Shah Jahan",
+      "Akbar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike his opulent predecessors, Aurangzeb lived simply, stitched prayer caps, and copied the Quran by hand, earning the sobriquet 'Zinda Pir'."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who served as the chief architect credited with designing the Taj Mahal at Agra?",
+    "options": [
+      "Ustad Ahmad Lahauri",
+      "Bebadal Khan",
+      "Ali Mardan Khan",
+      "Mirak Mirza Ghiyas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ustad Ahmad Lahauri was the chief architect (Nadir-ul-Asr) of both the Taj Mahal and the Red Fort at Shahjahanabad under Emperor Shah Jahan."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which famous Mughal monument in Aurangabad, built in 1660 CE, is known as the 'Taj of the Deccan'?",
+    "options": [
+      "Charminar",
+      "Gol Gumbaz",
+      "Bibi Ka Maqbara",
+      "Daulatabad Fort"
+    ],
+    "correctIndex": 2,
+    "explanation": "Built by Aurangzeb's son Azam Shah in memory of his mother Dilras Banu Begum, Bibi Ka Maqbara closely mirrors the Taj Mahal's design."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which famous bell-and-chain device did Emperor Jahangir install at Agra Fort for ordinary citizens seeking royal justice?",
+    "options": [
+      "Jharokha-i-Adl",
+      "Takht-i-Taus",
+      "Zanjir-i-Adl (Chain of Justice)",
+      "Ibadat Khana"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jahangir hung a golden chain with 60 bells from the Shah Burj to the Yamuna bank so aggrieved subjects could ring directly for justice."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "What was the birth name of Emperor Shah Jahan?",
+    "options": [
+      "Murad",
+      "Salim",
+      "Dara",
+      "Khurram"
+    ],
+    "correctIndex": 3,
+    "explanation": "Prince Khurram received the title 'Shah Jahan' (King of the World) from his father Jahangir after successful military campaigns in the Deccan."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which coin introduced by Sher Shah Suri formed the direct historical basis of the modern Indian rupee?",
+    "options": [
+      "Gold Mohur",
+      "Copper Dam",
+      "Silver Rupiya",
+      "Silver Tanka"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sher Shah introduced a standardized pure silver 'Rupiya' weighing 178 grains alongside a copper 'Dam', creating a durable tri-metallic currency system."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who was the sole Hindu noble among Akbar's courtiers to formally accept Din-i-Ilahi?",
+    "options": [
+      "Birbal",
+      "Raja Man Singh",
+      "Raja Todar Mal",
+      "Bhagwant Das"
+    ],
+    "correctIndex": 0,
+    "explanation": "Birbal (born Mahesh Das) was the only Hindu follower of Akbar's Din-i-Ilahi; senior Rajput nobles like Man Singh and Bhagwant Das politely declined."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which military tactic, combining flanked cavalry encirclement with mobile cart-mounted artillery, helped Babur win at Panipat (1526)?",
+    "options": [
+      "Bargigiri",
+      "Qamargha",
+      "Chakravyuha",
+      "Tulughma and Araba"
+    ],
+    "correctIndex": 3,
+    "explanation": "Babur employed the Uzbek 'Tulughma' flanking maneuver together with the Ottoman 'Araba' chained-cart barricade manned by gunners Ustad Ali and Mustafa."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "How did Emperor Humayun die in January 1556 CE, just months after recapturing Delhi?",
+    "options": [
+      "He fell down the stairs of his library, Sher Mandal",
+      "He fell in battle against Hemu",
+      "He was poisoned by a courtier",
+      "He died of fever during the Bengal campaign"
+    ],
+    "correctIndex": 0,
+    "explanation": "Humayun slipped while descending the steep stone stairs of the Sher Mandal pavilion in Purana Qila at the sound of the evening call to prayer."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "What were 'Patta' and 'Qabuliyat' in Sher Shah Suri's land revenue administration?",
+    "options": [
+      "Cavalry rank and troop muster roll",
+      "Title deed and peasant's written acceptance of tax",
+      "Irrigation tax and war booty",
+      "Charity grant and royal market permit"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sher Shah issued each peasant a 'Patta' detailing land area and tax liability, while the peasant signed a 'Qabuliyat' agreeing to pay the specified dues."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which famous tomb in Agra is celebrated as the first Mughal structure built wholly of white marble with extensive pietra dura inlay?",
+    "options": [
+      "Taj Mahal",
+      "Tomb of Salim Chishti",
+      "Tomb of Itimad-ud-Daulah",
+      "Moti Masjid"
+    ],
+    "correctIndex": 2,
+    "explanation": "Commissioned by Nur Jahan for her father Mirza Ghiyas Beg between 1622 and 1628 CE, Itimad-ud-Daulah's tomb is often called the 'Baby Taj'."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "What did Akbar's 'Mahzar' decree of 1579 CE declare?",
+    "options": [
+      "Mandatory conversion of Rajput princes",
+      "Abolition of the Mansabdari system",
+      "Complete ban on all Hindu temples",
+      "The emperor's right to act as final arbiter on disputed Islamic rulings"
+    ],
+    "correctIndex": 3,
+    "explanation": "Drafted by Shaikh Mubarak, the Mahzar empowered Akbar to choose among conflicting interpretations of Islamic jurists in the interest of public welfare."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which poet-historian of Akbar's court secretly authored 'Muntakhab-ut-Tawarikh', sharply criticizing Akbar's religious innovations?",
+    "options": [
+      "Abdul Qadir Badauni",
+      "Abul Fazl",
+      "Faizi",
+      "Nizamuddin Ahmad"
+    ],
+    "correctIndex": 0,
+    "explanation": "While translating Hindu epics at Akbar's court, Badauni privately composed 'Muntakhab-ut-Tawarikh', offering a conservative counterpoint to Abul Fazl's praise."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "In Mughal central administration, who served as the head of the military department and paymaster of Mansabdars?",
+    "options": [
+      "Diwan-i-Ala",
+      "Sadr-us-Sudur",
+      "Mir Saman",
+      "Mir Bakshi"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Mir Bakshi maintained Mansabdari registers, issued salary certificates after branding/muster inspection, and oversaw intelligence agents (Waqia-navis)."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Mughal officer was responsible for the royal household, workshops (karkhanas), and palace supplies?",
+    "options": [
+      "Qazi-ul-Quzat",
+      "Faujdar",
+      "Mir Saman (Khan-i-Saman)",
+      "Muhtasib"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Mir Saman supervised the sprawling imperial karkhanas that produced luxury textiles, weaponry, jewelry, and manuscripts for the Mughal court."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which magnificent peacock-shaped jeweled throne was commissioned by Shah Jahan and crafted over seven years by Bebadal Khan?",
+    "options": [
+      "Takht-i-Sulaiman",
+      "Takht-i-Alamgir",
+      "Takht-i-Taus (Peacock Throne)",
+      "Takht-i-Firoza"
+    ],
+    "correctIndex": 2,
+    "explanation": "Encrusted with diamonds, rubies, emeralds, and pearls including the Koh-i-Noor, the Peacock Throne stood in Diwan-i-Aam until Nadir Shah looted it in 1739."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Treaty of June 1665 forced Shivaji to surrender 23 forts to Aurangzeb's general Mirza Raja Jai Singh?",
+    "options": [
+      "Treaty of Salbai",
+      "Treaty of Purandar",
+      "Treaty of Surat",
+      "Treaty of Bassein"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under the Treaty of Purandar, Shivaji kept 12 forts, surrendered 23 forts, and agreed to send his son Sambhaji to serve in the Mughal mansabdari."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "In which year did Emperor Aurangzeb re-impose the Jizya tax on non-Muslims?",
+    "options": [
+      "1659 CE",
+      "1679 CE",
+      "1686 CE",
+      "1665 CE"
+    ],
+    "correctIndex": 1,
+    "explanation": "More than a century after Akbar abolished it in 1564, Aurangzeb reinstated the Jizya tax in 1679 CE, deepening resentment among Rajputs and other groups."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which English captain visited Jahangir's court in 1609 CE prior to Sir Thomas Roe and was granted the title 'English Khan'?",
+    "options": [
+      "John Mildenhall",
+      "Captain William Hawkins",
+      "Job Charnock",
+      "Ralph Fitch"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fluent in Turkish, Captain William Hawkins of the ship Hector won Jahangir's personal favour in 1609, though Portuguese opposition prevented lasting concessions."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Rajput warrior led the prolonged Rathore rebellion in Marwar against Aurangzeb to protect the infant Ajit Singh?",
+    "options": [
+      "Durgadas Rathore",
+      "Chhatrasal Bundela",
+      "Raja Jaswant Singh",
+      "Rana Raj Singh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Following Maharaja Jaswant Singh's death in 1678 CE, Durgadas Rathore rescued infant Ajit Singh from Delhi and waged a decades-long resistance against Aurangzeb."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which French physician stayed in India from 1656 to 1668 CE and wrote a famous account of the Mughal War of Succession and Dara Shikoh?",
+    "options": [
+      "Jean de Thevenot",
+      "Jean-Baptiste Tavernier",
+      "Peter Mundy",
+      "Francois Bernier"
+    ],
+    "correctIndex": 3,
+    "explanation": "Personal physician to Dara Shikoh and later attached to Danishmand Khan, Francois Bernier authored 'Travels in the Mogul Empire'."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which two crucial battles of 1658 CE allowed Aurangzeb to defeat Dara Shikoh and capture the Mughal throne?",
+    "options": [
+      "Haldighati and Panipat",
+      "Chausa and Kannauj",
+      "Khanwa and Chanderi",
+      "Dharmat and Samugarh"
+    ],
+    "correctIndex": 3,
+    "explanation": "After defeating Jaswant Singh at Dharmat (April 1658), Aurangzeb and Murad crushed Dara Shikoh's main army at Samugarh (May 1658) near Agra."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Who built the grand Badshahi Mosque in Lahore in 1673 CE?",
+    "options": [
+      "Shah Jahan",
+      "Aurangzeb",
+      "Jahangir",
+      "Akbar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Constructed under Aurangzeb's foster brother Fidai Khan Koka, the Badshahi Mosque remained the largest mosque in the world for over three centuries."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Sufi-inspired administrative ideal of 'universal peace' and religious tolerance formed the philosophical bedrock of Akbar's state policy?",
+    "options": [
+      "Fatwa-i-Alamgiri",
+      "Zill-i-Ilahi",
+      "Tauhid-i-Ilahi",
+      "Sulh-i-kul"
+    ],
+    "correctIndex": 3,
+    "explanation": "Championed by Abul Fazl, Sulh-i-kul ('absolute peace') upheld equal justice and protection for all subjects regardless of creed."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which ruler of Malwa was defeated by Akbar's army in 1561 CE and is immortalized in legend alongside his queen Roopmati?",
+    "options": [
+      "Baz Bahadur",
+      "Mahmud Khilji II",
+      "Nasir Shah",
+      "Hoshang Shah"
+    ],
+    "correctIndex": 0,
+    "explanation": "A gifted musician and patron of arts, Baz Bahadur ruled from Mandu; he later reconciled with Akbar and received a mansab at the Mughal court."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "What was the 'Du-aspa Sih-aspa' modification introduced by Emperor Jahangir in the Mansabdari system?",
+    "options": [
+      "Granting hereditary ownership of jagirs",
+      "Abolishing Zat rank completely",
+      "Doubling cavalry quota without raising Zat rank",
+      "Paying mansabdars purely in cash instead of jagirs"
+    ],
+    "correctIndex": 2,
+    "explanation": "Du-aspa Sih-aspa allowed nobles to maintain two or three horses per trooper, increasing military strength without raising the personal Zat rank or base salary."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which comprehensive Islamic legal code was compiled by scholars under the patronage of Emperor Aurangzeb?",
+    "options": [
+      "Ain-i-Akbari",
+      "Muntakhab-ul-Lubab",
+      "Fatwa-i-Alamgiri",
+      "Sirr-i-Akbar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Compiled in Arabic by a panel led by Shaikh Nizam, the Fatwa-i-Alamgiri (Fatawa al-Hindiyya) served as a major Hanafi jurisprudence digest across South Asia."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Who authored 'Padmavat', the famous Awadhi allegorical epic composed in 1540 CE during Sher Shah Suri's reign?",
+    "options": [
+      "Amir Khusrau",
+      "Malik Muhammad Jayasi",
+      "Kutuban",
+      "Manjhan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Composed in Awadhi using Persian Nastaliq script, Jayasi's Sufi poem 'Padmavat' weaves the romance of Padmini and Ratan Sen with Alauddin Khilji's siege of Chittor."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which 1544 CE battle did Sher Shah Suri narrowly win against Rao Maldev of Marwar, remarking he nearly lost the empire of Hindustan for a handful of millet?",
+    "options": [
+      "Battle of Bilgram",
+      "Battle of Sammel (Giri-Sumel)",
+      "Battle of Sirhind",
+      "Battle of Chausa"
+    ],
+    "correctIndex": 1,
+    "explanation": "At Giri-Sumel in Rajasthan, Rathore commanders Jaita and Kumpa fought so fiercely that Sher Shah famously exclaimed he had nearly forfeited Hindustan for bajra."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "What was the 'Month-scale' (Maswar) system introduced during Shah Jahan's reign to address the jagirdari crisis?",
+    "options": [
+      "Paying peasants monthly instead of seasonally",
+      "Reducing cavalry obligations proportionally when actual jagir yield fell short of assessed jamadani",
+      "Collecting Jizya on a monthly basis",
+      "Rotating Subahdars every six months"
+    ],
+    "correctIndex": 1,
+    "explanation": "As actual revenue (hasil) lagged behind paper estimates (jama), nobles were placed on 8-month or 6-month scales matching their troop obligations to real income."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Mughal painter received the title 'Nadir-uz-Zaman' (Wonder of the Age) from Emperor Jahangir?",
+    "options": [
+      "Daswanth",
+      "Abul Hasan",
+      "Ustad Mansur",
+      "Basawan"
+    ],
+    "correctIndex": 1,
+    "explanation": "While Ustad Mansur won 'Nadir-ul-Asr' for flora and fauna paintings, Abul Hasan received 'Nadir-uz-Zaman' for his mastery of allegorical imperial portraits."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Who were the two influential 'Sayyid Brothers' known as the 'Kingmakers' in early 18th-century Mughal politics?",
+    "options": [
+      "Bairam Khan and Adham Khan",
+      "Zulfiqar Khan and Asad Khan",
+      "Abdullah Khan and Husain Ali Khan",
+      "Chin Qilich Khan and Burhan-ul-Mulk"
+    ],
+    "correctIndex": 2,
+    "explanation": "Between 1713 and 1720 CE, the Barha Sayyid Brothers placed Farrukhsiyar, Rafi-ud-Darajat, Rafi-ud-Daula, and Muhammad Shah on the Mughal throne."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which later Mughal emperor earned the nickname 'Shah-i-Bekhabar' (Heedless King) from historian Khafi Khan?",
+    "options": [
+      "Jahandar Shah",
+      "Muhammad Shah",
+      "Bahadur Shah I (Shah Alam I)",
+      "Ahmad Shah Bahadur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Winning the succession war after Aurangzeb's death at age 63, Bahadur Shah I followed a conciliatory but financially reckless policy of lavish grants."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "In which years did Aurangzeb finally annex the two remaining Deccan Sultanates of Bijapur and Golconda?",
+    "options": [
+      "1674 and 1675 CE",
+      "1665 and 1666 CE",
+      "1686 and 1687 CE",
+      "1691 and 1692 CE"
+    ],
+    "correctIndex": 2,
+    "explanation": "After prolonged sieges, Aurangzeb annexed Adil Shahi Bijapur in September 1686 and Qutb Shahi Golconda in September 1687, stretching Mughal borders to their peak."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Mughal emperor conferred the title 'Raja' upon social reformer Ram Mohan Roy in 1830 CE?",
+    "options": [
+      "Akbar II",
+      "Alamgir II",
+      "Bahadur Shah II",
+      "Shah Alam II"
+    ],
+    "correctIndex": 0,
+    "explanation": "Emperor Akbar II granted the title 'Raja' to Ram Mohan Roy and dispatched him to Britain to plead for an increase in the Mughal imperial pension."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which court historian composed 'Padshahnama', the official illustrated chronicle of Shah Jahan's reign?",
+    "options": [
+      "Muhammad Kazim",
+      "Abdul Hamid Lahauri",
+      "Inayat Khan",
+      "Abul Fazl"
+    ],
+    "correctIndex": 1,
+    "explanation": "Abdul Hamid Lahauri, trained in Abul Fazl's ornate style, documented the first twenty years of Shah Jahan's reign in the celebrated 'Padshahnama'."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Mughal princess, daughter of Shah Jahan, authored the Sufi biography 'Munis-ul-Arwah' on Moinuddin Chishti and built the Jama Masjid of Agra?",
+    "options": [
+      "Zeb-un-Nisa",
+      "Jahanara Begum",
+      "Roshanara Begum",
+      "Gulbadan Begum"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jahanara Begum served as Padshah Begum (First Lady), was a devoted disciple of the Qadiri Sufi order, and remained loyally with Shah Jahan during his imprisonment."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "At which hill fort near Pune was Chhatrapati Shivaji Maharaj born?",
+    "options": [
+      "Raigad Fort",
+      "Torna Fort",
+      "Pratapgad Fort",
+      "Shivneri Fort"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shivaji was born to Shahaji Bhosle and Jijabai at Shivneri Fort (traditionally dated 19 February 1630)."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which Bijapur general was killed by Shivaji at Pratapgad in 1659 CE using concealed tiger claws (wagh nakh)?",
+    "options": [
+      "Siddhi Jauhar",
+      "Diler Khan",
+      "Shaista Khan",
+      "Afzal Khan"
+    ],
+    "correctIndex": 3,
+    "explanation": "At a meeting below Pratapgad Fort in November 1659, Shivaji outmaneuvered and slew Afzal Khan, followed by a crushing defeat of the Bijapuri army."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who served as the famous learned Brahmin priest from Varanasi who officiated Shivaji's coronation in 1674 CE?",
+    "options": [
+      "Moropant Pingle",
+      "Samarth Ramdas",
+      "Gaga Bhatt",
+      "Dadoji Konddeo"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vishveshwar Bhatt, widely known as Gaga Bhatt, presided over Shivaji's grand Vedic coronation ceremony at Raigad in June 1674."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "In the Maratha revenue system, what percentage of land revenue was demanded as 'Sardeshmukhi'?",
+    "options": [
+      "50%",
+      "25%",
+      "33%",
+      "10%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Alongside Chauth (25%), Shivaji claimed an additional hereditary levy of 10% (one-tenth) called Sardeshmukhi in his capacity as head Deshmukh of Maharashtra."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who became the first hereditary Peshwa of the Maratha Empire in 1713 CE under Chhatrapati Shahu I?",
+    "options": [
+      "Moropant Trimbak Pingle",
+      "Baji Rao I",
+      "Balaji Baji Rao",
+      "Balaji Vishwanath"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shahu I appointed Balaji Vishwanath as Peshwa in 1713 CE; he reorganized Maratha finances and secured the historic 1719 Mughal treaty."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which illustrious queen of the Holkar dynasty ruled Indore from Maheshwar and rebuilt the Kashi Vishwanath Temple?",
+    "options": [
+      "Tarabai",
+      "Ahilyabai Holkar",
+      "Jijabai",
+      "Rani Lakshmibai"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reigning from 1767 to 1795 CE, Ahilyabai Holkar fostered peace, justice, Maheshwari handloom weaving, and restored temples from Somnath to Varanasi."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "In Shivaji's Ashtapradhan council, which minister was responsible for foreign affairs and diplomacy?",
+    "options": [
+      "Sumant (Dabir)",
+      "Mantri",
+      "Amatya",
+      "Sachiv"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Sumant (or Dabir) managed foreign relations, while the Amatya handled finance, Sachiv handled royal correspondence, and Mantri oversaw intelligence and state records."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Mughal governor of the Deccan lost three fingers during Shivaji's daring night raid on Lal Mahal in Pune in 1663 CE?",
+    "options": [
+      "Shaista Khan",
+      "Muazzam",
+      "Mirza Raja Jai Singh",
+      "Diler Khan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Disguised within a wedding procession, Shivaji and his men raided Shaista Khan's residence in Pune; Shaista Khan escaped but lost three fingers of his right hand."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Who commanded the Maratha army on the battlefield during the disastrous Third Battle of Panipat in January 1761?",
+    "options": [
+      "Mahadji Scindia",
+      "Raghunathrao",
+      "Sadashivrao Bhau",
+      "Balaji Baji Rao"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sadashivrao Bhau (cousin of Peshwa Nana Saheb) led the Maratha forces alongside young Vishwasrao; both were killed in the fierce battle against Ahmad Shah Abdali."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which courageous daughter-in-law of Shivaji led the Maratha resistance against Aurangzeb after her husband Rajaram's death in 1700 CE?",
+    "options": [
+      "Soyarabai",
+      "Tarabai",
+      "Yesubai",
+      "Sagunabai"
+    ],
+    "correctIndex": 1,
+    "explanation": "Acting as regent for her minor son Shivaji II, Tarabai inspired relentless Maratha counter-attacks across Mughal provinces from 1700 to 1707 CE."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "In the Maratha cavalry organization, what were 'Bargirs'?",
+    "options": [
+      "Naval captains under Kanhoji Angre",
+      "State-equipped troopers supplied with horses and arms",
+      "Mercenary horsemen bringing their own horses",
+      "Elite hill-fort infantry guards"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shivaji's standing cavalry (Paga) comprised Bargirs, whose horses and equipment were provided by the state, unlike Silahdars who brought their own."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which brilliant Maratha diplomat served as the virtual protector of the young Peshwa Madhav Rao II inside the Barabhai Council?",
+    "options": [
+      "Nana Fadnavis",
+      "Tukoji Holkar",
+      "Mahadji Scindia",
+      "Sakharam Bapu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Often dubbed the 'Maratha Machiavelli', Nana Fadnavis guided Maratha administration from Pune for nearly three decades after 1773 CE."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Maratha confederacy house established its capital at Baroda (Vadodara)?",
+    "options": [
+      "Bhonsle",
+      "Scindia",
+      "Holkar",
+      "Gaekwad"
+    ],
+    "correctIndex": 3,
+    "explanation": "The five major Maratha houses were the Peshwas (Pune), Scindias (Gwalior), Holkars (Indore), Gaekwads (Baroda), and Bhonsles (Nagpur)."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "In which decisive 1728 CE battle did Peshwa Baji Rao I outmaneuver and encircle Nizam-ul-Mulk of Hyderabad using classic guerrilla tactics?",
+    "options": [
+      "Battle of Rakshasbhuvan",
+      "Battle of Udgir",
+      "Battle of Palkhed",
+      "Battle of Kharda"
+    ],
+    "correctIndex": 2,
+    "explanation": "Praised by military strategist Bernard Montgomery as a masterpiece of strategic mobility, the Battle of Palkhed forced the Nizam to sign the Treaty of Mungi-Shevgaon."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which 1750 CE constitutional agreement transferred effective executive supremacy of the Maratha Empire from the Chhatrapati at Satara to the Peshwa at Pune?",
+    "options": [
+      "Treaty of Purandar",
+      "Treaty of Salbai",
+      "Treaty of Warna",
+      "Sangola Agreement"
+    ],
+    "correctIndex": 3,
+    "explanation": "Following Shahu I's death, the Sangola Agreement formalized Peshwa Balaji Baji Rao (Nana Saheb) as the supreme executive head of the Maratha Confederacy."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Sanskrit treatise on polity and statecraft is attributed to Chhatrapati Sambhaji Maharaj?",
+    "options": [
+      "Ajnapatra",
+      "Rajavyavahara Kosha",
+      "Dasbodh",
+      "Budhbhushanam"
+    ],
+    "correctIndex": 3,
+    "explanation": "A gifted scholar of Sanskrit and regional languages, Shivaji's son Sambhaji composed 'Budhbhushanam' before his capture and execution by Aurangzeb in 1689 CE."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which 1672 CE battle marked the first major pitched-battle victory of the Marathas against a large Mughal field army in open plains?",
+    "options": [
+      "Battle of Pratapgad",
+      "Battle of Pavan Khind",
+      "Battle of Sinhagad",
+      "Battle of Salher"
+    ],
+    "correctIndex": 3,
+    "explanation": "At Salher in northern Maharashtra, Maratha generals Moropant Pingle and Prataprao Gujar defeated a major Mughal force, proving Maratha capability beyond guerrilla raids."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Who was the legendary Maratha admiral who commanded the fleet defending the Konkan coast against European powers in the early 18th century?",
+    "options": [
+      "Hambirrao Mohite",
+      "Baji Prabhu Deshpande",
+      "Tanaji Malusare",
+      "Kanhoji Angre"
+    ],
+    "correctIndex": 3,
+    "explanation": "Operating from coastal forts like Vijaydurg and Kolaba, Sarkhel Kanhoji Angre remained largely undefeated against British, Dutch, and Portuguese naval expeditions."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "At which town did Guru Nanak Dev spend the final years of his life establishing the first Sikh community and Langar?",
+    "options": [
+      "Goindwal",
+      "Kartarpur",
+      "Amritsar",
+      "Anandpur Sahib"
+    ],
+    "correctIndex": 1,
+    "explanation": "Guru Nanak settled at Kartarpur on the banks of the Ravi River around 1522 CE, living as a householder and promoting 'Kirat Karo, Naam Japo, Vand Chhako'."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which Sikh Guru built the Akal Takht (Throne of the Timeless One) opposite the Harmandir Sahib and wore two swords symbolizing 'Miri and Piri'?",
+    "options": [
+      "Guru Gobind Singh",
+      "Guru Arjan Dev",
+      "Guru Har Rai",
+      "Guru Hargobind"
+    ],
+    "correctIndex": 3,
+    "explanation": "After his father Guru Arjan's martyrdom in 1606, the sixth Guru, Guru Hargobind, wore the twin swords of Miri (temporal power) and Piri (spiritual authority)."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which ninth Sikh Guru is revered as 'Hind di Chadar' (Shield of India) for his martyrdom in Delhi in 1675 CE?",
+    "options": [
+      "Guru Tegh Bahadur",
+      "Guru Amar Das",
+      "Guru Arjan Dev",
+      "Guru Har Krishan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Guru Tegh Bahadur defended the religious freedom of Kashmiri Pandits and was executed in Chandni Chowk, Delhi (now Gurdwara Sis Ganj Sahib) on Aurangzeb's orders."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "To which of the twelve Sikh Misls (confederacies) did Maharaja Ranjit Singh belong?",
+    "options": [
+      "Bhangi Misl",
+      "Ramgarhia Misl",
+      "Ahluwalia Misl",
+      "Sukerchakia Misl"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ranjit Singh inherited leadership of the Sukerchakia Misl as a youth, captured Lahore in 1799 CE, and unified the Misls into the Sikh Empire."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which city served as the royal political capital of Maharaja Ranjit Singh's Sikh Empire?",
+    "options": [
+      "Amritsar",
+      "Ludhiana",
+      "Lahore",
+      "Patiala"
+    ],
+    "correctIndex": 2,
+    "explanation": "While Amritsar remained the spiritual heart of Sikhism, Maharaja Ranjit Singh established Lahore as his administrative and royal capital in 1799 CE."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Sikh Guru institutionalized the 'Manji' system, appointing 22 regional missionaries including women to spread Sikh teachings?",
+    "options": [
+      "Guru Amar Das",
+      "Guru Arjan Dev",
+      "Guru Angad",
+      "Guru Ram Das"
+    ],
+    "correctIndex": 0,
+    "explanation": "The third Guru, Guru Amar Das, organized the Sikh community into 22 dioceses (Manjis), championed women's equality, and opposed sati and purdah."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Sikh Guru founded the town of Ramdaspur (modern Amritsar) and composed the four hymns of 'Lavan' used in Sikh weddings?",
+    "options": [
+      "Guru Ram Das",
+      "Guru Nanak Dev",
+      "Guru Amar Das",
+      "Guru Arjan Dev"
+    ],
+    "correctIndex": 0,
+    "explanation": "Guru Ram Das dug the sacred pool (Amrit Sarovar) and built the settlement originally named Ramdaspur, which grew into Amritsar."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Who was the youngest of the ten Sikh Gurus, passing away in Delhi at the age of eight in 1664 CE?",
+    "options": [
+      "Guru Har Krishan",
+      "Guru Angad",
+      "Guru Har Rai",
+      "Guru Gobind Singh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Known as 'Bala Pir', Guru Har Krishan served selflessly during a smallpox epidemic in Delhi before contracting the illness himself."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "What was the 'Zafarnama' (Epistle of Victory) written by Guru Gobind Singh in Persian?",
+    "options": [
+      "The founding charter of the Khalsa",
+      "A manual of Sikh cavalry tactics",
+      "A biography of Guru Nanak",
+      "A defiant letter addressed to Emperor Aurangzeb"
+    ],
+    "correctIndex": 3,
+    "explanation": "Composed at Dina in 1705 CE after the battles of Anandpur and Chamkaur, the Zafarnama rebuked Aurangzeb for broken oaths and emphasized moral victory."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Who was the celebrated commander-in-chief of Maharaja Ranjit Singh's army who extended Sikh rule to Peshawar and built the fort of Jamrud?",
+    "options": [
+      "Sham Singh Attariwala",
+      "Zorawar Singh",
+      "Akali Phula Singh",
+      "Hari Singh Nalwa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hari Singh Nalwa served as governor of Kashmir, Hazara, and Peshawar, famously halting Afghan incursions through the Khyber Pass."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Mughal emperor released Guru Hargobind from Gwalior Fort along with 52 Hindu princes, an event celebrated as Bandi Chhor Divas?",
+    "options": [
+      "Shah Jahan",
+      "Aurangzeb",
+      "Akbar",
+      "Jahangir"
+    ],
+    "correctIndex": 3,
+    "explanation": "Guru Hargobind refused to leave Gwalior Fort unless 52 imprisoned rajas could hold the tassels of his specially stitched cloak and gain freedom alongside him."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "What was the 'Masand' system, formally organized by Guru Arjan Dev and later abolished by Guru Gobind Singh?",
+    "options": [
+      "Authorized regional representatives who collected offerings (daswandh) and preached Sikhism",
+      "A tax levied on non-Sikh merchants in Amritsar",
+      "A hereditary clan of temple musicians",
+      "A bodyguard unit of Akali warriors"
+    ],
+    "correctIndex": 0,
+    "explanation": "Created to channel voluntary tithes (daswandh) for community projects like the Harmandir Sahib, the Masand system grew corrupt and was abolished in 1699 CE."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "From which exiled Afghan ruler did Maharaja Ranjit Singh obtain the Koh-i-Noor diamond in 1813 CE?",
+    "options": [
+      "Dost Mohammad Khan",
+      "Shah Shuja Durrani",
+      "Ahmad Shah Abdali",
+      "Zaman Shah"
+    ],
+    "correctIndex": 1,
+    "explanation": "Seeking Sikh asylum and military help to regain Kabul, the deposed Durrani ruler Shah Shuja surrendered the Koh-i-Noor to Ranjit Singh at Lahore in 1813."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "What was the name of the elite European-trained brigade in Maharaja Ranjit Singh's Sikh army led by officers like Jean-François Allard and Jean-Baptiste Ventura?",
+    "options": [
+      "Fauj-i-Ain",
+      "Fauj-i-Khas",
+      "Fauj-i-Qilajat",
+      "Ghorchara Khas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Inspired by Napoleonic infantry and cavalry drills, the Fauj-i-Khas (Model Brigade) became the premier disciplined fighting unit of the Sikh Empire."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Ahom Kingdom in the Brahmaputra Valley of Assam in 1228 CE?",
+    "options": [
+      "Chilarai",
+      "Pratap Singha",
+      "Sukaphaa",
+      "Rudra Singha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chaolung Sukaphaa migrated from Mong Mao across the Patkai hills in 1228 CE and laid the foundation of the Ahom dynasty that ruled Assam for nearly 600 years."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which legendary Ahom general defeated the Mughal army led by Ram Singh at the Battle of Saraighat in 1671 CE?",
+    "options": [
+      "Kanaklata Barua",
+      "Lachit Borphukan",
+      "Momai Tamuli",
+      "Suhungmung"
+    ],
+    "correctIndex": 1,
+    "explanation": "Despite severe illness, Lachit Borphukan used brilliant riverine naval tactics on the Brahmaputra to halt Aurangzeb's eastern expansion at Saraighat."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which ruler of Mewar erected the nine-storey Victory Tower (Vijay Stambh) at Chittorgarh to celebrate his triumph over Malwa?",
+    "options": [
+      "Rana Sanga",
+      "Maharana Pratap",
+      "Rana Kumbha",
+      "Rana Udai Singh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Built between 1440 and 1448 CE after defeating Sultan Mahmud Khilji I of Malwa, the Vijay Stambh stands over 37 metres tall inside Chittorgarh Fort."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which medieval ruler of Kashmir earned the affectionate title 'Bud Shah' (Great King) and 'Akbar of Kashmir' for his religious tolerance?",
+    "options": [
+      "Shah Mir",
+      "Sikandar Butshikan",
+      "Zain-ul-Abidin",
+      "Yusuf Shah Chak"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ruling from 1420 to 1470 CE, Zain-ul-Abidin abolished jizya, banned cow slaughter, encouraged returning Pandits, and fostered crafts like shawl weaving and papier-mâché."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "What are the 'Buranjis' composed during the Ahom rule in Assam?",
+    "options": [
+      "Devotional hymns sung in Namghars",
+      "Treatises on elephant warfare",
+      "Historical chronicles originally written in the Ahom language and later Assamese",
+      "Copper-plate land revenue deeds"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Ahoms kept remarkably detailed prose histories called Buranjis documenting diplomacy, wars, eclipses, and court events."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "What was the 'Paik' system in the Ahom Kingdom?",
+    "options": [
+      "A guild of silk traders",
+      "Compulsory rotational labour and military service owed by adult males in return for land",
+      "An annual tribute paid in elephants",
+      "A silver coin minted in Guwahati"
+    ],
+    "correctIndex": 1,
+    "explanation": "Every adult male (paik) was grouped into a 'got' of three or four members who rotated state labour or soldiering duties in exchange for tax-free arable land."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Sultan of Gujarat founded the city of Ahmedabad in 1411 CE on the banks of the Sabarmati River?",
+    "options": [
+      "Mahmud Begada",
+      "Muzaffar Shah I",
+      "Ahmad Shah I",
+      "Bahadur Shah"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ahmad Shah I built the walled city of Ahmedabad, the Jami Masjid, and the Teen Darwaza, shifting his capital away from Patan."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which monument at Mandu in Malwa is widely recognized as the earliest major mausoleum in India built wholly of white marble?",
+    "options": [
+      "Hindola Mahal",
+      "Roopmati's Pavilion",
+      "Tomb of Hoshang Shah",
+      "Jahaz Mahal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Completed in the mid-15th century, Hoshang Shah's marble tomb at Mandu later served as one of the architectural inspirations for Shah Jahan's Taj Mahal."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which medieval Sultan of Bengal oversaw the region's cultural golden age, patronizing Bengali translations of the Mahabharata and contemporary to Chaitanya?",
+    "options": [
+      "Ilyas Shah",
+      "Shamsuddin Ahmad",
+      "Alauddin Husain Shah",
+      "Sikandar Shah"
+    ],
+    "correctIndex": 2,
+    "explanation": "Founder of the Husain Shahi dynasty (r. 1494–1519 CE), Alauddin Husain Shah maintained religious harmony and earned titles like 'Nripati Tilak'."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which ruler of Mewar founded the city of Udaipur in 1559 CE after Chittor became vulnerable to Mughal attacks?",
+    "options": [
+      "Rana Udai Singh II",
+      "Rana Amar Singh I",
+      "Rana Sanga",
+      "Maharana Pratap"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rana Udai Singh II shifted Mewar's seat toward the Aravalli hills and founded Udaipur around Lake Pichola before Akbar's 1567–1568 siege of Chittor."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Where are the royal burial mounds called 'Moidams' of the Ahom kings located, now a UNESCO World Heritage Site?",
+    "options": [
+      "Sivasagar",
+      "Guwahati",
+      "Charaideo",
+      "Tezpur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Charaideo, the first capital established by Sukaphaa, preserves vaulted pyramid-like earthen burial mounds (Moidams) of Ahom royalty and nobles."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Sultan of Gujarat gained the epithet 'Begada' (conqueror of two forts) after capturing Girnar (Junagadh) and Champaner?",
+    "options": [
+      "Mahmud Begada (Mahmud Shah I)",
+      "Qutb-ud-din Ahmad Shah II",
+      "Ahmad Shah I",
+      "Bahadur Shah"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ruling for 53 years (1458–1511 CE), Mahmud Begada made Champaner (Muhammadabad) his capital and fought the Portuguese fleet at Chaul and Diu."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Who founded the first independent Muslim dynasty of Kashmir (the Shah Mir dynasty) in 1339 CE?",
+    "options": [
+      "Sikandar Shah",
+      "Zain-ul-Abidin",
+      "Shah Mir (Shams-ud-din Shah)",
+      "Mirza Muhammad Haidar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Originally a minister in the court of Queen Kota Rani, Shah Mir assumed power in 1339 CE, establishing a dynasty that ruled Kashmir for over two centuries."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which towering 14th-century mosque in Pandua, West Bengal, built by Sikandar Shah, was once the largest mosque in the Indian subcontinent?",
+    "options": [
+      "Adina Mosque",
+      "Bara Sona Mosque",
+      "Chhoto Sona Mosque",
+      "Dakhil Darwaza"
+    ],
+    "correctIndex": 0,
+    "explanation": "Completed in 1375 CE by Ilyas Shahi ruler Sikandar Shah, the Adina Mosque featured hundreds of brick domes inspired by the Umayyad Mosque of Damascus."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which encyclopedic Sanskrit music treatise was authored by Rana Kumbha of Mewar?",
+    "options": [
+      "Sangeet Ratnakara",
+      "Sangeet Raj",
+      "Brihaddeshi",
+      "Natya Shastra"
+    ],
+    "correctIndex": 1,
+    "explanation": "An accomplished veena player and scholar, Rana Kumbha wrote 'Sangeet Raj', 'Sangeet Mimamsa', and a commentary on Jayadeva's Gita Govinda."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Sultan of Bengal famously exchanged poetic verses with the renowned Persian poet Hafez of Shiraz?",
+    "options": [
+      "Alauddin Husain Shah",
+      "Ghiyasuddin Azam Shah",
+      "Jalaluddin Muhammad Shah",
+      "Ilyas Shah"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ghiyasuddin Azam Shah (r. 1390–1411 CE) maintained diplomatic ties with Ming China and sent an unfinished ghazal couplet that Hafez completed in Shiraz."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which Tamil Bhakti poet-saints were devoted exclusively to Lord Vishnu?",
+    "options": [
+      "Alvars",
+      "Nayanars",
+      "Varkaris",
+      "Lingayats"
+    ],
+    "correctIndex": 0,
+    "explanation": "The twelve Alvars composed passionate Tamil hymns in praise of Vishnu, later compiled into the sacred 'Nalayira Divya Prabandham'."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who is celebrated as the only female poet-saint among the twelve Alvars of Tamil Nadu?",
+    "options": [
+      "Akka Mahadevi",
+      "Mirabai",
+      "Karaikkal Ammaiyar",
+      "Andal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Andal composed the 'Tiruppavai' and 'Nachiyar Tirumozhi', expressing intense bridal devotion (Madhurya Bhava) toward Lord Ranganatha (Vishnu)."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "What is the name of the famous compilation of Kabir's dohas and verses?",
+    "options": [
+      "Sur Sagar",
+      "Abhanga",
+      "Vinaya Patrika",
+      "Bijak"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 'Bijak' is the principal collection of Kabir's Nirguna verses preserved by the Kabir Panth, alongside verses included in the Guru Granth Sahib."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which blind 16th-century poet-saint from Braj composed 'Sur Sagar' in praise of the childhood exploits of Lord Krishna?",
+    "options": [
+      "Tulsidas",
+      "Nanddas",
+      "Raskhan",
+      "Surdas"
+    ],
+    "correctIndex": 3,
+    "explanation": "A leading poet of the Ashtachhap group and disciple of Vallabhacharya, Surdas composed thousands of Braj Bhasha lyrics dedicated to Krishna."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "What are the devotional Marathi poems composed by Sant Tukaram popularly known as?",
+    "options": [
+      "Abhangas",
+      "Vachanas",
+      "Dohas",
+      "Kirtans"
+    ],
+    "correctIndex": 0,
+    "explanation": "A 17th-century Varkari saint of Dehu, Tukaram composed timeless Abhangas praising Vitthala of Pandharpur in simple, heartfelt Marathi."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "In Sufi terminology, what is a 'Khanqah'?",
+    "options": [
+      "A treatise on Islamic jurisprudence",
+      "A congregational war drum",
+      "A royal edict granting land",
+      "A hospice or residential gathering centre of a Sufi master"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sufi orders centered their spiritual, charitable, and teaching activities around Khanqahs (hospices), open to travellers and seekers of all faiths."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which Chishti Sufi saint was fondly titled 'Mehboob-i-Ilahi' (Beloved of God) and witnessed the reigns of seven Delhi Sultans?",
+    "options": [
+      "Baba Farid",
+      "Nizamuddin Auliya",
+      "Moinuddin Chishti",
+      "Qutbuddin Bakhtiyar Kaki"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nizamuddin Auliya (1238–1325 CE) lived in Ghiyaspur, Delhi, fiercely shunned royal courts, and inspired Amir Khusrau and Ziauddin Barani."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Which Sufi saint's shrine (dargah) sits inside the imperial complex of Fatehpur Sikri and was built by Emperor Akbar?",
+    "options": [
+      "Bahauddin Zakariya",
+      "Qutbuddin Bakhtiyar Kaki",
+      "Shaikh Salim Chishti",
+      "Moinuddin Chishti"
+    ],
+    "correctIndex": 2,
+    "explanation": "Akbar deeply revered Shaikh Salim Chishti, who foretold the birth of his son Salim (Jahangir), and built a delicate white marble tomb for him at Fatehpur Sikri."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "easy",
+    "questionText": "Who formulated the philosophical doctrine of 'Dvaita' (dualism), stressing a permanent distinction between God and the individual soul?",
+    "options": [
+      "Adi Shankaracharya",
+      "Madhvacharya",
+      "Ramanujacharya",
+      "Vallabhacharya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Born in 13th-century Udupi, Karnataka, Madhvacharya argued that Brahman (Vishnu) and Jiva (individual souls) are eternally distinct realities."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Who founded the 'Shuddhadvaita' (pure non-dualism) school and the devotional sect known as 'Pushtimarg'?",
+    "options": [
+      "Chaitanya Mahaprabhu",
+      "Vallabhacharya",
+      "Nimbarkacharya",
+      "Madhvacharya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vallabhacharya emphasized Krishna's divine grace (Pushti) and inspired the eight devotional poets known as the Ashtachhap."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Bhakti teacher is widely regarded as the crucial bridge between the South Indian Bhakti tradition and North Indian saints like Kabir and Ravidas?",
+    "options": [
+      "Tulsidas",
+      "Sankardeva",
+      "Surdas",
+      "Ramananda"
+    ],
+    "correctIndex": 3,
+    "explanation": "Preaching in vernacular Hindi from Varanasi, Ramananda welcomed disciples regardless of caste or gender, including Kabir, Ravidas, Sena, and Pipa."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which 13th-century saint composed 'Jnaneshwari', a celebrated Marathi commentary on the Bhagavad Gita at the age of sixteen?",
+    "options": [
+      "Sant Eknath",
+      "Sant Tukaram",
+      "Sant Jnaneshwar (Dnyaneshwar)",
+      "Samarth Ramdas"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jnaneshwar laid the philosophical foundations of Maharashtra's Varkari movement by translating the Gita's insights into lyrical Marathi."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Who was the spiritual preceptor of Chhatrapati Shivaji Maharaj who authored 'Dasbodh' and popularized Hanuman worship?",
+    "options": [
+      "Sant Tukaram",
+      "Gaga Bhatt",
+      "Sant Eknath",
+      "Samarth Ramdas"
+    ],
+    "correctIndex": 3,
+    "explanation": "Samarth Ramdas composed 'Dasbodh' and 'Manache Shlok', blending spiritual discipline with social vigor and civic awareness."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which pioneering 14th-century Kashmiri woman mystic expressed her Shaivite philosophy in terse poetic sayings called 'Vakhs'?",
+    "options": [
+      "Mirabai",
+      "Lalleshwari (Lal Ded)",
+      "Habba Khatoon",
+      "Andal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lalleshwari profoundly shaped Kashmiri Sufi and Rishi traditions, directly inspiring Sheikh Noor-ud-din (Nund Rishi)."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Who is revered as the 'Pitamaha' (Grandfather) of Carnatic music and was a prominent Haridasa Bhakti saint of Vijayanagara times?",
+    "options": [
+      "Tyagaraja",
+      "Kanaka Dasa",
+      "Purandara Dasa",
+      "Annamacharya"
+    ],
+    "correctIndex": 2,
+    "explanation": "Purandara Dasa systematized beginner lessons (Sarali Varisai) and Mayamalavagowla raga training, composing thousands of Kannada devotional kritis."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which Sufi order in India, headquartered at Multan under Bahauddin Zakariya, readily accepted state patronage and accumulated wealth for social welfare?",
+    "options": [
+      "Qadiri Order",
+      "Suhrawardi Order",
+      "Naqshbandi Order",
+      "Chishti Order"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike the ascetic Chishtis, Suhrawardi masters maintained cordial ties with the Delhi Sultans and accepted official posts such as Shaikh-ul-Islam."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which prominent Chishti saint's Punjabi devotional couplets were later incorporated into the Guru Granth Sahib?",
+    "options": [
+      "Nasiruddin Chiragh",
+      "Baba Farid (Fariduddin Ganjshakar)",
+      "Gesu Daraz",
+      "Moinuddin Chishti"
+    ],
+    "correctIndex": 1,
+    "explanation": "Over a hundred hymns and shlokas attributed to Baba Farid of Pakpattan hold a revered place in the Sikh scripture, Adi Granth."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which conservative Naqshbandi Sufi scholar strongly opposed Akbar's syncretic policies and earned the title 'Mujaddid-i-Alf-i-Sani'?",
+    "options": [
+      "Shaikh Ahmad Sirhindi",
+      "Khwaja Baqi Billah",
+      "Miyan Mir",
+      "Shah Waliullah"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shaikh Ahmad Sirhindi advocated strict orthodoxy and challenged the doctrine of Wahdat-ul-Wujud with his alternative formulation, Wahdat-ul-Shuhud."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Which 15th-century shoe-maker poet-saint of Varanasi envisioned an ideal casteless, sorrow-free city named 'Begumpura'?",
+    "options": [
+      "Namdev",
+      "Dadu Dayal",
+      "Sant Ravidas (Raidas)",
+      "Kabir"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ravidas's egalitarian hymns envisioning Begumpura ('city without grief') remain foundational to both the Bhakti tradition and the Guru Granth Sahib."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "medium",
+    "questionText": "Who propounded the 'Dvaitadvaita' (dualistic non-dualism) school of Vedanta centered on Radha and Krishna?",
+    "options": [
+      "Nimbarkacharya",
+      "Madhvacharya",
+      "Ramanujacharya",
+      "Vallabhacharya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nimbarkacharya taught that the world and souls are simultaneously different and non-different from Brahman, like waves from the ocean."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Who was the earliest female poet-saint among the 63 Tamil Nayanars, revered for her hymns to Shiva as 'Peyar'?",
+    "options": [
+      "Avvaiyar",
+      "Andal",
+      "Akka Mahadevi",
+      "Karaikkal Ammaiyar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Living around the 6th century CE, Karaikkal Ammaiyar (born Punithavathi) composed 'Tiruvalankattu Mutta Tiruppatikam' and is one of only three women among the 63 Nayanars."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which renowned 12th-century Kannada Virashaiva woman mystic composed poignant vachanas addressing Shiva as 'Chennamallikarjuna'?",
+    "options": [
+      "Lalleshwari",
+      "Akka Mahadevi",
+      "Karaikkal Ammaiyar",
+      "Andal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rejecting worldly attachments and royal marriage, Akka Mahadevi became an iconic poet-saint of Basavanna's Anubhava Mantapa in Karnataka."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Chishti saint, known as 'Chiragh-i-Dehlavi' (Lamp of Delhi), succeeded Nizamuddin Auliya and was the last great Delhi-based saint of the classical Chishti phase?",
+    "options": [
+      "Khwaja Qutbuddin Bakhtiyar Kaki",
+      "Sayyid Muhammad Gesu Daraz",
+      "Shaikh Nasiruddin Mahmud",
+      "Baba Farid"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nasiruddin Mahmud upheld Chishti austerity during Muhammad bin Tughlaq's reign; after him, Chishti leadership dispersed regionally toward Gulbarga, Gujarat, and Bengal."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Chishti saint of the 15th century settled in Gulbarga under the Bahmanis and earned the title 'Banda Nawaz' (Benefactor of God's Servants)?",
+    "options": [
+      "Shaikh Sirajuddin",
+      "Shaikh Burhanuddin Gharib",
+      "Mir Sayyid Ali Hamadani",
+      "Sayyid Muhammad Gesu Daraz"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gesu Daraz migrated south after Timur's 1398 invasion and became one of the earliest writers of prose in Dakhani Urdu."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Sufi master from Hamadan (Iran), fondly known as 'Shah-i-Hamadan', brought the Kubrawiya order and Persian crafts to Kashmir in the 14th century?",
+    "options": [
+      "Mullah Shah Badakhshi",
+      "Sharafuddin Yahya Maneri",
+      "Mir Sayyid Ali Hamadani",
+      "Shaikh Ahmad Sirhindi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mir Sayyid Ali Hamadani arrived in Kashmir with hundreds of artisans and scholars, introducing crafts such as carpet weaving and wood carving."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which Sufi philosophical concept, championed by Ibn Arabi and embraced by many Chishti masters, literally means 'Unity of Being'?",
+    "options": [
+      "Wahdat-ul-Wujud",
+      "Fana-fi-Shaikh",
+      "Wahdat-ul-Shuhud",
+      "Silsila-i-Wujud"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wahdat-ul-Wujud sees all existence as a manifestation of the one Divine Reality, fostering openness toward Indian Vedantic thought."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which 14th-century saint of the Firdausi sub-order lived at Bihar Sharif and popularized Sufism through his famous letters known as 'Maktubat-i-Sadi'?",
+    "options": [
+      "Muhammad Ghaus",
+      "Miyan Mir",
+      "Bahauddin Zakariya",
+      "Shaikh Sharafuddin Yahya Maneri"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sharafuddin Yahya Maneri synthesized Sharia discipline with mystical devotion and wrote lucid Persian letters guiding seekers across eastern India."
+  },
+  {
+    "topicId": "medieval-history",
+    "difficulty": "hard",
+    "questionText": "Which prominent Qadiri Sufi saint of Lahore gained deep reverence from Jahangir, Shah Jahan, and Prince Dara Shikoh during the 17th century?",
+    "options": [
+      "Miyan Mir",
+      "Qutbuddin Bakhtiyar Kaki",
+      "Khwaja Baqi Billah",
+      "Bahauddin Zakariya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shaikh Miyan Mir (1550–1635 CE) championed the Qadiri order in Punjab; his disciple Mullah Shah Badakhshi later formally initiated Dara Shikoh and Jahanara Begum into the order."
+  }
+]

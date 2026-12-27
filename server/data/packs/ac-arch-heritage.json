@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "In Hindu temple architecture, what is the innermost dark sanctum housing the main presiding deity called?",
+    "options": [
+      "Garbhagriha",
+      "Gopuram",
+      "Antarala",
+      "Mandapa"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Garbhagriha (literally \"womb chamber\") is the sacred inner sanctum where the primary idol or linga is enshrined."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The towering, richly sculpted entrance gateway characteristic of South Indian Dravida temples is known as a:",
+    "options": [
+      "Pradakshina",
+      "Gopuram",
+      "Amalaka",
+      "Shikhara"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dravida temple complexes feature monumental tiered gateways called gopurams that often rise higher than the main sanctum tower."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which magnificent 13th-century temple in Odisha, built by Narasimhadeva I, is shaped like a giant stone chariot with 24 carved wheels?",
+    "options": [
+      "Lingaraja Temple",
+      "Konark Sun Temple",
+      "Mukteshwar Temple",
+      "Jagannath Temple"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Konark Sun Temple (c. 1250 CE) was commissioned by Eastern Ganga king Narasimhadeva I and symbolizes the chariot of the sun god Surya."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The Meenakshi Amman Temple, famed for its colorful towering gopurams and Hall of a Thousand Pillars, is located in which city?",
+    "options": [
+      "Thanjavur",
+      "Kanchipuram",
+      "Madurai",
+      "Chidambaram"
+    ],
+    "correctIndex": 2,
+    "explanation": "Situated on the southern bank of the Vaigai River in Madurai, Tamil Nadu, the Meenakshi Temple was largely expanded under the Nayaka rulers in the 17th century."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which monumental temple in Bhubaneswar, built in the 11th century under the Somavamshi dynasty, represents the pinnacle of Kalinga architecture?",
+    "options": [
+      "Rajarani Temple",
+      "Lingaraja Temple",
+      "Brahmeswara Temple",
+      "Vaital Deula"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Lingaraja Temple, dedicated to Harihara (Shiva and Vishnu), features a towering 55-meter Rekha Deula rising above its Jagamohana and Natamandira halls."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The Kandariya Mahadeva Temple, the largest and most ornate temple at Khajuraho, is dedicated to which Hindu deity?",
+    "options": [
+      "Surya",
+      "Brahma",
+      "Vishnu",
+      "Shiva"
+    ],
+    "correctIndex": 3,
+    "explanation": "Built around 1025–1050 CE during the reign of Chandela king Vidyadhara, Kandariya Mahadeva is dedicated to Lord Shiva and celebrated for its soaring Nagara tower."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which city in Tamil Nadu is renowned as the \"City of a Thousand Temples\" and served as the capital of the Pallava dynasty?",
+    "options": [
+      "Rameswaram",
+      "Kanchipuram",
+      "Kumbakonam",
+      "Trichy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kanchipuram houses landmark Pallava temples such as Kailasanatha and Vaikunta Perumal and was a major center of Dravidian temple architecture and learning."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The sacred Somnath Temple, one of the twelve Jyotirlingas standing along the Arabian Sea coast, is located in which Indian state?",
+    "options": [
+      "Gujarat",
+      "Karnataka",
+      "Maharashtra",
+      "Rajasthan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Somnath Temple sits at Prabhas Patan near Veraval in Gujarat; its present structure was rebuilt in the Chalukya (Maru-Gurjara) style and inaugurated in 1951."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which iconic Hindu temple in Puri, Odisha, is celebrated alongside Konark and Lingaraja as part of the Golden Triangle of Odisha?",
+    "options": [
+      "Jagannath Temple",
+      "Parasurameswara Temple",
+      "Rajarani Temple",
+      "Ananta Vasudeva Temple"
+    ],
+    "correctIndex": 0,
+    "explanation": "Built in the 12th century by Eastern Ganga king Anantavarman Chodaganga Deva, the Jagannath Temple is one of the sacred Char Dham pilgrimage sites."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "In North Indian temple architecture, what is the pillared assembly hall positioned directly in front of the sanctum called?",
+    "options": [
+      "Jagati",
+      "Kalasha",
+      "Adhishthana",
+      "Mandapa"
+    ],
+    "correctIndex": 3,
+    "explanation": "The mandapa is a pillared hall where devotees gather for rituals, music, and dance before approaching the inner garbhagriha."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The Sri Ranganathaswamy Temple at Srirangam, considered one of the largest functioning temple complexes in the world, lies on an island in which river?",
+    "options": [
+      "Krishna",
+      "Kaveri",
+      "Vaigai",
+      "Godavari"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located between the Kaveri and Kollidam rivers in Tiruchirappalli, Tamil Nadu, Srirangam boasts seven concentric walled enclosures and 21 gopurams."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which grand temple in Karnataka, dedicated to Shiva, is the centerpiece of the ruined Vijayanagara capital at Hampi and still functions as an active shrine?",
+    "options": [
+      "Virupaksha Temple",
+      "Pattabhirama Temple",
+      "Hazara Rama Temple",
+      "Achyutaraya Temple"
+    ],
+    "correctIndex": 0,
+    "explanation": "Virupaksha Temple on the bank of the Tungabhadra predates the Vijayanagara Empire and features a nine-tiered eastern gopuram standing nearly 50 meters tall."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The sacred Badrinath Temple, perched along the Alaknanda River in Uttarakhand, is dedicated to which deity?",
+    "options": [
+      "Shiva",
+      "Kartikeya",
+      "Vishnu",
+      "Shakti"
+    ],
+    "correctIndex": 2,
+    "explanation": "Badrinath Temple is dedicated to Lord Vishnu as Badrinarayan and is one of the four Char Dham pilgrimage centers established by Adi Shankaracharya."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "In traditional Indian temple architecture, the stepped pyramidal superstructure rising directly above the sanctum in South Indian temples is called the:",
+    "options": [
+      "Torana",
+      "Vimana",
+      "Shikhara",
+      "Stambha"
+    ],
+    "correctIndex": 1,
+    "explanation": "In Dravida architecture, the pyramid-like tower over the sanctum is the vimana, while the small crowning dome on top is specifically termed the shikhara."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The Sri Venkateswara Temple at Tirumala, one of the richest and most visited pilgrimage sites in the world, stands in the Tirumala hills of which state?",
+    "options": [
+      "Telangana",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Tamil Nadu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located in the Chittoor/Tirupati district of Andhra Pradesh, the Tirumala temple is built in the Dravidian style with its sanctum crowned by the gilded Ananda Nilayam vimana."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which Chandela ruler commissioned the monumental Kandariya Mahadeva Temple at Khajuraho in the early 11th century?",
+    "options": [
+      "Vidyadhara",
+      "Yashovarman",
+      "Paramardideva",
+      "Dhanga"
+    ],
+    "correctIndex": 0,
+    "explanation": "King Vidyadhara commissioned Kandariya Mahadeva (c. 1025–1050 CE), widely regarded as the architectural climax of the Khajuraho group of monuments."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which older temple at Dilwara (Mount Abu), built in 1031 CE by minister Vimal Shah of the Solanki kingdom, is dedicated to the first Tirthankara Adinatha?",
+    "options": [
+      "Vimal Vasahi",
+      "Kharatar Vasahi",
+      "Luna Vasahi",
+      "Pittalhar Temple"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vimal Vasahi is the oldest of the five Dilwara Jain temples, celebrated for its exquisite white marble Rang Mandapa and 48 intricately carved pillars."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The Luna Vasahi marble temple at Dilwara (1230 CE), dedicated to the 22nd Tirthankara Neminatha, was built by which pair of minister brothers?",
+    "options": [
+      "Harihara and Bukka",
+      "Vimal Shah and Bhima I",
+      "Udayaditya and Bhoja",
+      "Vastupala and Tejapala"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vaghela ministers Vastupala and Tejapala commissioned Luna Vasahi, famed for its delicate suspended marble lotus pendant and elephant cell (Hathishala)."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "In the Panchayatan style of Hindu temple layout, how many shrines stand on the common raised platform?",
+    "options": [
+      "Three",
+      "Seven",
+      "Five",
+      "Nine"
+    ],
+    "correctIndex": 2,
+    "explanation": "A Panchayatan temple features one main central shrine surrounded by four subsidiary shrines positioned symmetrically at the four corners of a rectangular plinth."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The monumental 66-meter-high vimana of the Brihadeeswarar Temple at Thanjavur is crowned by a massive monolithic stone block (Kumbam) weighing approximately:",
+    "options": [
+      "140 tonnes",
+      "80 tonnes",
+      "25 tonnes",
+      "200 tonnes"
+    ],
+    "correctIndex": 1,
+    "explanation": "The octagonal granite apex (shikhara/kumbam) of Thanjavur’s Brihadeeswarar Temple weighs roughly 80 tonnes and was reportedly hauled up an inclined earthen ramp."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which Chola ruler built the exquisite Airavatesvara Temple at Darasuram in the 12th century, renowned for its miniature carvings and musical stone steps?",
+    "options": [
+      "Aditya Chola I",
+      "Rajaraja Chola II",
+      "Parantaka Chola I",
+      "Kulottunga Chola I"
+    ],
+    "correctIndex": 1,
+    "explanation": "Built by Rajaraja Chola II, Airavatesvara Temple is the third monument inscribed in UNESCO’s Great Living Chola Temples serial site alongside Thanjavur and Gangaikonda Cholapuram."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which Pallava king, nicknamed \"Mamalla\" (Great Wrestler), initiated the famous rock-cut Pancha Rathas and open-air bas-reliefs at Mahabalipuram?",
+    "options": [
+      "Narasimhavarman II",
+      "Narasimhavarman I",
+      "Mahendravarman I",
+      "Nandivarman II"
+    ],
+    "correctIndex": 1,
+    "explanation": "Narasimhavarman I (r. 630–668 CE) gave Mamallapuram its name and sponsored the monolithic rathas carved to resemble wooden temple chariots."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which structural sandstone temple at Mahabalipuram, built in the early 8th century with two west- and east-facing Shiva shrines, was commissioned by Pallava king Narasimhavarman II (Rajasimha)?",
+    "options": [
+      "Mahishasuramardini Cave",
+      "Trimurti Cave",
+      "Varaha Cave Temple",
+      "Shore Temple"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Shore Temple overlooking the Bay of Bengal is one of South India’s earliest surviving structural stone temples and marks the transition from rock-cut to free-standing masonry."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The Kailasanatha Temple at Kanchipuram, built largely of sandstone with a walled courtyard filled with 58 miniature shrines, was patronized by which Pallava ruler?",
+    "options": [
+      "Simhavishnu",
+      "Mahendravarman I",
+      "Narasimhavarman II (Rajasimha)",
+      "Aparajita"
+    ],
+    "correctIndex": 2,
+    "explanation": "Constructed around 700 CE by Rajasimha and completed by his son Mahendravarman III, Kailasanatha directly influenced the later Chalukyan Virupaksha Temple at Pattadakal."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "In Nagara temple architecture, what is the miniature cluster of replica spirelets clinging to the sides of the main curved shikhara (as seen at Khajuraho) called?",
+    "options": [
+      "Sukanasa",
+      "Gavaksha",
+      "Kalasha",
+      "Urushringa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Urushringas are secondary spire motifs stacked up the slopes of a Sekhari-style shikhara, creating a dramatic ascending silhouette resembling Himalayan peaks."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "In Kalinga (Odisha) temple architecture, what term designates the pillared assembly hall with a stepped pyramidal roof standing immediately in front of the main Rekha Deula?",
+    "options": [
+      "Vimana",
+      "Pidha Deula (Jagamohana)",
+      "Amlaka",
+      "Khakhara Deula"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kalinga temples typically pair a soaring curvilinear Rekha Deula (sanctum) with a terraced pyramidal Pidha Deula (Jagamohana assembly hall)."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which distinctive stone material, soft when quarried but hardening upon exposure to air, enabled Hoysala artisans to carve lace-like filigree sculpture at Belur and Halebidu?",
+    "options": [
+      "Red sandstone",
+      "Makrana marble",
+      "Charnockite granite",
+      "Soapstone (chloritic schist)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Greenish-grey chloritic schist (soapstone) allowed Hoysala sculptors to execute astonishingly undercut jewelry, tassels, and friezes impossible in coarse granite."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The celebrated Chennakeshava Temple at Belur was commissioned in 1117 CE by Hoysala king Vishnuvardhana to commemorate his victory over which rival power?",
+    "options": [
+      "Kakatiyas",
+      "Cholas",
+      "Pandyas",
+      "Pallavas"
+    ],
+    "correctIndex": 1,
+    "explanation": "After defeating the Cholas at the Battle of Talakad, King Vishnuvardhana founded Chennakeshava Temple at Belur, taking over a century to complete its ornate sculpture."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which early Chalukyan temple complex in Karnataka is famously hailed as the \"Cradle of Indian Temple Architecture\" for preserving over 120 experimental temples including Lad Khan and Durga?",
+    "options": [
+      "Halebidu",
+      "Badami",
+      "Pattadakal",
+      "Aihole"
+    ],
+    "correctIndex": 3,
+    "explanation": "Aihole served as the early Chalukyan laboratory from the 5th to 8th centuries, showcasing transitions from flat-roofed halls to apsidal and Nagara-style shrines."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which grand 8th-century temple at Pattadakal was built around 740 CE by Queen Lokamahadevi to celebrate her husband Vikramaditya II’s conquest of Kanchipuram?",
+    "options": [
+      "Virupaksha Temple, Pattadakal",
+      "Galaganatha Temple",
+      "Papanatha Temple",
+      "Sangameswara Temple"
+    ],
+    "correctIndex": 0,
+    "explanation": "Virupaksha at Pattadakal was directly inspired by the Kailasanatha Temple at Kanchipuram and later served as the structural model for the Kailasa monolith at Ellora."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "In North Indian Nagara temples, what is the narrow vestibule or transitional corridor connecting the inner Garbhagriha to the outer Mandapa called?",
+    "options": [
+      "Antarala",
+      "Prakara",
+      "Ardhamandapa",
+      "Jagati"
+    ],
+    "correctIndex": 0,
+    "explanation": "The antarala forms a short connecting passage between the sanctum doorway and the congregational mandapa, often crowned externally by a projecting sukanasa gable."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The iconic Sun Temple at Martand in Jammu and Kashmir, blending Gandharan, Gupta, and Greek classical motifs, was constructed by which 8th-century Karkota ruler?",
+    "options": [
+      "Durlabhavardhana",
+      "Jayapida",
+      "Lalitaditya Muktapida",
+      "Avantivarman"
+    ],
+    "correctIndex": 2,
+    "explanation": "Built by Emperor Lalitaditya Muktapida in the 8th century CE near Anantnag, Martand Sun Temple is renowned for its trefoil arches, fluted columns, and grand colonnaded courtyard."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The celebrated Dashavatara Temple at Deogarh (Uttar Pradesh), one of the earliest surviving Panchayatan Nagara temples with a surviving shikhara base, belongs to which era?",
+    "options": [
+      "Gupta period",
+      "Kushana period",
+      "Mauryan period",
+      "Pala period"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dating to the early 6th century CE during the late Gupta era, Deogarh is famous for its carved relief panels such as Vishnu reclining on Sheshnag."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which temple, inscribed first by UNESCO in 1987 before Gangaikonda Cholapuram and Darasuram were added in 2004, anchors the Great Living Chola Temples?",
+    "options": [
+      "Kailasanatha Temple, Kanchipuram",
+      "Nataraja Temple, Chidambaram",
+      "Brihadeeswarar Temple, Thanjavur",
+      "Jambukeswarar Temple, Trichy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Inscribed originally in 1987 (and expanded in 2004 to add Gangaikonda Cholapuram and Airavatesvara), the three Great Living Chola Temples showcase Chola bronze, painting, and architecture."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The massive granite Brihadeeswarar Temple at Gangaikonda Cholapuram, erected by Rajendra Chola I around 1035 CE, features a distinctive slightly concave-curved vimana compared to Thanjavur’s:",
+    "options": [
+      "Straight pyramidal vimana",
+      "Star-shaped plinth",
+      "Barrel-vaulted roof",
+      "Bulbous dome"
+    ],
+    "correctIndex": 0,
+    "explanation": "While Thanjavur rises in strict rectilinear tapering planes, Gangaikonda Cholapuram softens its contours with recessed corners and graceful upward curves."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which uncommon subtype of Kalinga temple architecture features a semi-cylindrical barrel-vaulted roof (similar to a Buddhist chaitya), exemplified by the Vaital Deula in Bhubaneswar?",
+    "options": [
+      "Khakhara Deula",
+      "Phamsana Deula",
+      "Pidha Deula",
+      "Rekha Deula"
+    ],
+    "correctIndex": 0,
+    "explanation": "Khakhara Deula temples take their name from a local gourd (khakhara) and are typically dedicated to Shakti goddesses like Chamunda at the 8th-century Vaital Deula."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "In Nagara architecture, which early shikhara subtype rises in broad, straight-edged horizontal slabs stacked like a low stepped pyramid rather than curving sharply inward?",
+    "options": [
+      "Valabhi",
+      "Phamsana",
+      "Latina",
+      "Sekhari"
+    ],
+    "correctIndex": 1,
+    "explanation": "Phamsana towers have broad, shorter triangular profiles built from receding horizontal tiers, often used for mandapa roofs while Latina towers crown the main sanctum."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which rare subtype of Nagara temple roof is rectangular with a vaulted wagon-roof ridge, as exemplified by the Teli ka Mandir inside Gwalior Fort?",
+    "options": [
+      "Bhumija",
+      "Kuta",
+      "Rekha-prasada",
+      "Valabhi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Teli ka Mandir (8th century, Pratihara period) uniquely fuses a soaring rectangular Valabhi barrel roof with a Dravida-like silhouette in central India."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which sub-style of Nagara temple architecture developed by the Paramaras of Malwa (seen at Udayeshvara Temple, Vidisha district, MP) displays rows of miniature spires radiating across a stellate shikhara?",
+    "options": [
+      "Kalinga",
+      "Maru-Gurjara",
+      "Bhumija",
+      "Varendra"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bhumija (literally \"earth-born\") shikharas organize miniature spires in crisp radial rows over a star-shaped ground plan, epitomized by the 11th-century Udayeshvara Temple in Udaipur, Madhya Pradesh."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "The extraordinary Ramappa (Rudreshwara) Temple in Telangana was built in 1213 CE by which Kakatiya general under King Ganapati Deva?",
+    "options": [
+      "Prola II",
+      "Rudramadevi",
+      "Prataparudra II",
+      "Recharla Rudra"
+    ],
+    "correctIndex": 3,
+    "explanation": "General Recharla Rudra commissioned the Ramappa Temple, uniquely named after its master sculptor Ramappa rather than its patron king or presiding deity."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which ingenious seismic engineering technique protects the foundation of the 13th-century Ramappa Temple in Telangana from earthquake tremors?",
+    "options": [
+      "Iron dovetail clamps",
+      "Floating timber rafts",
+      "Lead-filled joints",
+      "Sandbox foundation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Engineers excavated a deep pit beneath Ramappa Temple and packed it with a compacted cushion of sand mixed with lime, jaggery, and black myrobalan to absorb seismic waves."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "The famous Lakshmana Temple at Khajuraho (c. 954 CE), dedicated to Vishnu in his Vaikuntha form, was built by which Chandela king?",
+    "options": [
+      "Vidyadhara",
+      "Nannuka",
+      "Ganda",
+      "Yashovarman"
+    ],
+    "correctIndex": 3,
+    "explanation": "King Yashovarman erected the Lakshmana Temple to house an iconic image of Vaikuntha Vishnu obtained from the Gurjara-Pratiharas; it is the finest early Panchayatan temple at Khajuraho."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "In the traditional Chausath Yogini Temple at Mitaoli (Morena, Madhya Pradesh), which architectural feature is widely noted for visually echoing the former Parliament House (Sansad Bhavan) of India?",
+    "options": [
+      "Circular hypaethral colonnade",
+      "Twin-towered gopuram",
+      "Octagonal double dome",
+      "Cruciform nave with spire"
+    ],
+    "correctIndex": 0,
+    "explanation": "Built by Kachchhapaghata king Devapala in 1323 CE, the roofless circular temple at Mitaoli rings 64 pillared shrine chambers around a central pavilion."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which famous circular 10th-century temple in Hirapur, Odisha, is dedicated to the 64 yoginis and carved from coarse sandstone with a dark chlorite inner ring?",
+    "options": [
+      "Chausath Yogini Temple, Hirapur",
+      "Nilamadhava Temple, Kantilo",
+      "Rajarani Temple, Bhubaneswar",
+      "Mukteshwar Temple, Bhubaneswar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standing open to the sky near Bhubaneswar, the petite Hirapur Yogini shrine is one of only four surviving Chausath Yogini temples in India."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "The Bhitargaon Temple near Kanpur in Uttar Pradesh (5th century CE) is historically significant in Indian architecture for being the oldest surviving temple built primarily of:",
+    "options": [
+      "Terracotta bricks",
+      "Basalt monoliths",
+      "Soapstone",
+      "White marble"
+    ],
+    "correctIndex": 0,
+    "explanation": "Constructed during the Gupta period with baked bricks and molded terracotta panels, Bhitargaon preserves an early true semicircular vault and pyramidal recessed shikhara."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which unusual apsidal-planned early Chalukyan temple at Aihole resembles a Buddhist chaitya hall encircled by a colonnaded ambulatory walkway?",
+    "options": [
+      "Durga Temple",
+      "Huchimalli Temple",
+      "Meguti Temple",
+      "Kontigudi Temple"
+    ],
+    "correctIndex": 0,
+    "explanation": "Built around the late 7th–early 8th century, Aihole’s Durga Temple gets its name not from the goddess Durga but from the nearby fort (\"durg\") guarding the site."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "At Hampi, the intricately sculpted Hazara Rama Temple functioned chiefly as the private royal chapel of the Vijayanagara rulers and is celebrated for bas-relief friezes depicting:",
+    "options": [
+      "Churning of the Ocean only",
+      "Jataka tales",
+      "The Ramayana and royal processions",
+      "Life of Vardhamana Mahavira"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hazara Rama (\"Thousand Ramas\") displays continuous carved granite bands narrating the complete Ramayana across its inner walls and elephant-mounted royal parades outside."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which towering 13-tiered gateway of the Sri Ranganathaswamy Temple in Tiruchirappalli, completed in 1987, stands roughly 72 meters tall as India’s tallest traditional temple gopuram?",
+    "options": [
+      "Gopuram of Brihadeeswarar",
+      "Rajagopuram of Srirangam",
+      "Eastern Gopuram of Virupaksha",
+      "Ananda Nilayam of Tirumala"
+    ],
+    "correctIndex": 1,
+    "explanation": "Completed in 1987 under the guidance of the 44th Jeeyar of Ahobila Matha, the 13-tiered Rajagopuram of Sri Ranganathaswamy Temple reaches about 72 meters."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "The grand 15th-century Ranakpur Jain Temple in Pali district, Rajasthan, dedicated to Adinatha, is famed for its 1,444 exquisitely carved marble pillars—no two of which are identical—and was built by:",
+    "options": [
+      "Dharna Shah",
+      "Tejapala",
+      "Rana Sanga",
+      "Vimal Shah"
+    ],
+    "correctIndex": 0,
+    "explanation": "Merchant-minister Dharna Shah commissioned the Chaumukha (four-faced) temple at Ranakpur under the patronage of Rana Kumbha of Mewar, designed by architect Depa."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "What is the signature four-faced sanctum arrangement found at Ranakpur Jain Temple, allowing light and devotees to enter from all four cardinal directions?",
+    "options": [
+      "Chaumukha",
+      "Sandhara",
+      "Panchayatan",
+      "Nirandhara"
+    ],
+    "correctIndex": 0,
+    "explanation": "A Chaumukha (Chaturmukha) shrine houses four back-to-back images of the Tirthankara facing east, west, north, and south, opening onto four symmetrical halls."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "In temple architectural terminology, what differentiates a \"Sandhara\" temple plan from a \"Nirandhara\" temple plan?",
+    "options": [
+      "Sandhara lacks a mandapa hall",
+      "Sandhara uses a wooden spire",
+      "Sandhara is always carved from basalt",
+      "Sandhara includes an enclosed internal circumambulatory path"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sandhara temples provide a covered pradakshina-patha (walking corridor) wrapped directly around the garbhagriha inside the temple wall, whereas Nirandhara temples do not."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which celebrated 10th-century sandstone temple in Bhubaneswar is nicknamed the \"Gem of Odisha Architecture\" for its sculpted stone gateway arch (torana) bridging the transition from early to mature Kalinga style?",
+    "options": [
+      "Rajarani Temple",
+      "Brahmeswara Temple",
+      "Mukteshwar Temple",
+      "Lingaraja Temple"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mukteshwar Temple is famous for its uniquely curved scalloped makara-torana entrance arch and exquisitely balanced miniature proportions."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which medieval temple at Pattadakal was built specifically in the northern Nagara style alongside Dravida shrines, making the UNESCO site a unique showcase of both styles side by side?",
+    "options": [
+      "Mallikarjuna Temple",
+      "Virupaksha Temple",
+      "Kashi Vishwanatha Temple",
+      "Sangameswara Temple"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pattadakal preserves 9 Hindu temples and a Jain sanctuary blending Rekha-Nagara-Prasada spires (like Kashi Vishwanatha and Galaganatha) with classic Dravida temples (Virupaksha and Mallikarjuna)."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Who is the renowned medieval sculptor-architect whose inscriptions appear extensively across the Hoysala masterpiece Chennakeshava Temple at Belur, alongside master carvers like Dasoja and Chavana?",
+    "options": [
+      "Ruvari Mallitamma",
+      "Mandana",
+      "Kokonada",
+      "Sompura"
+    ],
+    "correctIndex": 0,
+    "explanation": "Although Ruvari Mallitamma is especially prolific at Somanathapura and Amritapura, signed Hoysala sculptural inscriptions uniquely preserve individual artisan names like Mallitamma, Dasoja, and Chavana."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which iconic monolithic rock-cut shrine among the Pancha Rathas at Mahabalipuram is uniquely hut-shaped with a square thatched-roof profile and dedicated to the goddess Durga?",
+    "options": [
+      "Arjuna Ratha",
+      "Nakula-Sahadeva Ratha",
+      "Bhima Ratha",
+      "Draupadi Ratha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Draupadi Ratha is the smallest and northernmost monolith, faithfully imitating a simple bent-roof Bengali mud hut (bangla roof) carved completely out of granite."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "In Buddhist stupa architecture, what is the large hemispherical mound symbolizing the dome of heaven and enclosing sacred relics called?",
+    "options": [
+      "Harmika",
+      "Torana",
+      "Yashti",
+      "Anda"
+    ],
+    "correctIndex": 3,
+    "explanation": "The anda (literally \"egg\") forms the massive hemispherical core of a stupa, derived from ancient earthen burial mounds."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The towering cylindrical brick-and-stone Dhamek Stupa marking the spot where Buddha gave his first sermon is located at:",
+    "options": [
+      "Sarnath",
+      "Bodh Gaya",
+      "Rajgir",
+      "Kushinagar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standing 43.6 meters tall at Sarnath near Varanasi, Dhamek Stupa was enlarged in the Gupta period over earlier Mauryan brickwork."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The magnificent Mahabodhi Temple Complex marking the site where Siddhartha Gautama attained enlightenment under the Bodhi Tree is situated in:",
+    "options": [
+      "Vaishali",
+      "Nalanda",
+      "Sravasti",
+      "Bodh Gaya"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located in Gaya district, Bihar, the Mahabodhi Temple features a striking 55-meter pyramidal brick shikhara restored largely from its 5th–6th century Gupta form."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "What is the stone fence or balustrade encircling a Buddhist stupa to demarcate its sacred precinct called?",
+    "options": [
+      "Pradakshina",
+      "Medhi",
+      "Chhatravali",
+      "Vedika"
+    ],
+    "correctIndex": 3,
+    "explanation": "The vedika railing encloses the stupa mound and circumambulatory path, often richly carved with scenes from the Jataka tales as at Bharhut and Amaravati."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The ancient monastic university ruins of Nalanda Mahavihara, once attracting scholars from across Asia, are located in which Indian state?",
+    "options": [
+      "West Bengal",
+      "Odisha",
+      "Bihar",
+      "Uttar Pradesh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Founded in the 5th century CE under the Gupta dynasty (Kumaragupta I), Nalanda in Bihar flourished for over 700 years before its destruction in the late 12th century."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The colossal 57-foot monolithic granite statue atop Vindhyagiri Hill at Shravanabelagola, commissioned by Ganga minister Chavundaraya around 981 CE, depicts which revered Jain figure?",
+    "options": [
+      "Adinatha",
+      "Mahavira",
+      "Bahubali (Gommateshwara)",
+      "Parshvanatha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Carved from a single granite block around 981 CE under Ganga minister Chavundaraya, Gommateshwara at Shravanabelagola in Karnataka is bathed every 12 years during Mahamastakabhisheka."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "In Buddhist stupa architecture, the richly carved ceremonial gateway oriented at each of the four cardinal directions is known as a:",
+    "options": [
+      "Harmika",
+      "Torana",
+      "Stambha",
+      "Vihara"
+    ],
+    "correctIndex": 1,
+    "explanation": "The four toranas of Sanchi Stupa No. 1 are masterpieces of Satavahana-era stone carving packed with Buddhist narrative reliefs and yakshi brackets."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which sacred Buddhist pilgrimage town in Uttar Pradesh contains the Mahaparinirvana Temple marking the spot where Gautama Buddha passed away?",
+    "options": [
+      "Sankissa",
+      "Kushinagar",
+      "Kapilavastu",
+      "Kaushambi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kushinagar features the reclining Parinirvana Buddha statue inside the Mahaparinirvana Temple alongside the nearby Ramabhar Stupa marking his cremation site."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The massive stone toranas (elaborately carved gateways) around the Great Stupa at Sanchi were added primarily during the reign of which dynasty?",
+    "options": [
+      "Kushanas",
+      "Satavahanas",
+      "Guptas",
+      "Mauryas"
+    ],
+    "correctIndex": 1,
+    "explanation": "While Ashoka built the original brick core in the 3rd century BCE, Shunga rulers enlarged and stone-cased it, and Satavahana kings added the four sculpted toranas in the 1st century BCE."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "What is the central vertical wooden or stone mast rising from the harmika atop a stupa and bearing the tiered honorific umbrellas called?",
+    "options": [
+      "Sopana",
+      "Medhi",
+      "Anda",
+      "Yashti"
+    ],
+    "correctIndex": 3,
+    "explanation": "The yashti symbolizes the axis mundi linking earth and heaven and supports three tiered stone umbrellas (chhatravali) representing the Three Jewels (Triratna)."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "In a Buddhist stupa, what does the elevated circular terrace surrounding the base of the dome, used by monks for clockwise circumambulation, represent?",
+    "options": [
+      "Medhi",
+      "Garbhagriha",
+      "Torana",
+      "Chaitya"
+    ],
+    "correctIndex": 0,
+    "explanation": "The medhi forms the raised drum/terrace supporting the anda dome, accessed by a double stairway (sopana) for upper-level pradakshina."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which rock-cut cave complex near Lonavala in Maharashtra houses the largest and most ornate Hinayana Buddhist Chaitya prayer hall in India, famed for its surviving original teakwood ceiling ribs?",
+    "options": [
+      "Bagh Caves",
+      "Ajanta Caves",
+      "Karle Caves",
+      "Barabar Caves"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dating mostly to the 1st century BCE–1st century CE, Karle’s Great Chaitya hall features 37 octagonal pillars topped with sculpted kneeling elephants and riders."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The ancient Buddhist monastery ruins of Vikramashila, founded as a sister institution to Nalanda in the late 8th century, was established by which Pala emperor?",
+    "options": [
+      "Gopala",
+      "Mahipala",
+      "Dharmapala",
+      "Devapala"
+    ],
+    "correctIndex": 2,
+    "explanation": "King Dharmapala built Vikramashila (in present-day Bhagalpur district, Bihar), renowned for Vajrayana Buddhist studies and a massive central cruciform brick stupa."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which famous Jain and Hindu rock-cut caves near Bhubaneswar, Odisha—such as Rani Gumpha and Hathi Gumpha—were sponsored in the 2nd–1st century BCE by Kalinga king Kharavela?",
+    "options": [
+      "Udayagiri and Khandagiri Caves",
+      "Barabar and Nagarjuni Caves",
+      "Badami Caves",
+      "Ellora Caves"
+    ],
+    "correctIndex": 0,
+    "explanation": "The twin sandstone hills feature monastic cells for Jain ascetics, and Hathi Gumpha preserves Kharavela’s famous 17-line Brahmi inscription."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which celebrated white-marble-and-limestone stupa complex in Guntur district, Andhra Pradesh, once rivaled Sanchi in splendor and yielded exquisite reliefs now split between Chennai and London?",
+    "options": [
+      "Piprahwa Stupa",
+      "Kesariya Stupa",
+      "Amaravati Stupa",
+      "Bharhut Stupa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Flourishing under the Satavahanas and Ikshvakus from the 2nd century BCE to 3rd century CE, the Amaravati Mahachaitya defined the graceful southern Amaravati school of sculpture."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The colossal ancient earthen-and-brick Kesariya Stupa, widely cited as one of the tallest excavated stupas in the world (over 30 meters high), stands in which state?",
+    "options": [
+      "Andhra Pradesh",
+      "Madhya Pradesh",
+      "Bihar",
+      "Odisha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Located in East Champaran district, Bihar, the terraced multi-story Kesariya Stupa commemorates the spot where Buddha supposedly donated his begging bowl to the Licchavis."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which Ajanta cave pair showcases the transition to rich Mahayana sculpture with elaborate carved facades, stupas containing seated Buddhas, and towering Chaitya halls?",
+    "options": [
+      "Caves 1 and 2",
+      "Caves 16 and 17",
+      "Caves 9 and 10",
+      "Caves 19 and 26"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ajanta Caves 9 and 10 are early Hinayana chaityas with aniconic stupas, whereas Caves 19 and 26 are 5th-century Mahayana chaityas decorated with sculpted Buddha figures."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The carved stone railing (vedika) from the ruined Bharhut Stupa in Madhya Pradesh, now displayed mainly at the Indian Museum in Kolkata, is celebrated for its earliest inscribed:",
+    "options": [
+      "Dravidian gopuram motifs",
+      "Jataka tale medallions",
+      "Persian floral calligraphy",
+      "Tantric mandalas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Constructed during the Shunga period (2nd century BCE), Bharhut’s circular lotus medallions depict labeled scenes from the Buddha’s previous lives (Jatakas)."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which massive square-terraced Buddhist monastic complex in Paharpur (now Bangladesh), founded by Pala king Dharmapala, influenced Southeast Asian temple-pyramids like Borobudur?",
+    "options": [
+      "Vallabhi",
+      "Jagaddala",
+      "Somapura Mahavihara",
+      "Odantapuri"
+    ],
+    "correctIndex": 2,
+    "explanation": "Somapura Mahavihara’s enormous quadrangular courtyard with 177 perimeter cells and a cruciform terraced central shrine became the prototype for later Burmese and Javanese temples."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which remarkable rock-cut cave complex near Mumbai contains 109 basalt caves carved continuously from the 1st century BCE to the 10th century CE, serving as a major Buddhist center inside Sanjay Gandhi National Park?",
+    "options": [
+      "Elephanta Caves",
+      "Pitalkhora Caves",
+      "Kanheri Caves",
+      "Bhaja Caves"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kanheri’s ancient stone cisterns, rainwater channels, and grand Chaitya hall supported a bustling monastic university overlooking western sea-trade ports."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "In the Barabar and Nagarjuni Hills of Bihar, which polished-granite cave group was gifted specifically to the Ajivika sect by Ashoka’s grandson, Emperor Dasharatha Maurya?",
+    "options": [
+      "Nagarjuni Caves (Gopika, Vadathika, Vapiyaka)",
+      "Undavalli Caves",
+      "Pandavleni Caves",
+      "Karle and Bhaja Caves"
+    ],
+    "correctIndex": 0,
+    "explanation": "While Ashoka dedicated caves in Barabar Hill (including Sudama and Karna Chaupar), his grandson Dasharatha inscribed the three adjacent Nagarjuni Hill caves to Ajivika ascetics."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which iconic early rock-cut cave monastery near Pune features a rare tilted wooden-style barrel facade and the famous bas-relief of Surya riding a four-horse chariot trampling a demon?",
+    "options": [
+      "Bedsa Caves",
+      "Ajanta Cave 10",
+      "Kondana Caves",
+      "Bhaja Caves"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dating to around the 2nd century BCE, Bhaja preserves 22 Hinayana rock-cut caves including an apsidal chaitya and 14 stupas memorializing resident monks."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "The ancient Buddhist site of Piprahwa in Uttar Pradesh is historically renowned because 1898 excavations unearthed an inscribed steatite reliquary urn believed to contain bodily relics of:",
+    "options": [
+      "Sariputta and Moggallana",
+      "Gautama Buddha",
+      "Nagarjuna",
+      "Ashoka’s son Mahendra"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Brahmi inscription on the Piprahwa relic casket identifies the bone fragments inside as belonging to the Sakya clan’s offering of Buddha’s own relics."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which monumental Buddhist complex in modern-day Telangana/Andhra Pradesh, submerged beneath the Nagarjuna Sagar dam reservoir after its monuments were relocated onto a hilltop island, flourished under the Ikshvaku dynasty?",
+    "options": [
+      "Sankaram (Bojjannakonda)",
+      "Nagarjunakonda",
+      "Salihundam",
+      "Guntupalli"
+    ],
+    "correctIndex": 1,
+    "explanation": "Associated with the Mahayana philosopher Nagarjuna, Nagarjunakonda yielded stupas, apsidal chaityas, an amphitheater, and an island museum after rescue excavations in the 1950s."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "The soaring sculpted monolith inside Ellora’s Cave 32 (Indra Sabha), one of the finest Jain rock-cut sanctuaries in India, belongs primarily to which medieval dynasty?",
+    "options": [
+      "Chalukya dynasty",
+      "Yadava dynasty",
+      "Satavahana dynasty",
+      "Rashtrakuta dynasty"
+    ],
+    "correctIndex": 3,
+    "explanation": "Carved in the 9th century under the Rashtrakutas, Indra Sabha (Cave 32) is a double-story Jain monolith featuring a free-standing Manastambha pillar and a miniature monolithic shrine."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which grand yellow-sandstone fortification in Rajasthan, founded by Rawal Jaisal in 1156 CE, is uniquely known as a \"living fort\" because thousands of residents still inhabit its walls?",
+    "options": [
+      "Chittorgarh Fort",
+      "Jaisalmer Fort",
+      "Mehrangarh Fort",
+      "Junagarh Fort"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nicknamed Sonar Quila (Golden Fort), Jaisalmer Fort rises from Trikuta Hill and remains home to nearly one-fourth of the old city’s population."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The towering nine-story Vijay Stambh (Tower of Victory) inside Chittorgarh Fort was erected by Rana Kumbha in the 15th century to commemorate victory over which ruler?",
+    "options": [
+      "Mahmud Khalji of Malwa",
+      "Akbar",
+      "Alauddin Khalji",
+      "Babur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Completed around 1448 CE, the 37-meter sandstone Vijay Stambh celebrates Mewar’s triumph over the combined armies of Malwa and Gujarat led by Mahmud Khalji."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which colossal hill fort in Rajasthan possesses an unbroken defensive wall stretching approximately 36 km, often dubbed the \"Great Wall of India\"?",
+    "options": [
+      "Amber Fort",
+      "Kumbhalgarh Fort",
+      "Nahargarh Fort",
+      "Gagron Fort"
+    ],
+    "correctIndex": 1,
+    "explanation": "Built in the 15th century by Rana Kumbha and designed by architect Mandana, Kumbhalgarh encloses over 360 temples and is the birthplace of Maharana Pratap."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which iconic monument in Mumbai, inaugurated in 1924 to commemorate the 1911 landing of King George V and Queen Mary, blends Gujarati and Islamic Indo-Saracenic styles?",
+    "options": [
+      "Gateway of India",
+      "Horniman Circle",
+      "Flora Fountain",
+      "Prince of Wales Museum"
+    ],
+    "correctIndex": 0,
+    "explanation": "Designed by British architect George Wittet in yellow basalt and reinforced concrete, the Gateway of India later served as the exit arch for the last British troops in 1948."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which magnificent white Makrana-marble memorial in Kolkata, conceived by Lord Curzon and designed by William Emerson, fuses Mughal and European classical elements?",
+    "options": [
+      "Victoria Memorial",
+      "Howrah Bridge",
+      "St. Paul’s Cathedral",
+      "Writers’ Building"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inaugurated in 1921, the Victoria Memorial mirrors the Taj Mahal’s white marble symmetry and central dome topped by a revolving bronze Angel of Victory."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The majestic Mysore Palace (Amba Vilas Palace), reconstructed in Indo-Saracenic style by British architect Henry Irwin in 1912, was the seat of which royal dynasty?",
+    "options": [
+      "Vijayanagara dynasty",
+      "Hoysala dynasty",
+      "Wodeyar dynasty",
+      "Keladi Nayakas"
+    ],
+    "correctIndex": 2,
+    "explanation": "Featuring stained glass ceilings, carved teak halls, and golden domes, the present Mysore Palace replaced an older wooden palace destroyed by fire in 1897."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The world-famous colossal Trimurti (Sadashiva) rock-cut sculpture depicting Shiva as Creator, Preserver, and Destroyer resides in which island cave complex near Mumbai?",
+    "options": [
+      "Kanheri Caves",
+      "Ajanta Caves",
+      "Elephanta Caves",
+      "Karla Caves"
+    ],
+    "correctIndex": 2,
+    "explanation": "Set on Gharapuri Island in Mumbai Harbour, the 6th-century basalt caves feature the iconic 20-foot three-faced Sadashiva bust."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which grand red-granite-and-sandstone fortress overlooking Jodhpur city was founded by Rao Jodha in 1459 CE?",
+    "options": [
+      "Mehrangarh Fort",
+      "Ranthambore Fort",
+      "Lohagarh Fort",
+      "Taragarh Fort"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rising roughly 120 meters above Jodhpur’s \"Blue City,\" Mehrangarh houses ornate palaces including Moti Mahal, Phool Mahal, and Sheesh Mahal."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which celebrated architectural landmark of Jaipur houses the world’s largest stone sundial (Samrat Yantra) and was constructed by Sawai Jai Singh II?",
+    "options": [
+      "Jantar Mantar",
+      "City Palace",
+      "Jaigarh Fort",
+      "Albert Hall Museum"
+    ],
+    "correctIndex": 0,
+    "explanation": "Built in 1734 CE, Jaipur’s Jantar Mantar houses 19 masonry astronomical instruments, with the Samrat Yantra measuring time to an accuracy of about two seconds."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The soaring Chhatrapati Shivaji Maharaj Terminus (formerly Victoria Terminus) in Mumbai, a dazzling blend of Victorian Gothic and Indian stone motifs, was designed by:",
+    "options": [
+      "Henry Irwin",
+      "George Wittet",
+      "Frederick William Stevens",
+      "Edwin Lutyens"
+    ],
+    "correctIndex": 2,
+    "explanation": "Completed in 1888, CSMT combines pointed Gothic arches, flying buttresses, turrets, and traditional Indian domes and flora carvings."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which massive circular cliffside fort in Gwalior, Madhya Pradesh, famously described by Emperor Babur as \"the pearl in the necklace of the forts of Hind,\" features brilliant blue-tiled exteriors at Man Singh Palace?",
+    "options": [
+      "Mandu Fort",
+      "Orchha Fort",
+      "Gwalior Fort",
+      "Asirgarh Fort"
+    ],
+    "correctIndex": 2,
+    "explanation": "Perched on a steep sandstone plateau, Gwalior Fort houses Man Mandir Palace, Gujari Mahal, Teli ka Mandir, and early documented inscriptions of the digit zero."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which historic sea fort in Maharashtra, constructed by Chhatrapati Shivaji Maharaj in the 1660s on a rocky island in the Arabian Sea, had its foundation strengthened with molten lead?",
+    "options": [
+      "Panhala Fort",
+      "Raigad Fort",
+      "Pratapgad Fort",
+      "Sindhudurg Fort"
+    ],
+    "correctIndex": 3,
+    "explanation": "Built near Malvan in the Konkan coast, Sindhudurg Fort protected the Maratha navy and features concealed entrance gates invisible from the open sea."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The breathtaking seven-story Rani ki Vav stepwell in Patan, Gujarat, was commissioned in the 11th century by Queen Udayamati in memory of which Solanki ruler?",
+    "options": [
+      "Siddharaja Jayasimha",
+      "Karna",
+      "Bhima I",
+      "Mularaja"
+    ],
+    "correctIndex": 2,
+    "explanation": "Built around 1063 CE along the banks of the Saraswati River, Rani ki Vav was designed as an inverted temple honoring Vishnu in the Maru-Gurjara style."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which ornate five-story stepwell near Gandhinagar, Gujarat, completed in 1499 by Queen Rudabai in Indo-Islamic Solanki style, displays intricate floral and octagonal cooling shafts?",
+    "options": [
+      "Adalaj Stepwell",
+      "Agrasen ki Baoli",
+      "Chand Baori",
+      "Modhera Surya Kund"
+    ],
+    "correctIndex": 0,
+    "explanation": "Carved across five subterranean levels, Adalaj Vav blends Hindu lotus symbolism with Islamic geometric arches and served travelers along ancient trade routes."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which extraordinary hill-fort in Jhalawar district, Rajasthan, is classified as a classic \"Jaladurga\" (water fort) because it is flanked by the Ahu and Kali Sindh rivers?",
+    "options": [
+      "Ranthambore Fort",
+      "Kumbhalgarh Fort",
+      "Amber Fort",
+      "Gagron Fort"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gagron Fort stands uniquely without man-made foundations, resting directly on bare bedrock surrounded on three sides by deep river waters."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The iconic rock-cut Badami Cave Temples in Bagalkot district, Karnataka, carved from soft red sandstone overlooking Agastya Lake, comprise how many main numbered caves?",
+    "options": [
+      "Four (three Hindu, one Jain)",
+      "Five (three Buddhist, two Hindu)",
+      "Three (two Hindu, one Jain)",
+      "Six (four Hindu, two Buddhist)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Commissioned under Early Chalukya rulers like Mangalesha in the 6th century CE, Badami features Cave 1 (Shiva Nataraja), Caves 2–3 (Vishnu), and Cave 4 (Jain Tirthankaras)."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which iconic palace inside Amber Fort near Jaipur dazzles visitors with thousands of convex mirrors imported from Belgium inlaid across its curved walls and ceiling?",
+    "options": [
+      "Sukh Niwas",
+      "Sheesh Mahal (Jai Mandir)",
+      "Diwan-i-Aam",
+      "Kesar Kyari"
+    ],
+    "correctIndex": 1,
+    "explanation": "Designed so that a single candle flame illuminates the entire chamber like a starry sky, Sheesh Mahal showcases exquisite Rajput-Mughal glasswork."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Who was the master architect who designed the famous five-story pink-sandstone facade of Hawa Mahal in Jaipur in 1799 for Maharaja Sawai Pratap Singh?",
+    "options": [
+      "Vidyadhar Bhattacharya",
+      "Samuel Swinton Jacob",
+      "Lal Chand Ustad",
+      "Mandana"
+    ],
+    "correctIndex": 2,
+    "explanation": "While Vidyadhar Bhattacharya laid out Jaipur’s walled city grid (1727), Lal Chand Ustad designed Hawa Mahal’s breezy honeycomb palace facade in 1799."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which formidable mud-and-stone fortress in Bharatpur, Rajasthan, built by Jat ruler Maharaja Suraj Mal, earned the nickname \"Iron Fort\" after withstanding repeated British artillery sieges in 1805?",
+    "options": [
+      "Taragarh Fort",
+      "Kumbhalgarh Fort",
+      "Junagarh Fort",
+      "Lohagarh Fort"
+    ],
+    "correctIndex": 3,
+    "explanation": "Built by Jat ruler Maharaja Suraj Mal in the 18th century, Lohagarh’s double moat and soft outer earthen embankments absorbed cannonballs harmlessly."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which dramatic white-stone hillside fort in Telangana, once capital of the Kakatiya and Qutb Shahi rulers, is famed for an acoustic hand-clap system at Fateh Darwaza heard a kilometer away?",
+    "options": [
+      "Golconda Fort",
+      "Warangal Fort",
+      "Medak Fort",
+      "Bhongir Fort"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standing atop a 120-meter granite hill near Hyderabad, Golconda’s double domes and recessed arches amplified warning claps directly up to the hilltop Bala Hissar pavilion."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which majestic island palace standing in the middle of Lake Pichola in Udaipur was completed in 1746 as a summer retreat for Maharana Jagat Singh II?",
+    "options": [
+      "Jag Mandir",
+      "Rambagh Palace",
+      "Umaid Bhawan Palace",
+      "Jag Niwas (Lake Palace)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Constructed of white marble facing east toward the sunrise, Jag Niwas spans a four-acre natural rock island and now operates as a heritage hotel."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which celebrated modernist architectural landmark in Ahmedabad, designed by Le Corbusier alongside his Indian works in Chandigarh, features deep concrete brise-soleil louvers?",
+    "options": [
+      "IIM Ahmedabad Dormitories",
+      "Sardar Patel Memorial",
+      "Mill Owners’ Association Building",
+      "Sabarmati Ashram"
+    ],
+    "correctIndex": 2,
+    "explanation": "Completed in 1954, the Mill Owners’ Association Building demonstrates Corbusier’s climate-responsive concrete sunbreakers (brise-soleil) framing views of the Sabarmati River."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which pioneering Indian architect became the first Indian laureate of the prestigious Pritzker Architecture Prize in 2018 for projects such as Sangath and Aranya Low-Cost Housing?",
+    "options": [
+      "Laurie Baker",
+      "Raj Rewal",
+      "Balkrishna Vithaldas (B.V.) Doshi",
+      "Charles Correa"
+    ],
+    "correctIndex": 2,
+    "explanation": "B.V. Doshi worked closely with Le Corbusier and Louis Kahn before shaping deeply humanistic modernist institutions including CEPT University and IIM Bangalore."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which renowned Goan-born architect designed the iconic Jawahar Kala Kendra in Jaipur—based on the Navagraha nine-square mandala—and the Gandhi Smarak Sangrahalaya in Ahmedabad?",
+    "options": [
+      "B.V. Doshi",
+      "Charles Correa",
+      "Achyut Kanvinde",
+      "Hafeez Contractor"
+    ],
+    "correctIndex": 1,
+    "explanation": "Correa fused modernist concrete geometry with traditional Indian cosmological grids, courtyards, and passive tropical cooling throughout his career."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which historic 16th-century mountain fort in Maharashtra served as Chhatrapati Shivaji Maharaj’s royal capital and the site of his formal coronation in 1674?",
+    "options": [
+      "Sinhagad Fort",
+      "Raigad Fort",
+      "Torna Fort",
+      "Shivneri Fort"
+    ],
+    "correctIndex": 1,
+    "explanation": "Situated in the Sahyadri ranges, Raigad rises over 820 meters above sea level and houses Shivaji Maharaj’s throne platform, Gangasagar Lake, and samadhi memorial."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which rock-cut cave complex near Dhar in Madhya Pradesh, carved into sandstone slopes during the 5th–7th centuries CE, is celebrated for exquisite Gupta-era Buddhist murals resembling Ajanta?",
+    "options": [
+      "Sittanavasal Caves",
+      "Bagh Caves",
+      "Barabar Caves",
+      "Undavalli Caves"
+    ],
+    "correctIndex": 1,
+    "explanation": "Of the nine carved viharas at Bagh, Cave 4 (Rang Mahal or Hall of Colors) preserves the finest fragments of secular and Buddhist tempera paintings."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which monumental four-story rock-cut Hindu cave temple near Vijayawada, Andhra Pradesh, carved from solid sandstone in the 4th–5th century CE, features a massive monolithic reclining Vishnu?",
+    "options": [
+      "Undavalli Caves",
+      "Mogalarajapuram Caves",
+      "Borra Caves",
+      "Belum Caves"
+    ],
+    "correctIndex": 0,
+    "explanation": "Overlooking the Krishna River, Undavalli exemplifies early Vishnukundina rock-cut architecture adapting multi-tiered Buddhist vihara layouts into Hindu shrines."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "In the Maratha hill-fort heritage, which dramatic fort in Satara district was the site of the 1659 encounter between Chhatrapati Shivaji Maharaj and Bijapur general Afzal Khan?",
+    "options": [
+      "Rajgad Fort",
+      "Raigad Fort",
+      "Purandar Fort",
+      "Pratapgad Fort"
+    ],
+    "correctIndex": 3,
+    "explanation": "Built by Moropant Trimbak Pingle under Shivaji’s orders around 1656, Pratapgad strategically commands the Par Pass connecting the Konkan coast to the Deccan plateau."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which celebrated British-born architect settled in Kerala and earned the title \"Gandhi of Architecture\" for pioneering low-cost exposed-brick jali walls, filler slabs, and organic vernacular buildings?",
+    "options": [
+      "Herbert Baker",
+      "Joseph Allen Stein",
+      "Robert Fellowes Chisholm",
+      "Laurie Baker"
+    ],
+    "correctIndex": 3,
+    "explanation": "Inspired by Mahatma Gandhi’s philosophy of using local materials within a five-mile radius, Baker revolutionized sustainable housing across Kerala."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which landmark Indo-Saracenic educational and cultural building in Jaipur, designed by Sir Samuel Swinton Jacob in 1887, served as the oldest museum in Rajasthan?",
+    "options": [
+      "Hawa Mahal",
+      "Albert Hall Museum",
+      "Nahargarh Palace",
+      "Birla Mandir"
+    ],
+    "correctIndex": 1,
+    "explanation": "Set in Ram Niwas Garden, Albert Hall exhibits a distinctive hybrid of Mughal domes, Rajput chhatris, and Victorian galleries; its centerpiece is an Egyptian mummy (Tutu)."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which massive circular fort complex in Bidar, Karnataka, built by Bahmani ruler Ahmad Shah Wali in the 15th century, features triple moats carved from laterite rock and the turquoise-tiled Rangin Mahal?",
+    "options": [
+      "Daulatabad Fort",
+      "Kalaburagi Fort",
+      "Raichur Fort",
+      "Bidar Fort"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bidar Fort’s distinctive dark-red laterite masonry also protects the famous Mahmud Gawan Madrasa built in Persian Timurid tile-work style in the town below."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which legendary conical hilltop fortress near Aurangabad (Chhatrapati Sambhajinagar), originally known as Devagiri under the Yadava dynasty, baffled invaders with rock-cut vertical scarps and a spiral dark tunnel?",
+    "options": [
+      "Daulatabad Fort",
+      "Panhala Fort",
+      "Lohagad Fort",
+      "Asirgarh Fort"
+    ],
+    "correctIndex": 0,
+    "explanation": "Renowned as one of the most impregnable medieval citadels, Daulatabad was briefly made the imperial capital by Sultan Muhammad bin Tughlaq in 1327."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which rare ancient stepwell near Ahmedabad, built around 1498–99 under Sultan Mahmud Begada’s noblewoman, houses bilingual Sanskrit and Arabic inscriptions praising its cool oasis?",
+    "options": [
+      "Raniji ki Baori",
+      "Rani ki Vav",
+      "Dada Harir Vav",
+      "Chand Baori"
+    ],
+    "correctIndex": 2,
+    "explanation": "Located in Asarwa, Ahmedabad, Dada Harir Vav mirrors the ornate octagonal shafts of Adalaj and blends Gujarati trabeate carving with Islamic geometric ornament."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "The extraordinary four-story wooden Padmanabhapuram Palace, celebrated as one of the finest surviving traditional timber palaces in Asia, sits at the foothills of the Veli Hills in:",
+    "options": [
+      "Mysuru district, Karnataka",
+      "Thrissur district, Kerala",
+      "Kanyakumari district, Tamil Nadu",
+      "Kollam district, Kerala"
+    ],
+    "correctIndex": 2,
+    "explanation": "Though historically the capital palace of the Travancore kingdom (Kerala), Padmanabhapuram lies within modern Tamil Nadu and is still administered by Kerala’s archaeology department."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which dramatic monumental stepwell in Bundi, Rajasthan—built in 1699 by Queen Nathavati and standing 46 meters deep—is adorned with intricate elephant arches and scalloped brackets?",
+    "options": [
+      "Surya Kund",
+      "Raniji ki Baori",
+      "Toorji ka Jhalra",
+      "Panna Meena ka Kund"
+    ],
+    "correctIndex": 1,
+    "explanation": "Called the \"Queen of Stepwells,\" Raniji ki Baori showcases Bundi’s ornate Hadoti sandstone craftsmanship inside a narrow high-walled subterranean shaft."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which towering 72.5-meter fluted sandstone victory tower in Delhi was begun by Qutb-ud-din Aibak in 1199 CE and completed by his successor Iltutmish?",
+    "options": [
+      "Chand Minar",
+      "Qutb Minar",
+      "Chor Minar",
+      "Alai Minar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Built of red sandstone and marble, Qutb Minar’s upper two stories were later repaired and faced with marble by Firoz Shah Tughlaq after a lightning strike."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which majestic mausoleum in Aurangabad, commissioned by Mughal prince Azam Shah (son of Aurangzeb) in memory of his mother Dilras Banu Begum, is famously nicknamed the \"Taj of the Deccan\"?",
+    "options": [
+      "Tomb of Safdarjung",
+      "Bibi ka Maqbara",
+      "Humayun’s Tomb",
+      "Tomb of Akbar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Completed in 1660 CE, Bibi ka Maqbara deliberately echoes the Taj Mahal’s Charbagh symmetry, corner minarets, and onion dome on a more economical stucco-and-marble budget."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which grand red-sandstone-and-white-marble mosque in Old Delhi, completed by Shah Jahan in 1656, stands directly opposite the Red Fort and ranks among India’s largest mosques?",
+    "options": [
+      "Quwwat-ul-Islam Mosque",
+      "Jama Masjid, Delhi",
+      "Moti Masjid, Agra",
+      "Begumpuri Mosque"
+    ],
+    "correctIndex": 1,
+    "explanation": "Originally titled Masjid-e-Jahan-Numa (\"World-Reflecting Mosque\"), Shah Jahan’s Jama Masjid features three grand gates, two 40-meter minarets, and a courtyard for 25,000 worshippers."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The iconic sandstone fortress of Agra Fort along the Yamuna River—housing the pearl-white Moti Masjid and the octagonal tower Musamman Burj—was primarily built in red sandstone by:",
+    "options": [
+      "Humayun",
+      "Babur",
+      "Akbar",
+      "Aurangzeb"
+    ],
+    "correctIndex": 2,
+    "explanation": "Akbar rebuilt Agra Fort between 1565 and 1573 in red sandstone; Shah Jahan later replaced several interior brick-and-sandstone palaces with dazzling white marble pavilions."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which celebrated five-story open-pillared pyramidal palace at Fatehpur Sikri served as a breezy pavilion for Akbar’s royal women, narrowing from 84 columns at the base to 4 on top?",
+    "options": [
+      "Diwan-i-Khas",
+      "Jodha Bai’s Palace",
+      "Panch Mahal",
+      "Birbal’s House"
+    ],
+    "correctIndex": 2,
+    "explanation": "Inspired by Buddhist vihara stacking, Panch Mahal catches cooling breezes without enclosing outer walls and offers sweeping views of the palace complex."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The rust-resistant ancient Gupta-era Iron Pillar, standing over 7 meters tall and bearing a Sanskrit inscription praising King Chandra, stands inside the courtyard of:",
+    "options": [
+      "Red Fort",
+      "Safdarjung Tomb",
+      "Quwwat-ul-Islam Mosque (Qutb Complex)",
+      "Purana Qila"
+    ],
+    "correctIndex": 2,
+    "explanation": "Originally erected around the 4th–5th century CE, the wrought-iron pillar’s unusually high phosphorus content created a protective misawite film that prevents heavy rusting."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which magnificent limestone tomb complex in Sasaram, Bihar, set dramatically in the middle of an artificial lake, honors the Afghan ruler who defeated Humayun?",
+    "options": [
+      "Tomb of Sher Shah Suri",
+      "Tomb of Bahlul Lodi",
+      "Tomb of Islam Shah",
+      "Tomb of Ibrahim Lodi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Completed in 1545 CE, Sher Shah’s octagonal sandstone mausoleum bridges early Lodi octagonal tombs and grand Mughal lakeside funerary architecture."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which famous architectural jewel inside Fatehpur Sikri’s grand courtyard, clad entirely in gleaming white marble with intricate lattice jali screens, honors a revered Sufi saint?",
+    "options": [
+      "Dargah of Nizamuddin Auliya",
+      "Tomb of Salim Chishti",
+      "Dargah of Muinuddin Chishti",
+      "Tomb of Itimad-ud-Daulah"
+    ],
+    "correctIndex": 1,
+    "explanation": "Initially built in red sandstone by Akbar and later rebuilt in pure marble by Jahangir, Salim Chishti’s tomb exemplifies serpentine marble brackets and delicate pierced screens."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The sprawling Red Fort (Lal Qila) in Delhi, engineered as the royal citadel of Shahjahanabad between 1638 and 1648, displays which famous Persian couplet inscribed inside its Diwan-i-Khas?",
+    "options": [
+      "“Beauty fades but marble endures”",
+      "“If there is a paradise on earth, it is this”",
+      "“All power belongs to the Sultan alone”",
+      "“Truth triumphs above empires”"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shah Jahan’s pearl-white Diwan-i-Khas hosted the legendary Peacock Throne and carries Amir Khusrau’s famous Persian couplet praising its splendor."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which Mughal emperor’s five-tiered pyramidal mausoleum at Sikandra near Agra uniquely omits a central dome, terminating instead in an open-sky marble courtyard?",
+    "options": [
+      "Jahangir",
+      "Aurangzeb",
+      "Shah Jahan",
+      "Akbar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Begun by Akbar and finished by his son Jahangir around 1613, the five-tiered red-sandstone-and-marble mausoleum ends in an open-air marble cenotaph court rather than a dome."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which Persian-born master architect designed Humayun’s Tomb in Delhi, the grand prototype that inaugurated monumental Mughal Charbagh garden tombs?",
+    "options": [
+      "Qasim Khan",
+      "Isa Khan",
+      "Ustad Ahmad Lahauri",
+      "Mirak Mirza Ghiyas"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mirak Mirza Ghiyas (and later his son Sayyid Muhammad) was brought from Herat under patronage of Humayun’s widow Bega Begum (Haji Begum) to construct the landmark 1570 tomb."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which celebrated architectural device, first employed on a monumental scale in India at Humayun’s Tomb, uses an outer bulbous dome separated by a hollow space from a lower inner ceiling dome?",
+    "options": [
+      "Vaulted barrel dome",
+      "Corbelled dome",
+      "Double dome",
+      "Pendentive dome"
+    ],
+    "correctIndex": 2,
+    "explanation": "The double dome keeps interior room proportions harmonious while giving the exterior silhouette soaring monumentality visible from afar."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Who executed the breathtaking Arabic calligraphy inlaid in black jasper across the white marble arches and cenotaphs of the Taj Mahal?",
+    "options": [
+      "Abdul Karim",
+      "Ustad Ahmad Lahauri",
+      "Mirza Ghiyas Beg",
+      "Amanat Khan (Abdul Haq)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Calligrapher Amanat Khan cleverly scaled the lettering upward so verses appear uniform in size to a viewer standing on the ground below."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which historic mosque in Ajmer, built swiftly in 1192–1199 by Qutb-ud-din Aibak over an earlier Sanskrit college, earned its name from a popular legend that it was built in two and a half days?",
+    "options": [
+      "Jama Masjid, Mandu",
+      "Quwwat-ul-Islam Mosque",
+      "Moth ki Masjid",
+      "Adhai Din Ka Jhonpra"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adhai Din Ka Jhonpra repurposes richly sculpted Hindu/Jain pillars alongside a dramatic seven-arched sandstone screen added later by Sultan Iltutmish."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "In the Delhi Sultanate era, which architectural method did early Indo-Islamic masons use to construct arches inside Quwwat-ul-Islam Mosque before mastering true voussoir arches?",
+    "options": [
+      "Horseshoe arch",
+      "Corbelled (trabeate) arch",
+      "Trefoil arch",
+      "Pointed ogive arch"
+    ],
+    "correctIndex": 1,
+    "explanation": "Early local artisans stacked horizontal stones projecting progressively inward (corbelling) and shaved the curve, lacking true radial keystone thrust until the late 13th century."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which iconic monument in Old Delhi (1754) is famously remembered by historians as the \"last flicker in the lamp of Mughal architecture\" for its derivative echoing of Humayun’s Tomb?",
+    "options": [
+      "Safdarjung Tomb",
+      "Zafar Mahal",
+      "Humayun’s Tomb",
+      "Isa Khan’s Tomb"
+    ],
+    "correctIndex": 0,
+    "explanation": "Built for the Nawab of Awadh and Mughal Vizier Safdarjung, the tomb reflects declining late-Mughal patronage through reused marble panels and softer plaster ornament."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which astonishing marble monument inside the Red Fort of Agra, noted for its serene unadorned white marble arches and three bulbous domes, was built by Shah Jahan for his royal court?",
+    "options": [
+      "Moti Masjid (Pearl Mosque)",
+      "Khas Mahal",
+      "Nagina Masjid",
+      "Rang Mahal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Agra’s Moti Masjid sits elevated on a high plinth with spotless white marble domes; Aurangzeb later built a smaller private Moti Masjid inside Delhi’s Red Fort."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which grand architectural complex in Mandu, Madhya Pradesh, famously appears to float between two artificial lakes (Munj Talao and Kapur Talao) like a sailing vessel?",
+    "options": [
+      "Ashrafi Mahal",
+      "Rani Roopmati Pavilion",
+      "Jahaz Mahal",
+      "Hindola Mahal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Built in the late 15th century by Sultan Ghiyas-ud-din Khalji of Malwa, the 120-meter-long \"Ship Palace\" housed royal quarters cooled naturally by flanking water bodies."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which unusual audience hall inside Mandu Fort features dramatically thick sloping side walls leaning inward like a giant cradle, earning it the nickname \"Swinging Palace\"?",
+    "options": [
+      "Baz Bahadur’s Palace",
+      "Hindola Mahal",
+      "Jami Masjid",
+      "Hoshang Shah’s Tomb"
+    ],
+    "correctIndex": 1,
+    "explanation": "The extreme 77-degree batter of Hindola Mahal’s stone buttresses was engineered to counter the tremendous outward thrust of its arched roof rafters."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Who was the Persian architect from Dabul credited with designing the colossal unsupported dome of Gol Gumbaz in Bijapur (Vijayapura), Karnataka?",
+    "options": [
+      "Malik Ambar",
+      "Yaqut of Dabul",
+      "Mirak Mirza Ghiyas",
+      "Muhammad Quli Qutb Shah"
+    ],
+    "correctIndex": 1,
+    "explanation": "Yaqut designed Gol Gumbaz using ingenious intersecting interior pendentive arches that distribute the immense weight of the 44-meter-diameter dome evenly onto massive corner piers."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which breathtaking red-sandstone-and-white-marble pavilion inside Fatehpur Sikri features a single colossal central lotus-carved pillar supporting four aerial walkways radiating to the corners?",
+    "options": [
+      "Diwan-i-Khas (Hall of Private Audience)",
+      "Anup Talao",
+      "Buland Darwaza",
+      "Turkish Sultana’s House"
+    ],
+    "correctIndex": 0,
+    "explanation": "Akbar’s unique throne pillar inside Diwan-i-Khas symbolized his central philosophical authority presiding over scholars and representatives of diverse faiths."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which tomb in Delhi, built in 1231 CE by Sultan Iltutmish for his eldest son Nasiruddin Mahmud, is historically celebrated as the earliest monumental surviving Islamic tomb in India?",
+    "options": [
+      "Tomb of Iltutmish",
+      "Tomb of Ghiyasuddin Tughlaq",
+      "Tomb of Balban",
+      "Sultan Ghari Tomb"
+    ],
+    "correctIndex": 3,
+    "explanation": "Combining fortress-like octagonal subterranean crypt walls with repurposed temple pillars, Sultan Ghari marks the beginning of monumental Sultanate funerary architecture."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which ruined mausoleum of Ghiyasuddin Balban (c. 1287) in Mehrauli Archaeological Park holds special engineering importance in Indian architectural history for containing the earliest surviving:",
+    "options": [
+      "Onion-shaped double dome",
+      "Pietra dura marble inlay",
+      "True arch with radiating voussoirs",
+      "Charbagh water channels"
+    ],
+    "correctIndex": 2,
+    "explanation": "Though modest and roofless today, Balban’s Tomb demonstrates true load-bearing arch geometry built from wedge-shaped stones held together by a central keystone."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which majestic mausoleum in Mandu, completed around 1440 CE, is widely credited as India’s earliest full-fledged tomb constructed entirely of white marble, later inspected by Shah Jahan’s architects?",
+    "options": [
+      "Tomb of Sher Shah Suri",
+      "Adham Khan’s Tomb",
+      "Tomb of Sikandar Lodi",
+      "Hoshang Shah’s Tomb"
+    ],
+    "correctIndex": 3,
+    "explanation": "Featuring balanced Afghani dome geometry and delicate corner cupolas, Hoshang Shah’s Tomb directly influenced Mughal marble mausoleums including the Taj Mahal."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "The iconic Bara Imambara complex in Lucknow (1784), renowned for its immense central unsupported vaulted hall (nearly 50 meters long) built without wooden beams or iron girders, was commissioned by:",
+    "options": [
+      "Nawab Shuja-ud-Daula",
+      "Saadat Ali Khan",
+      "Wajid Ali Shah",
+      "Nawab Asaf-ud-Daula"
+    ],
+    "correctIndex": 3,
+    "explanation": "Engineered by architect Kifayatullah using interlocking brick vaults and a secret rooftop labyrinth (Bhool Bhulaiya) that lightens dead load, Bara Imambara employed famine-stricken citizens."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which magnificent 16th-century double-story stone tomb built for Adil Shahi Sultan Ibrahim II in Bijapur is nicknamed the \"Taj Mahal of the South\" for its harmonious carved eaves and bulbous dome?",
+    "options": [
+      "Gol Gumbaz",
+      "Mehtar Mahal",
+      "Jama Masjid, Bijapur",
+      "Ibrahim Rauza"
+    ],
+    "correctIndex": 3,
+    "explanation": "Completed around 1626 and designed by architect Malik Sandal, Ibrahim Rauza places both tomb and mosque symmetrically atop a single raised terrace over a cool reservoir."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which grand Lodi-era mosque in Delhi, built in 1505 by Sikandar Lodi’s prime minister Wazir Miya Bhoiya, derived its curious name from the legend that its plot was purchased with proceeds from a single grain of lentil?",
+    "options": [
+      "Khirki Masjid",
+      "Kalan Masjid",
+      "Jamali Kamali Mosque",
+      "Moth ki Masjid"
+    ],
+    "correctIndex": 3,
+    "explanation": "Moth ki Masjid pioneered tapered octagonal rear turrets, alternating marble and sandstone bands, and triple domes that directly shaped early Mughal mosques."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which 14th-century Tughlaq lakeside complex in South Delhi pairs an L-shaped arched Islamic college (madrasa) with a serene domed sultan’s tomb overlooking a medieval reservoir?",
+    "options": [
+      "Siri Fort",
+      "Firoz Shah Madrasa & Tomb",
+      "Tughlaqabad Citadel",
+      "Begumpuri Mosque"
+    ],
+    "correctIndex": 1,
+    "explanation": "Set above the ancient Alai tank (Hauz Khas), Firoz Shah’s L-shaped arched college pavilions exemplify austere Tughlaq lime-plaster strength and scenic lakeside design."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which monumental unfinished stone core rising 24.5 meters tall inside the Qutb Complex was intended by Alauddin Khalji to tower twice as high as Qutb Minar?",
+    "options": [
+      "Hiran Minar",
+      "Chand Minar",
+      "Chor Minar",
+      "Alai Minar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Work halted abruptly upon Alauddin Khalji’s death in 1316 CE, leaving only the massive rough rubble-masonry base drum standing north of Qutb Minar."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which Persian-tiled 15th-century Islamic college in Bidar, Karnataka, built by prime minister Mahmud Gawan of the Bahmani Sultanate, represents the finest surviving Timurid-style madrasa in India?",
+    "options": [
+      "Mahmud Gawan Madrasa",
+      "Sidi Saiyyed Mosque",
+      "Gol Gumbaz",
+      "Bara Imambara"
+    ],
+    "correctIndex": 0,
+    "explanation": "Featuring shimmering glazed mosaic tiles, towering pointed iwans, and four corner minarets around a central courtyard, the madrasa once housed over 3,000 manuscripts."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which national park in Assam, famous for hosting roughly two-thirds of the world’s greater one-horned rhinoceros population, became one of India’s first Natural UNESCO sites in 1985?",
+    "options": [
+      "Dibru-Saikhowa National Park",
+      "Orang National Park",
+      "Nameri National Park",
+      "Kaziranga National Park"
+    ],
+    "correctIndex": 3,
+    "explanation": "Inscribed in 1985 alongside Manas and Keoladeo, Kaziranga stretches across the fertile floodplains of the Brahmaputra River."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which sprawling mangrove forest delta shared with Bangladesh, home to the Royal Bengal Tiger, is a UNESCO Natural World Heritage Site inscribed in 1987?",
+    "options": [
+      "Bhitarkanika National Park",
+      "Pichavaram Mangroves",
+      "Sundarbans National Park",
+      "Coringa Sanctuary"
+    ],
+    "correctIndex": 2,
+    "explanation": "Recognized for its unique tidal halophytic mangrove ecosystem, Sundarbans is the world’s largest contiguous mangrove forest."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which Indian state boasts the highest number of UNESCO World Heritage Sites, including Ajanta, Ellora, Elephanta, and CSMT Mumbai?",
+    "options": [
+      "Maharashtra",
+      "Uttar Pradesh",
+      "Rajasthan",
+      "Tamil Nadu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Maharashtra holds the largest concentration of individual UNESCO inscriptions among Indian states (plus multiple forts in the Maratha Military Landscapes serial site)."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which historic walled pink city of Rajasthan, celebrated for its grid-based Vastu town planning and uniform terracotta facades, became a UNESCO World Heritage Site in 2019?",
+    "options": [
+      "Jaipur",
+      "Bikaner",
+      "Jodhpur",
+      "Udaipur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jaipur became India’s second UNESCO World Heritage City after the Historic City of Ahmadabad (inscribed in 2017)."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which celebrated city in Gujarat became India’s very FIRST UNESCO World Heritage City in July 2017 for its dense timber-framed \"pols\" and carved havelis?",
+    "options": [
+      "Ahmadabad",
+      "Vadodara",
+      "Surat",
+      "Bhuj"
+    ],
+    "correctIndex": 0,
+    "explanation": "Founded by Sultan Ahmad Shah I in 1411, Old Ahmadabad preserved over 600 residential pol clusters alongside Indo-Islamic icons like the Sidi Saiyyed Mosque."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which renowned bird sanctuary in Bharatpur, Rajasthan—once a royal duck-shooting reserve—was inscribed as a UNESCO Natural World Heritage Site in 1985?",
+    "options": [
+      "Sultanpur National Park",
+      "Ranganathittu Sanctuary",
+      "Chilika Lake",
+      "Keoladeo National Park"
+    ],
+    "correctIndex": 3,
+    "explanation": "Originally famous as the wintering ground of the endangered Siberian crane, Keoladeo wetlands sustain hundreds of resident and migratory waterfowl species."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which sacred alpine mountain biodiversity hotspot in Uttarakhand, famed for carpets of endemic summer wildflowers and snow leopards, is paired with Nanda Devi National Park as a UNESCO site?",
+    "options": [
+      "Gangotri National Park",
+      "Jim Corbett National Park",
+      "Rajaji National Park",
+      "Valley of Flowers National Park"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nanda Devi was inscribed in 1988, and the contiguous Valley of Flowers was added as an extension in 2005."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The iconic coastal Victorian Gothic and Art Deco Ensembles stretching across Oval Maidan and Marine Drive, inscribed by UNESCO in 2018, belong to which Indian city?",
+    "options": [
+      "Kolkata",
+      "Kochi",
+      "Chennai",
+      "Mumbai"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mumbai boasts one of the world’s largest collections of 20th-century Art Deco cinema halls and residences facing 19th-century neo-Gothic civic landmarks."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Among the three historic railways forming UNESCO’s Mountain Railways of India, which one was the FIRST to be inscribed in 1999?",
+    "options": [
+      "Darjeeling Himalayan Railway",
+      "Nilgiri Mountain Railway",
+      "Kalka–Shimla Railway",
+      "Matheran Hill Railway"
+    ],
+    "correctIndex": 0,
+    "explanation": "The narrow-gauge Darjeeling Himalayan Railway (\"Toy Train\") joined the UNESCO list in 1999, followed by Nilgiri (2005) and Kalka–Shimla (2008)."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which ancient Harappan metropolis in Gujarat’s Khadir Bet island stands out in archaeology for its unique three-tiered city plan (Citadel, Middle Town, Lower Town) and cascading stone reservoirs?",
+    "options": [
+      "Rakhigarhi",
+      "Dholavira",
+      "Kalibangan",
+      "Lothal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike most Indus cities split into two zones, Dholavira featured three walled divisions plus a monumental 10-sign Indus script signboard at its North Gate."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which archaeological site of Gujarat’s Panchmahal district combines a fortified medieval Islamic capital, Jama Masjid, and the hilltop Kalika Mata temple on the same UNESCO listing?",
+    "options": [
+      "Lothal Dockyard",
+      "Champaner-Pavagadh Archaeological Park",
+      "Modhera Sun Temple",
+      "Dholavira"
+    ],
+    "correctIndex": 1,
+    "explanation": "Inscribed in 2004, Champaner-Pavagadh represents the only complete and unchanged pre-Mughal Islamic city preserved in India."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which remarkable serial UNESCO site inscribed in 2013 groups six forts—Chittorgarh, Kumbhalgarh, Ranthambore, Gagron, Amber, and Jaisalmer—representing Rajput military strategy?",
+    "options": [
+      "Rajput Royal Palaces",
+      "Maratha Military Landscapes",
+      "Hill Forts of Rajasthan",
+      "Forts of the Deccan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spanning diverse terrains including hills, forests, deserts, and rivers, the six Hill Forts illustrate defensive walls, water harvesting, and palaces developed between the 5th and 18th centuries."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which monumental alpine wildlife sanctuary in Himachal Pradesh, known for rugged glaciated valleys ranging from 1,500 m to 6,000 m, joined the UNESCO Natural World Heritage List in 2014?",
+    "options": [
+      "Pin Valley National Park",
+      "Great Himalayan National Park",
+      "Hemis National Park",
+      "Dachigam National Park"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located in the Kullu region, Great Himalayan National Park protects Western Himalayan temperate forests, alpine meadows, and endangered species like the Western Tragopan."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which ancient rock-shelter complex in Raisen district, Madhya Pradesh, was first spotted in 1957 by archaeologist Dr. V.S. Wakankar while traveling by train to Bhopal?",
+    "options": [
+      "Adamgarh Hills",
+      "Lakhudiyar Caves",
+      "Rock Shelters of Bhimbetka",
+      "Edakkal Caves"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nestled in the Vindhya foothills, Bhimbetka contains over 750 shelters preserving rock paintings spanning Paleolithic, Mesolithic, and historic eras."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which immense biological hotspot mountain chain stretching roughly 1,600 km across six Indian states (Gujarat to Tamil Nadu) was inscribed as a UNESCO Natural site in 2012?",
+    "options": [
+      "Eastern Ghats",
+      "Aravalli Range",
+      "Western Ghats",
+      "Vindhya Range"
+    ],
+    "correctIndex": 2,
+    "explanation": "Older than the Himalayas, the Western Ghats comprise 39 serial protected areas recognized as one of the world’s eight \"hottest hotspots\" of biological diversity."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which Indian UNESCO site in Uttarakhand protects India’s second-highest peak overall (and highest entirely within the country) along with rare blue sheep and Himalayan musk deer?",
+    "options": [
+      "Khangchendzonga National Park",
+      "Govind Pashu Vihar",
+      "Nanda Devi National Park",
+      "Valley of Flowers National Park"
+    ],
+    "correctIndex": 2,
+    "explanation": "Encircled by a ring of high glacial peaks around 7,816-meter Nanda Devi, the core basin remains strictly closed to tourism to protect fragile alpine habitats."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which major natural UNESCO site in Assam shares a contiguous forested border with Bhutan’s Royal Manas National Park and serves as a Tiger Reserve and Elephant Reserve?",
+    "options": [
+      "Orang National Park",
+      "Manas National Park",
+      "Namdapha National Park",
+      "Kaziranga National Park"
+    ],
+    "correctIndex": 1,
+    "explanation": "Inscribed in 1985 alongside Kaziranga, Manas shelters rare endemic species including the pygmy hog, Assam roofed turtle, hispid hare, and golden langur."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which famous UNESCO site located in the heart of New Delhi became the first garden-tomb on the Indian subcontinent when inscribed in 1993?",
+    "options": [
+      "Safdarjung Tomb",
+      "Lodi Gardens",
+      "Humayun’s Tomb",
+      "Qutb Complex"
+    ],
+    "correctIndex": 2,
+    "explanation": "Commissioned in 1569–70, Humayun’s Tomb stands inside a walled Persian Charbagh grid divided into 36 geometric parterres by recessed water channels."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which category accounts for the largest share of India’s UNESCO World Heritage Sites, and how many Mixed sites does India possess?",
+    "options": [
+      "Cultural (majority) and 3 Mixed sites",
+      "Natural (majority) and 1 Mixed site",
+      "Cultural (majority) and exactly 1 Mixed site",
+      "Natural (majority) and 3 Mixed sites"
+    ],
+    "correctIndex": 2,
+    "explanation": "India’s UNESCO roster comprises predominantly Cultural sites (including architecture and living landscapes), 7 Natural sites, and exactly 1 Mixed site (Khangchendzonga National Park)."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which remarkable monument in the Nilgiri Mountain Railway (UNESCO 2005) makes it technically distinct from Darjeeling and Kalka–Shimla railways?",
+    "options": [
+      "It runs entirely on broad gauge",
+      "It uses magnetic levitation sections",
+      "It is India’s only rack-and-pinion railway",
+      "It is India’s oldest electric metro line"
+    ],
+    "correctIndex": 2,
+    "explanation": "Opened in 1899 between Mettupalayam and Coonoor (extended to Ooty in 1908), the meter-gauge Nilgiri railway climbs steep gradients using the Abt rack-and-pinion braking system."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which Indian UNESCO site inscribed in 1986 encompasses the famous temple-city ruins spanning the southern banks of the Tungabhadra River, previously serving as the last great Hindu empire capital in South India?",
+    "options": [
+      "Group of Monuments at Hampi",
+      "Sacred Ensembles of the Hoysalas",
+      "Group of Monuments at Mahabalipuram",
+      "Group of Monuments at Pattadakal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sprawling across boulder-strewn hills in Karnataka, Hampi’s Vijayanagara ruins preserve over 1,600 structures including Virupaksha, Vittala, and the Elephant Stables."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which UNESCO-listed archaeological site on the edge of the Rann of Kutch remained uniquely distinct from Harappa and Mohenjo-daro because its buildings were constructed predominantly of:",
+    "options": [
+      "Sun-dried mud bamboo",
+      "Volcanic basalt slabs",
+      "Dressed stone instead of baked brick",
+      "Carved marble columns"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because Khadir Bet island offered abundant limestone and sandstone quarries, Dholavira’s engineers built massive durable stone ramparts, pillars, and subterranean stormwater drains."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which UNESCO-inscribed complex near Aurangabad (Chhatrapati Sambhajinagar) uniquely preserves 34 contiguous Buddhist, Hindu, and Jain rock-cut sanctuaries carved side by side into the Charanandri hills?",
+    "options": [
+      "Ellora Caves",
+      "Badami Caves",
+      "Ajanta Caves",
+      "Elephanta Caves"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dating mostly between the 6th and 10th centuries CE, Ellora comprises 12 Buddhist caves (1–12), 17 Hindu caves (13–29), and 5 Jain caves (30–34)."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "In which year did UNESCO adopt the Convention Concerning the Protection of the World Cultural and Natural Heritage, establishing the legal framework for the World Heritage List?",
+    "options": [
+      "1964",
+      "1945",
+      "1972",
+      "1983"
+    ],
+    "correctIndex": 2,
+    "explanation": "Adopted by UNESCO’s General Conference on 16 November 1972 in Paris, the World Heritage Convention merged cultural preservation and nature conservation into one treaty."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which advisory technical body evaluates cultural site nominations for UNESCO’s World Heritage Committee, alongside IUCN for natural sites?",
+    "options": [
+      "ICOMOS",
+      "UNESCO Institute of Arts",
+      "WWF",
+      "ASI"
+    ],
+    "correctIndex": 0,
+    "explanation": "ICOMOS (International Council on Monuments and Sites) assesses cultural heritage nominations, IUCN reviews natural sites, and ICCROM advises on conservation training."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The iconic Roman Colosseum (Flavian Amphitheatre), which once held roughly 50,000 spectators for gladiator contests, stands in the heart of:",
+    "options": [
+      "Athens, Greece",
+      "Rome, Italy",
+      "Florence, Italy",
+      "Naples, Italy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Begun under Emperor Vespasian around 70–72 CE and inaugurated by Titus in 80 CE, the Colosseum is the largest ancient amphitheater ever built."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which world-famous wrought-iron lattice tower in Paris, originally erected as the temporary entrance arch for the 1889 Exposition Universelle, stands over 300 meters tall?",
+    "options": [
+      "Arc de Triomphe",
+      "Eiffel Tower",
+      "Pantheon",
+      "Tour Montparnasse"
+    ],
+    "correctIndex": 1,
+    "explanation": "Engineered by Gustave Eiffel’s company, the Eiffel Tower remained the world’s tallest human-made structure for 41 years until New York’s Chrysler Building surpassed it in 1930."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The towering Art Deco statue of Christ the Redeemer overlooking Rio de Janeiro stands atop which steep granite mountain peak?",
+    "options": [
+      "Corcovado",
+      "Sugarloaf Mountain",
+      "Mount Kilimanjaro",
+      "Table Mountain"
+    ],
+    "correctIndex": 0,
+    "explanation": "Completed in 1931 and designed by Heitor da Silva Costa with French sculptor Paul Landowski, the 30-meter soapstone-clad statue perches 710 meters above sea level."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which colossal ancient limestone monument in Giza, Egypt, combines the body of a recumbent lion with the head of a human pharaoh?",
+    "options": [
+      "Obelisk of Luxor",
+      "Karnak Pylon",
+      "Colossi of Memnon",
+      "Great Sphinx of Giza"
+    ],
+    "correctIndex": 3,
+    "explanation": "Carved directly from the Giza limestone bedrock during the reign of Pharaoh Khafre (c. 2558–2532 BCE), the Great Sphinx faces directly eastward toward the rising sun."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The world-famous Sydney Opera House, recognized by its gleaming white shell-like precast concrete roofs jutting into Sydney Harbour, was designed by which Danish architect?",
+    "options": [
+      "Zaha Hadid",
+      "Frank Gehry",
+      "Norman Foster",
+      "Jørn Utzon"
+    ],
+    "correctIndex": 3,
+    "explanation": "Completed in 1973, Utzon’s revolutionary ribbed concrete shells earned UNESCO World Heritage status in 2007—making it one of the youngest landmarks on the list."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which legendary freestanding bell tower in Tuscany, Italy, began tilting during construction in the 12th century due to soft unstable alluvial soil beneath its shallow foundation?",
+    "options": [
+      "Campanile of St. Mark’s",
+      "Torre degli Asinelli",
+      "Giotto’s Bell Tower",
+      "Leaning Tower of Pisa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Engineers stabilized the 56-meter marble campanile in the 1990s by removing soil from beneath the high side, reducing its tilt to just under 4 degrees."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The magnificent Statue of Liberty standing in New York Harbor was sculpted by Frédéric Auguste Bartholdi as a friendship gift from which country?",
+    "options": [
+      "France",
+      "United Kingdom",
+      "Italy",
+      "Spain"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dedicated in 1886, Lady Liberty’s internal iron armature was engineered by Gustave Eiffel before the copper skin was shipped in crates from France."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which iconic circular stone-ring monument on Salisbury Plain in southern England consists of massive sarsen standing stones and bluestones aligned with the summer solstice sunrise?",
+    "options": [
+      "Carnac Stones",
+      "Avebury Manor",
+      "Newgrange",
+      "Stonehenge"
+    ],
+    "correctIndex": 3,
+    "explanation": "Constructed in stages between 3000 and 2000 BCE, Stonehenge’s smaller bluestones were hauled remarkably over 200 km from the Preseli Hills in Wales."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which celebrated ancient fortress-palace complex in Beijing, comprising over 900 wooden buildings surrounded by a moat, served as the imperial residence of Ming and Qing emperors?",
+    "options": [
+      "Summer Palace",
+      "Forbidden City",
+      "Temple of Heaven",
+      "Terracotta Mausoleum"
+    ],
+    "correctIndex": 1,
+    "explanation": "Built between 1406 and 1420 under the Yongle Emperor, the Forbidden City (\"Palace Museum\") is the largest surviving palatial complex in the world."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which towering golden-domed Islamic shrine standing atop the Temple Mount (Haram al-Sharif) in Jerusalem is the oldest extant example of monumental Islamic architecture (691 CE)?",
+    "options": [
+      "Blue Mosque",
+      "Great Mosque of Córdoba",
+      "Dome of the Rock",
+      "Al-Aqsa Mosque"
+    ],
+    "correctIndex": 2,
+    "explanation": "Commissioned by Umayyad Caliph Abd al-Malik, the octagonal shrine protects the sacred Foundation Stone and features dazzling Persian-inspired exterior tiles."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "Which iconic terraced ancient stone citadel perched atop the Andes was brought to international attention by American historian Hiram Bingham in 1911?",
+    "options": [
+      "Chavín de Huántar",
+      "Machu Picchu",
+      "Tiwanaku",
+      "Sacsayhuamán"
+    ],
+    "correctIndex": 1,
+    "explanation": "Built around 1450 CE as a royal estate for Inca emperor Pachacuti, Machu Picchu showcases dry-stone ashlar masonry fitting tightly without mortar."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "easy",
+    "questionText": "The iconic twin curved Petronas Towers, standing 452 meters tall with a double-decker skybridge connecting the 41st and 42nd floors, dominate the skyline of:",
+    "options": [
+      "Jakarta, Indonesia",
+      "Kuala Lumpur, Malaysia",
+      "Singapore",
+      "Bangkok, Thailand"
+    ],
+    "correctIndex": 1,
+    "explanation": "Designed by Argentine-American architect César Pelli and opened in 1999, the 88-story Islamic-geometry towers held the title of world’s tallest buildings until 2004."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which ancient Khmer king commissioned the massive temple complex of Angkor Wat in Cambodia during the early 12th century, originally dedicated to Lord Vishnu?",
+    "options": [
+      "Jayavarman VII",
+      "Yasovarman I",
+      "Indravarman I",
+      "Suryavarman II"
+    ],
+    "correctIndex": 3,
+    "explanation": "Facing unusually westward toward the setting sun (traditionally tied to Vishnu or funerary symbolism), Angkor Wat was gradually converted into a Buddhist shrine later in the 12th century."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which ancient Arab merchant civilization carved the iconic rose-red sandstone facades of Petra—including Al-Khazneh (The Treasury)—into southern Jordan’s canyon cliffs?",
+    "options": [
+      "Phoenicians",
+      "Assyrians",
+      "Nabataeans",
+      "Hittites"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thriving along lucrative incense and spice trade routes from the 4th century BCE to 1st century CE, the Nabataeans engineered sophisticated rock-cut dams and cisterns in the desert."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which famous monumental Buddhist pyramid temple of Borobudur in Java, Indonesia, was constructed in the 8th–9th centuries under which ruling dynasty?",
+    "options": [
+      "Majapahit dynasty",
+      "Srivijaya kings",
+      "Mataram Sultans",
+      "Sailendra dynasty"
+    ],
+    "correctIndex": 3,
+    "explanation": "Built from roughly two million blocks of volcanic andesite stone without mortar, Borobudur guides pilgrims up square relief galleries to 72 perforated circular stupas."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "The awe-inspiring Pantheon in Rome (rebuilt c. 125 CE by Emperor Hadrian) still holds the architectural record for the world’s largest:",
+    "options": [
+      "Cantilevered steel arch",
+      "Unreinforced concrete dome",
+      "Marble flying buttress",
+      "Granite monolith spire"
+    ],
+    "correctIndex": 1,
+    "explanation": "Roman engineers gradually reduced concrete density toward the top using lightweight volcanic pumice, crowning the 43.3-meter dome with an open 9-meter central oculus."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which brilliant Classical Greek architects designed the Parthenon atop the Acropolis of Athens under the oversight of sculptor Phidias?",
+    "options": [
+      "Brunelleschi and Alberti",
+      "Isidore and Anthemius",
+      "Iktinos and Kallikrates",
+      "Vitruvius and Apollodorus"
+    ],
+    "correctIndex": 2,
+    "explanation": "Built between 447 and 432 BCE, the Parthenon incorporates subtle optical refinements—such as slight upward floor curvature and inward-leaning Doric columns—to appear perfectly straight."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which spectacular medieval Gothic cathedral in Paris, devastated by a 2019 roof fire and carefully restored to reopen in December 2024, pioneered early exterior flying buttresses?",
+    "options": [
+      "Amiens Cathedral",
+      "Notre-Dame de Paris",
+      "Reims Cathedral",
+      "Chartres Cathedral"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rising beside the Seine on the Île de la Cité since 1163 CE, Notre-Dame revolutionized medieval masonry with thin walls flooded by luminous stained-glass rose windows."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which monumental mausoleum built in Xi’an, China, for First Emperor Qin Shi Huang (c. 210 BCE) is famously guarded by thousands of life-sized sculpted clay warriors?",
+    "options": [
+      "Longmen Grottoes",
+      "Terracotta Army",
+      "Mausoleum of Sun Yat-sen",
+      "Hanging Gardens"
+    ],
+    "correctIndex": 1,
+    "explanation": "Discovered accidentally by farmers digging a well in 1974, every soldier among the estimated 8,000 terracotta figures features unique facial expressions and rank hairstyles."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which extraordinary redbrick mosque in Córdoba, Spain—begun in 785 CE under the Umayyads—is celebrated for its hypnotic hypostyle forest of over 850 striped horseshoe-arch columns?",
+    "options": [
+      "Mezquita (Great Mosque of Córdoba)",
+      "Alhambra Palace",
+      "Giralda Tower",
+      "Alcázar of Seville"
+    ],
+    "correctIndex": 0,
+    "explanation": "Recycled Roman and Visigothic marble columns support double-tiered alternating red brick and white stone voussoirs, with a Renaissance cathedral later inserted at its heart."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which remarkable monumental blue-and-gold-tiled Islamic square in Samarkand, Uzbekistan, framed by three towering Timurid madrasas (Ulugh Beg, Sher-Dor, and Tilya-Kori), became a Silk Road icon?",
+    "options": [
+      "Bukhara Citadel",
+      "Ghur-e-Amir Plaza",
+      "Registan Square",
+      "Naqsh-e Jahan Square"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Registan served as the civic heart of the Timurid Empire, showcasing monumental ribbed domes and shimmering turquoise-mosaic iwans that later inspired Mughal India."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which towering gilded Buddhist stupa in Yangon, southern Myanmar, crowned with thousands of diamonds, is revered as enshrining eight hair relics of Gautama Buddha?",
+    "options": [
+      "Shwedagon Pagoda",
+      "Mahamuni Pagoda",
+      "Boudhanath Stupa",
+      "Ananda Temple"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rising roughly 99 meters above Singuttara Hill, Shwedagon is Myanmar’s holiest Buddhist stupa and glitters visibly across the entire city skyline."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "medium",
+    "questionText": "Which world-famous ancient cliff-face monumental temple complex in Cambodia’s Angkor Thom features 216 gigantic smiling serene stone faces carved onto 54 Gothic-like towers?",
+    "options": [
+      "Banteay Srei",
+      "Ta Prohm",
+      "Preah Vihear",
+      "Bayon Temple"
+    ],
+    "correctIndex": 3,
+    "explanation": "Built in the late 12th century by Mahayana Buddhist king Jayavarman VII, Bayon stood at the exact geographic center of Angkor Thom’s walled royal city."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which brilliant Florentine Renaissance architect solved the centuries-old engineering puzzle of spanning Florence Cathedral’s 45-meter octagonal drum without wooden centering by constructing a herringbone double-shell dome?",
+    "options": [
+      "Andrea Palladio",
+      "Filippo Brunelleschi",
+      "Michelangelo Buonarroti",
+      "Donato Bramante"
+    ],
+    "correctIndex": 1,
+    "explanation": "Completed in 1436, Brunelleschi’s self-supporting brick dome (Duomo of Santa Maria del Fiore) pioneered modern architectural engineering and double-shell masonry."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which legendary 6th-century Greek mathematicians were commissioned by Emperor Justinian I to design Istanbul’s revolutionary Hagia Sophia dome on pendentives?",
+    "options": [
+      "Iktinos and Kallikrates",
+      "Apollodorus and Vitruvius",
+      "Anthemius of Tralles and Isidore of Miletus",
+      "Sinan and Hayruddin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rather than traditional masons, Justinian turned to theoretical geometers who engineered four triangular spherical pendentives to float a massive circular dome over a square nave."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Who was the supreme chief architect of the Ottoman Empire (serving Suleiman the Magnificent) who designed Istanbul’s Suleymaniye Mosque and Edirne’s soaring Selimiye Mosque?",
+    "options": [
+      "Yaqut of Dabul",
+      "Sedefkar Mehmed Agha",
+      "Ustad Ahmad Lahauri",
+      "Mimar Sinan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Active for over 50 years in the 16th century, Mimar Sinan perfected central-dome mosque acoustics and light, crowning his career with the Selimiye Mosque’s 31-meter dome resting on eight piers."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which iconic ancient rock-cut Christian churches in northern Ethiopia, carved entirely downward into volcanic red tuff below ground level during King Lalibela’s reign (12th–13th century), include the cruciform Bete Giyorgis?",
+    "options": [
+      "Aksum Obelisk Sanctuaries",
+      "Tigray Cliff Chapels",
+      "Rock-Hewn Churches of Lalibela",
+      "Monasteries of Meteora"
+    ],
+    "correctIndex": 2,
+    "explanation": "Eleven monolithic churches carved below grade—symbolizing a \"New Jerusalem\"—are linked by recessed trenches, tunnels, and drainage channels carved from living rock."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which celebrated ancient monumental limestone stepped pyramid at Saqqara, Egypt—regarded as the earliest colossal cut-stone building in world history—was engineered by the polymath Imhotep around 2670 BCE?",
+    "options": [
+      "Pyramid of Djoser",
+      "Bent Pyramid of Sneferu",
+      "Great Pyramid of Khufu",
+      "Red Pyramid"
+    ],
+    "correctIndex": 0,
+    "explanation": "Imhotep innovatively stacked six diminishing stone mastaba tombs atop one another, pioneering monumental stone masonry before Giza’s smooth pyramids evolved."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which ancient Persian monumental royal palace terrace near Shiraz, founded by Darius I around 518 BCE and famed for its Apadana bull-headed column capitals, was burned by Alexander the Great in 330 BCE?",
+    "options": [
+      "Susa",
+      "Ctesiphon",
+      "Pasargadae",
+      "Persepolis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Persepolis displayed carved stone processions of tribute-bearers from 23 subject nations across the Achaemenid Empire ascending its monumental double stairways."
+  },
+  {
+    "topicId": "ac-arch-heritage",
+    "difficulty": "hard",
+    "questionText": "Which breathtaking cliffside palace-monastery built in 1692 clings precariously to a sheer granite precipice roughly 900 meters above the Paro Valley floor in Bhutan?",
+    "options": [
+      "Paro Taktsang (Tiger’s Nest)",
+      "Hemis Monastery",
+      "Potala Palace",
+      "Punakha Dzong"
+    ],
+    "correctIndex": 0,
+    "explanation": "Built around the sacred cave where Guru Padmasambhava (Rinpoche) is revered to have meditated in the 8th century, Taktsang epitomizes Himalayan cliff architecture."
+  }
+]

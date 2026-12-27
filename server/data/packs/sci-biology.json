@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which organelle modifies, sorts, and packages proteins and lipids into vesicles for secretion or delivery?",
+    "options": [
+      "Golgi apparatus",
+      "Ribosome",
+      "Centriole",
+      "Nucleolus"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Golgi apparatus acts as the cell's packaging center, modifying proteins from the endoplasmic reticulum and dispatching them to their destinations."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which structure serves as the site of ribosome synthesis inside the nucleus?",
+    "options": [
+      "Nuclear envelope",
+      "Peroxisome",
+      "Centrosome",
+      "Nucleolus"
+    ],
+    "correctIndex": 3,
+    "explanation": "The nucleolus is a dense, membrane-less region within the nucleus where ribosomal RNA (rRNA) is transcribed and assembled with proteins into ribosomal subunits."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "What is the jelly-like fluid inside a cell that surrounds organelles and hosts many metabolic reactions?",
+    "options": [
+      "Nucleoplasm",
+      "Sarcoplasm",
+      "Cytosol",
+      "Stroma"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cytosol is the aqueous fluid portion of the cytoplasm in which organelles are suspended and pathways such as glycolysis occur."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which large membrane-bound organelle in mature plant cells stores water and helps maintain turgor pressure?",
+    "options": [
+      "Lysosome",
+      "Chloroplast",
+      "Glyoxysome",
+      "Central vacuole"
+    ],
+    "correctIndex": 3,
+    "explanation": "The central vacuole can occupy up to 90% of a mature plant cell's volume, maintaining structural rigidity through turgor pressure."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which organelle is primarily responsible for synthesizing lipids and detoxifying drugs in liver cells?",
+    "options": [
+      "Rough endoplasmic reticulum",
+      "Golgi apparatus",
+      "Smooth endoplasmic reticulum",
+      "Mitochondrion"
+    ],
+    "correctIndex": 2,
+    "explanation": "The smooth endoplasmic reticulum (SER) lacks ribosomes and houses enzymes for lipid synthesis, steroid production, and detoxification."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Movement of water molecules across a selectively permeable membrane from higher to lower water potential is called:",
+    "options": [
+      "Osmosis",
+      "Active transport",
+      "Endocytosis",
+      "Exocytosis"
+    ],
+    "correctIndex": 0,
+    "explanation": "Osmosis is the passive diffusion of water across a semipermeable membrane toward the side with higher solute concentration."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which type of cell lacks a membrane-bound nucleus and membrane-bound organelles?",
+    "options": [
+      "Plant cell",
+      "Fungal cell",
+      "Animal cell",
+      "Prokaryotic cell"
+    ],
+    "correctIndex": 3,
+    "explanation": "Prokaryotic cells, such as bacteria and archaea, store their DNA in an unenclosed nucleoid region without a nuclear membrane."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which organelle forms the spindle fibers that separate chromosomes during animal cell division?",
+    "options": [
+      "Lysosome",
+      "Centrosome",
+      "Vacuole",
+      "Peroxisome"
+    ],
+    "correctIndex": 1,
+    "explanation": "The centrosome contains a pair of centrioles in animal cells and acts as the main microtubule-organizing center for spindle formation."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "What is the main structural polysaccharide found in typical bacterial cell walls?",
+    "options": [
+      "Cellulose",
+      "Peptidoglycan",
+      "Chitin",
+      "Pectin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Peptidoglycan (murein), a mesh of sugars and short peptide chains, gives bacterial cell walls strength and is targeted by antibiotics like penicillin."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Who proposed the fluid mosaic model to describe the structure of the plasma membrane in 1972?",
+    "options": [
+      "Watson and Crick",
+      "Schleiden and Schwann",
+      "Singer and Nicolson",
+      "Hershey and Chase"
+    ],
+    "correctIndex": 2,
+    "explanation": "S. J. Singer and Garth Nicolson described the membrane as a dynamic phospholipid bilayer embedded with laterally mobile proteins."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which organelle breaks down very long-chain fatty acids and neutralizes toxic hydrogen peroxide using catalase?",
+    "options": [
+      "Peroxisome",
+      "Lysosome",
+      "Ribosome",
+      "Proteasome"
+    ],
+    "correctIndex": 0,
+    "explanation": "Peroxisomes generate hydrogen peroxide during oxidation reactions and immediately convert it to water and oxygen via the enzyme catalase."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "During which stage of mitosis do chromosomes align neatly along the cell's equatorial plate?",
+    "options": [
+      "Prophase",
+      "Anaphase",
+      "Telophase",
+      "Metaphase"
+    ],
+    "correctIndex": 3,
+    "explanation": "In metaphase, spindle fibers attach to kinetochores and align condensed chromosomes at the metaphase plate prior to separation."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "In which part of a eukaryotic cell does glycolysis take place?",
+    "options": [
+      "Cytoplasm",
+      "Mitochondrial matrix",
+      "Inner mitochondrial membrane",
+      "Lysosome"
+    ],
+    "correctIndex": 0,
+    "explanation": "Glycolysis splits one glucose molecule into two pyruvate molecules anaerobically in the cytosol (cytoplasm)."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which membrane surrounds the central vacuole in plant cells?",
+    "options": [
+      "Plasmalemma",
+      "Sarcolemma",
+      "Tonoplast",
+      "Pericardium"
+    ],
+    "correctIndex": 2,
+    "explanation": "The tonoplast is a single selectively permeable membrane regulating ion and water movement into and out of the plant central vacuole."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "What type of ribosomes are found in the cytoplasm of eukaryotic cells?",
+    "options": [
+      "50S",
+      "60S",
+      "70S",
+      "80S"
+    ],
+    "correctIndex": 3,
+    "explanation": "Eukaryotic cytosolic ribosomes are 80S (composed of 60S and 40S subunits), whereas prokaryotic and mitochondrial ribosomes are 70S."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which scientist added the tenet 'Omnis cellula e cellula' (all cells arise from pre-existing cells) to cell theory?",
+    "options": [
+      "Matthias Schleiden",
+      "Rudolf Virchow",
+      "Theodor Schwann",
+      "Anton van Leeuwenhoek"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rudolf Virchow completed classical cell theory in 1855 by stating that new cells originate solely from the division of existing cells."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "What happens to a human red blood cell when it is placed in a strongly hypertonic salt solution?",
+    "options": [
+      "It swells and bursts",
+      "It divides rapidly",
+      "It becomes turgid",
+      "It undergoes crenation (shrinks)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Water leaves the cell by osmosis into the more concentrated surrounding fluid, causing the red blood cell to shrivel (crenate)."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which microscopic channels traverse adjacent plant cell walls to allow direct cytoplasmic transport?",
+    "options": [
+      "Gap junctions",
+      "Desmosomes",
+      "Tight junctions",
+      "Plasmodesmata"
+    ],
+    "correctIndex": 3,
+    "explanation": "Plasmodesmata are cytoplasmic bridges connecting neighboring plant cells for symplastic transport of water, ions, and signaling molecules."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "According to the endosymbiotic theory championed by Lynn Margulis, mitochondria evolved from ancestral:",
+    "options": [
+      "Aerobic alpha-proteobacteria",
+      "Photosynthetic cyanobacteria",
+      "Methanogenic archaea",
+      "Anaerobic spirochetes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mitochondria share double membranes, circular DNA, and 70S ribosomes with aerobic alpha-proteobacteria engulfed by an early eukaryotic host."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "During which substage of Prophase I in meiosis does crossing over between non-sister chromatids occur?",
+    "options": [
+      "Leptotene",
+      "Zygotene",
+      "Pachytene",
+      "Diakinesis"
+    ],
+    "correctIndex": 2,
+    "explanation": "In pachytene, paired homologous chromosomes form tetrads and exchange genetic segments at chiasmata via the enzyme recombinase."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which protein complex transports sodium and potassium ions across animal cell membranes in a 3 Na+ out to 2 K+ in ratio per ATP hydrolyzed?",
+    "options": [
+      "ATP synthase",
+      "Na+/K+-ATPase pump",
+      "Aquaporin",
+      "GLUT4 transporter"
+    ],
+    "correctIndex": 1,
+    "explanation": "The sodium-potassium pump is an electrogenic active transporter essential for maintaining the resting membrane potential of neurons and other cells."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Programmed cell death that eliminates damaged or unneeded cells without triggering inflammation is known as:",
+    "options": [
+      "Apoptosis",
+      "Necrosis",
+      "Autolysis",
+      "Metaplasia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Apoptosis is a caspase-regulated pathway in which a cell shrinks, fragments its DNA, and breaks into apoptotic bodies engulfed by phagocytes."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which final electron acceptor receives electrons at the end of the mitochondrial electron transport chain during aerobic respiration?",
+    "options": [
+      "Carbon dioxide",
+      "NAD+",
+      "Molecular oxygen",
+      "Pyruvate"
+    ],
+    "correctIndex": 2,
+    "explanation": "At Complex IV (cytochrome c oxidase), oxygen accepts electrons and combines with protons to form water, driving continuous oxidative phosphorylation."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which cytoskeletal fibers have the smallest diameter (about 7 nm) and drive muscle contraction and amoeboid movement?",
+    "options": [
+      "Microtubules",
+      "Intermediate filaments",
+      "Keratin bundles",
+      "Actin microfilaments"
+    ],
+    "correctIndex": 3,
+    "explanation": "Microfilaments are polymers of actin (~7 nm thick) that interact with myosin for cell motility, cytokinesis, and sarcomere shortening."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "During which phase of the eukaryotic cell cycle is nuclear DNA replicated?",
+    "options": [
+      "G1 phase",
+      "S phase",
+      "G2 phase",
+      "M phase"
+    ],
+    "correctIndex": 1,
+    "explanation": "In the synthesis (S) phase of interphase, each chromosome is duplicated so daughter cells inherit identical sets of sister chromatids."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "What is the shape of a classic B-form DNA molecule?",
+    "options": [
+      "Double helix",
+      "Single ribbon",
+      "Triple coil",
+      "Beta-barrel"
+    ],
+    "correctIndex": 0,
+    "explanation": "DNA consists of two antiparallel polynucleotide strands wound around a common axis in a right-handed double helix."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which sugar molecule forms part of the backbone of DNA nucleotides?",
+    "options": [
+      "Ribose",
+      "Deoxyribose",
+      "Glucose",
+      "Fructose"
+    ],
+    "correctIndex": 1,
+    "explanation": "DNA contains 2'-deoxyribose, which lacks an oxygen atom at the 2' carbon compared to the ribose sugar found in RNA."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which type of RNA carries a complementary genetic message from DNA in the nucleus to the ribosomes?",
+    "options": [
+      "rRNA",
+      "tRNA",
+      "mRNA",
+      "siRNA"
+    ],
+    "correctIndex": 2,
+    "explanation": "Messenger RNA (mRNA) is transcribed from a gene template and provides the codon sequence used to assemble amino acids into a protein."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "In Gregor Mendel's pea experiments, what phenotypic ratio typically appears in the F2 generation of a classic monohybrid cross?",
+    "options": [
+      "1:1",
+      "9:3:3:1",
+      "1:2:1:2",
+      "3:1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Crossing two heterozygous parents (Tt x Tt) produces offspring with a 3 dominant : 1 recessive phenotypic ratio."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which process synthesizes an RNA copy from a DNA template?",
+    "options": [
+      "Transcription",
+      "Translation",
+      "Replication",
+      "Transformation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Transcription is catalyzed by RNA polymerase, producing RNA molecules such as mRNA, tRNA, and rRNA from DNA sequences."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "How many nucleotides make up a single codon on an mRNA molecule?",
+    "options": [
+      "Two",
+      "Four",
+      "Three",
+      "Five"
+    ],
+    "correctIndex": 2,
+    "explanation": "The genetic code is a triplet code; each consecutive group of three nucleotides specifies one amino acid or a stop signal."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which pair of sex chromosomes is typically present in a biological human male?",
+    "options": [
+      "XX",
+      "XY",
+      "YY",
+      "XO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Human males normally carry one X and one Y chromosome (46,XY); the SRY gene on the Y chromosome initiates male development."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which universal start codon initiates translation in most organisms and codes for methionine in eukaryotes?",
+    "options": [
+      "UAA",
+      "UGA",
+      "UAG",
+      "AUG"
+    ],
+    "correctIndex": 3,
+    "explanation": "AUG serves as both the start codon marking where ribosomes begin translation and the codon specifying methionine."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which X-ray diffraction specialist produced 'Photo 51', providing vital evidence for DNA's helical structure?",
+    "options": [
+      "Barbara McClintock",
+      "Rosalind Franklin",
+      "Rachel Carson",
+      "Jennifer Doudna"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rosalind Franklin's high-resolution X-ray diffraction image revealed the helical dimensions and repeating units used to model B-DNA."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "What are the short, discontinuous DNA segments synthesized on the lagging strand during DNA replication called?",
+    "options": [
+      "Okazaki fragments",
+      "Exons",
+      "Telomeres",
+      "Prions"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because DNA polymerase works only 5' to 3', the lagging strand is built backward in short Okazaki fragments later joined by DNA ligase."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which enzyme seals nicks in the sugar-phosphate backbone to join Okazaki fragments during DNA replication?",
+    "options": [
+      "Topoisomerase",
+      "Primase",
+      "DNA ligase",
+      "Reverse transcriptase"
+    ],
+    "correctIndex": 2,
+    "explanation": "DNA ligase catalyzes the formation of phosphodiester bonds between adjacent DNA fragments, creating a continuous strand."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "In a Mendelian dihybrid cross between two heterozygotes (AaBb x AaBb) with independent assortment, what is the expected F2 phenotypic ratio?",
+    "options": [
+      "3:1",
+      "1:2:1",
+      "9:7",
+      "9:3:3:1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Two independently assorting genes with complete dominance yield 16 gamete combinations grouped into a 9:3:3:1 phenotypic ratio."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which chromosomal abnormality causes Klinefelter syndrome in males?",
+    "options": [
+      "45,X (missing X)",
+      "47,XXY (extra X)",
+      "47,+18 (trisomy 18)",
+      "47,XYY (extra Y)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Klinefelter syndrome results from an extra X chromosome in a male (47,XXY), often leading to tall stature and reduced testosterone levels."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which heat-stable enzyme from Thermus aquaticus is widely used in Polymerase Chain Reaction (PCR)?",
+    "options": [
+      "EcoRI",
+      "DNA helicase",
+      "Taq polymerase",
+      "Pepsin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Taq polymerase survives the high denaturation temperatures (~95 °C) of PCR cycles without losing enzymatic activity."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "What type of inheritance occurs when a heterozygote displays an intermediate phenotype between two homozygotes, such as pink snapdragon flowers?",
+    "options": [
+      "Incomplete dominance",
+      "Codominance",
+      "Epistasis",
+      "Polygenic inheritance"
+    ],
+    "correctIndex": 0,
+    "explanation": "In incomplete dominance, neither allele completely masks the other, producing a blended intermediate trait in heterozygous individuals."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which non-coding regions of eukaryotic pre-mRNA are spliced out before the mature mRNA exits the nucleus?",
+    "options": [
+      "Exons",
+      "Codons",
+      "Promoters",
+      "Introns"
+    ],
+    "correctIndex": 3,
+    "explanation": "The spliceosome removes intervening sequences (introns) and joins expressed sequences (exons) to produce mature translatable mRNA."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which genetic disorder results from a single point mutation substituting valine for glutamic acid in the beta-globin chain of hemoglobin?",
+    "options": [
+      "Thalassemia",
+      "Hemophilia A",
+      "Sickle cell anemia",
+      "Phenylketonuria"
+    ],
+    "correctIndex": 2,
+    "explanation": "A missense mutation at position 6 of the beta-globin gene causes hemoglobin S molecules to polymerize at low oxygen levels, distorting RBCs."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which bacterial enzyme system is adapted in CRISPR-Cas9 genome editing to introduce targeted double-strand DNA breaks?",
+    "options": [
+      "Cas9 endonuclease guided by RNA",
+      "Restriction ligase guided by tRNA",
+      "Reverse transcriptase guided by DNA",
+      "Sigma factor guided by ATP"
+    ],
+    "correctIndex": 0,
+    "explanation": "CRISPR-Cas9 pairs a programmable single-guide RNA with the Cas9 nuclease to locate and cleave a complementary DNA sequence near a PAM motif."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which set consists strictly of the three standard stop (nonsense) codons in the nuclear genetic code?",
+    "options": [
+      "AUG, UAA, UGG",
+      "UAA, UAG, UGA",
+      "UAG, UGA, GUG",
+      "UAA, UAC, UGG"
+    ],
+    "correctIndex": 1,
+    "explanation": "UAA, UAG, and UGA are not recognized by normal tRNAs; instead, release factors bind them to terminate translation."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "How many histone proteins form the core octamer around which DNA wraps in a single nucleosome?",
+    "options": [
+      "4",
+      "6",
+      "10",
+      "8"
+    ],
+    "correctIndex": 3,
+    "explanation": "A nucleosome core contains two copies each of histones H2A, H2B, H3, and H4 (8 total), wrapped by roughly 147 base pairs of DNA."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "In the E. coli lac operon, what molecule binds the lac repressor protein to induce transcription of the structural genes?",
+    "options": [
+      "Allolactose",
+      "Glucose",
+      "Tryptophan",
+      "Operator DNA"
+    ],
+    "correctIndex": 0,
+    "explanation": "Allolactose (an isomer of lactose) acts as the inducer, changing the repressor's shape so it releases from the operator and allows RNA polymerase to transcribe."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which experiment by Hershey and Chase in 1952 proved that DNA, not protein, is the genetic material of bacteriophage T2?",
+    "options": [
+      "Mice injected with S and R pneumonia strains",
+      "Density centrifugation with 15N and 14N",
+      "Radiolabeling with 32P (DNA) and 35S (protein)",
+      "Crossing fruit flies with white eyes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Only 32P-labeled phage DNA entered bacterial host cells to direct new virus production, whereas 35S-labeled protein coats remained outside."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which phenomenon explains why a single tRNA can sometimes pair with more than one codon differing at the third nucleotide position?",
+    "options": [
+      "Frameshift reading",
+      "Wobble hypothesis",
+      "RNA interference",
+      "Alternative splicing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Francis Crick's wobble hypothesis accounts for flexible base pairing between the 5' base of the tRNA anticodon and the 3' base of the mRNA codon."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which epigenetic modification most commonly silences gene transcription when added to cytosine bases in CpG islands?",
+    "options": [
+      "Phosphorylation",
+      "Ubiquitination",
+      "Methylation",
+      "Acetylation"
+    ],
+    "correctIndex": 2,
+    "explanation": "DNA methylation adds methyl groups to cytosines at promoter CpG islands, recruiting proteins that compact chromatin and repress transcription."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which chromosomal condition causes Turner syndrome in females?",
+    "options": [
+      "45,X (monosomy X)",
+      "47,XXX (triple X)",
+      "47,XXY",
+      "46,XY"
+    ],
+    "correctIndex": 0,
+    "explanation": "Turner syndrome occurs in females missing all or part of one X chromosome (45,X), associated with short stature and ovarian dysgenesis."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which muscular organ stores and concentrates bile produced by the liver?",
+    "options": [
+      "Pancreas",
+      "Spleen",
+      "Gallbladder",
+      "Duodenum"
+    ],
+    "correctIndex": 2,
+    "explanation": "The gallbladder concentrates bile and releases it into the duodenum through the bile duct when fatty food enters the small intestine."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which heart valve separates the left atrium from the left ventricle?",
+    "options": [
+      "Tricuspid valve",
+      "Mitral (bicuspid) valve",
+      "Pulmonary valve",
+      "Aortic valve"
+    ],
+    "correctIndex": 1,
+    "explanation": "The mitral (bicuspid) valve has two cusps and prevents oxygenated blood from flowing backward into the left atrium during ventricular systole."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which dome-shaped sheet of muscle below the lungs contracts and flattens during inhalation?",
+    "options": [
+      "Sternocleidomastoid",
+      "Trapezius",
+      "Diaphragm",
+      "Rectus abdominis"
+    ],
+    "correctIndex": 2,
+    "explanation": "Contraction of the diaphragm increases thoracic cavity volume, lowering intrathoracic pressure so air rushes into the lungs."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which flap of cartilage prevents food and liquid from entering the trachea during swallowing?",
+    "options": [
+      "Epiglottis",
+      "Uvula",
+      "Larynx",
+      "Pharynx"
+    ],
+    "correctIndex": 0,
+    "explanation": "During swallowing, the epiglottis folds over the glottis to direct food into the esophagus instead of the airway."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "What are the tiny air sacs in the lungs where oxygen and carbon dioxide are exchanged with capillaries?",
+    "options": [
+      "Bronchi",
+      "Pleura",
+      "Tracheids",
+      "Alveoli"
+    ],
+    "correctIndex": 3,
+    "explanation": "Alveoli provide an enormous thin-walled surface area (~70 m²) tightly wrapped in capillaries for rapid gas diffusion."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which blood vessel carries deoxygenated blood from the right ventricle of the heart to the lungs?",
+    "options": [
+      "Aorta",
+      "Pulmonary artery",
+      "Superior vena cava",
+      "Coronary vein"
+    ],
+    "correctIndex": 1,
+    "explanation": "The pulmonary artery is the sole artery in adults (aside from umbilical arteries in fetuses) that carries deoxygenated blood away from the heart."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which fibrous connective tissue connects a skeletal muscle to a bone?",
+    "options": [
+      "Ligament",
+      "Cartilage",
+      "Tendon",
+      "Fascia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tendons transmit pulling forces from muscles to bones, whereas ligaments connect bone to bone across joints."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which mineral forms the central oxygen-binding atom inside each heme group of hemoglobin?",
+    "options": [
+      "Iron",
+      "Calcium",
+      "Magnesium",
+      "Zinc"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each hemoglobin molecule has four heme groups, each holding a ferrous iron (Fe2+) ion capable of reversibly binding one oxygen molecule."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "What is the main function of the large intestine (colon) during digestion?",
+    "options": [
+      "Secretion of bile salts",
+      "Absorption of amino acids",
+      "Chemical digestion of starch",
+      "Absorption of water and electrolytes"
+    ],
+    "correctIndex": 3,
+    "explanation": "The colon reabsorbs water and mineral salts from undigested chyme, consolidating waste into feces while gut flora synthesize small amounts of vitamin K."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which bone is commonly known as the kneecap?",
+    "options": [
+      "Tibia",
+      "Patella",
+      "Fibula",
+      "Clavicle"
+    ],
+    "correctIndex": 1,
+    "explanation": "The patella is a triangular sesamoid bone embedded in the quadriceps tendon that protects the knee joint and increases mechanical leverage."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which hormone secreted by the pineal gland helps regulate the sleep-wake circadian rhythm?",
+    "options": [
+      "Melatonin",
+      "Thyroxine",
+      "Cortisol",
+      "Aldosterone"
+    ],
+    "correctIndex": 0,
+    "explanation": "Melatonin secretion increases in darkness to signal sleep onset and declines with bright morning light."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which digestive enzyme secreted in the stomach initiates the breakdown of proteins into peptides?",
+    "options": [
+      "Amylase",
+      "Lipase",
+      "Pepsin",
+      "Sucrase"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chief cells release inactive pepsinogen, which stomach HCl converts into active pepsin that functions best at acidic pH (~1.5-2.0)."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which region of the human brain regulates body temperature, hunger, thirst, and links the nervous and endocrine systems?",
+    "options": [
+      "Thalamus",
+      "Hypothalamus",
+      "Hippocampus",
+      "Amygdala"
+    ],
+    "correctIndex": 1,
+    "explanation": "The hypothalamus maintains homeostasis and controls the pituitary gland via releasing and inhibiting hormones."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which bone-forming cells synthesize and mineralize new bone matrix?",
+    "options": [
+      "Osteoclasts",
+      "Chondrocytes",
+      "Mast cells",
+      "Osteoblasts"
+    ],
+    "correctIndex": 3,
+    "explanation": "Osteoblasts lay down collagenous osteoid and promote mineralization, whereas osteoclasts resorb existing bone tissue."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which lipid-protein substance secreted by Type II alveolar cells reduces surface tension to prevent lung collapse?",
+    "options": [
+      "Hemocyanin",
+      "Myoglobin",
+      "Mucin",
+      "Pulmonary surfactant"
+    ],
+    "correctIndex": 3,
+    "explanation": "Surfactant lowers surface tension inside alveoli, making lung expansion easier and keeping small air sacs from collapsing during exhalation."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which cranial nerve provides major parasympathetic control over the heart, lungs, and digestive tract?",
+    "options": [
+      "Optic nerve (II)",
+      "Trigeminal nerve (V)",
+      "Vagus nerve (X)",
+      "Hypoglossal nerve (XII)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The vagus nerve (cranial nerve X) is the longest cranial nerve and carries extensive parasympathetic fibers to thoracic and abdominal organs."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which endocrine gland secretes calcitonin to help lower high blood calcium levels?",
+    "options": [
+      "Adrenal cortex",
+      "Thyroid gland",
+      "Pineal gland",
+      "Thymus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Parafollicular (C) cells of the thyroid gland release calcitonin, opposing parathyroid hormone (PTH) by inhibiting bone resorption."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which major vein carries nutrient-rich blood directly from the digestive tract to the liver for processing?",
+    "options": [
+      "Inferior vena cava",
+      "Renal vein",
+      "Hepatic portal vein",
+      "Subclavian vein"
+    ],
+    "correctIndex": 2,
+    "explanation": "The hepatic portal vein routes absorbed sugars, amino acids, and toxins straight from intestinal capillaries to liver sinusoids."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which photoreceptor cells in the human retina are specialized for color vision and bright light?",
+    "options": [
+      "Rods",
+      "Bipolar cells",
+      "Ganglion cells",
+      "Cones"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cones (red, green, and blue-sensitive) are densely concentrated in the fovea centralis and provide sharp color acuity in daylight."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which hormone released from the posterior pituitary increases water reabsorption in the kidney collecting ducts?",
+    "options": [
+      "Antidiuretic hormone (ADH)",
+      "Prolactin",
+      "Melatonin",
+      "Glucagon"
+    ],
+    "correctIndex": 0,
+    "explanation": "ADH (vasopressin), synthesized in the hypothalamus, inserts aquaporin-2 channels into collecting duct membranes to conserve water."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which part of the inner ear contains the spiral organ of Corti responsible for hearing?",
+    "options": [
+      "Semicircular canals",
+      "Cochlea",
+      "Vestibule",
+      "Eustachian tube"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fluid vibrations in the snail-shaped cochlea deflect hair cells in the organ of Corti, converting sound waves into neural impulses."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which thick band of nerve fibers connects the left and right cerebral hemispheres to allow interhemispheric communication?",
+    "options": [
+      "Pons",
+      "Corpus callosum",
+      "Hippocampus",
+      "Cerebellar peduncle"
+    ],
+    "correctIndex": 1,
+    "explanation": "The corpus callosum is a thick band of over 200 million myelinated axons enabling rapid communication between the two brain hemispheres."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which part of the nephron establishes the medullary osmotic gradient using the countercurrent multiplier mechanism?",
+    "options": [
+      "Proximal convoluted tubule",
+      "Bowman's capsule",
+      "Loop of Henle",
+      "Distal convoluted tubule"
+    ],
+    "correctIndex": 2,
+    "explanation": "The descending limb is permeable to water while the thick ascending limb actively pumps out NaCl, concentrating the renal medulla."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which glial cells produce the insulating myelin sheath around axons in the central nervous system (CNS)?",
+    "options": [
+      "Oligodendrocytes",
+      "Schwann cells",
+      "Astrocytes",
+      "Microglia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oligodendrocytes myelinate multiple CNS axons simultaneously, whereas Schwann cells myelinate individual axons in the peripheral nervous system."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "What physiological phenomenon shifts the oxygen-hemoglobin dissociation curve to the right when blood CO2 rises or pH drops?",
+    "options": [
+      "Haldane effect",
+      "Starling's law",
+      "Venturi effect",
+      "Bohr effect"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Bohr effect lowers hemoglobin's affinity for oxygen in metabolically active tissues, promoting efficient oxygen unloading."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which cells in the gastric glands secrete hydrochloric acid and intrinsic factor?",
+    "options": [
+      "Chief cells",
+      "Parietal cells",
+      "Goblet cells",
+      "G cells"
+    ],
+    "correctIndex": 1,
+    "explanation": "Parietal (oxyntic) cells release HCl to activate pepsinogen and intrinsic factor required for intestinal absorption of vitamin B12."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which adrenal cortex hormone raises blood pressure by stimulating sodium reabsorption and potassium excretion in the kidneys?",
+    "options": [
+      "Calcitriol",
+      "Epinephrine",
+      "Oxytocin",
+      "Aldosterone"
+    ],
+    "correctIndex": 3,
+    "explanation": "Aldosterone is a mineralocorticoid regulated by the renin-angiotensin system that increases renal Na+ and water retention."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which first cervical vertebra directly supports the skull and allows nodding ('yes') movement?",
+    "options": [
+      "Axis (C2)",
+      "Atlas (C1)",
+      "Sacrum",
+      "Sternum"
+    ],
+    "correctIndex": 1,
+    "explanation": "The ring-shaped atlas (C1) articulates with the occipital condyles of the skull, enabling flexion and extension of the head."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which neurotransmitter is primarily depleted in the substantia nigra in Parkinson's disease?",
+    "options": [
+      "Acetylcholine",
+      "GABA",
+      "Dopamine",
+      "Glycine"
+    ],
+    "correctIndex": 2,
+    "explanation": "Loss of dopamine-producing neurons in the substantia nigra disrupts basal ganglia motor circuits, causing tremor, rigidity, and bradykinesia."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which region inside the sarcomere contains ONLY thin actin filaments and shortens during muscle contraction?",
+    "options": [
+      "A band",
+      "M line",
+      "Z disc",
+      "I band"
+    ],
+    "correctIndex": 3,
+    "explanation": "According to the sliding filament model, the A band remains constant in length while the I band and H zone narrow during contraction."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which human blood group is known as the 'universal recipient' for red blood cell transfusions?",
+    "options": [
+      "AB positive",
+      "O negative",
+      "A positive",
+      "B negative"
+    ],
+    "correctIndex": 0,
+    "explanation": "Individuals with AB+ blood lack anti-A, anti-B, and anti-Rh antibodies in their plasma, allowing them to receive red cells of any ABO/Rh type."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Approximately what percentage of human whole blood volume consists of liquid plasma?",
+    "options": [
+      "25%",
+      "55%",
+      "75%",
+      "90%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Plasma makes up roughly 55% of blood volume, with erythrocytes, leukocytes, and platelets accounting for the remaining ~45%."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which blood fragments play the primary role in forming a plug to stop bleeding at an injury site?",
+    "options": [
+      "Erythrocytes",
+      "Lymphocytes",
+      "Platelets",
+      "Monocytes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Platelets (thrombocytes) aggregate at damaged blood vessels and release clotting signals that initiate the fibrin mesh."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which organ serves as the primary site where T lymphocytes mature?",
+    "options": [
+      "Spleen",
+      "Bone marrow",
+      "Liver",
+      "Thymus"
+    ],
+    "correctIndex": 3,
+    "explanation": "T-cell precursors originate in bone marrow and migrate to the thymus, where they mature and undergo selection for self-tolerance."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which organ is commonly called the 'graveyard of red blood cells' because it filters out aged erythrocytes?",
+    "options": [
+      "Spleen",
+      "Pancreas",
+      "Kidney",
+      "Gallbladder"
+    ],
+    "correctIndex": 0,
+    "explanation": "Macrophages in the red pulp of the spleen engulf worn-out red blood cells and recycle their iron and amino acids."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which type of white blood cell is the most abundant in normal human blood?",
+    "options": [
+      "Basophil",
+      "Eosinophil",
+      "Neutrophil",
+      "Monocyte"
+    ],
+    "correctIndex": 2,
+    "explanation": "Neutrophils constitute roughly 55-70% of circulating leukocytes and act as rapid first responders that phagocytose bacteria."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Who discovered the ABO blood group system in 1900?",
+    "options": [
+      "Karl Landsteiner",
+      "Louis Pasteur",
+      "Robert Koch",
+      "William Harvey"
+    ],
+    "correctIndex": 0,
+    "explanation": "Karl Landsteiner identified blood agglutination patterns separating A, B, and O (later AB) blood groups, earning the 1930 Nobel Prize."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which antibody class (immunoglobulin) is the only one able to cross the human placenta to protect the fetus?",
+    "options": [
+      "IgA",
+      "IgG",
+      "IgE",
+      "IgM"
+    ],
+    "correctIndex": 1,
+    "explanation": "IgG is the most abundant antibody in serum and crosses the placenta via FcRn receptors, providing natural passive immunity to newborns."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which class of antibodies is predominant in saliva, tears, mucosal secretions, and breast milk?",
+    "options": [
+      "IgD",
+      "IgE",
+      "IgG",
+      "IgA"
+    ],
+    "correctIndex": 3,
+    "explanation": "Secretory IgA forms dimers that neutralize pathogens at mucosal surfaces such as the gut, respiratory tract, and mammary secretions."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which scientist developed the oral polio vaccine (OPV) using live attenuated poliovirus?",
+    "options": [
+      "Albert Sabin",
+      "Jonas Salk",
+      "Edward Jenner",
+      "Maurice Hilleman"
+    ],
+    "correctIndex": 0,
+    "explanation": "Albert Sabin introduced the live attenuated oral polio vaccine in the early 1960s, inducing both systemic and gut mucosal immunity."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which soluble plasma protein is converted into insoluble fibrin strands during blood clotting?",
+    "options": [
+      "Albumin",
+      "Globulin",
+      "Fibrinogen",
+      "Transferrin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thrombin cleaves soluble fibrinogen into fibrin monomers that polymerize into a stabilizing mesh trapping blood cells."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which white blood cells release histamine and heparin during allergic reactions and inflammation?",
+    "options": [
+      "Neutrophils",
+      "Basophils",
+      "Natural killer cells",
+      "Memory B cells"
+    ],
+    "correctIndex": 1,
+    "explanation": "Basophils (and tissue-resident mast cells) bind IgE and degranulate upon allergen exposure, releasing histamine that dilates blood vessels."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which vaccine provides protection against severe forms of tuberculosis, especially in children?",
+    "options": [
+      "MMR",
+      "IPV",
+      "DPT",
+      "BCG"
+    ],
+    "correctIndex": 3,
+    "explanation": "BCG (Bacille Calmette-Guérin) contains an attenuated strain of Mycobacterium bovis used globally to reduce severe pediatric tuberculosis."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "What type of immunity is acquired when a newborn receives maternal antibodies through breast milk?",
+    "options": [
+      "Natural passive immunity",
+      "Natural active immunity",
+      "Artificial active immunity",
+      "Artificial passive immunity"
+    ],
+    "correctIndex": 0,
+    "explanation": "Passive immunity supplies pre-formed antibodies without stimulating the recipient's own immune memory; breast milk provides it naturally."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which protein secreted by virus-infected cells warns neighboring cells to heighten their antiviral defenses?",
+    "options": [
+      "Histamine",
+      "Insulin",
+      "Interferon",
+      "Renin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Type I interferons (alpha and beta) trigger antiviral gene expression in nearby cells, slowing viral replication."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which immunoglobulin exists primarily as a pentamer in blood and is the first antibody produced during a primary immune response?",
+    "options": [
+      "IgE",
+      "IgM",
+      "IgG",
+      "IgD"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pentameric IgM has ten antigen-binding sites, making it exceptionally effective at agglutinating pathogens and activating complement early."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which specific surface glycoprotein serves as the primary receptor targeted by HIV on human helper T cells?",
+    "options": [
+      "CD4",
+      "CD8",
+      "MHC Class I",
+      "TCR-beta"
+    ],
+    "correctIndex": 0,
+    "explanation": "HIV envelope protein gp120 binds CD4 along with a chemokine co-receptor (CCR5 or CXCR4) to enter helper T lymphocytes and macrophages."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which antibody class triggers type I hypersensitivity reactions (anaphylaxis, hay fever) by binding Fc receptors on mast cells?",
+    "options": [
+      "IgA",
+      "IgG",
+      "IgM",
+      "IgE"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cross-linking of allergen-specific IgE on mast cells causes rapid degranulation of histamine, leukotrienes, and prostaglandins."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which molecules present endogenous (intracellular) peptide antigens to CD8+ cytotoxic T lymphocytes?",
+    "options": [
+      "MHC Class II",
+      "MHC Class I",
+      "Toll-like receptors",
+      "Complement C3b"
+    ],
+    "correctIndex": 1,
+    "explanation": "MHC Class I is expressed on almost all nucleated cells, allowing CD8+ T cells to detect and kill virus-infected or cancerous cells."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which condition occurs when an Rh-negative mother develops anti-Rh IgG antibodies against an Rh-positive fetus in a subsequent pregnancy?",
+    "options": [
+      "Sickle cell crisis",
+      "Thalassemia major",
+      "Erythroblastosis fetalis",
+      "Polycythemia vera"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hemolytic disease of the newborn (erythroblastosis fetalis) is prevented by administering anti-D immunoglobulin (RhoGAM) to the mother."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "In mRNA vaccines against SARS-CoV-2, what vehicle protects the fragile mRNA and facilitates its entry into host cells?",
+    "options": [
+      "Metal chelators",
+      "Bacterial plasmids",
+      "Polysaccharide capsules",
+      "Lipid nanoparticles"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lipid nanoparticles encapsulate the modified mRNA, preventing enzymatic degradation and enabling fusion with host cell membranes."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which component is inactivated in a toxoid vaccine such as the diphtheria or tetanus shot?",
+    "options": [
+      "Bacterial cell wall",
+      "Viral RNA genome",
+      "Endospore coat",
+      "Bacterial exotoxin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Toxoids are chemically detoxified bacterial toxins (like tetanus toxin) that elicit neutralizing antibody immunity without causing disease."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which disease is caused by the bacterium Vibrio cholerae, usually spread via contaminated drinking water?",
+    "options": [
+      "Cholera",
+      "Measles",
+      "Malaria",
+      "Rabies"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vibrio cholerae releases a toxin in the small intestine causing severe watery diarrhea and rapid dehydration."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which species of mosquito transmits dengue fever, Zika virus, and chikungunya?",
+    "options": [
+      "Female Anopheles",
+      "Aedes aegypti",
+      "Culex pipiens",
+      "Mansonia"
+    ],
+    "correctIndex": 1,
+    "explanation": "Aedes aegypti is a daytime-biting mosquito recognizable by white markings on its legs that vectors several major arboviruses."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which group contains ONLY fat-soluble vitamins?",
+    "options": [
+      "A, B1, C, D",
+      "B6, B12, C, K",
+      "A, D, E, K",
+      "B1, B2, D, E"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vitamins A, D, E, and K dissolve in dietary lipids and can be stored in the liver and adipose tissue; B-complex and C are water-soluble."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Deficiency of Vitamin D in growing children causes which bone-softening skeletal disorder?",
+    "options": [
+      "Scurvy",
+      "Beriberi",
+      "Pellagra",
+      "Rickets"
+    ],
+    "correctIndex": 3,
+    "explanation": "Insufficient Vitamin D impairs intestinal calcium and phosphate absorption, leading to weakened, bowed bones (rickets) in children."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which mineral deficiency is the most common global nutritional cause of anemia?",
+    "options": [
+      "Iron",
+      "Sodium",
+      "Potassium",
+      "Magnesium"
+    ],
+    "correctIndex": 0,
+    "explanation": "Iron deficiency limits hemoglobin synthesis, causing microcytic, hypochromic anemia characterized by fatigue and pallor."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which viral disease is classically transmitted to humans through the saliva of an infected dog bite?",
+    "options": [
+      "Typhoid",
+      "Tetanus",
+      "Rabies",
+      "Leprosy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rabies is caused by a lyssavirus that travels along peripheral nerves to the brain; it is nearly always fatal once symptoms appear."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which severe childhood malnutrition condition is primarily caused by protein deficiency despite adequate calories, leading to edema?",
+    "options": [
+      "Goiter",
+      "Kwashiorkor",
+      "Cretinism",
+      "Scurvy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kwashiorkor typically presents with low plasma albumin, resulting in fluid retention (abdominal edema), fatty liver, and discolored hair."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which bacterial infection causes typhoid fever?",
+    "options": [
+      "Bacillus anthracis",
+      "Yersinia pestis",
+      "Clostridium botulinum",
+      "Salmonella Typhi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Salmonella enterica serovar Typhi spreads via the fecal-oral route and causes sustained high fever, abdominal pain, and headache."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which insect vector transmits the bacterium responsible for bubonic plague?",
+    "options": [
+      "Rat flea",
+      "Tsetse fly",
+      "Sandfly",
+      "Housefly"
+    ],
+    "correctIndex": 0,
+    "explanation": "Yersinia pestis is transmitted from infected rodents to humans primarily through the bite of the Oriental rat flea (Xenopsylla cheopis)."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Deficiency of Vitamin B9 (folic acid) during early pregnancy significantly increases the risk of:",
+    "options": [
+      "Night blindness",
+      "Neural tube defects",
+      "Kidney stones",
+      "Goiter"
+    ],
+    "correctIndex": 1,
+    "explanation": "Folate is essential for DNA synthesis during rapid embryonic cell division; deficiency increases risks such as spina bifida and anencephaly."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which protozoan parasite causes African sleeping sickness, transmitted by the tsetse fly?",
+    "options": [
+      "Plasmodium vivax",
+      "Entamoeba histolytica",
+      "Trypanosoma brucei",
+      "Leishmania donovani"
+    ],
+    "correctIndex": 2,
+    "explanation": "Trypanosoma brucei enters the bloodstream via Glossina (tsetse fly) bites and eventually invades the central nervous system."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which vitamin serves as a major lipid-soluble antioxidant protecting cell membranes from free-radical damage?",
+    "options": [
+      "Vitamin B2",
+      "Vitamin B6",
+      "Vitamin K",
+      "Vitamin E"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vitamin E (tocopherol) prevents lipid peroxidation of polyunsaturated fatty acids in cell membranes."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which vector spreads visceral leishmaniasis (kala-azar) caused by Leishmania donovani?",
+    "options": [
+      "Sandfly",
+      "Tsetse fly",
+      "Blackfly",
+      "Deer tick"
+    ],
+    "correctIndex": 0,
+    "explanation": "Female phlebotomine sandflies transmit Leishmania parasites, causing prolonged fever, weight loss, and enlarged spleen and liver."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Deficiency of Vitamin B2 (riboflavin) causes painful cracks at the corners of the mouth known as:",
+    "options": [
+      "Rickets",
+      "Osteomalacia",
+      "Cheilosis (angular stomatitis)",
+      "Macrocytic anemia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Riboflavin forms coenzymes FAD and FMN; deficiency causes cheilosis, magenta-colored tongue (glossitis), and seborrheic dermatitis."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which bacterium causes leprosy (Hansen's disease), primarily affecting skin and peripheral nerves?",
+    "options": [
+      "Mycobacterium leprae",
+      "Treponema pallidum",
+      "Corynebacterium diphtheriae",
+      "Bordetella pertussis"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mycobacterium leprae is a slow-growing acid-fast bacterium related to the tuberculosis pathogen, causing sensory loss and skin lesions."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which nematode worm causes lymphatic filariasis (elephantiasis), transmitted by Culex mosquitoes?",
+    "options": [
+      "Ascaris lumbricoides",
+      "Wuchereria bancrofti",
+      "Ancylostoma duodenale",
+      "Taenia solium"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adult Wuchereria bancrofti worms block lymphatic vessels, leading to chronic severe swelling (lymphedema) of limbs."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "What color do Gram-negative bacteria appear after completing the standard Gram staining procedure?",
+    "options": [
+      "Dark purple",
+      "Green",
+      "Yellow",
+      "Pink or red"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gram-negative bacteria have a thin peptidoglycan layer and lose crystal violet during decolorization, taking up the pink safranin counterstain."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Excessive fluoride intake over long periods primarily causes which condition affecting teeth and bones?",
+    "options": [
+      "Goiter",
+      "Dental and skeletal fluorosis",
+      "Wilson's disease",
+      "Pellagra"
+    ],
+    "correctIndex": 1,
+    "explanation": "While trace fluoride prevents cavities, excess levels cause mottled tooth enamel and brittle, stiff skeletal deposits."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which infectious agents cause Creutzfeldt-Jakob disease and bovine spongiform encephalopathy without containing DNA or RNA?",
+    "options": [
+      "Viroids",
+      "Bacteriophages",
+      "Prions",
+      "Mycoplasmas"
+    ],
+    "correctIndex": 2,
+    "explanation": "Prions are misfolded proteins (PrPSc) that template normal cellular prion proteins into abnormal aggregates, causing neurodegenerative spongiform lesions."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which autoimmune condition destroys gastric parietal cells, preventing intrinsic factor production and causing pernicious anemia?",
+    "options": [
+      "Lack of vitamin B12 absorption",
+      "Copper toxicity",
+      "Thiamine deficiency",
+      "Excess iron storage"
+    ],
+    "correctIndex": 0,
+    "explanation": "Without intrinsic factor, dietary vitamin B12 cannot be absorbed in the terminal ileum, producing megaloblastic anemia and nerve damage."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which enzyme carried by retroviruses such as HIV synthesizes complementary DNA from an RNA genome?",
+    "options": [
+      "RNA polymerase II",
+      "DNA helicase",
+      "Topoisomerase",
+      "Reverse transcriptase"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reverse transcriptase copies the single-stranded viral RNA into double-stranded DNA, which integrase then inserts into the host genome."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which hepatitis virus is uniquely a partially double-stranded DNA virus rather than an RNA virus?",
+    "options": [
+      "Hepatitis A",
+      "Hepatitis B",
+      "Hepatitis C",
+      "Hepatitis E"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hepatitis B virus (HBV) belongs to the Hepadnaviridae family and carries a small circular, partially double-stranded DNA genome."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Wilson's disease is an inherited disorder characterized by toxic accumulation of which metal in the liver and brain?",
+    "options": [
+      "Zinc",
+      "Lead",
+      "Copper",
+      "Arsenic"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mutations in the ATP7B transporter prevent biliary copper excretion, causing hepatic failure and Kayser-Fleischer rings in the cornea."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which tetanus-causing bacterium forms highly resistant terminal endospores resembling drumsticks?",
+    "options": [
+      "Clostridium tetani",
+      "Vibrio cholerae",
+      "Klebsiella pneumoniae",
+      "Haemophilus influenzae"
+    ],
+    "correctIndex": 0,
+    "explanation": "Clostridium tetani spores survive in soil and enter deep puncture wounds, releasing tetanospasmin toxin that blocks inhibitory neurotransmitters."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which bacterium causes syphilis, classically presenting as a painless chancre in its primary stage?",
+    "options": [
+      "Neisseria gonorrhoeae",
+      "Treponema pallidum",
+      "Chlamydia trachomatis",
+      "Rickettsia prowazekii"
+    ],
+    "correctIndex": 1,
+    "explanation": "Treponema pallidum is a slender, tightly coiled spirochete transmitted primarily through sexual contact or vertically during pregnancy."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which vascular plant tissue transports dissolved sugars (sucrose) from leaves to roots and fruits?",
+    "options": [
+      "Phloem",
+      "Xylem",
+      "Sclerenchyma",
+      "Cortex"
+    ],
+    "correctIndex": 0,
+    "explanation": "Phloem sieve-tube elements and companion cells carry photosynthates bidirectionally from sources to sinks (translocation)."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which plant hormone promotes stem elongation, breaks seed dormancy, and stimulates bolting?",
+    "options": [
+      "Abscisic acid",
+      "Gibberellin",
+      "Ethylene",
+      "Salicylic acid"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gibberellins promote internode elongation and activate alpha-amylase in germinating cereal seeds to mobilize stored starch."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "What term describes the loss of water vapor from aerial parts of a plant, mainly through stomata?",
+    "options": [
+      "Guttation",
+      "Translocation",
+      "Transpiration",
+      "Imbibition"
+    ],
+    "correctIndex": 2,
+    "explanation": "Transpiration cools plant leaves and generates the negative pressure (tension) that pulls water and minerals upward through xylem."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which plant hormone is known as the 'stress hormone' because it closes stomata during drought and maintains seed dormancy?",
+    "options": [
+      "Cytokinin",
+      "Auxin",
+      "Gibberellin",
+      "Abscisic acid (ABA)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Abscisic acid inhibits growth and triggers rapid potassium efflux from guard cells, closing stomata to reduce water loss."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which three elements form the primary macronutrients (N-P-K) in most agricultural fertilizers?",
+    "options": [
+      "Nitrogen, Phosphorus, Potassium",
+      "Nitrogen, Platinum, Calcium",
+      "Neon, Phosphorus, Krypton",
+      "Nickel, Potassium, Carbon"
+    ],
+    "correctIndex": 0,
+    "explanation": "Plants require nitrogen for proteins/chlorophyll, phosphorus for ATP/nucleic acids, and potassium for enzyme activation and stomatal control."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which plant hormone primarily stimulates cell division (cytokinesis) and delays leaf senescence?",
+    "options": [
+      "Abscisic acid",
+      "Cytokinin",
+      "Ethylene",
+      "Auxin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cytokinins are synthesized mostly in root tips and promote shoot branching while keeping leaves green longer."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "What is pollination carried out by wind called?",
+    "options": [
+      "Entomophily",
+      "Ornithophily",
+      "Anemophily",
+      "Hydrophily"
+    ],
+    "correctIndex": 2,
+    "explanation": "Anemophilous plants like grasses and pines produce abundant lightweight, dry pollen grains dispersed by air currents."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "In which sub-organelle membrane structures do the light-dependent reactions of photosynthesis occur?",
+    "options": [
+      "Mitochondrial cristae",
+      "Chloroplast stroma",
+      "Cell wall",
+      "Thylakoid membranes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Photosystems I and II, electron transport chains, and ATP synthase are embedded in the thylakoid membranes stacked into grana."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which is the most abundant protein on Earth, responsible for fixing CO2 during the Calvin cycle?",
+    "options": [
+      "RuBisCO",
+      "PEP carboxylase",
+      "Collagen",
+      "Actin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ribulose-1,5-bisphosphate carboxylase/oxygenase (RuBisCO) catalyzes carbon fixation in C3 plants, though it also binds oxygen in photorespiration."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which directional growth response causes tendrils of climbing plants to coil around solid supports upon touch?",
+    "options": [
+      "Phototropism",
+      "Gravitropism",
+      "Thigmotropism",
+      "Hydrotropism"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thigmotropism occurs when differential growth rates on opposite sides of a tendril cause it to wrap securely around a contact surface."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which living plant tissue provides flexible mechanical support to growing stems and leaf petioles?",
+    "options": [
+      "Sclerenchyma",
+      "Collenchyma",
+      "Xylem vessels",
+      "Cork"
+    ],
+    "correctIndex": 1,
+    "explanation": "Collenchyma cells remain alive at maturity and feature unevenly thickened pectin-rich cell walls enabling bending without snapping."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which exudation of liquid water droplets occurs along leaf margins through specialized pores called hydathodes?",
+    "options": [
+      "Transpiration",
+      "Imbibition",
+      "Plasmolysis",
+      "Guttation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Guttation occurs mostly at night or in humid conditions when root pressure pushes xylem sap out through hydathodes."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which lateral meristem produces secondary xylem (wood) and secondary phloem, forming annual growth rings in temperate trees?",
+    "options": [
+      "Vascular cambium",
+      "Apical meristem",
+      "Intercalary meristem",
+      "Epidermis"
+    ],
+    "correctIndex": 0,
+    "explanation": "Seasonal variation in vascular cambium activity produces wider springwood vessels and narrower latewood cells, visible as annual rings."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which ion enters guard cells in large quantities to trigger stomatal opening?",
+    "options": [
+      "Calcium (Ca2+)",
+      "Sodium (Na+)",
+      "Potassium (K+)",
+      "Magnesium (Mg2+)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Active uptake of K+ ions lowers water potential inside guard cells, drawing water in by osmosis so they swell and bow apart."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "What is the waxy barrier in the root endodermis that forces water and minerals to cross a plasma membrane before entering the xylem?",
+    "options": [
+      "Casparian strip",
+      "Cuticle",
+      "Lenticel",
+      "Pith"
+    ],
+    "correctIndex": 0,
+    "explanation": "The suberin-rich Casparian strip blocks apoplastic flow, allowing the endodermis to selectively regulate which minerals enter the stele."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which cold-treatment requirement enables winter cereals and biennials to initiate flowering in the following spring?",
+    "options": [
+      "Etiolation",
+      "Vernalization",
+      "Scarification",
+      "Stratification"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vernalization prevents premature flowering before winter by requiring prolonged exposure to low temperatures to epigenetically unlock flowering genes."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "In angiosperms (flowering plants), what is the ploidy of the endosperm formed after double fertilization?",
+    "options": [
+      "Haploid (n)",
+      "Diploid (2n)",
+      "Tetraploid (4n)",
+      "Triploid (3n)"
+    ],
+    "correctIndex": 3,
+    "explanation": "One sperm fuses with the egg to form the diploid zygote (2n), while the second fuses with two polar nuclei to form the nutritive triploid endosperm (3n)."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which specialized leaf anatomy featuring prominent bundle-sheath cells packed with chloroplasts is characteristic of C4 plants like maize and sugarcane?",
+    "options": [
+      "Kranz anatomy",
+      "Sunken stomata",
+      "Aerenchyma",
+      "Bulliform arrangement"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kranz ('wreath') anatomy spatially separates initial carbon fixation in mesophyll cells from the Calvin cycle in bundle-sheath cells to minimize photorespiration."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which enzyme catalyzes the initial fixation of CO2 into oxaloacetate (a 4-carbon compound) in both C4 and CAM plants?",
+    "options": [
+      "RuBisCO",
+      "PEP carboxylase",
+      "Carbonic anhydrase",
+      "NADP+ reductase"
+    ],
+    "correctIndex": 1,
+    "explanation": "Phosphoenolpyruvate (PEP) carboxylase has high affinity for bicarbonate and zero affinity for oxygen, eliminating wasteful oxygenation."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "How do CAM plants such as cacti and pineapples conserve water in arid environments?",
+    "options": [
+      "They lack chloroplasts in leaves",
+      "They open stomata only in hot afternoons",
+      "They open stomata at night to fix CO2 into malic acid",
+      "They rely entirely on fermentation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Crassulacean Acid Metabolism (CAM) temporally separates carbon capture at night from daytime light-dependent sugar synthesis."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which molecule is split during photolysis at Photosystem II to supply electrons and release oxygen gas?",
+    "options": [
+      "Carbon dioxide",
+      "ATP",
+      "Glucose",
+      "Water"
+    ],
+    "correctIndex": 3,
+    "explanation": "Light energy drives the oxygen-evolving complex of PSII to split H2O into electrons, protons (H+), and molecular O2."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which hypothesis proposed by Ernst Münch explains long-distance transport of sucrose in phloem from sources to sinks?",
+    "options": [
+      "Vital force theory",
+      "Cohesion-tension theory",
+      "Root pressure theory",
+      "Pressure-flow (mass flow) hypothesis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Active sugar loading at the source draws water in osmotically, creating high turgor pressure that drives sap toward lower-pressure sinks."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which photoreceptor pigment governs photoperiodism and seed germination by interconverting between Pr (red-absorbing) and Pfr (far-red-absorbing) forms?",
+    "options": [
+      "Cryptochrome",
+      "Phytochrome",
+      "Carotene",
+      "Anthocyanin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Red light converts inactive Pr into biologically active Pfr, while far-red light or darkness reverses Pfr back to Pr."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which accessory pigment directly transfers absorbed light energy to chlorophyll a while protecting photosystems from excess light damage?",
+    "options": [
+      "Leghemoglobin",
+      "Phycoerythrin",
+      "Carotenoids",
+      "Melanin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Carotenoids broaden the absorbed spectrum and dissipate excess excitation energy via non-photochemical quenching (photoprotection)."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which product is generated alongside ATP during cyclic photophosphorylation around Photosystem I?",
+    "options": [
+      "Oxygen",
+      "NADPH",
+      "Glucose",
+      "No oxygen and no NADPH are produced"
+    ],
+    "correctIndex": 3,
+    "explanation": "In cyclic electron flow, excited electrons return from ferredoxin to the cytochrome b6f complex solely to pump protons and synthesize extra ATP."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Who coined the term 'ecosystem' in 1935?",
+    "options": [
+      "Arthur Tansley",
+      "Ernst Haeckel",
+      "Charles Elton",
+      "Eugene Odum"
+    ],
+    "correctIndex": 0,
+    "explanation": "British ecologist Arthur Tansley introduced 'ecosystem' to emphasize the integrated interaction of biotic communities with their abiotic environment."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Approximately what percentage of energy transfers from one trophic level to the next according to Lindeman's law?",
+    "options": [
+      "1%",
+      "10%",
+      "50%",
+      "90%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Roughly 90% of energy is lost as heat or used in metabolism at each trophic step, leaving only about 10% for the next level."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which ecological pyramid is ALWAYS upright in every healthy ecosystem?",
+    "options": [
+      "Pyramid of biomass",
+      "Pyramid of numbers",
+      "Pyramid of energy",
+      "Pyramid of size"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because energy is inevitably dissipated as heat at each transfer (Second Law of Thermodynamics), energy always decreases going up trophic levels."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which term describes a close biological relationship in which one species benefits and the other is unaffected?",
+    "options": [
+      "Mutualism",
+      "Parasitism",
+      "Predation",
+      "Commensalism"
+    ],
+    "correctIndex": 3,
+    "explanation": "In commensalism (+/0), such as epiphytic orchids growing on tree bark, one organism gains advantage without harming or helping the host."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which international convention specifically promotes the conservation and wise use of wetlands?",
+    "options": [
+      "Ramsar Convention",
+      "Basel Convention",
+      "Stockholm Convention",
+      "Minamata Convention"
+    ],
+    "correctIndex": 0,
+    "explanation": "Signed in Ramsar, Iran in 1971, the treaty designates Wetlands of International Importance to protect biodiversity and ecosystem services."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "What is the transitional zone between two distinct ecosystems, such as a forest and a grassland, called?",
+    "options": [
+      "Biome",
+      "Ecotone",
+      "Niche",
+      "Climax"
+    ],
+    "correctIndex": 1,
+    "explanation": "An ecotone often exhibits greater species diversity and density than either adjacent community, a phenomenon termed the edge effect."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which conservation strategy protects endangered species inside their natural habitats, such as national parks and biosphere reserves?",
+    "options": [
+      "Ex-situ conservation",
+      "Cryopreservation",
+      "In-situ conservation",
+      "Tissue culture"
+    ],
+    "correctIndex": 2,
+    "explanation": "In-situ conservation preserves entire ecosystems and evolutionary processes where species naturally live, unlike zoos or seed banks (ex-situ)."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "What does a high Biochemical Oxygen Demand (BOD) in a river indicate?",
+    "options": [
+      "Very clean, oxygen-rich water",
+      "High heavy-metal sterility",
+      "Extremely low temperature",
+      "High level of organic pollution"
+    ],
+    "correctIndex": 3,
+    "explanation": "Microorganisms consume large amounts of dissolved oxygen while decomposing biodegradable organic waste, signaling heavy organic pollution."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which species exerts a disproportionately large effect on its community structure relative to its abundance (e.g., sea otters in kelp forests)?",
+    "options": [
+      "Keystone species",
+      "Invasive species",
+      "Pioneer species",
+      "Flagship species"
+    ],
+    "correctIndex": 0,
+    "explanation": "Removing a keystone species can trigger trophic cascades and dramatically collapse ecosystem stability."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which international treaty successfully phased out most ozone-depleting substances such as CFCs?",
+    "options": [
+      "Kyoto Protocol",
+      "Montreal Protocol",
+      "Paris Agreement",
+      "Cartagena Protocol"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adopted in 1987, the Montreal Protocol is widely regarded as the most successful global environmental agreement, enabling gradual ozone layer recovery."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which symbiotic association connects fungal hyphae with the roots of most vascular plants, enhancing phosphorus uptake?",
+    "options": [
+      "Lichen",
+      "Root nodule",
+      "Mycorrhiza",
+      "Epiphyte"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mycorrhizal fungi dramatically expand root absorption area for water and minerals (especially phosphorus) in exchange for plant sugars."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Coral bleaching occurs primarily when thermally stressed corals expel their symbiotic:",
+    "options": [
+      "Sea urchins",
+      "Foraminifera",
+      "Krill",
+      "Zooxanthellae"
+    ],
+    "correctIndex": 3,
+    "explanation": "Zooxanthellae are photosynthetic dinoflagellates living inside coral tissues that provide color and most of the coral's energy."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which ecologist coined the concept of 'biodiversity hotspots' for regions with high endemism and severe habitat loss?",
+    "options": [
+      "Norman Myers",
+      "Robert MacArthur",
+      "G. Evelyn Hutchinson",
+      "Rachel Carson"
+    ],
+    "correctIndex": 0,
+    "explanation": "Norman Myers introduced hotspots in 1988; qualifying regions must hold at least 1,500 endemic vascular plants and have lost >=70% of primary habitat."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which type of ecological succession begins on barren rock or fresh lava lacking any pre-existing soil?",
+    "options": [
+      "Secondary succession",
+      "Retrogressive succession",
+      "Primary succession",
+      "Allogenic decline"
+    ],
+    "correctIndex": 2,
+    "explanation": "Primary succession starts from scratch on bare substrates, pioneered by hardy lichens and mosses that slowly break down rock into soil."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "In which aquatic ecosystem is the pyramid of biomass typically inverted?",
+    "options": [
+      "Tropical rainforest",
+      "Open marine ocean",
+      "Temperate grassland",
+      "Boreal taiga"
+    ],
+    "correctIndex": 1,
+    "explanation": "Marine phytoplankton reproduce and turn over so rapidly that their standing biomass at any instant is smaller than that of the zooplankton feeding on them."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which free-floating invasive aquatic weed known as the 'Terror of Bengal' rapidly chokes freshwater ponds?",
+    "options": [
+      "Lantana camara",
+      "Parthenium hysterophorus",
+      "Prosopis juliflora",
+      "Eichhornia crassipes (water hyacinth)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Water hyacinth blocks sunlight and depletes dissolved oxygen beneath dense surface mats, harming fish and native aquatic flora."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which soil bacteria convert toxic ammonia into nitrites (NO2-) during the first step of nitrification?",
+    "options": [
+      "Nitrosomonas",
+      "Nitrobacter",
+      "Pseudomonas",
+      "Rhizobium"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nitrosomonas (and Nitrosococcus) oxidize ammonia to nitrite; Nitrobacter then completes nitrification by oxidizing nitrite to nitrate."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which biological process reduces soil nitrates (NO3-) back into atmospheric nitrogen gas (N2) under anaerobic conditions?",
+    "options": [
+      "Ammonification",
+      "Denitrification",
+      "Nitrogen fixation",
+      "Assimilation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Denitrifying bacteria such as Pseudomonas and Thiobacillus use nitrate as an electron acceptor in waterlogged, oxygen-poor soils."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which ecological principle states that two species competing for the exact same limiting resource cannot coexist indefinitely?",
+    "options": [
+      "Allen's rule",
+      "Bergmann's rule",
+      "Gause's competitive exclusion principle",
+      "Liebig's law"
+    ],
+    "correctIndex": 2,
+    "explanation": "Demonstrated by G. F. Gause with Paramecium, one competitor eventually outcompetes the other unless resource partitioning evolves."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which biogeochemical cycle lacks a significant gaseous atmospheric reservoir and is therefore classified as sedimentary?",
+    "options": [
+      "Carbon cycle",
+      "Nitrogen cycle",
+      "Oxygen cycle",
+      "Phosphorus cycle"
+    ],
+    "correctIndex": 3,
+    "explanation": "Phosphorus cycles primarily between rocks, soil, water, and living organisms via weathering and sedimentation, with minimal atmospheric involvement."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which ecogeographical rule states that warm-blooded animals in colder climates tend to have shorter ears and limbs to conserve heat?",
+    "options": [
+      "Allen's rule",
+      "Gloger's rule",
+      "Cope's rule",
+      "Hardy's rule"
+    ],
+    "correctIndex": 0,
+    "explanation": "Allen's rule minimizes surface-area-to-volume ratio in appendages of cold-climate endotherms, reducing heat loss (e.g., Arctic fox vs. fennec fox)."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "In population ecology, which characteristic typifies an r-selected species compared with a K-selected species?",
+    "options": [
+      "Slow development and high parental care",
+      "Rapid reproduction with many small offspring",
+      "Long lifespan near carrying capacity",
+      "Single offspring per decade"
+    ],
+    "correctIndex": 1,
+    "explanation": "Opportunistic r-selected species (e.g., mice, weeds, many insects) thrive in unstable environments by maximizing intrinsic growth rate (r)."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which interaction occurs when one organism inhibits or destroys another without being affected itself (e.g., Penicillium fungus secreting penicillin)?",
+    "options": [
+      "Protocooperation",
+      "Mutualism",
+      "Amensalism",
+      "Commensalism"
+    ],
+    "correctIndex": 2,
+    "explanation": "Amensalism is a (-/0) ecological interaction, often caused by allelopathy or antibiotic secretion suppressing neighboring microbes or plants."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Who introduced the system of binomial nomenclature for naming organisms using genus and species?",
+    "options": [
+      "Carl Linnaeus",
+      "Charles Darwin",
+      "Gregor Mendel",
+      "Aristotle"
+    ],
+    "correctIndex": 0,
+    "explanation": "Swedish botanist Carl Linnaeus formalized two-part Latin scientific naming in works such as Species Plantarum and Systema Naturae."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which is the largest phylum in the animal kingdom by number of described species?",
+    "options": [
+      "Mollusca",
+      "Arthropoda",
+      "Chordata",
+      "Annelida"
+    ],
+    "correctIndex": 1,
+    "explanation": "Arthropoda (insects, arachnids, crustaceans, myriapods) accounts for over 80% of all known animal species."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which scientist published 'On the Origin of Species' in 1859 proposing evolution by natural selection?",
+    "options": [
+      "Jean-Baptiste Lamarck",
+      "Alfred Wegener",
+      "Charles Darwin",
+      "Thomas Hunt Morgan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Charles Darwin compiled decades of observation—including from the HMS Beagle voyage—to explain descent with modification through natural selection."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which plant group is commonly called the 'amphibians of the plant kingdom' because it needs water for fertilization?",
+    "options": [
+      "Gymnosperms",
+      "Angiosperms",
+      "Pteridophytes",
+      "Bryophytes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bryophytes (mosses, liverworts, hornworts) live on land but require a film of water for flagellated sperm to reach the egg."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which phylum contains aquatic animals with stinging cells called cnidocytes, such as jellyfish and sea anemones?",
+    "options": [
+      "Cnidaria",
+      "Porifera",
+      "Echinodermata",
+      "Platyhelminthes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cnidarians possess specialized nematocysts within cnidocytes used to capture prey and defend against predators."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "Which rare mammals belong to the order Monotremata and lay leathery eggs rather than giving live birth?",
+    "options": [
+      "Kangaroo and koala",
+      "Platypus and echidna",
+      "Dolphin and whale",
+      "Bat and shrew"
+    ],
+    "correctIndex": 1,
+    "explanation": "Monotremes are native to Australia and New Guinea; they lay eggs yet produce milk to nurse their hatchlings."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "In the correct taxonomic hierarchy from broadest to most specific, which rank sits directly below 'Class'?",
+    "options": [
+      "Family",
+      "Genus",
+      "Order",
+      "Phylum"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard Linnaean order is Domain > Kingdom > Phylum > Class > Order > Family > Genus > Species."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "easy",
+    "questionText": "What are structures like the human appendix or wisdom teeth that have lost most of their ancestral function called?",
+    "options": [
+      "Homologous organs",
+      "Analogous organs",
+      "Atavistic traits",
+      "Vestigial organs"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vestigial structures are evolutionary remnants that served important functions in ancestral species."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Who proposed the widely taught five-kingdom classification system (Monera, Protista, Fungi, Plantae, Animalia) in 1969?",
+    "options": [
+      "R. H. Whittaker",
+      "Carl Woese",
+      "Ernst Mayr",
+      "George Bentham"
+    ],
+    "correctIndex": 0,
+    "explanation": "Whittaker grouped organisms based on cell structure, body organization, mode of nutrition, reproduction, and phylogenetic relationships."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which fossil organism serves as a famous transitional link displaying traits of both feathered birds and toothed dinosaurs?",
+    "options": [
+      "Coelacanth",
+      "Archaeopteryx",
+      "Tiktaalik",
+      "Trilobite"
+    ],
+    "correctIndex": 1,
+    "explanation": "Archaeopteryx possessed flight feathers and a wishbone alongside a bony tail, clawed wings, and sharp reptilian teeth."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which unique anatomical feature characterizes phylum Echinodermata (starfish, sea urchins, sea cucumbers)?",
+    "options": [
+      "Chitinous exoskeleton",
+      "Radula feeding organ",
+      "Water vascular system",
+      "Flame cells"
+    ],
+    "correctIndex": 2,
+    "explanation": "Echinoderms use a hydraulic water vascular system powering tube feet for locomotion, respiration, and prey capture."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Wings of a bird and wings of a butterfly are classic examples of which type of evolutionary structures?",
+    "options": [
+      "Homologous structures",
+      "Vestigial structures",
+      "Codominant structures",
+      "Analogous structures"
+    ],
+    "correctIndex": 3,
+    "explanation": "Analogous structures share a similar function (flight) but evolved independently from different ancestral tissues (convergent evolution)."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which plant division produces 'naked seeds' not enclosed within an ovary or fruit?",
+    "options": [
+      "Gymnosperms",
+      "Angiosperms",
+      "Bryophytes",
+      "Thallophytes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gymnosperms such as pines, cycads, and ginkgo bear exposed ovules on cone scales rather than inside flowers."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which excretory structures remove waste and maintain osmotic balance in annelids such as earthworms?",
+    "options": [
+      "Malpighian tubules",
+      "Nephridia",
+      "Green glands",
+      "Flame cells"
+    ],
+    "correctIndex": 1,
+    "explanation": "Segmented annelids contain paired coiled tubules called metanephridia in most segments to filter coelomic fluid."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which scientist proposed the evolutionary theory of 'inheritance of acquired characteristics' (use and disuse)?",
+    "options": [
+      "August Weismann",
+      "Hugo de Vries",
+      "Jean-Baptiste Lamarck",
+      "Julian Huxley"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lamarck argued that traits developed during an organism's lifetime (like a giraffe stretching its neck) could pass directly to offspring."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which flagellated collar cells line the inner cavities of sponges (Porifera) to pump water and filter food?",
+    "options": [
+      "Cnidocytes",
+      "Nematocytes",
+      "Podocytes",
+      "Choanocytes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Choanocytes bear a beating flagellum encircled by a microvilli collar that generates water currents and traps microscopic particles."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "medium",
+    "questionText": "Which type of evolutionary pattern occurs when Darwin's finches diversify rapidly from one ancestral species into multiple specialized beak forms?",
+    "options": [
+      "Adaptive radiation",
+      "Stabilizing selection",
+      "Convergent evolution",
+      "Genetic bottleneck"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adaptive radiation fills distinct ecological niches in isolated habitats like the Galápagos Islands starting from a common ancestor."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which molecular biologist established the three-domain system (Bacteria, Archaea, Eukarya) using 16S rRNA sequence comparisons?",
+    "options": [
+      "Carl Linnaeus",
+      "Carl Woese",
+      "Motoo Kimura",
+      "Stephen Jay Gould"
+    ],
+    "correctIndex": 1,
+    "explanation": "In 1977, Carl Woese discovered that archaea are genetically distinct from bacteria, restructuring the highest tier of biological classification."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "What did the classic 1953 Miller-Urey experiment successfully synthesize under simulated early-Earth atmospheric conditions?",
+    "options": [
+      "Functional ribosomes",
+      "Living bacterial cells",
+      "Amino acids",
+      "Double-stranded DNA"
+    ],
+    "correctIndex": 2,
+    "explanation": "Electrical sparks passed through methane, ammonia, hydrogen, and water vapor abiotically generated organic monomers including glycine and alanine."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "In a Hardy-Weinberg population at equilibrium, if the frequency of the recessive allele (q) is 0.4, what is the frequency of heterozygous carriers (2pq)?",
+    "options": [
+      "0.16",
+      "0.24",
+      "0.36",
+      "0.48"
+    ],
+    "correctIndex": 3,
+    "explanation": "Since p + q = 1, p = 0.6. Therefore the heterozygous genotype frequency is 2pq = 2 × 0.6 × 0.4 = 0.48 (48%)."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which evolutionary mechanism occurs when a small subgroup separates and establishes a new population with reduced genetic diversity?",
+    "options": [
+      "Founder effect",
+      "Directional selection",
+      "Gene flow",
+      "Heterozygote advantage"
+    ],
+    "correctIndex": 0,
+    "explanation": "The founder effect is a form of genetic drift in which random sampling of a few colonizing individuals alters allele frequencies sharply."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which type of speciation occurs when a single population splits into two species after being separated by a physical geographic barrier?",
+    "options": [
+      "Sympatric speciation",
+      "Allopatric speciation",
+      "Polyploidization",
+      "Hybrid vigor"
+    ],
+    "correctIndex": 1,
+    "explanation": "Allopatric speciation halts gene flow via barriers like mountains, rivers, or oceans, letting isolated populations diverge independently."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which excretory organ system is used by insects (such as grasshoppers) to excrete uric acid into the digestive tract?",
+    "options": [
+      "Flame cells",
+      "Nephridia",
+      "Malpighian tubules",
+      "Green glands"
+    ],
+    "correctIndex": 2,
+    "explanation": "Malpighian tubules absorb nitrogenous waste from hemolymph and conserve water by excreting dry uric acid crystals alongside feces."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Who proposed the mutation theory of evolution based on experiments with evening primrose (Oenothera lamarckiana)?",
+    "options": [
+      "Ernst Haeckel",
+      "Theodosius Dobzhansky",
+      "Ronald Fisher",
+      "Hugo de Vries"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hugo de Vries argued that large, sudden hereditary variations (mutations/saltations) can drive rapid evolutionary change."
+  },
+  {
+    "topicId": "sci-biology",
+    "difficulty": "hard",
+    "questionText": "Which type of natural selection favors both extreme phenotypes over the intermediate form, potentially splitting a population?",
+    "options": [
+      "Disruptive selection",
+      "Stabilizing selection",
+      "Directional selection",
+      "Sexual selection"
+    ],
+    "correctIndex": 0,
+    "explanation": "Disruptive (diversifying) selection increases trait variance—for example, favoring very small or very large beaks while selecting against medium beaks."
+  }
+]

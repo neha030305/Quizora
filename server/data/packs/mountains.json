@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "What is the southernmost parallel range of the Himalayas?",
+    "options": [
+      "Shiwalik Range",
+      "Greater Himalayas",
+      "Lesser Himalayas",
+      "Karakoram Range"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Shiwaliks (Outer Himalayas) form the southernmost and geologically youngest foothill range of the Himalayan system."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which alternative name is used for the Greater Himalayas?",
+    "options": [
+      "Himachal",
+      "Himadri",
+      "Shiwalik",
+      "Purvanchal"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Greater or Inner Himalayas are called the Himadri because they remain permanently snow-covered throughout the year."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The Lesser Himalayas are also commonly known as which range?",
+    "options": [
+      "Himadri",
+      "Zanskar",
+      "Himachal",
+      "Ladakh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lying between the Himadri and the Shiwaliks, the Lesser or Middle Himalayas are referred to as the Himachal range."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "What are the longitudinal valleys lying between the Lesser Himalayas and the Shiwaliks called?",
+    "options": [
+      "Karewas",
+      "Bugyals",
+      "Bhabar",
+      "Duns"
+    ],
+    "correctIndex": 3,
+    "explanation": "Flat-floored longitudinal valleys between the Himachal and Shiwalik ranges are called Duns, such as Dehradun, Kotli Dun, and Patli Dun."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which is the longest and most important range of the Lesser Himalayas?",
+    "options": [
+      "Pir Panjal Range",
+      "Dhauladhar Range",
+      "Nag Tibba",
+      "Mahabharat Range"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Pir Panjal Range stretches across Jammu and Kashmir and Himachal Pradesh and is the longest range of the Lesser Himalayas."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "K2 (Mount Godwin-Austen) belongs to which mountain range?",
+    "options": [
+      "Zanskar Range",
+      "Karakoram Range",
+      "Ladakh Range",
+      "Pir Panjal Range"
+    ],
+    "correctIndex": 1,
+    "explanation": "K2 (8,611 m) is the highest peak of the Karakoram Range in the Trans-Himalayan region."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which Trans-Himalayan range lies directly between the Indus and Shyok rivers?",
+    "options": [
+      "Zanskar Range",
+      "Pir Panjal Range",
+      "Ladakh Range",
+      "Dhauladhar Range"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Ladakh Range runs southeast to northwest between the Shyok River to its north and the Indus River to its south."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "According to Sir Sidney Burrard's regional division, which rivers bound the Kumaon Himalayas?",
+    "options": [
+      "Indus and Satluj",
+      "Kali and Teesta",
+      "Teesta and Dihang",
+      "Satluj and Kali"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Kumaon Himalayas lie mainly in Uttarakhand between the Satluj River in the west and the Kali River in the east."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which regional section of the Himalayas lies between the Teesta and Dihang rivers?",
+    "options": [
+      "Assam Himalayas",
+      "Nepal Himalayas",
+      "Punjab Himalayas",
+      "Kumaon Himalayas"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Assam Himalayas stretch eastward from the Teesta River to the Dihang (Brahmaputra) gorge."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which regional division of the Himalayas is the longest and contains Mount Everest and Kangchenjunga?",
+    "options": [
+      "Kumaon Himalayas",
+      "Nepal Himalayas",
+      "Kashmir Himalayas",
+      "Assam Himalayas"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Nepal Himalayas stretch between the Kali and Teesta rivers and hold the highest concentration of 8,000-meter peaks."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "What are the two major eastern and western peaks that mark the syntaxial bends of the Himalayas?",
+    "options": [
+      "Kamet and Kangchenjunga",
+      "K2 and Makalu",
+      "Nanga Parbat and Namcha Barwa",
+      "Dhaulagiri and Trisul"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Himalayas curve sharply southward at Nanga Parbat in the west and Namcha Barwa in the east, forming syntaxial bends."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which tectonic fault separates the Greater Himalayas from the Lesser Himalayas?",
+    "options": [
+      "Main Boundary Thrust (MBT)",
+      "Indus-Tsangpo Suture Zone (ITSZ)",
+      "Himalayan Frontal Fault (HFF)",
+      "Main Central Thrust (MCT)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Running from north to south, the Main Central Thrust (MCT) separates the Greater Himalayas from the Lesser Himalayas."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "What does the Indus-Tsangpo Suture Zone (ITSZ) separate?",
+    "options": [
+      "Trans-Himalayas and Greater Himalayas",
+      "Lesser Himalayas and Shiwaliks",
+      "Shiwaliks and Indo-Gangetic Plains",
+      "Karakoram and Pamir Knot"
+    ],
+    "correctIndex": 0,
+    "explanation": "The ITSZ marks the collision boundary between the Indian and Eurasian plates, separating the Trans-Himalayas from the Greater Himalayas."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which Himalayan fault line forms the boundary between the Shiwalik Hills and the Indo-Gangetic Plains?",
+    "options": [
+      "Main Central Thrust (MCT)",
+      "Himalayan Frontal Fault (HFF)",
+      "Main Boundary Thrust (MBT)",
+      "Karakoram Fault"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Himalayan Frontal Fault (HFF), also called the Main Frontal Thrust, is the southernmost thrust separating the Shiwaliks from the northern plains."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Lacustrine glacial deposits famous for saffron cultivation in Kashmir are known as what?",
+    "options": [
+      "Bhabar",
+      "Terai",
+      "Karewas",
+      "Duars"
+    ],
+    "correctIndex": 2,
+    "explanation": "Karewas are thick deposits of glacial clay and moraines in the Kashmir Valley that support the cultivation of Zafran (saffron)."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "In which Indian state is the Dhauladhar Range primarily located?",
+    "options": [
+      "Uttarakhand",
+      "Sikkim",
+      "Arunachal Pradesh",
+      "Himachal Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Dhauladhar Range, a southern branch of the Lesser Himalayas, rises prominently in Himachal Pradesh near Dharamshala."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "What is the collective name for the eastern extension of the Himalayas along India's northeastern border?",
+    "options": [
+      "Purvanchal Hills",
+      "Aravalli Range",
+      "Sahyadri Range",
+      "Vindhya Range"
+    ],
+    "correctIndex": 0,
+    "explanation": "Beyond the Dihang gorge, the Himalayas bend southward to form the Purvanchal Hills, including the Patkai, Naga, Manipur, and Mizo hills."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "The Lushai Hills, part of the Purvanchal range, are mainly situated in which Indian state?",
+    "options": [
+      "Nagaland",
+      "Mizoram",
+      "Meghalaya",
+      "Assam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Lushai Hills (also called Mizo Hills) form a major section of the Purvanchal range in Mizoram."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which hills form the northeasternmost part of the Purvanchal range bordering Myanmar in Arunachal Pradesh?",
+    "options": [
+      "Garo Hills",
+      "Jaintia Hills",
+      "Patkai Bum",
+      "Mikir Hills"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Patkai Bum hills run along Arunachal Pradesh's border with Myanmar before continuing southward as the Naga Hills."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Arranged from north to south, which sequence of Himalayan and Trans-Himalayan ranges is correct?",
+    "options": [
+      "Ladakh, Karakoram, Pir Panjal, Zanskar",
+      "Karakoram, Zanskar, Ladakh, Pir Panjal",
+      "Pir Panjal, Zanskar, Ladakh, Karakoram",
+      "Karakoram, Ladakh, Zanskar, Pir Panjal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Moving north to south across the western Himalayas, the ranges appear in the order Karakoram, Ladakh, Zanskar, and Pir Panjal."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which two tribal hill ranges in Arunachal Pradesh lie between the Dafla Hills (west) and the Mishmi Hills (east) in the Himalayan foothills?",
+    "options": [
+      "Miri and Abor Hills",
+      "Dafla and Garo Hills",
+      "Khasi and Mishmi Hills",
+      "Naga and Barail Hills"
+    ],
+    "correctIndex": 0,
+    "explanation": "From west to east in Arunachal Pradesh, the tribal hill ranges appear in order as Dafla, Miri, Abor, and Mishmi Hills."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which geological rock era marks the primary uplift of the Himalayan mountain system?",
+    "options": [
+      "Precambrian",
+      "Cenozoic (Tertiary)",
+      "Paleozoic",
+      "Archean"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Himalayas are young fold mountains uplifted during the Cenozoic (Tertiary) period as the Indian Plate collided with Eurasia."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "What is the traditional local name for the Western Ghats in Maharashtra and Karnataka?",
+    "options": [
+      "Purvanchal",
+      "Satpura",
+      "Sahyadri",
+      "Nilgiri"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Western Ghats are known as the Sahyadri Hills in Maharashtra and northern Karnataka."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which two mountain ranges border the Narmada River valley to the north and south respectively?",
+    "options": [
+      "Aravalli and Vindhya",
+      "Satpura and Ajanta",
+      "Western and Eastern Ghats",
+      "Vindhya and Satpura"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Narmada River flows westward through a rift valley bounded by the Vindhya Range to the north and the Satpura Range to the south."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Where do the Western Ghats and the Eastern Ghats converge?",
+    "options": [
+      "Nilgiri Hills",
+      "Cardamom Hills",
+      "Satpura Range",
+      "Mahadeo Hills"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Western and Eastern Ghats meet at the Nilgiri Hills, located near the tri-junction of Tamil Nadu, Kerala, and Karnataka."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which is the southernmost hill range of mainland India?",
+    "options": [
+      "Nilgiri Hills",
+      "Cardamom Hills",
+      "Anaimalai Hills",
+      "Palani Hills"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Cardamom Hills (Yelagiri/Elamalai) in Kerala and Tamil Nadu lie south of the Anaimalai Hills and form the southernmost range of India."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The Garo, Khasi, and Jaintia Hills are located in which Indian state?",
+    "options": [
+      "Assam",
+      "Nagaland",
+      "Meghalaya",
+      "Tripura"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Garo, Khasi, and Jaintia Hills form the Meghalaya Plateau, arranged from west to east in Meghalaya."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Geologically, the Garo, Khasi, and Jaintia Hills are an extension of which major physiographic division?",
+    "options": [
+      "Eastern Himalayas",
+      "Purvanchal Range",
+      "Indo-Gangetic Plains",
+      "Peninsular Plateau"
+    ],
+    "correctIndex": 3,
+    "explanation": "Despite their northeastern location, these hills are detached extensions of the Indian Peninsular Plateau separated by the Malda Fault."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which easternmost section of the Satpura Range is the source of the Narmada and Son rivers?",
+    "options": [
+      "Maikal Range",
+      "Mahadeo Hills",
+      "Rajpipla Hills",
+      "Kaimur Hills"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Amarkantak Plateau in the Maikal Range gives rise to the westward-flowing Narmada and the northward-flowing Son rivers."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "The Rajmahal Hills are primarily located in which Indian state?",
+    "options": [
+      "Madhya Pradesh",
+      "Jharkhand",
+      "Odisha",
+      "Chhattisgarh"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Rajmahal Hills lie in eastern Jharkhand along the northeastern edge of the Chota Nagpur Plateau."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which river flows through a rift valley situated between the Satpura Range and the Ajanta/Balaghat hills?",
+    "options": [
+      "Mahanadi",
+      "Godavari",
+      "Tapi (Tapti)",
+      "Luni"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Tapi River flows westward south of the Satpura Range into the Arabian Sea."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which mountain range is considered an example of a block mountain in peninsular India?",
+    "options": [
+      "Aravalli",
+      "Himalayas",
+      "Nilgiri",
+      "Satpura"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Satpura Range is a classic horst (block mountain) flanked by the Narmada and Tapi rift valleys."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which hill range forms the eastern extension of the Vindhya Range stretching through Madhya Pradesh and Bihar?",
+    "options": [
+      "Kaimur Range",
+      "Rajpipla Hills",
+      "Gawilgarh Hills",
+      "Pachmarhi Hills"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Vindhya Range continues eastward as the Bhander Plateau and the Kaimur Hills up to the Son River valley in Bihar."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "The hill station Kodaikanal is situated in which hill range of Tamil Nadu?",
+    "options": [
+      "Shevaroy Hills",
+      "Palani Hills",
+      "Javadi Hills",
+      "Nallamala Hills"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kodaikanal sits on the upper plateau of the Palani Hills, an eastward spur of the Western Ghats in Tamil Nadu."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which hills in Tamil Nadu are home to the hill station Yercaud?",
+    "options": [
+      "Nilgiri Hills",
+      "Palani Hills",
+      "Shevaroy Hills",
+      "Anaimalai Hills"
+    ],
+    "correctIndex": 2,
+    "explanation": "Yercaud is nestled in the Shevaroy (Servarayan) Hills of the Eastern Ghats near Salem, Tamil Nadu."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "The Nallamala, Velikonda, and Palkonda ranges are prominent subdivisions of which mountain system?",
+    "options": [
+      "Western Ghats",
+      "Aravalli Range",
+      "Satpura Range",
+      "Eastern Ghats"
+    ],
+    "correctIndex": 3,
+    "explanation": "These discontinuous parallel hill ranges form major parts of the Eastern Ghats in Andhra Pradesh."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which hill range of Gujarat is famous for its ancient Jain temples and as the home of the state's highest peak?",
+    "options": [
+      "Girnar Hills",
+      "Vindhya Range",
+      "Harishchandra Range",
+      "Balaghat Range"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Girnar Hills near Junagadh are sacred to Jains and Hindus and contain Gorakhnath Peak, Gujarat's highest point."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "What is the correct order of the Meghalaya Plateau hills from west to east?",
+    "options": [
+      "Khasi, Garo, Jaintia",
+      "Garo, Khasi, Jaintia",
+      "Jaintia, Khasi, Garo",
+      "Garo, Jaintia, Khasi"
+    ],
+    "correctIndex": 1,
+    "explanation": "From west to east in Meghalaya, the three major hill ranges are Garo, Khasi, and Jaintia."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The world's wettest places, Mawsynram and Cherrapunji, are located on the windward southern slopes of which hills?",
+    "options": [
+      "Garo Hills",
+      "Jaintia Hills",
+      "Khasi Hills",
+      "Naga Hills"
+    ],
+    "correctIndex": 2,
+    "explanation": "The funnel-shaped East Khasi Hills trap moisture-laden monsoon winds from the Bay of Bengal, causing extreme orographic rainfall."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which hills in Maharashtra are renowned for the UNESCO-listed rock-cut Buddhist caves bearing their name?",
+    "options": [
+      "Satmala Hills",
+      "Balaghat Range",
+      "Harishchandra Range",
+      "Ajanta Range"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Ajanta Range in Maharashtra hosts the ancient Ajanta Caves carved into a horseshoe-shaped volcanic rock cliff."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which range separates the drainage basin of the Godavari River from that of the Bhima (Krishna) River in Maharashtra?",
+    "options": [
+      "Balaghat Range",
+      "Rajpipla Hills",
+      "Kaimur Range",
+      "Mahadeo Hills"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Harishchandra–Balaghat Range acts as a water divide between the Godavari and Bhima river basins."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which hills in Karnataka are famously associated with the introduction of coffee cultivation to India?",
+    "options": [
+      "Nallamala Hills",
+      "Baba Budangiri Hills",
+      "Shevaroy Hills",
+      "Javadi Hills"
+    ],
+    "correctIndex": 1,
+    "explanation": "Baba Budangiri in the Western Ghats of Chikkamagaluru district is traditionally credited as the birthplace of coffee cultivation in India in the 17th century."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "The Mikir Hills are primarily located in which northeastern Indian state?",
+    "options": [
+      "Manipur",
+      "Meghalaya",
+      "Assam",
+      "Tripura"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Mikir Hills lie in the Karbi Anglong region of Assam south of the Kaziranga National Park."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Why are the Western Ghats more continuous and higher than the Eastern Ghats?",
+    "options": [
+      "They are young fold mountains",
+      "They are built purely of limestone",
+      "They receive less rainfall",
+      "They represent a faulted scarp minimally breached by major rivers"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Western Ghats act as a nearly continuous escarpment tilted eastward, whereas the Eastern Ghats are heavily dissected by major east-flowing rivers like the Mahanadi, Godavari, Krishna, and Kaveri."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which hill range marks the easternmost boundary of the Satpura system in Chhattisgarh and Madhya Pradesh, containing the Pachmarhi plateau nearby?",
+    "options": [
+      "Mahadeo Hills",
+      "Gawilgarh Hills",
+      "Rajmahal Hills",
+      "Nallamala Hills"
+    ],
+    "correctIndex": 0,
+    "explanation": "The central section of the Satpura Range is formed by the Mahadeo Hills, where the hill station of Pachmarhi and Dhupgarh peak are located."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which mountain range in southern Odisha is home to the notable peak Mahendragiri (1,501 m)?",
+    "options": [
+      "Garhjat Hills",
+      "Eastern Ghats",
+      "Vindhya Range",
+      "Ajanta Range"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mahendragiri (1,501 m) is a major peak in the Eastern Ghats located in the Gajapati district of southern Odisha."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which major mountain range runs along the western side of North America from Canada to New Mexico?",
+    "options": [
+      "Appalachian Mountains",
+      "Sierra Madre",
+      "Rocky Mountains",
+      "Cascade Range"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Rocky Mountains extend roughly 4,800 km across western North America from northern British Columbia to New Mexico."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The Atlas Mountains are located primarily in which region of Africa?",
+    "options": [
+      "Southern Africa",
+      "East Africa",
+      "Central Africa",
+      "Northwestern Africa"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Atlas Mountains stretch across Morocco, Algeria, and Tunisia in northwestern Africa."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which mountain range forms a natural border between France and Spain?",
+    "options": [
+      "Pyrenees",
+      "Alps",
+      "Apennines",
+      "Carpathians"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Pyrenees extend about 430 km from the Bay of Biscay to the Mediterranean Sea, separating Spain and France."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which major mountain system runs down the length of the Italian peninsula?",
+    "options": [
+      "Alps",
+      "Apennines",
+      "Dinaric Alps",
+      "Balkans"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Apennine Mountains form the geographical backbone of peninsular Italy."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The Great Dividing Range is located in which country?",
+    "options": [
+      "New Zealand",
+      "Canada",
+      "Australia",
+      "South Africa"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Great Dividing Range is Australia's largest mountain range, running parallel to its eastern and southeastern coastline."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which mountain range forms the spine of New Zealand's South Island?",
+    "options": [
+      "Blue Mountains",
+      "Darling Range",
+      "Grampians",
+      "Southern Alps"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Southern Alps run along much of the length of New Zealand's South Island and include Aoraki / Mount Cook."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which old fold mountain range stretches along the eastern side of North America?",
+    "options": [
+      "Appalachian Mountains",
+      "Sierra Nevada",
+      "Rocky Mountains",
+      "Alaska Range"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Appalachians are ancient, eroded fold mountains running from Newfoundland in Canada down to central Alabama in the United States."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The Caucasus Mountains lie between which two bodies of water?",
+    "options": [
+      "Mediterranean and Red Sea",
+      "Black Sea and Caspian Sea",
+      "Baltic and North Sea",
+      "Aral Sea and Caspian Sea"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Caucasus range bridges the isthmus between the Black Sea to the west and the Caspian Sea to the east."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which major mountain range forms an arc across Central and Eastern Europe, passing through Romania, Slovakia, and Poland?",
+    "options": [
+      "Apennines",
+      "Pyrenees",
+      "Carpathian Mountains",
+      "Scandinavian Mountains"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Carpathians form a roughly 1,500 km crescent across Central and Eastern Europe."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The Drakensberg Mountains are the highest mountain range in which region?",
+    "options": [
+      "West Africa",
+      "East Africa",
+      "Northern Africa",
+      "Southern Africa"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Drakensberg rises along the eastern escarpment of South Africa and Lesotho."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The Zagros Mountains are located primarily in which country?",
+    "options": [
+      "Iran",
+      "Afghanistan",
+      "Turkey",
+      "Saudi Arabia"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Zagros range stretches over 1,600 km across western and southwestern Iran, extending into northeastern Iraq."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which mountain range runs along the southern coast of the Caspian Sea in northern Iran?",
+    "options": [
+      "Zagros Mountains",
+      "Alborz (Elburz) Mountains",
+      "Taurus Mountains",
+      "Pontic Mountains"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Alborz Mountains curve across northern Iran south of the Caspian Sea and include Mount Damavand."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "The Tian Shan ('Celestial Mountains') stretch across Central Asia primarily through Kyrgyzstan, Kazakhstan, and which other country?",
+    "options": [
+      "India",
+      "Iran",
+      "China",
+      "Russia"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Tian Shan range spans over 2,500 km across Kyrgyzstan, Kazakhstan, and the Xinjiang region of western China."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "The Altai Mountains converge near the borders of Russia, Kazakhstan, Mongolia, and which fourth country?",
+    "options": [
+      "Uzbekistan",
+      "Afghanistan",
+      "Pakistan",
+      "China"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Altai range sits at the junction of Russia, China, Mongolia, and Kazakhstan in Central and East Asia."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which US mountain range in eastern California contains Mount Whitney, the highest peak in the contiguous United States?",
+    "options": [
+      "Sierra Nevada",
+      "Appalachian Mountains",
+      "Blue Ridge Mountains",
+      "Brooks Range"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Sierra Nevada is a tilted fault-block range in California featuring Mount Whitney (4,421 m)."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which mountain range separates the Tibetan Plateau from the Tarim Basin (Taklamakan Desert) to its north?",
+    "options": [
+      "Karakoram Range",
+      "Kunlun Mountains",
+      "Altai Mountains",
+      "Hindu Kush"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Kunlun Mountains run along the northern rim of the Tibetan Plateau south of the Tarim Basin."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "The Hindu Kush range stretches mainly through Afghanistan and northern regions of which neighboring country?",
+    "options": [
+      "Iran",
+      "Kazakhstan",
+      "Pakistan",
+      "Nepal"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Hindu Kush forms the western extension of the Pamir-Himalaya system across Afghanistan and northern Pakistan."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which two mountain ranges flank the northern and southern borders of the Anatolian Plateau in Turkey?",
+    "options": [
+      "Alborz and Zagros",
+      "Pyrenees and Apennines",
+      "Pindus and Balkan",
+      "Pontic and Taurus Mountains"
+    ],
+    "correctIndex": 3,
+    "explanation": "Turkey's Anatolian Plateau is rimmed by the Pontic Mountains to the north (along the Black Sea) and the Taurus Mountains to the south (along the Mediterranean)."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "The Rwenzori Mountains, often identified with Ptolemy's 'Mountains of the Moon', lie on the border of which two countries?",
+    "options": [
+      "Uganda and Democratic Republic of the Congo",
+      "Kenya and Tanzania",
+      "Ethiopia and Eritrea",
+      "Rwanda and Burundi"
+    ],
+    "correctIndex": 0,
+    "explanation": "The snow-capped Rwenzori block mountains straddle the border between Uganda and the DR Congo."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which mountain range runs along the eastern coast of the Adriatic Sea across the western Balkans?",
+    "options": [
+      "Carpathian Mountains",
+      "Dinaric Alps",
+      "Transylvanian Alps",
+      "Ural Mountains"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Dinaric Alps (Dinarides) extend from Slovenia through Croatia, Bosnia and Herzegovina, Montenegro, and Albania."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which massive mountain system spans nearly 3,500 km across Antarctica, dividing East Antarctica from West Antarctica?",
+    "options": [
+      "Ellsworth Mountains",
+      "Queen Maud Mountains",
+      "Transantarctic Mountains",
+      "Prince Charles Mountains"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Transantarctic Mountains form one of the longest ranges on Earth, separating East and West Antarctica."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "The Ahaggar (Hoggar) and Tibesti mountains are prominent highland massifs located inside which desert?",
+    "options": [
+      "Kalahari Desert",
+      "Arabian Desert",
+      "Gobi Desert",
+      "Sahara Desert"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Ahaggar (southern Algeria) and Tibesti (northern Chad/southern Libya) are ancient volcanic massifs rising from the central Sahara."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "The Barisan Mountains run the entire length of which major Indonesian island?",
+    "options": [
+      "Sumatra",
+      "Java",
+      "Borneo",
+      "Sulawesi"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Bukit Barisan range extends about 1,700 km along the western spine of Sumatra."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "The Owen Stanley Range forms the rugged eastern spine of which large island?",
+    "options": [
+      "Sumatra",
+      "New Guinea",
+      "Madagascar",
+      "Tasmania"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Owen Stanley Range traverses the southeastern peninsula of Papua New Guinea on the island of New Guinea."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which mountain range lies in northern Alaska completely within the Arctic Circle?",
+    "options": [
+      "Cascade Range",
+      "Coast Mountains",
+      "Brooks Range",
+      "Bighorn Mountains"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Brooks Range runs east-west across northern Alaska above the Arctic Circle, forming the northern edge of the Rocky Mountain system."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which eight European countries contain parts of the Alps?",
+    "options": [
+      "France, Spain, Italy, Switzerland, Austria, Germany, Poland, Slovenia",
+      "France, Monaco, Italy, Switzerland, Liechtenstein, Austria, Germany, Hungary",
+      "France, Belgium, Italy, Switzerland, Liechtenstein, Austria, Germany, Slovenia",
+      "France, Monaco, Italy, Switzerland, Liechtenstein, Austria, Germany, Slovenia"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Alpine arc spans eight countries: France, Monaco, Italy, Switzerland, Liechtenstein, Austria, Germany, and Slovenia."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "The Verkhoyansk Range in eastern Siberia is famous for bordering which ultra-cold Siberian town?",
+    "options": [
+      "Oymyakon",
+      "Murmansk",
+      "Novosibirsk",
+      "Vladivostok"
+    ],
+    "correctIndex": 0,
+    "explanation": "Located near the Verkhoyansk and Chersky ranges, Verkhoyansk and Oymyakon are among the coldest permanently inhabited places on Earth."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which volcanic mountain range extends along the Pacific Northwest from British Columbia through Washington and Oregon to northern California?",
+    "options": [
+      "Coast Ranges",
+      "Cascade Range",
+      "Sierra Nevada",
+      "Olympic Mountains"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Cascade Range contains major stratovolcanoes such as Mount Rainier, Mount St. Helens, and Mount Hood."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which is the second-highest mountain peak in the world above sea level?",
+    "options": [
+      "Kangchenjunga",
+      "Lhotse",
+      "K2",
+      "Makalu"
+    ],
+    "correctIndex": 2,
+    "explanation": "K2 in the Karakoram Range reaches 8,611 meters, second only to Mount Everest (8,848.86 m)."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which is the third-highest mountain in the world, located on the border of India (Sikkim) and Nepal?",
+    "options": [
+      "Makalu",
+      "Dhaulagiri",
+      "Nanga Parbat",
+      "Kangchenjunga"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kangchenjunga stands at 8,586 meters and is the highest peak in India and the third highest globally."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which peak is the highest mountain in North America?",
+    "options": [
+      "Denali",
+      "Mount Logan",
+      "Mount Whitney",
+      "Pico de Orizaba"
+    ],
+    "correctIndex": 0,
+    "explanation": "Denali (formerly Mount McKinley) in the Alaska Range rises to 6,190 meters, the highest peak in North America."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which peak in the Caucasus Mountains is traditionally counted as the highest in Europe?",
+    "options": [
+      "Mont Blanc",
+      "Mount Elbrus",
+      "Matterhorn",
+      "Monte Rosa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mount Elbrus (5,642 m) in southern Russia is a dormant stratovolcano and Europe's highest peak on the Seven Summits list."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "What is the highest mountain peak in Antarctica?",
+    "options": [
+      "Mount Erebus",
+      "Mount Kirkpatrick",
+      "Vinson Massif",
+      "Mount Tyree"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vinson Massif in the Sentinel Range of the Ellsworth Mountains stands at 4,892 meters."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which is the highest mountain peak on the Australian mainland?",
+    "options": [
+      "Mount Augustus",
+      "Uluru",
+      "Mount Ossa",
+      "Mount Kosciuszko"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mount Kosciuszko in the Snowy Mountains of New South Wales reaches 2,228 meters."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which peak is the highest on the broader Oceania continent (often included on the Messner Seven Summits list)?",
+    "options": [
+      "Puncak Jaya (Carstensz Pyramid)",
+      "Mount Cook",
+      "Mount Wilhelm",
+      "Mount Kosciuszko"
+    ],
+    "correctIndex": 0,
+    "explanation": "Puncak Jaya (4,884 m) in the Sudirman Range of Papua, Indonesia, is the highest peak of Oceania and the highest island peak on Earth."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which peak is the highest mountain in the Alps and Western Europe?",
+    "options": [
+      "Matterhorn",
+      "Mont Blanc",
+      "Jungfrau",
+      "Gran Paradiso"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mont Blanc stands at about 4,805–4,808 meters on the French–Italian border."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which peak is the highest mountain located entirely within Indian territory?",
+    "options": [
+      "Kangchenjunga",
+      "Kamet",
+      "Nanda Devi",
+      "Saltoro Kangri"
+    ],
+    "correctIndex": 2,
+    "explanation": "While Kangchenjunga is higher, it straddles the India–Nepal border; Nanda Devi (7,816 m) in Uttarakhand is the highest peak wholly inside India."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which is the highest peak of the Aravalli Range?",
+    "options": [
+      "Dhupgarh",
+      "Kalsubai",
+      "Doddabetta",
+      "Guru Shikhar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Guru Shikhar (1,722 m) in the Arbuda Mountains near Mount Abu, Rajasthan, is the highest peak of the Aravallis."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which peak is the highest in the state of Maharashtra?",
+    "options": [
+      "Kalsubai",
+      "Mahabaleshwar",
+      "Salher",
+      "Harishchandragad"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kalsubai (1,646 m) in the Western Ghats is popularly nicknamed the 'Everest of Maharashtra'."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "What is the highest peak in the Nilgiri Hills and the state of Tamil Nadu?",
+    "options": [
+      "Anamudi",
+      "Doddabetta",
+      "Kolaribetta",
+      "Mukurthi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Doddabetta (2,637 m) near Udhagamandalam (Ooty) is the highest peak of the Nilgiris and Tamil Nadu, and second highest in South India."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which peak is considered the highest point of the Eastern Ghats?",
+    "options": [
+      "Mahendragiri",
+      "Deomali",
+      "Jindhagada (Arma Konda)",
+      "Malayagiri"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jindhagada / Arma Konda (approx. 1,680–1,690 m) in Andhra Pradesh is the highest peak in the Eastern Ghats."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which peak is the highest point in the Satpura Range and Madhya Pradesh?",
+    "options": [
+      "Amarkantak",
+      "Pachmarhi Peak",
+      "Guru Shikhar",
+      "Dhupgarh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dhupgarh (1,350 m) in the Mahadeo Hills near Pachmarhi is the highest peak in Madhya Pradesh."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which peak is the highest in the state of Karnataka?",
+    "options": [
+      "Mullayanagiri",
+      "Kudremukh",
+      "Baba Budangiri",
+      "Pushpagiri"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mullayanagiri (1,930 m) in the Baba Budangiri range of Chikkamagaluru district is Karnataka's highest peak."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which peak is the highest point in the state of West Bengal?",
+    "options": [
+      "Tiger Hill",
+      "Sandakphu",
+      "Falut",
+      "Tonglu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sandakphu (3,636 m) on the Singalila Ridge offers views of four of the world's five highest peaks: Everest, Kangchenjunga, Lhotse, and Makalu."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "What is the highest peak in the state of Nagaland?",
+    "options": [
+      "Phawngpui",
+      "Mount Iso",
+      "Mount Saramati",
+      "Shillong Peak"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mount Saramati (3,826 m) in the Naga Hills on the India–Myanmar border is the highest peak in Nagaland."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Phawngpui, also known as the 'Blue Mountain', is the highest peak of which Indian state?",
+    "options": [
+      "Manipur",
+      "Meghalaya",
+      "Tripura",
+      "Mizoram"
+    ],
+    "correctIndex": 3,
+    "explanation": "Phawngpui (2,157 m) in the Lushai Hills is the highest peak in Mizoram."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which is the highest mountain peak in Arunachal Pradesh?",
+    "options": [
+      "Kangto",
+      "Namcha Barwa",
+      "Gorichen",
+      "Saramati"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kangto (7,090 m) in the Eastern Himalayas along the Arunachal–Tibet border is Arunachal Pradesh's highest peak."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Reo Purgyil (6,816 m) is the highest peak of which Indian state?",
+    "options": [
+      "Uttarakhand",
+      "Himachal Pradesh",
+      "Sikkim",
+      "Jammu and Kashmir"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reo Purgyil at the southern end of the Zanskar Range in Kinnaur district is the highest peak in Himachal Pradesh."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which is the highest peak in the state of Manipur?",
+    "options": [
+      "Shillong Peak",
+      "Phawngpui",
+      "Mount Iso (Tenipu)",
+      "Japfü Peak"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mount Iso (2,994 m), also called Mount Tenipu, lies in the Barail Range near the Nagaland border and is Manipur's highest peak."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Parasnath Hill (Shikharji), an important Jain pilgrimage site, is the highest peak of which state?",
+    "options": [
+      "Bihar",
+      "West Bengal",
+      "Odisha",
+      "Jharkhand"
+    ],
+    "correctIndex": 3,
+    "explanation": "Parasnath Hill (1,365 m) in the Giridih district is the highest peak in Jharkhand."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which peak is the highest point in the state of Odisha?",
+    "options": [
+      "Deomali",
+      "Mahendragiri",
+      "Malayagiri",
+      "Turiakonda"
+    ],
+    "correctIndex": 0,
+    "explanation": "Deomali (1,672 m) in the Koraput district of the Eastern Ghats is Odisha's highest peak, higher than Mahendragiri (1,501 m)."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Saddle Peak is the highest point of which Indian union territory?",
+    "options": [
+      "Lakshadweep",
+      "Andaman and Nicobar Islands",
+      "Ladakh",
+      "Puducherry"
+    ],
+    "correctIndex": 1,
+    "explanation": "Saddle Peak (732 m) on North Andaman Island is the highest point in the Andaman and Nicobar archipelago."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which peak is the highest point of Goa?",
+    "options": [
+      "Anmod",
+      "Chorla",
+      "Sonsogor",
+      "Dudhsagar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sonsogor lies in the Western Ghats along the Goa–Karnataka border and is the highest peak in Goa."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which is the only one of the world's 14 eight-thousanders located entirely within Tibet (China)?",
+    "options": [
+      "Cho Oyu",
+      "Makalu",
+      "Broad Peak",
+      "Shishapangma"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shishapangma (8,027 m) is the lowest of the 14 eight-thousanders and the only one wholly inside China."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which 8,000-meter peak is nicknamed the 'Killer Mountain' because of its historically high fatality rate?",
+    "options": [
+      "Nanga Parbat",
+      "Cho Oyu",
+      "Gasherbrum II",
+      "Shishapangma"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nanga Parbat (8,126 m) in the western Himalayas earned the nickname 'Killer Mountain' due to steep ice faces and deadly early expeditions."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which was the very first 8,000-meter peak ever summited by humans, climbed by Maurice Herzog and Louis Lachenal in 1950?",
+    "options": [
+      "Mount Everest",
+      "Annapurna I",
+      "Cho Oyu",
+      "K2"
+    ],
+    "correctIndex": 1,
+    "explanation": "A French expedition summited Annapurna I (8,091 m) in June 1950, three years before Everest's first ascent."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Measured from the center of the Earth rather than above sea level, which mountain summit is farthest from Earth's center?",
+    "options": [
+      "Mount Everest",
+      "Mauna Kea",
+      "Mount Chimborazo",
+      "Aconcagua"
+    ],
+    "correctIndex": 2,
+    "explanation": "Due to Earth's equatorial bulge, Ecuador's Chimborazo sits farther from Earth's center than Mount Everest."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Measured from its base on the ocean floor to its summit, which mountain is the tallest on Earth?",
+    "options": [
+      "Mount Everest",
+      "Mauna Loa",
+      "K2",
+      "Mauna Kea"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mauna Kea in Hawaii rises roughly 10,210 meters from its underwater base, making it taller than Everest from base to peak."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which iconic pyramid-shaped peak sits on the border between Switzerland and Italy near Zermatt?",
+    "options": [
+      "Matterhorn",
+      "Eiger",
+      "Grossglockner",
+      "Zugspitze"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Matterhorn (4,478 m) is one of the most famous Alpine peaks, straddling Switzerland and Italy."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which active volcano in southern Italy buried Pompeii and Herculaneum in 79 CE?",
+    "options": [
+      "Mount Etna",
+      "Mount Vesuvius",
+      "Stromboli",
+      "Vulcano"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mount Vesuvius near Naples erupted catastrophically in 79 CE, preserving Roman towns beneath thick volcanic ash."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which volcanic island north of Sicily is nicknamed the 'Lighthouse of the Mediterranean'?",
+    "options": [
+      "Vulcano",
+      "Santorini",
+      "Stromboli",
+      "Pantelleria"
+    ],
+    "correctIndex": 2,
+    "explanation": "Stromboli has been in nearly continuous minor eruption for over 2,000 years, glowing visibly at night for sailors."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which is the tallest active volcano in Europe, located on the island of Sicily?",
+    "options": [
+      "Mount Vesuvius",
+      "Stromboli",
+      "Mount Pelée",
+      "Mount Etna"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mount Etna in eastern Sicily is Europe's largest and most active stratovolcano."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Mount Fuji, Japan's highest peak and sacred volcano, is located on which island?",
+    "options": [
+      "Honshu",
+      "Hokkaido",
+      "Kyushu",
+      "Shikoku"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mount Fuji (3,776 m) is a dormant stratovolcano southwest of Tokyo on Japan's main island of Honshu."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The Pacific 'Ring of Fire' is primarily caused by what geological process?",
+    "options": [
+      "Wind erosion",
+      "Subduction at tectonic plate boundaries",
+      "Glacial rebound",
+      "Meteorite impacts"
+    ],
+    "correctIndex": 1,
+    "explanation": "Most of the world's volcanoes and earthquakes encircle the Pacific Basin where oceanic plates subduct beneath adjacent plates."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which dormant volcano in the Andaman Sea is famous as the sole habitat of an endemic hornbill species?",
+    "options": [
+      "Barren Island",
+      "Krakatoa",
+      "Narcondam Island",
+      "Mount Apo"
+    ],
+    "correctIndex": 2,
+    "explanation": "Narcondam Island is a dormant inner-arc volcano in the Andaman Sea and the only global habitat of the Narcondam hornbill."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which is the highest active volcano in the world?",
+    "options": [
+      "Cotopaxi",
+      "Popocatépetl",
+      "Mount Rainier",
+      "Ojos del Salado"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ojos del Salado (6,893 m) on the Chile–Argentina border is the world's highest active volcano and second-highest peak in the Andes."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which Indonesian volcano's catastrophic 1815 eruption caused the 'Year Without a Summer' in 1816?",
+    "options": [
+      "Mount Tambora",
+      "Krakatoa",
+      "Mount Merapi",
+      "Mount Agung"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mount Tambora on Sumbawa Island produced the largest eruption in recorded history, injecting aerosols that cooled global climate."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Krakatoa, famous for its devastating 1883 eruption, is located in which strait?",
+    "options": [
+      "Strait of Malacca",
+      "Sunda Strait",
+      "Lombok Strait",
+      "Makassar Strait"
+    ],
+    "correctIndex": 1,
+    "explanation": "Krakatoa lies in the Sunda Strait between the Indonesian islands of Java and Sumatra."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which Hawaiian shield volcano is the largest active volcano on Earth by volume?",
+    "options": [
+      "Kilauea",
+      "Mauna Kea",
+      "Mauna Loa",
+      "Hualalai"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mauna Loa covers over half of Hawaii's Big Island and is the planet's largest subaerial active volcano by volume."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which type of volcano typically has broad, gently sloping sides formed by fluid basaltic lava?",
+    "options": [
+      "Composite volcano",
+      "Cinder cone",
+      "Lava dome",
+      "Shield volcano"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shield volcanoes like Mauna Loa and Kilauea are built by low-viscosity basaltic lava flows that spread far before cooling."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which famous active volcano in the Philippines erupted catastrophically in 1991, noticeably cooling global temperatures?",
+    "options": [
+      "Mount Pinatubo",
+      "Mount Mayon",
+      "Taal Volcano",
+      "Mount Apo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mount Pinatubo's June 1991 VEI-6 eruption on Luzon released huge amounts of sulfur dioxide into the stratosphere."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which Philippine volcano is renowned worldwide for its near-perfect symmetrical conical shape?",
+    "options": [
+      "Mount Pinatubo",
+      "Mount Mayon",
+      "Mount Bulusan",
+      "Mount Kanlaon"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mount Mayon in Albay province, Luzon, is an active stratovolcano celebrated for its classic cone profile."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Cotopaxi, one of the world's highest active volcanoes, is situated in which South American country?",
+    "options": [
+      "Peru",
+      "Colombia",
+      "Ecuador",
+      "Bolivia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cotopaxi (5,897 m) stands in the Andes of Ecuador south of Quito."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Popocatépetl is an active stratovolcano towering near the capital of which country?",
+    "options": [
+      "Guatemala",
+      "Costa Rica",
+      "Colombia",
+      "Mexico"
+    ],
+    "correctIndex": 3,
+    "explanation": "Popocatépetl ('Smoking Mountain') sits about 70 km southeast of Mexico City."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which southernmost active volcano on Earth is located on Ross Island in Antarctica?",
+    "options": [
+      "Mount Erebus",
+      "Mount Sidley",
+      "Mount Terror",
+      "Mount Melbourne"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mount Erebus (3,794 m) is the southernmost active volcano on the planet and hosts a persistent lava lake."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which US volcano in Washington state suffered a major lateral blast eruption in May 1980?",
+    "options": [
+      "Mount Rainier",
+      "Mount St. Helens",
+      "Mount Shasta",
+      "Mount Hood"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mount St. Helens lost roughly 400 meters of its summit elevation during its famous 1980 eruption."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "What is the name of the large cauldron-like hollow formed when a volcano's magma chamber empties and the summit collapses?",
+    "options": [
+      "Sill",
+      "Dike",
+      "Caldera",
+      "Batholith"
+    ],
+    "correctIndex": 2,
+    "explanation": "A caldera is a broad collapse basin formed after a massive eruption, such as Crater Lake in Oregon or Lake Toba in Sumatra."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which cinder-cone volcano famously grew directly out of a farmer's cornfield in Mexico starting in 1943?",
+    "options": [
+      "Colima",
+      "El Chichón",
+      "Iztaccíhuatl",
+      "Parícutin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Parícutin in Michoacán allowed geologists to observe the complete birth and life cycle of a volcano from 1943 to 1952."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Mount Nyiragongo, famous for its fast-moving lava and summit lava lake, is located in which country?",
+    "options": [
+      "Democratic Republic of the Congo",
+      "Ethiopia",
+      "Tanzania",
+      "Cameroon"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nyiragongo sits in the Virunga Mountains of eastern DR Congo near Lake Kivu and the city of Goma."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which Tanzanian volcano is unique on Earth for erupting cool, black natrocarbonatite lava instead of silicate lava?",
+    "options": [
+      "Mount Meru",
+      "Ol Doinyo Lengai",
+      "Mount Kilimanjaro",
+      "Mount Kenya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ol Doinyo Lengai ('Mountain of God' in Maasai) is the only active volcano producing carbonatite lavas."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which Icelandic volcano disrupted European air travel for days in 2010 due to its massive ash cloud?",
+    "options": [
+      "Hekla",
+      "Katla",
+      "Eyjafjallajökull",
+      "Bárðarbunga"
+    ],
+    "correctIndex": 2,
+    "explanation": "Subglacial eruptions at Eyjafjallajökull in April 2010 produced fine abrasive volcanic ash that grounded flights across Europe."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Surtsey, a new volcanic island formed between 1963 and 1967, emerged off the coast of which country?",
+    "options": [
+      "Japan",
+      "Italy",
+      "New Zealand",
+      "Iceland"
+    ],
+    "correctIndex": 3,
+    "explanation": "Surtsey formed along the Mid-Atlantic Ridge south of Iceland and is strictly protected as a natural laboratory for ecological colonization."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which Caribbean volcano destroyed the city of Saint-Pierre on Martinique in 1902 with a deadly pyroclastic flow?",
+    "options": [
+      "Mount Pelée",
+      "La Soufrière",
+      "Soufrière Hills",
+      "Mount Liamuiga"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 1902 eruption of Mount Pelée killed around 29,000 people and popularized the scientific term 'nuée ardente'."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which massive flood-basalt province in western India formed around 66 million years ago over the Réunion hotspot?",
+    "options": [
+      "Siberian Traps",
+      "Deccan Traps",
+      "Rajmahal Traps",
+      "Columbia River Basalts"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Deccan Traps consist of thick stacked basaltic lava layers covering much of west-central India, creating fertile black regur soil."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Mount Merapi, one of Indonesia's most active and dangerous volcanoes, lies on which island?",
+    "options": [
+      "Sumatra",
+      "Bali",
+      "Java",
+      "Sulawesi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mount Merapi rises near Yogyakarta in Central Java and experiences frequent pyroclastic eruptions."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which volcanic lake in Sumatra occupies the world's largest Quaternary caldera formed by a supereruption around 74,000 years ago?",
+    "options": [
+      "Lake Taal",
+      "Lake Maninjau",
+      "Lake Batur",
+      "Lake Toba"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lake Toba is a vast volcanic lake containing Samosir Island, formed by a catastrophic VEI-8 eruption."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Why is Mount Rainier in Washington State considered one of the most dangerous volcanoes in the United States?",
+    "options": [
+      "Vast glacial ice caps that can trigger lahars",
+      "Continuous daily eruptions",
+      "Low-altitude basalt floods",
+      "Underwater caldera explosions"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rainier holds more glacier ice than any other peak in the contiguous US, posing severe lahar (volcanic mudflow) risks to nearby valleys."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which mountain pass connects Srinagar to Leh across the Greater Himalayas?",
+    "options": [
+      "Rohtang Pass",
+      "Zoji La",
+      "Nathu La",
+      "Shipki La"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zoji La (3,528 m) lies in the Zanskar/Greater Himalayan region on NH-1 linking the Kashmir Valley with Ladakh."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Rohtang Pass connects the Kullu Valley with which valleys in Himachal Pradesh?",
+    "options": [
+      "Kangra and Chamba",
+      "Kinnaur and Sangla",
+      "Lahaul and Spiti",
+      "Sutlej and Beas"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rohtang Pass (3,978 m) sits on the eastern Pir Panjal Range linking Kullu Valley with Lahaul and Spiti."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "What is the approximate length of the Atal Tunnel built beneath Rohtang Pass?",
+    "options": [
+      "4.5 km",
+      "6.2 km",
+      "11.8 km",
+      "9.02 km"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Atal Tunnel is 9.02 km long and provides all-weather connectivity between Manali and the Lahaul–Spiti valley."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which famous high-altitude pass north of Leh gives road access to the Nubra and Shyok valleys?",
+    "options": [
+      "Khardung La",
+      "Shipki La",
+      "Banihal Pass",
+      "Bomdi La"
+    ],
+    "correctIndex": 0,
+    "explanation": "Khardung La in the Ladakh Range links Leh to the Shyok and Nubra valleys."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Through which mountain pass does the Sutlej River enter India from Tibet?",
+    "options": [
+      "Nathu La",
+      "Shipki La",
+      "Lipulekh Pass",
+      "Zoji La"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shipki La in the Kinnaur district of Himachal Pradesh is the Himalayan border pass through which the Sutlej enters India."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which pass connects Jammu with the Kashmir Valley through the Pir Panjal Range?",
+    "options": [
+      "Zoji La",
+      "Rohtang Pass",
+      "Banihal Pass",
+      "Khardung La"
+    ],
+    "correctIndex": 2,
+    "explanation": "Banihal Pass, bypassed by the Jawahar Tunnel and the Banihal-Qazigund road tunnel, connects Jammu to Srinagar."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which gap in the Western Ghats connects Tamil Nadu (Coimbatore) with Kerala (Palakkad)?",
+    "options": [
+      "Thal Ghat",
+      "Bhor Ghat",
+      "Shencottah Gap",
+      "Palghat (Palakkad) Gap"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Palghat Gap lies between the Nilgiri Hills to the north and the Anaimalai Hills to the south."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which Western Ghats mountain pass connects Mumbai to Pune?",
+    "options": [
+      "Bhor Ghat",
+      "Thal Ghat",
+      "Palghat Gap",
+      "Amba Ghat"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bhor Ghat carries the major road and rail corridor linking Mumbai with Pune across the Sahyadri escarpment."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Thal Ghat (Kasara Ghat) links Mumbai with which major city in Maharashtra?",
+    "options": [
+      "Pune",
+      "Nashik",
+      "Kolhapur",
+      "Satara"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thal Ghat carries the highway and railway route climbing from Mumbai toward Nashik and northeastern India."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Jelep La connects which Indian state with the Chumbi Valley in Tibet?",
+    "options": [
+      "Arunachal Pradesh",
+      "Uttarakhand",
+      "Sikkim",
+      "Himachal Pradesh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jelep La (4,267 m) is a historic trade pass in eastern Sikkim linking Kalimpong/Gangtok to Tibet's Chumbi Valley."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Bomdi La and Sela Pass are strategic mountain passes located in which Indian state?",
+    "options": [
+      "Sikkim",
+      "Assam",
+      "Nagaland",
+      "Arunachal Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both Bomdi La and Sela Pass lie on the crucial road connecting Assam to Tawang in Arunachal Pradesh."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Lipulekh Pass, a traditional pilgrimage route to Kailash-Mansarovar, lies at the tri-junction of India, Nepal, and Tibet in which state?",
+    "options": [
+      "Uttarakhand",
+      "Himachal Pradesh",
+      "Sikkim",
+      "Arunachal Pradesh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lipulekh Pass in the Pithoragarh district of Uttarakhand connects the Kumaon region with Tibet."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Bara-lacha La connects the Lahaul district of Himachal Pradesh to which region?",
+    "options": [
+      "Spiti Valley",
+      "Ladakh (Leh)",
+      "Kashmir Valley",
+      "Garhwal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bara-lacha La (4,850 m) lies on the Leh–Manali Highway in the Zanskar Range, connecting Lahaul to Ladakh."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which pass in Ladakh surpassed Umling La in 2025 to claim the record for the world's highest motorable road?",
+    "options": [
+      "Khardung La",
+      "Chang La",
+      "Mig La",
+      "Tanglang La"
+    ],
+    "correctIndex": 2,
+    "explanation": "Built by the Border Roads Organisation along the Likaru–Mig La–Fukche alignment at about 19,400 ft (5,913 m), Mig La surpassed Umling La (19,024 ft)."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Umling La, which previously held the title of the world's highest motorable road, lies in which part of Ladakh?",
+    "options": [
+      "Nubra Valley",
+      "Zanskar Valley",
+      "Suru Valley",
+      "Changthang sector"
+    ],
+    "correctIndex": 3,
+    "explanation": "Umling La (19,024 ft / 5,799 m) is located along the Chisumle–Umling La–Demchok road in eastern Ladakh's Changthang region."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Diphu Pass in Arunachal Pradesh lies at the disputed tri-junction of India, China, and which third country?",
+    "options": [
+      "Myanmar",
+      "Bhutan",
+      "Bangladesh",
+      "Nepal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Diphu Pass is a strategic high-altitude pass marking the easternmost tri-junction between India, China, and Myanmar."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Chang La in Ladakh serves as the main high-altitude gateway from Leh to which famous brackish lake?",
+    "options": [
+      "Tso Moriri",
+      "Pangong Tso",
+      "Wular Lake",
+      "Dal Lake"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chang La (5,360 m) lies on the route from Leh toward Pangong Tso lake in eastern Ladakh."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which pass connects the Pin Valley in Spiti with the Parvati Valley in Kullu, Himachal Pradesh?",
+    "options": [
+      "Kunzum Pass",
+      "Jalori Pass",
+      "Pin Parvati Pass",
+      "Sach Pass"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pin Parvati Pass (5,319 m) is a demanding glaciated high pass linking the lush Parvati Valley to the arid Spiti region."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which historic pass links the Pithoragarh/Chamoli region of Uttarakhand with Tibet alongside Mana and Niti?",
+    "options": [
+      "Jelep La",
+      "Bum La",
+      "Pangsau Pass",
+      "Muling La"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mana, Niti, Lipulekh, and Muling La are the prominent high-altitude border passes connecting Uttarakhand with Tibet."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The historic Khyber Pass connects Afghanistan with which country?",
+    "options": [
+      "Pakistan",
+      "Iran",
+      "India",
+      "Tajikistan"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Khyber Pass cuts through the Spin Ghar (Safed Koh) range, linking Peshawar in Pakistan with eastern Afghanistan."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which pass in the Toba Kakar Range of Balochistan connects Quetta with the plains of Sindh in Pakistan?",
+    "options": [
+      "Khyber Pass",
+      "Bolan Pass",
+      "Gomal Pass",
+      "Tochi Pass"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Bolan Pass has served for millennia as a vital trade and migration corridor linking Balochistan and southern Afghanistan with the Indus Plains."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "The Brenner Pass links Austria with which neighboring country across the Alps?",
+    "options": [
+      "Switzerland",
+      "Germany",
+      "Italy",
+      "France"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Brenner Pass (1,370 m) is one of the lowest and busiest Alpine crossings, connecting Innsbruck (Austria) with northern Italy."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which Alpine railway tunnel in Switzerland is the longest and deepest rail tunnel in the world?",
+    "options": [
+      "Simplon Tunnel",
+      "Mont Blanc Tunnel",
+      "Lötschberg Tunnel",
+      "Gotthard Base Tunnel"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Gotthard Base Tunnel spans 57.09 km under the Swiss Alps, reaching depths of up to 2,300 meters."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which high-altitude border pass connects Pakistan-administered Gilgit-Baltistan with Xinjiang, China, along the Karakoram Highway?",
+    "options": [
+      "Khunjerab Pass",
+      "Mintaka Pass",
+      "Aghil Pass",
+      "Karakoram Pass"
+    ],
+    "correctIndex": 0,
+    "explanation": "Khunjerab Pass (4,693 m) is the highest paved international border crossing in the world, linking Pakistan and China."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which pass through the Hindu Kush provides the primary road link between Kabul and northern Afghanistan?",
+    "options": [
+      "Bolan Pass",
+      "Salang Pass",
+      "Gomal Pass",
+      "Wakhan Pass"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Salang Pass (3,878 m), bypassed by the Salang Tunnel, is the critical north–south artery across Afghanistan's Hindu Kush."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which historic gap in the Appalachian Mountains allowed early American settlers to cross into Kentucky?",
+    "options": [
+      "Donner Pass",
+      "Kicking Horse Pass",
+      "Cumberland Gap",
+      "Loveland Pass"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Cumberland Gap near the tri-state junction of Kentucky, Tennessee, and Virginia was the key gateway for westward expansion."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which famous pass in the Sierra Nevada of California is remembered for a stranded wagon party in the winter of 1846–1847?",
+    "options": [
+      "Tioga Pass",
+      "Cajon Pass",
+      "Snoqualmie Pass",
+      "Donner Pass"
+    ],
+    "correctIndex": 3,
+    "explanation": "Donner Pass (2,151 m) is named after the ill-fated Donner Party trapped by heavy snowstorms while crossing the Sierra Nevada."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which pass in Arunachal Pradesh links India with Myanmar along the historic World War II Stilwell (Ledo) Road?",
+    "options": [
+      "Pangsau Pass",
+      "Bum La",
+      "Sela Pass",
+      "Niti Pass"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pangsau Pass crosses the Patkai Range on the India–Myanmar border and carried the Ledo Road during World War II."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which is the largest and highest plateau in the world?",
+    "options": [
+      "Deccan Plateau",
+      "Tibetan Plateau",
+      "Colorado Plateau",
+      "Patagonian Plateau"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Tibetan Plateau covers about 2.5 million sq km at an average elevation exceeding 4,500 meters."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which plateau in eastern India is often called the 'Ruhr of India' due to its rich coal and mineral deposits?",
+    "options": [
+      "Malwa Plateau",
+      "Deccan Plateau",
+      "Chota Nagpur Plateau",
+      "Meghalaya Plateau"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Chota Nagpur Plateau spans Jharkhand and adjacent states and holds major reserves of coal, iron ore, mica, and bauxite."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which major Indian volcanic plateau is famous for its black cotton (regur) soil?",
+    "options": [
+      "Bundelkhand Plateau",
+      "Chota Nagpur Plateau",
+      "Shillong Plateau",
+      "Deccan Plateau"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Deccan Plateau's northwestern region is blanketed by basaltic lava flows that weathered into fertile black soil."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The Grand Canyon is carved deeply into which North American plateau?",
+    "options": [
+      "Colorado Plateau",
+      "Columbia Plateau",
+      "Ozark Plateau",
+      "Piedmont Plateau"
+    ],
+    "correctIndex": 0,
+    "explanation": "Over millions of years, the Colorado River incised the Colorado Plateau across the US Four Corners region to form the Grand Canyon."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The Patagonian Plateau lies mainly in the southern portion of which country?",
+    "options": [
+      "Brazil",
+      "Argentina",
+      "Peru",
+      "Chile"
+    ],
+    "correctIndex": 1,
+    "explanation": "Patagonia's semi-arid stepped plateau stretches across southern Argentina east of the Andes rain shadow."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The Anatolian Plateau covers most of the Asian portion of which country?",
+    "options": [
+      "Iran",
+      "Greece",
+      "Turkey",
+      "Syria"
+    ],
+    "correctIndex": 2,
+    "explanation": "Anatolia (Asia Minor) forms the heartland of Turkey, framed by the Pontic and Taurus mountain chains."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "The Kimberley Plateau, famous for diamonds and rugged gorges, is located in which country?",
+    "options": [
+      "South Africa",
+      "Brazil",
+      "Namibia",
+      "Australia"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Kimberley Plateau sits in far northern Western Australia and is drained by rivers such as the Ord and Fitzroy."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which highland plateau is often called the 'Roof of Africa' and forms the primary source of the Blue Nile?",
+    "options": [
+      "Ethiopian Highlands",
+      "Katanga Plateau",
+      "Bié Plateau",
+      "Jos Plateau"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Ethiopian Highlands feed Lake Tana and the Blue Nile, which supplies most of the Nile River's floodwater."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "The Altiplano, the world's highest inhabited plateau outside Tibet, lies in the central Andes of which two countries primarily?",
+    "options": [
+      "Ecuador and Colombia",
+      "Bolivia and Peru",
+      "Chile and Argentina",
+      "Argentina and Brazil"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Altiplano spans mainly western Bolivia and southern Peru and holds Lake Titicaca."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which plateau lies between the Aravalli Range to its northwest and the Vindhya Range to its south in India?",
+    "options": [
+      "Deccan Plateau",
+      "Bundelkhand Plateau",
+      "Malwa Plateau",
+      "Baghelkhand Plateau"
+    ],
+    "correctIndex": 2,
+    "explanation": "The volcanic Malwa Plateau spans western Madhya Pradesh and southeastern Rajasthan and is drained by rivers like the Chambal."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "China's Loess Plateau is named for thick deposits of fine yellow silt transported primarily by what agent?",
+    "options": [
+      "Glaciers",
+      "Ocean tides",
+      "Volcanic lahars",
+      "Wind"
+    ],
+    "correctIndex": 3,
+    "explanation": "Millions of years of windblown silt (loess) from northwestern deserts built up the plateau along the Yellow River."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which vast plateau occupies central Spain and includes the capital city Madrid?",
+    "options": [
+      "Meseta Central",
+      "Massif Central",
+      "Bavarian Plateau",
+      "Bohemian Plateau"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Meseta Central is an elevated inner plateau covering much of the Iberian Peninsula in Spain."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which mineral-rich plateau in the southern Democratic Republic of the Congo is globally famous for cobalt and copper?",
+    "options": [
+      "Ethiopian Highlands",
+      "Katanga Plateau",
+      "Adamawa Plateau",
+      "Bié Plateau"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Katanga Plateau forms part of the Central African Copperbelt and supplies a major share of the world's cobalt."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "The Shan Plateau lies in the eastern highlands of which Southeast Asian country?",
+    "options": [
+      "Thailand",
+      "Vietnam",
+      "Myanmar",
+      "Laos"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Shan Plateau covers eastern Myanmar and is deeply incised by the Salween (Thanlwin) River."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which plateau sits between the Chota Nagpur Plateau to the north and the Godavari basin to the south, spanning Bastar in Chhattisgarh?",
+    "options": [
+      "Malwa Plateau",
+      "Karbi-Anglong Plateau",
+      "Mewar Plateau",
+      "Dandakaranya Plateau"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Dandakaranya region is a forested, mineral-rich plateau stretching mainly across southern Chhattisgarh and parts of Odisha."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which mountain ranges converge to form the geological junction known as the Pamir Knot?",
+    "options": [
+      "Himalayas, Karakoram, Hindu Kush, Kunlun, and Tian Shan",
+      "Alps, Pyrenees, Apennines, and Carpathians",
+      "Rockies, Sierra Nevada, and Cascades",
+      "Andes, Brazilian Highlands, and Guiana Shield"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Pamir Knot in Central Asia is a radiating nexus linking the major mountain chains of South, Central, and East Asia."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "The Massif Central is an ancient highland plateau covering roughly one-sixth of which European country?",
+    "options": [
+      "Germany",
+      "France",
+      "Italy",
+      "Poland"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Massif Central in south-central France consists of eroded Hercynian uplands and extinct volcanic chains like the Chaîne des Puys."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "The Columbia Plateau in the northwestern United States was primarily formed by what geological process?",
+    "options": [
+      "Coral reef uplift",
+      "Windblown sand deposition",
+      "Massive flood basalt lava eruptions",
+      "Folding of limestone beds"
+    ],
+    "correctIndex": 2,
+    "explanation": "Extensive Miocene flood basalts created the Columbia River Plateau across Washington, Oregon, and Idaho."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "The plateau of Bundelkhand is drained mainly by tributaries of which major Indian river?",
+    "options": [
+      "Narmada",
+      "Godavari",
+      "Mahanadi",
+      "Yamuna"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rivers such as the Betwa, Ken, and Dhasan flow northward off the Bundelkhand Plateau into the Yamuna River."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which plateau located between the Eastern and Western branches of the East African Rift hosts Lake Victoria?",
+    "options": [
+      "East African Plateau",
+      "Tibesti Plateau",
+      "Ahaggar Plateau",
+      "Drakensberg Plateau"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lake Victoria occupies a broad shallow basin atop the East African Plateau bordered by Uganda, Kenya, and Tanzania."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which is the longest glacier in the Karakoram Range and the second longest outside the polar regions?",
+    "options": [
+      "Gangotri Glacier",
+      "Siachen Glacier",
+      "Baltoro Glacier",
+      "Zemu Glacier"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Siachen Glacier measures about 76 km in length and is also the world's highest battlefield."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The Ganga (Ganges) River originates as the Bhagirathi from which Himalayan glacier?",
+    "options": [
+      "Yamunotri Glacier",
+      "Pindari Glacier",
+      "Gangotri Glacier",
+      "Milam Glacier"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Bhagirathi emerges from the Gomukh ice cave at the snout of the Gangotri Glacier in Uttarakhand."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Which is the longest glacier in the world?",
+    "options": [
+      "Siachen Glacier",
+      "Vatnajökull",
+      "Hubbard Glacier",
+      "Lambert Glacier"
+    ],
+    "correctIndex": 3,
+    "explanation": "East Antarctica's Lambert Glacier exceeds 435 km in length (and over 1,400 km including the Amery Ice Shelf drainage system)."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which glacier in Tajikistan's Pamir Mountains is the longest valley glacier outside the polar regions?",
+    "options": [
+      "Fedchenko Glacier",
+      "Siachen Glacier",
+      "Aletsch Glacier",
+      "Biafo Glacier"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Fedchenko Glacier stretches about 77 km, slightly surpassing the Karakoram's Siachen Glacier (~76 km)."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Zemu Glacier, the largest glacier in the Eastern Himalayas, feeds the Teesta River in which Indian state?",
+    "options": [
+      "Arunachal Pradesh",
+      "Sikkim",
+      "West Bengal",
+      "Assam"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zemu Glacier lies at the base of Kangchenjunga in northwestern Sikkim."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which glacier is the longest in the European Alps?",
+    "options": [
+      "Mer de Glace",
+      "Gorner Glacier",
+      "Aletsch Glacier",
+      "Pasterze Glacier"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Great Aletsch Glacier in Switzerland's Jungfrau-Aletsch UNESCO region stretches roughly 20–23 km."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Bara Shigri, the largest glacier in Himachal Pradesh, lies in which valley?",
+    "options": [
+      "Kullu Valley",
+      "Kangra Valley",
+      "Chamba Valley",
+      "Lahaul–Spiti (Chandra Valley)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bara Shigri stretches about 28 km in the Chandra Valley of Lahaul and Spiti, feeding the Chenab River."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Which iconic glacier in Argentine Patagonia is famous for regularly calving massive icebergs into Lago Argentino?",
+    "options": [
+      "Perito Moreno Glacier",
+      "Upsala Glacier",
+      "Franz Josef Glacier",
+      "Hubbard Glacier"
+    ],
+    "correctIndex": 0,
+    "explanation": "Perito Moreno Glacier in Los Glaciares National Park is one of the world's most accessible and photographed advancing glaciers."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Vatnajökull, Europe's largest ice cap by volume, is located in which country?",
+    "options": [
+      "Norway",
+      "Iceland",
+      "Switzerland",
+      "Greenland"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vatnajökull covers around 8% of Iceland and conceals several active volcanoes beneath its ice."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which glacier in the Karakoram Range leads trekkers to Concordia and the base camps of K2 and Broad Peak?",
+    "options": [
+      "Zemu Glacier",
+      "Pindari Glacier",
+      "Baltoro Glacier",
+      "Gangotri Glacier"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 63 km Baltoro Glacier in Gilgit-Baltistan winds past dramatic granite towers like Trango Towers to Concordia."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Jostedalsbreen is the largest glacier on the mainland of which region?",
+    "options": [
+      "North America",
+      "South America",
+      "New Zealand",
+      "Continental Europe"
+    ],
+    "correctIndex": 3,
+    "explanation": "Located in western Norway, Jostedalsbreen is the largest ice cap on mainland continental Europe."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Yosemite Valley, known for sheer granite cliffs like El Capitan and Half Dome, lies in which US mountain range?",
+    "options": [
+      "Sierra Nevada",
+      "Rocky Mountains",
+      "Appalachian Mountains",
+      "Cascade Range"
+    ],
+    "correctIndex": 0,
+    "explanation": "Glacial carving shaped Yosemite Valley out of granite bedrock in California's Sierra Nevada."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "The Nubra Valley in Ladakh is drained primarily by the Nubra and which other major river?",
+    "options": [
+      "Zanskar River",
+      "Shyok River",
+      "Sutlej River",
+      "Chenab River"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Nubra River, fed by the Siachen Glacier, meets the Shyok River in the high-altitude Nubra Valley."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "easy",
+    "questionText": "Silent Valley National Park, celebrated for its undisturbed tropical evergreen rainforest, is located in which state?",
+    "options": [
+      "Tamil Nadu",
+      "Karnataka",
+      "Kerala",
+      "Goa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Silent Valley lies in the Nilgiri Hills of Palakkad district, Kerala, and is famous for the endangered lion-tailed macaque."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Yumthang Valley, often called the 'Valley of Flowers' of the Northeast, is located in which Indian state?",
+    "options": [
+      "Arunachal Pradesh",
+      "Meghalaya",
+      "Assam",
+      "Sikkim"
+    ],
+    "correctIndex": 3,
+    "explanation": "Yumthang Valley lies in North Sikkim at about 3,564 meters and blooms with rhododendrons each spring."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "The Dzüko Valley, renowned for its seasonal endemic Dzüko lily, straddles the border of which two Indian states?",
+    "options": [
+      "Nagaland and Manipur",
+      "Assam and Meghalaya",
+      "Sikkim and West Bengal",
+      "Mizoram and Tripura"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dzüko Valley sits behind the Japfü and Iso ranges along the border of Nagaland and Manipur."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "medium",
+    "questionText": "Araku Valley, famous for its coffee plantations and tribal heritage, is situated in the Eastern Ghats of which state?",
+    "options": [
+      "Odisha",
+      "Andhra Pradesh",
+      "Telangana",
+      "Chhattisgarh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Araku Valley lies in Alluri Sitharama Raju district of Andhra Pradesh near Visakhapatnam."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which U-shaped glacial valley in the Swiss Alps is nicknamed the 'Valley of 72 Waterfalls'?",
+    "options": [
+      "Engadin Valley",
+      "Chamonix Valley",
+      "Lauterbrunnen Valley",
+      "Zermatt Valley"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lauterbrunnen Valley features sheer limestone walls with dozens of hanging waterfalls, including Staubbach Falls."
+  },
+  {
+    "topicId": "mountains",
+    "difficulty": "hard",
+    "questionText": "Which valley in the Eastern Himalayas lies between Sikkim and Bhutan and provides access to Nathu La and Jelep La?",
+    "options": [
+      "Spiti Valley",
+      "Zanskar Valley",
+      "Hunza Valley",
+      "Chumbi Valley"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Chumbi Valley is a strategically vital Tibetan wedge separating India's Sikkim from Bhutan near the Doklam plateau."
+  }
+]

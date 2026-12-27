@@ -1,0 +1,1602 @@
+[
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Silent Valley National Park, famous for the endangered lion-tailed macaque, is located in which state?",
+    "options": ["Kerala", "Tamil Nadu", "Karnataka", "Goa"],
+    "correctIndex": 0,
+    "explanation": "Silent Valley National Park lies in the Nilgiri Hills of Palakkad district, Kerala, and preserves one of India's last undisturbed tropical evergreen forests."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Valley of Flowers National Park, a UNESCO World Heritage Site known for alpine meadows, is located in which state?",
+    "options": ["Himachal Pradesh", "Uttarakhand", "Sikkim", "Arunachal Pradesh"],
+    "correctIndex": 1,
+    "explanation": "Valley of Flowers National Park sits in Chamoli district of Uttarakhand and forms part of the Nanda Devi Biosphere Reserve."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Bandhavgarh National Park, renowned for having one of the highest densities of Royal Bengal tigers in India, is in which state?",
+    "options": ["Maharashtra", "Rajasthan", "Madhya Pradesh", "Chhattisgarh"],
+    "correctIndex": 2,
+    "explanation": "Bandhavgarh National Park lies in Umaria district of Madhya Pradesh in the Vindhya Range and was once a hunting preserve of the Maharajas of Rewa."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Manas National Park, a UNESCO World Heritage Site bordering Bhutan, is located in which Indian state?",
+    "options": ["Meghalaya", "West Bengal", "Arunachal Pradesh", "Assam"],
+    "correctIndex": 3,
+    "explanation": "Manas National Park is in Assam at the Himalayan foothills and hosts rare species such as the pygmy hog, golden langur, and hispid hare."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Khangchendzonga National Park, India's only 'mixed' UNESCO World Heritage Site, is located in which state?",
+    "options": ["Sikkim", "Uttarakhand", "Himachal Pradesh", "West Bengal"],
+    "correctIndex": 0,
+    "explanation": "Khangchendzonga National Park in Sikkim was inscribed in 2016 under both natural and cultural criteria for its biodiversity and sacred Himalayan peaks."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Nagarhole National Park (also called Rajiv Gandhi National Park) is situated in which southern state?",
+    "options": ["Tamil Nadu", "Karnataka", "Kerala", "Andhra Pradesh"],
+    "correctIndex": 1,
+    "explanation": "Nagarhole National Park spans Kodagu and Mysuru districts in Karnataka and forms part of the Nilgiri Biosphere Reserve."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Eravikulam National Park, home to Anamudi Peak and the largest population of Nilgiri tahr, is in which state?",
+    "options": ["Tamil Nadu", "Karnataka", "Kerala", "Andhra Pradesh"],
+    "correctIndex": 2,
+    "explanation": "Eravikulam National Park lies in the Western Ghats of Idukki district, Kerala, and is also famous for the Neelakurinji blooms every 12 years."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Desert National Park, a prime habitat for the critically endangered Great Indian Bustard, is located in which state?",
+    "options": ["Gujarat", "Haryana", "Punjab", "Rajasthan"],
+    "correctIndex": 3,
+    "explanation": "Desert National Park covers parts of Jaisalmer and Barmer districts in the Thar Desert of western Rajasthan."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Valmiki National Park, the only national park in its state, is located in which Indian state?",
+    "options": ["Bihar", "Jharkhand", "Odisha", "Uttar Pradesh"],
+    "correctIndex": 0,
+    "explanation": "Valmiki National Park lies in West Champaran district of Bihar along the Gandak River near the Nepal border."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Blackbuck National Park at Velavadar, dedicated to the conservation of grassland blackbucks, is in which state?",
+    "options": ["Rajasthan", "Gujarat", "Madhya Pradesh", "Maharashtra"],
+    "correctIndex": 1,
+    "explanation": "Velavadar Blackbuck National Park sits in the Bhal region of Bhavnagar district, Gujarat, and is also a major roosting ground for harriers."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Sanjay Gandhi National Park, which encloses the ancient Buddhist Kanheri Caves within a major metropolitan area, is located in which city?",
+    "options": ["Pune", "Hyderabad", "Mumbai", "Bengaluru"],
+    "correctIndex": 2,
+    "explanation": "Sanjay Gandhi National Park (formerly Borivali National Park) lies in northern Mumbai, Maharashtra, and shelters leopards and the rock-cut Kanheri Caves."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Great Himalayan National Park, inscribed as a UNESCO World Heritage Site in 2014, is located in which state?",
+    "options": ["Uttarakhand", "Sikkim", "Arunachal Pradesh", "Himachal Pradesh"],
+    "correctIndex": 3,
+    "explanation": "Great Himalayan National Park sits in Kullu district of Himachal Pradesh and protects high-altitude ecosystems including snow leopards and western tragopans."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Bhitarkanika National Park, famous for its vast mangrove creeks and saltwater crocodiles, is located in which state?",
+    "options": ["Odisha", "West Bengal", "Andhra Pradesh", "Tamil Nadu"],
+    "correctIndex": 0,
+    "explanation": "Bhitarkanika National Park lies in Kendrapara district of Odisha at the Brahmani-Baitarani delta, India's second-largest mangrove ecosystem."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Mudumalai National Park, situated at the tri-junction of Tamil Nadu, Karnataka, and Kerala, falls administratively in which state?",
+    "options": ["Karnataka", "Tamil Nadu", "Kerala", "Andhra Pradesh"],
+    "correctIndex": 1,
+    "explanation": "Mudumalai National Park is in the Nilgiris district of Tamil Nadu, adjoining Bandipur (Karnataka) and Wayanad (Kerala)."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Pin Valley National Park, a cold-desert national park in the Spiti region, is located in which state?",
+    "options": ["Uttarakhand", "Sikkim", "Himachal Pradesh", "Arunachal Pradesh"],
+    "correctIndex": 2,
+    "explanation": "Pin Valley National Park sits in Lahaul and Spiti district of Himachal Pradesh and is home to the Siberian ibex and snow leopard."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Indravati National Park, a noted habitat of the rare wild water buffalo, is located in which state?",
+    "options": ["Jharkhand", "Odisha", "Telangana", "Chhattisgarh"],
+    "correctIndex": 3,
+    "explanation": "Indravati National Park lies in Bijapur district of Chhattisgarh along the Indravati River, a tributary of the Godavari."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Kanger Valley National Park, known for its limestone Kutumsar Caves and Bastar hill myna, is located in which state?",
+    "options": ["Chhattisgarh", "Madhya Pradesh", "Odisha", "Jharkhand"],
+    "correctIndex": 0,
+    "explanation": "Kanger Valley National Park is situated in Bastar district of Chhattisgarh and features dense moist deciduous forests and Tirathgarh Falls."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Betla National Park, located on the Chota Nagpur Plateau and historically one of India's earliest Project Tiger sites, is in which state?",
+    "options": ["Bihar", "Jharkhand", "Chhattisgarh", "Odisha"],
+    "correctIndex": 1,
+    "explanation": "Betla National Park lies in Latehar district of Jharkhand and forms part of the Palamau Tiger Reserve."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "India's first Marine National Park, notified in 1982 in the Gulf of Kutch, belongs to which state?",
+    "options": ["Tamil Nadu", "Maharashtra", "Gujarat", "Kerala"],
+    "correctIndex": 2,
+    "explanation": "The Marine National Park in the Gulf of Kutch lies near Jamnagar, Gujarat, protecting coral reefs, mangroves, and intertidal islands."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Guindy National Park, one of the very few national parks located entirely inside a major Indian city, lies in which metropolis?",
+    "options": ["Hyderabad", "Bengaluru", "Kolkata", "Chennai"],
+    "correctIndex": 3,
+    "explanation": "Guindy National Park lies inside Chennai, Tamil Nadu, preserving a rare remnant of tropical dry evergreen forest alongside blackbucks and spotted deer."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Mollem National Park (within Bhagwan Mahaveer Sanctuary), containing the famous Dudhsagar Falls, is in which state?",
+    "options": ["Goa", "Karnataka", "Maharashtra", "Kerala"],
+    "correctIndex": 0,
+    "explanation": "Mollem National Park sits in the Western Ghats of Goa along the Karnataka border and also houses the 12th-century Tambdi Surla Mahadev temple."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Gorumara National Park, situated in the Dooars floodplains near the Murti and Jaldhaka rivers, is in which state?",
+    "options": ["Assam", "West Bengal", "Sikkim", "Tripura"],
+    "correctIndex": 1,
+    "explanation": "Gorumara National Park lies in Jalpaiguri district of northern West Bengal and is known for its population of Indian one-horned rhinoceroses."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Rajaji National Park, created by merging Chilla, Motichur, and Rajaji sanctuaries, is located in which state?",
+    "options": ["Himachal Pradesh", "Uttar Pradesh", "Uttarakhand", "Haryana"],
+    "correctIndex": 2,
+    "explanation": "Rajaji National Park spans the Shivalik foothills across Haridwar, Dehradun, and Pauri Garhwal districts in Uttarakhand."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Phawngpui National Park, encompassing the highest peak known as the Blue Mountain, is located in which state?",
+    "options": ["Nagaland", "Manipur", "Meghalaya", "Mizoram"],
+    "correctIndex": 3,
+    "explanation": "Phawngpui National Park lies in Lawngtlai district of Mizoram near the Myanmar border and protects rare orchids and Blyth's tragopan."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Balpakram National Park, revered in local Garo tradition as the 'Land of Perpetual Winds', is in which state?",
+    "options": ["Meghalaya", "Assam", "Tripura", "Mizoram"],
+    "correctIndex": 0,
+    "explanation": "Balpakram National Park sits in the South Garo Hills of Meghalaya near the Bangladesh border and features dramatic deep canyons."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Nokrek National Park, a renowned genetic sanctuary for the wild citrus species Citrus indica, is located in which state?",
+    "options": ["Arunachal Pradesh", "Meghalaya", "Manipur", "Nagaland"],
+    "correctIndex": 1,
+    "explanation": "Nokrek National Park lies in the West Garo Hills of Meghalaya and is the core of the UNESCO-listed Nokrek Biosphere Reserve."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Clouded Leopard National Park, carved out of the Sepahijala Wildlife Sanctuary, is located in which northeastern state?",
+    "options": ["Mizoram", "Manipur", "Tripura", "Nagaland"],
+    "correctIndex": 2,
+    "explanation": "Clouded Leopard National Park lies in Sipahijala district of Tripura and serves as a dedicated habitat for the elusive clouded leopard."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Intanki (Ntangki) National Park, known for Hoolock gibbons and dense semi-evergreen forests, is located in which state?",
+    "options": ["Manipur", "Mizoram", "Arunachal Pradesh", "Nagaland"],
+    "correctIndex": 3,
+    "explanation": "Intanki National Park lies in Peren district of Nagaland and is the state's sole national park."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Raimona National Park, notified in 2021 along the Sankosh River bordering Bhutan, is located in which state?",
+    "options": ["Assam", "West Bengal", "Arunachal Pradesh", "Sikkim"],
+    "correctIndex": 0,
+    "explanation": "Raimona National Park is in Kokrajhar district of western Assam (Bodoland Territorial Region) and protects the golden langur."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Dehing Patkai National Park, often nicknamed the 'Amazon of the East' for its lowland rainforest, is located in which state?",
+    "options": ["Arunachal Pradesh", "Assam", "Meghalaya", "Nagaland"],
+    "correctIndex": 1,
+    "explanation": "Dehing Patkai National Park spans Dibrugarh and Tinsukia districts in upper Assam and is home to elephants, hoolock gibbons, and white-winged wood ducks."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Mouling National Park, named after a mountain peak in the Adi language, is situated in which Indian state?",
+    "options": ["Sikkim", "Nagaland", "Arunachal Pradesh", "Mizoram"],
+    "correctIndex": 2,
+    "explanation": "Mouling National Park sits in the Upper Siang district of Arunachal Pradesh and forms part of the Dihang-Dibang Biosphere Reserve."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Saddle Peak National Park, containing the highest point of the archipelago, is located in which part of India?",
+    "options": ["Lakshadweep", "South Andaman", "Great Nicobar", "North Andaman"],
+    "correctIndex": 3,
+    "explanation": "Saddle Peak National Park lies on North Andaman Island in the Andaman and Nicobar Islands, rising to 732 metres."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "In which year was Project Tiger formally launched by the Government of India?",
+    "options": ["1973", "1972", "1975", "1980"],
+    "correctIndex": 0,
+    "explanation": "Project Tiger was launched on 1 April 1973 at Jim Corbett National Park to safeguard India's dwindling Bengal tiger population."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Sathyamangalam Tiger Reserve, a vital corridor linking the Western and Eastern Ghats, is located in which state?",
+    "options": ["Karnataka", "Tamil Nadu", "Kerala", "Andhra Pradesh"],
+    "correctIndex": 1,
+    "explanation": "Sathyamangalam Tiger Reserve lies in Erode district of Tamil Nadu and is the state's largest wildlife sanctuary and tiger reserve."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Panna Tiger Reserve, celebrated for its successful tiger reintroduction programme along the Ken River, is in which state?",
+    "options": ["Uttar Pradesh", "Chhattisgarh", "Madhya Pradesh", "Rajasthan"],
+    "correctIndex": 2,
+    "explanation": "Panna Tiger Reserve sits in the Vindhya Range of Madhya Pradesh across Panna and Chhatarpur districts and is also noted for its diamond-bearing terrain."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Sariska Tiger Reserve, nestled in the Aravalli Hills of Alwar district, is located in which state?",
+    "options": ["Haryana", "Gujarat", "Madhya Pradesh", "Rajasthan"],
+    "correctIndex": 3,
+    "explanation": "Sariska Tiger Reserve is in Rajasthan and became famous as the first reserve in the world where tigers were successfully relocated from Ranthambore in 2008."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Tadoba-Andhari Tiger Reserve, the oldest and largest national park in its state, is located in which Indian state?",
+    "options": ["Maharashtra", "Madhya Pradesh", "Telangana", "Chhattisgarh"],
+    "correctIndex": 0,
+    "explanation": "Tadoba-Andhari Tiger Reserve lies in Chandrapur district in the Vidarbha region of Maharashtra."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Buxa Tiger Reserve, located in the Terai foothills bordering Bhutan, is situated in which state?",
+    "options": ["Assam", "West Bengal", "Sikkim", "Bihar"],
+    "correctIndex": 1,
+    "explanation": "Buxa Tiger Reserve sits in Alipurduar district of northern West Bengal and contains the historic Buxa Fort."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Satkosia Tiger Reserve, spanning a dramatic 22-kilometre gorge carved by the Mahanadi River, is in which state?",
+    "options": ["Chhattisgarh", "Andhra Pradesh", "Odisha", "Jharkhand"],
+    "correctIndex": 2,
+    "explanation": "Satkosia Tiger Reserve lies across Angul, Cuttack, Nayagarh, and Boudh districts in Odisha and is important for gharial conservation."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Pilibhit Tiger Reserve, situated along the India-Nepal border in the Terai Arc landscape, is in which state?",
+    "options": ["Uttarakhand", "Bihar", "Madhya Pradesh", "Uttar Pradesh"],
+    "correctIndex": 3,
+    "explanation": "Pilibhit Tiger Reserve lies in Uttar Pradesh and won the TX2 award for doubling its tiger population ahead of the 2022 target."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Pakke (Pakhui) Tiger Reserve, acclaimed for its community-led Hornbill Nest Adoption Programme, is in which state?",
+    "options": ["Arunachal Pradesh", "Assam", "Nagaland", "Meghalaya"],
+    "correctIndex": 0,
+    "explanation": "Pakke Tiger Reserve is in Pakke-Kessang district of Arunachal Pradesh and hosts four hornbill species."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Dampa Tiger Reserve, the largest wildlife sanctuary in its state, is located in which northeastern state?",
+    "options": ["Tripura", "Mizoram", "Manipur", "Meghalaya"],
+    "correctIndex": 1,
+    "explanation": "Dampa Tiger Reserve lies in western Mizoram near the Bangladesh border, covering tropical forests across the Lushai Hills."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Amrabad Tiger Reserve, formed after the bifurcation of Nagarjunasagar-Srisailam in 2014, is in which state?",
+    "options": ["Andhra Pradesh", "Karnataka", "Telangana", "Maharashtra"],
+    "correctIndex": 2,
+    "explanation": "Amrabad Tiger Reserve lies in the Nallamala Hills of Telangana and is inhabited by the indigenous Chenchu tribe."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Kali Tiger Reserve (formerly known as Dandeli-Anshi Tiger Reserve) is located in which state?",
+    "options": ["Goa", "Maharashtra", "Kerala", "Karnataka"],
+    "correctIndex": 3,
+    "explanation": "Kali Tiger Reserve is in Uttara Kannada district of Karnataka, named after the Kali River that flows through its valleys."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Parambikulam Tiger Reserve, home to the ancient giant Kannimara teak tree, is located in which state?",
+    "options": ["Kerala", "Tamil Nadu", "Karnataka", "Andhra Pradesh"],
+    "correctIndex": 0,
+    "explanation": "Parambikulam Tiger Reserve lies in Palakkad district of Kerala, adjoining Tamil Nadu's Anamalai Tiger Reserve."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Which reserve in Chhattisgarh was notified as India's 56th Tiger Reserve in November 2024?",
+    "options": ["Achanakmar Tiger Reserve", "Guru Ghasidas–Tamor Pingla Tiger Reserve", "Udanti-Sitanadi Tiger Reserve", "Indravati Tiger Reserve"],
+    "correctIndex": 1,
+    "explanation": "Guru Ghasidas–Tamor Pingla Tiger Reserve in northern Chhattisgarh became India's 56th Tiger Reserve, linking Bandhavgarh and Palamau landscapes."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Which reserve in Madhya Pradesh was notified as India's 57th Tiger Reserve in December 2024?",
+    "options": ["Veerangana Durgavati Tiger Reserve", "Sanjay-Dubri Tiger Reserve", "Ratapani Tiger Reserve", "Kuno Tiger Reserve"],
+    "correctIndex": 2,
+    "explanation": "Ratapani Tiger Reserve, near Bhopal in Madhya Pradesh and enclosing the UNESCO-listed Bhimbetka rock shelters, was notified as the 57th Tiger Reserve."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Dholpur-Karauli Tiger Reserve, notified as India's 55th Tiger Reserve in 2023, is located in which state?",
+    "options": ["Uttar Pradesh", "Madhya Pradesh", "Gujarat", "Rajasthan"],
+    "correctIndex": 3,
+    "explanation": "Dholpur-Karauli Tiger Reserve became Rajasthan's fifth tiger reserve, expanding the Ranthambore-Chambal tiger corridor."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Biligirirangana Hills (BRT) Tiger Reserve serves as a unique ecological bridge between the Western and Eastern Ghats in which state?",
+    "options": ["Karnataka", "Tamil Nadu", "Andhra Pradesh", "Kerala"],
+    "correctIndex": 0,
+    "explanation": "BRT Tiger Reserve lies in Chamarajanagar district of southern Karnataka and is home to the Soliga tribal community."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Ranipur Tiger Reserve, notified in 2022 as Uttar Pradesh's fourth tiger reserve, is located in which district?",
+    "options": ["Lakhimpur Kheri", "Chitrakoot", "Pilibhit", "Bijnor"],
+    "correctIndex": 1,
+    "explanation": "Ranipur Tiger Reserve lies in Chitrakoot district in the Bundelkhand region of Uttar Pradesh, contiguous with Madhya Pradesh's Panna landscape."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Vedanthangal Bird Sanctuary, one of India's oldest protected waterbird sanctuaries, is located in which state?",
+    "options": ["Kerala", "Andhra Pradesh", "Tamil Nadu", "Karnataka"],
+    "correctIndex": 2,
+    "explanation": "Vedanthangal Bird Sanctuary sits in Chengalpattu district of Tamil Nadu and hosts thousands of migratory herons, egrets, and storks each winter."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Ranganathittu Bird Sanctuary, situated on islets along the Kaveri River near Srirangapatna, is in which state?",
+    "options": ["Tamil Nadu", "Kerala", "Telangana", "Karnataka"],
+    "correctIndex": 3,
+    "explanation": "Ranganathittu Bird Sanctuary lies in Mandya district of Karnataka and was designated a Ramsar wetland site in 2022."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Salim Ali Bird Sanctuary, situated on Chorao Island along the Mandovi River, is located in which state?",
+    "options": ["Goa", "Kerala", "Maharashtra", "Karnataka"],
+    "correctIndex": 0,
+    "explanation": "Goa's Salim Ali Bird Sanctuary protects mangrove habitats on Chorao Island and is named after the celebrated ornithologist Dr. Salim Ali."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "The Wild Ass Sanctuary, the last natural refuge of the Indian wild ass (khur), is situated in which region?",
+    "options": ["Thar Desert, Rajasthan", "Little Rann of Kutch, Gujarat", "Ladakh Plateau", "Saurashtra Coast, Gujarat"],
+    "correctIndex": 1,
+    "explanation": "The Indian Wild Ass Sanctuary spans the salt flats of the Little Rann of Kutch in Gujarat and is one of India's largest wildlife sanctuaries by area."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Nalsarovar Bird Sanctuary, the largest wetland bird sanctuary in its state and a Ramsar site, is located in which state?",
+    "options": ["Rajasthan", "Maharashtra", "Gujarat", "Madhya Pradesh"],
+    "correctIndex": 2,
+    "explanation": "Nalsarovar Bird Sanctuary lies about 64 km west of Ahmedabad in Gujarat and attracts over 200 species of migratory waterbirds."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Sultanpur National Park and Bird Sanctuary, a popular winter habitat near Gurugram, is located in which state?",
+    "options": ["Rajasthan", "Uttar Pradesh", "Punjab", "Haryana"],
+    "correctIndex": 3,
+    "explanation": "Sultanpur National Park sits in Gurugram district of Haryana and was inscribed as a Ramsar wetland site in 2021."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Gahirmatha Marine Sanctuary, the world's largest mass nesting rookery for Olive Ridley sea turtles, is in which state?",
+    "options": ["Odisha", "Andhra Pradesh", "Tamil Nadu", "West Bengal"],
+    "correctIndex": 0,
+    "explanation": "Gahirmatha Marine Sanctuary lies along the Kendrapara coast of Odisha adjacent to Bhitarkanika National Park."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "National Chambal Sanctuary, created primarily to protect the critically endangered gharial, spans Madhya Pradesh, Uttar Pradesh, and which third state?",
+    "options": ["Haryana", "Rajasthan", "Bihar", "Gujarat"],
+    "correctIndex": 1,
+    "explanation": "National Chambal Sanctuary protects the Chambal River tri-junction across Rajasthan, Madhya Pradesh, and Uttar Pradesh."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Hollongapar Gibbon Sanctuary, India's only sanctuary named after a gibbon species, is located in which state?",
+    "options": ["Meghalaya", "Nagaland", "Assam", "Arunachal Pradesh"],
+    "correctIndex": 2,
+    "explanation": "Hollongapar Gibbon Sanctuary in Jorhat district of Assam houses India's only ape, the western Hoolock gibbon, along with Bengal slow lorises."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Pobitora Wildlife Sanctuary, famed for holding the world's highest density of Indian one-horned rhinoceroses, is in which state?",
+    "options": ["West Bengal", "Manipur", "Tripura", "Assam"],
+    "correctIndex": 3,
+    "explanation": "Pobitora Wildlife Sanctuary lies in Morigaon district near Guwahati, Assam, protecting roughly 100 rhinos within a compact grassland reserve."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Thattekad Bird Sanctuary, the first bird sanctuary in its state and also called Salim Ali Bird Sanctuary, is in which state?",
+    "options": ["Kerala", "Tamil Nadu", "Karnataka", "Goa"],
+    "correctIndex": 0,
+    "explanation": "Thattekad Bird Sanctuary sits in Ernakulam district of Kerala along the Periyar River and is famous for the Sri Lanka frogmouth and Malabar trogon."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Coringa Wildlife Sanctuary, home to India's second-largest stretch of mangrove forests after the Sundarbans, is in which state?",
+    "options": ["Odisha", "Andhra Pradesh", "Tamil Nadu", "West Bengal"],
+    "correctIndex": 1,
+    "explanation": "Coringa Wildlife Sanctuary lies in the Godavari estuary near Kakinada in Andhra Pradesh and shelters fishing cats and smooth-coated otters."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Tal Chhapar Sanctuary, famous for its blackbuck herds and visiting Demoiselle cranes in Churu district, is in which state?",
+    "options": ["Gujarat", "Haryana", "Rajasthan", "Madhya Pradesh"],
+    "correctIndex": 2,
+    "explanation": "Tal Chhapar Sanctuary is a flat saline grassland in Churu district of Rajasthan bordering the Thar Desert."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Okhla Bird Sanctuary sits along the Yamuna River floodplain bordering Delhi and which Uttar Pradesh city?",
+    "options": ["Mathura", "Agra", "Meerut", "Noida"],
+    "correctIndex": 3,
+    "explanation": "Okhla Bird Sanctuary lies at the entry point of the Yamuna into Gautam Buddha Nagar (Noida), Uttar Pradesh."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Pulicat Lake Bird Sanctuary, centred on India's second-largest brackish water lagoon, spans Tamil Nadu and which neighbouring state?",
+    "options": ["Andhra Pradesh", "Odisha", "Karnataka", "Kerala"],
+    "correctIndex": 0,
+    "explanation": "Pulicat Lagoon straddles Tiruvallur district (Tamil Nadu) and Tirupati district (Andhra Pradesh), famous for seasonal flocks of greater flamingos."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Chakrashila Wildlife Sanctuary, one of the primary sanctuaries for the endangered golden langur, is located in which state?",
+    "options": ["Meghalaya", "Assam", "West Bengal", "Arunachal Pradesh"],
+    "correctIndex": 1,
+    "explanation": "Chakrashila Wildlife Sanctuary lies in Kokrajhar and Dhubri districts of western Assam and also encompasses Dheer and Diplai wetlands."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Eaglenest Wildlife Sanctuary, where the bird species Bugun liocichla was discovered in 2006, is located in which state?",
+    "options": ["Sikkim", "Nagaland", "Arunachal Pradesh", "Mizoram"],
+    "correctIndex": 2,
+    "explanation": "Eaglenest Wildlife Sanctuary sits in West Kameng district of Arunachal Pradesh and ranks among Asia's richest birding hotspots."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Mangalajodi, celebrated as 'The Birds' Paradise' for community-led waterfowl conservation, lies on the northern fringe of which lagoon?",
+    "options": ["Pulicat Lake", "Kolleru Lake", "Loktak Lake", "Chilika Lake"],
+    "correctIndex": 3,
+    "explanation": "Mangalajodi is a freshwater wetland in Khordha district of Odisha along the northern edge of Chilika Lake, Asia's largest brackish lagoon."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Sur Sarovar (Keetham Lake) Bird Sanctuary, designated a Ramsar wetland near Agra, is located in which state?",
+    "options": ["Uttar Pradesh", "Rajasthan", "Madhya Pradesh", "Haryana"],
+    "correctIndex": 0,
+    "explanation": "Sur Sarovar Bird Sanctuary sits on the Yamuna floodplain near Agra in Uttar Pradesh and also hosts the Agra Bear Rescue Facility."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Point Calimere (Kodiakkarai) Wildlife and Bird Sanctuary, famous for flamingos and blackbucks along the Palk Strait, is in which state?",
+    "options": ["Andhra Pradesh", "Tamil Nadu", "Puducherry", "Odisha"],
+    "correctIndex": 1,
+    "explanation": "Point Calimere lies on the Coromandel Coast in Nagapattinam and Tiruvarur districts of Tamil Nadu and is a Ramsar wetland site."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Changthang Wildlife Sanctuary, encompassing high-altitude lakes such as Tso Moriri and Pangong Tso, is located in which Union Territory?",
+    "options": ["Jammu and Kashmir", "Himachal Pradesh", "Ladakh", "Sikkim"],
+    "correctIndex": 2,
+    "explanation": "Changthang Wildlife Sanctuary occupies eastern Ladakh's cold-desert plateau and shelters the Tibetan wild ass (kiang) and black-necked crane."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Khijadiya Bird Sanctuary, declared a Ramsar wetland site in 2022 near Jamnagar, is located in which state?",
+    "options": ["Maharashtra", "Rajasthan", "Goa", "Gujarat"],
+    "correctIndex": 3,
+    "explanation": "Khijadiya Bird Sanctuary in Gujarat features a rare combination of freshwater and marine coastal ecosystems along the Gulf of Kutch."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "How many notified Biosphere Reserves exist in India in total?",
+    "options": ["18", "14", "12", "22"],
+    "correctIndex": 0,
+    "explanation": "India has 18 nationally notified Biosphere Reserves established under the Man and the Biosphere framework."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Which was the first Biosphere Reserve established in India (in 1986)?",
+    "options": ["Sundarbans", "Nilgiri", "Nanda Devi", "Gulf of Mannar"],
+    "correctIndex": 1,
+    "explanation": "The Nilgiri Biosphere Reserve, spanning Tamil Nadu, Karnataka, and Kerala in the Western Ghats, became India's first biosphere reserve in 1986."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Following the September 2025 inclusion of Cold Desert Biosphere Reserve, how many Indian biosphere reserves are listed in UNESCO's World Network (MAB)?",
+    "options": ["11", "12", "13", "15"],
+    "correctIndex": 2,
+    "explanation": "With Cold Desert Biosphere Reserve joining in September 2025, 13 of India's 18 biosphere reserves are recognized under UNESCO's Man and the Biosphere network."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Nanda Devi Biosphere Reserve, encompassing alpine glaciers and rare Himalayan flora, is located in which state?",
+    "options": ["Himachal Pradesh", "Sikkim", "Arunachal Pradesh", "Uttarakhand"],
+    "correctIndex": 3,
+    "explanation": "Nanda Devi Biosphere Reserve lies in Uttarakhand across Chamoli, Pithoragarh, and Bageshwar districts."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Which is the largest Biosphere Reserve in India by total geographical area?",
+    "options": ["Great Rann of Kutch", "Gulf of Mannar", "Sundarbans", "Nanda Devi"],
+    "correctIndex": 0,
+    "explanation": "The Great Rann of Kutch Biosphere Reserve in Gujarat covers roughly 12,454 sq km, making it India's largest biosphere reserve."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Which is the smallest Biosphere Reserve in India by area?",
+    "options": ["Nokrek", "Dibru-Saikhowa", "Seshachalam Hills", "Panna"],
+    "correctIndex": 1,
+    "explanation": "Dibru-Saikhowa Biosphere Reserve in Assam covers about 765 sq km, making it India's smallest notified biosphere reserve."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Pachmarhi Biosphere Reserve, located in the Satpura Range, falls in which Indian state?",
+    "options": ["Chhattisgarh", "Maharashtra", "Madhya Pradesh", "Rajasthan"],
+    "correctIndex": 2,
+    "explanation": "Pachmarhi Biosphere Reserve lies in Madhya Pradesh and encompasses Satpura National Park along with Bori and Pachmarhi sanctuaries."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Agasthyamalai Biosphere Reserve spans the southern Western Ghats across Kerala and which neighbouring state?",
+    "options": ["Karnataka", "Andhra Pradesh", "Goa", "Tamil Nadu"],
+    "correctIndex": 3,
+    "explanation": "Agasthyamalai Biosphere Reserve straddles Thiruvananthapuram/Kollam (Kerala) and Tirunelveli/Kanniyakumari (Tamil Nadu)."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Gulf of Mannar Biosphere Reserve, India's first marine biosphere reserve, belongs to which state?",
+    "options": ["Tamil Nadu", "Gujarat", "Andhra Pradesh", "Odisha"],
+    "correctIndex": 0,
+    "explanation": "Located off the southeastern coast of Tamil Nadu between Rameswaram and Thoothukudi, it protects 21 islands, coral reefs, and dugongs."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Achanakmar-Amarkantak Biosphere Reserve is shared between Madhya Pradesh and which other state?",
+    "options": ["Maharashtra", "Chhattisgarh", "Uttar Pradesh", "Jharkhand"],
+    "correctIndex": 1,
+    "explanation": "Achanakmar-Amarkantak spans Bilaspur/Gaurela-Pendra-Marwahi (Chhattisgarh) and Anuppur/Dindori (Madhya Pradesh), the source region of the Narmada and Son rivers."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Cold Desert Biosphere Reserve, added to UNESCO's MAB network in September 2025, is located in which state?",
+    "options": ["Uttarakhand", "Sikkim", "Himachal Pradesh", "Ladakh"],
+    "correctIndex": 2,
+    "explanation": "Cold Desert Biosphere Reserve lies in Lahaul and Spiti district of Himachal Pradesh and includes Pin Valley National Park and Chandratal Lake."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Seshachalam Hills Biosphere Reserve, known for its endemic red sanders forests, is situated in which state?",
+    "options": ["Telangana", "Karnataka", "Tamil Nadu", "Andhra Pradesh"],
+    "correctIndex": 3,
+    "explanation": "Seshachalam Hills Biosphere Reserve lies in the Eastern Ghats of Andhra Pradesh near Tirupati and became a notified biosphere reserve in 2010."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Dihang-Dibang Biosphere Reserve is located in which northeastern Indian state?",
+    "options": ["Arunachal Pradesh", "Assam", "Nagaland", "Sikkim"],
+    "correctIndex": 0,
+    "explanation": "Dihang-Dibang Biosphere Reserve spans high-altitude valleys in Arunachal Pradesh and includes Mouling National Park and Dibang Wildlife Sanctuary."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Which Biosphere Reserve became India's 18th and most recently notified biosphere reserve (2011)?",
+    "options": ["Seshachalam Hills", "Panna", "Cold Desert", "Similipal"],
+    "correctIndex": 1,
+    "explanation": "Panna Biosphere Reserve in Madhya Pradesh was notified in August 2011 as India's 18th biosphere reserve and joined UNESCO's MAB list in 2020."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Which is India's oldest artificial major port on the Bay of Bengal coast?",
+    "options": ["Paradip Port", "Visakhapatnam Port", "Chennai Port", "Kamarajar Port"],
+    "correctIndex": 2,
+    "explanation": "Chennai Port (formerly Madras Port) began artificial harbour operations in 1881 and remains one of India's largest east-coast gateways."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Mundra Port, India's largest private commercial port by cargo volume, is located in which state?",
+    "options": ["Maharashtra", "Andhra Pradesh", "Odisha", "Gujarat"],
+    "correctIndex": 3,
+    "explanation": "Mundra Port lies on the northern shore of the Gulf of Kutch in Gujarat and is operated by Adani Ports."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Mumbai Port is best classified as what type of harbour on India's west coast?",
+    "options": ["Natural harbour", "Artificial tidal harbour", "Riverine port", "Coral lagoon port"],
+    "correctIndex": 0,
+    "explanation": "Mumbai Port sits in a deep natural harbour sheltered by the mainland and Salsette/Mumbai islands on the Arabian Sea."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Prior to the commissioning of the newly approved Vadhavan Port, how many operational major ports function under the Central Government in India?",
+    "options": ["10", "12", "15", "18"],
+    "correctIndex": 1,
+    "explanation": "India has 12 operational major ports—six on the west coast and six on the east coast—with Vadhavan approved as the 13th."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "The Vallarpadam International Container Transshipment Terminal is part of which major port?",
+    "options": ["New Mangalore Port", "Mormugao Port", "Kochi Port", "V.O. Chidambaranar Port"],
+    "correctIndex": 2,
+    "explanation": "Vallarpadam Terminal operates under Kochi Port in Kerala and was India's first container transshipment terminal in a special economic zone."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Haldia Dock Complex serves as a deep-water satellite dock system to which major riverine port?",
+    "options": ["Paradip Port", "Visakhapatnam Port", "Kakinada Port", "Syama Prasad Mookerjee Port (Kolkata)"],
+    "correctIndex": 3,
+    "explanation": "Located at the confluence of the Haldi and Hooghly rivers, Haldia handles deep-draft bulk and petroleum cargo for Kolkata's major port."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Krishnapatnam Port, a major deep-water non-major port on the Bay of Bengal, is located in which state?",
+    "options": ["Andhra Pradesh", "Tamil Nadu", "Odisha", "West Bengal"],
+    "correctIndex": 0,
+    "explanation": "Krishnapatnam Port sits in Nellore district of Andhra Pradesh and handles large coal, container, and bulk shipments."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Dhamra Port, situated north of the mouth of the Dhamra River on the Bay of Bengal, lies in which state?",
+    "options": ["West Bengal", "Odisha", "Andhra Pradesh", "Tamil Nadu"],
+    "correctIndex": 1,
+    "explanation": "Dhamra Port is in Bhadrak district of Odisha, close to the Bhitarkanika mangroves and Gahirmatha coastline."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Which large man-made island in Kerala hosts the administrative headquarters of Kochi Port and the Southern Naval Command?",
+    "options": ["Vypin Island", "Kavaratti Island", "Willingdon Island", "Bolgatty Island"],
+    "correctIndex": 2,
+    "explanation": "Willingdon Island was created in the 1930s using dredged soil from Vembanad Lake under the supervision of Robert Bristow."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Pipavav Port, recognized as India's first private-sector port, is located in which state?",
+    "options": ["Maharashtra", "Goa", "Karnataka", "Gujarat"],
+    "correctIndex": 3,
+    "explanation": "Port Pipavav sits on the Saurashtra coast in Amreli district of Gujarat and serves as a major container and Ro-Ro gateway."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Galathea Bay, earmarked for India's mega International Container Transshipment Port (ICTP), is located on which island?",
+    "options": ["Great Nicobar Island", "Little Andaman Island", "Car Nicobar Island", "Minicoy Island"],
+    "correctIndex": 0,
+    "explanation": "Galathea Bay lies at the southern tip of Great Nicobar Island near major east-west international shipping lanes in the Indian Ocean."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Dahej Port, a prominent LNG import and chemical cargo terminal in the Gulf of Khambhat, is situated in which state?",
+    "options": ["Maharashtra", "Gujarat", "Karnataka", "Odisha"],
+    "correctIndex": 1,
+    "explanation": "Dahej Port is in Bharuch district of Gujarat and serves the Petroleum, Chemicals and Petrochemicals Investment Region (PCPIR)."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Gangavaram Port, one of India's deepest ports on the east coast, is located just south of which city?",
+    "options": ["Chennai", "Paradip", "Visakhapatnam", "Kakinada"],
+    "correctIndex": 2,
+    "explanation": "Gangavaram Port lies in Andhra Pradesh immediately south of Visakhapatnam Port and can berth giant Capesize vessels."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Under the Major Port Authorities Act, 2021, which major port remained incorporated as a company rather than converting into a Port Authority?",
+    "options": ["V.O. Chidambaranar Port", "Mormugao Port", "Paradip Port", "Kamarajar Port (Ennore)"],
+    "correctIndex": 3,
+    "explanation": "Kamarajar Port at Ennore near Chennai is India's sole corporatized major port, functioning as a subsidiary of Chennai Port Authority."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Cochin International Airport in Kerala earned global acclaim in 2015 for becoming the world's first airport with what feature?",
+    "options": ["Fully solar-powered operations", "Zero concrete runways", "Tidal-powered terminals", "Underground air traffic tower"],
+    "correctIndex": 0,
+    "explanation": "Cochin International Airport (Nedumbassery) became the world's first airport to meet 100% of its electricity demand from solar power plants."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Sardar Vallabhbhai Patel International Airport serves which major Indian city?",
+    "options": ["Surat", "Ahmedabad", "Vadodara", "Rajkot"],
+    "correctIndex": 1,
+    "explanation": "Sardar Vallabhbhai Patel International Airport is located in Hansol, serving Ahmedabad and Gandhinagar in Gujarat."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Sri Guru Ram Dass Jee International Airport serves which city in Punjab?",
+    "options": ["Ludhiana", "Jalandhar", "Amritsar", "Patiala"],
+    "correctIndex": 2,
+    "explanation": "Named after the fourth Sikh Guru, this international airport is located at Raja Sansi near Amritsar, Punjab."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Chaudhary Charan Singh International Airport is located in which state capital?",
+    "options": ["Patna", "Jaipur", "Bhopal", "Lucknow"],
+    "correctIndex": 3,
+    "explanation": "Located at Amausi, Chaudhary Charan Singh International Airport serves Lucknow, the capital of Uttar Pradesh."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Lal Bahadur Shastri International Airport serves which historic city in Uttar Pradesh?",
+    "options": ["Varanasi", "Prayagraj", "Kanpur", "Gorakhpur"],
+    "correctIndex": 0,
+    "explanation": "Situated at Babatpur, Lal Bahadur Shastri International Airport serves Varanasi and is named after India's second Prime Minister."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Biju Patnaik International Airport serves which eastern Indian state capital?",
+    "options": ["Ranchi", "Bhubaneswar", "Kolkata", "Raipur"],
+    "correctIndex": 1,
+    "explanation": "Biju Patnaik International Airport is located in Bhubaneswar, Odisha, named after the former Chief Minister and aviator."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Dr. Babasaheb Ambedkar International Airport (Sonegaon) serves which city in Maharashtra?",
+    "options": ["Pune", "Aurangabad", "Nagpur", "Nashik"],
+    "correctIndex": 2,
+    "explanation": "Dr. Babasaheb Ambedkar International Airport lies in Nagpur, near the geographic centre of India."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Devi Ahilya Bai Holkar International Airport is situated in which city of Madhya Pradesh?",
+    "options": ["Bhopal", "Gwalior", "Jabalpur", "Indore"],
+    "correctIndex": 3,
+    "explanation": "Indore's international airport is named after the celebrated 18th-century Holkar queen Ahilya Bai Holkar."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Birsa Munda Airport serves which Indian state capital?",
+    "options": ["Ranchi", "Raipur", "Patna", "Shillong"],
+    "correctIndex": 0,
+    "explanation": "Birsa Munda Airport serves Ranchi, Jharkhand, and is named after the revered tribal freedom fighter."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Jay Prakash Narayan International Airport is located in which state capital?",
+    "options": ["Ranchi", "Patna", "Lucknow", "Bhopal"],
+    "correctIndex": 1,
+    "explanation": "Jay Prakash Narayan International Airport serves Patna, the capital of Bihar, named after the independence and socialist leader."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Veer Savarkar International Airport serves which island capital (formerly known as Port Blair)?",
+    "options": ["Kavaratti", "Panaji", "Sri Vijaya Puram", "Puducherry"],
+    "correctIndex": 2,
+    "explanation": "Veer Savarkar International Airport is located in Sri Vijaya Puram in South Andaman and is the primary air gateway to the Andaman and Nicobar Islands."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Shaheed Bhagat Singh International Airport serves Chandigarh along with which adjoining Punjab city?",
+    "options": ["Ludhiana", "Patiala", "Amritsar", "Mohali"],
+    "correctIndex": 3,
+    "explanation": "Located across the border in Mohali (Sahibzada Ajit Singh Nagar), the airport serves the Chandigarh Tricity region."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Sheikh ul-Alam International Airport serves which summer capital?",
+    "options": ["Srinagar", "Shimla", "Dehradun", "Gangtok"],
+    "correctIndex": 0,
+    "explanation": "Located at Budgam south of the city, Sheikh ul-Alam International Airport serves Srinagar in Jammu and Kashmir."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Maharaja Bir Bikram Airport serves which northeastern state capital?",
+    "options": ["Aizawl", "Agartala", "Imphal", "Kohima"],
+    "correctIndex": 1,
+    "explanation": "Maharaja Bir Bikram Airport serves Agartala, Tripura, named after the last ruling king of the Manikya dynasty."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Bir Tikendrajit International Airport is located in which northeastern Indian city?",
+    "options": ["Guwahati", "Aizawl", "Imphal", "Shillong"],
+    "correctIndex": 2,
+    "explanation": "Bir Tikendrajit International Airport serves Imphal, Manipur, honouring the prince who led the Anglo-Manipur War of 1891."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Bagdogra International Airport, the principal aviation hub for Darjeeling and Sikkim travellers, lies in which state?",
+    "options": ["Sikkim", "Assam", "Bihar", "West Bengal"],
+    "correctIndex": 3,
+    "explanation": "Bagdogra International Airport sits near Siliguri in Darjeeling district of northern West Bengal."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Kushok Bakula Rimpochee Airport in Leh is famous as one of the world's highest commercial airports at roughly what elevation?",
+    "options": ["3,256 metres", "1,850 metres", "2,200 metres", "4,590 metres"],
+    "correctIndex": 0,
+    "explanation": "Situated at about 3,256 metres (10,682 ft) in Ladakh, Leh airport requires specialized pilots and morning departures due to thin mountain air."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Kannur International Airport, Kerala's fourth international airport opened in 2018, serves which geographic region of the state?",
+    "options": ["Travancore", "Malabar (North Kerala)", "Kuttanad", "Central Cochin"],
+    "correctIndex": 1,
+    "explanation": "Kannur International Airport lies at Mattannur in northern Kerala, complementing Thiruvananthapuram, Kochi, and Kozhikode airports."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "In which year was the Tata Iron and Steel Company (TISCO) established at Sakchi (now Jamshedpur)?",
+    "options": ["1895", "1919", "1907", "1932"],
+    "correctIndex": 2,
+    "explanation": "Founded by Jamsetji Tata's vision and led by Dorabji Tata, TISCO was established on 26 August 1907 and began steel output in 1912."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Visakhapatnam Steel Plant (RINL) holds which geographic distinction among India's public-sector integrated steel plants?",
+    "options": ["Oldest plant in India", "Highest-altitude plant", "Largest riverine plant", "First shore-based integrated steel plant"],
+    "correctIndex": 3,
+    "explanation": "Located right on the Bay of Bengal coast in Andhra Pradesh, Visakhapatnam Steel Plant (Vizag Steel) is India's first shore-based integrated steel plant."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Where is the corporate headquarters of the Steel Authority of India Limited (SAIL) located?",
+    "options": ["New Delhi", "Kolkata", "Ranchi", "Bokaro"],
+    "correctIndex": 0,
+    "explanation": "SAIL, a Maharatna public-sector enterprise overseeing Bhilai, Durgapur, Rourkela, Bokaro, and IISCO plants, is headquartered in New Delhi."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "The Visvesvaraya Iron and Steel Plant (VISL) is located at Bhadravati in which state?",
+    "options": ["Tamil Nadu", "Karnataka", "Andhra Pradesh", "Telangana"],
+    "correctIndex": 1,
+    "explanation": "Founded in 1923 with Sir M. Visvesvaraya's guidance on the banks of the Bhadra River, VISL is in Shivamogga district of Karnataka."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Vijayanagar Works, one of India's largest single-location steel plants operated by JSW Steel, is located in which state?",
+    "options": ["Maharashtra", "Gujarat", "Karnataka", "Odisha"],
+    "correctIndex": 2,
+    "explanation": "JSW Vijayanagar Works is situated at Toranagallu in Ballari district of Karnataka near rich iron ore deposits."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Tata Steel's major greenfield Kalinganagar Steel Plant is located in which Indian state?",
+    "options": ["Jharkhand", "West Bengal", "Chhattisgarh", "Odisha"],
+    "correctIndex": 3,
+    "explanation": "Kalinganagar Steel Plant sits in Jajpur district of Odisha, leveraging nearby iron ore belts and proximity to Paradip and Dhamra ports."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Which coastal steel plant on the Tapi estuary in Gujarat is operated by ArcelorMittal Nippon Steel India?",
+    "options": ["Hazira Steel Plant", "Mundra Steel Plant", "Kandla Steel Plant", "Bhavnagar Steel Plant"],
+    "correctIndex": 0,
+    "explanation": "Hazira Steel Plant near Surat, Gujarat, is a major integrated flat-steel manufacturing complex situated beside its own captive port."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Established in 1874 near Kulti in West Bengal, which pioneering firm built India's first successful modern blast furnace for pig iron?",
+    "options": ["Mysore Iron Works", "Bengal Iron Works", "Kalinga Steel Company", "Madras Iron Foundry"],
+    "correctIndex": 1,
+    "explanation": "Bengal Iron Works at Kulti (later merged into IISCO) pioneered modern coke-fired blast furnace iron production in India in 1874."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Which dedicated SAIL unit in West Bengal specializes in alloy and special steels, separate from the integrated Durgapur Steel Plant?",
+    "options": ["Burnpur Special Foundry", "Haldia Forge Works", "Alloy Steels Plant (Durgapur)", "Asansol Stainless Unit"],
+    "correctIndex": 2,
+    "explanation": "SAIL's Alloy Steels Plant in Durgapur produces specialized stainless, tool, and defence-grade alloy steels."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Dolvi Works, a major coastal integrated steel plant operated by JSW Steel, is located in which district of Maharashtra?",
+    "options": ["Pune", "Nagpur", "Solapur", "Raigad"],
+    "correctIndex": 3,
+    "explanation": "Dolvi Works sits along the Amba River estuary in Raigad district of Maharashtra, south of Mumbai."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Korba Super Thermal Power Plant (NTPC), situated beside a major coal belt along the Hasdeo River, is located in which state?",
+    "options": ["Chhattisgarh", "Odisha", "Madhya Pradesh", "Jharkhand"],
+    "correctIndex": 0,
+    "explanation": "Korba in Chhattisgarh is a major power generation hub hosting NTPC's pit-head Korba Super Thermal Power Plant alongside state-run units."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Simhadri Super Thermal Power Station (NTPC), located near Visakhapatnam along the coast, lies in which state?",
+    "options": ["Tamil Nadu", "Andhra Pradesh", "Odisha", "Telangana"],
+    "correctIndex": 1,
+    "explanation": "Simhadri Super Thermal Power Station (2,000 MW) is a coal-based NTPC plant situated in Visakhapatnam district of Andhra Pradesh."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Chandrapur Super Thermal Power Station, the largest thermal power plant in its state (operated by Mahagenco), is located in which Indian state?",
+    "options": ["Gujarat", "Madhya Pradesh", "Maharashtra", "Karnataka"],
+    "correctIndex": 2,
+    "explanation": "Chandrapur Super Thermal Power Station (2,920 MW) sits in the Vidarbha region of Maharashtra near the Wardha Valley coalfields."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "The proposed Kovvada Nuclear Power Project, earmarked by NPCIL on the eastern coast, is located in which state?",
+    "options": ["Tamil Nadu", "Karnataka", "Odisha", "Andhra Pradesh"],
+    "correctIndex": 3,
+    "explanation": "Kovvada lies in Srikakulam district of Andhra Pradesh and is designated for light-water nuclear reactors under India's coastal nuclear park plan."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "The Gorakhpur Haryana Anu Vidyut Pariyojana nuclear plant (under construction) is located in which district of Haryana?",
+    "options": ["Fatehabad", "Gurugram", "Ambala", "Rohtak"],
+    "correctIndex": 0,
+    "explanation": "Despite sharing its name with a city in Uttar Pradesh, Gorakhpur village hosting this nuclear plant lies in Fatehabad district of Haryana."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "The proposed Jaitapur Nuclear Power Project, planned in collaboration with France's EDF, is situated in which district of Maharashtra?",
+    "options": ["Palghar", "Ratnagiri", "Thane", "Kolhapur"],
+    "correctIndex": 1,
+    "explanation": "Jaitapur lies on the Konkan coast in Ratnagiri district of Maharashtra and is planned to host six EPR units."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Vindhyachal Thermal Power Station (4,760 MW), India's largest operational thermal power plant by capacity, is in which state?",
+    "options": ["Chhattisgarh", "Uttar Pradesh", "Madhya Pradesh", "Gujarat"],
+    "correctIndex": 2,
+    "explanation": "Operated by NTPC in Singrauli district of Madhya Pradesh, Vindhyachal is the largest coal-fired power station in India."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Neyveli Thermal Power Station, uniquely fuelled primarily by lignite deposits, is located in which state?",
+    "options": ["Andhra Pradesh", "Gujarat", "Rajasthan", "Tamil Nadu"],
+    "correctIndex": 3,
+    "explanation": "Operated by NLC India in Cuddalore district of Tamil Nadu, Neyveli sits atop India's richest brown-coal (lignite) reserves."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Mundra Thermal Power Station (4,620 MW), one of India's largest private-sector coal power plants, is located in which state?",
+    "options": ["Gujarat", "Maharashtra", "Karnataka", "Odisha"],
+    "correctIndex": 0,
+    "explanation": "Located near Mundra Port in Kutch district of Gujarat, the Adani Power plant uses supercritical technology powered mainly by imported coal."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Sipat Super Thermal Power Plant (2,980 MW), operated by NTPC, is situated in which state?",
+    "options": ["Madhya Pradesh", "Chhattisgarh", "Odisha", "Jharkhand"],
+    "correctIndex": 1,
+    "explanation": "Sipat Super Thermal Power Plant lies in Bilaspur district of Chhattisgarh and was one of India's first supercritical NTPC plants."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Talcher Super Thermal Power Station (Kaniha) is located in which coal-rich eastern state?",
+    "options": ["Jharkhand", "West Bengal", "Odisha", "Bihar"],
+    "correctIndex": 2,
+    "explanation": "Situated in Angul district of Odisha, Talcher relies on the extensive Talcher coalfields of Mahanadi Coalfields Limited."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Ramagundam Super Thermal Power Station, operated by NTPC on the Godavari belt, is located in which state?",
+    "options": ["Andhra Pradesh", "Maharashtra", "Karnataka", "Telangana"],
+    "correctIndex": 3,
+    "explanation": "Ramagundam in Peddapalli district of Telangana is a major thermal hub also home to India's largest floating solar plant at its reservoir."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Farakka Super Thermal Power Station, located near the Ganga feeder canal, lies in which state?",
+    "options": ["West Bengal", "Bihar", "Jharkhand", "Assam"],
+    "correctIndex": 0,
+    "explanation": "Farakka Super Thermal Power Station sits in Murshidabad district of West Bengal and draws coal from the Rajmahal coalfields."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "NTPC's Kahalgaon Super Thermal Power Station is situated in which district of Bihar?",
+    "options": ["Begusarai", "Bhagalpur", "Gaya", "Buxar"],
+    "correctIndex": 1,
+    "explanation": "Kahalgaon Super Thermal Power Station lies near the Ganga in Bhagalpur district of eastern Bihar."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Tehri Hydropower Complex (2,400 MW total), featuring India's tallest dam, is built across which river in Uttarakhand?",
+    "options": ["Alaknanda River", "Yamuna River", "Bhagirathi River", "Mandakini River"],
+    "correctIndex": 2,
+    "explanation": "Tehri Dam stands 260.5 metres tall across the Bhagirathi River near its confluence with the Bhilangana in Uttarakhand."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Koyna Hydroelectric Project (1,960 MW), widely cited as India's largest single completed conventional hydro plant, is in which state?",
+    "options": ["Karnataka", "Himachal Pradesh", "Uttarakhand", "Maharashtra"],
+    "correctIndex": 3,
+    "explanation": "Located in Satara district of Maharashtra in the Western Ghats, Koyna's underground powerhouses are a backbone of the state's grid."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Nathpa Jhakri Hydroelectric Power Plant (1,500 MW) is built on which river in Himachal Pradesh?",
+    "options": ["Sutlej River", "Beas River", "Chenab River", "Ravi River"],
+    "correctIndex": 0,
+    "explanation": "Operated by SJVN, Nathpa Jhakri is a major underground run-of-the-river hydroelectric station across the Sutlej River in Kinnaur and Shimla districts."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "The Baglihar Hydroelectric Power Project (900 MW), constructed in Ramban district of Jammu and Kashmir, is built across which river?",
+    "options": ["Jhelum River", "Chenab River", "Ravi River", "Indus River"],
+    "correctIndex": 1,
+    "explanation": "Baglihar is a run-of-the-river hydroelectric project on the Chenab River in Jammu and Kashmir operated by the J&K State Power Development Corporation."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "The Loktak Hydroelectric Project (105 MW), feeding the northeastern power grid, is located in which state?",
+    "options": ["Mizoram", "Assam", "Manipur", "Meghalaya"],
+    "correctIndex": 2,
+    "explanation": "Commissioned by NHPC in 1983, the Loktak Hydroelectric Project draws water from Loktak Lake in Manipur."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Commissioned in 1897 near Darjeeling in West Bengal, which station is recognized as India's oldest hydroelectric power plant?",
+    "options": ["Shivanasamudra Station", "Pykara Station", "Mandi Shanan Station", "Sidrapong Station"],
+    "correctIndex": 3,
+    "explanation": "Sidrapong Hydroelectric Power Station in Darjeeling began generating 130 kW in November 1897, making it India's earliest hydroelectric facility."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Shivanasamudra Hydroelectric Station (1902), one of Asia's earliest major hydro stations powering Kolar Gold Fields, stands on which river?",
+    "options": ["Kaveri River", "Krishna River", "Tungabhadra River", "Sharavathi River"],
+    "correctIndex": 0,
+    "explanation": "Located in Mandya/Chamarajanagar district of Karnataka, Shivanasamudra harnessed the Kaveri waterfalls under the Mysore kingdom."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "The Subansiri Lower Hydroelectric Project (2,000 MW) is situated on the border of Assam and which state?",
+    "options": ["Nagaland", "Arunachal Pradesh", "Meghalaya", "Sikkim"],
+    "correctIndex": 1,
+    "explanation": "Constructed by NHPC across the Subansiri River (a major Brahmaputra tributary), the project spans Dhemaji (Assam) and Lower Subansiri (Arunachal Pradesh)."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Where is the Bhabha Atomic Research Centre (BARC), India's premier nuclear research facility, located?",
+    "options": ["Bengaluru", "Kalpakkam", "Trombay, Mumbai", "Hyderabad"],
+    "correctIndex": 2,
+    "explanation": "Founded by Dr. Homi J. Bhabha in 1954 as the Atomic Energy Establishment, BARC is located at Trombay in Mumbai, Maharashtra."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Where is the Indian Institute of Science (IISc), established in 1909, located?",
+    "options": ["Pune", "Chennai", "Hyderabad", "Bengaluru"],
+    "correctIndex": 3,
+    "explanation": "Established with support from Jamsetji Tata and the Maharaja of Mysore, IISc is located in Bengaluru, Karnataka."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the Defence Research and Development Organisation (DRDO) located?",
+    "options": ["New Delhi", "Hyderabad", "Bengaluru", "Pune"],
+    "correctIndex": 0,
+    "explanation": "Formed in 1958, DRDO is headquartered at DRDO Bhawan in New Delhi and oversees a nationwide network of defence laboratories."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the Zoological Survey of India (ZSI) located?",
+    "options": ["Dehradun", "Kolkata", "Chennai", "New Delhi"],
+    "correctIndex": 1,
+    "explanation": "Established in 1916, the Zoological Survey of India is headquartered in Kolkata, West Bengal."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Where is the Survey of India, the country's oldest scientific department (founded 1767), headquartered?",
+    "options": ["New Delhi", "Kolkata", "Dehradun", "Hyderabad"],
+    "correctIndex": 2,
+    "explanation": "India's national survey and mapping agency, the Survey of India, is headquartered in Dehradun, Uttarakhand."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Where is the ICMR-National Institute of Virology (NIV) located?",
+    "options": ["Hyderabad", "New Delhi", "Mumbai", "Pune"],
+    "correctIndex": 3,
+    "explanation": "The National Institute of Virology, India's apex virology laboratory under ICMR, is located in Pune, Maharashtra."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Where is the Tata Institute of Fundamental Research (TIFR) headquartered?",
+    "options": ["Mumbai", "Bengaluru", "Pune", "Ahmedabad"],
+    "correctIndex": 0,
+    "explanation": "Founded in 1945 under Dr. Homi Bhabha's leadership, TIFR's main campus sits at Colaba in Mumbai."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Where is the Indian Institute of Astrophysics (IIA), which operates the Hanle Observatory in Ladakh and Kodaikanal Solar Observatory, headquartered?",
+    "options": ["Pune", "Bengaluru", "Nainital", "Ahmedabad"],
+    "correctIndex": 1,
+    "explanation": "Tracing its origins to the Madras Observatory of 1786, the Indian Institute of Astrophysics is headquartered at Koramangala in Bengaluru, Karnataka."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Where is the CSIR-National Chemical Laboratory (NCL) located?",
+    "options": ["Hyderabad", "Ahmedabad", "Pune", "Lucknow"],
+    "correctIndex": 2,
+    "explanation": "Inaugurated in 1950, the CSIR-National Chemical Laboratory is situated in Pune, Maharashtra."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Where is the CSIR-Centre for Cellular and Molecular Biology (CCMB) located?",
+    "options": ["Bengaluru", "Pune", "Kolkata", "Hyderabad"],
+    "correctIndex": 3,
+    "explanation": "CCMB, renowned for genetics, genomics, and wildlife forensics (LaCONES), is located in Hyderabad, Telangana."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Where is the National Centre for Polar and Ocean Research (NCPOR), India's nodal agency for Antarctic and Arctic missions, located?",
+    "options": ["Vasco da Gama, Goa", "Kochi, Kerala", "Chennai, Tamil Nadu", "Visakhapatnam, Andhra Pradesh"],
+    "correctIndex": 0,
+    "explanation": "NCPOR is headquartered at Headland Sada in Vasco da Gama, Goa, under the Ministry of Earth Sciences."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Where is the ICAR-Indian Veterinary Research Institute (IVRI) headquartered?",
+    "options": ["Karnal, Haryana", "Izatnagar (Bareilly), Uttar Pradesh", "Hisar, Haryana", "Bikaner, Rajasthan"],
+    "correctIndex": 1,
+    "explanation": "Established in 1889, IVRI is located at Izatnagar near Bareilly in Uttar Pradesh and is a premier livestock research institution."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Where is the ICMR-National Institute of Nutrition (NIN) located?",
+    "options": ["New Delhi", "Mysuru", "Hyderabad", "Lucknow"],
+    "correctIndex": 2,
+    "explanation": "Originating in Coonoor in 1918 and shifted to Hyderabad in 1958, NIN sets India's recommended dietary allowances."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Where is the Indian Statistical Institute (ISI), founded by P.C. Mahalanobis in 1931, headquartered?",
+    "options": ["New Delhi", "Bengaluru", "Mumbai", "Kolkata"],
+    "correctIndex": 3,
+    "explanation": "ISI is headquartered at Baranagar in Kolkata, West Bengal, with major centres in Delhi, Bengaluru, Chennai, and Tezpur."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Where is the ICAR-Central Marine Fisheries Research Institute (CMFRI) headquartered?",
+    "options": ["Kochi", "Mangaluru", "Visakhapatnam", "Mumbai"],
+    "correctIndex": 0,
+    "explanation": "CMFRI is headquartered in Kochi, Kerala, conducting research on marine fishery stocks and mariculture along India's coastline."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Where is the Saha Institute of Nuclear Physics (SINP), founded by astrophysicist Meghnad Saha, located?",
+    "options": ["Mumbai", "Kolkata", "Bengaluru", "New Delhi"],
+    "correctIndex": 1,
+    "explanation": "Established in 1949 and named after Meghnad Saha, the Saha Institute of Nuclear Physics is located at Bidhannagar (Salt Lake) in Kolkata, West Bengal."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Where is the CSIR-Central Electrochemical Research Institute (CECRI) located?",
+    "options": ["Coimbatore", "Bengaluru", "Karaikudi", "Visakhapatnam"],
+    "correctIndex": 2,
+    "explanation": "Founded in 1948 with support from Alagappa Chettiar, CECRI is headquartered at Karaikudi in Sivaganga district, Tamil Nadu."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Where is the CSIR-National Metallurgical Laboratory (NML) located?",
+    "options": ["Rourkela", "Bhilai", "Durgapur", "Jamshedpur"],
+    "correctIndex": 3,
+    "explanation": "NML sits in Jamshedpur, Jharkhand, conducting research in minerals processing, extractive metallurgy, and materials science."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Where is the Indian National Centre for Ocean Information Services (INCOIS), home to India's tsunami early warning centre, located?",
+    "options": ["Hyderabad", "Chennai", "Kochi", "Goa"],
+    "correctIndex": 0,
+    "explanation": "INCOIS is located in Hyderabad, Telangana, and provides ocean state forecasts and real-time tsunami advisories across the Indian Ocean rim."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Where is the Wadia Institute of Himalayan Geology located?",
+    "options": ["Shimla", "Dehradun", "Gangtok", "Nainital"],
+    "correctIndex": 1,
+    "explanation": "Named after renowned geologist Darashaw Nosherwan Wadia, the institute is located in Dehradun, Uttarakhand."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Where is the Inter-University Centre for Astronomy and Astrophysics (IUCAA) located?",
+    "options": ["Bengaluru", "Ahmedabad", "Pune", "Nainital"],
+    "correctIndex": 2,
+    "explanation": "Founded in 1988 with Jayant Narlikar as founding director, IUCAA is situated inside the Savitribai Phule Pune University campus in Pune."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Where is the ICAR-Central Tobacco Research Institute (CTRI) headquartered?",
+    "options": ["Guntur", "Ongole", "Nellore", "Rajahmundry"],
+    "correctIndex": 3,
+    "explanation": "Established in 1947, CTRI is headquartered at Rajahmundry in East Godavari district of Andhra Pradesh."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Which mammal is the official state animal of Himachal Pradesh as well as the Union Territory animal of Ladakh?",
+    "options": ["Snow Leopard", "Himalayan Tahr", "Musk Deer", "Red Panda"],
+    "correctIndex": 0,
+    "explanation": "The snow leopard (Panthera uncia), an icon of high-altitude Himalayan ecosystems, serves as the official animal of both Himachal Pradesh and Ladakh."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Which deer species is the official state animal of both Madhya Pradesh and Uttar Pradesh?",
+    "options": ["Chinkara", "Barasingha (Swamp Deer)", "Sambar Deer", "Spotted Deer"],
+    "correctIndex": 1,
+    "explanation": "The barasingha (swamp deer), celebrated for its dramatic revival in Kanha National Park, is the state animal of Madhya Pradesh and Uttar Pradesh."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Which mammal serves as the official state animal of Karnataka, Kerala, and Jharkhand?",
+    "options": ["Gaur (Indian Bison)", "Royal Bengal Tiger", "Indian Elephant", "Sambar Deer"],
+    "correctIndex": 2,
+    "explanation": "The Indian elephant (Elephas maximus) is the official state animal of Karnataka, Kerala, and Jharkhand."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Which antelope/gazelle species is the official state animal of Rajasthan?",
+    "options": ["Blackbuck", "Nilgai", "Four-horned Antelope", "Chinkara"],
+    "correctIndex": 3,
+    "explanation": "The chinkara (Indian gazelle), well adapted to arid grasslands and deserts, is the official state animal of Rajasthan."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Which deer species, locally called 'Jinka', is the official state animal of Telangana?",
+    "options": ["Spotted Deer (Chital)", "Blackbuck", "Sambar Deer", "Hog Deer"],
+    "correctIndex": 0,
+    "explanation": "The spotted deer or chital (Axis axis), known as Jinka in Telugu, was adopted as Telangana's official state animal following the state's formation in 2014."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Which bovine species is the official state animal of Chhattisgarh?",
+    "options": ["Mithun (Gayal)", "Wild Water Buffalo", "Gaur", "Nilgai"],
+    "correctIndex": 1,
+    "explanation": "The wild water buffalo (Bubalus arnee) is Chhattisgarh's state animal, with key surviving populations in Udanti and Indravati reserves."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Which marine mammal is designated as the official Union Territory animal of the Andaman and Nicobar Islands?",
+    "options": ["Irrawaddy Dolphin", "Finless Porpoise", "Dugong (Sea Cow)", "Indian Ocean Humpback Dolphin"],
+    "correctIndex": 2,
+    "explanation": "The gentle herbivorous dugong (Dugong dugon), which grazes on seagrass beds around the archipelago, is the official animal of Andaman and Nicobar Islands."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Which distinctive forest bird is the official state bird of both Kerala and Arunachal Pradesh?",
+    "options": ["Malabar Trogon", "Indian Roller", "Hill Myna", "Great Hornbill"],
+    "correctIndex": 3,
+    "explanation": "The great hornbill (Buceros bicornis), famed for its vibrant casque and role in seed dispersal, is the state bird of Kerala and Arunachal Pradesh."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Which familiar songbird is the official state bird of both Bihar and Delhi?",
+    "options": ["House Sparrow", "Asian Koel", "Indian Robin", "Common Myna"],
+    "correctIndex": 0,
+    "explanation": "The house sparrow (Passer domesticus) was designated the official bird of Delhi (2012) and Bihar (2013) to highlight urban conservation."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Which iridescent Himalayan pheasant is the official state bird of Uttarakhand?",
+    "options": ["Western Tragopan", "Himalayan Monal", "Blood Pheasant", "Kalij Pheasant"],
+    "correctIndex": 1,
+    "explanation": "The Himalayan monal (Lophophorus impejanus), locally called danphe, is the official state bird of Uttarakhand."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Which rare forest waterfowl, locally called 'Deo Hanh', is the official state bird of Assam?",
+    "options": ["Bar-headed Goose", "Greater Adjutant", "White-winged Wood Duck", "Cotton Pygmy Goose"],
+    "correctIndex": 2,
+    "explanation": "The endangered white-winged wood duck (Asarcornis scutulata), inhabiting shaded rainforest pools, is Assam's state bird."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Which wading bird is the official state bird of Gujarat?",
+    "options": ["Painted Stork", "Sarus Crane", "Demoiselle Crane", "Greater Flamingo"],
+    "correctIndex": 3,
+    "explanation": "The greater flamingo (Phoenicopterus roseus), which breeds in massive colonies in the Rann of Kutch, is the state bird of Gujarat."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Which high-altitude migratory bird is designated the official Union Territory bird of Ladakh?",
+    "options": ["Black-necked Crane", "Bar-headed Goose", "Himalayan Snowcock", "Golden Eagle"],
+    "correctIndex": 0,
+    "explanation": "The black-necked crane (Grus nigricollis), revered in Ladakhi culture and breeding around Tso Kar and Tso Moriri, is Ladakh's official bird."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Which vulnerable pheasant species is the official state bird of Nagaland?",
+    "options": ["Mrs. Hume's Pheasant", "Blyth's Tragopan", "Blood Pheasant", "Grey Peacock-Pheasant"],
+    "correctIndex": 1,
+    "explanation": "Blyth's tragopan (Tragopan blythii) is the official state bird of Nagaland, inhabiting high-altitude temperate broadleaf forests."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Which desert-adapted tree, sacred to the Bishnoi community, is the official state tree of Rajasthan?",
+    "options": ["Babool", "Neem", "Khejri", "Shisham"],
+    "correctIndex": 2,
+    "explanation": "The khejri tree (Prosopis cineraria), deeply associated with the 1730 Khejarli sacrifice, is the official state tree of Rajasthan."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Which aromatic tree is the official state tree of Karnataka?",
+    "options": ["Teak", "Rosewood", "Jackfruit", "Sandalwood"],
+    "correctIndex": 3,
+    "explanation": "Indian sandalwood (Santalum album), famed for its fragrant heartwood and oil, is the official state tree of Karnataka."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Which tall palm tree is the official state tree of Tamil Nadu?",
+    "options": ["Palmyra Palm", "Coconut Palm", "Areca Palm", "Date Palm"],
+    "correctIndex": 0,
+    "explanation": "The palmyra palm (Borassus flabellifer), valued historically for palm-leaf manuscripts and jaggery, is Tamil Nadu's official state tree."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Which iconic autumn-foliage tree is the official tree of Jammu and Kashmir Union Territory?",
+    "options": ["Deodar", "Chinar", "Silver Birch", "Poplar"],
+    "correctIndex": 1,
+    "explanation": "The chinar (Platanus orientalis), famed for its crimson leaves in autumn, is the official tree of Jammu and Kashmir."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Which massive shade tree is the official state tree of Madhya Pradesh (and also India's national tree)?",
+    "options": ["Sal", "Peepal", "Banyan Tree", "Teak"],
+    "correctIndex": 2,
+    "explanation": "The banyan tree (Ficus benghalensis) serves as the official state tree of Madhya Pradesh."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Which prized endemic hardwood tree is the official Union Territory tree of the Andaman and Nicobar Islands?",
+    "options": ["Mahogany", "Ironwood", "Ebony", "Andaman Padauk"],
+    "correctIndex": 3,
+    "explanation": "Andaman padauk (Pterocarpus dalbergioides), known for its rich reddish timber, is the official tree of the Andaman and Nicobar Islands."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Which timber tree, also called Indian rosewood, is the official state tree of Punjab?",
+    "options": ["Shisham", "Khejri", "Neem", "Babul"],
+    "correctIndex": 0,
+    "explanation": "Shisham (Dalbergia sissoo), locally called tahli, is the official state tree of Punjab and thrives along canal banks across the state."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "easy",
+    "questionText": "Which rare endemic lily found atop a single hill range in Ukhrul district is the official state flower of Manipur?",
+    "options": ["Blue Vanda", "Shirui Lily", "Flame Lily", "Noble Orchid"],
+    "correctIndex": 1,
+    "explanation": "The Shirui lily (Lilium mackliniae) blooms seasonally only in the upper reaches of the Shirui Hills in Manipur."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Locally called 'Kanikonna' and central to Vishu celebrations, which yellow-blossomed flower is the official state flower of Kerala?",
+    "options": ["Marigold", "Yellow Hibiscus", "Golden Shower (Cassia fistula)", "Champaca"],
+    "correctIndex": 2,
+    "explanation": "The golden shower tree blossom (Cassia fistula), known as Kanikonna in Malayalam, is Kerala's official state flower."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Locally known as 'Kopou Phul' and worn during Bihu festivities, which orchid is the official state flower of Assam?",
+    "options": ["Lady's Slipper Orchid", "Red Vanda", "Blue Vanda", "Foxtail Orchid"],
+    "correctIndex": 3,
+    "explanation": "The foxtail orchid (Rhynchostylis retusa), cherished in Assamese culture and Bihu dances, is Assam's official state flower."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "medium",
+    "questionText": "Locally called 'Shiuli' and heralding autumn in Bengal, which flower is the official state flower of West Bengal?",
+    "options": ["Night-flowering Jasmine", "White Lotus", "Hibiscus", "Champa"],
+    "correctIndex": 0,
+    "explanation": "Night-flowering jasmine (Nyctanthes arbor-tristis), known as Shiuli or Parijat, is the official state flower of West Bengal."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Which striking crimson-and-gold climber, called 'Kandhal' in Sangam literature, is the official state flower of Tamil Nadu?",
+    "options": ["Flame of the Forest", "Gloriosa Lily (Flame Lily)", "Indian Coral Flower", "Bougainvillea"],
+    "correctIndex": 1,
+    "explanation": "The Gloriosa lily (Gloriosa superba), also known as flame lily or Kanvali Poo, is the official state flower of Tamil Nadu."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Locally known as 'Tamhan' or 'Queen's Flower', which purple-blooming flower is the official state flower of Maharashtra?",
+    "options": ["Palash", "Kachnar", "Jarul", "Gulmohar"],
+    "correctIndex": 2,
+    "explanation": "Jarul (Lagerstroemia speciosa), pride of India, produces striking mauve blooms and serves as Maharashtra's official state flower."
+  },
+  {
+    "topicId": "sc-parks-symbols",
+    "difficulty": "hard",
+    "questionText": "Locally called 'Tangedu Puvvu' and central to the Bathukamma floral festival, which bright yellow flower is the official state flower of Telangana?",
+    "options": ["Marigold", "Yellow Jasmine", "Golden Shower", "Tanner's Cassia"],
+    "correctIndex": 3,
+    "explanation": "Tanner's cassia (Senna auriculata), known locally as Tangedu Puvvu, is the official state flower of Telangana."
+  }
+]

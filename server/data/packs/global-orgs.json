@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "How many principal organs make up the United Nations?",
+    "options": [
+      "6",
+      "4",
+      "7",
+      "5"
+    ],
+    "correctIndex": 0,
+    "explanation": "The UN has six principal organs: the General Assembly, Security Council, ECOSOC, Trusteeship Council, ICJ, and Secretariat."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "How many official languages are used by the United Nations?",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "5"
+    ],
+    "correctIndex": 1,
+    "explanation": "The UN uses six official languages: Arabic, Chinese, English, French, Russian, and Spanish."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "How many member states does the United Nations currently have?",
+    "options": [
+      "189",
+      "193",
+      "197",
+      "195"
+    ],
+    "correctIndex": 1,
+    "explanation": "The UN has 193 sovereign member states; South Sudan was the most recent to join, in July 2011."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which country was the most recent to join the United Nations as its 193rd member?",
+    "options": [
+      "Kosovo",
+      "Montenegro",
+      "South Sudan",
+      "Timor-Leste"
+    ],
+    "correctIndex": 2,
+    "explanation": "South Sudan was admitted to the United Nations on July 14, 2011, shortly after gaining independence from Sudan."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "How many Sustainable Development Goals (SDGs) were adopted under the UN's 2030 Agenda?",
+    "options": [
+      "12",
+      "17",
+      "8",
+      "20"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 2030 Agenda for Sustainable Development, adopted in 2015, establishes 17 SDGs and 169 targets."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "In which U.S. city was the United Nations Charter signed in 1945?",
+    "options": [
+      "New York",
+      "Washington, D.C.",
+      "Dumbarton Oaks",
+      "San Francisco"
+    ],
+    "correctIndex": 3,
+    "explanation": "Representatives of 50 countries signed the UN Charter on June 26, 1945, at the San Francisco Conference."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which plant branches surround the world map on the official United Nations flag?",
+    "options": [
+      "Oak leaves",
+      "Olive branches",
+      "Laurel wreaths",
+      "Wheat stalks"
+    ],
+    "correctIndex": 1,
+    "explanation": "The UN emblem displays an azimuthal equidistant projection of the world framed by two olive branches symbolizing peace."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which UN principal organ is the only one where all member states have equal representation and one vote each?",
+    "options": [
+      "General Assembly",
+      "Economic and Social Council",
+      "Security Council",
+      "Secretariat"
+    ],
+    "correctIndex": 0,
+    "explanation": "All 193 member states sit in the UN General Assembly, each holding one equal vote."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "How many total members—permanent and non-permanent combined—serve on the UN Security Council?",
+    "options": [
+      "15",
+      "10",
+      "12",
+      "20"
+    ],
+    "correctIndex": 0,
+    "explanation": "The UN Security Council comprises 5 permanent members and 10 non-permanent members elected for two-year terms."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which official UN language was the most recent to be added, in 1973?",
+    "options": [
+      "Russian",
+      "Spanish",
+      "Chinese",
+      "Arabic"
+    ],
+    "correctIndex": 3,
+    "explanation": "Arabic became the sixth official language of the UN General Assembly in December 1973."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "For what term length are the 10 non-permanent members of the UN Security Council elected?",
+    "options": [
+      "1 year",
+      "2 years",
+      "3 years",
+      "4 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "Non-permanent UNSC members are elected by the General Assembly for two-year terms and cannot be immediately re-elected."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Who served as the very first elected Secretary-General of the United Nations?",
+    "options": [
+      "Trygve Lie",
+      "Dag Hammarskjöld",
+      "U Thant",
+      "Gladwyn Jebb"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trygve Lie of Norway served as the first elected UN Secretary-General from 1946 to 1952 (Gladwyn Jebb had been acting SG)."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which UN Secretary-General was awarded the Nobel Peace Prize posthumously in 1961?",
+    "options": [
+      "Kofi Annan",
+      "U Thant",
+      "Dag Hammarskjöld",
+      "Boutros Boutros-Ghali"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dag Hammarskjöld of Sweden died in a plane crash in Northern Rhodesia in September 1961 and received the Nobel Peace Prize posthumously that year."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which country is home to UN Secretary-General António Guterres?",
+    "options": [
+      "Spain",
+      "Portugal",
+      "Brazil",
+      "Mozambique"
+    ],
+    "correctIndex": 1,
+    "explanation": "António Guterres, a former Prime Minister of Portugal, became the ninth UN Secretary-General on January 1, 2017."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "How many members make up the UN Economic and Social Council (ECOSOC)?",
+    "options": [
+      "36",
+      "54",
+      "47",
+      "60"
+    ],
+    "correctIndex": 1,
+    "explanation": "ECOSOC consists of 54 member states elected by the General Assembly for overlapping three-year terms."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which UN principal organ formally suspended its operations on November 1, 1994?",
+    "options": [
+      "Trusteeship Council",
+      "General Assembly",
+      "ECOSOC",
+      "Secretariat"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Trusteeship Council suspended operations in 1994 after Palau, the last UN trust territory, gained independence."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which former UN Secretary-General was the first person from Asia to hold the post?",
+    "options": [
+      "U Thant",
+      "Ban Ki-moon",
+      "Trygve Lie",
+      "Javier Pérez de Cuéllar"
+    ],
+    "correctIndex": 0,
+    "explanation": "U Thant of Burma (now Myanmar) served from 1961 to 1971 as the first non-European and first Asian UN Secretary-General."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "In which year were the UN Sustainable Development Goals (SDGs) adopted?",
+    "options": [
+      "2012",
+      "2000",
+      "2018",
+      "2015"
+    ],
+    "correctIndex": 3,
+    "explanation": "UN member states unanimously adopted the 2030 Agenda and its 17 SDGs at the UN Sustainable Development Summit in September 2015."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "How many targets accompany the 17 UN Sustainable Development Goals?",
+    "options": [
+      "145",
+      "100",
+      "169",
+      "231"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 17 SDGs are broken down into 169 specific targets to be achieved by 2030."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which two states hold the status of non-member observer states at the United Nations General Assembly?",
+    "options": [
+      "Switzerland and Kosovo",
+      "Holy See and Palestine",
+      "Taiwan and Palestine",
+      "Holy See and Cook Islands"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Holy See (since 1964) and the State of Palestine (since 2012) are the only two UN non-member observer states."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Under which chapter of the UN Charter is the Security Council empowered to take enforcement actions, including sanctions and military force?",
+    "options": [
+      "Chapter VI",
+      "Chapter VII",
+      "Chapter V",
+      "Chapter VIII"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chapter VII governs action with respect to threats to the peace, breaches of the peace, and acts of aggression, whereas Chapter VI covers pacific settlement."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which UN Secretary-General shared the 2001 Nobel Peace Prize jointly with the United Nations itself?",
+    "options": [
+      "Boutros Boutros-Ghali",
+      "Kofi Annan",
+      "Ban Ki-moon",
+      "Javier Pérez de Cuéllar"
+    ],
+    "correctIndex": 1,
+    "explanation": "In 2001, the UN and Secretary-General Kofi Annan of Ghana jointly received the Nobel Peace Prize for their work toward a better organized and more peaceful world."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which UN peacekeeping-adjacent precedent was set by the 1950 'Uniting for Peace' resolution?",
+    "options": [
+      "Suspending a P5 member's veto for 12 months",
+      "Creating a permanent standing UN army",
+      "Transferring ICJ jurisdiction to the UNGA",
+      "UNGA can recommend collective action if the UNSC is deadlocked by a veto"
+    ],
+    "correctIndex": 3,
+    "explanation": "Resolution 377 A(V) allows the General Assembly to consider a matter and make recommendations when a veto paralyzes the Security Council."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which country was the only original UN member that later briefly withdrew from the organization (in 1965) before returning in 1966?",
+    "options": [
+      "Taiwan",
+      "South Africa",
+      "Indonesia",
+      "Iran"
+    ],
+    "correctIndex": 2,
+    "explanation": "Indonesia announced its withdrawal in January 1965 during the Indonesia–Malaysia confrontation and resumed full cooperation in September 1966."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "How many member states sit on the UN Human Rights Council (UNHRC)?",
+    "options": [
+      "33",
+      "54",
+      "65",
+      "47"
+    ],
+    "correctIndex": 3,
+    "explanation": "Based in Geneva, the UNHRC comprises 47 UN member states elected by the General Assembly on a regional quota basis for three-year terms."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which diplomat from Guyana was approved by the UNGA to serve as Caretaker Secretary-General beginning January 1, 2027, following a Security Council deadlock?",
+    "options": [
+      "Rebeca Grynspan",
+      "Catherine Pollard",
+      "Amina J. Mohammed",
+      "Helen Clark"
+    ],
+    "correctIndex": 1,
+    "explanation": "After repeated straw-poll deadlocks over choosing António Guterres's permanent successor, the UNGA appointed Under-Secretary-General Catherine Pollard as Caretaker SG for an initial two-month term."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the United Nations Children's Fund (UNICEF) located?",
+    "options": [
+      "Paris",
+      "Geneva",
+      "Vienna",
+      "New York"
+    ],
+    "correctIndex": 3,
+    "explanation": "UNICEF is headquartered in New York City and works worldwide to protect children's rights and welfare."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which city hosts the headquarters of the Food and Agriculture Organization (FAO)?",
+    "options": [
+      "Madrid",
+      "Rome",
+      "Vienna",
+      "Geneva"
+    ],
+    "correctIndex": 1,
+    "explanation": "The FAO has been headquartered in Rome, Italy, since 1951, coordinating global efforts to defeat hunger."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the International Labour Organization (ILO) headquartered?",
+    "options": [
+      "Paris",
+      "London",
+      "New York",
+      "Geneva"
+    ],
+    "correctIndex": 3,
+    "explanation": "The ILO is based in Geneva, Switzerland, and is the only tripartite UN agency uniting governments, employers, and workers."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "In which city is the World Food Programme (WFP) headquartered?",
+    "options": [
+      "Rome",
+      "Geneva",
+      "Washington, D.C.",
+      "Nairobi"
+    ],
+    "correctIndex": 0,
+    "explanation": "The WFP, the world's largest humanitarian organization addressing hunger, is headquartered in Rome, Italy."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which UN programme is headquartered in Nairobi, Kenya, focusing on global environmental issues?",
+    "options": [
+      "UNEP",
+      "UNIDO",
+      "UNFPA",
+      "UNDP"
+    ],
+    "correctIndex": 0,
+    "explanation": "The United Nations Environment Programme (UNEP) was established in 1972 and is headquartered in Nairobi, Kenya."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the United Nations Development Programme (UNDP)?",
+    "options": [
+      "Brussels",
+      "Vienna",
+      "New York",
+      "Geneva"
+    ],
+    "correctIndex": 2,
+    "explanation": "UNDP is headquartered in New York City and is the UN's lead agency on global development."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "On which date is World Health Day celebrated to mark the founding of the WHO in 1948?",
+    "options": [
+      "April 7",
+      "December 10",
+      "June 5",
+      "October 16"
+    ],
+    "correctIndex": 0,
+    "explanation": "The WHO's constitution entered into force on April 7, 1948, commemorated annually as World Health Day."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which city hosts the headquarters of the International Atomic Energy Agency (IAEA)?",
+    "options": [
+      "Zurich",
+      "Brussels",
+      "Vienna",
+      "Geneva"
+    ],
+    "correctIndex": 2,
+    "explanation": "The IAEA, known as the world's 'Atoms for Peace and Development' agency, is headquartered in Vienna, Austria."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the World Intellectual Property Organization (WIPO)?",
+    "options": [
+      "Geneva",
+      "London",
+      "Madrid",
+      "Bern"
+    ],
+    "correctIndex": 0,
+    "explanation": "WIPO is headquartered in Geneva, Switzerland, and administers international treaties on patents, copyrights, and trademarks."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which city serves as the headquarters of the International Civil Aviation Organization (ICAO)?",
+    "options": [
+      "Montreal",
+      "London",
+      "Chicago",
+      "Geneva"
+    ],
+    "correctIndex": 0,
+    "explanation": "ICAO is headquartered in Montreal, Canada, and sets global standards for aviation safety, security, and navigation."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the International Maritime Organization (IMO) headquartered?",
+    "options": [
+      "Geneva",
+      "London",
+      "Rotterdam",
+      "Hamburg"
+    ],
+    "correctIndex": 1,
+    "explanation": "The IMO is headquartered in London, United Kingdom—making it the only UN specialized agency based in the UK."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "In which city is the headquarters of the World Meteorological Organization (WMO)?",
+    "options": [
+      "Rome",
+      "Paris",
+      "Vienna",
+      "Geneva"
+    ],
+    "correctIndex": 3,
+    "explanation": "The WMO is headquartered in Geneva, Switzerland, coordinating global cooperation on weather, climate, and water."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the Universal Postal Union (UPU)?",
+    "options": [
+      "Basel",
+      "Zurich",
+      "Bern",
+      "Geneva"
+    ],
+    "correctIndex": 2,
+    "explanation": "The UPU is headquartered in Bern, Switzerland, and sets rules for international mail exchanges."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which city hosts the headquarters of the United Nations Industrial Development Organization (UNIDO)?",
+    "options": [
+      "Bonn",
+      "Brussels",
+      "Geneva",
+      "Vienna"
+    ],
+    "correctIndex": 3,
+    "explanation": "UNIDO is based in Vienna, Austria, promoting inclusive and sustainable industrial development."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of UN Tourism (formerly the World Tourism Organization, UNWTO)?",
+    "options": [
+      "Rome",
+      "Lisbon",
+      "Paris",
+      "Madrid"
+    ],
+    "correctIndex": 3,
+    "explanation": "UN Tourism, which rebranded from UNWTO in January 2024, is headquartered in Madrid, Spain."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which UN refugee agency was awarded the Nobel Peace Prize twice, in 1954 and 1981?",
+    "options": [
+      "WFP",
+      "UNICEF",
+      "UNRWA",
+      "UNHCR"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Office of the United Nations High Commissioner for Refugees (UNHCR) won the Nobel Peace Prize in both 1954 and 1981."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which is the oldest specialized agency of the United Nations, founded in 1865?",
+    "options": [
+      "ITU",
+      "WMO",
+      "ILO",
+      "UPU"
+    ],
+    "correctIndex": 0,
+    "explanation": "The International Telecommunication Union (ITU) originated as the International Telegraph Union in Paris on May 17, 1865."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which UN agency was established in 1919 under the Treaty of Versailles, making it older than the UN itself?",
+    "options": [
+      "ILO",
+      "WHO",
+      "UNESCO",
+      "FAO"
+    ],
+    "correctIndex": 0,
+    "explanation": "The International Labour Organization was created in 1919 as part of the Treaty of Versailles and became the UN's first specialized agency in 1946."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Where is the headquarters of UN-Habitat, the UN programme for sustainable urban development?",
+    "options": [
+      "Nairobi",
+      "Bangkok",
+      "New York",
+      "Geneva"
+    ],
+    "correctIndex": 0,
+    "explanation": "UN-Habitat shares its headquarters location with UNEP in Nairobi, Kenya."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which UN agency won the 2020 Nobel Peace Prize for its efforts to combat hunger and prevent its use as a weapon of war?",
+    "options": [
+      "WFP",
+      "IFAD",
+      "UNICEF",
+      "FAO"
+    ],
+    "correctIndex": 0,
+    "explanation": "The World Food Programme received the 2020 Nobel Peace Prize for delivering emergency food assistance globally."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "What is the unique governance structure of the International Labour Organization (ILO)?",
+    "options": [
+      "Quadripartite (states, UN, banks, unions)",
+      "Weighted voting by GDP",
+      "Tripartite (governments, employers, and workers)",
+      "Bipartite (states and NGOs)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The ILO's tripartite structure gives equal voice to workers, employers, and governments in setting labour standards."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which city hosts the headquarters of the UN Conference on Trade and Development (UNCTAD)?",
+    "options": [
+      "Brussels",
+      "Geneva",
+      "Vienna",
+      "New York"
+    ],
+    "correctIndex": 1,
+    "explanation": "Established in 1964, UNCTAD is headquartered in Geneva, Switzerland, and focuses on trade and development issues for developing countries."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which city serves as the headquarters of the International Telecommunication Union (ITU)?",
+    "options": [
+      "Geneva",
+      "Vienna",
+      "Paris",
+      "Bern"
+    ],
+    "correctIndex": 0,
+    "explanation": "The ITU is based in Geneva, Switzerland, where it allocates global radio spectrum and satellite orbits."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which city is home to the headquarters of the United Nations Population Fund (UNFPA)?",
+    "options": [
+      "New York",
+      "Nairobi",
+      "Vienna",
+      "Geneva"
+    ],
+    "correctIndex": 0,
+    "explanation": "UNFPA is headquartered in New York City and focuses on sexual and reproductive health and demographic data."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "On which date is World Food Day observed each year, marking the founding of the FAO?",
+    "options": [
+      "September 16",
+      "November 14",
+      "April 7",
+      "October 16"
+    ],
+    "correctIndex": 3,
+    "explanation": "The FAO was founded on October 16, 1945, in Quebec City, Canada, and that date is marked annually as World Food Day."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which city hosts the headquarters of the UN Office on Drugs and Crime (UNODC)?",
+    "options": [
+      "The Hague",
+      "Geneva",
+      "Vienna",
+      "New York"
+    ],
+    "correctIndex": 2,
+    "explanation": "UNODC is headquartered in Vienna, Austria, leading global efforts against illicit drugs, organized crime, and corruption."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which UN specialized agency works exclusively on financing agricultural development in rural areas of developing countries?",
+    "options": [
+      "UNCTAD",
+      "FAO",
+      "IFAD",
+      "WFP"
+    ],
+    "correctIndex": 2,
+    "explanation": "The International Fund for Agricultural Development (IFAD), headquartered in Rome, provides loans and grants for rural poverty alleviation."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Where is the headquarters of the Office of the United Nations High Commissioner for Human Rights (OHCHR)?",
+    "options": [
+      "Geneva",
+      "New York",
+      "Strasbourg",
+      "The Hague"
+    ],
+    "correctIndex": 0,
+    "explanation": "OHCHR is headquartered at the Palais Wilson in Geneva, Switzerland."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "In which year did the World Health Organization's World Health Assembly declare smallpox eradicated globally?",
+    "options": [
+      "1988",
+      "1977",
+      "1984",
+      "1980"
+    ],
+    "correctIndex": 3,
+    "explanation": "Following a decade-long global vaccination campaign, the WHO officially declared smallpox eradicated on May 8, 1980."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which agency was created in 2010 by merging four previously distinct UN gender-equality bodies?",
+    "options": [
+      "UNFPA",
+      "UNICEF",
+      "UNAIDS",
+      "UN Women"
+    ],
+    "correctIndex": 3,
+    "explanation": "UN Women (headquartered in New York) was established by the UN General Assembly in July 2010 and became operational in 2011."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which international agency is an autonomous body reporting to both the UN General Assembly and Security Council, rather than a formal UN specialized agency?",
+    "options": [
+      "IAEA",
+      "WHO",
+      "ICAO",
+      "UNESCO"
+    ],
+    "correctIndex": 0,
+    "explanation": "Although often grouped with UN agencies, the IAEA is an autonomous organization created by its own statute in 1957 that reports to both UNGA and UNSC."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "In what year was the World Tourism Organization (UNWTO) formally rebranded as 'UN Tourism'?",
+    "options": [
+      "2025",
+      "2020",
+      "2022",
+      "2024"
+    ],
+    "correctIndex": 3,
+    "explanation": "In January 2024, the UNWTO dropped its acronym and rebranded as UN Tourism with the tagline 'Bringing the world closer.'"
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which city hosted the founding conference where the FAO was established in October 1945 before later moving to Rome?",
+    "options": [
+      "Montreal",
+      "San Francisco",
+      "London",
+      "Quebec City"
+    ],
+    "correctIndex": 3,
+    "explanation": "The FAO was founded on October 16, 1945, in Quebec City, Canada, and relocated to its permanent headquarters in Rome in 1951."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which international treaty created the Universal Postal Union (UPU) in 1874?",
+    "options": [
+      "Convention of Geneva",
+      "Treaty of Paris",
+      "Treaty of Bern",
+      "Treaty of Vienna"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Treaty of Bern, signed on October 9, 1874, established the General Postal Union (renamed the UPU in 1878)."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Under which 1944 convention was the International Civil Aviation Organization (ICAO) established?",
+    "options": [
+      "Tokyo Convention",
+      "Montreal Protocol",
+      "Chicago Convention",
+      "Warsaw Convention"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Convention on International Civil Aviation, signed in Chicago on December 7, 1944, established ICAO."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "What was the original name of the International Maritime Organization (IMO) when it was established in 1948?",
+    "options": [
+      "ICOM (International Council on Oceans and Maritime)",
+      "IMCO (Inter-Governmental Maritime Consultative Organization)",
+      "IGMO (Inter-Governmental Marine Organization)",
+      "UNMA (United Nations Maritime Agency)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Created in 1948 and active from 1958, IMCO was officially renamed the International Maritime Organization (IMO) in 1982."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which UN agency was specifically tasked with providing relief and public works solely to Palestine refugees beginning in 1949?",
+    "options": [
+      "UNOCA",
+      "UNRWA",
+      "UNHCR",
+      "UNICEF"
+    ],
+    "correctIndex": 1,
+    "explanation": "The United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA) was established in December 1949."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which organization won the 1965 Nobel Peace Prize for promoting brotherhood among nations through its work for children?",
+    "options": [
+      "WHO",
+      "UNICEF",
+      "UNESCO",
+      "Save the Children"
+    ],
+    "correctIndex": 1,
+    "explanation": "UNICEF received the 1965 Nobel Peace Prize; it was the first UN specialized/programme body after UNHCR to be honoured for humanitarian work."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which city serves as the headquarters of UNAIDS, the Joint United Nations Programme on HIV/AIDS?",
+    "options": [
+      "New York",
+      "Paris",
+      "Nairobi",
+      "Geneva"
+    ],
+    "correctIndex": 3,
+    "explanation": "UNAIDS is headquartered in Geneva, Switzerland, and coordinates the global response of 11 co-sponsoring UN agencies."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "In which year did the ILO win the Nobel Peace Prize, marking its 50th anniversary?",
+    "options": [
+      "1969",
+      "1979",
+      "1949",
+      "1959"
+    ],
+    "correctIndex": 0,
+    "explanation": "The International Labour Organization received the 1969 Nobel Peace Prize for improving fraternity, peace, and social justice for workers worldwide."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "At which 1944 conference were both the International Monetary Fund (IMF) and the World Bank founded?",
+    "options": [
+      "San Francisco Conference",
+      "Yalta Conference",
+      "Bretton Woods Conference",
+      "Potsdam Conference"
+    ],
+    "correctIndex": 2,
+    "explanation": "Delegates from 44 Allied nations met at Bretton Woods, New Hampshire, in July 1944 to design the post-war international monetary system."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "How many distinct institutions make up the World Bank Group?",
+    "options": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "correctIndex": 2,
+    "explanation": "The World Bank Group consists of IBRD, IDA, IFC, MIGA, and ICSID."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the World Trade Organization (WTO) located?",
+    "options": [
+      "Geneva",
+      "New York",
+      "Brussels",
+      "Washington, D.C."
+    ],
+    "correctIndex": 0,
+    "explanation": "The WTO is headquartered in Geneva, Switzerland, and succeeded the GATT on January 1, 1995."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which city hosts the headquarters of the Asian Development Bank (ADB)?",
+    "options": [
+      "Tokyo",
+      "Singapore",
+      "Manila",
+      "Beijing"
+    ],
+    "correctIndex": 2,
+    "explanation": "The ADB is headquartered in Mandaluyong, Metro Manila, Philippines, and was established in 1966."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the Asian Infrastructure Investment Bank (AIIB) headquartered?",
+    "options": [
+      "Shanghai",
+      "Seoul",
+      "Beijing",
+      "Hong Kong"
+    ],
+    "correctIndex": 2,
+    "explanation": "The AIIB, a multilateral development bank focused on infrastructure in Asia, is headquartered in Beijing, China."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which city serves as the headquarters of the New Development Bank (NDB), established by the BRICS nations?",
+    "options": [
+      "Moscow",
+      "Beijing",
+      "Mumbai",
+      "Shanghai"
+    ],
+    "correctIndex": 3,
+    "explanation": "The NDB is headquartered in Shanghai, China, with regional offices in South Africa, Brazil, Russia, and India."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the World Economic Forum (WEF), which hosts the annual Davos meeting?",
+    "options": [
+      "Davos",
+      "Cologny (Geneva)",
+      "Basel",
+      "Zurich"
+    ],
+    "correctIndex": 1,
+    "explanation": "Although its famous annual meeting is held in Davos, the WEF's permanent headquarters is in Cologny, a suburb of Geneva, Switzerland."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which city hosts the headquarters of the Organisation for Economic Co-operation and Development (OECD)?",
+    "options": [
+      "Brussels",
+      "Geneva",
+      "Paris",
+      "London"
+    ],
+    "correctIndex": 2,
+    "explanation": "The OECD is headquartered at the Château de la Muette in Paris, France."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "What is the name of the international reserve asset created by the IMF to supplement member countries' official reserves?",
+    "options": [
+      "Bretton Credits",
+      "Eurobonds",
+      "Special Drawing Rights (SDR)",
+      "Global Reserve Units"
+    ],
+    "correctIndex": 2,
+    "explanation": "Special Drawing Rights (SDR) were created by the IMF in 1969; their value is based on a basket of five major currencies."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which five currencies currently make up the IMF's Special Drawing Rights (SDR) valuation basket?",
+    "options": [
+      "USD, EUR, CNY, JPY, GBP",
+      "USD, EUR, CHF, JPY, GBP",
+      "USD, EUR, INR, JPY, GBP",
+      "USD, EUR, CAD, AUD, GBP"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Chinese renminbi (CNY) became the fifth currency in the SDR basket on October 1, 2016, joining the US dollar, euro, Japanese yen, and British pound."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which 1994 agreement formally established the World Trade Organization (WTO)?",
+    "options": [
+      "Doha Agreement",
+      "Uruguay Agreement",
+      "Geneva Agreement",
+      "Marrakesh Agreement"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Marrakesh Agreement, signed in April 1994 at the end of the Uruguay Round, created the WTO effective January 1, 1995."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which World Bank Group institution is known as the 'soft loan window' for providing concessional loans and grants to the world's poorest countries?",
+    "options": [
+      "IFC",
+      "IDA",
+      "IBRD",
+      "MIGA"
+    ],
+    "correctIndex": 1,
+    "explanation": "The International Development Association (IDA), founded in 1960, offers interest-free or low-interest credits and grants to low-income economies."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which World Bank Group institution specifically focuses on private sector development in developing countries?",
+    "options": [
+      "IBRD",
+      "IFC",
+      "IDA",
+      "ICSID"
+    ],
+    "correctIndex": 1,
+    "explanation": "The International Finance Corporation (IFC), established in 1956, is the largest global development institution focused exclusively on the private sector."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Where is the headquarters of the Financial Action Task Force (FATF), which combats money laundering and terrorist financing?",
+    "options": [
+      "Geneva",
+      "Basel",
+      "Brussels",
+      "Paris"
+    ],
+    "correctIndex": 3,
+    "explanation": "FATF was established by the G7 in 1989 and its secretariat is located at the OECD headquarters in Paris, France."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which city hosts the headquarters of the Bank for International Settlements (BIS), known as the 'bank for central banks'?",
+    "options": [
+      "Frankfurt",
+      "Basel",
+      "Zurich",
+      "London"
+    ],
+    "correctIndex": 1,
+    "explanation": "Founded in 1930, the BIS is headquartered in Basel, Switzerland, and is the world's oldest international financial institution."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which city serves as the headquarters of the African Development Bank (AfDB)?",
+    "options": [
+      "Abidjan",
+      "Addis Ababa",
+      "Cairo",
+      "Nairobi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Founded in 1964, the African Development Bank's permanent headquarters is in Abidjan, Côte d'Ivoire."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Where is the European Bank for Reconstruction and Development (EBRD) headquartered?",
+    "options": [
+      "Luxembourg",
+      "London",
+      "Frankfurt",
+      "Brussels"
+    ],
+    "correctIndex": 1,
+    "explanation": "Created in 1991 after the Cold War to assist former Eastern Bloc economies, the EBRD is headquartered in London, UK."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which city hosts the headquarters of the World Customs Organization (WCO)?",
+    "options": [
+      "Brussels",
+      "Geneva",
+      "Paris",
+      "Rotterdam"
+    ],
+    "correctIndex": 0,
+    "explanation": "The WCO is headquartered in Brussels, Belgium, and maintains the Harmonized System (HS) commodity classification nomenclature."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "How many member economies does the World Trade Organization (WTO) have following the accession of Comoros and Timor-Leste in 2024?",
+    "options": [
+      "166",
+      "160",
+      "164",
+      "170"
+    ],
+    "correctIndex": 0,
+    "explanation": "Comoros (165th) and Timor-Leste (166th) joined the WTO in August 2024, bringing total membership to 166."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which organization is traditionally led by a European, while the World Bank Group is traditionally led by a U.S. citizen?",
+    "options": [
+      "OECD",
+      "WTO",
+      "IMF",
+      "BIS"
+    ],
+    "correctIndex": 2,
+    "explanation": "By an informal gentlemen's agreement dating back to 1944, the IMF Managing Director is usually European and the World Bank President is American."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which is the oldest international financial institution in the world, founded in 1930 to manage German WWI reparations?",
+    "options": [
+      "International Monetary Fund (IMF)",
+      "World Bank (IBRD)",
+      "Bank for International Settlements (BIS)",
+      "European Investment Bank (EIB)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The BIS was founded on May 17, 1930, under the Young Plan and now fosters global monetary and banking supervision cooperation."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which World Bank Group institution provides political risk insurance and credit enhancement guarantees to investors?",
+    "options": [
+      "MIGA",
+      "ICSID",
+      "IFC",
+      "IBRD"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Multilateral Investment Guarantee Agency (MIGA), established in 1988, encourages foreign direct investment by insuring against non-commercial risks."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which World Bank Group body specializes in the arbitration and conciliation of investment disputes between states and foreign investors?",
+    "options": [
+      "ICSID",
+      "IDA",
+      "MIGA",
+      "IFC"
+    ],
+    "correctIndex": 0,
+    "explanation": "The International Centre for Settlement of Investment Disputes (ICSID) was established in 1966 under its own multilateral convention."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which declaration founded the New Development Bank (NDB) during the 6th BRICS Summit in 2014?",
+    "options": [
+      "Johannesburg Declaration",
+      "Ufa Declaration",
+      "Fortaleza Declaration",
+      "Xiamen Declaration"
+    ],
+    "correctIndex": 2,
+    "explanation": "BRICS leaders signed the agreement establishing the NDB at Fortaleza, Brazil, in July 2014; operations began in 2015."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "What was the predecessor organization to the OECD from 1948 to 1961?",
+    "options": [
+      "EFTA (European Free Trade Association)",
+      "ECSC (European Coal and Steel Community)",
+      "OEEC (Organisation for European Economic Co-operation)",
+      "COMECON (Council for Mutual Economic Assistance)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The OEEC was established in 1948 to administer the Marshall Plan in Europe and transformed into the global OECD in 1961."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "In WTO terminology, which 'box' classifies domestic agricultural subsidies that are minimally or non-trade-distorting and permitted without limits?",
+    "options": [
+      "Blue Box",
+      "Amber Box",
+      "Red Box",
+      "Green Box"
+    ],
+    "correctIndex": 3,
+    "explanation": "Green Box subsidies (such as research, disease control, and direct income support decoupled from production) face no monetary cap under WTO rules."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which multilateral institution is headquartered in Luxembourg and serves as the lending arm of the European Union?",
+    "options": [
+      "European Central Bank (ECB)",
+      "EBRD",
+      "European Investment Bank (EIB)",
+      "Financial Stability Board (FSB)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The EIB, owned by EU member states and headquartered in Luxembourg, is the world's largest multilateral borrower and lender."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which organization was created in 2009 at the G20 London Summit to replace the Financial Stability Forum and monitor the global financial system?",
+    "options": [
+      "Financial Stability Board (FSB)",
+      "FATF",
+      "Basel Committee on Banking Supervision",
+      "IOSCO"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hosted by the BIS in Basel, Switzerland, the FSB coordinates national financial authorities and standard-setting bodies."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which city hosts the headquarters of the Islamic Development Bank (IsDB)?",
+    "options": [
+      "Dubai",
+      "Riyadh",
+      "Kuala Lumpur",
+      "Jeddah"
+    ],
+    "correctIndex": 3,
+    "explanation": "Founded in 1973 and operational since 1975, the IsDB is headquartered in Jeddah, Saudi Arabia."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which WTO principle requires a member to extend any trade concession granted to one trading partner equally to all other WTO members?",
+    "options": [
+      "Most-Favoured-Nation (MFN)",
+      "National Treatment",
+      "Special and Differential Treatment",
+      "Reciprocal Dumping"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under the MFN principle (GATT Article I), countries generally cannot discriminate between their WTO trading partners."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "In which city are the primary headquarters of NATO located?",
+    "options": [
+      "London",
+      "Brussels",
+      "Paris",
+      "Mons"
+    ],
+    "correctIndex": 1,
+    "explanation": "NATO's political headquarters moved to Brussels, Belgium, in 1967, while its military headquarters (SHAPE) is in Mons."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the ASEAN Secretariat headquartered?",
+    "options": [
+      "Kuala Lumpur",
+      "Singapore",
+      "Jakarta",
+      "Bangkok"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Secretariat of the Association of Southeast Asian Nations (ASEAN) is located in Jakarta, Indonesia."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "How many member countries currently belong to NATO?",
+    "options": [
+      "34",
+      "31",
+      "30",
+      "32"
+    ],
+    "correctIndex": 3,
+    "explanation": "NATO expanded to 32 members following the accessions of Finland (2023) and Sweden (2024)."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which country joined NATO in March 2024 as its 32nd member?",
+    "options": [
+      "Sweden",
+      "Ukraine",
+      "Bosnia and Herzegovina",
+      "Finland"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sweden became NATO's 32nd member on March 7, 2024, nearly a year after Finland joined as the 31st."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the African Union (AU) located?",
+    "options": [
+      "Pretoria",
+      "Cairo",
+      "Nairobi",
+      "Addis Ababa"
+    ],
+    "correctIndex": 3,
+    "explanation": "The African Union Commission is headquartered in Addis Ababa, Ethiopia."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which city hosts the headquarters of the Arab League?",
+    "options": [
+      "Tunis",
+      "Amman",
+      "Cairo",
+      "Riyadh"
+    ],
+    "correctIndex": 2,
+    "explanation": "The League of Arab States was founded in 1945 and is headquartered in Cairo, Egypt."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of OPEC (Organization of the Petroleum Exporting Countries)?",
+    "options": [
+      "Geneva",
+      "Baghdad",
+      "Vienna",
+      "Riyadh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Founded in Baghdad in 1960, OPEC has had its permanent headquarters in Vienna, Austria, since 1965."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which city serves as the headquarters of the European Central Bank (ECB)?",
+    "options": [
+      "Luxembourg",
+      "Frankfurt",
+      "Strasbourg",
+      "Brussels"
+    ],
+    "correctIndex": 1,
+    "explanation": "The ECB, which manages the euro and Eurozone monetary policy, is headquartered in Frankfurt am Main, Germany."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which four countries form the strategic dialogue known as the Quad?",
+    "options": [
+      "India, Japan, South Korea, United States",
+      "India, Japan, Australia, United States",
+      "India, France, Australia, Japan",
+      "India, UK, Australia, United States"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Quadrilateral Security Dialogue (Quad) brings together Australia, India, Japan, and the United States."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which city hosts the headquarters of the Commonwealth of Nations Secretariat?",
+    "options": [
+      "Canberra",
+      "London",
+      "New Delhi",
+      "Ottawa"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Commonwealth Secretariat is based at Marlborough House in London, United Kingdom."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which regional bloc admitted the African Union as a permanent member during its 2023 summit in New Delhi?",
+    "options": [
+      "G20",
+      "OECD",
+      "BRICS",
+      "G7"
+    ],
+    "correctIndex": 0,
+    "explanation": "At the September 2023 New Delhi Summit, the African Union became a permanent member of the G20, joining the EU as the second regional bloc member."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which city hosts the headquarters of BIMSTEC?",
+    "options": [
+      "Colombo",
+      "Kathmandu",
+      "Bangkok",
+      "Dhaka"
+    ],
+    "correctIndex": 3,
+    "explanation": "The permanent Secretariat of BIMSTEC (Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation) is in Dhaka, Bangladesh."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which country officially became the 11th full member of ASEAN in October 2025?",
+    "options": [
+      "Sri Lanka",
+      "Bangladesh",
+      "Papua New Guinea",
+      "Timor-Leste"
+    ],
+    "correctIndex": 3,
+    "explanation": "Timor-Leste joined ASEAN as its 11th member at the 47th ASEAN Summit in Kuala Lumpur on October 26, 2025."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which country adopted the euro on January 1, 2026, becoming the 21st member of the Eurozone?",
+    "options": [
+      "Hungary",
+      "Bulgaria",
+      "Croatia",
+      "Romania"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bulgaria replaced the lev with the euro on January 1, 2026, becoming the 21st Eurozone state (after Croatia joined as the 20th in 2023)."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "How many full member states belong to the Shanghai Cooperation Organisation (SCO) following Belarus's admission in July 2024?",
+    "options": [
+      "9",
+      "12",
+      "8",
+      "10"
+    ],
+    "correctIndex": 3,
+    "explanation": "Belarus became the 10th full member of the SCO at the Astana Summit in July 2024."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Where is the headquarters of the Shanghai Cooperation Organisation (SCO) Secretariat?",
+    "options": [
+      "Beijing",
+      "Moscow",
+      "Tashkent",
+      "Shanghai"
+    ],
+    "correctIndex": 0,
+    "explanation": "While its Regional Anti-Terrorist Structure (RATS) is in Tashkent, the SCO Secretariat itself is headquartered in Beijing, China."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which country joined BRICS as a full member in January 2025?",
+    "options": [
+      "Thailand",
+      "Turkey",
+      "Indonesia",
+      "Nigeria"
+    ],
+    "correctIndex": 2,
+    "explanation": "Indonesia formally joined BRICS as a full member in January 2025, following the bloc's January 2024 expansion."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which 1967 declaration formally established ASEAN?",
+    "options": [
+      "Manila Accord",
+      "Singapore Declaration",
+      "Bangkok Declaration",
+      "Jakarta Charter"
+    ],
+    "correctIndex": 2,
+    "explanation": "Five founding nations—Indonesia, Malaysia, the Philippines, Singapore, and Thailand—signed the Bangkok Declaration on August 8, 1967."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which four countries make up the I2U2 strategic grouping?",
+    "options": [
+      "India, Israel, Ukraine, United Kingdom",
+      "India, Israel, UAE, United States",
+      "India, Iran, UAE, Uzbekistan",
+      "India, Indonesia, UK, United States"
+    ],
+    "correctIndex": 1,
+    "explanation": "Launched in 2022, I2U2 (sometimes called the 'West Asian Quad') focuses on water, energy, transport, space, health, and food security."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which city hosts the headquarters of the APEC (Asia-Pacific Economic Cooperation) Secretariat?",
+    "options": [
+      "Seoul",
+      "Singapore",
+      "Sydney",
+      "Tokyo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Founded in 1989, APEC is an intergovernmental forum of 21 Pacific Rim member economies with its Secretariat in Singapore."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Where is the headquarters of the Organisation of Islamic Cooperation (OIC)?",
+    "options": [
+      "Istanbul",
+      "Jeddah",
+      "Cairo",
+      "Riyadh"
+    ],
+    "correctIndex": 1,
+    "explanation": "The OIC, the second-largest intergovernmental organization after the UN, is headquartered in Jeddah, Saudi Arabia."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which city serves as the headquarters of Mercosur, the South American trade bloc?",
+    "options": [
+      "Asunción",
+      "Montevideo",
+      "Brasília",
+      "Buenos Aires"
+    ],
+    "correctIndex": 1,
+    "explanation": "Founded by the 1991 Treaty of Asunción, Mercosur's permanent Secretariat is located in Montevideo, Uruguay."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which trade agreement entered into force on July 1, 2020, replacing NAFTA?",
+    "options": [
+      "CAFTA-DR",
+      "CPTPP",
+      "USMCA",
+      "TPP"
+    ],
+    "correctIndex": 2,
+    "explanation": "The United States–Mexico–Canada Agreement (USMCA) replaced the 1994 North American Free Trade Agreement."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which city hosted the 2025 G20 Leaders' Summit, the first G20 summit ever held on the African continent?",
+    "options": [
+      "Pretoria",
+      "Durban",
+      "Johannesburg",
+      "Cape Town"
+    ],
+    "correctIndex": 2,
+    "explanation": "South Africa held the 2025 G20 presidency, culminating in the Leaders' Summit in Johannesburg in November 2025."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which four countries participate in the BBIN sub-regional connectivity initiative?",
+    "options": [
+      "Bangladesh, Brunei, India, Nepal",
+      "Bangladesh, Bhutan, Indonesia, Nepal",
+      "Bangladesh, Bhutan, India, Nepal",
+      "Bhutan, Burma, India, Nepal"
+    ],
+    "correctIndex": 2,
+    "explanation": "BBIN facilitates cross-border transport, power trade, and water resource cooperation among those four South Asian neighbours."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which article of the North Atlantic Treaty establishes NATO's principle of collective defence?",
+    "options": [
+      "Article 5",
+      "Article 7",
+      "Article 3",
+      "Article 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 5 states that an armed attack against one NATO member is considered an attack against all; it has been invoked only once, after 9/11."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Where is the Regional Anti-Terrorist Structure (RATS) of the Shanghai Cooperation Organisation (SCO) located?",
+    "options": [
+      "Bishkek",
+      "Tashkent",
+      "Beijing",
+      "Astana"
+    ],
+    "correctIndex": 1,
+    "explanation": "While the SCO Secretariat is in Beijing, RATS is permanently based in Tashkent, Uzbekistan."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which two former French colonies joined the Commonwealth of Nations in June 2022 despite having no historical ties to the British Empire?",
+    "options": [
+      "Senegal and Benin",
+      "Gabon and Togo",
+      "Mozambique and Madagascar",
+      "Cameroon and Rwanda"
+    ],
+    "correctIndex": 1,
+    "explanation": "At CHOGM 2022 in Kigali, Gabon and Togo became the 55th and 56th Commonwealth members, joining Mozambique and Rwanda as non-British-colony members."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which 1992 treaty formally created the European Union and laid the groundwork for the single currency?",
+    "options": [
+      "Amsterdam Treaty",
+      "Treaty of Rome",
+      "Lisbon Treaty",
+      "Maastricht Treaty"
+    ],
+    "correctIndex": 3,
+    "explanation": "Signed in February 1992 and effective November 1, 1993, the Treaty of Maastricht established the EU and its three-pillar structure."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which two countries joined the Schengen Area fully (lifting land border checks) on January 1, 2025, bringing membership to 29 nations?",
+    "options": [
+      "Moldova and Bulgaria",
+      "Croatia and Cyprus",
+      "Ireland and Cyprus",
+      "Bulgaria and Romania"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bulgaria and Romania joined Schengen for air and sea in March 2024 and gained full land-border integration on January 1, 2025."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which 1985 city served as the birthplace of SAARC when its Charter was signed on December 8?",
+    "options": [
+      "Kathmandu",
+      "Colombo",
+      "Dhaka",
+      "New Delhi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Although SAARC's Secretariat is in Kathmandu, the organization was formally founded in Dhaka, Bangladesh, on December 8, 1985."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which country joined SAARC in 2007 as its eighth and newest member?",
+    "options": [
+      "Maldives",
+      "Myanmar",
+      "Iran",
+      "Afghanistan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Afghanistan became the eighth full member of SAARC at the 14th SAARC Summit in New Delhi in April 2007."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which non-EU European country is NOT a member of the European Union but IS a full member of the Schengen Area?",
+    "options": [
+      "Ireland",
+      "United Kingdom",
+      "Cyprus",
+      "Norway"
+    ],
+    "correctIndex": 3,
+    "explanation": "Four non-EU states—Iceland, Liechtenstein, Norway, and Switzerland—participate in the Schengen Area; Ireland has an opt-out."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Where is the headquarters of the Nordic Council Secretariat located?",
+    "options": [
+      "Stockholm",
+      "Copenhagen",
+      "Helsinki",
+      "Oslo"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Nordic Council, an inter-parliamentary body of Nordic countries, has its Secretariat in Copenhagen, Denmark."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which 15-nation free trade agreement entered into force on January 1, 2022, linking ASEAN states with five Asia-Pacific partners?",
+    "options": [
+      "RCEP",
+      "AFTA",
+      "CPTPP",
+      "APEC-FTA"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Regional Comprehensive Economic Partnership (RCEP) unites the 10 pre-2025 ASEAN members with Australia, China, Japan, New Zealand, and South Korea."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which country hosted the 2026 G20 Leaders' Summit in Miami, Florida?",
+    "options": [
+      "United States",
+      "Brazil",
+      "Japan",
+      "Canada"
+    ],
+    "correctIndex": 0,
+    "explanation": "Following South Africa's 2025 presidency, the United States assumed the 2026 G20 presidency and hosted the summit in Miami."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "In which city is the headquarters of Interpol (International Criminal Police Organization)?",
+    "options": [
+      "Paris",
+      "Vienna",
+      "Lyon",
+      "Geneva"
+    ],
+    "correctIndex": 2,
+    "explanation": "Interpol is headquartered in Lyon, France, facilitating worldwide police cooperation across 196 member countries."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the International Committee of the Red Cross (ICRC) headquartered?",
+    "options": [
+      "The Hague",
+      "Geneva",
+      "Zurich",
+      "Paris"
+    ],
+    "correctIndex": 1,
+    "explanation": "Founded in 1863 in Geneva, Switzerland, the ICRC guards international humanitarian law and protects victims of armed conflict."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which city hosts the headquarters of the International Olympic Committee (IOC)?",
+    "options": [
+      "Geneva",
+      "Lausanne",
+      "Paris",
+      "Zurich"
+    ],
+    "correctIndex": 1,
+    "explanation": "The IOC has been headquartered in Lausanne, Switzerland—known as the 'Olympic Capital'—since 1915."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of FIFA, the global governing body for association football?",
+    "options": [
+      "Zurich",
+      "London",
+      "Lausanne",
+      "Geneva"
+    ],
+    "correctIndex": 0,
+    "explanation": "FIFA has been based in Zurich, Switzerland, since 1932."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "In which city is the International Cricket Council (ICC) headquartered?",
+    "options": [
+      "Melbourne",
+      "London",
+      "Mumbai",
+      "Dubai"
+    ],
+    "correctIndex": 3,
+    "explanation": "The ICC moved its headquarters from London to Dubai, United Arab Emirates, in 2005."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the International Criminal Court (ICC) located?",
+    "options": [
+      "Geneva",
+      "Strasbourg",
+      "The Hague",
+      "Vienna"
+    ],
+    "correctIndex": 2,
+    "explanation": "The ICC, established by the Rome Statute, sits in The Hague, Netherlands, and prosecutes individuals for genocide, war crimes, and crimes against humanity."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "In which city is Amnesty International headquartered?",
+    "options": [
+      "Berlin",
+      "Geneva",
+      "New York",
+      "London"
+    ],
+    "correctIndex": 3,
+    "explanation": "Founded in 1961 by British lawyer Peter Benenson, Amnesty International has its International Secretariat in London, UK."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of Transparency International?",
+    "options": [
+      "Geneva",
+      "London",
+      "Brussels",
+      "Berlin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Transparency International, best known for publishing the Corruption Perceptions Index, is headquartered in Berlin, Germany."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "In which country is the International Solar Alliance (ISA) headquartered?",
+    "options": [
+      "France",
+      "Kenya",
+      "United Arab Emirates",
+      "India"
+    ],
+    "correctIndex": 3,
+    "explanation": "Co-launched by India and France at COP21 in 2015, the ISA is headquartered in Gurugram, Haryana, India."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which treaty established the International Criminal Court (ICC) in 1998?",
+    "options": [
+      "Vienna Convention",
+      "Geneva Convention",
+      "Treaty of The Hague",
+      "Rome Statute"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adopted in 1998, the Rome Statute entered into force on July 1, 2002, creating the permanent ICC."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "How many judges sit on the International Court of Justice (ICJ), and what is their term length?",
+    "options": [
+      "9 judges for 12-year terms",
+      "15 judges for 9-year terms",
+      "15 judges for 5-year terms",
+      "12 judges for 6-year terms"
+    ],
+    "correctIndex": 1,
+    "explanation": "The ICJ has 15 judges elected jointly by the UNGA and UNSC for nine-year terms, with one-third renewed every three years."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Where is the headquarters of the International Union for Conservation of Nature (IUCN), publisher of the Red List?",
+    "options": [
+      "Geneva",
+      "Nairobi",
+      "Bonn",
+      "Gland"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both IUCN and WWF (World Wide Fund for Nature) are headquartered in Gland, Switzerland."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which city hosts the headquarters of the Intergovernmental Panel on Climate Change (IPCC)?",
+    "options": [
+      "Geneva",
+      "Bonn",
+      "Nairobi",
+      "Paris"
+    ],
+    "correctIndex": 0,
+    "explanation": "Established in 1988 by WMO and UNEP, the IPCC Secretariat is hosted at WMO headquarters in Geneva, Switzerland."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Where is CERN (the European Organization for Nuclear Research) located?",
+    "options": [
+      "Zurich",
+      "Munich",
+      "Lyon",
+      "Meyrin (near Geneva)"
+    ],
+    "correctIndex": 3,
+    "explanation": "CERN straddles the Franco-Swiss border near Geneva, Switzerland, and operates the Large Hadron Collider."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "In which country is the International Thermonuclear Experimental Reactor (ITER) project being constructed?",
+    "options": [
+      "Switzerland",
+      "Japan",
+      "France",
+      "Germany"
+    ],
+    "correctIndex": 2,
+    "explanation": "ITER is under construction at Saint-Paul-lès-Durance (Cadarache) in southern France as a 35-nation nuclear fusion collaboration."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Where is the headquarters of Médecins Sans Frontières (Doctors Without Borders)?",
+    "options": [
+      "Geneva",
+      "Brussels",
+      "Paris",
+      "London"
+    ],
+    "correctIndex": 0,
+    "explanation": "Founded in France in 1971, MSF's international office is headquartered in Geneva, Switzerland."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "In which city is the World Anti-Doping Agency (WADA) headquartered?",
+    "options": [
+      "Montreal",
+      "Lausanne",
+      "Zurich",
+      "Geneva"
+    ],
+    "correctIndex": 0,
+    "explanation": "Founded in 1999, WADA relocated its headquarters from Lausanne to Montreal, Canada, in 2002."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Where is the headquarters of the International Chess Federation (FIDE)?",
+    "options": [
+      "Lausanne",
+      "Geneva",
+      "Moscow",
+      "Athens"
+    ],
+    "correctIndex": 0,
+    "explanation": "FIDE, founded in Paris in 1924, is headquartered in Lausanne, Switzerland."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which Indian city hosts the secretariat of the Coalition for Disaster Resilient Infrastructure (CDRI)?",
+    "options": [
+      "Mumbai",
+      "Gurugram",
+      "Bengaluru",
+      "New Delhi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Launched by India at the 2019 UN Climate Action Summit, CDRI is headquartered in New Delhi."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which organization won the Nobel Peace Prize a record three times (1917, 1944, and 1963)?",
+    "options": [
+      "UNHCR",
+      "WHO",
+      "Amnesty International",
+      "ICRC (International Committee of the Red Cross)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The ICRC received the Nobel Peace Prize three times, and its founder Henry Dunant shared the very first prize in 1901."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Where is the International Tribunal for the Law of the Sea (ITLOS) headquartered?",
+    "options": [
+      "Rotterdam",
+      "The Hague",
+      "Oslo",
+      "Hamburg"
+    ],
+    "correctIndex": 3,
+    "explanation": "Established under UNCLOS, ITLOS has been based in Hamburg, Germany, since 1996."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which organization received the 2013 Nobel Peace Prize for its extensive efforts to eliminate chemical weapons?",
+    "options": [
+      "OPCW",
+      "CTBTO",
+      "IAEA",
+      "SIPRI"
+    ],
+    "correctIndex": 0,
+    "explanation": "Headquartered in The Hague, the Organisation for the Prohibition of Chemical Weapons (OPCW) implements the Chemical Weapons Convention."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "What is the key legal difference between the ICJ and the ICC, both located in The Hague?",
+    "options": [
+      "ICJ is for trade disputes; ICC is for maritime disputes",
+      "ICJ settles disputes between states; ICC prosecutes individuals",
+      "ICJ tries war criminals; ICC advises the UNSC",
+      "ICJ covers Europe only; ICC is global"
+    ],
+    "correctIndex": 1,
+    "explanation": "The ICJ is a UN principal organ resolving inter-state legal disputes, while the ICC is an independent court trying individuals for atrocity crimes."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Where is the Permanent Court of Arbitration (PCA), the oldest intergovernmental dispute-resolution body (founded 1899), located?",
+    "options": [
+      "Palace of Justice, Brussels",
+      "Peace Palace, The Hague",
+      "Palais des Nations, Geneva",
+      "Hofburg Palace, Vienna"
+    ],
+    "correctIndex": 1,
+    "explanation": "Established by the 1899 Hague Peace Conference, the PCA shares the Peace Palace in The Hague with the ICJ."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which organization was awarded the 2007 Nobel Peace Prize jointly with former U.S. Vice President Al Gore?",
+    "options": [
+      "UNEP",
+      "WMO",
+      "IPCC",
+      "WWF"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Intergovernmental Panel on Climate Change and Al Gore shared the 2007 Nobel Peace Prize for advancing knowledge on climate change."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which city hosts the headquarters of the Comprehensive Nuclear-Test-Ban Treaty Organization (CTBTO) Preparatory Commission?",
+    "options": [
+      "Geneva",
+      "Vienna",
+      "New York",
+      "The Hague"
+    ],
+    "correctIndex": 1,
+    "explanation": "The CTBTO Preparatory Commission operates from the Vienna International Centre in Austria, running the International Monitoring System."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which organization pioneered the 'Red Notice' system to request worldwide law enforcement locate and provisionally arrest a person pending extradition?",
+    "options": [
+      "ICC",
+      "Europol",
+      "Interpol",
+      "UNODC"
+    ],
+    "correctIndex": 2,
+    "explanation": "Interpol's Red Notice is one of eight colour-coded notices; it is a request to locate and arrest, not an international arrest warrant itself."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which humanitarian organization won the 1999 Nobel Peace Prize for its pioneering medical relief work in crisis zones?",
+    "options": [
+      "ICRC",
+      "Oxfam",
+      "Médecins Sans Frontières (MSF)",
+      "CARE International"
+    ],
+    "correctIndex": 2,
+    "explanation": "Doctors Without Borders received the 1999 Nobel Peace Prize for providing impartial emergency medical care across continents."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "What is the central goal of the 2015 Paris Agreement regarding global average temperature rise?",
+    "options": [
+      "Keep warming below 3°C by 2100",
+      "Eliminate all fossil fuels by 2030",
+      "Hold warming well below 2°C and pursue efforts to limit it to 1.5°C",
+      "Limit warming strictly to 0.5°C above 2000 levels"
+    ],
+    "correctIndex": 2,
+    "explanation": "Adopted at COP21 in December 2015, the Paris Agreement targets well below 2°C above pre-industrial levels, pursuing 1.5°C."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which 1987 international treaty successfully phased out chlorofluorocarbons (CFCs) and other ozone-depleting substances?",
+    "options": [
+      "Basel Convention",
+      "Montreal Protocol",
+      "Kyoto Protocol",
+      "Paris Agreement"
+    ],
+    "correctIndex": 1,
+    "explanation": "Signed on September 16, 1987 (World Ozone Day), the Montreal Protocol is widely hailed as the most successful environmental treaty."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which type of ecosystem is protected by the 1971 Ramsar Convention?",
+    "options": [
+      "Coral reefs",
+      "Boreal forests",
+      "Wetlands",
+      "Alpine glaciers"
+    ],
+    "correctIndex": 2,
+    "explanation": "Signed in Ramsar, Iran, on February 2, 1971, the convention promotes the conservation and wise use of wetlands."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "What is the primary purpose of the CITES treaty (1973)?",
+    "options": [
+      "Regulate deep-sea mining",
+      "Ban commercial whaling worldwide",
+      "Ensure international trade in wild animals and plants does not threaten their survival",
+      "Protect migratory birds across Europe only"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Convention on International Trade in Endangered Species regulates cross-border trade using three appendices of protection."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "What do the four Geneva Conventions of 1949 primarily regulate?",
+    "options": [
+      "International trade tariffs",
+      "Maritime shipping lanes",
+      "Protection of victims of armed conflict (wounded, POWs, civilians)",
+      "Diplomatic immunity rules"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Geneva Conventions form the core of international humanitarian law governing conduct during armed conflicts."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which treaty aims to control the transboundary movement and disposal of hazardous wastes?",
+    "options": [
+      "Basel Convention",
+      "Stockholm Convention",
+      "Rotterdam Convention",
+      "Minamata Convention"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adopted in 1989 and effective in 1992, the Basel Convention prevents the dumping of hazardous wastes—including e-waste—in developing nations."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which 2001 global treaty targets the elimination or restriction of Persistent Organic Pollutants (POPs)?",
+    "options": [
+      "Cartagena Protocol",
+      "Nagoya Protocol",
+      "Stockholm Convention",
+      "Basel Convention"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Stockholm Convention targets long-lived toxic chemicals such as DDT, PCBs, and dioxins that bioaccumulate in food chains."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which heavy metal is specifically regulated across its entire lifecycle by the 2013 Minamata Convention?",
+    "options": [
+      "Mercury",
+      "Cadmium",
+      "Arsenic",
+      "Lead"
+    ],
+    "correctIndex": 0,
+    "explanation": "Named after the Japanese city devastated by industrial mercury poisoning, the Minamata Convention entered into force in 2017."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which 2016 amendment to the Montreal Protocol commits countries to phase down hydrofluorocarbons (HFCs)?",
+    "options": [
+      "Copenhagen Amendment",
+      "London Amendment",
+      "Kigali Amendment",
+      "Doha Amendment"
+    ],
+    "correctIndex": 2,
+    "explanation": "HFCs do not deplete ozone, but they are potent greenhouse gases targeted under the Kigali Amendment."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "What is the main focus of the 1997 Kyoto Protocol?",
+    "options": [
+      "Binding greenhouse gas reduction targets for developed nations",
+      "Preventing deforestation in the Amazon",
+      "Regulating ocean plastic waste",
+      "Banning chlorofluorocarbons"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adopted under the UNFCCC, the Kyoto Protocol placed legally binding emissions caps on Annex I (developed) countries."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which 1982 treaty, signed at Montego Bay, Jamaica, serves as the 'constitution for the oceans'?",
+    "options": [
+      "BBNJ Treaty",
+      "UNCLOS",
+      "SOLAS",
+      "MARPOL"
+    ],
+    "correctIndex": 1,
+    "explanation": "The UN Convention on the Law of the Sea defines territorial seas (12 nm), exclusive economic zones (200 nm), and seabed governance."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Under UNCLOS, how far from a coastal state's baseline can its Exclusive Economic Zone (EEZ) extend?",
+    "options": [
+      "100 nautical miles",
+      "200 nautical miles",
+      "24 nautical miles",
+      "12 nautical miles"
+    ],
+    "correctIndex": 1,
+    "explanation": "Coastal states hold sovereign rights to explore and exploit marine resources within their 200-nautical-mile EEZ."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which WTO agreement sets minimum standards for the protection of intellectual property rights such as patents and copyrights?",
+    "options": [
+      "TRIPS",
+      "SPS",
+      "TBT",
+      "GATS"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS) took effect with the WTO in 1995."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which 1959 treaty designates Antarctica exclusively for peaceful purposes and scientific research?",
+    "options": [
+      "Outer Space Treaty",
+      "Svalbard Treaty",
+      "Madrid Protocol",
+      "Antarctic Treaty"
+    ],
+    "correctIndex": 3,
+    "explanation": "Signed by 12 nations in Washington, D.C., on December 1, 1959, the Antarctic Treaty suspends territorial claims and bans military activity."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which biosafety protocol under the Convention on Biological Diversity governs the safe transfer of Living Modified Organisms (LMOs)?",
+    "options": [
+      "Aichi Protocol",
+      "Rotterdam Convention",
+      "Nagoya Protocol",
+      "Cartagena Protocol"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adopted in 2000 and effective in 2003, the Cartagena Protocol addresses risks from genetically modified organisms in international trade."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which 2010 protocol under the Convention on Biological Diversity regulates fair and equitable sharing of benefits from genetic resources?",
+    "options": [
+      "Bonn Convention",
+      "Ramsar Convention",
+      "Cartagena Protocol",
+      "Nagoya Protocol"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Nagoya Protocol on Access and Benefit-Sharing aims to combat biopiracy and reward communities providing genetic resources."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which chemical treaty enforces a 'Prior Informed Consent' (PIC) procedure specifically for international trade in banned or severely restricted hazardous chemicals and pesticides?",
+    "options": [
+      "Rotterdam Convention",
+      "Minamata Convention",
+      "Basel Convention",
+      "Stockholm Convention"
+    ],
+    "correctIndex": 0,
+    "explanation": "Together, Basel (wastes), Rotterdam (trade in chemicals), and Stockholm (POPs) are known as the BRS Conventions."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Under the 1968 Nuclear Non-Proliferation Treaty (NPT), how many states are formally recognized as Nuclear-Weapon States?",
+    "options": [
+      "7",
+      "9",
+      "4",
+      "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "The NPT recognizes only the five states that tested nuclear weapons before January 1, 1967: USA, Russia (USSR), UK, France, and China."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which 1967 treaty prohibits placing nuclear weapons or other weapons of mass destruction in Earth orbit or on celestial bodies?",
+    "options": [
+      "Artemis Accords",
+      "Outer Space Treaty",
+      "PTBT",
+      "Moon Agreement"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Outer Space Treaty forms the foundation of international space law and forbids national appropriation of the Moon or planets."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which 1997 treaty, commonly called the Ottawa Treaty, bans the use, stockpiling, production, and transfer of anti-personnel landmines?",
+    "options": [
+      "Chemical Weapons Convention",
+      "Geneva Protocol",
+      "Mine Ban Treaty",
+      "Cluster Munitions Convention"
+    ],
+    "correctIndex": 2,
+    "explanation": "Adopted in Ottawa, Canada, in December 1997, the convention is formally titled the Convention on the Prohibition of Anti-Personnel Mines."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which city in Brazil hosted the UN Climate Change Conference COP30 in November 2025?",
+    "options": [
+      "São Paulo",
+      "Belém",
+      "Brasília",
+      "Rio de Janeiro"
+    ],
+    "correctIndex": 1,
+    "explanation": "COP30 was held in Belém, in the Brazilian Amazon, from November 10 to 21, 2025."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which city in Türkiye hosted COP31 in November 2026 under a collaborative presidency arrangement with Australia?",
+    "options": [
+      "Ankara",
+      "Antalya",
+      "Izmir",
+      "Istanbul"
+    ],
+    "correctIndex": 1,
+    "explanation": "COP31 took place in Antalya, Türkiye, in November 2026, with Türkiye holding the presidency and Australia leading negotiations."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which UN organization publishes the annual Human Development Report and Human Development Index (HDI)?",
+    "options": [
+      "UNESCO",
+      "IMF",
+      "World Bank",
+      "UNDP"
+    ],
+    "correctIndex": 3,
+    "explanation": "Since 1990, the UNDP has published the HDI combining health (life expectancy), education, and standard of living (GNI per capita)."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which organization publishes the World Economic Outlook (WEO) twice a year?",
+    "options": [
+      "WTO",
+      "OECD",
+      "IMF",
+      "World Bank"
+    ],
+    "correctIndex": 2,
+    "explanation": "The IMF releases the World Economic Outlook every April and October with global growth projections."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which organization publishes the annual Corruption Perceptions Index (CPI)?",
+    "options": [
+      "UNODC",
+      "FATF",
+      "Amnesty International",
+      "Transparency International"
+    ],
+    "correctIndex": 3,
+    "explanation": "Berlin-based Transparency International ranks countries annually on perceived public-sector corruption on a 0–100 scale."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which organization publishes the annual Global Gender Gap Report?",
+    "options": [
+      "ILO",
+      "World Economic Forum (WEF)",
+      "UNDP",
+      "UN Women"
+    ],
+    "correctIndex": 1,
+    "explanation": "First published in 2006, the WEF's Global Gender Gap Report benchmarks parity across economy, education, health, and politics."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "easy",
+    "questionText": "Which organization releases the Global Innovation Index (GII) every year?",
+    "options": [
+      "OECD",
+      "UNIDO",
+      "WIPO",
+      "WTO"
+    ],
+    "correctIndex": 2,
+    "explanation": "The World Intellectual Property Organization (WIPO) publishes the GII ranking economies on innovation inputs and outputs."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which think tank publishes the annual Global Peace Index (GPI)?",
+    "options": [
+      "Chatham House",
+      "Institute for Economics & Peace (IEP)",
+      "Freedom House",
+      "SIPRI"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Sydney-based Institute for Economics & Peace evaluates peacefulness across 163 countries and territories each year."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which two NGOs jointly publish the annual Global Hunger Index (GHI)?",
+    "options": [
+      "CARE and Save the Children",
+      "Concern Worldwide and Welthungerhilfe",
+      "FAO and WFP",
+      "Oxfam and ActionAid"
+    ],
+    "correctIndex": 1,
+    "explanation": "Irish NGO Concern Worldwide and German NGO Welthungerhilfe co-publish the GHI using undernourishment, stunting, wasting, and child mortality data."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which organization publishes the flagship World Energy Outlook?",
+    "options": [
+      "International Energy Agency (IEA)",
+      "IRENA",
+      "OPEC",
+      "IAEA"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Paris-based International Energy Agency (IEA) releases the World Energy Outlook analyzing global energy demand and clean-energy transitions."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which organization publishes the Global Financial Stability Report (GFSR)?",
+    "options": [
+      "BIS",
+      "FSB",
+      "IMF",
+      "World Bank"
+    ],
+    "correctIndex": 2,
+    "explanation": "Published semi-annually alongside the WEO, the IMF's GFSR assesses systemic vulnerabilities in global financial markets."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which organization publishes the annual World Press Freedom Index?",
+    "options": [
+      "Reporters Without Borders (RSF)",
+      "Committee to Protect Journalists",
+      "UNESCO",
+      "Amnesty International"
+    ],
+    "correctIndex": 0,
+    "explanation": "Paris-based Reporters Without Borders (RSF) evaluates media independence and safety for journalists in 180 countries."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "medium",
+    "questionText": "Which UN body publishes the annual Trade and Development Report?",
+    "options": [
+      "IMF",
+      "WTO",
+      "UNDP",
+      "UNCTAD"
+    ],
+    "correctIndex": 3,
+    "explanation": "UNCTAD releases the Trade and Development Report analyzing macroeconomic trends and their impact on developing nations."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "What is the name of the World Bank flagship project launched in 2024 to replace the discontinued 'Doing Business' report?",
+    "options": [
+      "Global Ease Index (GEI)",
+      "Business Ready (B-READY)",
+      "Market Openness Index (MOI)",
+      "Enterprise Performance Report (EPR)"
+    ],
+    "correctIndex": 1,
+    "explanation": "After discontinuing Doing Business in 2021, the World Bank introduced B-READY assessing regulatory framework, public services, and operational efficiency."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which three dimensions are measured by the UNDP's Human Development Index (HDI)?",
+    "options": [
+      "Sanitation, equality, and life expectancy",
+      "Income, employment, and housing",
+      "Health, education, and standard of living",
+      "GDP growth, literacy, and happiness"
+    ],
+    "correctIndex": 2,
+    "explanation": "HDI calculates the geometric mean of normalized indices for life expectancy at birth, mean/expected years of schooling, and GNI per capita (PPP)."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which organization publishes the biennial State of the World's Forests (SOFO) report?",
+    "options": [
+      "WWF",
+      "UNEP",
+      "IUCN",
+      "FAO"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Food and Agriculture Organization publishes SOFO every two years examining global forest resources and policy."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which UN programme publishes the Global Environment Outlook (GEO) assessment?",
+    "options": [
+      "IPCC",
+      "UNESCO",
+      "UNEP",
+      "WMO"
+    ],
+    "correctIndex": 2,
+    "explanation": "UNEP's GEO is the UN's flagship integrated environmental assessment report guiding global sustainability policy."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which organization publishes the annual Democracy Index ranking regimes from full democracies to authoritarian?",
+    "options": [
+      "Economist Intelligence Unit (EIU)",
+      "Transparency International",
+      "Freedom House",
+      "V-Dem Institute"
+    ],
+    "correctIndex": 0,
+    "explanation": "The EIU scores 167 countries across electoral process, government functioning, political participation, culture, and civil liberties."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which multilateral institution publishes the biennial Logistics Performance Index (LPI)?",
+    "options": [
+      "IMO",
+      "WTO",
+      "WCO",
+      "World Bank"
+    ],
+    "correctIndex": 3,
+    "explanation": "The World Bank's LPI benchmarks countries' trade logistics efficiency across customs, infrastructure, tracking, and timeliness."
+  },
+  {
+    "topicId": "global-orgs",
+    "difficulty": "hard",
+    "questionText": "Which organization publishes the Living Planet Report tracking global vertebrate wildlife population trends?",
+    "options": [
+      "WWF (World Wide Fund for Nature)",
+      "IUCN",
+      "CITES",
+      "UNEP"
+    ],
+    "correctIndex": 0,
+    "explanation": "Published every two years by WWF in partnership with ZSL, the Living Planet Report features the Living Planet Index."
+  }
+]

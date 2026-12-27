@@ -1,0 +1,1602 @@
+[
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which celebrated Ajanta mural painting in Cave 16 depicts a grief-stricken royal woman collapsing upon learning of Nanda's renunciation?",
+    "options": ["The Dying Princess", "Bodhisattva Vajrapani", "Black Princess", "Mother and Child"],
+    "correctIndex": 0,
+    "explanation": "Painted in Cave 16 of the Ajanta Caves during the Vakataka–Gupta period, 'The Dying Princess' portrays Sundari fainting as her husband Nanda becomes a Buddhist monk."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which painting technique was predominantly used to execute the ancient murals inside the Ajanta Caves?",
+    "options": ["True buon fresco on wet lime plaster", "Encaustic wax painting on granite", "Fresco-secco (tempera) on dry lime plaster over mud-dung base", "Oil pigment glazing on slate slabs"],
+    "correctIndex": 2,
+    "explanation": "Ajanta murals were painted using mineral and vegetable pigments applied with a binding medium onto a dry lime-plastered wall over a rough coat of clay, cow dung, and husk (fresco-secco/tempera)."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "In Ajanta Cave 1, which crowned mural figure holding a thunderbolt stands as the iconic companion piece opposite Bodhisattva Padmapani?",
+    "options": ["Bodhisattva Manjushri", "Bodhisattva Vajrapani", "Maitreya Buddha", "Bodhisattva Avalokiteshvara"],
+    "correctIndex": 1,
+    "explanation": "Flanking the main shrine doorway of Cave 1 at Ajanta, Bodhisattva Padmapani (holding a blue lotus) is paired with the jeweled Bodhisattva Vajrapani (holding a vajra, or thunderbolt)."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "The Bagh Caves in Dhar district, Madhya Pradesh, famous for secular procession murals closely resembling Ajanta's style, belong primarily to which era?",
+    "options": ["Mauryan period (3rd century BCE)", "Kushana period (1st century CE)", "Chola period (10th century CE)", "Gupta period (5th–6th century CE)"],
+    "correctIndex": 3,
+    "explanation": "Excavated in sandstone cliffs along the Baghani River, the nine Buddhist Bagh Caves were painted during the 5th–6th centuries CE under Gupta-era patronage."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "The sprawling 16th-century ceiling murals of the Veerabhadra Temple at Lepakshi in Andhra Pradesh exemplify the painting tradition of which empire?",
+    "options": ["Vijayanagara Empire", "Chalukya Empire", "Bahmani Sultanate", "Rashtrakuta Empire"],
+    "correctIndex": 0,
+    "explanation": "Lepakshi's vivid red-ochre and black-outlined ceiling frescoes, including the famous hanging pillar temple's mythological scenes, represent the height of Vijayanagara mural art."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "What was the imperial painting workshop established by Emperor Akbar to produce illustrated manuscripts called?",
+    "options": ["Diwan-i-Khas", "Maktabkhana", "Tasvirkhana", "Toshakhana"],
+    "correctIndex": 2,
+    "explanation": "Akbar founded the Tasvirkhana (imperial atelier) under Persian masters, uniting over a hundred Hindu and Muslim artists to collaborate on royal manuscripts."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "The monumental early Mughal illustrated manuscript 'Hamzanama', painted on large cotton cloth panels, was begun under Humayun and largely completed under which emperor?",
+    "options": ["Babur", "Akbar", "Jahangir", "Shah Jahan"],
+    "correctIndex": 1,
+    "explanation": "Comprising about 1,400 large-format illustrations of the adventures of Amir Hamza, the Hamzanama project took roughly 15 years during Akbar's reign to complete."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which two Safavid Persian master painters accompanied Emperor Humayun to India in the 1550s and laid the foundation of the Mughal atelier?",
+    "options": ["Kamal ud-Din Behzad and Reza Abbasi", "Basawan and Daswanth", "Abul Hasan and Bichitr", "Mir Sayyid Ali and Abd al-Samad"],
+    "correctIndex": 3,
+    "explanation": "Mir Sayyid Ali and Abd al-Samad were recruited by Humayun during his exile in Tabriz and later directed the imperial Tasvirkhana under Akbar."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "The 'Razmnama' (Book of Wars), lavishly illustrated by Akbar's court painters, is the Persian translation of which ancient Sanskrit epic?",
+    "options": ["Mahabharata", "Ramayana", "Bhagavata Purana", "Harivamsa"],
+    "correctIndex": 0,
+    "explanation": "Commissioned by Akbar in the 1580s, the Razmnama translated the Mahabharata into Persian with over 160 dynamic miniature illustrations."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which Mughal court painter under Jahangir received the title 'Nadir-uz-Zaman' (Wonder of the Time) and painted celebrated allegorical works such as 'Jahangir Embracing Shah Abbas'?",
+    "options": ["Ustad Mansur", "Bishndas", "Abul Hasan", "Govardhan"],
+    "correctIndex": 2,
+    "explanation": "Abul Hasan was honored by Jahangir as 'Nadir-uz-Zaman' for his mastery of allegorical and portrait painting, while Ustad Mansur held the complementary title 'Nadir-ul-Asr' for natural history studies."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which celebrated Indian artist in Akbar's atelier—renowned for subtle shading, spatial depth, and psychological realism—contributed extensively to the 'Akbarnama'?",
+    "options": ["Nihal Chand", "Basawan", "Sahibdin", "Nainsukh"],
+    "correctIndex": 1,
+    "explanation": "Praised by Abul Fazl in the Ain-i-Akbari, Basawan excelled at portrait characterization, foreshortening, and integrating European shading cues into Indian miniatures."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which master portraitist did Emperor Jahangir dispatch with a Mughal embassy to Persia in 1613 specifically to paint authentic likenesses of Shah Abbas I?",
+    "options": ["Daswanth", "Bichitr", "Manohar", "Bishndas"],
+    "correctIndex": 3,
+    "explanation": "Jahangir praised Bishndas as unmatched in portraiture and sent him with Khan Alam's embassy to Safavid Iran, where he remained for nearly seven years painting royal portraits."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "The 'Padshahnama', famed for richly gilded formal court assemblies and intricate architectural perspective, is the illustrated royal chronicle of which Mughal emperor?",
+    "options": ["Shah Jahan", "Akbar", "Aurangzeb", "Bahadur Shah Zafar"],
+    "correctIndex": 0,
+    "explanation": "Authored by Abdul Hamid Lahori, the Windsor Castle Padshahnama captures the splendor, marriages, and military campaigns of Shah Jahan's reign in exquisite formal miniatures."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "The classic 'ek-chashma' (strict single-eyed side profile) human depiction became a defining hallmark of which broad Indian miniature tradition?",
+    "options": ["Bengal School", "Ajanta cave murals", "Rajput painting", "Company School"],
+    "correctIndex": 2,
+    "explanation": "Rajput miniature schools favored flat bold color planes and crisp side-profile ('ek-chashma') faces, shifting away from the three-quarter 'dedh-chashma' profiles of earlier Jain manuscripts."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Sahibdin, who painted the celebrated 1628 Chawand Ragamala series and illustrated the Bhagavata Purana, was the leading master of which Rajput school?",
+    "options": ["Kishangarh school", "Mewar school", "Bundi school", "Amber school"],
+    "correctIndex": 1,
+    "explanation": "Active in Udaipur during the reigns of Rana Jagat Singh I and Rana Raj Singh, Sahibdin revived traditional bold Mewar palettes while selectively absorbing Mughal composition."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which Rajasthani painting school of the Hadoti region is particularly famed for dynamic royal tiger-hunting scenes set amid lush forests and nocturnal landscapes?",
+    "options": ["Bikaner school", "Kishangarh school", "Nathdwara school", "Kota (Bundi–Kota) school"],
+    "correctIndex": 3,
+    "explanation": "Emerging as a distinct offshoot of Bundi in the 17th–18th centuries, the Kota school achieved unmatched drama in dense jungle foliage and thrilling royal hunting compositions."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Under the patronage of which poet-prince did artist Nihal Chand develop the dreamy, elongated Kishangarh painting style?",
+    "options": ["Raja Savant Singh (Nagari Das)", "Maharana Amar Singh I", "Sawai Jai Singh II", "Rao Jodha"],
+    "correctIndex": 0,
+    "explanation": "Raja Savant Singh, who wrote devotional Krishna poetry under the pen name Nagari Das, guided Nihal Chand in defining the lyrical Kishangarh aesthetic inspired by Bani Thani."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "The romantic folk ballad of 'Dhola-Maru', typically showing lovers riding a camel across golden desert dunes, is a signature theme of which Rajasthani school?",
+    "options": ["Alwar school", "Bundi school", "Marwar (Jodhpur) school", "Jaipur school"],
+    "correctIndex": 2,
+    "explanation": "Jodhpur and broader Marwar painters frequently depicted the desert romance of Dhola and Maru alongside towering swirling clouds and boldly dressed royal riders."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "The Pahari school of Indian miniature painting flourished between the 17th and 19th centuries in the foothills of which mountain range?",
+    "options": ["Vindhya Range", "Himalayas", "Western Ghats", "Aravalli Range"],
+    "correctIndex": 1,
+    "explanation": "Centered in small Rajput hill states across present-day Himachal Pradesh, Jammu, and Uttarakhand, Pahari ('mountain') painting drew poetic inspiration from Himalayan landscapes."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which early Pahari school uniquely embedded tiny glistening green beetle-wing fragments into its paintings to simulate real emerald jewelry?",
+    "options": ["Kangra school", "Guler school", "Chamba school", "Basohli school"],
+    "correctIndex": 3,
+    "explanation": "Basohli paintings are unmistakably recognized by blazing mustard-yellow backgrounds, lotus-like large eyes, receding foreheads, and iridescent beetle wings imitating emeralds."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which acclaimed 18th-century Pahari master painter, originally from Guler, created intimate, remarkably naturalistic portraits of his patron Raja Balwant Singh of Jasrota?",
+    "options": ["Nainsukh", "Mola Ram", "Manaku", "Pandit Seu"],
+    "correctIndex": 0,
+    "explanation": "Son of Pandit Seu and brother of Manaku, Nainsukh moved away from rigid conventions toward delicate naturalism and quiet observation in his Jasrota court scenes."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "The Kangra miniature school reached its lyrical peak of 'Gita Govinda' and 'Baramasa' illustrations under which 18th-century ruler?",
+    "options": ["Raja Kirpal Pal", "Maharaja Ranjit Singh", "Maharaja Sansar Chand", "Raja Bhim Singh"],
+    "correctIndex": 2,
+    "explanation": "Maharaja Sansar Chand (r. 1775–1823) generously patronized descendants of the Guler artist family, fostering Kangra's graceful pastel colors and sinuous linework."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which late-18th-century poet-painter founded the distinct Garhwal sub-school of Pahari painting in Srinagar (Uttarakhand), blending verse inscriptions with Kangra-style lyricism?",
+    "options": ["Salar Jung", "Mola Ram", "Raja Ravi Varma", "Bichitr"],
+    "correctIndex": 1,
+    "explanation": "Mola Ram (1743–1833) served the rulers of Garhwal and left signed poetic-pictorial works depicting Hindu epics, court scenes, and Himalayan flora."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Madhubani painting, historically painted on freshly plastered mud walls by women using fingers and bamboo twigs, is also known by which ancient regional name?",
+    "options": ["Pithora painting", "Mandana painting", "Santhali painting", "Mithila painting"],
+    "correctIndex": 3,
+    "explanation": "Rooted in the historic Mithila region of northern Bihar (including Madhubani and Darbhanga), the tradition is widely referred to as Mithila painting."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "In Madhubani painting, which distinctive style relies on intricate monochrome or two-color parallel line hatching rather than solid flat color fills?",
+    "options": ["Kachni", "Bharni", "Tantrik", "Godna"],
+    "correctIndex": 0,
+    "explanation": "Kachni emphasizes delicate stippling and hatching lines (often in black, red, or white), contrasting sharply with the vibrant filled blocks of Bharni."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which Madhubani painting style is characterized by bold double outlines generously filled with bright solid primary and secondary pigments?",
+    "options": ["Kachni", "Aripan", "Bharni", "Sohrai"],
+    "correctIndex": 2,
+    "explanation": "Bharni (meaning 'filling') uses vivid flat hues—turmeric yellow, indigo, vermilion, and green—to fill figures of deities and flora within crisp black borders."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "In Mithila tradition, what is the sacred ceremonial mural painted on the walls of a bridal chamber featuring symbolic lotus ponds, bamboo groves, fish, and tortoises?",
+    "options": ["Chowk", "Kohbar", "Alpona", "Kolam"],
+    "correctIndex": 1,
+    "explanation": "The Kohbar mural invokes fertility, prosperity, and marital harmony; its central motifs depict the union of purusha (bamboo) and prakriti (pierced lotus ring)."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which joyous circular spiral dance, anchored by a long central gourd wind instrument, is the most iconic human motif in Maharashtra's Warli paintings?",
+    "options": ["Ghoomar dance", "Garba dance", "Bihu dance", "Tarpa dance"],
+    "correctIndex": 3,
+    "explanation": "Warli murals regularly depict villagers linking hands around a player blowing the tarpa horn, forming a winding spiral symbolizing the continuous cycle of life."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which Padma Shri-awarded Warli artist is celebrated for transitioning traditional ritual wall motifs onto contemporary paper and canvas without losing their minimalist aesthetic?",
+    "options": ["Jivya Soma Mashe", "Jangarh Singh Shyam", "Bhuri Bai", "Dulare Devi"],
+    "correctIndex": 0,
+    "explanation": "Working from Dahanu in Palghar district, Jivya Soma Mashe (1934–2018) revolutionized Warli art from an exclusively ceremonial practice into an internationally exhibited narrative form."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "During Warli weddings, what is the sacred square enclosure painted in white rice paste honoring Palaghata, the tribal mother goddess of fertility?",
+    "options": ["Mandapa", "Ghera", "Chowk", "Torana"],
+    "correctIndex": 2,
+    "explanation": "Traditionally painted by married women called Savasinis, the Warli wedding Chowk frames the goddess Palaghata surrounded by trees, livestock, sun, moon, and wedding rituals."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Traditional Tanjore (Thanjavur) paintings are constructed on sturdy planks typically carved from which wood before being covered with cotton cloth and chalk paste?",
+    "options": ["Sandalwood", "Jackfruit wood", "Deodar cedar", "Bamboo matting"],
+    "correctIndex": 1,
+    "explanation": "Historically called 'Palagai Padam' (picture on wooden plank), Tanjore paintings use seasoned jackfruit wood boards primed with cloth, limestone paste, and arabic gum."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Compared to Tanjore painting, which visual characteristic best distinguishes traditional Mysore classical painting?",
+    "options": ["Exclusive use of white rice paste on ochre walls", "Bold black-and-white monochrome woodblock lines", "Mirror fragments glued onto thick clay panels", "Subtler low relief using thinner gold leaf without embedded glass or gems"],
+    "correctIndex": 3,
+    "explanation": "While both share Vijayanagara roots, Mysore paintings employ delicate gesso work, subdued natural palettes, and thin gold leaf rather than Tanjore's heavy raised relief and inlaid stones."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which designated heritage crafts village near Puri in Odisha is world-famous as the living center of traditional Pattachitra painting?",
+    "options": ["Raghurajpur", "Shantiniketan", "Pochampally", "Ajrakhpur"],
+    "correctIndex": 0,
+    "explanation": "Every household in Raghurajpur village is home to Chitrakar artisans practicing Pattachitra scrolls, palm-leaf etchings, and painted masks tied to the Jagannath temple tradition."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "To stiffen and prime cotton cloth before painting an Odisha Pattachitra, Chitrakar artists coat it with chalk powder blended with glue boiled from which natural source?",
+    "options": ["Linseed husks", "Pine resin", "Tamarind seeds", "Beeswax"],
+    "correctIndex": 2,
+    "explanation": "Two layers of fine cotton cloth are bonded together and repeatedly coated with chalk stone powder (khadi) and tamarind-seed paste (tenti), then burnished with smooth stones."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "What is the traditional etched palm-leaf variant of Odisha Pattachitra, incised with an iron stylus (lekhani) and darkened with lamp-black soot?",
+    "options": ["Sanjhi Chitra", "Talapatra Chitra", "Phad Chitra", "Cheriyal Chitra"],
+    "correctIndex": 1,
+    "explanation": "In Talapatra Chitra, cured palmyra palm leaves are sewn together like accordion pages and finely etched with mythological scenes highlighted with soot and natural pigments."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which pair of towns in Andhra Pradesh represents the two classical traditions of Kalamkari textile painting?",
+    "options": ["Vijayawada and Guntur", "Warangal and Nirmal", "Kanchipuram and Madurai", "Srikalahasti and Machilipatnam"],
+    "correctIndex": 3,
+    "explanation": "Srikalahasti developed the freehand temple-narrative Kalamkari tradition, whereas Machilipatnam (Pedana) became known for hand-carved block-printed Kalamkari fabrics."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which style of Kalamkari relies exclusively on freehand drawing with a charred bamboo pen (kalam) rather than carved wooden printing blocks?",
+    "options": ["Srikalahasti style", "Machilipatnam style", "Bagru style", "Sanganeri style"],
+    "correctIndex": 0,
+    "explanation": "Srikalahasti Kalamkari is executed wholly by hand with a bamboo pen tipped with cotton-wool reservoir, historically producing temple hangings depicting epics."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "In traditional Kalamkari dyeing, cotton cloth is soaked in buffalo milk mixed with which crushed tannin-rich fruit to help natural iron dyes bind without smudging?",
+    "options": ["Amla (gooseberry)", "Tamarind pod", "Myrobalan (haritaki)", "Bael fruit"],
+    "correctIndex": 2,
+    "explanation": "Myrobalan (haritaki/karakkaya) acts as a natural astringent mordant whose tannins react with iron-acetate ink (kasim) to yield permanent crisp black outlines."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which pioneering Pardhan Gond artist, discovered by J. Swaminathan in the early 1980s, founded the contemporary Gond painting movement at Bharat Bhavan, Bhopal?",
+    "options": ["Bhajju Shyam", "Jangarh Singh Shyam", "Venkat Raman Singh Shyam", "Durgabai Vyam"],
+    "correctIndex": 1,
+    "explanation": "Born in Patangarh village (Dindori, Madhya Pradesh), Jangarh Singh Shyam created 'Jangarh Kalam' by transferring traditional Gond wall patterns onto paper and canvas."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "In traditional Pardhan Gond homes, what are the decorative geometric wall patterns painted during festivals and auspicious occasions to invoke prosperity?",
+    "options": ["Alpona", "Kalam", "Mandana", "Digna"],
+    "correctIndex": 3,
+    "explanation": "Gond women traditionally decorate walls and floors with geometric designs called 'Digna' alongside figurative wall murals known as 'Bhittichitra'."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which famous 19th-century scandal became a favorite biting satirical subject for Kalighat Patua painters critiquing colonial-era Bengali society?",
+    "options": ["The Tarakeshwar Affair (Mahanta–Elokeshi scandal)", "The Indigo Revolt of 1859", "The Partition of Bengal (1905)", "The Alipore Bomb Case"],
+    "correctIndex": 0,
+    "explanation": "The sensational 1873 murder of Elokeshi and the involvement of the Tarakeshwar temple priest spawned dozens of dramatic, mass-sold Kalighat woodcuts and watercolors."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which celebrated Indian modernist painter broke away from academic oil realism to adapt the bold curving outlines and flat earthy tones of Kalighat Patuas and Bengal folk toys?",
+    "options": ["M.F. Husain", "F.N. Souza", "Jamini Roy", "Tyeb Mehta"],
+    "correctIndex": 2,
+    "explanation": "Inspired by rural Bengal scroll painters and Kalighat pats, Jamini Roy (1887–1972) painted striking almond-eyed figures using affordable mineral and vegetable pigments."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "In Himalayan Buddhist Thangka painting, what is the circular diagram depicting the six realms of rebirth clutched in the jaws of Yama, the Lord of Death?",
+    "options": ["Chakrasamvara", "Bhavachakra (Wheel of Life)", "Kalachakra Tantra", "Ashtamangala"],
+    "correctIndex": 1,
+    "explanation": "Commonly displayed outside monastery entrances as a visual teaching aid, the Bhavachakra illustrates karma, dependent origination, and the cycle of samsara."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "What is the traditional geometric proportional grid system—called 'thig-tse' in Tibetan—that strictly regulates every Buddha and deity figure drawn in a Thangka?",
+    "options": ["Perspective mapping", "Chiaroscuro shading", "Calligraphic zoning", "Iconometry"],
+    "correctIndex": 3,
+    "explanation": "Thangka masters cannot improvise sacred anatomy; every feature follows strict iconometric grids measured in finger-widths (sor) laid out before applying mineral colors."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which town in Bhilwara district of Rajasthan has been the hereditary heartland of Phad scroll painting practiced by the Joshi family for centuries?",
+    "options": ["Shahpura", "Jaisalmer", "Pushkar", "Alwar"],
+    "correctIndex": 0,
+    "explanation": "Artisans of the Joshi community in Shahpura (Bhilwara) paint long horizontal cotton Phad scrolls using vegetable dyes for touring Bhopa priest-singers."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which Rajasthani folk deity's Phad scroll is traditionally the longest—sometimes exceeding 30 feet—and depicts him as an incarnation of Lord Vishnu?",
+    "options": ["Gogaji", "Tejaji", "Devnarayan", "Ramdevji"],
+    "correctIndex": 2,
+    "explanation": "Revered primarily by the Gurjar community, the 'Phad of Devnarayan' contains over 300 painted episodes and is often recited all night across several days."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "The devotional Pichwai cloth backdrops of Nathdwara are integrally tied to the daily seasonal rituals (seva) of which Vaishnava tradition founded by Vallabhacharya?",
+    "options": ["Gaudiya Vaishnavism", "Pushtimarg", "Sri Vaishnavism", "Varkari Sampradaya"],
+    "correctIndex": 1,
+    "explanation": "Pichwais hung behind Shrinathji change according to 24 annual Pushtimarg festivals, including Sharad Purnima, Annakut, Gopashtami, and Raas Leela."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "The richly illustrated 16th-century astronomical and astrological encyclopedia 'Nujum-ul-Ulum' (Stars of the Sciences) is a masterwork of which Deccani painting school?",
+    "options": ["Golconda Sultanate", "Ahmadnagar Sultanate", "Bidar Sultanate", "Bijapur Sultanate"],
+    "correctIndex": 3,
+    "explanation": "Completed around 1570 under Ali Adil Shah I of Bijapur, Nujum-ul-Ulum blends Persian calligraphy, celestial iconography, and bold South Indian female figures."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which venerated Jain scripture frequently illuminated in the 12th–15th century Western Indian (Apabhramsa) miniature style is famed for projecting farther eyes and vibrant ultramarine-gold palettes?",
+    "options": ["Kalpasutra", "Tutinama", "Baburnama", "Chaurapanchasika"],
+    "correctIndex": 0,
+    "explanation": "Commissioned by wealthy Jain merchants in Gujarat and Rajasthan, illuminated Kalpasutra manuscripts recount the lives of Tirthankaras such as Mahavira and Parshvanatha."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which twin tribal mural painting traditions of Jharkhand, painted by women on mud walls during harvest and marriage rituals, jointly earned a GI tag in 2020?",
+    "options": ["Pithora and Warli", "Manjusha and Aripan", "Sohrai and Khovar", "Saura and Gond"],
+    "correctIndex": 2,
+    "explanation": "Practiced predominantly in Hazaribagh district, Sohrai celebrates the autumn harvest with vivid earth pigments while Khovar features black-and-white comb-cut wedding art."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Lohri, marked by evening bonfires, offerings of sesame sweets and popcorn, and Bhangra dances every January 13, celebrates the end of peak winter in which state?",
+    "options": ["Rajasthan", "Punjab", "Gujarat", "Bihar"],
+    "correctIndex": 1,
+    "explanation": "Observed a day before Makar Sankranti (Maghi), Lohri honors the passing of the winter solstice and the rabi wheat crop across Punjab and neighboring regions."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Hola Mohalla, initiated by Guru Gobind Singh and featuring spectacular displays of Gatka martial arts and horsemanship right after Holi, is held chiefly at which Sikh town?",
+    "options": ["Amritsar", "Patiala", "Talwandi Sabo", "Anandpur Sahib"],
+    "correctIndex": 3,
+    "explanation": "Established in 1701 by the tenth Sikh Guru, the three-day Hola Mohalla festival gathers Nihang Sikhs and pilgrims annually at Takht Sri Kesgarh Sahib in Anandpur Sahib."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Unlike most Indian Dussehra celebrations, Kullu Dussehra in Himachal Pradesh begins on Vijayadashami and centers around processions of local deities visiting which presiding deity?",
+    "options": ["Lord Raghunath", "Lord Shiva", "Goddess Hadimba", "Lord Kartikeya"],
+    "correctIndex": 0,
+    "explanation": "Over a week in Dhalpur maidan, hundreds of hill deities travel in ornate palanquins (raths) to pay homage to Lord Raghunath (Rama), brought from Ayodhya in the 17th century."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "During the historic week-long Minjar Fair in Chamba, Himachal Pradesh, locals wear golden silk tassels symbolizing maize blossoms and immerse them along with coconuts in which river?",
+    "options": ["Beas River", "Sutlej River", "Ravi River", "Chenab River"],
+    "correctIndex": 2,
+    "explanation": "Held in the monsoon month of Shravana at Chowgan ground, the Minjar Fair concludes with a colorful procession offering silk tassels to the Ravi River for a bountiful harvest."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Hemis Tsechu, famed for vibrant monastic Cham mask dances celebrating the birth of Guru Padmasambhava, is a signature festival of which Union Territory?",
+    "options": ["Jammu and Kashmir", "Ladakh", "Puducherry", "Andaman and Nicobar Islands"],
+    "correctIndex": 1,
+    "explanation": "Held each summer in the courtyard of the 17th-century Hemis Monastery near Leh, the two-day festival features colorful silk brocades and ritual Tibetan mask dances."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Herath, a deeply revered Kashmiri Pandit festival centered on worship of Shiva and Parvati with walnut-filled earthen pots called 'wataknath', corresponds to which pan-Indian festival?",
+    "options": ["Holi", "Diwali", "Raksha Bandhan", "Maha Shivaratri"],
+    "correctIndex": 3,
+    "explanation": "Derived from 'Hararatri' (Night of Hara/Shiva), Herath spans multiple days in Phalguna and culminates in distributing soaked walnuts as auspicious prasad."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "The Nanda Devi Raj Jat, a demanding roughly 280-km high-altitude Himalayan pilgrimage procession led by a four-horned ram and held about once every 12 years, takes place in which state?",
+    "options": ["Uttarakhand", "Sikkim", "Arunachal Pradesh", "Himachal Pradesh"],
+    "correctIndex": 0,
+    "explanation": "Starting from Nauti village in Chamoli district and ascending past Roopkund toward Homkund, the Raj Jat is among the longest and most arduous religious foot pilgrimages in Asia."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Phool Dei, a spring harvest festival on the first day of Chaitra where young girls place fresh seasonal flowers on village doorsteps, is traditionally celebrated in which state?",
+    "options": ["Assam", "Nagaland", "Uttarakhand", "Tripura"],
+    "correctIndex": 2,
+    "explanation": "Celebrated across Garhwal and Kumaon, children sing folk blessings while showering door thresholds with flowers, rice, and jaggery, receiving a traditional sweet pudding called sei."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Lathmar Holi, where women playfully strike men carrying wooden shields with bamboo sticks amidst clouds of gulal, is famously celebrated in which twin towns of Uttar Pradesh?",
+    "options": ["Prayagraj and Ayodhya", "Barsana and Nandgaon", "Varanasi and Sarnath", "Agra and Fatehpur Sikri"],
+    "correctIndex": 1,
+    "explanation": "Enacting Krishna's playful visits from Nandgaon to Radha's village Barsana, Lathmar Holi draws huge crowds in the Braj region days before the main Holi festival."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Dev Deepawali, when Varanasi's crescent riverfront ghats shimmer with over a million earthen oil lamps, is observed on which lunar day?",
+    "options": ["Amavasya of Kartik (Diwali night)", "Sharad Purnima", "Makara Sankranti", "Kartik Purnima (15 days after Diwali)"],
+    "correctIndex": 3,
+    "explanation": "Celebrating Lord Shiva's victory over the demon Tripurasura, Dev Deepawali ('Diwali of the Gods') falls on the full moon of Kartik, fifteen days after Diwali."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Gangaur, celebrated by women carrying painted clay idols of Isar and Gauri in lively processions for marital bliss and good harvests, is a premier spring festival of which state?",
+    "options": ["Rajasthan", "Kerala", "Odisha", "Tamil Nadu"],
+    "correctIndex": 0,
+    "explanation": "Observed across Rajasthan—especially in Jaipur and Udaipur—from the day after Holi for 16–18 days, Gangaur honors the divine union of Lord Shiva (Isar) and Goddess Parvati (Gauri)."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "The Baneshwar Fair, often described as the 'Kumbh of the Tribals' for the Bhil community, gathers at the sacred confluence of the Som and Mahi rivers in which Rajasthan district?",
+    "options": ["Bikaner", "Jaisalmer", "Dungarpur", "Bharatpur"],
+    "correctIndex": 2,
+    "explanation": "Held every Magha Purnima near a revered Shiva temple in Dungarpur district, Bhil devotees immerse ancestors' ashes and participate in lively folk dances and markets."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Held annually in Gujarat's Surendranagar district near the Trineteshwar Mahadev Temple, which colorful fair is celebrated for intricately embroidered umbrellas and traditional matchmaking customs?",
+    "options": ["Ambaji Fair", "Tarnetar Fair", "Bhavnath Fair", "Vautha Fair"],
+    "correctIndex": 1,
+    "explanation": "Linked mythologically to Draupadi's swayamvara, the Tarnetar Fair brings together Rabari, Bharwad, and Koli youths sporting dazzling mirror-work umbrellas and traditional attire."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Rann Utsav, a months-long winter cultural extravaganza staged on vast white salt plains under full moonlight, takes place in which Indian state?",
+    "options": ["Haryana", "Goa", "Rajasthan", "Gujarat"],
+    "correctIndex": 3,
+    "explanation": "Anchored at Dhordo tent city in the Great Rann of Kutch, Rann Utsav showcases Kutchi folk music, camel rides, Rogan art, Ajrakh textiles, and white-desert landscapes."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "The annual Modhera Dance Festival (Uttarardh Mahotsav) every January showcases Indian classical dancers framed against which 11th-century Solanki-era monument?",
+    "options": ["Modhera Sun Temple", "Rani ki Vav", "Somnath Temple", "Dwarkadhish Temple"],
+    "correctIndex": 0,
+    "explanation": "Organized by Gujarat Tourism right after Uttarayan, the festival illuminates the carved sabha mandapa and Surya Kunda stepwell of the Modhera Sun Temple in Mehsana district."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Shigmo (Shigmotsav), marked by vibrant street float parades, gulal, and energetic Ghode Modni horse dances welcoming spring, is celebrated in which state?",
+    "options": ["Karnataka", "Maharashtra", "Goa", "Sikkim"],
+    "correctIndex": 2,
+    "explanation": "Goa's major Hindu spring festival coincides with Holi and blends agricultural harvest gratitude with dramatic folk dances such as Romat, Goff, and Ghode Modni."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "During Goa's joyous monsoon festival of Sao Joao (Feast of St. John the Baptist), young men wearing floral crowns called 'kopels' leap cheerfully into which water bodies?",
+    "options": ["Sea waves at Panaji beach", "Wells and village ponds", "Backwater lagoons on boats", "Temple stepped tanks"],
+    "correctIndex": 1,
+    "explanation": "Symbolizing John the Baptist leaping with joy in his mother's womb, Sao Joao is celebrated every June 24 with songs, traditional sweets, and leaps into monsoon-filled wells."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Bail Pola (or Pola), a rural thanksgiving festival where farmers bathe, paint the horns of, and worship bulls and oxen, is widely celebrated in which state?",
+    "options": ["Kerala", "Manipur", "Punjab", "Maharashtra"],
+    "correctIndex": 3,
+    "explanation": "Observed around the new moon of Shravana in Maharashtra and parts of Chhattisgarh, Pola honors the vital agricultural service of bullocks with rest and festive feasts."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which prominent Indian freedom fighter transformed Ganesh Chaturthi from a private household observance into a unifying public festival (Sarvajanik Ganeshotsav) in 1893?",
+    "options": ["Bal Gangadhar Tilak", "Gopal Krishna Gokhale", "Lala Lajpat Rai", "Dadabhai Naoroji"],
+    "correctIndex": 0,
+    "explanation": "Tilak revived public Ganesh Chaturthi pandals in Pune and Bombay to bypass colonial restrictions on political gatherings and foster cultural unity."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Bhagoria Haat, a colorful seven-day tribal spring fair celebrated right before Holi by the Bhil and Bhilala communities, takes place in the Malwa–Nimar belt of which state?",
+    "options": ["Jharkhand", "Odisha", "Madhya Pradesh", "Assam"],
+    "correctIndex": 2,
+    "explanation": "Held in districts like Jhabua and Alirajpur, Bhagoria combines traditional village markets, vibrant folk music, and courtship customs ahead of the spring harvest."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Hareli, observed in Shravana as a festival of greenery when farmers worship iron ploughs and children balance on tall bamboo stilts called 'gedi', belongs to which state?",
+    "options": ["Meghalaya", "Chhattisgarh", "Gujarat", "Telangana"],
+    "correctIndex": 1,
+    "explanation": "Marking the start of the lush monsoon farming cycle, Chhattisgarh's Hareli features neem twigs placed at doorways to ward off pests and festive gedi-walking competitions."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "During the world-famous Rath Yatra at Puri, Odisha, what is the traditional name of Lord Jagannath's massive 16-wheeled wooden chariot?",
+    "options": ["Taladhwaja", "Darpadalana", "Garudadhwaja", "Nandighosa"],
+    "correctIndex": 3,
+    "explanation": "The three towering chariots are Nandighosa (Jagannath, 16 wheels), Taladhwaja (Balabhadra, 14 wheels), and Darpadalana (Subhadra, 12 wheels)."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Nabakalebara, the sacred Puri temple rite in which the wooden deities of Jagannath, Balabhadra, and Subhadra are replaced by newly carved neem idols, occurs roughly every how many years?",
+    "options": ["12 to 19 years", "Every 4 years", "Every 25 years", "Every 50 years"],
+    "correctIndex": 0,
+    "explanation": "Scheduled whenever the Odia lunar calendar includes two Ashadha months (Joda Ashadha), Nabakalebara last took place in 2015."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Bali Jatra, when devotees launch tiny lamp-lit paper boats (boitas) at dawn on Kartik Purnima recalling ancient Kalinga maritime voyages to Southeast Asia, is hosted in which city?",
+    "options": ["Bhubaneswar", "Visakhapatnam", "Cuttack", "Kolkata"],
+    "correctIndex": 2,
+    "explanation": "Held along the banks of the Mahanadi at Gadagadia Ghat in Cuttack, Bali Jatra ('Voyage to Bali') honors Odia sadhabas who traded with Java, Sumatra, and Bali."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Raja Parba (Mithuna Sankranti), a three-day June festival honoring womanhood and the Earth's seasonal fertility during which no digging or ploughing occurs, is celebrated in which state?",
+    "options": ["West Bengal", "Odisha", "Bihar", "Andhra Pradesh"],
+    "correctIndex": 1,
+    "explanation": "Unique to Odisha, Raja Parba celebrates the onset of monsoon rains with decorated rope swings (doli), traditional rice cakes (poda pitha), and festive rest for women and the soil."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Chhath Puja, the rigorous four-day festival of Bihar and Jharkhand where devotees stand waist-deep in water offering 'Arghya' to both the setting and rising sun, honors which deities?",
+    "options": ["Lord Shiva and Parvati", "Lord Vishnu and Lakshmi", "Goddess Durga and Kali", "Surya (Sun God) and Chhathi Maiya"],
+    "correctIndex": 3,
+    "explanation": "Observed six days after Diwali, Chhath uniquely offers evening prayers to the setting sun (Sandhya Arghya) and dawn prayers to the rising sun (Usha Arghya) without idols."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Sarhul, the joyful spring New Year festival celebrated by the Oraon, Munda, and Ho tribes of Jharkhand, centers on worshipping the blossoms of which sacred tree?",
+    "options": ["Sal tree", "Banyan tree", "Peepal tree", "Deodar tree"],
+    "correctIndex": 0,
+    "explanation": "Meaning 'worship of the Sal' (Shorea robusta), Sarhul marks the symbolic marriage of earth and sun as priests (Pahans) distribute fresh sal flowers and rice beer."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Gangasagar Mela, among India's largest annual religious pilgrimages after the Kumbh Mela, gathers lakhs of devotees on Makar Sankranti at Sagar Island in which state?",
+    "options": ["Uttar Pradesh", "Odisha", "West Bengal", "Bihar"],
+    "correctIndex": 2,
+    "explanation": "Located where the Hooghly distributary of the Ganga meets the Bay of Bengal, Gangasagar hosts sacred dips and visits to Kapil Muni Temple every January."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Poush Mela, the iconic December winter fair at Santiniketan showcasing Baul singers, tribal dances, and rural Bengali crafts, was originally founded by whom?",
+    "options": ["Rabindranath Tagore", "Debendranath Tagore", "Swami Vivekananda", "Ishwar Chandra Vidyasagar"],
+    "correctIndex": 1,
+    "explanation": "Rabindranath Tagore's father, Maharshi Debendranath Tagore, inaugurated Poush Mela in 1894 on the 7th day of the Bengali month of Poush to commemorate his Brahmo Samaj initiation."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Ambubachi Mela, a major annual monsoon Shakti festival attracting tantrics and devotees from across India, takes place at which revered temple in Guwahati, Assam?",
+    "options": ["Umananda Temple", "Navagraha Temple", "Hayagriva Madhava Temple", "Kamakhya Temple"],
+    "correctIndex": 3,
+    "explanation": "Set atop Nilachal Hill, the Kamakhya Temple closes its sanctum doors for three days each June to mark the goddess's annual menstruation cycle before reopening for blessings."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "The historic Jonbeel Mela in Assam's Morigaon district, hosted annually after Magh Bihu by the Tiwa community, is renowned in India for keeping alive which ancient economic practice?",
+    "options": ["The barter system", "Cowrie-shell coinage", "Temple grain bonds", "Guild banking notes"],
+    "correctIndex": 0,
+    "explanation": "Hills and plains tribes still exchange goods like ginger, turmeric, dried fish, and rice cakes directly without money during Jonbeel Mela, honoring an old treaty tradition."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Ali-Ai-Ligang, celebrating the beginning of Ahu paddy sowing with the brisk Gumrag dance and dried-fish delicacies, is the premier spring festival of which Assamese tribe?",
+    "options": ["Bodo tribe", "Karbi tribe", "Mising tribe", "Dimasa tribe"],
+    "correctIndex": 2,
+    "explanation": "Celebrated on the first Wednesday of the Assamese month of Phagun, Ali-Ai-Ligang sees Mising farmers ceremonially sow the first handful of paddy seeds."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Me-Dam-Me-Phi, held every January 31 to offer solemn oblations to ancestors and gods, is the most important communal religious festival of which Assamese community?",
+    "options": ["Rabha community", "Tai-Ahom community", "Koch Rajbongshi", "Deori tribe"],
+    "correctIndex": 1,
+    "explanation": "Rooted in ancient Tai heritage predating their Assam rule, 'Me' means offerings, 'Dam' means ancestors, and 'Phi' means gods."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Wangala, popularly titled the 'Hundred Drums Festival' honoring the sun god of fertility Saljong, is the premier post-harvest festival of which Meghalaya tribe?",
+    "options": ["Khasi tribe", "Jaintia tribe", "Naga tribe", "Garo tribe"],
+    "correctIndex": 3,
+    "explanation": "Marking the end of the agricultural year in November, Garo men beat long cylindrical drums (dama) in unison while wearing feathered headgear (do'me)."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Behdeinkhlam, where men parade towering bamboo structures (rots) and plunge them into a muddy pool to drive away plague and evil spirits, belongs to which community of Meghalaya?",
+    "options": ["Pnar (Jaintia) community", "Garo community", "Khasis of Cherrapunji", "Tiwa community"],
+    "correctIndex": 0,
+    "explanation": "Celebrated each July in Jowai after sowing concludes, Behdeinkhlam literally means 'chasing away the demon of cholera' with symbolic wooden poles."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "The Nongkrem Dance Festival, staged annually in autumn at Smit near Shillong to thank the Almighty for a bountiful harvest and peace, is a signature festival of which tribe?",
+    "options": ["Bodo tribe", "Mizo tribe", "Khasi tribe", "Apatani tribe"],
+    "correctIndex": 2,
+    "explanation": "Also known as Pomblang Nongkrem, it features young unmarried Khasi women in gold-crowned silk attire dancing gracefully within a ring of sword-bearing men."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Manipur's flagship November cultural event, the Sangai Festival, takes its name from which critically endangered state animal found exclusively at Keibul Lamjao?",
+    "options": ["Clouded leopard", "Brow-antlered deer", "Red panda", "Hoolock gibbon"],
+    "correctIndex": 1,
+    "explanation": "Known locally as the 'dancing deer' for its graceful steps over floating phumdis in Loktak Lake, the brow-antlered Sangai deer is native solely to Manipur."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Yaoshang, Manipur's exuberant five-day spring festival coinciding with Holi, is especially famous for which nightly moonlit folk circle dance performed by youth?",
+    "options": ["Cheraw", "Rouf", "Bardo Chham", "Thabal Chongba"],
+    "correctIndex": 3,
+    "explanation": "Meaning 'dancing in the moonlight', Thabal Chongba brings boys and girls together holding hands in large circles stepping to traditional dholak beats."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Lai Haraoba ('Merry-making of the Gods'), an ancient ritual festival preserving pre-Vaishnava creation myths through music and dance, is celebrated by which community of Manipur?",
+    "options": ["Meitei community", "Kuki community", "Tangkhul Naga community", "Zeliangrong community"],
+    "correctIndex": 0,
+    "explanation": "Led by traditional priests (Maibas) and priestesses (Maibis), Lai Haraoba honors Umang Lai forest deities and forms the philosophical bedrock of Manipuri classical dance."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Sekrenyi (Phousanyi), a ten-day February purification festival marked by men ritually bathing in cleansed village wells, is the chief observance of which Naga tribe?",
+    "options": ["Ao tribe", "Lotha tribe", "Angami tribe", "Rengma tribe"],
+    "correctIndex": 2,
+    "explanation": "Celebrated across Kohima district, Sekrenyi seeks renewal of body and spirit before the annual farming cycle begins."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Aoling, a vibrant six-day spring festival held in early April in Mon district to welcome the new year and pray for crops, is the premier celebration of which Naga tribe?",
+    "options": ["Sumi tribe", "Konyak tribe", "Chakhesang tribe", "Sangtam tribe"],
+    "correctIndex": 1,
+    "explanation": "Famous for their warrior heritage and traditional beadwork, the Konyak Nagas mark Aoling with colorful log-drum rhythms, feasts, and folk songs."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Solung, a five-day post-sowing agricultural festival featuring the lyrical Ponung dance led by a Miri singer, is celebrated mainly by which tribe of Arunachal Pradesh?",
+    "options": ["Monpa tribe", "Nyishi tribe", "Apatani tribe", "Adi tribe"],
+    "correctIndex": 3,
+    "explanation": "Observed each September in East and Upper Siang districts, Solung invokes fertility goddesses Kine Nane and Dadi Bote for healthy crops and mithun cattle."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Kharchi Puja, a week-long July festival centered on worshipping fourteen ancestral royal deities (Chaturdasha Devata) in Old Agartala, is the hallmark religious festival of which state?",
+    "options": ["Tripura", "Mizoram", "Manipur", "Sikkim"],
+    "correctIndex": 0,
+    "explanation": "Celebrated by both indigenous Tripuri communities and Bengali residents, Kharchi Puja involves ceremonial bathing of the fourteen deity heads in the Howrah River."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Losoong (also called Namsoong), celebrated every December with monastic dances, archery contests, and local millet beer, marks the traditional Sikkimese New Year for which communities?",
+    "options": ["Garo and Khasi", "Bodo and Mising", "Bhutia and Lepcha", "Oraon and Munda"],
+    "correctIndex": 2,
+    "explanation": "Observed at the end of the harvest season in the 10th Tibetan lunar month, Losoong fills monasteries like Rumtek and Phodong with lively black-hat Cham dances."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "During the sacred Bumchu festival at Tashiding Monastery in Sikkim, lamas open a sealed ceremonial vase to forecast the year's fortune based on the level of what substance inside?",
+    "options": ["Saffron rice grains", "Holy water", "Yak butter", "Barley flour"],
+    "correctIndex": 1,
+    "explanation": "Tradition holds that if the sacred vase's water overflows, the year brings abundance; if it drops low, drought or hardship may follow."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Mahamastakabhisheka, the grand anointing of the towering 57-foot monolithic statue of Jain saint Gommateshwara Bahubali with milk, saffron, and turmeric, takes place every 12 years at which town?",
+    "options": ["Mount Abu", "Ranakpur", "Palitana", "Shravanabelagola"],
+    "correctIndex": 3,
+    "explanation": "Carved around 981 CE atop Vindhyagiri Hill in Karnataka's Hassan district, the granite statue draws millions of Jain pilgrims during the twelve-yearly ceremony."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Kambala, an exhilarating traditional slush-track buffalo race held after the monsoon rice harvest, belongs to which coastal region of India?",
+    "options": ["Coastal Karnataka (Tulu Nadu)", "Malabar coast of Kerala", "Coromandel coast of Tamil Nadu", "Konkan coast of Goa"],
+    "correctIndex": 0,
+    "explanation": "Staged in flooded paddy tracks across Dakshina Kannada and Udupi districts, Kambala honors local guardian spirits and celebrates agricultural vigor."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Mysuru Dasara culminates on Vijayadashami with the regal 'Jamboo Savari', in which a caparisoned elephant carries a 750-kg golden howdah bearing the idol of which goddess?",
+    "options": ["Goddess Meenakshi", "Goddess Kanaka Durga", "Goddess Chamundeshwari", "Goddess Mookambika"],
+    "correctIndex": 2,
+    "explanation": "Continuing a centuries-old Wodeyar royal tradition, the procession marches from Mysuru Palace to Bannimantap celebrating Chamundeshwari's triumph over Mahishasura."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Bonalu, during which women carry decorated brass or earthen pots filled with cooked milk-rice and jaggery on their heads honoring Goddess Mahakali, is the official state festival of which state?",
+    "options": ["Kerala", "Telangana", "Tamil Nadu", "Karnataka"],
+    "correctIndex": 1,
+    "explanation": "Observed every Ashadha month across Hyderabad, Secunderabad, and Golconda, Bonalu offers gratitude to Mother Goddess Mahakali for protecting communities from illness."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "On Ugadi (the Telugu and Kannada New Year), families share 'Ugadi Pachadi', a ritual mixture blending six flavors—sweet, sour, bitter, tangy, salty, and spicy—to symbolize what?",
+    "options": ["The six classical Indian ragas", "The six agricultural seasons", "The six principal temple grains", "The diverse emotions and experiences of life"],
+    "correctIndex": 3,
+    "explanation": "Ingredients like jaggery (joy), neem flowers (sadness), raw mango (surprise), tamarind (disgust), salt (fear), and chili (anger) remind celebrants to accept life's ups and downs equally."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Attukal Pongala in Thiruvananthapuram—recognized by Guinness World Records as the largest annual gathering of women—centers around cooking sweet rice offerings in what?",
+    "options": ["Earthen pots over open makeshift brick hearths", "Giant temple brass cauldrons", "Banana-leaf steamers indoors", "Floating river lanterns"],
+    "correctIndex": 0,
+    "explanation": "Millions of women line kilometers of city streets around the Attukal Bhagavathy Temple each February–March, lighting brick stoves together to prepare Pongala payasam."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "The celebrated Nehru Trophy Boat Race, featuring over-100-foot wooden snake boats (Chundan Vallams) propelled by dozens of oarsmen, is held every August on which lake in Kerala?",
+    "options": ["Ashtamudi Lake", "Sasthamkotta Lake", "Punnamada Lake", "Vembanad lagoon near Kochi"],
+    "correctIndex": 2,
+    "explanation": "Part of Vembanad's backwater system in Alappuzha, Punnamada Lake has hosted the thrilling boat race since Prime Minister Jawaharlal Nehru visited in 1952."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Thaipusam, in which devotees carry ornate arched burden frames called 'Kavadi' in fulfillment of vows to Lord Murugan, is observed primarily by which community?",
+    "options": ["Malayali community", "Tamil community", "Kannadiga community", "Gujarati community"],
+    "correctIndex": 1,
+    "explanation": "Celebrated on the full moon of the Tamil month of Thai (January–February), Thaipusam marks the occasion Goddess Parvati gifted Murugan the divine spear (vel)."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Mahamaham, a grand sacred tank bathing festival celebrated once every 12 years and often likened to the Kumbh Mela of the South, takes place in which Tamil Nadu town?",
+    "options": ["Rameswaram", "Kanchipuram", "Thanjavur", "Kumbakonam"],
+    "correctIndex": 3,
+    "explanation": "Pilgrims believe nine sacred Indian rivers spiritually converge inside Kumbakonam's sprawling Mahamaham tank when Jupiter transits Leo."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which grand April–May festival in Madurai, Tamil Nadu, reenacts the celestial wedding of Goddess Meenakshi and Lord Sundareswarar alongside Lord Kallazhagar's river procession?",
+    "options": ["Chithirai Festival", "Karthigai Deepam", "Panguni Uthiram", "Aadi Perukku"],
+    "correctIndex": 0,
+    "explanation": "Lasting roughly a month in the Tamil calendar's opening month of Chithirai, the festival ingeniously unites Shaivite and Vaishnavite civic celebrations across Madurai."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Nautanki, an exuberant folk opera blending dramatic storytelling with high-pitched singing accompanied by nagara kettle-drums and dholak, is especially popular in which state?",
+    "options": ["Kerala", "Goa", "Uttar Pradesh", "Nagaland"],
+    "correctIndex": 2,
+    "explanation": "Historically thriving in cities like Kanpur and Hathras, Nautanki weaves heroic legends, romance, and social satire into lively open-air night performances."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Tamasha, combining powerful Lavani songs, energetic footwork, and a sharp-witted comic narrator called 'Songadya', is the signature folk theatre of which state?",
+    "options": ["Rajasthan", "Maharashtra", "Bihar", "Assam"],
+    "correctIndex": 1,
+    "explanation": "Flourishing during the Peshwa era and preserved by rural touring troupes (phads), Tamasha uses humor and melody to comment on social issues."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Maach, meaning 'stage' or 'play', is a centuries-old lyrical folk theatre accompanied by dholak and sarangi that originated in which region of Madhya Pradesh?",
+    "options": ["Bundelkhand", "Mahakoshal", "Baghelkhand", "Malwa"],
+    "correctIndex": 3,
+    "explanation": "Popular around Ujjain and Indore in the Malwa plateau, Maach features rhymed poetic dialogue sung on elevated open-air wooden stages."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which celebrated folk poet-composer—often honored as the 'Shakespeare of Haryana'—elevated the open-air musical theatre tradition of Swang (Saang) in the early 20th century?",
+    "options": ["Pandit Lakhmi Chand", "Bhikhari Thakur", "Mirza Ghalib", "Rasoolan Bai"],
+    "correctIndex": 0,
+    "explanation": "Writing dozens of Haryanvi raginis and mythological-social Saangs despite limited formal schooling, Pandit Lakhmi Chand transformed regional folk theatre."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Dashavatar, staged overnight during village temple fairs to enact the ten incarnations of Lord Vishnu using painted masks and energetic duels, is native to which coastal belt?",
+    "options": ["Malabar coast", "Coromandel coast", "Konkan and Goa", "Kathiawar coast"],
+    "correctIndex": 2,
+    "explanation": "Deeply rooted in Sindhudurg (Maharashtra) and Goa, Dashavatar begins with a comic Sutradhara and culminates in fierce mythological encounters ending at dawn."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Ramman, a sacred masked ritual theatre dedicated to the village deity Bhumiyal Devta and inscribed by UNESCO in 2009, is performed exclusively in twin villages of which region?",
+    "options": ["Kullu Valley, Himachal Pradesh", "Garhwal Himalayas, Uttarakhand", "Darjeeling Hills, West Bengal", "Ziro Valley, Arunachal Pradesh"],
+    "correctIndex": 1,
+    "explanation": "Preserved by the Saloor–Dungra communities of Chamoli district every late April, Ramman unites masked dance, drumming, and local oral renditions of the Ramayana."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Mudiyettu, the dramatic Kerala ritual dance-theatre inscribed on UNESCO's Intangible Cultural Heritage list in 2010, reenacts the fierce cosmic battle between Goddess Kali and which demon?",
+    "options": ["Mahishasura", "Hiranyakashipu", "Raktabija", "Darika"],
+    "correctIndex": 3,
+    "explanation": "Performed after elaborate floor powder drawings (kalam) inside Bhagavathy temples, Mudiyettu culminates in Kali slaying the arrogant demon Darika."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Krishnattam, a lyrical eight-night cycle of Sanskrit dance-dramas depicting Krishna's life through painted wooden masks, is traditionally preserved at which famous Kerala temple?",
+    "options": ["Guruvayur Temple", "Padmanabhaswamy Temple", "Sabarimala Temple", "Vadakkunnathan Temple"],
+    "correctIndex": 0,
+    "explanation": "Composed by Zamorin Manaveda in the 17th century, Krishnattam inspired Kathakali's evolution and continues to be performed as votive offerings at Guruvayur."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "The one-act Vaishnava devotional plays introduced by Srimanta Sankaradeva in Assam are called 'Ankiya Naat'; what is their traditional public theatrical performance known as?",
+    "options": ["Jatra", "Gombeyatta", "Bhaona", "Nacha"],
+    "correctIndex": 2,
+    "explanation": "Staged inside Assamese village prayer halls (namghars) with colorful masks (mukha) and khol drums, Bhaonas communicate bhakti teachings in Brajavali."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which Padma Vibhushan-awarded artist from Chhattisgarh brought global acclaim to Pandavani, the exuberant musical narration of the Mahabharata performed with a tambura?",
+    "options": ["Usha Uthup", "Teejan Bai", "Sonal Mansingh", "Sharda Sinha"],
+    "correctIndex": 1,
+    "explanation": "Wielding a peacock-feathered tambura as both mace and bow, Teejan Bai popularized the dynamic Kapalik style of Pandavani worldwide."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which two contrasting performance schools divide Chhattisgarh's Pandavani storytelling tradition?",
+    "options": ["Jagoi and Cholom", "Kachni and Bharni", "Margam and Desi", "Vedamati and Kapalik"],
+    "correctIndex": 3,
+    "explanation": "In the Vedamati style, the seated narrator delivers a disciplined textual recitation, whereas the Kapalik style permits standing, animated improvisation with the tambura."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Bidesia, a poignant Bhojpuri folk drama spotlighting rural migration, separation, and social reform, was created in early-20th-century Bihar by which celebrated playwright-performer?",
+    "options": ["Bhikhari Thakur", "Fida Husain Narsi", "Habib Tanvir", "Girish Karnad"],
+    "correctIndex": 0,
+    "explanation": "Revered as a champion of Bhojpuri folk consciousness, Bhikhari Thakur wrote iconic plays like 'Bidesia' and 'Beti Bechwa' tackling gender and migration hardships."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Oggu Katha, an energetic traditional ballad-theatre narrated by Kuruma and Golla priests honoring folk deities like Mallanna and Beerappa, is native to which region?",
+    "options": ["Punjab and Haryana", "Saurashtra, Gujarat", "Telangana and Andhra Pradesh", "Bundelkhand, Madhya Pradesh"],
+    "correctIndex": 2,
+    "explanation": "Accompanied by a small hourglass damaru-like drum called 'oggu', storytellers enact dramatic dialogues and acrobatic steps during village jatras."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Powada, stirring heroic ballad-theatre celebrating Chhatrapati Shivaji Maharaj and historic Maratha bravery, belongs to which state?",
+    "options": ["Odisha", "Maharashtra", "Himachal Pradesh", "Manipur"],
+    "correctIndex": 1,
+    "explanation": "Sung briskly by bard-performers (Shahirs) to dholki and manjiri rhythms, Powada commemorates martial feats such as the battle of Pratapgad."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Villu Paatu, literally meaning 'Bow Song' because the lead singer rhythmically strikes a massive decorated bow fitted with hanging bells, is native to which state?",
+    "options": ["Andhra Pradesh", "Karnataka", "Goa", "Tamil Nadu"],
+    "correctIndex": 3,
+    "explanation": "Popular across southern Tamil Nadu and Kanyakumari, Villu Paatu narrates mythological epics and local hero legends using the giant resonating bow and clay pot (udukkai)."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Karyala, an impromptu satirical folk theatre traditionally performed outdoors around a bonfire to honor the local deity Bijeshwar, is indigenous to which Himalayan state?",
+    "options": ["Himachal Pradesh", "Uttarakhand", "Sikkim", "Jammu and Kashmir"],
+    "correctIndex": 0,
+    "explanation": "Common in Shimla, Solan, and Sirmaur districts after harvest, Karyala mixes sharp social comedy, masks, and rhythmic dance lasting right through cold nights."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Ramlila—particularly the grand month-long open-air cycle staged across town grounds at Ramnagar near Varanasi—was inscribed on UNESCO's Intangible Cultural Heritage list in which year?",
+    "options": ["2001", "2015", "2008", "2021"],
+    "correctIndex": 2,
+    "explanation": "Proclaimed a UNESCO Masterpiece in 2005 and inscribed on the Representative List in 2008, Ramlila draws on Tulsidas's Ramcharitmanas."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "In traditional Kerala Kutiyattam Sanskrit theatre, which large bulbous copper pot-shaped drum provides the primary resonant rhythmic accompaniment?",
+    "options": ["Edakka", "Mizhavu", "Chenda", "Pakhawaj"],
+    "correctIndex": 1,
+    "explanation": "Played inside a wooden cage by Nambiar musicians, the copper Mizhavu is ritually consecrated and uniquely governs the pacing and dramatic tension of Kutiyattam."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Traditional Indian puppetry is classified into four distinct technical categories based on manipulation style. Which option correctly lists all four?",
+    "options": ["Clay, Wooden, Leather, and Cloth", "Temple, Royal, Street, and Court", "Solo, Duet, Chorus, and Opera", "String, Shadow, Rod, and Glove"],
+    "correctIndex": 3,
+    "explanation": "Indian heritage puppetry spans String (marionette), Shadow (leather silhouettes), Rod (held from below), and Glove (hand-operated) traditions."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Kundhei, which uses jointed wooden string puppets dressed in long flowing skirts without legs and steered from a triangular frame, comes from which state?",
+    "options": ["Odisha", "Gujarat", "Punjab", "Assam"],
+    "correctIndex": 0,
+    "explanation": "Modeled heavily on Odissi dance movements and Jagannath culture, Odisha's Kundhei puppets feature flexible limbs manipulated effortlessly by skilled puppeteers."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Gombeyatta, the traditional string-puppetry art whose ornate headgear, costumes, and energetic steps directly mirror Yakshagana theatre, belongs to which state?",
+    "options": ["Tamil Nadu", "Kerala", "Karnataka", "Maharashtra"],
+    "correctIndex": 2,
+    "explanation": "Typically operated by two or three puppeteers simultaneously manipulating five or six strings tied to a prop, Gombeyatta enacts epic episodes to Bhagavata music."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which South Indian puppetry tradition uniquely combines BOTH string and rod manipulation techniques and employs the largest, heaviest wooden puppets in India?",
+    "options": ["Yampuri", "Bommalattam", "Kathputli", "Pavakoothu"],
+    "correctIndex": 1,
+    "explanation": "Practiced in Tamil Nadu, Bommalattam puppets can reach 4.5 feet tall and weigh around 10 kg; strings attach to an iron ring worn on the puppeteer's head while rods guide the hands."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Togalu Gombeyatta, literally meaning 'dance of leather dolls', is the vibrant traditional shadow-puppetry art of which Indian state?",
+    "options": ["Bihar", "West Bengal", "Madhya Pradesh", "Karnataka"],
+    "correctIndex": 3,
+    "explanation": "Differing in puppet scale by social status—kings and gods stand larger than servants—Karnataka's Togalu Gombeyatta projects colorful translucent goat-skin figures behind cotton screens."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Tholpavakoothu, Kerala's ritual shadow-puppetry performed inside permanent temple theatres called koothumadams using burning coconut-shell oil lamps, narrates which epic text?",
+    "options": ["Kamba Ramayana", "Silappadikaram", "Mahabharata", "Harivamsa"],
+    "correctIndex": 0,
+    "explanation": "Performed mostly across Palakkad's Bhagavathy temples for up to 41 nights, Tholpavakoothu recounts Rama's story drawing on the classic Tamil Kamba Ramayana."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Chamadyache Bahule, kept alive by the Thakar community of Sindhudurg district to preserve ancestral epics on leather shadows, is the shadow-puppetry tradition of which state?",
+    "options": ["Gujarat", "Rajasthan", "Maharashtra", "Goa"],
+    "correctIndex": 2,
+    "explanation": "Part of the Thakar community's Chitrakathi storytelling heritage in Konkan, Chamadyache Bahule features brightly tinted leather silhouettes."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Putul Nach, where large three-jointed rod puppets carved of wood or terracotta pith sit on bamboo sticks tied to the puppeteer's waist, is native to which state?",
+    "options": ["Uttar Pradesh", "West Bengal", "Telangana", "Himachal Pradesh"],
+    "correctIndex": 1,
+    "explanation": "Manipulated behind a head-high curtain to lively harmonium, dhol, and singing, West Bengal's Putul Nach closely imitates the theatrical drama of Jatra."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Kathi Kundhei, using lightweight wooden rod puppets dressed in sparkling local attire and controlled via bamboo levers from beneath, belongs to which state?",
+    "options": ["Jharkhand", "Tripura", "Chhattisgarh", "Odisha"],
+    "correctIndex": 3,
+    "explanation": "Practiced mostly in Odisha's Keonjhar and Mayurbhanj belt, Kathi Kundhei is smaller and lighter than Bengal's Putul Nach yet similarly echoes Jatra melodies."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which celebrated traditional glove-puppetry duo from Uttar Pradesh humorously dramatizes the everyday quarrels of two spirited women and is among North India's oldest glove-puppet plays?",
+    "options": ["Gulabo–Sitabo", "Heer–Ranjha", "Laila–Majnu", "Sohni–Mahiwal"],
+    "correctIndex": 0,
+    "explanation": "Originating in Lucknow's Awadh culture, Gulabo–Sitabo features a solo puppeteer wearing one wooden-headed glove puppet on each hand exchanging witty barbs."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Beni Putul, a rare solo glove-puppetry art where one performer sings and dances puppets adorned with brass bells and ankle ghungroos, survives primarily in which state?",
+    "options": ["Manipur", "Kerala", "West Bengal", "Odisha"],
+    "correctIndex": 2,
+    "explanation": "Closely linked with rural fairgrounds in East Midnapore district, Beni Putul pairs quick vocal improvisation with nimble wrist movements."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "In Andhra Pradesh's Tholu Bommalata shadow puppetry, what property of the treated deer or goat skin causes the puppets to cast brilliant multi-colored silhouettes when backlit?",
+    "options": ["Embedded mica glass panes", "Natural vegetable dyes painted on scraped translucent leather", "Wax-varnished silk paper layers", "Back-projected tinted oil prisms"],
+    "correctIndex": 1,
+    "explanation": "Scraped thin until semi-transparent and dyed with natural vegetable colors, Tholu Bommalata leather puppets glow like stained glass behind bright oil lamps."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which Indian city hosts the official Geographical Indications (GI) Registry under the Department for Promotion of Industry and Internal Trade (DPIIT)?",
+    "options": ["New Delhi", "Mumbai", "Bengaluru", "Chennai"],
+    "correctIndex": 3,
+    "explanation": "Established to administer the GI Act of 1999, India's central GI Registry operates from Guindy in Chennai, Tamil Nadu."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Under the Geographical Indications of Goods (Registration and Protection) Act, 1999, an approved GI tag remains initially valid for how many years before requiring renewal?",
+    "options": ["10 years", "5 years", "15 years", "20 years"],
+    "correctIndex": 0,
+    "explanation": "Unlike patents that expire permanently, a GI registration stays valid for 10 years at a time and can be renewed indefinitely in further 10-year intervals."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Banarasi Brocade and Sarees, famed for Mughal-inspired floral jaals woven in lustrous gold and silver zari, hold a GI tag from which state?",
+    "options": ["Madhya Pradesh", "Gujarat", "Uttar Pradesh", "Rajasthan"],
+    "correctIndex": 2,
+    "explanation": "Woven in Varanasi and surrounding clusters (such as Mubarakpur and Bhadohi) for centuries, Banarasi silk brocade earned its GI protection in 2009."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Heavyweight Kanchipuram (Kanjeevaram) silk sarees are prized for pure twisted mulberry silk and the durable 'korvai' interlocking border weave. Which state holds this GI tag?",
+    "options": ["Andhra Pradesh", "Tamil Nadu", "Karnataka", "Kerala"],
+    "correctIndex": 1,
+    "explanation": "Woven using a three-shuttle technique that binds contrasting borders tightly to the saree body, Kanchipuram silk received its GI tag in 2005."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Paithani silk sarees, adorned with classic peacock ('bangadi-mor'), parrot, and lotus motifs hand-woven using tapestry techniques in pure gold zari, hail from which state?",
+    "options": ["Goa", "Gujarat", "West Bengal", "Maharashtra"],
+    "correctIndex": 3,
+    "explanation": "Named after historic Paithan near Chhatrapati Sambhajinagar (and also woven in Yeola), Paithani displays identical designs on both front and reverse faces."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which historic town in Madhya Pradesh produces ultra-sheer GI-tagged sarees combining silk warp with cotton weft, admired for classic coin ('ashrafi') and floral buttis?",
+    "options": ["Chanderi", "Ujjain", "Khajuraho", "Gwalior"],
+    "correctIndex": 0,
+    "explanation": "Situated in Ashoknagar district, Chanderi fabric gained royal Mughal and Bundela patronage for its airy gossamer texture and refined zari borders."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Maheshwari handloom sarees, revived in the 18th century under Queen Ahilyabai Holkar, feature distinctive reversible borders inspired by what local landmark?",
+    "options": ["Ajanta cave arches", "Himalayan pine peaks", "Forts and ghats along the Narmada River", "Coral reefs of the coast"],
+    "correctIndex": 2,
+    "explanation": "Motifs like Narmada wave patterns (lahariya), brick patterns (eent), and diamond shapes (chatai) reflect Maheshwar's riverside fortress architecture."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Pochampally Ikat, where bundles of warp and weft yarn are resist tie-dyed into crisp geometric patterns prior to weaving, holds a GI tag from which state?",
+    "options": ["Odisha", "Telangana", "Tamil Nadu", "Assam"],
+    "correctIndex": 1,
+    "explanation": "Crafted in Bhoodan Pochampally near Hyderabad, this celebrated handloom earned India's first textile GI protection in 2005."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Sambalpuri Ikat sarees from western Odisha weave traditional conch (shankha), wheel (chakra), and flower (phula) motifs using which local resist-dyeing technique?",
+    "options": ["Kalam", "Zardozi", "Brocade", "Bandha"],
+    "correctIndex": 3,
+    "explanation": "In the 'Bandha' craft, threads are tightly tied and dyed in stages before mounting on the loom so patterns emerge harmoniously during weaving."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Baluchari silk sarees, renowned for elaborate pallus depicting scenes from the Ramayana and Mahabharata inspired by Bishnupur's terracotta temples, belong to which state?",
+    "options": ["West Bengal", "Assam", "Bihar", "Jharkhand"],
+    "correctIndex": 0,
+    "explanation": "Originally woven in Murshidabad's Baluchar village and later revitalized in Bishnupur (Bankura), Baluchari sarees earned GI protection for West Bengal."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Kotpad handloom textiles, sustainably dyed in earthy deep maroon and brown using the roots of the Indian madder ('Aal') tree by the Mirgan community, come from which state?",
+    "options": ["Chhattisgarh", "Gujarat", "Odisha", "Manipur"],
+    "correctIndex": 2,
+    "explanation": "Crafted in Koraput district, Odisha, Kotpad fabric became the state's very first craft product to receive a GI tag (2005)."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "The 'Tangail Saree of Bengal', granted an Indian GI tag in January 2024, is primarily woven today in hubs such as Phulia and Shantipur in which Indian state?",
+    "options": ["Tripura", "West Bengal", "Meghalaya", "Assam"],
+    "correctIndex": 1,
+    "explanation": "Descended from weavers who migrated after 1947 from historic Tangail, contemporary Indian Tangail handlooms thrive in Nadia and Purba Bardhaman districts."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Bhagalpuri Silk, prized for its coarse rustic texture and lustrous warm golden sheen, is a famous GI-tagged Tussar variety produced in which state?",
+    "options": ["Karnataka", "Punjab", "Himachal Pradesh", "Bihar"],
+    "correctIndex": 3,
+    "explanation": "Produced in Bhagalpur—widely nicknamed the 'Silk City' of India—Bhagalpuri Tussar silk holds a GI tag recognizing its distinctive regional weave."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Eri silk—known as 'Ahimsa silk' because the moth leaves the cocoon naturally before processing—derives its name from 'era', the Assamese word for which leaf that feeds the silkworms?",
+    "options": ["Castor leaf", "Mulberry leaf", "Neem leaf", "Lotus leaf"],
+    "correctIndex": 0,
+    "explanation": "Warm, durable, and breathable, Bodo Eri Silk of Assam holds GI status as an ethical, eco-friendly traditional fabric."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Chikankari, delicate white-on-white shadow-work hand embroidery historically patronized by Nawabi courts, holds a GI tag linked to which city?",
+    "options": ["Jaipur", "Hyderabad", "Lucknow", "Srinagar"],
+    "correctIndex": 2,
+    "explanation": "Employing dozens of intricate stitches like shadow-work (bakhia) and knot stitch (phanda), Lucknow Chikankari received GI protection in 2008."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Phulkari, literally translating to 'flower work' using bright floss silk darning stitches worked from the reverse of coarse khaddar cloth, is GI-tagged to which region?",
+    "options": ["Kerala", "Punjab", "Odisha", "Tripura"],
+    "correctIndex": 1,
+    "explanation": "A treasured heirloom of Punjabi weddings (especially the richly covered 'Bagh' variant), Phulkari carries joint GI registration covering Punjab, Haryana, and Rajasthan."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "The GI-tagged Chamba Rumal, whose delicate silk-thread motifs inspired by Pahari miniatures appear identical on both front and reverse via double-satin stitch, hails from which state?",
+    "options": ["Uttarakhand", "Jammu and Kashmir", "Assam", "Himachal Pradesh"],
+    "correctIndex": 3,
+    "explanation": "Protected under a GI tag since 2007, Chamba Rumal is embroidered with untwisted silk threads on fine muslin or khaddar square cloth."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Master weavers of Kashmiri Kani shawls use tiny wooden bobbins called 'kanis' and follow intricate color-coded weaving instructions recorded in which traditional script?",
+    "options": ["Talim script", "Modi script", "Sharada script", "Takri script"],
+    "correctIndex": 0,
+    "explanation": "Written by a pattern-master (naqqash), the rhythmic 'talim' notation dictates exact warp-thread counts and yarn colors for each row of a Kani shawl."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Authentic GI-tagged Kashmiri Pashmina is spun from the ultra-fine winter undercoat combed from which high-altitude Himalayan goat breed?",
+    "options": ["Angora goat", "Beetal goat", "Changthangi goat", "Gaddi goat"],
+    "correctIndex": 2,
+    "explanation": "Herded by Changpa nomads across Ladakh's freezing Changthang plateau, Changthangi (Capra hircus) goats grow exceptionally warm fleece fibers under 16 microns thick."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Kasuti, an intricate GI-tagged geometric hand embroidery forming temple chariots, palanquins, and lamps strictly by counting cloth threads without tracing, belongs to which state?",
+    "options": ["Maharashtra", "Karnataka", "Madhya Pradesh", "Telangana"],
+    "correctIndex": 1,
+    "explanation": "Originating in northern Karnataka districts such as Dharwad and Hubballi, Kasuti looks equally crisp on both sides and features zero knots."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Poothkuli (Toda embroidery), dramatic red-and-black geometric stitching worked exclusively on unbleached white cotton fabric, is practiced by a GI-tagged community in which hill range?",
+    "options": ["Khasi Hills", "Vindhya Hills", "Satpura Hills", "Nilgiri Hills"],
+    "correctIndex": 3,
+    "explanation": "Practiced by pastoral Toda women in Tamil Nadu's Nilgiri Hills, this counted-thread darning stitch looks like woven tapestry and honors local sacred motifs."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Sujani embroidery, a GI-tagged narrative quilting tradition in which women layer discarded cotton garments with delicate running stitches depicting social themes, comes from which state?",
+    "options": ["Bihar", "West Bengal", "Uttar Pradesh", "Rajasthan"],
+    "correctIndex": 0,
+    "explanation": "Rooted in Muzaffarpur district (notably Bhusura village), Sujani evolved from heirloom baby quilts into poignant storytelling artworks addressing women's lives."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Jaipur Blue Pottery, famous for vivid cobalt-blue and turquoise Persian-inspired motifs, is uniquely molded NOT from ordinary clay, but chiefly from what base material?",
+    "options": ["Terracotta mud", "Red laterite soil", "Quartz stone powder", "Limestone gravel"],
+    "correctIndex": 2,
+    "explanation": "Blended with powdered glass, multani mitti, borax, and katira gum, Jaipur Blue Pottery is fired at low temperatures and never cracks like conventional earthenware."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Nizamabad Black Pottery, admired for its lustrous jet-black finish engraved with gleaming silver-zinc floral patterns, holds a GI tag from which state?",
+    "options": ["Manipur", "Uttar Pradesh", "Punjab", "Gujarat"],
+    "correctIndex": 1,
+    "explanation": "Achieved through smoke-firing in sealed kilns and coating with mustard oil and mercury-tin-zinc amalgam, Nizamabad (Azamgarh) pottery received its GI tag in 2015."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Colorful lightweight Kondapalli toys—like the iconic Ambari elephant and dancing dolls carved from soft 'Tella Poniki' wood—hold a GI tag from which state?",
+    "options": ["Tamil Nadu", "Kerala", "Odisha", "Andhra Pradesh"],
+    "correctIndex": 3,
+    "explanation": "Carved near Vijayawada by Aryakshatriya artisans using softwood joined with tamarind-seed paste, Kondapalli toys earned GI protection in 2006."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Etikoppaka toys, turned smoothly on lathes from soft ankudu wood and brightly colored using completely natural lacquer dyes from seeds, roots, and bark, come from which state?",
+    "options": ["Andhra Pradesh", "Karnataka", "Madhya Pradesh", "Telangana"],
+    "correctIndex": 0,
+    "explanation": "Crafted along the Varaha River in Anakapalli district, eco-friendly Etikoppaka lacquerware received its GI tag in 2017."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which celebrated GI-tagged craft from Thanjavur district in Tamil Nadu casts solid sacred Chola-style bronze icons using the ancient 'Madhuchista Vidhana' (lost-wax) process?",
+    "options": ["Aranmula Kannadi", "Pembarthi Brassware", "Swamimalai Bronze Icons", "Bidriware"],
+    "correctIndex": 2,
+    "explanation": "Sthapatis in Swamimalai along the Cauvery follow strict Shilpa Shastra proportions, molding each wax deity figure once so every cast bronze is one of a kind."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Nachiarkoil Kuthuvilakku, heavy multi-wick traditional brass standing lamps cast using fine alluvial 'vandal' clay from the Cauvery basin, belongs to which state?",
+    "options": ["Kerala", "Tamil Nadu", "Andhra Pradesh", "Goa"],
+    "correctIndex": 1,
+    "explanation": "Crafted by Pathar artisans in Thanjavur district using hollow casting, Nachiarkoil lamps frequently feature ornate swan (annam) finials."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Pembarthi Metal Craft, famed for hammered sheet-brass repoussé wall plaques and ornate temple chariot adornments patronized under the Kakatiyas, holds a GI tag from which state?",
+    "options": ["Odisha", "Maharashtra", "Karnataka", "Telangana"],
+    "correctIndex": 3,
+    "explanation": "Practiced by Vishwakarma artisans in Jangaon district, Pembarthi brasswork creates gleaming three-dimensional relief without heavy solid casting."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Madurkathi, naturally cooling hand-woven GI-tagged floor mats crafted from marshy sedge grass stalks ('Cyperus tegetum'), is the traditional hallmark of which West Bengal region?",
+    "options": ["Purba and Paschim Medinipur", "Darjeeling and Kalimpong", "Sundarbans delta islands", "Purulia plateau"],
+    "correctIndex": 0,
+    "explanation": "Prized across Bengal for staying cool in humid summers, woven Madurkathi mats from the Medinipur districts earned GI recognition in 2018."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "The rugged handcrafted leather sandal known as Kolhapuri Chappal uniquely holds a joint GI tag shared between which two Indian states?",
+    "options": ["Gujarat and Rajasthan", "Tamil Nadu and Kerala", "Maharashtra and Karnataka", "Madhya Pradesh and Uttar Pradesh"],
+    "correctIndex": 2,
+    "explanation": "Granted in 2019 across four districts in each state—including Kolhapur and Belagavi—Kolhapuri chappals are traditionally tanned with vegetable extracts."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Molela clay work, sculpted terracotta votive plaques depicting regional folk deities such as Devnarayan and Dharmaraj, is a GI-tagged craft from which state?",
+    "options": ["Jharkhand", "Rajasthan", "Bihar", "Gujarat"],
+    "correctIndex": 1,
+    "explanation": "Crafted by Kumhar potters in Rajsamand district along the Banas River, hollow-backed Molela plaques are commissioned by devotees from Rajasthan and neighboring tribes."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Bagh Print, bold hand-block printing using natural iron-black and alum-red dyes vividly brightened by washing in the Bagh River, holds a GI tag from which state?",
+    "options": ["Gujarat", "Rajasthan", "Maharashtra", "Madhya Pradesh"],
+    "correctIndex": 3,
+    "explanation": "Practiced by Khatri artisans in Dhar district, Madhya Pradesh, Bagh Print features crisp geometric and floral motifs inspired by ancient cave paintings."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Kutch Ajrakh, granted an Indian GI tag in April 2024, is an intricate natural-dye hand-block print traditionally dominated by deep indigo, crimson, and white symbolizing sky, earth, and stars. Where is its core hub?",
+    "options": ["Ajrakhpur (Kutch, Gujarat)", "Bagru (Jaipur, Rajasthan)", "Patan (Gujarat)", "Maheshwar (Madhya Pradesh)"],
+    "correctIndex": 0,
+    "explanation": "Following the 2001 Bhuj earthquake, Sindhi Khatri artisans built Ajrakhpur near Bhuj, where over a dozen resist-dyeing stages yield symmetrical reversible Ajrakh cloth."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Pipli Appliqué work, famous for vivid stitched geometric canopies and decorative cloth umbrellas adorning temple chariots during Puri's Rath Yatra, holds a GI tag from which state?",
+    "options": ["West Bengal", "Assam", "Odisha", "Telangana"],
+    "correctIndex": 2,
+    "explanation": "Locally called 'Chandua', Pipli appliqué in Puri district layers bright red, yellow, green, and black cotton patches in bold folk symmetry."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which Union Ministry serves as the nodal agency for conferring Classical Language status in India based on the Linguistic Experts Committee's recommendations?",
+    "options": ["Ministry of Education", "Ministry of Culture", "Ministry of Home Affairs", "Ministry of Law and Justice"],
+    "correctIndex": 1,
+    "explanation": "While the Ministry of Education promotes classical language centers and scholarships, the Ministry of Culture administers the criteria and conferment of Classical Language status."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Following Tamil in 2004, Sanskrit became the second language in India to be declared a Classical Language in which year?",
+    "options": ["2006", "2008", "2009", "2005"],
+    "correctIndex": 3,
+    "explanation": "India conferred Classical Language status on Tamil in October 2004 and subsequently recognized Sanskrit in November 2005."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which pair of South Indian Dravidian languages received Classical Language status together in 2008?",
+    "options": ["Kannada and Telugu", "Malayalam and Telugu", "Kannada and Malayalam", "Tulu and Kannada"],
+    "correctIndex": 0,
+    "explanation": "In October 2008, both Kannada and Telugu were formally notified as Classical Languages, bringing India's tally to four at that time."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Malayalam and Odia were accorded Classical Language status in which consecutive years, respectively?",
+    "options": ["2010 and 2011", "2011 and 2012", "2013 and 2014", "2015 and 2016"],
+    "correctIndex": 2,
+    "explanation": "Malayalam became India's fifth Classical Language in May 2013, and Odia became the sixth in February 2014."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which group of five languages received Union Cabinet approval for Classical Language status on October 3, 2024?",
+    "options": ["Hindi, Gujarati, Marathi, Pali, and Urdu", "Marathi, Pali, Prakrit, Assamese, and Bengali", "Punjabi, Kashmiri, Maithili, Pali, and Bengali", "Marathi, Konkani, Dogri, Assamese, and Prakrit"],
+    "correctIndex": 1,
+    "explanation": "The October 2024 decision added Marathi, Pali, Prakrit, Assamese, and Bengali—lifting India's total number of Classical Languages from 6 to 11."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "When revising the Classical Language criteria in 2024, which strict 2005 condition was dropped as impractical for historically interconnected ancient languages?",
+    "options": ["Minimum 1,500–2,000 years of early recorded history", "Existence of ancient texts valued as cultural heritage", "Inclusion of prose and epigraphic evidence", "That the literary tradition be entirely original and not borrowed from another speech community"],
+    "correctIndex": 3,
+    "explanation": "Linguistic experts recognized that ancient Indian languages constantly interacted and borrowed literary elements, so the rigid 'not borrowed' clause was removed in 2024."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "What is the minimum antiquity span of early texts or recorded history generally required for an Indian language to qualify for Classical Language status?",
+    "options": ["1,500 to 2,000 years", "500 to 800 years", "800 to 1,000 years", "3,000 to 4,000 years"],
+    "correctIndex": 0,
+    "explanation": "Under both the original and revised 2024 guidelines, high antiquity covering 1,500–2,000 years of early texts or inscriptions remains the benchmark."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which ancient Tamil treatise on grammar and poetics, dated to the Sangam period, is the earliest surviving work of Tamil literature?",
+    "options": ["Silappadikaram", "Manimekalai", "Tolkappiyam", "Tirukkural"],
+    "correctIndex": 2,
+    "explanation": "Composed by Tolkappiyar, Tolkappiyam codifies Tamil phonology, morphology, syntax, and the classical akam/puram poetic landscapes."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "The foundational Theravada Buddhist scriptures known collectively as the 'Tipitaka' (Three Baskets) are preserved in which classical Indo-Aryan language?",
+    "options": ["Sanskrit", "Pali", "Apabhramsa", "Sauraseni Prakrit"],
+    "correctIndex": 1,
+    "explanation": "Comprising the Vinaya, Sutta, and Abhidhamma Pitakas, the Pali Canon preserves the earliest complete surviving body of Buddhist teachings."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "The earliest sacred canonical scriptures (Agamas) of Shvetambara Jainism are primarily composed in which variety of Prakrit?",
+    "options": ["Magadhi Prakrit", "Paisachi Prakrit", "Maharashtri Prakrit", "Ardhamagadhi Prakrit"],
+    "correctIndex": 3,
+    "explanation": "Traditional Jain texts preserve the discourses of Lord Mahavira in Ardhamagadhi ('Half-Magadhi'), a classical Middle Indo-Aryan literary Prakrit."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which 9th-century treatise on rhetoric and poetics, attributed to Rashtrakuta ruler Amoghavarsha I, stands as the earliest surviving literary work in Kannada?",
+    "options": ["Kavirajamarga", "Pampa Bharata", "Vaddaradhane", "Basava Purana"],
+    "correctIndex": 0,
+    "explanation": "Written around 850 CE (co-attributed to Srivijaya), Kavirajamarga defines the Kannada literary geography extending from the Kaveri to the Godavari."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which anthology of mystical Buddhist tantric poems composed between the 8th and 12th centuries forms a prized shared ancestral text for Assamese, Bengali, and Odia literature?",
+    "options": ["Gita Govinda", "Sankardev Borgeet", "Charyapada", "Mangalkavya"],
+    "correctIndex": 2,
+    "explanation": "Rediscovered in Nepal by Haraprasad Shastri in 1907, the Charyapadas showcase the early eastern Apabhramsa–Magadhi linguistic transition into modern eastern languages."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which 11th-century court poet of the Eastern Chalukya king Rajaraja Narendra earned the title 'Adikavi' (First Poet) of Telugu for inaugurating the Telugu Mahabharata?",
+    "options": ["Tikkana", "Nannaya Bhattaraka", "Potana", "Tenali Ramakrishna"],
+    "correctIndex": 1,
+    "explanation": "Together with later poets Tikkana and Yerrapragada (the Kavitrayam), Nannaya shaped classical Telugu grammar and literary prose-verse style."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "The 'Gatha Saptashati' (Gaha Sattasai), a celebrated anthology of 700 concise lyrical poems compiled around the 2nd century CE by Satavahana ruler Hala, is written in which language?",
+    "options": ["Classical Sanskrit", "Old Tamil", "Old Kannada", "Maharashtri Prakrit"],
+    "correctIndex": 3,
+    "explanation": "Celebrated for its vivid snapshots of rural love and nature, Gatha Saptashati is the earliest major literary monument in Maharashtri Prakrit."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Technically, how is the ancient Brahmi script (the parent of most modern Indian and Southeast Asian writing systems) classified by linguists?",
+    "options": ["Abugida (alphasyllabary)", "Pure logographic system", "Unpointed abjad", "Pictographic tally system"],
+    "correctIndex": 0,
+    "explanation": "In an abugida like Brahmi and Devanagari, each consonant carries an inherent vowel ('a') that is modified by attached diacritic vowel signs."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Unlike left-to-right Brahmi, which ancient script used extensively in Ashokan edicts in northwestern India (Gandhara) was written from right to left?",
+    "options": ["Gupta script", "Grantha script", "Kharosthi script", "Siddham script"],
+    "correctIndex": 2,
+    "explanation": "Flourishing in Gandhara, Bactria, and parts of Central Asia until roughly the 3rd–4th centuries CE, Kharosthi appears on Ashoka's Shahbazgarhi and Mansehra edicts."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "From which ancient West Asian writing system did the Kharosthi script primarily evolve?",
+    "options": ["Egyptian hieroglyphs", "Imperial Aramaic script", "Sumerian cuneiform", "Linear B"],
+    "correctIndex": 1,
+    "explanation": "Introduced to northwest India via Achaemenid Persian administration, the Aramaic alphabet inspired Kharosthi's right-to-left direction and foundational letter shapes."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "In the undeciphered Indus Valley (Harappan) script, longer inscriptions often reverse direction on alternating lines (right-to-left, then left-to-right). What is this writing pattern called?",
+    "options": ["Calligraphy", "Acrostic", "Palindrome", "Boustrophedon"],
+    "correctIndex": 3,
+    "explanation": "Meaning 'as the ox turns while ploughing' in Greek, boustrophedon directionality characterizes several multi-line Harappan seal inscriptions."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "The vast majority of Emperor Ashoka's rock and pillar edicts found across the Indian subcontinent were engraved in which language and script?",
+    "options": ["Prakrit language in Brahmi script", "Sanskrit language in Devanagari script", "Pali language in Sharada script", "Tamil language in Grantha script"],
+    "correctIndex": 0,
+    "explanation": "Communicating dhamma directly to ordinary subjects, Ashoka employed vernacular Prakrit written in Brahmi across most of his empire."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "The celebrated bilingual Ashokan rock inscription discovered at Kandahar (Afghanistan) in 1958 was carved in which two non-Indic languages and scripts?",
+    "options": ["Latin and Hebrew", "Persian Cuneiform and Syriac", "Greek and Aramaic", "Chinese and Tocharian"],
+    "correctIndex": 2,
+    "explanation": "Addressing Greek-speaking and Aramaic-speaking populations on the empire's western frontier, the Kandahar edict highlights Ashoka's cosmopolitan reach."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which modern Indian script, instantly recognized by its continuous horizontal top bar ('shirorekha'), is used officially to write Hindi, Marathi, Sanskrit, Nepali, and Konkani?",
+    "options": ["Gurmukhi", "Devanagari", "Telugu script", "Malayalam script"],
+    "correctIndex": 1,
+    "explanation": "Evolved from Nagari and Siddhamatrika branches of Gupta Brahmi around the 10th–11th centuries, Devanagari is today one of the world's most widely read scripts."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which ancient South Indian script developed under the Pallava dynasty specifically to record Sanskrit literature and became an ancestor of Malayalam and several Southeast Asian scripts?",
+    "options": ["Kaithi script", "Takri script", "Vatteluttu script", "Grantha script"],
+    "correctIndex": 3,
+    "explanation": "Grantha enabled South Indian scholars to write complex Sanskrit sounds absent from pure Tamil orthography and influenced Khmer, Javanese, and Thai scripts."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which cursive shorthand script—allowing clerks to trace the top line first and write swiftly without lifting the pen—served as the main administrative script of the Marathas before Devanagari replaced it?",
+    "options": ["Modi script", "Mahajani script", "Kalinga script", "Tigalari script"],
+    "correctIndex": 0,
+    "explanation": "Used extensively across official Peshwa and Chhatrapati Shivaji era records (bakhar chronicles and letters), Modi script remained common in Maharashtra until the mid-20th century."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "easy",
+    "questionText": "Which second Sikh Guru standardized and formalized the Gurmukhi script in the 16th century to record Punjabi and the sacred hymns of the Guru Granth Sahib?",
+    "options": ["Guru Nanak Dev", "Guru Arjan Dev", "Guru Angad Dev", "Guru Gobind Singh"],
+    "correctIndex": 2,
+    "explanation": "Refining earlier Landa-family letters used in Punjab, Guru Angad Dev organized the 35-letter Gurmukhi alphabet ('from the mouth of the Guru')."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which medieval script, descending from the western branch of Gupta Brahmi around the 8th century, served as the signature writing system of Kashmiri Sanskrit manuscripts and temple epigraphs?",
+    "options": ["Nandinagari", "Sharada script", "Ol Chiki", "Meitei Mayek"],
+    "correctIndex": 1,
+    "explanation": "Named after Goddess Sharada (Saraswati), the Sharada script preserved historic texts including early copies of the Rajatarangini and Bakhshali Manuscript."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Which graceful 6th-century Buddhist script from northern India traveled via monks to China and Japan, where it is still written artistically for Sanskrit mantras ('bonji')?",
+    "options": ["Kharosthi", "Naskh", "Tamil-Brahmi", "Siddham (Siddhamatrika)"],
+    "correctIndex": 3,
+    "explanation": "Used widely to transcribe Tantric sutras during the Tang dynasty, the curving calligraphic Siddham script remains treasured inside Japanese Shingon and Tendai Buddhism."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "Which indigenous script was invented by Pandit Lako Bodra in the 1950s specifically to write the Ho language spoken across Jharkhand and Odisha?",
+    "options": ["Warang Citi", "Ol Chiki", "Lepcha (Rong)", "Gondi (Gunjala)"],
+    "correctIndex": 0,
+    "explanation": "Whereas Raghunath Murmu developed Ol Chiki for Santali (1925), Lako Bodra created Warang Citi as a dedicated script for preserving Ho literature."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "The ancient indigenous 'Meitei Mayek' script—whose restored modern 27-letter alphabet symbolically maps consonants to parts of the human body—writes the official language of which state?",
+    "options": ["Nagaland", "Mizoram", "Manipur", "Arunachal Pradesh"],
+    "correctIndex": 2,
+    "explanation": "Gradually reintroduced alongside Bengali script in Manipur schools and administration since the late 20th century, Meitei Mayek preserves centuries-old Manipuri chronicles (Puyas)."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "medium",
+    "questionText": "What ancient writing material, crafted from the thin, papery peeled inner bark of Himalayan birch trees, preserved many of India's earliest surviving Sanskrit manuscripts in Kashmir and the northwest?",
+    "options": ["Vellum parchment", "Bhojpatra", "Papyrus reeds", "Bamboo slips"],
+    "correctIndex": 1,
+    "explanation": "Whereas South and East India favored palm leaves (talapatra), colder Himalayan regions relied on durable layers of birch bark (bhojpatra) bound with cotton cord."
+  },
+  {
+    "topicId": "ac-paintings-festivals",
+    "difficulty": "hard",
+    "questionText": "Widely employed for legal deeds, personal letters, and land revenue records until the early 20th century, the historical cursive 'Kaithi' script was most prominent in which region?",
+    "options": ["Malabar coast of Kerala", "Marwar desert of Rajasthan", "Kutch peninsula of Gujarat", "Bihar and eastern Uttar Pradesh"],
+    "correctIndex": 3,
+    "explanation": "Used extensively by scribes across Mithila, Bhojpur, Magadh, and Awadh courts during the Mughal and British eras, Kaithi was officially recognized in Bihar courts in 1880."
+  }
+]

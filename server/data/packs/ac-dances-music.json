@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "In Bharatanatyam, what is the basic half-seated triangular posture with knees turned outward called?",
+    "options": [
+      "Araimandi",
+      "Chowka",
+      "Samabhanga",
+      "Tribhanga"
+    ],
+    "correctIndex": 0,
+    "explanation": "Araimandi (half-sitting stance) is the foundational posture of Bharatanatyam, creating geometric symmetry and stability."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which classical dancer was famously awarded the Padma Vibhushan and pioneered the worldwide recognition of Bharatanatyam through her abhinaya?",
+    "options": [
+      "Shovana Narayan",
+      "T. Balasaraswati",
+      "Alarmel Valli",
+      "Yamini Krishnamurthy"
+    ],
+    "correctIndex": 1,
+    "explanation": "T. Balasaraswati (1918–1984) belonged to the hereditary Devadasi lineage and was celebrated for the emotional depth of her abhinaya."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "In the traditional Navarasa (nine emotions) theory of Indian classical dance, which rasa represents wonder or amazement?",
+    "options": [
+      "Shringara",
+      "Adbhuta",
+      "Raudra",
+      "Veera"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adbhuta rasa evokes astonishment and wonder, while Shringara denotes love, Veera heroism, and Raudra fury."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which classical dance form features a distinctive round, stiff, barrel-shaped skirt called the Kumil?",
+    "options": [
+      "Kuchipudi",
+      "Odissi",
+      "Manipuri",
+      "Sattriya"
+    ],
+    "correctIndex": 2,
+    "explanation": "Female dancers performing the Ras Lila in Manipuri wear the brightly embroidered cylindrical Kumil skirt with a translucent veil."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Who is known as the legendary \"Empress of Kathak\" who performed for over 16 hours nonstop and received the title Nritya Samragini from Rabindranath Tagore?",
+    "options": [
+      "Roshan Kumari",
+      "Sitara Devi",
+      "Damayanti Joshi",
+      "Kumudini Lakhia"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sitara Devi (1920–2014) of the Banaras Gharana mesmerized audiences with her energetic Kathak recitals; Tagore hailed her as Nritya Samragini."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "In Indian classical dance, how many fundamental rasas are traditionally included in the Navarasa framework?",
+    "options": [
+      "Eight",
+      "Twelve",
+      "Seven",
+      "Nine"
+    ],
+    "correctIndex": 3,
+    "explanation": "The eight rasas originally listed in Bharata’s Natya Shastra were expanded by Abhinavagupta to nine with the addition of Shanta (peace)."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which classical dance form uses the white-and-gold handloom Kasavu saree as its iconic costume?",
+    "options": [
+      "Bharatanatyam",
+      "Mohiniyattam",
+      "Kuchipudi",
+      "Odissi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mohiniyattam dancers wear Kerala’s off-white Kasavu saree bordered in gold, complementing its gentle Lasya movements."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which classical dance form is paired with the energetic percussion instrument called the Chenda and Maddalam?",
+    "options": [
+      "Kathakali",
+      "Manipuri",
+      "Kathak",
+      "Sattriya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kathakali performances are anchored by live Chenda, Maddalam, Chengila, and Elathalam ensembles."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which famous Odissi guru established the Nrityagram dance village near Bengaluru in 1990?",
+    "options": [
+      "Protima Bedi",
+      "Sanjukta Panigrahi",
+      "Sonal Mansingh",
+      "Madhavi Mudgal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Protima Bedi founded Nrityagram, India’s first modern gurukul for classical dance, situated on the outskirts of Bengaluru."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which classical dance form of India literally translates to \"dance of the eastern province\" or derives from Udra Magadhi?",
+    "options": [
+      "Manipuri",
+      "Sattriya",
+      "Bharatanatyam",
+      "Odissi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Odissi traces its roots to the ancient Odra-Magadhi style cited in Bharata Muni’s Natya Shastra."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Who among the following is a renowned Kuchipudi dancing couple celebrated internationally?",
+    "options": [
+      "Kelucharan and Laxmipriya Mohapatra",
+      "Raja and Radha Reddy",
+      "Rukmini and George Arundale",
+      "Dhananjayan and Shanta"
+    ],
+    "correctIndex": 1,
+    "explanation": "Raja and Radha Reddy founded the Natya Tarangini institute in New Delhi and popularized Kuchipudi worldwide."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which Indian classical dance form is traditionally associated with the temple tradition of Devadasis in Tamil Nadu?",
+    "options": [
+      "Bharatanatyam",
+      "Manipuri",
+      "Kathakali",
+      "Sattriya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bharatanatyam evolved from Sadir (Dasiattam), the temple dance tradition preserved by Devadasis and systematized by the Thanjavur Quartet."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "In Kathakali, which green-and-red facial makeup type represents evil, arrogant, or anti-hero characters such as Ravana or Duryodhana?",
+    "options": [
+      "Paccha",
+      "Minukku",
+      "Kathi (Knife)",
+      "Kari"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kathi vesham combines a green base with fiery red markings and white pith knobs (chutti) to denote royal villains with noble lineage."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which classical dance form concludes its traditional margam recital with a fast, rhythmic finale called Tillana?",
+    "options": [
+      "Manipuri",
+      "Bharatanatyam",
+      "Kathakali",
+      "Sattriya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tillana is the exuberant concluding piece of a Bharatanatyam recital featuring brisk footwork and sculptural poses."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "In classical Indian aesthetics, which term refers to pure abstract dance devoid of storytelling or facial expression?",
+    "options": [
+      "Nritya",
+      "Nritta",
+      "Abhinaya",
+      "Natya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nritta consists purely of rhythmic movement and patterns; Nritya adds expressive meaning, and Natya incorporates full dramatic dialogue and plot."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which classical dance form was officially recognized by the Sangeet Natak Akademi in the year 2000 as India’s eighth classical dance?",
+    "options": [
+      "Sattriya",
+      "Odissi",
+      "Mohiniyattam",
+      "Kuchipudi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sattriya of Assam became the eighth classical dance form recognized by the Sangeet Natak Akademi on 15 November 2000."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Who were the four brothers collectively known as the Thanjavur Quartet who codified the modern Bharatanatyam margam?",
+    "options": [
+      "Chinnayya, Ponnayya, Sivanandam, and Vadivelu",
+      "Pankaj, Kelucharan, Deba Prasad, and Mayadhar",
+      "Raja, Radha, Kaushalya, and Yamini",
+      "Kalka, Bindadin, Achchan, and Lachhu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Serving in the Maratha court of Serfoji II in Thanjavur, these four brothers structured the Alarippu-to-Tillana concert sequence."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "In the traditional fourfold classification of Abhinaya (expression), what does Aharya Abhinaya denote?",
+    "options": [
+      "Body movements and gestures",
+      "Spoken or sung words",
+      "Involuntary emotional states",
+      "Costumes, makeup, jewelry, and stage props"
+    ],
+    "correctIndex": 3,
+    "explanation": "Aharya covers external ornamentation and visual presentation, while Angika is bodily, Vachika vocal, and Sattvika internal emotion."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which revered guru founded the Kuchipudi Art Academy in Chennai in 1963 and mentored stars like Yamini Krishnamurthy and Sobha Naidu?",
+    "options": [
+      "Vedantam Satyanarayana Sarma",
+      "Siddhendra Yogi",
+      "Vempati Chinna Satyam",
+      "Swapnasundari"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vempati Chinna Satyam transformed Kuchipudi into a refined solo and group classical form taught across the globe."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "In Odissi, what is the forceful, square, masculine stance inspired by Lord Jagannath’s iconography called?",
+    "options": [
+      "Araimandi",
+      "Chowka",
+      "Tribhanga",
+      "Mandal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chowka contrasts with the feminine Tribhanga by placing the body in a symmetrical square posture with knees bent outward."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "In a traditional Bharatanatyam margam, which piece serves as the central, longest, and most demanding item combining Nritta and Abhinaya?",
+    "options": [
+      "Padam",
+      "Varnam",
+      "Shabdam",
+      "Jatiswaram"
+    ],
+    "correctIndex": 1,
+    "explanation": "Positioned midway through the recital, the Varnam tests a dancer’s stamina, rhythmic precision, and dramatic storytelling."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which classical dance maestro introduced contemporary group choreography in Kathak through the Kadamb Centre for Dance in Ahmedabad?",
+    "options": [
+      "Shovana Narayan",
+      "Kumudini Lakhia",
+      "Sitara Devi",
+      "Saswati Sen"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kumudini Lakhia modernized Kathak by moving it beyond solo recitals into acclaimed spatial ensemble productions like Dhabkar and Atah Kim."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which Odissi pioneer, honored with the Padma Vibhushan, became the first person from Odisha to win the prestigious award?",
+    "options": [
+      "Deba Prasad Das",
+      "Gangadhar Pradhan",
+      "Pankaj Charan Das",
+      "Kelucharan Mohapatra"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kelucharan Mohapatra received the Padma Vibhushan in 2000 for his transformative contribution to Odissi dance."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "In Kathakali, which simple, unmasked yellow-orange makeup style is used for noble women, sages, and Brahmins?",
+    "options": [
+      "Thadi",
+      "Kari",
+      "Minukku",
+      "Paccha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Minukku (meaning radiant) features a gentle warm yellow-peach tint with dark kohl eyes for virtuous female and priestly roles."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Who is regarded as the Adi Guru (foremost guru) of the modern Odissi revival who taught Kelucharan Mohapatra and hailed from the Mahari lineage?",
+    "options": [
+      "Harekrishna Behera",
+      "Mayadhar Raut",
+      "Raghunath Dutta",
+      "Pankaj Charan Das"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pankaj Charan Das preserved the ancient Mahari temple dance tradition and shaped Odissi’s early institutional repertoire."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which classical dance drama tradition of Assam combines Sanskritic and Assamese prose in one-act plays authored by Sankardeva?",
+    "options": [
+      "Koodiyattam",
+      "Ankiya Naat",
+      "Krishnanattam",
+      "Bhama Kalapam"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ankiya Naat (staged as Bhaona) blends music, Brajawali language, masks, and Sattriya dance to spread Neo-Vaishnava teachings."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Who established the Darpana Academy of Performing Arts in Ahmedabad in 1949 alongside her physicist husband Vikram Sarabhai?",
+    "options": [
+      "Mallika Sarabhai",
+      "Kanak Rele",
+      "Rukmini Devi Arundale",
+      "Mrinalini Sarabhai"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mrinalini Sarabhai, trained in Bharatanatyam and Kathakali, founded Darpana to nurture classical arts and social choreography."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which Mohiniyattam scholar founded the Nalanda Dance Research Centre in Mumbai and was honored with the Padma Bhushan?",
+    "options": [
+      "Bharati Shivaji",
+      "Kanak Rele",
+      "Sunanda Nair",
+      "Kalamandalam Kalyanikutty Amma"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kanak Rele codified Mohiniyattam’s Sopana-based movement grammar and established Nalanda in Mumbai."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "In Bharatanatyam, what is the opening item that blends pure rhythmic patterns with musical notes (swaras) immediately after Alarippu?",
+    "options": [
+      "Shabdam",
+      "Padam",
+      "Javali",
+      "Jatiswaram"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jatiswaram pairs melody (swaras) with pure footwork sequences (korvais) without lyrical storytelling."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Who composed the lyrical Sanskrit work Geet Govinda, whose Ashtapadis form the heart of Odissi and Manipuri devotional repertoires?",
+    "options": [
+      "Jayadeva",
+      "Bhasa",
+      "Bilhana",
+      "Kalidasa"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jayadeva’s 12th-century Geet Govinda celebrates the love of Radha and Krishna and is central to Odissi’s abhinaya repertoire."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which Kathak master of the Lucknow Gharana choreographed the iconic dance sequences for Bollywood classics like Mughal-e-Azam and Pakeezah?",
+    "options": [
+      "Lachhu Maharaj",
+      "Shambhu Maharaj",
+      "Birju Maharaj",
+      "Gopi Krishna"
+    ],
+    "correctIndex": 0,
+    "explanation": "Baijnath Prasad, known as Lachhu Maharaj, infused graceful Lucknow Kathak into classic Hindi cinema choreography."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Who is widely hailed as the \"Mother of Mohiniyattam\" for codifying its modern repertoire and writing its landmark Malayalam treatise?",
+    "options": [
+      "Satyavati",
+      "Bharati Shivaji",
+      "Kalamandalam Kalyanikutty Amma",
+      "Kanak Rele"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kalyanikutty Amma documented Mohiniyattam’s heritage in Mohiniyattam: Charithravum Attaprakaravum and trained generations at Kalamandalam."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "In Manipuri dance, which sacred festival of the Meitei community is performed by Maibis (priestesses) depicting the creation of the universe?",
+    "options": [
+      "Lai Haraoba",
+      "Cheiraoba",
+      "Yaoshang",
+      "Ningol Chakouba"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lai Haraoba (\"merrymaking of the gods\") is the ancient ritual precursor to modern Manipuri classical dance."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "In Kathakali, which dark black makeup type represents forest dwellers, hunters, and demonesses such as Surpanakha?",
+    "options": [
+      "Vella Thadi",
+      "Chuvanna Thadi",
+      "Kari",
+      "Paccha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kari vesham employs soot-black makeup with red and white dots to depict primitive forest beings and female demons."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which legendary Kuchipudi artist from Kuchipudi village won acclaim for portraying female leads like Satyabhama in Bhama Kalapam?",
+    "options": [
+      "Vedantam Satyanarayana Sarma",
+      "Sobha Naidu",
+      "Raja Reddy",
+      "Vempati Chinna Satyam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Honored with the Padma Shri, Vedantam Satyanarayana Sarma was famed for his masterful female impersonation in traditional Kuchipudi."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "In classical Indian dance, what are the single-hand gestures called in Sanskrit treatises like Abhinaya Darpana?",
+    "options": [
+      "Asamyuta Hastas",
+      "Angaharas",
+      "Karanas",
+      "Samyuta Hastas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Abhinaya Darpana lists 28 Asamyuta (single-hand) hastas and 24 Samyuta (combined double-hand) hastas."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which exponent popularized the Pandanallur style of Bharatanatyam internationally and founded the Dipashikha institution?",
+    "options": [
+      "Leela Samson",
+      "Alarmel Valli",
+      "Padma Subrahmanyam",
+      "Meenakshi Sundaram Pillai"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trained under Pandanallur Chokkalingam Pillai and Subbaraya Pillai, Alarmel Valli became one of India’s youngest Padma Bhushan awardees."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "According to Nandikeshvara’s Abhinaya Darpana, how many Samyuta Hastas (double-hand gestures) are enumerated?",
+    "options": [
+      "28",
+      "13",
+      "32",
+      "24"
+    ],
+    "correctIndex": 3,
+    "explanation": "Abhinaya Darpana specifically catalogs 28 Asamyuta Hastas and 24 Samyuta Hastas, along with 9 head, 8 eye, and 4 neck movements."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "In Odissi’s five-part classical concert repertoire, which fast concluding pure-dance piece translates literally to \"liberation\"?",
+    "options": [
+      "Batu Nritya",
+      "Mangalacharan",
+      "Moksha",
+      "Pallavi"
+    ],
+    "correctIndex": 2,
+    "explanation": "An Odissi recital progresses from Mangalacharan through Batu, Pallavi, and Abhinaya, culminating in the ecstatic tempo of Moksha."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which 17th-century Raja of Kozhikode created Krishnanattam, an eight-night temple dance-drama cycle that directly inspired Kathakali?",
+    "options": [
+      "Kottayam Tampuran",
+      "Swathi Thirunal",
+      "Marthanda Varma",
+      "Manaveda"
+    ],
+    "correctIndex": 3,
+    "explanation": "Zamorin Manaveda wrote Krishna Geeti in 1653, staged as Krishnanattam exclusively as a votive offering at Guruvayur Temple."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "In Sattriya dance, what are the distinct lyrical devotional songs composed by Srimanta Sankardeva and Madhavdeva known as?",
+    "options": [
+      "Kirtan Ghosa",
+      "Bhaona",
+      "Dihanaam",
+      "Borgeet"
+    ],
+    "correctIndex": 3,
+    "explanation": "Borgeets are noble ragas-based Assamese devotional compositions sung during Sattriya dance and monastery prayer sessions."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which Bharatanatyam piece in the margam is a brisk, light, often romantic composition that emerged in Telugu and Kannada courts during the 19th century?",
+    "options": [
+      "Alarippu",
+      "Varnam",
+      "Thodayam",
+      "Javali"
+    ],
+    "correctIndex": 3,
+    "explanation": "Compared to the slower, deeply devotional Padam, the Javali is brisker in tempo and explores playful, direct themes of love."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "In Kathakali, which distinctive white beard makeup (vesham) is reserved exclusively for the divine monkey god Hanuman?",
+    "options": [
+      "Vella Thadi",
+      "Minukku",
+      "Chuvanna Thadi",
+      "Karutha Thadi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vella Thadi (white beard) denotes benevolent superhuman beings like Hanuman, whereas Chuvanna Thadi (red beard) signals violent demons."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which ancient Tamil epic by Ilango Adigal describes the classical dance traditions and the courtesan dancer Madhavi?",
+    "options": [
+      "Silappadikaram",
+      "Tolkappiyam",
+      "Manimekalai",
+      "Tirukkural"
+    ],
+    "correctIndex": 0,
+    "explanation": "Silappadikaram (c. 2nd–5th century CE) richly documents Tamil dance theory, musical instruments, and stage architecture."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "In Odissi repertoire, what is the sculptural tribute piece dedicated to Lord Shiva that establishes the four basic stances (tribhanga, chowka, etc.)?",
+    "options": [
+      "Batu Nritya",
+      "Pallavi",
+      "Mangalacharan",
+      "Abhinaya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Batu (also called Sthayi Nritya) showcases temple-sculpture poses inspired by the four arms of Batuka Bhairava playing instruments."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which Raja of Kottarakkara composed Ramanattam, the direct precursor of modern Kathakali, after being denied a Krishnanattam troupe?",
+    "options": [
+      "Kottarakkara Tampuran",
+      "Kottayam Tampuran",
+      "Unnayi Variyar",
+      "Irayimman Thampi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kottarakkara Tampuran created the eight-day Malayalam dance-drama cycle Ramanattam in the 17th century, which evolved into Kathakali."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Who wrote the classical Kathakali masterpiece Nalacharitham Attakatha, hailed as the greatest literary work in the Kathakali repertoire?",
+    "options": [
+      "Kottayam Tampuran",
+      "Irayimman Thampi",
+      "Unnayi Variyar",
+      "Vayalar Ramavarma"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unnayi Variyar’s four-part Nalacharitham blends psychological depth and lyrical Malayalam verse into Kathakali’s finest drama."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "In Manipuri dance, which sacred guru established the modern academic curriculum of Manipuri Ras Lila and was honored with the Sangeet Natak Akademi Award in 1966?",
+    "options": [
+      "Amubi Singh",
+      "Guru Bipin Singh",
+      "Atomba Singh",
+      "Hanjaba Guru"
+    ],
+    "correctIndex": 1,
+    "explanation": "Guru Bipin Singh systematized Manipuri dance pedagogy, co-founded Govindji Nartanalaya, and mentored the Jhaveri Sisters."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "In Indian dramatic theory, what are the eight involuntary physical manifestations of intense emotion—like trembling, tears, or horripilation—called?",
+    "options": [
+      "Sattvika Bhavas",
+      "Vibhavas",
+      "Anubhavas",
+      "Vyabhichari Bhavas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sattvika Bhavas stem purely from inner mental concentration and include stupor, perspiration, goosebumps, voice break, trembling, pallor, tears, and fainting."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "How many Karanas (fundamental synchronized movements of feet, waist, and hands) are sculpted on the gopurams of Chidambaram Temple from the Natya Shastra?",
+    "options": [
+      "108",
+      "36",
+      "64",
+      "72"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bharata Muni defines 108 Karanas, famously carved with Sanskrit inscriptions inside the eastern and western gopurams of the Nataraja Temple at Chidambaram."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Kalaripayattu, widely regarded as one of the oldest surviving martial art forms in the world, originated in which Indian state?",
+    "options": [
+      "Tamil Nadu",
+      "Maharashtra",
+      "Karnataka",
+      "Kerala"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kalaripayattu evolved in Kerala and combines acrobatic strikes, weapon mastery, and traditional Ayurvedic massage (Uzhichil)."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Silambam, an ancient weapon-based martial art primarily using a bamboo staff, originates from which Indian state?",
+    "options": [
+      "Odisha",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Kerala"
+    ],
+    "correctIndex": 2,
+    "explanation": "Silambam is a historic Dravidian martial art from Tamil Nadu mentioned in Sangam literature and using swift bamboo-staff footwork."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Gatka, a traditional martial art using wooden sticks and shields popularized by Sikh warriors, belongs to which state?",
+    "options": [
+      "Haryana",
+      "Rajasthan",
+      "Punjab",
+      "Himachal Pradesh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gatka is a Sikh martial tradition refined under Guru Hargobind and displayed vibrantly during Hola Mohalla."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Tamasha, a lively folk theatre-dance form pairing witty dialogue with Lavani songs, is native to which Indian state?",
+    "options": [
+      "Maharashtra",
+      "Goa",
+      "Karnataka",
+      "Gujarat"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tamasha is a celebrated Maharashtrian folk tradition featuring Gan, Gavlan, and Lavani segments accompanied by dholki and tuntune."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Jhumur is an energetic community folk dance performed mainly by tea-garden workers in which eastern Indian state?",
+    "options": [
+      "Manipur",
+      "Mizoram",
+      "Tripura",
+      "Assam"
+    ],
+    "correctIndex": 3,
+    "explanation": "Brought by tribal communities working in Assam’s tea estates, Jhumur features synchronized rhythmic steps accompanied by madal drums."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which traditional folk dance of Bihar depicts the playful banter and struggles of a married couple, often performed on moonlit nights?",
+    "options": [
+      "Bidesia",
+      "Sohar",
+      "Jhijhia",
+      "Jat-Jatin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jat-Jatin is especially popular in the Mithila region of Bihar and dramatizes everyday domestic joys and hardships."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which energetic harvest folk dance of Haryana is performed exclusively by women during the spring festival of Phag?",
+    "options": [
+      "Phag Dance",
+      "Dhamal",
+      "Loor",
+      "Gugga Dance"
+    ],
+    "correctIndex": 0,
+    "explanation": "Phag (also called Phaagun) celebrates the harvest in Haryana with women and men performing brisk circles dressed in colorful attire."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Oppana, in which women clap rhythmically around a seated bride singing celebratory Mappila songs, is a folk dance of which state?",
+    "options": [
+      "Tamil Nadu",
+      "Karnataka",
+      "Telangana",
+      "Kerala"
+    ],
+    "correctIndex": 3,
+    "explanation": "Oppana is a cherished wedding dance-song tradition of the Mappila Muslim community of Malabar, Kerala."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Thiruvathirakali (Kaikottikali), where women in white Kasavu sarees circle a glowing brass lamp, is performed mainly during Onam in which state?",
+    "options": [
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Goa",
+      "Kerala"
+    ],
+    "correctIndex": 3,
+    "explanation": "Thiruvathirakali celebrates auspiciousness and marital harmony during Onam and the Thiruvathira festival in Kerala."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which traditional martial sport and gymnastic discipline involving acrobatic poses on a vertical wooden pole or hanging rope is the state sport of Madhya Pradesh?",
+    "options": [
+      "Paika",
+      "Kalaripayattu",
+      "Mallakhamb",
+      "Gatka"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mallakhamb (meaning \"wrestler’s pole\") requires immense core strength and agility; Madhya Pradesh declared it its state sport in 2013."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Matki, where women balance earthen pots on their heads and dance to the beat of a dhol, is a popular folk dance of which region of Madhya Pradesh?",
+    "options": [
+      "Bundelkhand",
+      "Chambal",
+      "Malwa",
+      "Baghelkhand"
+    ],
+    "correctIndex": 2,
+    "explanation": "Matki dance is performed during weddings and celebrations in the Malwa plateau of Madhya Pradesh."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Koli dance, mimicking the rhythmic rowing of boats and casting of fishing nets, belongs to the fisherfolk community of which state?",
+    "options": [
+      "Kerala",
+      "Maharashtra",
+      "West Bengal",
+      "Odisha"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Koli dance celebrates the maritime heritage of coastal Maharashtra and Goa’s fisher communities."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Kachchhi Ghodi, in which male dancers wearing elaborate dummy horse costumes perform mock sword fights, belongs to which state?",
+    "options": [
+      "Haryana",
+      "Rajasthan",
+      "Gujarat",
+      "Madhya Pradesh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Performed in the Shekhawati region of Rajasthan, Kachchhi Ghodi honors local bandits and wedding festivities."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Chholiya is a vigorous traditional sword-and-shield wedding dance performed in the Kumaon region of which Himalayan state?",
+    "options": [
+      "Arunachal Pradesh",
+      "Uttarakhand",
+      "Sikkim",
+      "Himachal Pradesh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chholiya accompanies bridegroom processions in Kumaon, Uttarakhand, blending martial leaps with brass horn music."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Nautanki is a celebrated folk opera and street theatre-dance tradition popular across which North Indian state?",
+    "options": [
+      "Assam",
+      "Gujarat",
+      "Odisha",
+      "Uttar Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nautanki combines witty verse, dramatic singing, and Nagara drums in open-air performances across Uttar Pradesh."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Kavadi Aattam, in which devotees carry decorated arched frames on their shoulders in honor of Lord Murugan, is native to which state?",
+    "options": [
+      "Tamil Nadu",
+      "Kerala",
+      "Andhra Pradesh",
+      "Karnataka"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kavadi Aattam is performed predominantly during the Thaipusam festival across Tamil Nadu."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Shigmo is the vibrant spring festival street-dance tradition featuring colorful floats and folk performers in which state?",
+    "options": [
+      "Gujarat",
+      "Maharashtra",
+      "Goa",
+      "Kerala"
+    ],
+    "correctIndex": 2,
+    "explanation": "Shigmo (Shishirotsava) marks the arrival of spring in Goa with warrior dances like Ghode Modni and Romatamel."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Lambadi (Banjara) dance, performed by women wearing mirrored skirts and ivory-like bangles, is prominently found in which pair of southern states?",
+    "options": [
+      "Kerala and Tamil Nadu",
+      "Assam and Meghalaya",
+      "Telangana and Andhra Pradesh",
+      "Odisha and Chhattisgarh"
+    ],
+    "correctIndex": 2,
+    "explanation": "The semi-nomadic Banjara (Lambadi) community performs this expressive harvest and wedding dance across Telangana, Andhra Pradesh, and Maharashtra."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Panthi, an intensely energetic devotional dance performed around the white Jaitkham pillar, belongs to the Satnami community of which state?",
+    "options": [
+      "Chhattisgarh",
+      "Jharkhand",
+      "Madhya Pradesh",
+      "Odisha"
+    ],
+    "correctIndex": 0,
+    "explanation": "Panthi honors Guru Ghasidas, founder of the Satnami sect, featuring acrobatic human pyramids and fast dhol rhythms."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Raut Nacha is a vibrant folk dance performed after Diwali by the Yadava (Raut) community in which Indian state?",
+    "options": [
+      "Rajasthan",
+      "Gujarat",
+      "Chhattisgarh",
+      "Bihar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Carrying painted wooden sticks and dressed in bright vests, Yadava dancers celebrate the triumph of good over evil during Raut Nacha."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Gaur Maria (Bison Horn Dance), where men wear headgear adorned with wild bison horns and cowrie shells, is performed by tribes of which region?",
+    "options": [
+      "Saurashtra (Gujarat)",
+      "Kumaon (Uttarakhand)",
+      "Bastar (Chhattisgarh)",
+      "Shekhawati (Rajasthan)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Maria Gond community of Bastar performs the Gaur dance during marriage celebrations to imitate the vigor of the wild gaur."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Nongkrem Dance (Ka Shad Nongkrem), held annually to thank the goddess Ka Blei Synshar for a rich harvest, belongs to which tribe of Meghalaya?",
+    "options": [
+      "Jaintia",
+      "Bodo",
+      "Garo",
+      "Khasi"
+    ],
+    "correctIndex": 3,
+    "explanation": "The five-day Nongkrem festival is celebrated at Smit near Shillong by the Khasi community wearing silk robes and silver crowns."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Laho dance, in which a young woman stands between two men linking arms and moving rhythmically, is traditionally performed by which tribe of Meghalaya?",
+    "options": [
+      "Karbi",
+      "Jaintia (Pnar)",
+      "Garo",
+      "Khasi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Laho is performed during the Behdienkhlam festival by the Pnar (Jaintia) community of Meghalaya."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Karma (Karam) dance, performed around a sacred branch of the Kadamba or Karam tree, is celebrated primarily in which tribal belt?",
+    "options": [
+      "Goa and Maharashtra",
+      "Punjab and Haryana",
+      "Jharkhand, Chhattisgarh, and Odisha",
+      "Kerala and Tamil Nadu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dedicated to Karam Devta for fertility and good harvest, Karma is one of the largest shared tribal festivals of eastern-central India."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Sarhul, the spring blossom festival marking the worship of the Sal tree and tribal New Year, is celebrated in which state?",
+    "options": [
+      "Assam",
+      "Gujarat",
+      "Jharkhand",
+      "Mizoram"
+    ],
+    "correctIndex": 2,
+    "explanation": "Celebrated by Oraon, Munda, and Ho tribes of Jharkhand, Sarhul heralds the beginning of the agricultural year."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Paika, a dynamic martial dance performed with swords and shields honoring historical peasant militia, originates from which eastern state?",
+    "options": [
+      "Odisha",
+      "Tripura",
+      "Mizoram",
+      "Assam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Paika Akhada traces to the legendary Paika warrior militia of Odisha, known notably for the 1817 Paika Rebellion."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Ghumura, a dramatic war-drum dance linked to ancient battlefield rituals, is native to the Kalahandi region of which state?",
+    "options": [
+      "West Bengal",
+      "Jharkhand",
+      "Telangana",
+      "Odisha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dancers strap pitcher-shaped clay ghumura drums across their chests and enact spirited martial patterns in western Odisha."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Dhimsa, a communal circle dance welcoming guests and celebrating spring, is a signature tribal dance of the Araku Valley in which state?",
+    "options": [
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Assam",
+      "Karnataka"
+    ],
+    "correctIndex": 1,
+    "explanation": "Performed by the Porja and Valmiki tribes of the Eastern Ghats, Dhimsa comprises eight distinct rhythmic variations."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Gussadi, where men wear tall peacock-feather crowns and paint ash across their bodies, is performed by the Raj Gond tribe of which state?",
+    "options": [
+      "Odisha",
+      "Telangana",
+      "Bihar",
+      "Rajasthan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Padma Shri awardee Kanaka Raju played a historic role in preserving Telangana’s Gussadi dance tradition."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Veeragase, a fierce narrative dance performed during Dasara depicting the mythological tale of Veerabhadra, belongs to which state?",
+    "options": [
+      "Andhra Pradesh",
+      "Kerala",
+      "Tamil Nadu",
+      "Karnataka"
+    ],
+    "correctIndex": 3,
+    "explanation": "Performers wielding swords and wearing rudraksha garlands dance briskly to the thunderous beat of karadi and chammal drums in Karnataka."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Kamsale, combining rhythmic swinging of brass cymbals with devotional singing to Lord Male Mahadeshwara, is native to which state?",
+    "options": [
+      "Goa",
+      "Karnataka",
+      "Tamil Nadu",
+      "Maharashtra"
+    ],
+    "correctIndex": 1,
+    "explanation": "Named after the bronze kamsale cymbals played by devotees in the Mysuru-Chamarajanagar belt, it merges acrobatics and devotion."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Poikkal Kuthirai Aattam, meaning \"dummy horse dance\", uses hollow papier-mâché horse frames and wooden stilts in which state?",
+    "options": [
+      "Tamil Nadu",
+      "Odisha",
+      "Gujarat",
+      "Rajasthan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike Rajasthan’s Kachchhi Ghodi, Poikkal Kuthirai performers walk atop strapped wooden stilts to produce sharp rhythmic clacks."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Oyilattam, literally the \"dance of grace\", where dancers stand in rows waving colorful handkerchiefs, is traditionally performed in which state?",
+    "options": [
+      "Kerala",
+      "Tamil Nadu",
+      "Telangana",
+      "Karnataka"
+    ],
+    "correctIndex": 1,
+    "explanation": "Originally performed by men in southern Tamil Nadu, Oyilattam narrates stories from the Ramayana and Murugan legends."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Tippani, performed by women rhythmically pounding lime-flooring with wooden mallets fitted with brass rings, originates from which region of Gujarat?",
+    "options": [
+      "Saurashtra (Chorwad)",
+      "Dang",
+      "Banaskantha",
+      "Kutch"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tippani evolved directly from a communal labor song used by women to compact earthen roofs and floors before the monsoon."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Siddi Dhamal, featuring high leaps and drumbeats that reflect East African ancestral roots, is performed by the Siddi community primarily in which state?",
+    "options": [
+      "Gujarat",
+      "Odisha",
+      "Assam",
+      "Kerala"
+    ],
+    "correctIndex": 0,
+    "explanation": "Descendants of Bantu peoples from East Africa, the Siddis of Gir (Gujarat) perform Dhamal with coconut-shaking and acrobatic movements."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Dhangari Gaja is a pastoral folk dance performed by shepherd communities honoring Lord Biruba in which Indian state?",
+    "options": [
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Gujarat"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dhangar shepherds of Solapur wear dhotis, turbans, and colorful sashes while dancing to large dhol drums."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Powada, a spirited Marathi ballad tradition recounting heroic deeds of Chhatrapati Shivaji Maharaj, dates back prominently to which century?",
+    "options": [
+      "19th century",
+      "12th century",
+      "17th century",
+      "10th century"
+    ],
+    "correctIndex": 2,
+    "explanation": "Agindas composed the earliest surviving Powada in 1659 celebrating Shivaji Maharaj’s encounter with Afzal Khan."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Mardani Khel, a nimble armed martial art emphasizing curved swords and the flexible steel whip-blade (pata), belongs to which state?",
+    "options": [
+      "Maharashtra",
+      "Karnataka",
+      "Punjab",
+      "Rajasthan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rooted in the Sahyadri hills, Mardani Khel was honed by Maratha warriors including Chhatrapati Shivaji Maharaj and Rani Lakshmibai."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Gambhira, a masked folk dance-drama blending devotion to Shiva with sharp social satire, originates from the Malda district of which state?",
+    "options": [
+      "West Bengal",
+      "Odisha",
+      "Bihar",
+      "Assam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gambhira performers don carved wooden masks and sing topical verses highlighting community grievances during Chaitra Sankranti."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Raibenshe, a vigorous martial folk dance featuring gymnastic flips and bamboo staves, is traditional to which Indian state?",
+    "options": [
+      "Bihar",
+      "Jharkhand",
+      "West Bengal",
+      "Tripura"
+    ],
+    "correctIndex": 2,
+    "explanation": "Historically practiced by the Bauri and Bagdi warrior communities of Bengal, Raibenshe incorporates pyramid formations and fire stunts."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Bardo Chham, a masked folk dance depicting twelve mythical evil forces defeated by good, is performed by the Sherdukpen tribe of which state?",
+    "options": [
+      "Mizoram",
+      "Sikkim",
+      "Arunachal Pradesh",
+      "Nagaland"
+    ],
+    "correctIndex": 2,
+    "explanation": "Performed in the West Kameng district of Arunachal Pradesh, Bardo Chham uses colorful masks symbolizing the twelve months of the lunar year."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Ponung, performed exclusively by women in a circle led by a Miri (priest-singer) shaking a sword-like yoksha, belongs to which tribe of Arunachal Pradesh?",
+    "options": [
+      "Monpa",
+      "Apatani",
+      "Nyishi",
+      "Adi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ponung is performed ahead of the Solung harvest festival by the Adi tribe to invoke prosperity for crops."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Padayani, a spectacular nocturnal ritual dance featuring giant painted masks (kolams) made from areca-nut spathes, is performed in Kali temples of which state?",
+    "options": [
+      "Karnataka",
+      "Andhra Pradesh",
+      "Kerala",
+      "Tamil Nadu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Centered in central Travancore (Pathanamthitta district), Padayani translates to \"rows of warriors\" offered to Goddess Bhadrakali."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Margamkali, a historic circular group dance performed around a brass lamp (nilavilakku) recounting the mission of St. Thomas, belongs to which community?",
+    "options": [
+      "Syrian Christians of Kerala",
+      "Anglo-Indians of Kolkata",
+      "Goan Catholics",
+      "Bene Israel of Maharashtra"
+    ],
+    "correctIndex": 0,
+    "explanation": "Margamkali literally means \"dance of the way\" and blends ancient Kalaripayattu-like grace with Christian devotional lyrics."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Pari-Khanda, a martial dance using shield and sword that directly shaped the footwork of Seraikela Chhau, originated in which state?",
+    "options": [
+      "Odisha",
+      "Assam",
+      "West Bengal",
+      "Bihar (historically Magadha/Jharkhand)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Created by Rajput warriors of the region, Pari-Khanda (\"shield and sword\") supplied the foundational athletic stances of Chhau."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Sqay, an indigenous armed martial art using a single curved sword and round leather shield, originates from which Indian region?",
+    "options": [
+      "Kashmir",
+      "Nagaland",
+      "Ladakh",
+      "Manipur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sqay combines rhythmic footwork with sword forms (khawankay) and sparring, rooted in the historical military heritage of Kashmir."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Huyen Langlon, the traditional martial heritage encompassing the armed Thang-Ta and unarmed Sarit Sarak, belongs to which state?",
+    "options": [
+      "Nagaland",
+      "Manipur",
+      "Mizoram",
+      "Meghalaya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Huyen Langlon (\"knowledge of war\") preserves Meitei sword-spear choreography alongside unarmed grappling techniques."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Agni Nritya (Fire Dance), in which male performers leap barefoot onto glowing embers shouting \"Fateh! Fateh!\", is practiced by which Rajasthani sect?",
+    "options": [
+      "Bishnois",
+      "Ramsnehis",
+      "Jasnathi Siddhas",
+      "Dadupanthis"
+    ],
+    "correctIndex": 2,
+    "explanation": "Originating in Katariasar village of Bikaner, followers of Guru Jasnath perform this trance-like fire dance during winter nights."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Gawri (Gavari), a 40-day-long masked ritual dance-drama honoring Shiva and Parvati during the monsoon, is performed by which tribe of Rajasthan?",
+    "options": [
+      "Meena",
+      "Sahariya",
+      "Garasia",
+      "Bhil"
+    ],
+    "correctIndex": 3,
+    "explanation": "Performed exclusively by men of the Mewar Bhil community after Raksha Bandhan, Gawri is among the longest-running folk dramas in India."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Sua Nacha (Parrot Dance), in which women circle a clay parrot symbolizing Gauri while singing plaintive folk lyrics, belongs to which state?",
+    "options": [
+      "Chhattisgarh",
+      "Madhya Pradesh",
+      "Odisha",
+      "Jharkhand"
+    ],
+    "correctIndex": 0,
+    "explanation": "Performed by Gond women after Diwali, Sua Nacha uses rhythmic handclapping instead of drums or string instruments."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Thabal Chongba (\"dancing in the moonlight\"), where boys and girls hold hands in a winding chain during Yaoshang, is a festival dance of which state?",
+    "options": [
+      "Tripura",
+      "Nagaland",
+      "Meghalaya",
+      "Manipur"
+    ],
+    "correctIndex": 3,
+    "explanation": "Celebrated for five days during the Manipuri spring festival Yaoshang (coinciding with Holi), Thabal Chongba bridges ritual and romance."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Ranapa, a martial stilt dance originating in the Ganjam district of Odisha, combines balancing on bamboo poles with dramatic depictions of which deity’s childhood sports?",
+    "options": [
+      "Lord Kartikeya",
+      "Lord Jagannath",
+      "Lord Krishna",
+      "Lord Hanuman"
+    ],
+    "correctIndex": 2,
+    "explanation": "Popular in Ganjam district, Ranapa (\"wooden legs\") showcases brisk steps, turns, and mock battles atop elevated wooden stilts."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Baagh Naach (Tiger Dance), where men paint their bodies in yellow and black stripes to imitate tigers, is famously performed in Berhampur in which state?",
+    "options": [
+      "Kerala",
+      "Assam",
+      "Odisha",
+      "West Bengal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Performed during Chaitra month by the Bauri community of Ganjam, Odisha, Baagh Naach resembles Kerala’s Pulikali."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Langvir Nritya, an acrobatic folk dance where a male dancer balances atop a tall swaying bamboo pole while rotating on his stomach, belongs to which state?",
+    "options": [
+      "Himachal Pradesh",
+      "Uttarakhand",
+      "Tripura",
+      "Jharkhand"
+    ],
+    "correctIndex": 1,
+    "explanation": "Practiced in the Tehri Garhwal region of Uttarakhand, Langvir Nritya requires exceptional balance to music from dhol and damama drums."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Bidesia, a poignant Bhojpuri folk drama-dance exploring the sorrow of migrant laborers leaving home for Kolkata, was created by which famous playwright?",
+    "options": [
+      "Mahendra Misir",
+      "Bhikhari Thakur",
+      "Phanishwar Nath Renu",
+      "Vidyapati"
+    ],
+    "correctIndex": 1,
+    "explanation": "Celebrated as the \"Shakespeare of Bhojpuri\", Bhikhari Thakur transformed social realities of migration and caste into iconic folk theatre."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Ustad Ali Akbar Khan, founder of the Ali Akbar College of Music, was a world-renowned maestro of which instrument?",
+    "options": [
+      "Santoor",
+      "Sarod",
+      "Sarangi",
+      "Sitar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Son of Ustad Allauddin Khan of the Maihar Gharana, Ali Akbar Khan popularized the sarod worldwide and won a MacArthur Fellowship."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Who was known as the \"Queen of Ghazal\" and earned the title Mallika-e-Ghazal for her unforgettable rendition of classical thumri, dadra, and ghazals?",
+    "options": [
+      "Begum Akhtar",
+      "Rasoolan Bai",
+      "Girija Devi",
+      "Siddheshwari Devi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Akhtari Bai Faizabadi (Begum Akhtar) transformed ghazal and thumri singing with deeply expressive phrasing and emotional nuance."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Pandit Jasraj, celebrated for his powerful voice and founding the concept of Jasrangi jugalbandi, belonged to which Hindustani gharana?",
+    "options": [
+      "Gwalior Gharana",
+      "Kirana Gharana",
+      "Patiala Gharana",
+      "Mewati Gharana"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pandit Jasraj (1930–2020) gave global recognition to the Mewati Gharana; an asteroid (300128 Panditjasraj) is even named after him."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which legendary sitar maestro of the Etawah (Imdadkhani) Gharana introduced the luminous gayaki ang (vocal-style) phrasing to the sitar?",
+    "options": [
+      "Pandit Ravi Shankar",
+      "Pandit Nikhil Banerjee",
+      "Ustad Rais Khan",
+      "Ustad Vilayat Khan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ustad Vilayat Khan pioneered the singing-style sitar, altering the tuning and string setup to mirror the nuances of the human voice."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Who was the iconic Carnatic vocalist and composer who held the unique distinction of inventing new ragas like Mahati and performing across vocal, violin, and viola?",
+    "options": [
+      "Semmangudi Srinivasa Iyer",
+      "Dr. M. Balamuralikrishna",
+      "Madurai Mani Iyer",
+      "Ariyakudi Ramanuja Iyengar"
+    ],
+    "correctIndex": 1,
+    "explanation": "A child prodigy from Andhra Pradesh, Balamuralikrishna mastered all 72 Melakarta ragas and created several original scales."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Girija Devi, widely revered as the \"Queen of Thumri\" and affectionately called Appa Ji, belonged to which Hindustani gharana?",
+    "options": [
+      "Jaipur-Atrauli Gharana",
+      "Agra Gharana",
+      "Kirana Gharana",
+      "Banaras Gharana"
+    ],
+    "correctIndex": 3,
+    "explanation": "Honored with the Padma Vibhushan, Girija Devi elevated Purab Ang thumri, dadra, kajri, and chaiti on the classical concert stage."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which celebrated Indian violinist introduced the Carnatic violin to international fusion orchestras alongside Yehudi Menuhin and Stéphane Grappelli?",
+    "options": [
+      "Dr. L. Subramaniam",
+      "Mysore T. Chowdiah",
+      "M. S. Gopalakrishnan",
+      "Dr. N. Rajam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dr. L. Subramaniam pioneered global classical fusion through works like Fantasy on Vedic Chants and founded the Lakshminarayana Global Music Festival."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which beloved Carnatic vocalist is fondly remembered for her patriotic singing during the freedom struggle and being the first woman to win the Sangita Kalanidhi?",
+    "options": [
+      "N. C. Vasanthakokilam",
+      "D. K. Pattammal",
+      "M. S. Subbulakshmi",
+      "M. L. Vasanthakumari"
+    ],
+    "correctIndex": 2,
+    "explanation": "M. S. Subbulakshmi became the first female Sangita Kalanidhi recipient in 1968 and also addressed the UN General Assembly in 1966."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which iconic Sufi-inspired devotional music genre is traditionally performed at dargahs of Chishti saints with rhythmic handclapping and harmonium?",
+    "options": [
+      "Dhrupad",
+      "Ghazal",
+      "Qawwali",
+      "Tappa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Qawwali evolved in 13th-century India around Nizamuddin Auliya’s shrine and builds ecstatic devotional tempo through call-and-response."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "What is the poetic musical tradition developed by Rabindranath Tagore combining Hindustani ragas, Baul folk tunes, and Western harmonies called?",
+    "options": [
+      "Borgeet",
+      "Rabindra Sangeet",
+      "Nazrul Geeti",
+      "Bhatiali"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tagore composed over 2,200 songs forming Rabindra Sangeet, including the national anthems of both India and Bangladesh."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Baul, inscribed by UNESCO as an Intangible Cultural Heritage tradition, is a mystic minstrel music form originating in which region?",
+    "options": [
+      "Kashmir",
+      "Bengal (West Bengal and Bangladesh)",
+      "Kerala",
+      "Punjab"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wandering Baul singers play the single-string ektara and dotara while celebrating inner divinity and universal humanism."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Who originally composed the famous 15th-century Gujarati devotional bhajan \"Vaishnava Jana To\", later immortalized by Mahatma Gandhi?",
+    "options": [
+      "Kabir",
+      "Narsinh Mehta",
+      "Mirabai",
+      "Surdas"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 15th-century Gujarati saint-poet Narsinh Mehta wrote \"Vaishnava Jana To\", which became Mahatma Gandhi’s favorite daily prayer."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which South Indian percussion virtuoso, known as the \"King of Mridangam\", won the first Sangita Kalanidhi ever awarded to a percussionist (1968)?",
+    "options": [
+      "Karaikudi Mani",
+      "Palghat Mani Iyer",
+      "Umayalpuram K. Sivaraman",
+      "T. V. Gopalakrishnan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Palghat Mani Iyer transformed the mridangam from mere accompaniment into an equal intellectual partner on the Carnatic stage."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Who composed the famous Telugu devotional keertanas dedicated to Lord Venkateswara of Tirumala, numbering over 32,000 compositions?",
+    "options": [
+      "Bhadrachala Ramadasu",
+      "Tyagaraja",
+      "Tallapaka Annamacharya",
+      "Purandara Dasa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Annamacharya (1408–1503) is hailed as the Pada-kavita Pitamaha (grandfather of song-writing) in Telugu literature and Carnatic music."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which semi-classical North Indian vocal genre centers on the romantic longing of Radha for Krishna and is traditionally sung in slower, expressive tempi?",
+    "options": [
+      "Tarana",
+      "Dhrupad",
+      "Thumri",
+      "Dhamar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thumri prioritizes bhava (emotional expression) over rigid structural grammar and flourished notably in the court of Nawab Wajid Ali Shah."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which maestro of the Maihar Gharana was acclaimed for inventing the surbahar’s solo modern prestige and was Ravi Shankar’s first wife?",
+    "options": [
+      "Kishori Amonkar",
+      "Sharan Rani",
+      "Annapurna Devi",
+      "Gangubai Hangal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Daughter of Ustad Allauddin Khan, Annapurna Devi was a deeply private surbahar genius who taught Hariprasad Chaurasia and Nikhil Banerjee."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Who is widely regarded as the pioneer who elevated the bansuri (bamboo flute) from folk herdsmen music to a full Hindustani classical concert instrument?",
+    "options": [
+      "Pannalal Ghosh",
+      "Rakesh Chaurasia",
+      "Hariprasad Chaurasia",
+      "Ronu Majumdar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pannalal Ghosh lengthened the bamboo flute with a seventh hole in the 1930s, unlocking deep bass octaves suited for serious ragas."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which classical vocalist of the Kirana Gharana, known for her commanding deep contralto voice, hailed from Dharwad in Karnataka?",
+    "options": [
+      "Hirabai Barodekar",
+      "Gangubai Hangal",
+      "Prabha Atre",
+      "Kishori Amonkar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gangubai Hangal (1913–2009) received the Padma Vibhushan and remained a towering exponent of the austere Kirana khayal tradition."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which iconic 19th-century Maharaja of Travancore composed over 400 songs spanning both Carnatic and Hindustani classical traditions in six languages?",
+    "options": [
+      "Marthanda Varma",
+      "Swathi Thirunal",
+      "Serfoji II",
+      "Kottayam Tampuran"
+    ],
+    "correctIndex": 1,
+    "explanation": "Swathi Thirunal Rama Varma patronized artists from across India in Thiruvananthapuram, creating timeless kritis, padams, and tillanas."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which three celebrated 20th-century female Carnatic vocalists were popularly called the \"Female Trinity of Carnatic Music\"?",
+    "options": [
+      "Sudha Ragunathan, Bombay Jayashri, and Aruna Sairam",
+      "Gangubai Hangal, Kishori Amonkar, and Hirabai Barodekar",
+      "Veena Dhanammal, Brinda, and Mukta",
+      "M. S. Subbulakshmi, D. K. Pattammal, and M. L. Vasanthakumari"
+    ],
+    "correctIndex": 3,
+    "explanation": "Together, MS, DKP, and MLV broke gender barriers in 20th-century Carnatic concerts, mastering complex pallavis and ragam-tanam-pallavi."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which legendary Hindustani khayal singer rejected strict gharana boundaries and became celebrated for singing Kabir nirgun bhajans alongside invented ragas?",
+    "options": [
+      "Pandit Bhimsen Joshi",
+      "Mallikarjun Mansur",
+      "Ustad Amir Khan",
+      "Kumar Gandharva"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shivaputra Siddharamayya Komkalimath (Kumar Gandharva) synthesized Malwa folk traditions with profound philosophical khayal singing."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which master founded the Indore Gharana of Hindustani vocal music, renowned for its slow-tempo (ati-vilambit), meditative merukhand alap?",
+    "options": [
+      "Ustad Abdul Karim Khan",
+      "Ustad Faiyaz Khan",
+      "Ustad Amir Khan",
+      "Ustad Bade Ghulam Ali Khan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ustad Amir Khan’s dignified, unhurried khayal style shaped generations of North Indian vocalists and film composers."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "In the traditional Dagar Bani lineage of Dhrupad, what is the unaccompanied rhythmic-melodic opening section before the pakhawaj joins?",
+    "options": [
+      "Sargam",
+      "Bandish",
+      "Taan",
+      "Alap-Jod-Jhala"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dhrupad unfolds through a prolonged unmetered Alap, followed by pulsing Jod and rapid Jhala before the composition begins."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which vocalist of the Agra Gharana was nicknamed \"Aftab-e-Mausiqi\" (Sun of Music) for his commanding nom-tom alap and majestic khayal?",
+    "options": [
+      "Ustad Nissar Hussain Khan",
+      "Ustad Vilayat Hussain Khan",
+      "Ustad Nasir Aminuddin Dagar",
+      "Ustad Faiyaz Khan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Serving in the Baroda royal court, Faiyaz Khan bridged the austere elegance of Dhrupad with theatrical khayal improvisation."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Who was the pioneering female artist hailed as \"Sarod Rani\", becoming the first prominent woman to master the sarod on the concert stage?",
+    "options": [
+      "Annapurna Devi",
+      "Sharan Rani",
+      "Rajeev Taranath",
+      "Zarin Daruwala"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sharan Rani Backliwal trained under Allauddin Khan and Ali Akbar Khan and donated her priceless instrument collection to the National Museum."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which Karnataka-born maestro of the Jaipur-Atrauli Gharana was famed for mastering dozens of rare compound ragas (aprachalit ragas) like Gaud Malhar and Bihagda?",
+    "options": [
+      "Mallikarjun Mansur",
+      "Kumar Gandharva",
+      "Bhimsen Joshi",
+      "Basavraj Rajguru"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mallikarjun Mansur blended fierce rhythmic command with spiritual simplicity, earning the Padma Vibhushan in 1992."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which semi-classical vocal genre of Uttar Pradesh uses rapid, rhythmic syllabic syllables such as \"ta, na, de, re, dim\" instead of poetic lyrics?",
+    "options": [
+      "Tarana",
+      "Kajri",
+      "Dadra",
+      "Hori"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tarana closely parallels the Carnatic Tillana and uses mnemonic syllables to demonstrate dazzling speed and tonal precision."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which celebrated Mysore violinist introduced the seven-stringed violin in Carnatic classical music to boost resonance before modern microphones?",
+    "options": [
+      "M. S. Gopalakrishnan",
+      "T. N. Krishnan",
+      "Mysore T. Chowdiah",
+      "Lalgudi Jayaraman"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chowdiah added three sympathetic/doubled lower strings to overcome weak volume before electronic microphones became widespread."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Who composed the legendary Pancharatna Kritis (\"Five Gems\"), regarded as pinnacles of Carnatic musical structure and devotion to Lord Rama?",
+    "options": [
+      "Syama Sastri",
+      "Tyagaraja",
+      "Muthuswami Dikshitar",
+      "Swathi Thirunal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sung together annually at the Tyagaraja Aradhana in Thiruvaiyaru, the five kritis showcase Nata, Gaula, Arabhi, Varali, and Sri ragas."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which Tamil devotional music heritage consists of ancient hymns sung in Shiva temples by the Nayanar saints (Appar, Sambandar, and Sundarar)?",
+    "options": [
+      "Abhang",
+      "Tevaram",
+      "Divya Prabandham",
+      "Tiruppugazh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tevaram forms the first seven volumes of the Tirumurai and preserves ancient Tamil Pann (proto-raga) melodies."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "What is the distinctive ritual singing style performed on the steps (sopan) of Kerala temples accompanied by the hourglass drum idakka?",
+    "options": [
+      "Sopana Sangeetham",
+      "Kirtan",
+      "Panchavadyam",
+      "Ghatam Melam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sopana Sangeetham features austere, slow devotional renderings of Jayadeva’s Geet Govinda outside temple sanctums."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which Rajasthani hereditary musician communities from the Thar Desert are world-famous for singing folk ballads with the kamaycha and khartal?",
+    "options": [
+      "Baul and Bhat",
+      "Dhadhi and Mirasi",
+      "Kalbelia and Bhopa",
+      "Manganiyar and Langa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Langas typically play the sindhi sarangi, while Manganiyars specialize in the bowed kamaycha and wooden khartal clappers."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which devotional Marathi poetic-musical form was popularized by Varkari saints like Tukaram, Namdev, and Jnaneshwar?",
+    "options": [
+      "Powada",
+      "Lavani",
+      "Abhang",
+      "Borgeet"
+    ],
+    "correctIndex": 2,
+    "explanation": "Abhangs (\"unbroken hymns\") praise Lord Vitthala of Pandharpur and remain central to both folk bhajans and classical finales."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "What are the traditional seasonal semi-classical songs of Banaras sung during the rainy monsoon months and the spring season respectively?",
+    "options": [
+      "Maand and Bhatiali",
+      "Sohar and Alha",
+      "Tappa and Ghazal",
+      "Kajri and Chaiti"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kajri celebrates dark monsoon clouds and longing, whereas Chaiti captures the warmth and romance of Chaitra (spring)."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Who was the revered architect of the modern Carnatic kutcheri (concert) format, balancing heavy ragas with lighter tukkadas and rhythmic solos?",
+    "options": [
+      "Maharajapuram Viswanatha Iyer",
+      "Musiri Subramania Iyer",
+      "Chembai Vaidyanatha Bhagavatar",
+      "Ariyakudi Ramanuja Iyengar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ariyakudi created the enduring concert blueprint still followed on Chennai’s December Margazhi sabha stages today."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which Carnatic musician achieved global renown as the first artist to adapt the Western alto saxophone thoroughly to Carnatic classical ragas?",
+    "options": [
+      "U. Srinivas",
+      "Vishwa Mohan Bhatt",
+      "E. M. Subramaniam",
+      "Kadri Gopalnath"
+    ],
+    "correctIndex": 3,
+    "explanation": "Padma Shri awardee Kadri Gopalnath painstakingly modified the saxophone’s fingering and reeds to execute delicate gamakas."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which tabla gharana is especially celebrated for producing crisp, resonant open-hand strokes, solo compositions, and accompaniment to Kathak?",
+    "options": [
+      "Farrukhabad Gharana",
+      "Ajrara Gharana",
+      "Delhi Gharana",
+      "Banaras Gharana"
+    ],
+    "correctIndex": 3,
+    "explanation": "Founded by Pandit Ram Sahai, the Banaras Gharana gave legends such as Kishan Maharaj, Gudai Maharaj, and Anokhelal Mishra."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which pair of court bards were patronized by Guru Hargobind to pioneer the Dhadhi martial singing tradition at the Akal Takht?",
+    "options": [
+      "Bhai Lehna and Bhai Gurdas",
+      "Abdulla and Natha",
+      "Bhai Mardana and Bhai Bala",
+      "Baba Farid and Bulleh Shah"
+    ],
+    "correctIndex": 1,
+    "explanation": "Court bards Abdulla and Natha sang heroic ballads (vars) using small hourglass dhadd drums and sarangi at the Akal Takht."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which foundational 18th-century vocalist founded the Gwalior Gharana alongside Nathan Pir Baksh and shaped khayal into its current multi-tempo form?",
+    "options": [
+      "Alladiya Khan",
+      "Bande Ali Khan",
+      "Chhajju Khan",
+      "Haddu, Hassu, and Natthu Khan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Descendants of Nathan Pir Baksh, the brothers Haddu and Hassu Khan codified Gwalior’s bold, straightforward khayal repertoire."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Who pioneered the \"gayaki ang\" style on the Hindustani violin, adapting vocal khayal nuances with training from Pandit Omkarnath Thakur?",
+    "options": [
+      "Dr. N. Rajam",
+      "Kala Ramnath",
+      "V. G. Jog",
+      "Gajananrao Joshi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dr. N. Rajam’s sweet, singing-style bowing brought unprecedented vocal expressiveness to the North Indian classical violin."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which 19th-century vocalist founded the Bhendi Bazar Gharana in Mumbai, famous for long unbroken breath-control phrasing and merukhand patterns?",
+    "options": [
+      "Alladiya Khan",
+      "Inayat Hussain Khan",
+      "Abdul Karim Khan and Abdul Wahid Khan",
+      "Chhajju Khan, Nazir Khan, and Khadim Hussain Khan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Originating from Moradabad singers who settled in Mumbai’s Bhendi Bazar, this gharana inspired Aman Ali Khan and Lata Mangeshkar."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Who founded the Jaipur-Atrauli Gharana, famed for intricate, undulating rhythmic designs and rare complex ragas (jod ragas)?",
+    "options": [
+      "Ustad Faiyaz Khan",
+      "Ustad Rahmat Khan",
+      "Ustad Alladiya Khan",
+      "Ustad Amir Khan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Alladiya Khan combined mastery of Dhrupad with complex rhythmic khayal, mentoring Kesarbai Kerkar and Mogubai Kurdikar."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which iconic female vocalist of the Jaipur-Atrauli Gharana had her recording of Raga Bhairavi included aboard NASA’s Voyager Golden Record in 1977?",
+    "options": [
+      "Kesarbai Kerkar",
+      "M. S. Subbulakshmi",
+      "Mogubai Kurdikar",
+      "Kishori Amonkar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ethnomusicologist Robert E. Brown chose Kesarbai Kerkar’s \"Jaat Kahan Ho\" in Raga Bhairavi to represent Indian classical music to the cosmos."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which famous folk singing tradition of Bengal is sung by boatmen drifting downstream using long, sustained notes?",
+    "options": [
+      "Bhatiali",
+      "Sari",
+      "Bhawaiya",
+      "Baul"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bhatiali (from bhati, meaning downstream) uses long, high-pitched sustained notes echoing across the vast rivers of Bengal."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which 15th-century Tamil saint-poet composed over 16,000 dazzling rhythmic hymns in praise of Lord Murugan known collectively as Tiruppugazh?",
+    "options": [
+      "Arunagirinathar",
+      "Oothukkadu Venkata Kavi",
+      "Papanasam Sivan",
+      "Gopalakrishna Bharati"
+    ],
+    "correctIndex": 0,
+    "explanation": "Arunagirinathar’s Tiruppugazh (\"Divine Praise\") displays astonishing metric innovation using intricate chandam rhythm patterns."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which founding figure of the Rampur-Sahaswan Gharana was a direct descendant of Tansen’s lineage and later taught Ustad Mushtaq Hussain Khan?",
+    "options": [
+      "Ustad Abdul Karim Khan",
+      "Ustad Amir Khan",
+      "Ustad Chand Khan",
+      "Ustad Inayat Hussain Khan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Inayat Hussain Khan synthesized the Gwalior style with fast-moving sapat taans and rare compositions in Rampur and Sahaswan."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which famous Hindustani vocal genre, historically composed around the festival of Holi in the 14-beat Dhamar tala, depicts Krishna’s color-play?",
+    "options": [
+      "Tarana",
+      "Tappa",
+      "Dadra",
+      "Dhamar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Older and slightly lighter than strict Dhrupad, Dhamar pairs vibrant rhythmic play (layakari) with celebratory Braj Holi lyrics."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "In Carnatic music, which scholarly composition by Muthuswami Dikshitar celebrates deities with dense Sanskrit allusions and astrology references?",
+    "options": [
+      "Pancharatna Kritis",
+      "Kamalamba Navavarna",
+      "Nava Ratna Malika",
+      "Navagraha Kritis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dikshitar’s Navagraha Kritis honor the seven classical planets plus Rahu and Ketu using Suladi Sapta Talas."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which celebrated Hindustani maestro of the Delhi tabla gharana is known as the \"Father of the Tabla\" for pioneering the modern two-hand technique?",
+    "options": [
+      "Ustad Siddhar Khan",
+      "Ram Sahai",
+      "Ustad Ahmad Jan Thirakwa",
+      "Ustad Alla Rakha"
+    ],
+    "correctIndex": 0,
+    "explanation": "An 18th-century court musician of Delhi, Siddhar Khan codified the Delhi baj style emphasizing delicate finger strokes on the dayan edge."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which traditional Kashmiri narrative singing form delivers biting social and political satire accompanied by a single-string instrument or simple rhythm?",
+    "options": [
+      "Chakri",
+      "Ladishah",
+      "Rouf",
+      "Wanawun"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ladishah ballad singers wander village to village delivering sharp, humorous rhymed commentary on current events and daily hardships."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "In the traditional Indian classification of musical instruments, what are string instruments (like sitar, sarod, and violin) called?",
+    "options": [
+      "Avanaddha Vadya",
+      "Tata Vadya",
+      "Ghana Vadya",
+      "Sushira Vadya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tata Vadya refers to chordophones (plucked or bowed string instruments), while Avanaddha covers drums and Ghana covers solid percussion."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "In Hindustani classical music, how many basic notes (swaras) exist within a single octave (saptak)?",
+    "options": [
+      "Twenty-two",
+      "Twelve",
+      "Seven",
+      "Five"
+    ],
+    "correctIndex": 2,
+    "explanation": "The seven swaras are Shadja (Sa), Rishabha (Ri), Gandhara (Ga), Madhyama (Ma), Panchama (Pa), Dhaivata (Dha), and Nishada (Ni)."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which South Indian double-headed wooden drum serves as the principal rhythmic accompaniment in Carnatic classical concerts?",
+    "options": [
+      "Tabla",
+      "Mridangam",
+      "Dholak",
+      "Pakhawaj"
+    ],
+    "correctIndex": 1,
+    "explanation": "Carved from jackfruit wood with leather heads weighted by rice-iron paste, the mridangam anchors Carnatic percussion."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which large double-reed wind instrument is traditionally regarded as the auspicious temple instrument of South India, often paired with the Tavil?",
+    "options": [
+      "Shehnai",
+      "Bansuri",
+      "Nadaswaram",
+      "Pungi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Among the loudest non-brass acoustic instruments in the world, the Nadaswaram plays at South Indian weddings and temple rituals."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "How many total beats (matras) make up Teentaal, the most widely played rhythmic cycle in Hindustani classical music?",
+    "options": [
+      "12",
+      "10",
+      "16",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "Teentaal consists of 16 beats divided evenly into four sections (vibhags) of 4 beats each, with three claps (tali) and one wave (khali)."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which ancient Vedic text is revered as the foundational origin of Indian classical music and melodic chanting?",
+    "options": [
+      "Yajur Veda",
+      "Atharva Veda",
+      "Sama Veda",
+      "Rig Veda"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Sama Veda arranges Rigvedic hymns into sung melodies (saman), laying the earliest bedrock for India’s musical scales."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "What is the drone instrument with four or more long open strings that continuously provides the tonic pitch (Sa) behind classical concerts?",
+    "options": [
+      "Swarmandal",
+      "Tanpura (Tambura)",
+      "Dilruba",
+      "Sitar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Plucked slowly throughout a recital, the tanpura creates the harmonic bed of Sa-Pa (or Sa-Ma) vital for tuning Indian ragas."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which solid percussion instrument category (Ghana Vadya) includes instruments like manjira, khartal, and ghatam?",
+    "options": [
+      "Wind instruments",
+      "Bowed string instruments",
+      "Idiophones (non-membranous solid percussion)",
+      "Skin-covered drums"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ghana Vadyas produce sound through the vibration of their entire solid body without requiring taut strings or stretched animal hides."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "What is the small folk instrument played by Baul minstrels of Bengal, consisting of a single plucked string attached to a gourd or wooden resonator?",
+    "options": [
+      "Sarangi",
+      "Ravanahatha",
+      "Ektara",
+      "Santoor"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ektara literally means \"one string\" and provides rhythmic drone accompaniment for wandering mystic singers."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "In Indian music, what are the ascending and descending sequences of notes in a raga called?",
+    "options": [
+      "Vadi and Samvadi",
+      "Alap and Taal",
+      "Arohana and Avarohana",
+      "Sam and Khali"
+    ],
+    "correctIndex": 2,
+    "explanation": "Arohana traces the rising melodic path from lower Sa to upper Sa, while Avarohana traces the descending path back down."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which melodic percussion instrument consists of a semicircle of graduated ceramic or metal bowls filled with varying levels of water to tune pitch?",
+    "options": [
+      "Jal Tarang",
+      "Ghatam",
+      "Morsing",
+      "Kashtha Tarang"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jal Tarang consists of graduated ceramic or bronze bowls filled with varying water levels to tune individual raga swaras."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which traditional curved metal jaw harp (mouth harp) produces resonant rhythmic syllables in Carnatic classical percussion ensembles?",
+    "options": [
+      "Kanjira",
+      "Tavil",
+      "Morsing",
+      "Edakka"
+    ],
+    "correctIndex": 2,
+    "explanation": "Held against the teeth and plucked by a finger, the Morsing creates rich resonant rhythmic syllables in Carnatic percussion ensembles."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which legendary musicologist codified the 10-Thaat classification system still used across North Indian Hindustani classical music?",
+    "options": [
+      "Vishnu Narayan Bhatkhande",
+      "Sarngadeva",
+      "Vishnu Digambar Paluskar",
+      "Venkatamakhin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bhatkhande organized Hindustani ragas into 10 parent scales (Thaats) and published the landmark Kramik Pustak Malika series."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "What is the first beat (beat 1) of any Indian rhythmic cycle (tala), where musicians and audience traditionally reunite after improvisation, called?",
+    "options": [
+      "Tali",
+      "Khali",
+      "Sam",
+      "Vibhag"
+    ],
+    "correctIndex": 2,
+    "explanation": "Marked with an \"X\" in Bhatkhande notation, the Sam carries peak rhythmic resolution and energy."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which traditional bowed string instrument of Rajasthan features a half-coconut shell resonator wrapped in parchment and is linked to folk epics?",
+    "options": [
+      "Ravanahatha",
+      "Esraj",
+      "Surbahar",
+      "Rudra Veena"
+    ],
+    "correctIndex": 0,
+    "explanation": "Played by Bhopa storytellers in Rajasthan to narrate Pabuji Ki Phad, the Ravanahatha is considered an ancient ancestor of the violin."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "easy",
+    "questionText": "Which iconic plucked lute of the Saraswati temple iconography rests diagonally across the player’s body with two large gourd resonators?",
+    "options": [
+      "Vichitra Veena",
+      "Saraswati Veena",
+      "Dotara",
+      "Sursingar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Native to South India, the Saraswati Veena features 24 fixed brass frets set in beeswax and four main playing strings."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "How many total microtones (shrutis) are classically recognized within one octave in Indian musicological theory?",
+    "options": [
+      "12",
+      "22",
+      "32",
+      "16"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ancient Indian treatises from Bharata onwards divide the octave into 22 nuanced microtonal intervals called shrutis."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "In Hindustani raga grammar, what is the most prominent, frequently emphasized \"king note\" of a raga called?",
+    "options": [
+      "Vadi",
+      "Samvadi",
+      "Vivadi",
+      "Anuvadi"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Vadi dominates a raga’s mood and determines its traditional performance time, supported by the secondary Samvadi (queen note)."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which popular Hindustani rhythmic cycle consists of 10 beats arranged in a 2-3-2-3 asymmetric pattern?",
+    "options": [
+      "Rupak",
+      "Keherwa",
+      "Ektaal",
+      "Jhaptaal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jhaptaal features 10 beats with claps on beats 1, 3, and 8 and a wave (khali) on beat 6."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which 7-beat Hindustani tala uniquely begins with a Khali (wave) on beat 1 instead of a Tali (clap)?",
+    "options": [
+      "Jhaptaal",
+      "Dadra Tala",
+      "Teentaal",
+      "Rupak Tala"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rupak Tala has a 3-2-2 structure starting softly with a wave on the Sam, followed by claps on beats 4 and 6."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "What is the traditional \"eight-part\" rhythmic cycle (Adi Tala), the most widely performed tala in Carnatic concerts, composed of?",
+    "options": [
+      "7 beats",
+      "6 beats",
+      "10 beats",
+      "8 beats (Chatusra Jati Triputa Tala)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adi Tala consists of one laghu (4 beats) and two drutams (2 beats each), creating a versatile 8-beat cycle."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which ancient heavy-toned bamboo-and-gourd stick zither is the primary solo instrument of the austere Dhrupad tradition?",
+    "options": [
+      "Rudra Veena (Been)",
+      "Mohan Veena",
+      "Sitar",
+      "Chitravina"
+    ],
+    "correctIndex": 0,
+    "explanation": "Played horizontally across the lap or over the shoulder, the deep resonant Rudra Veena features two huge tumba gourd resonators."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which Hindustani pentatonic raga (Audava-Audava) uses only Sa, Ri, Ga, Pa, and Dha and is traditionally sung in the early evening?",
+    "options": [
+      "Raga Bhairav",
+      "Raga Darbari",
+      "Raga Malkauns",
+      "Raga Bhupali"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bhupali shares the exact same notes as Carnatic Raga Mohanam and radiates calm, serene devotional beauty."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which nocturnal Hindustani raga, traditionally linked with healing and rain, was famously associated with Akbar’s court maestro Mian Tansen?",
+    "options": [
+      "Raga Desh",
+      "Raga Miyan ki Malhar",
+      "Raga Yaman",
+      "Raga Bageshri"
+    ],
+    "correctIndex": 1,
+    "explanation": "Legend says Tansen sang Miyan ki Malhar to summon torrential rains after Raga Deepak ignited lamps and scorched his body."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Who founded the famous Gandharva Mahavidyalaya in Lahore in 1901 to democratize classical music education beyond hereditary gharanas?",
+    "options": [
+      "Ravi Shankar",
+      "Ustad Allauddin Khan",
+      "Vishnu Digambar Paluskar",
+      "Vishnu Narayan Bhatkhande"
+    ],
+    "correctIndex": 2,
+    "explanation": "Paluskar also devised his own notation system and set the iconic patriotic hymn \"Vande Mataram\" to Raga Desh."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which short melodic signature phrase instantly identifies a specific raga to knowledgeable listeners?",
+    "options": [
+      "Meend",
+      "Pakad",
+      "Taan",
+      "Gamaka"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Pakad captures a raga’s characteristic twist of notes—distinguishing ragas that otherwise share identical parent scales."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "What is the graceful sliding glide between two notes, fundamental to both Hindustani vocal and sitar playing, called?",
+    "options": [
+      "Bol",
+      "Meend",
+      "Khatka",
+      "Murki"
+    ],
+    "correctIndex": 1,
+    "explanation": "Meend pulls the string or voice seamlessly across pitches, capturing the microtonal fluidity unique to Indian music."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which deep-toned double-headed barrel drum with adjustable wooden tuning blocks accompanies Dhrupad and Odissi dance?",
+    "options": [
+      "Chenda",
+      "Dhol",
+      "Tavil",
+      "Pakhawaj"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike the twin-piece tabla, the single-bodied Pakhawaj uses fresh wheat-dough paste on its bass head for booming resonance."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which unusual Manipuri folk bowed lute features a single hair-string attached to a coconut shell covered with animal hide?",
+    "options": [
+      "Gogona",
+      "Pepa",
+      "Pena",
+      "Kamaycha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pena is the sacred ancient fiddle of Manipur essential to Lai Haraoba rituals and ballad singing."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which tiny Assamese jaw-harp made from split bamboo or reed is an inseparable companion to Bihu spring folk celebrations?",
+    "options": [
+      "Pepa",
+      "Dhol",
+      "Khol",
+      "Gogona"
+    ],
+    "correctIndex": 3,
+    "explanation": "Played by women during Bohag Bihu, the Gogona produces vibrating overtones alongside the buffalo-horn wind instrument Pepa."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which small single-head frame drum fitted with a single pair of brass jingles (often lizard-skin) is indispensable in Carnatic percussion solo rounds (Tani Avartanam)?",
+    "options": [
+      "Ghatam",
+      "Kanjira",
+      "Edakka",
+      "Morsing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Musicians dampen the inner membrane slightly with water to modulate its deep bass pitch while playing lightning-fast rhythms."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which 16th-century musicological treatise authored by Sultan Ibrahim Adil Shah II of Bijapur compiled Dhrupad-style songs in Dakhani Urdu?",
+    "options": [
+      "Abhinavabharati",
+      "Ragatarangini",
+      "Kitab-i-Nauras",
+      "Brihaddeshi"
+    ],
+    "correctIndex": 2,
+    "explanation": "The cultured Adil Shahi ruler dedicated Kitab-i-Nauras (\"Book of Nine Rasas\") to Hindu deities including Saraswati alongside Islamic invocations."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "What is the 21-string unfretted concert slide lute of Carnatic music, historically known as Gottuvadhyam, called today?",
+    "options": [
+      "Vichitra Veena",
+      "Chitravina",
+      "Rudra Veena",
+      "Saraswati Veena"
+    ],
+    "correctIndex": 1,
+    "explanation": "Played with a cylindrical wooden or Teflon slide over open strings, the Chitravina was popularized globally by Ravikiran."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which grand early-night Hindustani raga belongs to Kalyan Thaat and uses Tivra (sharp) Ma as its defining note?",
+    "options": [
+      "Raga Asavari",
+      "Raga Yaman",
+      "Raga Kafi",
+      "Raga Bhairavi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Usually taught first to beginners of Hindustani music, Raga Yaman evokes serene devotion and auspicious beginnings."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "medium",
+    "questionText": "Which poignant early-morning or concluding concert raga traditionally ends almost every major Hindustani recital with devotional finality?",
+    "options": [
+      "Raga Bhairavi",
+      "Raga Marwa",
+      "Raga Todi",
+      "Raga Yaman"
+    ],
+    "correctIndex": 0,
+    "explanation": "Using komal (flat) Ri, Ga, Dha, and Ni, Bhairavi is considered the \"queen of ragas\" and admits all twelve swaras freely in light classical styles."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which mathematical coding scheme embeds the serial number of every raga inside the first two syllables of its name in the 72-Melakarta system?",
+    "options": [
+      "Shruti Darpan",
+      "Prastara",
+      "Katapayadi Sankhya",
+      "Suladi Sapta Tala"
+    ],
+    "correctIndex": 2,
+    "explanation": "In Venkatamakhin’s perfected Melakarta nomenclature, reversing the two numerical consonant values reveals the exact parent scale number (1–72)."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which early Sanskrit treatise by Dattila (c. 1st–4th century CE) summarizes ancient Gandharva music theory immediately after Bharata’s Natya Shastra?",
+    "options": [
+      "Dattilam",
+      "Sangeeta Ratnakara",
+      "Swaramelakalanidhi",
+      "Brihaddeshi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Comprising 244 compact verses, Dattilam meticulously catalogs ancient gramas, murchanas, and 18 jatis."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Who wrote the monumental 10th-century commentary Abhinavabharati, permanently shaping Indian philosophy of Rasa and aesthetics?",
+    "options": [
+      "Matanga",
+      "Sarngadeva",
+      "Nandikeshvara",
+      "Abhinavagupta"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kashmiri Shaiva philosopher Abhinavagupta analyzed Bharata’s Natya Shastra and firmly established Shanta as the ninth Rasa."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which 16th-century scholar of the Vijayanagara Empire wrote Swaramelakalanidhi, helping lay the groundwork for the modern Carnatic mela system?",
+    "options": [
+      "Govinda",
+      "Ramamatya",
+      "Purandara Dasa",
+      "Venkatamakhin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Commissioned by Vijayanagara regent Rama Raya around 1550, Ramamatya classified ragas under 20 janaka melas."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which 17th-century treatise by Ahobala was the first Indian text to define exact swara intervals by measuring divisions along a vibrating veena string?",
+    "options": [
+      "Raga Vibodha",
+      "Chaturdandi Prakashika",
+      "Sangita Parijata",
+      "Nagmat-e-Asafi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Written around 1665, Ahobala’s work accurately computed pitch ratios on the veena string mathematically."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which Persian treatise written in Patna in 1813 by Muhammad Reza rejected ancient grama-murchana theory and proposed the modern Bilawal shuddha scale?",
+    "options": [
+      "Ain-i-Akbari",
+      "Kitab-i-Nauras",
+      "Rag Darpan",
+      "Nagmat-e-Asafi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nagmat-e-Asafi marked a historic turning point by establishing Bilawal (roughly the Western major scale) as North India’s standard natural scale."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "In Hindustani raga theory, what are the \"Sandhi Prakash\" ragas performed precisely during dawn and dusk twilight transitions?",
+    "options": [
+      "Ragas performed only during monsoon",
+      "Ragas using strictly shuddha swaras",
+      "Ragas featuring komal Ri and komal Dha",
+      "Pentatonic ragas omitting Ma and Ni"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dawn/dusk twilight ragas (such as Bhairav, Purvi, and Marwa) pivot on flat Ri and flat Dha, transitioning between bright and flat Ga/Ni."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which ancient South Indian stringed harp (shaped like a hunting bow or swan), celebrated extensively in Sangam Tamil poetry, gradually disappeared after the 9th century?",
+    "options": [
+      "Yazh",
+      "Pena",
+      "Gottuvadhyam",
+      "Tumbi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sangam epics describe varieties such as the Peri Yazh (21 strings) and Sengottu Yazh before fretted veenas superseded them."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "Which rare deep-bass hybrid string instrument created in the 19th century combines features of the sarod and rudra veena, played with a metal plectrum?",
+    "options": [
+      "Vichitra Veena",
+      "Dilruba",
+      "Surbahar",
+      "Sursingar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Invented by Jafar Khan of Tansen’s lineage, the Sursingar features a heavy metal fingerboard and resonant wooden gourd chamber."
+  },
+  {
+    "topicId": "ac-dances-music",
+    "difficulty": "hard",
+    "questionText": "In Carnatic music’s 35-tala Suladi Sapta Tala scheme, how many fundamental base tala structures (excluding the 5 jatis) exist?",
+    "options": [
+      "Seven",
+      "Ten",
+      "Twelve",
+      "Five"
+    ],
+    "correctIndex": 0,
+    "explanation": "The seven base talas (Dhruva, Matya, Rupaka, Jhampa, Triputa, Ata, and Eka) combine with five jatis (3, 4, 5, 7, 9) to yield 35 talas."
+  }
+]

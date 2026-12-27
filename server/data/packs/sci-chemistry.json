@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical symbol for Iron?",
+    "options": [
+      "Ir",
+      "I",
+      "In",
+      "Fe"
+    ],
+    "correctIndex": 3,
+    "explanation": "The symbol Fe comes from ferrum, the Latin name for iron."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical symbol for Sodium?",
+    "options": [
+      "Sd",
+      "S",
+      "Na",
+      "So"
+    ],
+    "correctIndex": 2,
+    "explanation": "Na derives from natrium, the Neo-Latin name for sodium."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical symbol for Potassium?",
+    "options": [
+      "Pt",
+      "Po",
+      "K",
+      "P"
+    ],
+    "correctIndex": 2,
+    "explanation": "K comes from kalium, derived from the Arabic word for alkali."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical symbol for Silver?",
+    "options": [
+      "Sv",
+      "Sr",
+      "Ag",
+      "Si"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ag originates from argentum, the Latin word for silver."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical symbol for Lead?",
+    "options": [
+      "Le",
+      "Pb",
+      "Ld",
+      "Pd"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pb comes from plumbum, the Latin word from which plumbing also derives."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical symbol for Mercury?",
+    "options": [
+      "Me",
+      "Mr",
+      "Hg",
+      "My"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hg comes from hydrargyrum, meaning \"liquid silver\" in Greek/Latin."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical symbol for Tin?",
+    "options": [
+      "Tn",
+      "Te",
+      "Sn",
+      "Ti"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sn derives from stannum, the Latin name for tin."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical symbol for Tungsten?",
+    "options": [
+      "Tg",
+      "W",
+      "Tn",
+      "Tu"
+    ],
+    "correctIndex": 1,
+    "explanation": "W stands for wolfram, derived from the tungsten mineral wolframite."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical symbol for Copper?",
+    "options": [
+      "Cp",
+      "Cu",
+      "Co",
+      "Cr"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cu comes from cuprum, originally referring to metal mined in Cyprus."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which gas makes up approximately 21% of Earth’s dry atmosphere?",
+    "options": [
+      "Carbon dioxide",
+      "Nitrogen",
+      "Oxygen",
+      "Argon"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dry air is roughly 78% nitrogen, 21% oxygen, 0.93% argon, and ~0.04% carbon dioxide."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which subatomic particle carries a positive electric charge?",
+    "options": [
+      "Electron",
+      "Photon",
+      "Proton",
+      "Neutron"
+    ],
+    "correctIndex": 2,
+    "explanation": "Protons reside in the atomic nucleus and carry a charge of +1e."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which subatomic particle carries a negative electric charge?",
+    "options": [
+      "Proton",
+      "Neutron",
+      "Electron",
+      "Alpha particle"
+    ],
+    "correctIndex": 2,
+    "explanation": "Electrons occupy orbitals surrounding the nucleus and carry a charge of −1e."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the process of a solid turning directly into a gas without becoming liquid called?",
+    "options": [
+      "Deposition",
+      "Condensation",
+      "Evaporation",
+      "Sublimation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dry ice, iodine, and camphor undergo sublimation when heated at atmospheric pressure."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the change of state from gas directly to liquid called?",
+    "options": [
+      "Condensation",
+      "Freezing",
+      "Evaporation",
+      "Sublimation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Condensation occurs when vapor molecules lose energy and cluster into liquid droplets, such as morning dew."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the change of state from gas directly to solid called?",
+    "options": [
+      "Melting",
+      "Boiling",
+      "Sublimation",
+      "Deposition"
+    ],
+    "correctIndex": 3,
+    "explanation": "Frost forming on cold windows directly from water vapor is a familiar example of deposition."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which acid is present naturally in sour milk and curd?",
+    "options": [
+      "Lactic acid",
+      "Acetic acid",
+      "Oxalic acid",
+      "Citric acid"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lactobacillus bacteria ferment lactose sugar into lactic acid, giving curd its sour taste."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which acid is naturally abundant in tamarind and grapes?",
+    "options": [
+      "Sulfuric acid",
+      "Formic acid",
+      "Lactic acid",
+      "Tartaric acid"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tartaric acid contributes to the crisp tartness of tamarind, grapes, and cream of tartar."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which acid is found in tomatoes and spinach leaves?",
+    "options": [
+      "Oxalic acid",
+      "Butyric acid",
+      "Nitric acid",
+      "Citric acid"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oxalic acid occurs naturally in leafy greens like spinach and in tomatoes."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which acid is present in apples?",
+    "options": [
+      "Lactic acid",
+      "Acetic acid",
+      "Hydrochloric acid",
+      "Malic acid"
+    ],
+    "correctIndex": 3,
+    "explanation": "Malic acid gives green apples their characteristic tart flavor."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which strong mineral acid is secreted inside the human stomach to aid digestion?",
+    "options": [
+      "Sulfuric acid",
+      "Nitric acid",
+      "Phosphoric acid",
+      "Hydrochloric acid"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gastric parietal cells release dilute HCl (pH ~1.5–2) to kill microbes and activate pepsin."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What color does red litmus paper turn when dipped into an alkaline (basic) solution?",
+    "options": [
+      "Green",
+      "Colorless",
+      "Yellow",
+      "Blue"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bases turn red litmus paper blue, whereas acids turn blue litmus paper red."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "On the pH scale at 25°C, a solution with a pH of 12 is classified as:",
+    "options": [
+      "Neutral",
+      "Strongly basic",
+      "Strongly acidic",
+      "Weakly acidic"
+    ],
+    "correctIndex": 1,
+    "explanation": "Values above 7 indicate alkaline/basic solutions, increasing in strength up to 14."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What natural kitchen spice turns reddish-brown when exposed to soap or baking soda solution?",
+    "options": [
+      "Black pepper",
+      "Turmeric",
+      "Sugar",
+      "Table salt"
+    ],
+    "correctIndex": 1,
+    "explanation": "Curcumin in turmeric acts as a natural pH indicator that stays yellow in acids/neutral media and turns reddish-brown in bases."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical formula of water?",
+    "options": [
+      "D₂O",
+      "H₂O₂",
+      "HO₂",
+      "H₂O"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each water molecule contains two hydrogen atoms covalently bonded to one oxygen atom."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical formula of hydrogen peroxide?",
+    "options": [
+      "OH⁻",
+      "H₃O⁺",
+      "H₂O",
+      "H₂O₂"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hydrogen peroxide is commonly used in dilute aqueous solutions as a mild antiseptic and bleaching agent."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical formula of ammonia?",
+    "options": [
+      "N₂O",
+      "NO₂",
+      "NH₃",
+      "NH₄"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ammonia is a pungent colorless gas widely used to manufacture nitrogen fertilizers."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical formula of carbon monoxide?",
+    "options": [
+      "CO",
+      "CH₄",
+      "C₂O",
+      "CO₂"
+    ],
+    "correctIndex": 0,
+    "explanation": "Carbon monoxide is a toxic, odorless gas produced by incomplete combustion of carbon-containing fuels."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical name of caustic soda?",
+    "options": [
+      "Sodium chloride",
+      "Sodium carbonate",
+      "Sodium bicarbonate",
+      "Sodium hydroxide"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sodium hydroxide (NaOH) is a strong base used in soap making, paper production, and drain cleaners."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical name of slaked lime?",
+    "options": [
+      "Calcium sulfate",
+      "Calcium oxide",
+      "Calcium hydroxide",
+      "Calcium carbonate"
+    ],
+    "correctIndex": 2,
+    "explanation": "Slaked lime, Ca(OH)₂, is produced by adding water to quicklime (CaO)."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical formula of bleaching powder?",
+    "options": [
+      "KClO",
+      "CaCl₂",
+      "CaOCl₂",
+      "NaClO₃"
+    ],
+    "correctIndex": 2,
+    "explanation": "Calcium oxychloride (bleaching powder) is used for disinfecting drinking water and bleaching textiles."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which gas is used in party balloons because it is lighter than air and non-flammable?",
+    "options": [
+      "Hydrogen",
+      "Neon",
+      "Helium",
+      "Argon"
+    ],
+    "correctIndex": 2,
+    "explanation": "Helium provides buoyant lift without the fire and explosion hazard of hydrogen."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which gas is used in incandescent light bulbs to prevent the hot filament from oxidizing?",
+    "options": [
+      "Chlorine",
+      "Oxygen",
+      "Hydrogen",
+      "Argon"
+    ],
+    "correctIndex": 3,
+    "explanation": "Inert argon gas slows tungsten evaporation and prevents filament combustion."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which gas is added to municipal swimming pools to kill harmful bacteria?",
+    "options": [
+      "Helium",
+      "Chlorine",
+      "Methane",
+      "Nitrogen"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chlorine forms hypochlorous acid in water, effectively disinfecting pools and drinking supplies."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which gas produces a characteristic \"pop\" sound when ignited with a burning splint?",
+    "options": [
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen",
+      "Oxygen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hydrogen reacts rapidly and exothermically with oxygen in air, producing water vapor and a popping sound."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which gas supports combustion and relights a glowing wooden splint?",
+    "options": [
+      "Argon",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Oxygen"
+    ],
+    "correctIndex": 3,
+    "explanation": "A glowing splint bursts back into flame inside pure oxygen because combustion accelerates dramatically."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the common chemical term for hydrated iron(III) oxide formed during corrosion of iron?",
+    "options": [
+      "Tarnish",
+      "Patina",
+      "Slag",
+      "Rust"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rust forms when iron reacts with oxygen and moisture over time, weakening the metal."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What chemical compound forms the dark tarnish coating when silver reacts with trace hydrogen sulfide in air?",
+    "options": [
+      "Silver oxide",
+      "Silver sulfide",
+      "Silver chloride",
+      "Silver carbonate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Silver tarnishes upon reacting with sulfur compounds, creating a thin black layer of Ag₂S."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is an alloy of mercury with one or more other metals called?",
+    "options": [
+      "Brass",
+      "Amalgam",
+      "Duralumin",
+      "Pewter"
+    ],
+    "correctIndex": 1,
+    "explanation": "Silver-tin-mercury amalgams were historically widely used for dental fillings."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which metal is the most malleable and ductile, able to be hammered into extremely thin sheets?",
+    "options": [
+      "Gold",
+      "Zinc",
+      "Iron",
+      "Lead"
+    ],
+    "correctIndex": 0,
+    "explanation": "Just one gram of gold can be beaten into a translucent sheet roughly one square meter in area."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which element has the atomic number 1?",
+    "options": [
+      "Helium",
+      "Carbon",
+      "Hydrogen",
+      "Lithium"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hydrogen contains a single proton in its nucleus and is the simplest, most abundant element in the universe."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which element has the atomic number 8?",
+    "options": [
+      "Oxygen",
+      "Fluorine",
+      "Carbon",
+      "Nitrogen"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oxygen has 8 protons and forms diatomic O₂ gas essential for aerobic respiration."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the atomic number of Nitrogen?",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "14"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nitrogen has 7 protons in its nucleus and typically forms a strong triple bond in N₂."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which state of matter consists of ionized gas with free electrons and positive ions, common in stars?",
+    "options": [
+      "Liquid",
+      "Plasma",
+      "Solid",
+      "Bose-Einstein condensate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Plasma makes up over 99% of visible matter in the universe, including the Sun and lightning bolts."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the process of converting a liquid into vapor below its boiling point called?",
+    "options": [
+      "Boiling",
+      "Evaporation",
+      "Condensation",
+      "Sublimation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Evaporation happens only at the liquid’s surface and causes cooling because higher-energy molecules escape first."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which separation method recovers solid salt from seawater by heating off the water?",
+    "options": [
+      "Evaporation",
+      "Decantation",
+      "Filtration",
+      "Sublimation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Heating seawater evaporates volatile water molecules while non-volatile dissolved salts remain behind."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which simple method separates insoluble sand particles from muddy water using porous paper?",
+    "options": [
+      "Chromatography",
+      "Electrolysis",
+      "Distillation",
+      "Filtration"
+    ],
+    "correctIndex": 3,
+    "explanation": "Filter paper traps larger solid sand grains while allowing liquid water to pass through as filtrate."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which gas is known as ozone and contains three oxygen atoms per molecule?",
+    "options": [
+      "O₄",
+      "O₃",
+      "O₂",
+      "CO₃"
+    ],
+    "correctIndex": 1,
+    "explanation": "Triatomic ozone (O₃) forms a protective stratospheric layer that absorbs harmful solar UV radiation."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which three primary metals make up standard corrosion-resistant stainless steel along with carbon?",
+    "options": [
+      "Iron, lead, and silver",
+      "Aluminum, magnesium, and iron",
+      "Copper, zinc, and tin",
+      "Iron, chromium, and nickel"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chromium (usually ≥10.5%) forms a passive oxide film that protects stainless steel from rusting."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which white crystalline chemical is commonly known as table sugar?",
+    "options": [
+      "Fructose",
+      "Sucrose",
+      "Lactose",
+      "Glucose"
+    ],
+    "correctIndex": 1,
+    "explanation": "Table sugar is sucrose (C₁₂H₂₂O₁₁), a disaccharide made of linked glucose and fructose units."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which gas is released when baking soda reacts with lemon juice or vinegar?",
+    "options": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Oxygen",
+      "Ammonia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Acid-bicarbonate reactions produce brisk effervescence of CO₂ gas, which helps baked goods rise."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which noble gas is the most abundant noble gas in Earth’s atmosphere?",
+    "options": [
+      "Neon",
+      "Helium",
+      "Argon",
+      "Krypton"
+    ],
+    "correctIndex": 2,
+    "explanation": "Argon makes up about 0.93% of dry air, mostly produced by radioactive decay of potassium-40."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which soft alkali metal floats on water and melts into a silvery sphere as it reacts vigorously?",
+    "options": [
+      "Iron",
+      "Copper",
+      "Zinc",
+      "Sodium"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sodium has density ~0.97 g/cm³ (less than water) and reacts exothermically to release hydrogen gas and NaOH."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which element is essential in the formation of pencil marks and also forms diamond?",
+    "options": [
+      "Silicon",
+      "Lead",
+      "Sulfur",
+      "Carbon"
+    ],
+    "correctIndex": 3,
+    "explanation": "Carbon exists in several allotropic forms including soft slippery graphite and ultra-hard diamond."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which chemical solution is widely used as rubbing alcohol for sanitizing skin?",
+    "options": [
+      "Acetic acid",
+      "Formalin",
+      "Isopropyl alcohol",
+      "Acetone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Isopropyl alcohol (typically 70% in water) rapidly denatures bacterial and viral proteins."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which colorless pungent liquid is commonly used as nail polish remover?",
+    "options": [
+      "Ethanol",
+      "Acetone",
+      "Glycerol",
+      "Benzene"
+    ],
+    "correctIndex": 1,
+    "explanation": "Acetone (propanone) is a volatile organic solvent that easily dissolves nitrocellulose nail polish."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which organic solid is traditionally used in wardrobes as mothballs because it sublimes slowly?",
+    "options": [
+      "Urea",
+      "Sucrose",
+      "Paraffin",
+      "Naphthalene"
+    ],
+    "correctIndex": 3,
+    "explanation": "Naphthalene emits vapors as it sublimes at room temperature, deterring clothes moths."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is a homogeneous mixture of two or more metals (or a metal and a non-metal) called?",
+    "options": [
+      "Emulsion",
+      "Colloid",
+      "Alloy",
+      "Suspension"
+    ],
+    "correctIndex": 2,
+    "explanation": "Alloys such as bronze, brass, and steel are engineered to enhance strength, hardness, or corrosion resistance."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Milk is an example of which type of mixture?",
+    "options": [
+      "True solution",
+      "Pure compound",
+      "Alloy",
+      "Emulsion (colloid)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Milk consists of microscopic fat droplets stably dispersed in water, scattering light (Tyndall effect)."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which oxidizer in safety match heads ignites when struck against the red phosphorus strip on the box?",
+    "options": [
+      "Calcium carbonate",
+      "Magnesium oxide",
+      "Sodium chloride",
+      "Potassium chlorate"
+    ],
+    "correctIndex": 3,
+    "explanation": "Friction converts a trace of red phosphorus to white phosphorus, igniting potassium chlorate as the oxidizer."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the chemical formula of methane?",
+    "options": [
+      "C₂H₆",
+      "CH₄",
+      "C₄H₁₀",
+      "C₃H₈"
+    ],
+    "correctIndex": 1,
+    "explanation": "Methane is the simplest alkane, consisting of one carbon bonded to four hydrogen atoms."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which property describes the ability of a metal to be drawn into thin wires?",
+    "options": [
+      "Malleability",
+      "Ductility",
+      "Solubility",
+      "Brittleness"
+    ],
+    "correctIndex": 1,
+    "explanation": "Copper and gold are highly ductile metals ideal for electrical wiring and fine jewelry."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which chemical compound gives Epsom salt its therapeutic soaking properties?",
+    "options": [
+      "Calcium sulfate",
+      "Magnesium sulfate",
+      "Potassium nitrate",
+      "Sodium sulfate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Epsom salt is hydrated magnesium sulfate (MgSO₄·7H₂O)."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What is the approximate percentage of carbon dioxide in Earth’s present-day atmosphere?",
+    "options": [
+      "21%",
+      "1%",
+      "0.04%",
+      "4%"
+    ],
+    "correctIndex": 2,
+    "explanation": "CO₂ makes up roughly 0.04% (~420 ppm) of the atmosphere yet plays a major role in climate regulation."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "Which chemical reaction occurs when fuel burns rapidly in oxygen releasing heat and light?",
+    "options": [
+      "Distillation",
+      "Sublimation",
+      "Combustion",
+      "Neutralization"
+    ],
+    "correctIndex": 2,
+    "explanation": "Combustion is an exothermic oxidation reaction requiring fuel, oxygen, and ignition heat."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "easy",
+    "questionText": "What happens when an acid reacts with a base in equal chemical equivalents?",
+    "options": [
+      "Neutralization forming salt and water",
+      "Sublimation into plasma",
+      "Nuclear fusion",
+      "Precipitation of pure metal"
+    ],
+    "correctIndex": 0,
+    "explanation": "H⁺ ions from the acid combine with OH⁻ ions from the base to produce water and an ionic salt."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Who discovered the electron in 1897 using cathode ray tube experiments?",
+    "options": [
+      "James Chadwick",
+      "J. J. Thomson",
+      "Ernest Rutherford",
+      "Niels Bohr"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thomson measured the charge-to-mass ratio of cathode rays and showed atoms contain smaller negatively charged particles."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Who discovered the neutron in 1932?",
+    "options": [
+      "James Chadwick",
+      "J. J. Thomson",
+      "John Dalton",
+      "Robert Millikan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chadwick identified neutral penetrating radiation emitted when beryllium was bombarded with alpha particles."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which famous experiment led Ernest Rutherford to conclude that an atom has a tiny, dense, positive nucleus?",
+    "options": [
+      "Gold foil scattering experiment",
+      "Stern-Gerlach experiment",
+      "Oil drop experiment",
+      "Cathode ray experiment"
+    ],
+    "correctIndex": 0,
+    "explanation": "A small fraction of alpha particles bounced sharply backward off thin gold foil, refuting the plum-pudding model."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What are atoms of different elements that have the same mass number but different atomic numbers called?",
+    "options": [
+      "Isobars",
+      "Isotones",
+      "Isotopes",
+      "Isomers"
+    ],
+    "correctIndex": 0,
+    "explanation": "For example, argon-40 and calcium-40 are isobars because both have 40 total nucleons."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What are atoms of different elements having the same number of neutrons called?",
+    "options": [
+      "Allotropes",
+      "Isobars",
+      "Isotones",
+      "Isotopes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Carbon-14 (8 neutrons) and oxygen-16 (8 neutrons) are examples of isotones."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is the group name for the reactive metals in Group 1 of the periodic table (excluding hydrogen)?",
+    "options": [
+      "Halogens",
+      "Chalcogens",
+      "Alkaline earth metals",
+      "Alkali metals"
+    ],
+    "correctIndex": 3,
+    "explanation": "Alkali metals (Li, Na, K, Rb, Cs, Fr) have one valence electron and form strongly alkaline hydroxides in water."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is the group name for Group 16 elements including oxygen, sulfur, and selenium?",
+    "options": [
+      "Halogens",
+      "Chalcogens",
+      "Pnictogens",
+      "Nobles"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chalcogens means \"ore-formers\" because many metal ores are oxides or sulfides."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which group of the periodic table contains the pnictogens (nitrogen family)?",
+    "options": [
+      "Group 15",
+      "Group 14",
+      "Group 17",
+      "Group 13"
+    ],
+    "correctIndex": 0,
+    "explanation": "Group 15 includes nitrogen, phosphorus, arsenic, antimony, and bismuth."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What generally happens to atomic radius as you move from left to right across a period?",
+    "options": [
+      "It decreases",
+      "It remains unchanged",
+      "It increases",
+      "It doubles"
+    ],
+    "correctIndex": 0,
+    "explanation": "Increasing nuclear charge pulls electrons in the same valence shell closer to the nucleus."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What generally happens to first ionization energy as you move down a group in the periodic table?",
+    "options": [
+      "It increases",
+      "It stays constant",
+      "It becomes negative",
+      "It decreases"
+    ],
+    "correctIndex": 3,
+    "explanation": "Outer electrons sit farther from the nucleus and experience more shielding, making them easier to remove."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which Russian chemist formulated the early periodic table and left gaps predicting undiscovered elements like gallium?",
+    "options": [
+      "Antoine Lavoisier",
+      "Dmitri Mendeleev",
+      "Robert Boyle",
+      "Henry Moseley"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mendeleev grouped elements by atomic mass and chemical properties, remarkably predicting eka-aluminum (gallium)."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which chemical bond is formed by the complete transfer of electrons from a metal to a non-metal?",
+    "options": [
+      "Hydrogen bond",
+      "Metallic bond",
+      "Covalent bond",
+      "Ionic bond"
+    ],
+    "correctIndex": 3,
+    "explanation": "Electron transfer creates oppositely charged cations and anions held together by electrostatic attraction."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which type of weak intermolecular attraction gives water its unexpectedly high boiling point?",
+    "options": [
+      "Hydrogen bonding",
+      "Metallic bonding",
+      "Ionic bonding",
+      "Covalent triple bonding"
+    ],
+    "correctIndex": 0,
+    "explanation": "Strong polarity in O–H bonds enables water molecules to form extensive hydrogen-bond networks."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is a chemical reaction that absorbs heat energy from its surroundings called?",
+    "options": [
+      "Combustion",
+      "Exothermic reaction",
+      "Neutralization",
+      "Endothermic reaction"
+    ],
+    "correctIndex": 3,
+    "explanation": "Endothermic reactions have positive enthalpy change (ΔH > 0) and cool the surrounding environment."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What does a catalyst do to a reversible chemical reaction?",
+    "options": [
+      "Lowers activation energy and speeds up both forward and reverse rates",
+      "Increases product yield at equilibrium",
+      "Is permanently consumed during reaction",
+      "Raises the reaction temperature automatically"
+    ],
+    "correctIndex": 0,
+    "explanation": "A catalyst provides an alternative lower-energy pathway without shifting the final equilibrium composition."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "In terms of electrons, what happens during reduction?",
+    "options": [
+      "Gain of electrons",
+      "Loss of protons",
+      "Loss of electrons",
+      "Increase in oxidation number"
+    ],
+    "correctIndex": 0,
+    "explanation": "OIL RIG summarizes it: Oxidation Is Loss, Reduction Is Gain of electrons."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which reaction produces soap by hydrolyzing fats or oils with a strong alkali like NaOH?",
+    "options": [
+      "Polymerization",
+      "Saponification",
+      "Hydrogenation",
+      "Esterification"
+    ],
+    "correctIndex": 1,
+    "explanation": "Saponification breaks triglycerides into glycerol and fatty acid salts (soaps)."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which reaction between a carboxylic acid and an alcohol forms a sweet-smelling ester and water?",
+    "options": [
+      "Cracking",
+      "Saponification",
+      "Fermentation",
+      "Esterification"
+    ],
+    "correctIndex": 3,
+    "explanation": "Warming acetic acid and ethanol with a trace acid catalyst produces fruity ethyl acetate."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which laboratory separation technique separates different colored dyes in ink based on differing adsorption and solubility?",
+    "options": [
+      "Chromatography",
+      "Distillation",
+      "Filtration",
+      "Decantation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Components migrate at distinct speeds across a stationary phase carried by a mobile solvent phase."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which industrial separation technique separates crude oil into petrol, kerosene, and diesel based on boiling points?",
+    "options": [
+      "Filtration",
+      "Fractional distillation",
+      "Sublimation",
+      "Centrifugation"
+    ],
+    "correctIndex": 1,
+    "explanation": "A tall fractionating column maintains a temperature gradient so hydrocarbons condense at different heights."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which industrial method manufactures nitric acid (HNO₃) by catalytic oxidation of ammonia?",
+    "options": [
+      "Ostwald process",
+      "Haber process",
+      "Contact process",
+      "Solvay process"
+    ],
+    "correctIndex": 0,
+    "explanation": "Platinum-rhodium gauze oxidizes NH₃ to NO, which is further oxidized and absorbed in water."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which industrial process manufactures sodium carbonate (washing soda) from brine, ammonia, and limestone?",
+    "options": [
+      "Solvay process",
+      "Bessemer process",
+      "Bayer process",
+      "Ostwald process"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Solvay (ammonia-soda) process efficiently recycles ammonia while precipitating sodium bicarbonate."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which exothermic reaction between aluminum powder and iron(III) oxide is used to weld broken railway tracks?",
+    "options": [
+      "Saponification",
+      "Thermite reaction",
+      "Haber reaction",
+      "Electroplating"
+    ],
+    "correctIndex": 1,
+    "explanation": "Aluminum reduces Fe₂O₃ vigorously, generating molten iron around 2,500°C to fuse rails together."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which mineral is added to Portland cement clinker to slow down its setting time?",
+    "options": [
+      "Quicklime",
+      "Gypsum",
+      "Bauxite",
+      "Silica"
+    ],
+    "correctIndex": 1,
+    "explanation": "A small percentage of gypsum (CaSO₄·2H₂O) prevents flash-setting so concrete stays workable."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What are the three primary macronutrients denoted by NPK on agricultural fertilizer bags?",
+    "options": [
+      "Nitrogen, Phosphorus, Potassium",
+      "Neon, Potassium, Calcium",
+      "Nitrogen, Lead, Potassium",
+      "Nickel, Platinum, Krypton"
+    ],
+    "correctIndex": 0,
+    "explanation": "N promotes leaf growth, P supports roots and flowering, and K strengthens overall plant vigor."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which two gaseous pollutants are the primary industrial causes of acid rain?",
+    "options": [
+      "Oxygen and ozone",
+      "Methane and helium",
+      "Sulfur dioxide and nitrogen oxides",
+      "Carbon monoxide and neon"
+    ],
+    "correctIndex": 2,
+    "explanation": "SO₂ and NOₓ react with atmospheric water vapor to form sulfuric and nitric acids in precipitation."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Temporary hardness of water is caused by dissolved bicarbonates of calcium and magnesium and can be removed by:",
+    "options": [
+      "Boiling the water",
+      "Adding table salt",
+      "Filtering through cotton",
+      "Freezing the water"
+    ],
+    "correctIndex": 0,
+    "explanation": "Heating decomposes soluble bicarbonates into insoluble carbonate precipitates that settle out."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is the chemical name of \"green vitriol\"?",
+    "options": [
+      "Iron(II) sulfate heptahydrate",
+      "Zinc sulfate heptahydrate",
+      "Sulfuric acid",
+      "Copper(II) sulfate pentahydrate"
+    ],
+    "correctIndex": 0,
+    "explanation": "Green vitriol (FeSO₄·7H₂O) forms pale green crystals used in inks and treating iron deficiency."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which substance was historically known as \"oil of vitriol\"?",
+    "options": [
+      "Concentrated sulfuric acid",
+      "Acetic acid",
+      "Hydrochloric acid",
+      "Nitric acid"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sulfuric acid (H₂SO₄) has an oily, viscous appearance and was first distilled from green vitriol."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is the chemical name of \"milk of magnesia\", commonly used as an antacid?",
+    "options": [
+      "Aluminum chloride",
+      "Magnesium oxide",
+      "Calcium hydroxide",
+      "Magnesium hydroxide"
+    ],
+    "correctIndex": 3,
+    "explanation": "A suspension of Mg(OH)₂ gently neutralizes excess stomach acid."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which mineral is the primary ore of lead?",
+    "options": [
+      "Galena",
+      "Hematite",
+      "Bauxite",
+      "Cinnabar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Galena consists mainly of lead(II) sulfide (PbS) and forms dense silvery-gray cubic crystals."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which dark brown-black oxide mineral (Fe₃O₄) is the most strongly magnetic natural iron ore?",
+    "options": [
+      "Pyrite",
+      "Siderite",
+      "Magnetite",
+      "Hematite"
+    ],
+    "correctIndex": 2,
+    "explanation": "Magnetite (lodestone) exhibits natural ferromagnetism and contains both Fe²⁺ and Fe³⁺ ions."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which green copper carbonate mineral is an important decorative stone and ore of copper?",
+    "options": [
+      "Bauxite",
+      "Malachite",
+      "Halite",
+      "Cryolite"
+    ],
+    "correctIndex": 1,
+    "explanation": "Malachite has formula Cu₂CO₃(OH)₂ and displays vibrant green banding."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which mineral is commonly called \"fool’s gold\" because of its brassy metallic luster?",
+    "options": [
+      "Chalcopyrite",
+      "Iron pyrite (FeS₂)",
+      "Galena",
+      "Gold telluride"
+    ],
+    "correctIndex": 1,
+    "explanation": "Iron sulfide (FeS₂) sparkles like gold in rock samples but is brittle and harder than true gold."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which mineral containing sodium aluminum fluoride (Na₃AlF₆) is added in aluminum electrolysis to lower the melting point of alumina?",
+    "options": [
+      "Cryolite",
+      "Feldspar",
+      "Gypsum",
+      "Dolomite"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dissolving Al₂O₃ in molten cryolite reduces the Hall–Héroult cell operating temperature from >2,000°C to ~950°C."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which compound is famously known as \"lunar caustic\" and used in indelible election ink?",
+    "options": [
+      "Mercuric chloride",
+      "Potassium permanganate",
+      "Silver nitrate (AgNO₃)",
+      "Sodium thiosulfate"
+    ],
+    "correctIndex": 2,
+    "explanation": "AgNO₃ reacts with chloride ions and light on skin to leave a dark silver stain that resists washing."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which alcohol is known as \"wood spirit\" and is highly toxic if ingested, causing blindness?",
+    "options": [
+      "Propanol",
+      "Methanol",
+      "Glycerol",
+      "Ethanol"
+    ],
+    "correctIndex": 1,
+    "explanation": "Methanol (CH₃OH) is metabolized into toxic formic acid in the human liver."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is formalin, widely used to preserve biological specimens?",
+    "options": [
+      "Pure liquid ethanol",
+      "A solution of acetone",
+      "An aqueous solution of formaldehyde (~37–40%)",
+      "Dilute sulfuric acid"
+    ],
+    "correctIndex": 2,
+    "explanation": "Formaldehyde cross-links proteins, halting decay in anatomical specimens."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is the monomer unit of natural rubber?",
+    "options": [
+      "Vinyl chloride",
+      "Isoprene",
+      "Styrene",
+      "Ethylene"
+    ],
+    "correctIndex": 1,
+    "explanation": "Natural rubber is polyisoprene, tapped from latex of the rubber tree Hevea brasiliensis."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which synthetic plastic is abbreviated PVC and widely used for pipes and cable insulation?",
+    "options": [
+      "Polyvinyl carbonate",
+      "Polyvinyl chloride",
+      "Polystyrene vinyl chloride",
+      "Polyethylene vinyl carbon"
+    ],
+    "correctIndex": 1,
+    "explanation": "PVC is polymerized from vinyl chloride (CH₂=CHCl) monomers."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which synthetic thermosetting plastic, invented by Leo Baekeland, is used for electrical switches and pot handles?",
+    "options": [
+      "Polyethylene",
+      "Nylon",
+      "Bakelite",
+      "Teflon"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bakelite (phenol-formaldehyde resin) does not melt when reheated, making it ideal for heat-resistant insulators."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Who synthesized urea in 1828 from inorganic ammonium cyanate, disproving vitalism?",
+    "options": [
+      "Antoine Lavoisier",
+      "Alfred Nobel",
+      "Friedrich Wöhler",
+      "Louis Pasteur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wöhler’s synthesis marked the birth of modern organic chemistry."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is the general formula of acyclic alkenes containing one carbon–carbon double bond?",
+    "options": [
+      "CₙHₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because of one double bond (degree of unsaturation = 1), alkenes have two fewer hydrogens than alkanes."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is the general formula of acyclic alkynes containing one carbon–carbon triple bond?",
+    "options": [
+      "CₙH₂ₙ₋₄",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ethyne (acetylene, C₂H₂) is the simplest alkyne, used in oxy-acetylene welding torches."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is the molecular formula of the simplest aromatic hydrocarbon, benzene?",
+    "options": [
+      "C₆H₆",
+      "C₅H₅",
+      "C₆H₁₂",
+      "C₆H₁₄"
+    ],
+    "correctIndex": 0,
+    "explanation": "Benzene forms a planar six-carbon ring stabilized by six delocalized pi electrons."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which sulfur-containing chemical class is primarily responsible for the pungent odor of rotten eggs and skunks?",
+    "options": [
+      "Esters",
+      "Alcohols",
+      "Thiols (and hydrogen sulfide)",
+      "Ketones"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sulfur compounds like H₂S and methanethiol have extremely low odor thresholds and smell like rotten eggs or cabbage."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which process converts sugar into ethanol and carbon dioxide using yeast enzymes?",
+    "options": [
+      "Fermentation",
+      "Saponification",
+      "Cracking",
+      "Calcination"
+    ],
+    "correctIndex": 0,
+    "explanation": "Zymase enzymes in yeast anaerobically break down glucose into ethyl alcohol and CO₂."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is the spoiling of fats and oils by oxidation, producing unpleasant taste and smell, called?",
+    "options": [
+      "Effervescence",
+      "Sublimation",
+      "Rancidity",
+      "Corrosion"
+    ],
+    "correctIndex": 2,
+    "explanation": "Antioxidants like BHT or nitrogen-flushed packaging slow oxidative rancidity in snack foods."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which noble gas is present in highest concentration in natural gas pockets and produced by radioactive alpha decay underground?",
+    "options": [
+      "Radon",
+      "Neon",
+      "Xenon",
+      "Helium"
+    ],
+    "correctIndex": 3,
+    "explanation": "Alpha particles emitted by uranium and thorium capture two electrons to form trapped helium gas."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which chemical is known as \"Chile saltpeter\"?",
+    "options": [
+      "Potassium nitrate (KNO₃)",
+      "Calcium nitrate",
+      "Sodium nitrate (NaNO₃)",
+      "Ammonium chloride"
+    ],
+    "correctIndex": 2,
+    "explanation": "Historically mined from arid Atacama deposits, NaNO₃ was a major fertilizer and gunpowder precursor."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is the chemical formula of ordinary window glass’s main component (silica)?",
+    "options": [
+      "Na₂O",
+      "SiO₂",
+      "Al₂O₃",
+      "CaCO₃"
+    ],
+    "correctIndex": 1,
+    "explanation": "Soda-lime glass is made by fusing silicon dioxide (sand) with sodium carbonate and limestone."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which element is added to glass to produce a deep cobalt-blue tint?",
+    "options": [
+      "Cobalt",
+      "Chromium",
+      "Gold",
+      "Iron"
+    ],
+    "correctIndex": 0,
+    "explanation": "Small amounts of cobalt oxide impart an intense blue color to glass and ceramics."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which metallurgical process heats a sulfide ore strongly in excess air to convert it to an oxide?",
+    "options": [
+      "Smelting",
+      "Calcination",
+      "Electrolysis",
+      "Roasting"
+    ],
+    "correctIndex": 3,
+    "explanation": "Roasting drives off sulfur as SO₂ gas (e.g., 2ZnS + 3O₂ → 2ZnO + 2SO₂)."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which metallurgical process heats a carbonate ore in limited or no air to convert it to an oxide?",
+    "options": [
+      "Amalgamation",
+      "Roasting",
+      "Calcination",
+      "Refining"
+    ],
+    "correctIndex": 2,
+    "explanation": "Calcination thermally decomposes carbonates (e.g., CaCO₃ → CaO + CO₂)."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which chemical is known as \"white vitriol\"?",
+    "options": [
+      "Copper sulfate",
+      "Magnesium carbonate",
+      "Iron sulfate",
+      "Zinc sulfate heptahydrate"
+    ],
+    "correctIndex": 3,
+    "explanation": "ZnSO₄·7H₂O forms colorless/white crystals used in rayon manufacturing and zinc plating."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which chemical indicator turns yellow in basic solutions and red in strongly acidic solutions?",
+    "options": [
+      "Litmus",
+      "Methyl orange",
+      "Phenolphthalein",
+      "Starch solution"
+    ],
+    "correctIndex": 1,
+    "explanation": "Methyl orange transitions around pH 3.1–4.4, making it ideal for strong acid–weak base titrations."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is the primary constituent of natural pearls and eggshells?",
+    "options": [
+      "Calcium carbonate",
+      "Silicon dioxide",
+      "Magnesium oxide",
+      "Sodium chloride"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oysters deposit crystalline aragonite layers of CaCO₃ bound by organic conchiolin."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which compound in fire extinguishers decomposes when heated or is sprayed directly as a blanket to smother oxygen?",
+    "options": [
+      "Potassium nitrate",
+      "Sodium bicarbonate (in dry chemical extinguishers)",
+      "Ammonium nitrate",
+      "Hydrogen peroxide"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dry chemical ABC/BC extinguishers commonly use NaHCO₃ or monoammonium phosphate to interrupt flames."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which gas is commonly flushed inside potato chip bags to prevent oxidation and keep chips crisp?",
+    "options": [
+      "Chlorine",
+      "Oxygen",
+      "Carbon monoxide",
+      "Nitrogen"
+    ],
+    "correctIndex": 3,
+    "explanation": "Inert dry nitrogen displaces oxygen, preventing fats from going rancid."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which alloy of aluminum, copper, magnesium, and manganese is strong yet lightweight for aircraft construction?",
+    "options": [
+      "Bronze",
+      "Solder",
+      "Brass",
+      "Duralumin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Duralumin combines low density with high tensile strength after age-hardening."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is the main chemical component of biogas besides methane (~30–40%)?",
+    "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Hydrogen sulfide",
+      "Argon"
+    ],
+    "correctIndex": 0,
+    "explanation": "Anaerobic digestion of organic waste generates mostly CH₄ (~55–70%) and CO₂ (~30–45%)."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which non-metal is commonly used in toothpaste in ionic form to strengthen tooth enamel against decay?",
+    "options": [
+      "Bromine",
+      "Sulfur",
+      "Fluorine (as fluoride)",
+      "Chlorine"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fluoride converts hydroxyapatite into harder, more acid-resistant fluorapatite."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which compound is used in photographic film and black-and-white prints because it darkens when exposed to light?",
+    "options": [
+      "Zinc oxide",
+      "Silver bromide (AgBr)",
+      "Sodium chloride",
+      "Copper sulfate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Light reduces tiny clusters of silver halide crystals, forming a latent image later developed into metallic silver."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which salt is known as \"hypo\" and used as a fixer in traditional film photography?",
+    "options": [
+      "Sodium sulfate",
+      "Sodium hydroxide",
+      "Sodium thiosulfate",
+      "Sodium carbonate"
+    ],
+    "correctIndex": 2,
+    "explanation": "Na₂S₂O₃ dissolves unexposed silver bromide crystals so the developed image stops darkening in light."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What is the common name of solid potassium hydroxide (KOH)?",
+    "options": [
+      "Baking soda",
+      "Caustic soda",
+      "Caustic potash",
+      "Washing soda"
+    ],
+    "correctIndex": 2,
+    "explanation": "KOH is a strong base widely used in liquid soaps and alkaline batteries."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which chemical is responsible for the characteristic sharp smell of garlic and onions?",
+    "options": [
+      "Lead salts",
+      "Noble gases",
+      "Sulfur-containing organic compounds",
+      "Nitrogen oxides"
+    ],
+    "correctIndex": 2,
+    "explanation": "Allicin and related organosulfur molecules are released enzymatically when garlic or onions are crushed."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which gas turns moist starch-iodide paper blue-black?",
+    "options": [
+      "Methane",
+      "Carbon dioxide",
+      "Chlorine",
+      "Hydrogen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chlorine oxidizes iodide ions (I⁻) to elemental iodine (I₂), which forms a deep blue-black complex with starch."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which gas turns lead acetate paper shiny black?",
+    "options": [
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen sulfide (H₂S)",
+      "Oxygen"
+    ],
+    "correctIndex": 2,
+    "explanation": "H₂S reacts with lead(II) ions to precipitate black lead sulfide (PbS)."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which organic compound is used as an antifreeze in automobile radiators?",
+    "options": [
+      "Acetic acid",
+      "Hexane",
+      "Ethylene glycol",
+      "Methane"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ethylene glycol lowers water’s freezing point and raises its boiling point through hydrogen bonding."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which substance is commonly called \"borax\", used in glass making and detergents?",
+    "options": [
+      "Aluminum oxide",
+      "Potassium carbonate",
+      "Calcium fluoride",
+      "Sodium tetraborate decahydrate"
+    ],
+    "correctIndex": 3,
+    "explanation": "Borax (Na₂B₄O₇·10H₂O) is a major boron mineral and flux for welding and glazing."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "What happens to the rate of most chemical reactions when temperature increases by 10°C?",
+    "options": [
+      "It roughly doubles or triples",
+      "It becomes zero",
+      "It stays identical",
+      "It drops by half"
+    ],
+    "correctIndex": 0,
+    "explanation": "Higher temperature exponentially increases the fraction of molecules exceeding the activation energy barrier."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which scientist formulated the Law of Conservation of Mass during chemical reactions?",
+    "options": [
+      "Joseph Proust",
+      "Antoine Lavoisier",
+      "John Dalton",
+      "Amedeo Avogadro"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lavoisier demonstrated that total mass of reactants equals total mass of products in a closed system."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which law states that a given chemical compound always contains its constituent elements in a fixed mass ratio?",
+    "options": [
+      "Law of Multiple Proportions",
+      "Ideal Gas Law",
+      "Law of Definite Proportions",
+      "Hess’s Law"
+    ],
+    "correctIndex": 2,
+    "explanation": "Proposed by Joseph Proust, this confirms pure water always has an 8:1 mass ratio of oxygen to hydrogen."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which gas mixture is commonly known as \"syngas\" (synthesis gas) or used to synthesize methanol?",
+    "options": [
+      "Carbon dioxide and ammonia",
+      "Carbon monoxide and hydrogen",
+      "Nitrogen and oxygen",
+      "Methane and helium"
+    ],
+    "correctIndex": 1,
+    "explanation": "CO + H₂ mixtures serve as vital industrial feedstocks for ammonia, methanol, and synthetic fuels."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "medium",
+    "questionText": "Which process removes dissolved ions and salts from seawater using pressure across a semipermeable membrane?",
+    "options": [
+      "Reverse osmosis",
+      "Electroplating",
+      "Sublimation",
+      "Calcination"
+    ],
+    "correctIndex": 0,
+    "explanation": "Applied pressure exceeding osmotic pressure forces pure water molecules across the membrane while rejecting salts."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which rule states that electrons fill degenerate orbitals singly with parallel spins before pairing up?",
+    "options": [
+      "Aufbau Principle",
+      "Pauli Exclusion Principle",
+      "Heisenberg Principle",
+      "Hund’s Rule of Maximum Multiplicity"
+    ],
+    "correctIndex": 3,
+    "explanation": "Maximizing unpaired parallel spins minimizes electron–electron repulsion and adds exchange energy stability."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which principle explains that electrons occupy the lowest-energy atomic orbitals first (ordered by n + l)?",
+    "options": [
+      "Aufbau Principle",
+      "Le Chatelier’s Principle",
+      "Raoult’s Law",
+      "Hund’s Rule"
+    ],
+    "correctIndex": 0,
+    "explanation": "In the Madelung (n+l) rule, 4s (4+0=4) fills before 3d (3+2=5)."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the maximum number of electrons that can occupy a single f-subshell (l = 3)?",
+    "options": [
+      "10",
+      "2",
+      "6",
+      "14"
+    ],
+    "correctIndex": 3,
+    "explanation": "An f-subshell contains 2l + 1 = 7 orbitals, each holding at most 2 opposite-spin electrons (7 × 2 = 14)."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the molecular geometry of sulfur hexafluoride (SF₆) according to VSEPR theory?",
+    "options": [
+      "Square planar",
+      "Octahedral",
+      "Trigonal bipyramidal",
+      "Tetrahedral"
+    ],
+    "correctIndex": 1,
+    "explanation": "Six bonding pairs and zero lone pairs around sulfur arrange symmetrically at 90° angles."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the molecular geometry of ammonia (NH₃) according to VSEPR theory?",
+    "options": [
+      "Tetrahedral",
+      "Trigonal planar",
+      "T-shaped",
+      "Trigonal pyramidal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nitrogen has 3 bonding pairs and 1 lone pair, which pushes the N–H bonds down to ~107°."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the hybridization of the central carbon atom in ethyne (acetylene, C₂H₂)?",
+    "options": [
+      "sp",
+      "sp²",
+      "sp³",
+      "sp³d"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each carbon forms two sigma bonds (linear, 180°) and two pi bonds, using sp hybrid orbitals."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the bond order of the diatomic nitrogen molecule (N₂) in molecular orbital theory?",
+    "options": [
+      "3",
+      "2",
+      "2.5",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "With 10 bonding electrons and 4 antibonding electrons, bond order = (10 − 4)/2 = 3 (a strong triple bond)."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Why is diatomic oxygen (O₂) paramagnetic despite having an even number of electrons?",
+    "options": [
+      "It has zero bonding electrons",
+      "It has two unpaired electrons in degenerate π* antibonding orbitals",
+      "It forms an ionic dimer",
+      "Its nucleus has excess neutrons"
+    ],
+    "correctIndex": 1,
+    "explanation": "Molecular orbital theory predicts two half-filled π*2p orbitals, explaining why liquid O₂ sticks between magnet poles."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the oxidation state of manganese in potassium permanganate (KMnO₄)?",
+    "options": [
+      "+4",
+      "+2",
+      "+7",
+      "+6"
+    ],
+    "correctIndex": 2,
+    "explanation": "With K = +1 and four O at −2 (−8 total), Mn must be +7 for overall neutrality."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the oxidation state of chlorine in perchloric acid (HClO₄)?",
+    "options": [
+      "+5",
+      "+7",
+      "+3",
+      "+1"
+    ],
+    "correctIndex": 1,
+    "explanation": "H (+1) + Cl + 4(−2) = 0 gives chlorine its highest common oxidation state of +7."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the gradual decrease in atomic and ionic radii across the lanthanide series (Ce to Lu) called?",
+    "options": [
+      "Lanthanide contraction",
+      "Inert pair effect",
+      "Shielding boost",
+      "Jahn–Teller effect"
+    ],
+    "correctIndex": 0,
+    "explanation": "Poor shielding by 4f electrons causes increasing effective nuclear charge to pull outer shells steadily inward."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Why do heavier p-block metals like lead (Pb) and thallium (Tl) often prefer oxidation states two lower than their group number?",
+    "options": [
+      "Lanthanide expansion",
+      "Hydrogen bonding",
+      "Inert pair effect",
+      "Resonance stabilization"
+    ],
+    "correctIndex": 2,
+    "explanation": "Relativistic stabilization keeps the valence s² electron pair tightly bound and reluctant to participate in bonding."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which pair of elements exhibits a classic \"diagonal relationship\" in the periodic table due to similar charge-to-size ratios?",
+    "options": [
+      "Oxygen and sulfur",
+      "Iron and gold",
+      "Lithium and magnesium",
+      "Sodium and potassium"
+    ],
+    "correctIndex": 2,
+    "explanation": "Li and Mg share similar electronegativities and ionic potentials, forming nitrides directly with N₂."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which noble gas formed the very first reported noble gas chemical compound (XePtF₆) in 1962?",
+    "options": [
+      "Argon",
+      "Neon",
+      "Helium",
+      "Xenon"
+    ],
+    "correctIndex": 3,
+    "explanation": "Neil Bartlett synthesized xenon hexafluoroplatinate because xenon’s first ionization energy is comparable to O₂’s."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which ligand binds to a central metal ion through six donor atoms (2 nitrogens and 4 oxygens), making it a hexadentate chelator?",
+    "options": [
+      "Cyanide",
+      "Ammonia",
+      "EDTA",
+      "Water"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ethylenediaminetetraacetate (EDTA⁴⁻) wraps tightly around metal ions like Ca²⁺ and Mg²⁺ in hardness titrations."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which law states that the rate of diffusion or effusion of a gas is inversely proportional to the square root of its molar mass?",
+    "options": [
+      "Dalton’s Law",
+      "Raoult’s Law",
+      "Henry’s Law",
+      "Graham’s Law"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lighter gases like hydrogen effuse much faster than heavier gases like oxygen at the same temperature."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which law states that the solubility of a gas in a liquid is directly proportional to the partial pressure of that gas above the liquid?",
+    "options": [
+      "Raoult’s Law",
+      "Henry’s Law",
+      "Boyle’s Law",
+      "Graham’s Law"
+    ],
+    "correctIndex": 1,
+    "explanation": "Henry’s Law explains why carbonated drinks fizz when opened and why divers risk decompression sickness (\"the bends\")."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which law states that the vapor pressure of an ideal solution component equals the mole fraction of that component times its pure vapor pressure?",
+    "options": [
+      "Henry’s Law",
+      "Arrhenius Law",
+      "Faraday’s Law",
+      "Raoult’s Law"
+    ],
+    "correctIndex": 3,
+    "explanation": "Raoult’s Law underpins fractional distillation and freezing-point depression calculations."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the van ’t Hoff factor (i) for fully dissociated magnesium chloride (MgCl₂) in dilute aqueous solution?",
+    "options": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "One formula unit of MgCl₂ dissociates into one Mg²⁺ and two Cl⁻ ions, yielding 3 particles total."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which condition guarantees that a chemical reaction is thermodynamically spontaneous at constant temperature and pressure?",
+    "options": [
+      "ΔS < 0 only",
+      "ΔH < 0 only",
+      "ΔG > 0",
+      "ΔG < 0"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gibbs free energy ΔG = ΔH − TΔS must be negative for a spontaneous forward process."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which law states that total enthalpy change for a reaction is independent of the pathway or number of intermediate steps?",
+    "options": [
+      "Nernst Law",
+      "Hess’s Law",
+      "Raoult’s Law",
+      "Kohlrausch’s Law"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because enthalpy is a state function, step enthalpies can be added or reversed algebraically."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "For a first-order chemical reaction, how does the half-life (t₁/₂) depend on the initial reactant concentration [A]₀?",
+    "options": [
+      "It is directly proportional to [A]₀",
+      "It is independent of [A]₀",
+      "It scales as [A]₀²",
+      "It is inversely proportional to [A]₀"
+    ],
+    "correctIndex": 1,
+    "explanation": "For first-order kinetics, t₁/₂ = ln(2)/k = 0.693/k, containing no concentration term."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What are the units of the rate constant (k) for a zero-order reaction?",
+    "options": [
+      "s⁻¹",
+      "L·mol⁻¹·s⁻¹",
+      "L²·mol⁻²·s⁻¹",
+      "mol·L⁻¹·s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "Since rate = k[A]⁰ = k, the zero-order rate constant shares the same units as reaction rate."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which equation relates the temperature dependence of a chemical reaction rate constant to its activation energy?",
+    "options": [
+      "van der Waals equation",
+      "Nernst equation",
+      "Arrhenius equation",
+      "Henderson–Hasselbalch equation"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Arrhenius equation k = A·e^(−E_a/RT) quantifies exponential speedups with temperature."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which equation calculates the reduction potential of an electrochemical cell under non-standard concentration conditions?",
+    "options": [
+      "Arrhenius equation",
+      "Nernst equation",
+      "Clausius–Clapeyron equation",
+      "Beer–Lambert law"
+    ],
+    "correctIndex": 1,
+    "explanation": "E = E° − (RT/nF) ln Q links measured voltage directly to reaction quotient and ion concentrations."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the approximate value of Faraday’s constant (electric charge carried by one mole of electrons)?",
+    "options": [
+      "8.314 C/mol",
+      "96,485 C/mol",
+      "6.022 × 10²³ C/mol",
+      "1.602 × 10⁻¹⁹ C/mol"
+    ],
+    "correctIndex": 1,
+    "explanation": "Multiplying elementary charge (1.602 × 10⁻¹⁹ C) by Avogadro’s number gives F ≈ 96,485 C/mol."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the standard electrode potential assigned by convention to the Standard Hydrogen Electrode (SHE) at all temperatures?",
+    "options": [
+      "+1.00 V",
+      "-0.76 V",
+      "+0.34 V",
+      "0.00 V"
+    ],
+    "correctIndex": 3,
+    "explanation": "All other half-cell standard reduction potentials are measured relative to SHE defined as 0 V."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "In a galvanic (voltaic) cell, which electrode is the site of oxidation and carries the negative sign?",
+    "options": [
+      "Anode",
+      "Electrolyte",
+      "Cathode",
+      "Salt bridge"
+    ],
+    "correctIndex": 0,
+    "explanation": "Remember \"AN OX, RED CAT\": oxidation always occurs at the anode, releasing electrons into the external circuit."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which equation estimates the pH of a buffer solution from pKₐ and the ratio of conjugate base to weak acid concentrations?",
+    "options": [
+      "Gibbs–Helmholtz equation",
+      "Henderson–Hasselbalch equation",
+      "Arrhenius equation",
+      "Nernst equation"
+    ],
+    "correctIndex": 1,
+    "explanation": "pH = pKₐ + log([A⁻]/[HA]) shows a buffer resists pH changes best when pH ≈ pKₐ."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What phenomenon causes the scattering of a visible light beam as it passes through a colloidal dispersion?",
+    "options": [
+      "Tyndall effect",
+      "Compton effect",
+      "Zeeman effect",
+      "Meissner effect"
+    ],
+    "correctIndex": 0,
+    "explanation": "Colloidal particles are large enough to scatter light sideways, making the beam path visible in fog or milk."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which rule states that ions with higher valence charge are vastly more effective at coagulating an oppositely charged sol?",
+    "options": [
+      "Hund’s rule",
+      "Hardy–Schulze rule",
+      "Markovnikov’s rule",
+      "Hückel’s rule"
+    ],
+    "correctIndex": 1,
+    "explanation": "For a negatively charged colloid, coagulating power follows Al³⁺ > Ba²⁺ > Na⁺."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "In the van der Waals equation for real gases, what does the constant \"a\" correct for?",
+    "options": [
+      "Electrical conductivity",
+      "Intermolecular attractive forces",
+      "Nuclear decay rate",
+      "Finite volume of gas molecules"
+    ],
+    "correctIndex": 1,
+    "explanation": "Attractions reduce wall collision pressure by a term a·n²/V², while \"b\" corrects for excluded molecular volume."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which colloidal system consists of a liquid dispersed inside a solid matrix, such as jelly or cheese?",
+    "options": [
+      "Gel",
+      "Emulsion",
+      "Aerosol",
+      "Foam"
+    ],
+    "correctIndex": 0,
+    "explanation": "A gel traps continuous liquid within a three-dimensional cross-linked solid network."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the key mechanistic feature of an SN2 nucleophilic substitution reaction?",
+    "options": [
+      "Single concerted step with Walden inversion of configuration",
+      "Requires zero solvent",
+      "Occurs fastest at tertiary carbons",
+      "Two-step reaction forming a planar carbocation"
+    ],
+    "correctIndex": 0,
+    "explanation": "The nucleophile performs a backside attack as the leaving group departs, flipping stereochemistry at the carbon."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "In what order do alkyl halides undergo SN1 solvolysis fastest?",
+    "options": [
+      "Primary > secondary > tertiary",
+      "Tertiary > secondary > primary",
+      "All react at identical speeds",
+      "Methyl > primary > tertiary"
+    ],
+    "correctIndex": 1,
+    "explanation": "SN1 proceeds through a carbocation intermediate, stabilized best by hyperconjugation and inductive donation on tertiary carbons."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "According to Markovnikov’s rule, when HBr adds across an unsymmetrical alkene without peroxides, where does the hydrogen atom attach?",
+    "options": [
+      "To the carbon bearing more hydrogens",
+      "To the oxygen atom",
+      "Always to the terminal carbon only",
+      "To the carbon bearing fewer hydrogens"
+    ],
+    "correctIndex": 0,
+    "explanation": "Protonation follows the path generating the more substituted, more stable carbocation intermediate."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "According to Hückel’s rule, a cyclic, planar, fully conjugated molecule is aromatic if it has how many π electrons?",
+    "options": [
+      "3n + 1",
+      "2n",
+      "4n + 2",
+      "4n"
+    ],
+    "correctIndex": 2,
+    "explanation": "Values like 2, 6, 10, 14 π electrons (n = 0, 1, 2, 3...) confer exceptional aromatic stability."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which reagent produces a bright \"silver mirror\" deposit when warmed with an aldehyde, distinguishing it from a ketone?",
+    "options": [
+      "Tollens’ reagent",
+      "Grignard reagent",
+      "Lucas reagent",
+      "Hinsberg reagent"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ammoniacal silver nitrate [Ag(NH₃)₂]⁺ oxidizes aldehydes to carboxylates while reducing Ag⁺ to metallic silver."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which test distinguishes primary, secondary, and tertiary alcohols based on reaction rate forming cloudy alkyl chlorides?",
+    "options": [
+      "Tollens’ test",
+      "Fehling’s test",
+      "Lucas test",
+      "Biuret test"
+    ],
+    "correctIndex": 2,
+    "explanation": "ZnCl₂ in concentrated HCl reacts almost instantly with 3° alcohols, in minutes with 2°, and barely at room temp with 1°."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which chemical test identifies methyl ketones (CH₃CO–) or ethanol by forming a bright yellow precipitate of CHI₃?",
+    "options": [
+      "Iodoform test",
+      "Tollens’ test",
+      "Fehling’s test",
+      "Victor Meyer test"
+    ],
+    "correctIndex": 0,
+    "explanation": "Warming with I₂ and NaOH yields yellow crystalline iodoform (triiodomethane)."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which reaction converts aldehydes lacking alpha-hydrogens (like benzaldehyde) into an alcohol and a carboxylate salt in strong base?",
+    "options": [
+      "Friedel–Crafts acylation",
+      "Cannizzaro reaction",
+      "Wurtz reaction",
+      "Aldol condensation"
+    ],
+    "correctIndex": 1,
+    "explanation": "One molecule is oxidized while a second is reduced in a base-induced disproportionation."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which coupling reaction joins two alkyl halides using sodium metal in dry ether to form a symmetrical alkane?",
+    "options": [
+      "Wurtz reaction",
+      "Williamson synthesis",
+      "Cannizzaro reaction",
+      "Kolbe’s reaction"
+    ],
+    "correctIndex": 0,
+    "explanation": "For example, 2CH₃Br + 2Na → CH₃–CH₃ + 2NaBr."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which classic synthesis reacts an alkoxide ion with a primary alkyl halide via SN2 to produce an ether?",
+    "options": [
+      "Friedel–Crafts reaction",
+      "Gabriel phthalimide synthesis",
+      "Sandmeyer reaction",
+      "Williamson ether synthesis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Using a primary halide minimizes competing elimination (E2) side reactions."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which organometallic reagent of formula R–MgX acts as a strong nucleophile and base to form new carbon–carbon bonds?",
+    "options": [
+      "Ziegler–Natta catalyst",
+      "Tollens’ reagent",
+      "Fehling’s reagent",
+      "Grignard reagent"
+    ],
+    "correctIndex": 3,
+    "explanation": "Discovered by Victor Grignard, R–MgX reacts readily with aldehydes, ketones, and esters but is destroyed by water."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which aromatic reaction attaches an alkyl or acyl group to a benzene ring using an AlCl₃ Lewis acid catalyst?",
+    "options": [
+      "Aldol reaction",
+      "Reimer–Tiemann reaction",
+      "Cannizzaro reaction",
+      "Friedel–Crafts reaction"
+    ],
+    "correctIndex": 3,
+    "explanation": "AlCl₃ generates a strong carbocation or acylium electrophile for electrophilic aromatic substitution."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which catalyst family enabled the stereospecific production of high-density polyethylene (HDPE) and polypropylene?",
+    "options": [
+      "Vanadium pentoxide",
+      "Platinum sponge",
+      "Ziegler–Natta catalysts",
+      "Lindlar catalyst"
+    ],
+    "correctIndex": 2,
+    "explanation": "Titanium- and aluminum-based Ziegler–Natta catalysts dramatically reduced pressures needed for linear polyolefins."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which partially poisoned palladium catalyst (Pd/CaCO₃ with quinoline/lead) reduces alkynes selectively to cis-alkenes?",
+    "options": [
+      "Lindlar catalyst",
+      "Ziegler–Natta catalyst",
+      "Raney nickel",
+      "Adams catalyst"
+    ],
+    "correctIndex": 0,
+    "explanation": "Poisoning stops reduction cleanly at the syn-addition alkene stage instead of going all the way to an alkane."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What are stereoisomers that are non-superimposable mirror images of each other called?",
+    "options": [
+      "Conformers",
+      "Diastereomers",
+      "Constitutional isomers",
+      "Enantiomers"
+    ],
+    "correctIndex": 3,
+    "explanation": "Enantiomers share identical boiling points and solubilities but rotate plane-polarized light in opposite directions."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is an equimolar (50:50) mixture of two enantiomers that shows zero net optical rotation called?",
+    "options": [
+      "Zwitterion",
+      "Diastereomeric pair",
+      "Meso compound",
+      "Racemic mixture"
+    ],
+    "correctIndex": 3,
+    "explanation": "Equal and opposite optical rotations cancel each other out externally in a racemate."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is an amino acid molecule carrying both a positive ammonium (–NH₃⁺) and a negative carboxylate (–COO⁻) charge at its isoelectric point called?",
+    "options": [
+      "Carbocation",
+      "Free radical",
+      "Enolate",
+      "Zwitterion"
+    ],
+    "correctIndex": 3,
+    "explanation": "Zwitterions remain electrically neutral overall yet have very high melting points due to strong ionic attractions."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the bond linking the carbonyl carbon of one amino acid to the nitrogen of the next in a polypeptide?",
+    "options": [
+      "Phosphodiester bond",
+      "Peptide (amide) bond",
+      "Glycosidic bond",
+      "Disulfide bridge"
+    ],
+    "correctIndex": 1,
+    "explanation": "Peptide bonds form by condensation, releasing one water molecule per linkage."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which type of structural isomerism is exhibited by keto and enol forms rapidly interconverting via proton shift?",
+    "options": [
+      "Optical isomerism",
+      "Geometric isomerism",
+      "Tautomerism",
+      "Chain isomerism"
+    ],
+    "correctIndex": 2,
+    "explanation": "Keto–enol tautomerism moves a hydrogen atom and shifts a double bond simultaneously."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the process of separating a racemic mixture into its pure enantiomers called?",
+    "options": [
+      "Resolution",
+      "Inversion",
+      "Epimerization",
+      "Racemization"
+    ],
+    "correctIndex": 0,
+    "explanation": "Resolution often converts enantiomers into diastereomeric salts that differ in solubility."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which reaction introduces a formyl (–CHO) group ortho to the hydroxyl group of phenol using chloroform and aqueous NaOH?",
+    "options": [
+      "Hoffmann bromamide",
+      "Reimer–Tiemann reaction",
+      "Kolbe’s electrolysis",
+      "Clemmensen reduction"
+    ],
+    "correctIndex": 1,
+    "explanation": "This reaction proceeds through a dichlorocarbene (:CCl₂) intermediate to form salicylaldehyde."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which reaction reduces a ketone or aldehyde carbonyl group completely to a methylene (–CH₂–) group using zinc amalgam and HCl?",
+    "options": [
+      "Clemmensen reduction",
+      "Rosenmund reduction",
+      "Cannizzaro reaction",
+      "Wolff–Kishner reduction"
+    ],
+    "correctIndex": 0,
+    "explanation": "Clemmensen works under acidic conditions, complementing basic Wolff–Kishner reduction."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which reaction converts an acyl chloride selectively into an aldehyde using H₂ and Pd/BaSO₄?",
+    "options": [
+      "Cannizzaro reaction",
+      "Rosenmund reduction",
+      "Wurtz reaction",
+      "Clemmensen reduction"
+    ],
+    "correctIndex": 1,
+    "explanation": "Barium sulfate moderates palladium’s activity so the aldehyde is not further reduced to an alcohol."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which rule predicts the major alkene product in E2 elimination reactions as the more substituted, more stable alkene?",
+    "options": [
+      "Pauli rule",
+      "Hund’s rule",
+      "Zaitsev’s (Saytzeff’s) rule",
+      "Markovnikov’s rule"
+    ],
+    "correctIndex": 2,
+    "explanation": "With small bases like ethoxide, thermodynamic stability favors the more heavily alkyl-substituted alkene."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which effect describes the donation of electron density from adjacent C–H sigma bonds into an empty p-orbital of a carbocation?",
+    "options": [
+      "Chelation",
+      "Resonance cancellation",
+      "Hyperconjugation",
+      "Inductive withdrawal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Also called \"no-bond resonance\", hyperconjugation strongly stabilizes tertiary over primary carbocations."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "Which spectroscopic technique detects functional groups by measuring molecular bond vibration absorption frequencies?",
+    "options": [
+      "Infrared (IR) spectroscopy",
+      "X-ray diffraction",
+      "Mass spectrometry",
+      "NMR spectroscopy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Characteristic stretches like O–H (~3300 cm⁻¹) and C=O (~1700 cm⁻¹) serve as clear functional group fingerprints."
+  },
+  {
+    "topicId": "sci-chemistry",
+    "difficulty": "hard",
+    "questionText": "What is the maximum number of electrons permitted in the entire n = 3 principal energy shell?",
+    "options": [
+      "8",
+      "32",
+      "2",
+      "18"
+    ],
+    "correctIndex": 3,
+    "explanation": "By the 2n² rule, n = 3 contains 3s (2), 3p (6), and 3d (10) electrons totaling 2(9) = 18."
+  }
+]

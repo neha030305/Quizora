@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the next number in the series: 7, 16, 25, 34, 43, ?",
+    "options": [
+      "54",
+      "52",
+      "50",
+      "61"
+    ],
+    "correctIndex": 1,
+    "explanation": "This is an arithmetic progression with a common difference of +9 (7 → 16 → 25 → 34 → 43). Adding 9 to 43 gives 52."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the next number in the series: 95, 84, 73, 62, 51, ?",
+    "options": [
+      "42",
+      "39",
+      "40",
+      "29"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each term decreases by 11. So 51 − 11 = 40."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the next number in the series: 2, 6, 18, 54, 162, ?",
+    "options": [
+      "432",
+      "586",
+      "486",
+      "324"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each term is multiplied by 3 to get the next term. So 162 × 3 = 486."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the next number in the series: 8, 27, 64, 125, 216, ?",
+    "options": [
+      "360",
+      "343",
+      "341",
+      "324"
+    ],
+    "correctIndex": 1,
+    "explanation": "The terms are cubes of consecutive integers starting from 2: 2³=8, 3³=27, 4³=64, 5³=125, 6³=216, and 7³=343."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the next number in the series: 11, 13, 17, 19, 23, ?",
+    "options": [
+      "25",
+      "27",
+      "29",
+      "31"
+    ],
+    "correctIndex": 2,
+    "explanation": "The series lists consecutive prime numbers starting from 11. The next prime after 23 is 29."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the next number in the series: 3, 5, 9, 15, 23, ?",
+    "options": [
+      "35",
+      "31",
+      "33",
+      "32"
+    ],
+    "correctIndex": 2,
+    "explanation": "The differences between consecutive terms are +2, +4, +6, +8. The next difference is +10, so 23 + 10 = 33."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the next number in the series: 3, 5, 8, 13, 21, 34, ?",
+    "options": [
+      "52",
+      "55",
+      "56",
+      "54"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each term from the third onward is the sum of the two preceding terms (Fibonacci rule): 21 + 34 = 55."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the next number in the series: 5, 10, 17, 26, 37, ?",
+    "options": [
+      "50",
+      "48",
+      "52",
+      "49"
+    ],
+    "correctIndex": 0,
+    "explanation": "The terms follow n² + 1 for n = 2, 3, 4, 5, 6, 7: 7² + 1 = 50. (Differences are +5, +7, +9, +11, +13.)"
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the next number in the series: 4, 7, 13, 25, 49, ?",
+    "options": [
+      "99",
+      "97",
+      "98",
+      "95"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each term is obtained by multiplying the previous term by 2 and subtracting 1: 49 × 2 − 1 = 97."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the next number in the series: 10, 25, 14, 22, 18, 19, 22, ?",
+    "options": [
+      "16",
+      "26",
+      "15",
+      "17"
+    ],
+    "correctIndex": 0,
+    "explanation": "Two alternating series are interleaved: odd positions (+4): 10, 14, 18, 22; even positions (−3): 25, 22, 19, ?. So the 8th term is 19 − 3 = 16."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the next number in the series: 2, 3, 11, 38, 102, ?",
+    "options": [
+      "225",
+      "230",
+      "216",
+      "227"
+    ],
+    "correctIndex": 3,
+    "explanation": "Consecutive differences are cubes: +1³ (1), +2³ (8), +3³ (27), +4³ (64). Adding +5³ (125) to 102 gives 227."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the next number in the series: 2, 12, 36, 80, 150, ?",
+    "options": [
+      "250",
+      "260",
+      "252",
+      "240"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each term follows n³ + n² for n = 1, 2, 3, 4, 5, 6: 1+1=2, 8+4=12, 27+9=36, 64+16=80, 125+25=150, and 6³ + 6² = 216 + 36 = 252."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the missing number in the series: 1, 3, 7, 15, ?, 63",
+    "options": [
+      "29",
+      "33",
+      "30",
+      "31"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each term is (previous × 2) + 1 (equivalently 2ⁿ − 1). Thus 15 × 2 + 1 = 31, and checking next: 31 × 2 + 1 = 63."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the next number in the series: 5, 10, 13, 26, 29, 58, ?",
+    "options": [
+      "61",
+      "59",
+      "64",
+      "116"
+    ],
+    "correctIndex": 0,
+    "explanation": "The operations alternate between ×2 and +3: 5×2=10, 10+3=13, 13×2=26, 26+3=29, 29×2=58, and 58+3 = 61."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the next number in the series: 2, 5, 17, 71, 359, ?",
+    "options": [
+      "2154",
+      "2160",
+      "2159",
+      "2165"
+    ],
+    "correctIndex": 2,
+    "explanation": "The rule is ×k + (k−1) for k = 2, 3, 4, 5, 6: 2×2+1=5, 5×3+2=17, 17×4+3=71, 71×5+4=359, and 359×6+5 = 2159."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the next number in the series: 16, 8, 8, 12, 24, ?",
+    "options": [
+      "54",
+      "60",
+      "72",
+      "48"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each term is multiplied by 0.5, 1, 1.5, 2, 2.5 successively: 16×0.5=8, 8×1=8, 8×1.5=12, 12×2=24, and 24×2.5 = 60."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the wrong number in the series: 10, 14, 23, 38, 64, 100.",
+    "options": [
+      "38",
+      "64",
+      "23",
+      "14"
+    ],
+    "correctIndex": 0,
+    "explanation": "Consecutive differences should be consecutive squares (+2², +3², +4², +5², +6²): 10+4=14, 14+9=23, 23+16=39, 39+25=64, 64+36=100. Therefore 38 is wrong and should be 39."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the wrong number in the series: 6, 15, 35, 77, 145, 221.",
+    "options": [
+      "221",
+      "145",
+      "77",
+      "35"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each term is the product of two consecutive primes: 2×3=6, 3×5=15, 5×7=35, 7×11=77, 11×13=143, 13×17=221. So 145 is wrong and should be 143."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the next number in the series: 1, 7, 19, 39, 69, ?",
+    "options": [
+      "109",
+      "107",
+      "113",
+      "111"
+    ],
+    "correctIndex": 3,
+    "explanation": "First differences are 6, 12, 20, 30; second differences are 6, 8, 10. Next second difference is 12, so next first difference is 30+12=42. Thus 69 + 42 = 111."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the next number in the series: 0, 3, 5, 25, 119, ?",
+    "options": [
+      "721",
+      "719",
+      "720",
+      "722"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each term is n! + (−1)ⁿ for n = 1 to 6: 1!−1=0, 2!+1=3, 3!−1=5, 4!+1=25, 5!−1=119, and 6!+1 = 720 + 1 = 721."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the next letter in the series: B, F, J, N, R, ?",
+    "options": [
+      "V",
+      "U",
+      "W",
+      "X"
+    ],
+    "correctIndex": 0,
+    "explanation": "Letter positions increase by +4 each step: B(2), F(6), J(10), N(14), R(18). Adding 4 gives 22 → V."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the next letter in the series: Z, W, T, Q, N, ?",
+    "options": [
+      "K",
+      "M",
+      "J",
+      "L"
+    ],
+    "correctIndex": 0,
+    "explanation": "Letter positions decrease by 3 each time: Z(26), W(23), T(20), Q(17), N(14), and 14 − 3 = 11 → K."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the next term in the series: AC, CE, EG, GI, ?",
+    "options": [
+      "HJ",
+      "IL",
+      "IK",
+      "JL"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both letters shift forward by +2 in each term (and each term starts with the previous term's second letter): I → K gives IK."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the next letter in the series: A, B, D, G, K, ?",
+    "options": [
+      "O",
+      "P",
+      "R",
+      "Q"
+    ],
+    "correctIndex": 1,
+    "explanation": "The step increases by 1 each time (+1, +2, +3, +4, +5): K(11) + 5 = 16 → P."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the next term in the series: A2, C5, E8, G11, ?",
+    "options": [
+      "I14",
+      "I15",
+      "H14",
+      "J14"
+    ],
+    "correctIndex": 0,
+    "explanation": "Letters advance by +2 (A, C, E, G, I) and numbers advance by +3 (2, 5, 8, 11, 14), giving I14."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the next term in the series: BY, DW, FU, HS, ?",
+    "options": [
+      "IR",
+      "KP",
+      "JQ",
+      "JP"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each pair consists of opposite letters (sum of positions = 27). The first letters advance by +2: B, D, F, H, J. The opposite of J(10) is Q(17), giving JQ."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the next letter in the series: M, R, W, B, G, ?",
+    "options": [
+      "M",
+      "N",
+      "L",
+      "K"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each letter shifts forward by +5 cyclically (A follows Z): M→R→W→B→G. G(7) + 5 = 12 → L."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the next term in the series: AAA, BCD, CEG, DGJ, ?",
+    "options": [
+      "EIL",
+      "EHM",
+      "EIM",
+      "FIM"
+    ],
+    "correctIndex": 2,
+    "explanation": "First letter shifts +1 (A→B→C→D→E), second shifts +2 (A→C→E→G→I), third shifts +3 (A→D→G→J→M), giving EIM."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the next term in the series: D4, F9, H16, J25, ?",
+    "options": [
+      "M36",
+      "L35",
+      "L36",
+      "K36"
+    ],
+    "correctIndex": 2,
+    "explanation": "Letters step by +2 (D, F, H, J, L) and numbers are consecutive squares (2², 3², 4², 5², 6² = 36), giving L36."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the next term in the series: B6D, C9F, D12H, E15J, ?",
+    "options": [
+      "F17L",
+      "G18L",
+      "F18L",
+      "F19K"
+    ],
+    "correctIndex": 2,
+    "explanation": "First letter shifts +1 (B→C→D→E→F), last letter shifts +2 (D→F→H→J→L), and the middle number is the sum of their alphabet positions: F(6) + L(12) = 18 → F18L."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Which sequence of letters completes the repeating pattern: PQ_SP_RSP_RSP_RS?",
+    "options": [
+      "QRQQ",
+      "RPQQ",
+      "RQQR",
+      "RQQQ"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 4-letter block \"PQRS\" repeats four times: PQ[R]S / P[Q]RS / P[Q]RS / P[Q]RS. The missing letters are RQQQ."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the next letter in the series: B, C, E, G, K, M, ?",
+    "options": [
+      "P",
+      "Q",
+      "O",
+      "R"
+    ],
+    "correctIndex": 1,
+    "explanation": "The alphabet positions of the letters are consecutive primes: 2(B), 3(C), 5(E), 7(G), 11(K), 13(M). The next prime is 17 → Q."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the next letter in the series: T, V, Z, B, F, ?",
+    "options": [
+      "J",
+      "I",
+      "H",
+      "G"
+    ],
+    "correctIndex": 2,
+    "explanation": "The shifts alternate between +2 and +4 with wrap-around: T(+2)→V, V(+4)→Z, Z(+2)→B, B(+4)→F, F(+2)→H."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the next letter in the series: A, B, C, E, H, M, ?",
+    "options": [
+      "S",
+      "U",
+      "V",
+      "T"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 1-based alphabet positions follow a Fibonacci rule: A(1), B(2), C(3), E(5), H(8), M(13). Next is 8 + 13 = 21 → U."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the next term in the series: A2, B5, D11, G23, ?",
+    "options": [
+      "K45",
+      "J47",
+      "L47",
+      "K47"
+    ],
+    "correctIndex": 3,
+    "explanation": "Letters advance by +1, +2, +3, +4 (A→B→D→G→K), and numbers follow (n × 2) + 1: 23 × 2 + 1 = 47, yielding K47."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the missing term in the series: Z2A, W4D, T8G, ?, N32M",
+    "options": [
+      "Q16K",
+      "Q16J",
+      "R16J",
+      "Q14J"
+    ],
+    "correctIndex": 1,
+    "explanation": "First letter steps −3 (Z, W, T, Q, N), middle number doubles (2, 4, 8, 16, 32), and last letter steps +3 (A, D, G, J, M), giving Q16J."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "In a certain code, BOOK is written as ERRN. How is PAGE written in that code?",
+    "options": [
+      "SDJH",
+      "TEKI",
+      "RCIG",
+      "SDHF"
+    ],
+    "correctIndex": 0,
+    "explanation": "Every letter is shifted forward by +3 positions (B→E, O→R, O→R, K→N). Applying +3 to PAGE gives SDJH."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "If GOLD is coded as EMJB, how is IRON coded in the same language?",
+    "options": [
+      "GPML",
+      "HQNM",
+      "FOLK",
+      "GPMM"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each letter shifts backward by −2 positions (G→E, O→M, L→J, D→B). Applying −2 to IRON gives GPML."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "In a code language, TRAIN is written as NIART. How is PLANE written?",
+    "options": [
+      "ENALP",
+      "ENLAP",
+      "ELNAP",
+      "ENAPL"
+    ],
+    "correctIndex": 0,
+    "explanation": "The letters of the word are simply reversed. Reversing PLANE gives ENALP."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "In a code language, PEN = 35 (sum of letter positions where A=1, Z=26). What is the code for INK?",
+    "options": [
+      "34",
+      "36",
+      "33",
+      "32"
+    ],
+    "correctIndex": 0,
+    "explanation": "I=9, N=14, K=11. Their sum is 9 + 14 + 11 = 34."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "If STAR is coded as 5281 and CARE is coded as 9813, how is RACE coded in the same code?",
+    "options": [
+      "1893",
+      "9183",
+      "1839",
+      "1892"
+    ],
+    "correctIndex": 0,
+    "explanation": "Direct substitution gives R=1, A=8, C=9, E=3. So RACE is coded as 1893."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "If \"sky\" is called \"water\", \"water\" is called \"air\", \"air\" is called \"soil\", and \"soil\" is called \"fire\", where do fish live?",
+    "options": [
+      "water",
+      "fire",
+      "air",
+      "soil"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fish naturally live in \"water\". According to the code, \"water\" is called \"air\"."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "In a certain code, HERO is written as IGUS. How is ZERO written in the same code?",
+    "options": [
+      "AGUS",
+      "AFUS",
+      "ZGUS",
+      "AGTR"
+    ],
+    "correctIndex": 0,
+    "explanation": "The letters shift by +1, +2, +3, +4 respectively: Z(+1)→A, E(+2)→G, R(+3)→U, O(+4)→S, giving AGUS."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "If MANGO is coded as NZOFP, how is APPLE coded?",
+    "options": [
+      "BOQKD",
+      "BOQKF",
+      "BOQMF",
+      "BQQKD"
+    ],
+    "correctIndex": 1,
+    "explanation": "The shifts alternate +1, −1, +1, −1, +1: A(+1)→B, P(−1)→O, P(+1)→Q, L(−1)→K, E(+1)→F, giving BOQKF."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "In a code language, KING is written as PRMT. How is LION written in that code?",
+    "options": [
+      "OSLM",
+      "OLRN",
+      "ORLM",
+      "ORML"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each letter is replaced by its opposite letter in the alphabet (position sum = 27): L(12)→O(15), I(9)→R(18), O(15)→L(12), N(14)→M(13), giving ORLM."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "In a certain code, ROAD is written as EBPS. How is LAMP written in that code?",
+    "options": [
+      "MBNQ",
+      "QMBP",
+      "QMBN",
+      "QNBM"
+    ],
+    "correctIndex": 3,
+    "explanation": "First reverse the word (LAMP → PMAL), then shift every letter forward by +1 (P→Q, M→N, A→B, L→M) to get QNBM."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "If SUN is coded as 27 using reverse alphabet positions (Z=1, Y=2, ..., A=26), what is the code for FOG?",
+    "options": [
+      "28",
+      "55",
+      "53",
+      "49"
+    ],
+    "correctIndex": 2,
+    "explanation": "With Z=1..A=26 (position = 27 − standard): F=21, O=12, G=20. Sum = 21 + 12 + 20 = 53."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "In a code language, \"bright blue sky\" is \"pa ki no\", \"deep blue sea\" is \"la ki tu\", and \"bright red sun\" is \"no me ro\". What is the code for \"sky\"?",
+    "options": [
+      "pa",
+      "ki",
+      "no",
+      "la"
+    ],
+    "correctIndex": 0,
+    "explanation": "Comparing statements 1 and 2, \"blue\" = \"ki\". Comparing 1 and 3, \"bright\" = \"no\". The remaining word in statement 1 is \"sky\", so \"sky\" = \"pa\"."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "In a certain code, GO = 44 and SKY = 165. What is the code for RED?",
+    "options": [
+      "108",
+      "54",
+      "27",
+      "81"
+    ],
+    "correctIndex": 3,
+    "explanation": "The rule is (sum of A=1..Z=26 positions) × (number of letters): GO = (7+15)×2 = 44; SKY = (19+11+25)×3 = 165. So RED = (18+5+4)×3 = 27×3 = 81."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "In a code language, WORK is written as PXLS. How is TIME written in that code?",
+    "options": [
+      "JUFM",
+      "UJNF",
+      "KUFN",
+      "JUFN"
+    ],
+    "correctIndex": 3,
+    "explanation": "Swap each adjacent pair of letters (TIME → ITEM), then shift every letter by +1 (I→J, T→U, E→F, M→N) to get JUFN."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "In a certain code, STEAM is written as RSFBL. How is HOUSE written?",
+    "options": [
+      "HPVRG",
+      "GPVRF",
+      "IPVTF",
+      "GPTVF"
+    ],
+    "correctIndex": 1,
+    "explanation": "Every vowel shifts +1 and every consonant shifts −1. For HOUSE: H(−1)→G, O(+1)→P, U(+1)→V, S(−1)→R, E(+1)→F, giving GPVRF."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "If BAD is coded as 4-2-8, how is ACE coded?",
+    "options": [
+      "4-6-10",
+      "2-6-10",
+      "2-6-9",
+      "1-3-5"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each letter's alphabet position (A=1..Z=26) is doubled: A=1→2, C=3→6, E=5→10, giving 2-6-10."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "In a certain code, SILVER is written as LISXGT. How is GOLDEN written in that code?",
+    "options": [
+      "OLGFGP",
+      "LOGEGP",
+      "LOGFGO",
+      "LOGFGP"
+    ],
+    "correctIndex": 3,
+    "explanation": "The first 3 letters are reversed (GOL → LOG) and the last 3 letters are each shifted by +2 (D→F, E→G, N→P), giving LOGFGP."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "In a code language, MINT is written as GMRN. How is SALT written in that code?",
+    "options": [
+      "GOZI",
+      "GOZH",
+      "GOSH",
+      "HOZG"
+    ],
+    "correctIndex": 1,
+    "explanation": "Replace each letter with its opposite (A↔Z, etc.) and reverse the result. SALT → HZOG → reversed gives GOZH."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "A is the father of B. C is the sister of B. D is the wife of A. How is D related to C?",
+    "options": [
+      "Sister",
+      "Grandmother",
+      "Aunt",
+      "Mother"
+    ],
+    "correctIndex": 3,
+    "explanation": "B and C are siblings and A is their father. Since D is A's wife, D is the mother of both B and C."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "X is the son of Y. Y is the daughter of Z. How is Z related to X?",
+    "options": [
+      "Parent",
+      "Cousin",
+      "Uncle",
+      "Maternal grandparent"
+    ],
+    "correctIndex": 3,
+    "explanation": "Y is X's mother and Z is Y's parent. Therefore Z is X's maternal grandparent."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Pointing to a girl, Rohan says, \"She is the sister of my mother's son.\" (Rohan has no other brothers.) How is the girl related to Rohan?",
+    "options": [
+      "Niece",
+      "Aunt",
+      "Sister",
+      "Cousin"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"My mother's son\" is Rohan himself. The sister of Rohan is Rohan's sister."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "K is the wife of L. M is the brother of L. How is M related to K?",
+    "options": [
+      "Cousin",
+      "Father-in-law",
+      "Brother-in-law",
+      "Uncle"
+    ],
+    "correctIndex": 2,
+    "explanation": "M is the brother of K's husband (L). Therefore, M is K's brother-in-law."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "P is the daughter of Q. Q is the brother of R. R is the mother of S. How is Q related to S?",
+    "options": [
+      "Father",
+      "Paternal uncle",
+      "Maternal uncle",
+      "Brother"
+    ],
+    "correctIndex": 2,
+    "explanation": "Q is the brother of S's mother (R), so Q is S's maternal uncle."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Pointing to a man in a photo, Kavita says, \"His mother is the only daughter of my father.\" How is Kavita related to the man?",
+    "options": [
+      "Grandmother",
+      "Mother",
+      "Aunt",
+      "Sister"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"The only daughter of my father\" is Kavita herself. Since she is the man's mother, Kavita is the man's mother."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Introducing a woman, Deepak says, \"Her father is the only son of my paternal grandfather.\" How is Deepak related to the woman?",
+    "options": [
+      "Brother",
+      "Cousin",
+      "Father",
+      "Uncle"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"The only son of my paternal grandfather\" is Deepak's father. Since the woman's father is also Deepak's father, Deepak is her brother."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "If \"A @ B\" means A is the mother of B, \"A # B\" means A is the brother of B, and \"A $ B\" means A is the husband of B, how is P related to S in \"P $ Q @ R # S\"?",
+    "options": [
+      "Brother",
+      "Uncle",
+      "Father",
+      "Grandfather"
+    ],
+    "correctIndex": 2,
+    "explanation": "P $ Q: P is Q's husband. Q @ R: Q is R's mother. R # S: R is S's brother. So Q is S's mother and P is Q's husband, meaning P is S's father."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "If \"A * B\" means A is the daughter of B, \"A % B\" means A is the sister of B, and \"A ^ B\" means A is the father of B, how is M related to P in \"M * N ^ O % P\"?",
+    "options": [
+      "Cousin",
+      "Mother",
+      "Aunt",
+      "Sister"
+    ],
+    "correctIndex": 3,
+    "explanation": "N is the father of O and P (since O is P's sister). M is the daughter of N, so M is the sister of P."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "A is the son-in-law of B. C is the wife of A. D is the only brother of C. How is D related to B?",
+    "options": [
+      "Nephew",
+      "Brother",
+      "Father",
+      "Son"
+    ],
+    "correctIndex": 3,
+    "explanation": "Since A is B's son-in-law and C is A's wife, C is B's daughter. D is C's brother, so D is B's son."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Suresh says to Neha, \"Your brother's father is my father's only son.\" How is Suresh related to Neha?",
+    "options": [
+      "Brother",
+      "Father",
+      "Grandfather",
+      "Uncle"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"My father's only son\" is Suresh himself. Thus Neha's brother's father is Suresh, which means Suresh is Neha's father."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "In a family of six (P, Q, R, S, T, U) with two married couples: P is the father of S and grandfather of R. Q is the wife of P. S is married to T. U is the daughter of T. How is U related to P?",
+    "options": [
+      "Niece",
+      "Daughter",
+      "Granddaughter",
+      "Sister"
+    ],
+    "correctIndex": 2,
+    "explanation": "P and Q are the grandparents, and S (with spouse T) is their child. Since U is T's daughter, U is the child of S and T, making U the granddaughter of P."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "If \"A + B\" means A is the father of B, \"A − B\" means A is the mother of B, \"A × B\" means A is the brother of B, and \"A ÷ B\" means A is the sister of B, which expression shows that X is the maternal aunt of Y?",
+    "options": [
+      "X − Z ÷ Y",
+      "X × Z − Y",
+      "X ÷ Z − Y",
+      "X ÷ Z + Y"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"X ÷ Z\" means X is the sister of Z, and \"Z − Y\" means Z is the mother of Y. Thus X is the sister of Y's mother, i.e., X is Y's maternal aunt."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "A is the brother of B. B is the sister of C. C is the father of D. D is the brother of E. F is the wife of C. How is F related to B?",
+    "options": [
+      "Aunt",
+      "Cousin",
+      "Sister-in-law",
+      "Mother-in-law"
+    ],
+    "correctIndex": 2,
+    "explanation": "A, B, and C are siblings, with B being female and C being male. F is the wife of B's brother C, so F is B's sister-in-law."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Pointing to a boy, a married woman says, \"He is the son of the daughter of my husband's mother's only son.\" How is the woman related to the boy?",
+    "options": [
+      "Maternal grandmother",
+      "Aunt",
+      "Mother",
+      "Mother-in-law"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"My husband's mother's only son\" is the woman's husband. The daughter of her husband is her own daughter. The son of her daughter is her grandson, so she is the boy's maternal grandmother."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "M is the mother of N. N is the brother of O. O is the daughter of S. S is married to M. O is married to P. R is the son of O. How is M related to R?",
+    "options": [
+      "Paternal grandmother",
+      "Great-grandmother",
+      "Mother",
+      "Maternal grandmother"
+    ],
+    "correctIndex": 3,
+    "explanation": "M (female) and S are married, so M is O's mother. Since R is the son of O (female), M is R's mother's mother, i.e., maternal grandmother."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Sonia walks 3 km East, then turns left and walks 4 km. What is her shortest distance from the starting point?",
+    "options": [
+      "5 km",
+      "4.5 km",
+      "6 km",
+      "7 km"
+    ],
+    "correctIndex": 0,
+    "explanation": "East and North are perpendicular. By Pythagoras, distance = √(3² + 4²) = √(9 + 16) = √25 = 5 km."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "A man faces North. He turns 90° clockwise, then 90° clockwise again, and finally 90° anticlockwise. Which direction is he facing now?",
+    "options": [
+      "West",
+      "South",
+      "North",
+      "East"
+    ],
+    "correctIndex": 3,
+    "explanation": "North → (+90° CW) East → (+90° CW) South → (−90° CCW) East."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Karan walks 9 m South, then turns right and walks 12 m. How far is he from his starting point?",
+    "options": [
+      "13 m",
+      "15 m",
+      "21 m",
+      "18 m"
+    ],
+    "correctIndex": 1,
+    "explanation": "Facing South, turning right goes West. By Pythagoras, distance = √(9² + 12²) = √(81 + 144) = √225 = 15 m."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "A hiker faces South-West. She turns 135° clockwise. Which direction is she facing now?",
+    "options": [
+      "North-East",
+      "North",
+      "North-West",
+      "West"
+    ],
+    "correctIndex": 1,
+    "explanation": "Turning clockwise from South-West in 45° steps: W (45°), NW (90°), N (135°). She is now facing North."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "A cyclist rides 10 km West, turns left and rides 6 km, then turns left and rides 10 km. In which direction and how far is she from the starting point?",
+    "options": [
+      "10 km South",
+      "16 km South",
+      "6 km North",
+      "6 km South"
+    ],
+    "correctIndex": 3,
+    "explanation": "West (10 km) and East (10 km) cancel out completely. She is left 6 km South of her starting point."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "If East is called South, what is North called under the same rotation?",
+    "options": [
+      "West",
+      "North-East",
+      "South",
+      "East"
+    ],
+    "correctIndex": 3,
+    "explanation": "Moving East to South is a 90° clockwise shift. Shifting North by 90° clockwise gives East."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Maya walks 8 km North, then turns right and walks 15 km. How far and in which direction is she from her starting point?",
+    "options": [
+      "17 km North-East",
+      "17 km North-West",
+      "23 km North-East",
+      "16 km North-East"
+    ],
+    "correctIndex": 0,
+    "explanation": "Displacement is 8 km North and 15 km East. Distance = √(8² + 15²) = √(64 + 225) = √289 = 17 km, in the North-East direction."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Ravi walks 10 km North, turns right and walks 24 km, then turns right again and walks 3 km. What is his shortest distance from the start?",
+    "options": [
+      "25 km",
+      "31 km",
+      "26 km",
+      "27 km"
+    ],
+    "correctIndex": 0,
+    "explanation": "Net North = 10 − 3 = 7 km; Net East = 24 km. By Pythagoras, √(7² + 24²) = √(49 + 576) = √625 = 25 km."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "One evening before sunset, Rohit and Neha stood talking face to face. Rohit's shadow fell directly to Neha's right. Which direction was Rohit facing?",
+    "options": [
+      "North",
+      "West",
+      "East",
+      "South"
+    ],
+    "correctIndex": 3,
+    "explanation": "In the evening, the sun is in the West, so shadows fall East. Since East was to Neha's right, Neha faced North. Because they faced each other, Rohit faced South."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "A drone faces North-West. It rotates 135° clockwise, then 90° anticlockwise, and finally 180° clockwise. Which direction does it face now?",
+    "options": [
+      "East",
+      "South",
+      "North",
+      "West"
+    ],
+    "correctIndex": 1,
+    "explanation": "Net turn = 135° − 90° + 180° = +225° clockwise. From NW, +45°→N, +90°→NE, +135°→E, +180°→SE, +225°→South."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "If North becomes South-West under a uniform rotation, what does East become?",
+    "options": [
+      "South",
+      "South-East",
+      "North-West",
+      "North-East"
+    ],
+    "correctIndex": 2,
+    "explanation": "North → South-West is a 135° anticlockwise (or 225° clockwise) turn. Applying 135° anticlockwise to East gives NE (45°), N (90°), North-West (135°)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Town B is 12 km East of Town A. Town C is 16 km South of Town B. How far and in which direction is Town C from Town A?",
+    "options": [
+      "28 km South-East",
+      "20 km South-West",
+      "20 km South-East",
+      "20 km North-East"
+    ],
+    "correctIndex": 2,
+    "explanation": "C is 12 km East and 16 km South of A. Distance = √(12² + 16²) = √(144 + 256) = √400 = 20 km in the South-East direction."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Neha walks 5 km West from home, then turns right and walks 12 km to reach a library. What is the straight-line distance from her home to the library?",
+    "options": [
+      "17 km",
+      "15 km",
+      "13 km",
+      "14 km"
+    ],
+    "correctIndex": 2,
+    "explanation": "Turning right from West heads North. Displacement is 5 km West and 12 km North. Distance = √(5² + 12²) = √169 = 13 km."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "A courier drives 25 km East, turns left and drives 18 km, turns left and drives 16 km, and finally turns right and drives 22 km. How far is the courier from the starting point?",
+    "options": [
+      "45 km",
+      "43 km",
+      "39 km",
+      "41 km"
+    ],
+    "correctIndex": 3,
+    "explanation": "Net East = 25 − 16 = 9 km; Net North = 18 + 22 = 40 km. Straight-line distance = √(9² + 40²) = √(81 + 1600) = √1681 = 41 km."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Arjun runs 20 m South, turns left and runs 15 m, turns right and runs 15 m, then turns right and runs 3 m. What is his shortest distance from the start?",
+    "options": [
+      "38 m",
+      "37 m",
+      "43 m",
+      "35 m"
+    ],
+    "correctIndex": 1,
+    "explanation": "Directions: 20 m S, then 15 m E, then 15 m S, then 3 m W. Net South = 35 m; Net East = 12 m. Distance = √(12² + 35²) = √(144 + 1225) = √1369 = 37 m."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "A boat sails 30 km North, turns East and sails 20 km, then turns South and sails 9 km. How far and in which direction is the boat from its starting port?",
+    "options": [
+      "29 km North-East",
+      "29 km North-West",
+      "31 km North-East",
+      "28 km North-East"
+    ],
+    "correctIndex": 0,
+    "explanation": "Net North = 30 − 9 = 21 km; Net East = 20 km. By Pythagoras, √(20² + 21²) = √(400 + 441) = √841 = 29 km North-East."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "From the same point, Amar walks 12 km North then 9 km West, while Bala walks 3 km East then 4 km South. What is the shortest distance between Amar and Bala?",
+    "options": [
+      "25 km",
+      "22 km",
+      "18 km",
+      "20 km"
+    ],
+    "correctIndex": 3,
+    "explanation": "Amar is at (−9, 12) and Bala is at (3, −4). Horizontal gap = 3 − (−9) = 12 km; vertical gap = 12 − (−4) = 16 km. Distance = √(12² + 16²) = 20 km."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "A person starts walking in a certain direction, turns 90° clockwise, walks some distance, turns 135° clockwise, walks again, and finally turns 45° anticlockwise to end up facing South-West. In which direction did the person start walking?",
+    "options": [
+      "North-West",
+      "South-East",
+      "West",
+      "North-East"
+    ],
+    "correctIndex": 3,
+    "explanation": "Net rotation = +90° + 135° − 45° = +180° clockwise. Reversing 180° from South-West gives North-East."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "What is the angle between the hour and minute hands of a clock at 6:00?",
+    "options": [
+      "180°",
+      "165°",
+      "120°",
+      "150°"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each hour mark is 30° apart. At 6:00, the hands are 6 hour marks apart: 6 × 30° = 180°."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "What is the smaller angle between the hour and minute hands of a clock at 2:00?",
+    "options": [
+      "45°",
+      "60°",
+      "30°",
+      "90°"
+    ],
+    "correctIndex": 1,
+    "explanation": "At 2:00, the minute hand is at 12 and the hour hand is at 2. Angle = 2 × 30° = 60°."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "What is the smaller angle between the hour and minute hands of a clock at 9:30?",
+    "options": [
+      "115°",
+      "90°",
+      "95°",
+      "105°"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hour hand = 9×30 + 30×0.5 = 285°; minute hand = 30×6 = 180°. Difference = |285° − 180°| = 105°."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "If a clock shows 3:15, what time does its mirror image show?",
+    "options": [
+      "9:45",
+      "8:45",
+      "8:15",
+      "9:15"
+    ],
+    "correctIndex": 1,
+    "explanation": "Subtract the given time from 11:60 (12:00): 11:60 − 3:15 = 8:45."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Through how many degrees does the minute hand of a clock rotate in 20 minutes?",
+    "options": [
+      "100°",
+      "120°",
+      "110°",
+      "150°"
+    ],
+    "correctIndex": 1,
+    "explanation": "The minute hand moves 360° in 60 minutes, i.e., 6° per minute. In 20 minutes it moves 20 × 6° = 120°."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "How many times are the hour and minute hands of a clock opposite to each other (180° apart) in a 12-hour period?",
+    "options": [
+      "12",
+      "22",
+      "11",
+      "10"
+    ],
+    "correctIndex": 2,
+    "explanation": "The hands are opposite once every hour except between 5:00 and 7:00, where they are opposite only once (at exactly 6:00). Thus 12 − 1 = 11 times."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "What is the smaller angle between the hour and minute hands of a clock at 5:10?",
+    "options": [
+      "90°",
+      "105°",
+      "95°",
+      "100°"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hour hand = 5×30 + 10×0.5 = 155°; minute hand = 10×6 = 60°. Smaller angle = 155° − 60° = 95°."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "What is the smaller angle between the hour and minute hands of a clock at 7:20?",
+    "options": [
+      "100°",
+      "90°",
+      "110°",
+      "105°"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hour hand = 7×30 + 20×0.5 = 220°; minute hand = 20×6 = 120°. Difference = 220° − 120° = 100°."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "What is the reflex angle between the hour and minute hands of a clock at 9:15?",
+    "options": [
+      "195°",
+      "187.5°",
+      "180°",
+      "172.5°"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hour hand = 9×30 + 15×0.5 = 277.5°; minute hand = 15×6 = 90°. Angle difference = 277.5° − 90° = 187.5°, which is greater than 180°, so the reflex angle is 187.5° (smaller angle = 172.5°)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Through how many degrees does the hour hand of a clock turn from 8:00 AM to 2:30 PM on the same day?",
+    "options": [
+      "200°",
+      "195°",
+      "180°",
+      "210°"
+    ],
+    "correctIndex": 1,
+    "explanation": "From 8:00 AM to 2:30 PM is 6 hours 30 minutes = 6.5 hours. The hour hand turns 30° per hour: 6.5 × 30° = 195°."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "How many times do the hour and minute hands of a clock form a right angle (90°) in a full 24-hour day?",
+    "options": [
+      "44",
+      "46",
+      "22",
+      "48"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 12 hours, the hands are at 90° exactly 22 times (twice per hour, minus 2 overlaps at 3:00 and 9:00). In 24 hours: 22 × 2 = 44 times."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "A mirror-reflected wall clock appears to show 11:25. What is the actual time?",
+    "options": [
+      "1:35",
+      "12:25",
+      "11:35",
+      "12:35"
+    ],
+    "correctIndex": 3,
+    "explanation": "Subtract from 11:60 (12:00): 11:60 − 11:25 = 0:35, which on a 12-hour clock is 12:35."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "At what exact time between 4 and 5 o'clock do the hour and minute hands of a clock coincide?",
+    "options": [
+      "4:21 9/11",
+      "4:20",
+      "4:22 2/11",
+      "4:21 4/11"
+    ],
+    "correctIndex": 0,
+    "explanation": "At 4:00, the minute hand is 20 minute-spaces behind. To catch up, it must gain 20 spaces at 55/60 = 11/12 spaces per minute: t = 20 × 12/11 = 240/11 = 21 9/11 minutes past 4."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "At what time between 8 and 9 o'clock are the hour and minute hands of a clock directly opposite each other (180° apart)?",
+    "options": [
+      "8:10 10/11",
+      "8:11 1/11",
+      "8:10",
+      "8:15 5/11"
+    ],
+    "correctIndex": 0,
+    "explanation": "At 8:00, the hands are 240° apart. For them to be 180° apart, the minute hand must reduce the gap by 60° at 5.5°/min: t = 60 / 5.5 = 120/11 = 10 10/11 minutes past 8."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "At what time strictly between 3 and 4 o'clock are the hour and minute hands of a clock at right angles (90°)?",
+    "options": [
+      "3:30",
+      "3:32 8/11",
+      "3:33 1/11",
+      "3:32 4/11"
+    ],
+    "correctIndex": 1,
+    "explanation": "After 3:00 (already 90°), the minute hand must move 180° relative to the hour hand (90° to catch up + 90° ahead). At 5.5°/min: t = 180 / 5.5 = 360/11 = 32 8/11 minutes past 3."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "A faulty clock gains 5 minutes every true hour. It is set correctly at 6:00 AM. What is the true time when this clock shows 7:00 PM on the same day?",
+    "options": [
+      "6:05 PM",
+      "6:00 PM",
+      "5:55 PM",
+      "5:50 PM"
+    ],
+    "correctIndex": 1,
+    "explanation": "The faulty clock advances 65 minutes for every 60 true minutes. From 6:00 AM to 7:00 PM is 13 faulty hours = 780 faulty minutes. True elapsed time = 780 × (60/65) = 720 minutes = 12 hours, so true time is 6:00 PM."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "A clock loses 4 minutes every true hour. It is set accurately at 8:00 AM. What is the true time when the clock shows 10:00 PM on the same day?",
+    "options": [
+      "11:00 PM",
+      "10:44 PM",
+      "10:56 PM",
+      "11:04 PM"
+    ],
+    "correctIndex": 0,
+    "explanation": "The clock ticks 56 minutes for every 60 true minutes. From 8:00 AM to 10:00 PM is 14 faulty hours. True elapsed time = 14 × (60/56) = 15 hours, so the true time is 11:00 PM."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "A watch gains uniformly. It is 2 minutes slow at 12:00 noon on Sunday and 4 minutes fast at 12:00 noon on the following Wednesday. When did it show the exact correct time?",
+    "options": [
+      "12:00 noon on Monday",
+      "6:00 AM on Monday",
+      "12:00 noon on Tuesday",
+      "12:00 midnight on Sunday"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 72 hours (Sunday noon to Wednesday noon), the watch gains 2 + 4 = 6 minutes, i.e., 1 minute every 12 hours. To make up its initial 2-minute lag takes 2 × 12 = 24 hours, which is 12:00 noon on Monday."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "How many odd days are there in an ordinary (non-leap) year?",
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "correctIndex": 3,
+    "explanation": "An ordinary year has 365 days = 52 full weeks + 1 extra day (365 mod 7 = 1). Hence it has 1 odd day."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "How many odd days are there in a leap year?",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "correctIndex": 1,
+    "explanation": "A leap year has 366 days = 52 full weeks + 2 extra days (366 mod 7 = 2). Hence it has 2 odd days."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Which of the following century years IS a leap year under the Gregorian calendar?",
+    "options": [
+      "1900",
+      "2000",
+      "1800",
+      "2100"
+    ],
+    "correctIndex": 1,
+    "explanation": "A century year is a leap year only if it is divisible by 400. Among 1800, 1900, 2000, and 2100, only 2000 is divisible by 400."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "If today is Friday, what day of the week will it be 45 days from today?",
+    "options": [
+      "Tuesday",
+      "Sunday",
+      "Monday",
+      "Saturday"
+    ],
+    "correctIndex": 2,
+    "explanation": "45 ÷ 7 = 6 weeks and remainder 3 odd days. Friday + 3 days = Monday."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "If today is Tuesday, what day of the week was it 100 days ago?",
+    "options": [
+      "Monday",
+      "Saturday",
+      "Friday",
+      "Sunday"
+    ],
+    "correctIndex": 3,
+    "explanation": "100 mod 7 = 2 odd days. Moving 2 days backward from Tuesday gives Sunday."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "How many days are there in the month of February in the year 2028?",
+    "options": [
+      "28",
+      "27",
+      "30",
+      "29"
+    ],
+    "correctIndex": 3,
+    "explanation": "2028 is divisible by 4 and is not a century year, so it is a leap year. Therefore February 2028 has 29 days."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "How many odd days are there in the first 100 years (Year 1 to Year 100) of the Gregorian calendar?",
+    "options": [
+      "5",
+      "4",
+      "1",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "Years 1 to 100 contain 24 leap years (100 is not a leap year) and 76 ordinary years. Total odd days = 24×2 + 76×1 = 124. Since 124 = 17×7 + 5, there are 5 odd days."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "How many odd days are there in a complete 400-year cycle of the Gregorian calendar?",
+    "options": [
+      "1",
+      "0",
+      "5",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Every 400 years has 97 leap years and 303 ordinary years. Total odd days = 97×2 + 303 = 497 = 71×7 + 0, so there are 0 odd days."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "If March 10, 2023 was a Friday, what day of the week was August 15, 2023?",
+    "options": [
+      "Thursday",
+      "Tuesday",
+      "Wednesday",
+      "Monday"
+    ],
+    "correctIndex": 1,
+    "explanation": "Remaining days: Mar(21) + Apr(30) + May(31) + Jun(30) + Jul(31) + Aug(15) = 158 days. 158 mod 7 = 4 odd days. Friday + 4 days = Tuesday."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "January 15, 2024 was a Monday. What day of the week was March 15, 2024?",
+    "options": [
+      "Wednesday",
+      "Thursday",
+      "Saturday",
+      "Friday"
+    ],
+    "correctIndex": 3,
+    "explanation": "2024 is a leap year, so February has 29 days. Days = Jan(16) + Feb(29) + Mar(15) = 60 days. 60 mod 7 = 4 odd days. Monday + 4 = Friday."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Which year after 2023 will have the exact same calendar as 2023?",
+    "options": [
+      "2029",
+      "2035",
+      "2034",
+      "2030"
+    ],
+    "correctIndex": 2,
+    "explanation": "An ordinary year that is 3 years after a leap year repeats after 11 years (checking leap years inside 2024..2033: 2024, 2028, 2032 gives 11 + 3 = 14 ≡ 0 mod 7 odd days). Thus 2023 + 11 = 2034."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "How many leap years occur between 1995 and 2025 (inclusive)?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctIndex": 2,
+    "explanation": "The leap years in this range are 1996, 2000 (divisible by 400), 2004, 2008, 2012, 2016, 2020, and 2024 — a total of 8."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "If October 2, 2020 was a Friday, what day of the week was October 2, 2026?",
+    "options": [
+      "Friday",
+      "Sunday",
+      "Thursday",
+      "Saturday"
+    ],
+    "correctIndex": 0,
+    "explanation": "Over 6 years (2020→2026), only 2024 contributes a Feb 29 (1 leap year). Odd days = 6 + 1 = 7 ≡ 0 mod 7. So October 2, 2026 is also a Friday."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "What day of the week was August 15, 1947 (India's first Independence Day)?",
+    "options": [
+      "Sunday",
+      "Friday",
+      "Saturday",
+      "Thursday"
+    ],
+    "correctIndex": 1,
+    "explanation": "Odd days up to 1946: 1600 (0) + 300 (1) + 46 years (11 leap + 35 ordinary = 57 ≡ 1 mod 7) = 2 odd days. In 1947 through Aug 15: 31+28+31+30+31+30+31+15 = 227 ≡ 3 mod 7. Total = 2+3 = 5 → Friday."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "What day of the week was January 26, 1950 (India's first Republic Day)?",
+    "options": [
+      "Thursday",
+      "Wednesday",
+      "Friday",
+      "Monday"
+    ],
+    "correctIndex": 0,
+    "explanation": "Odd days up to 1949: 1600 (0) + 300 (1) + 49 years (12 leap + 37 ordinary = 61 ≡ 5 mod 7) = 6. Add 26 days of Jan 1950 (26 ≡ 5 mod 7): 6+5 = 11 ≡ 4 → Thursday."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Which of the following days CAN be the last day of a century (i.e., December 31 of a year divisible by 100)?",
+    "options": [
+      "Thursday",
+      "Wednesday",
+      "Saturday",
+      "Tuesday"
+    ],
+    "correctIndex": 1,
+    "explanation": "Odd days at the end of 100, 200, 300, and 400 years are 5 (Friday), 3 (Wednesday), 1 (Monday), and 0 (Sunday). Thus Tuesday, Thursday, and Saturday can never end a century; Wednesday can."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Which year after 2024 will have the exact same calendar as 2024 (including February 29 on the same weekday)?",
+    "options": [
+      "2036",
+      "2052",
+      "2048",
+      "2056"
+    ],
+    "correctIndex": 1,
+    "explanation": "A leap year's full calendar normally repeats every 28 years (provided no non-leap century year falls in between). 2024 + 28 = 2052."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "If March 1, 2024 was a Friday, how many Sundays were there in March 2024?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "With March 1 as Friday, the first Sunday is March 3. Subsequent Sundays fall on March 10, 17, 24, and 31 — a total of 5 Sundays."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Five friends P, Q, R, S, and T sit in a row facing North. Q sits at the far left end. T sits immediately to the right of Q. P sits at the far right end. R sits immediately to the left of P. Who sits in the middle?",
+    "options": [
+      "T",
+      "Q",
+      "R",
+      "S"
+    ],
+    "correctIndex": 3,
+    "explanation": "From left to right, the order is Q – T – S – R – P. Therefore S sits in the middle (3rd position)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Four people A, B, C, and D sit in a row facing North. D sits at the extreme left end and C sits at the extreme right end. B sits immediately to the right of A. Who sits second from the left?",
+    "options": [
+      "A",
+      "B",
+      "D",
+      "C"
+    ],
+    "correctIndex": 0,
+    "explanation": "The fixed order from left to right is D – A – B – C. So A sits second from the left."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Four friends A, B, C, and D sit around a circular table facing the center. A sits directly opposite C, and B sits to the immediate right of A. Who sits to the immediate left of A?",
+    "options": [
+      "B",
+      "C",
+      "D",
+      "A"
+    ],
+    "correctIndex": 2,
+    "explanation": "Moving clockwise from A (facing center): A → D (left) → C (opposite) → B (right). Thus D sits to the immediate left of A."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Five students K, L, M, N, and O sit in a bench facing North. K is at the left end, M is in the exact middle, L is immediately left of M, and N is immediately right of M. Who is at the far right end?",
+    "options": [
+      "N",
+      "L",
+      "M",
+      "O"
+    ],
+    "correctIndex": 3,
+    "explanation": "Placing each clue gives the row K – L – M – N – O. Therefore O sits at the far right end."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Five people A, B, C, D, and E sit in a row facing South. From their own perspective, A sits at the extreme left end, C sits immediately to A's right, B sits at the extreme right end, and E sits immediately to B's left. Who sits in the exact middle?",
+    "options": [
+      "C",
+      "D",
+      "A",
+      "E"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because they face South, left-to-right from their own view runs right-to-left on paper: B–E–D–C–A (from viewer's left to right). In either direction, D sits in the exact middle."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Six friends A, B, C, D, E, and F sit in a row facing North. A sits at one of the ends, and E sits immediately to the right of A. F sits at the far right end. C sits 4th from the left, and B sits immediately to the left of C. Who sits between C and F?",
+    "options": [
+      "D",
+      "B",
+      "A",
+      "E"
+    ],
+    "correctIndex": 0,
+    "explanation": "A cannot be at the right end (since E is to A's right), so A is 1st and E is 2nd. B is 3rd, C is 4th, and F is 6th, leaving D in the 5th seat. Order: A – E – B – C – D – F."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Six people A, B, C, D, E, and F sit around a circular table facing the center. B sits immediately to the left of A, C sits immediately to the left of B, D sits opposite A, and F sits immediately to the right of A. Who sits directly opposite B?",
+    "options": [
+      "E",
+      "C",
+      "F",
+      "D"
+    ],
+    "correctIndex": 0,
+    "explanation": "Going clockwise from A (facing center): A → B → C → D → E → F. The person opposite B (3 seats away) is E."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Five friends P, Q, R, S, and T sit around a circular table facing the center. Q sits second to the left of P. R sits immediately to the right of P. S sits immediately to the left of Q. Who sits immediately to the left of P?",
+    "options": [
+      "T",
+      "Q",
+      "R",
+      "S"
+    ],
+    "correctIndex": 0,
+    "explanation": "Clockwise order from P: P → T → Q → S → R. Thus T sits immediately to the left of P."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Five people V, W, X, Y, and Z sit in a row facing North. X sits at the extreme left end, and V sits at the extreme right end. W sits next to X, and Y sits immediately to the left of Z. Who sits in the middle?",
+    "options": [
+      "Y",
+      "W",
+      "V",
+      "Z"
+    ],
+    "correctIndex": 0,
+    "explanation": "With X at 1 and V at 5, W must be at 2. Since Y is immediately left of Z, Y is at 3 and Z is at 4 (X – W – Y – Z – V). So Y sits in the middle."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Six colleagues P, Q, R, S, T, and U sit in a row facing North. R is at the left end and U is at the right end. S sits 3rd from the left. T sits immediately to the left of U. Q sits somewhere to the left of P. Who sits second from the left?",
+    "options": [
+      "S",
+      "T",
+      "Q",
+      "P"
+    ],
+    "correctIndex": 2,
+    "explanation": "Placing R(1), S(3), T(5), and U(6) leaves seats 2 and 4 for Q and P. Since Q sits to the left of P, Q takes seat 2 and P takes seat 4 (R – Q – S – P – T – U). Thus Q sits second from the left."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Six friends A, B, C, D, E, and F sit around a circular table facing the center. D sits second to the left of A. E sits second to the left of D. B is not adjacent to A. C sits immediately to the right of A. Who sits immediately to the left of A?",
+    "options": [
+      "E",
+      "F",
+      "C",
+      "B"
+    ],
+    "correctIndex": 1,
+    "explanation": "Moving clockwise from A (facing center): A → F → D → B → E → C. B cannot take the seats next to A, so B sits between D and E, leaving F immediately to the left of A."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Six people K, L, M, N, O, and P sit around a circular table facing the center. N sits directly opposite K. L sits immediately to the left of K, and M sits immediately to the left of N. P does not sit next to L. Who sits directly opposite L?",
+    "options": [
+      "N",
+      "M",
+      "O",
+      "P"
+    ],
+    "correctIndex": 1,
+    "explanation": "Clockwise order from K (facing center): K → L → O → N → M → P. Therefore M sits directly opposite L (3 seats away)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Seven friends A, B, C, D, E, F, and G sit in a row facing North. A is at the left end, G is at the right end, and D is in the exact middle. B sits immediately right of A, F sits immediately left of G, and C sits immediately left of D. Who sits between D and F?",
+    "options": [
+      "E",
+      "B",
+      "G",
+      "C"
+    ],
+    "correctIndex": 0,
+    "explanation": "The unique seating order is A – B – C – D – E – F – G. Therefore E sits between D and F (5th from the left)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Six friends A, B, C, D, E, and F sit around a circular table facing OUTWARD (away from the center). B sits immediately to the left of A, C sits immediately to the right of A, D sits directly opposite A, and E sits immediately to the left of D. Who sits directly opposite B?",
+    "options": [
+      "D",
+      "C",
+      "F",
+      "E"
+    ],
+    "correctIndex": 3,
+    "explanation": "Facing outward reverses left/right relative to clockwise: clockwise order is A → C → E → D → F → B. Opposite B (3 seats away) is E."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Two parallel rows face each other. Row 1 (A, B, C) faces South and Row 2 (P, Q, R) faces North. A sits opposite P. From Row 1's own perspective, B sits at the far left end. In Row 2, R sits immediately to the left of Q. Who sits directly opposite B?",
+    "options": [
+      "R",
+      "P",
+      "Q",
+      "Cannot be determined"
+    ],
+    "correctIndex": 2,
+    "explanation": "Since Row 1 faces South, B sits at the viewer's right (position 3). Because A faces P, P cannot sit opposite B (position 3). Thus R and Q cannot occupy positions 1–2 (that would force P to 3), so R takes position 2, Q takes position 3, and P takes position 1. Row 1 = A–C–B, Row 2 = P–R–Q. Therefore Q sits opposite B."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Six friends A, B, C, D, E, and F sit in a row facing North. B sits at the extreme left end. D sits third to the right of A (two people between them). C sits immediately to the right of A. E sits immediately to the right of D. Who sits at the far right end?",
+    "options": [
+      "E",
+      "D",
+      "F",
+      "C"
+    ],
+    "correctIndex": 0,
+    "explanation": "Since E sits right of D and D is 3 places right of A (with B at seat 1), A must be at seat 2, D at 5, and E at 6. C is at seat 3, leaving F at seat 4. Order: B – A – C – F – D – E. Hence E sits at the far right end."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "In a class of 52 students, Meera ranks 18th from the top. What is her rank from the bottom?",
+    "options": [
+      "35th",
+      "34th",
+      "33rd",
+      "36th"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rank from bottom = Total − Rank from top + 1 = 52 − 18 + 1 = 35th."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "In a queue, Sanjay stands 11th from the front and 19th from the back. How many people are in the queue?",
+    "options": [
+      "31",
+      "28",
+      "29",
+      "30"
+    ],
+    "correctIndex": 2,
+    "explanation": "Total = Front rank + Back rank − 1 = 11 + 19 − 1 = 29."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "A is taller than B, C is taller than A, B is taller than D, and E is taller than C. Who is the tallest among them?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "E"
+    ],
+    "correctIndex": 3,
+    "explanation": "From tallest to shortest: E > C > A > B > D. Therefore E is the tallest."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Q scored more than P. P scored more than S. S scored more than R. Who scored the lowest?",
+    "options": [
+      "R",
+      "S",
+      "Q",
+      "P"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ordering from highest to lowest: Q > P > S > R. Thus R scored the lowest."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "In a single line of 45 trees, a mango tree is 12th from the left and a neem tree is 27th from the left. How many trees are strictly between them?",
+    "options": [
+      "16",
+      "13",
+      "14",
+      "15"
+    ],
+    "correctIndex": 2,
+    "explanation": "Number of trees strictly between positions 12 and 27 = 27 − 12 − 1 = 14."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "In a row of students facing North, Amit is 10th from the left and Bala is 14th from the right. After they interchange their seats, Amit becomes 18th from the left. How many students are in the row?",
+    "options": [
+      "32",
+      "31",
+      "33",
+      "30"
+    ],
+    "correctIndex": 1,
+    "explanation": "After swapping, Amit sits in Bala's old seat, which is 14th from the right and now 18th from the left. Total = 18 + 14 − 1 = 31."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "In a row of children, Priya is 7th from the left and Kavya is 12th from the right. When they swap positions, Priya becomes 15th from the left. What is Kavya's new rank from the right?",
+    "options": [
+      "18th",
+      "19th",
+      "21st",
+      "20th"
+    ],
+    "correctIndex": 3,
+    "explanation": "Total children = 15 + 12 − 1 = 26. Kavya moves to Priya's old seat (7th from left), so Kavya's new rank from the right = 26 − 7 + 1 = 20th."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "In a row, Arun is 14th from the left and Bina is 17th from the right, with exactly 5 people standing between them. What is the MINIMUM possible number of people in the row?",
+    "options": [
+      "36",
+      "24",
+      "26",
+      "25"
+    ],
+    "correctIndex": 1,
+    "explanation": "For the minimum total, Arun and Bina overlap (Bina is to the left of Arun). Total = 14 + 17 − 5 − 2 = 24."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "In a row, Arun is 14th from the left and Bina is 17th from the right, with exactly 5 people standing between them. What is the MAXIMUM possible number of people in the row?",
+    "options": [
+      "24",
+      "31",
+      "35",
+      "36"
+    ],
+    "correctIndex": 3,
+    "explanation": "For the maximum total, they do not overlap. Total = 14 + 17 + 5 = 36."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Among five friends A, B, C, D, and E: B is older than A, A is older than C, D is older than B, and E is the youngest. Who is the third oldest?",
+    "options": [
+      "D",
+      "A",
+      "C",
+      "B"
+    ],
+    "correctIndex": 1,
+    "explanation": "From oldest to youngest: D > B > A > C > E. The third oldest (exact middle) is A."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "In a class of 60 students, there are twice as many boys as girls. Kavya (a girl) ranks 17th from the top. If 9 boys are ranked ahead of Kavya, how many girls are ranked behind her?",
+    "options": [
+      "14",
+      "11",
+      "13",
+      "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "There are 40 boys and 20 girls. Of the 16 students ahead of Kavya, 9 are boys, so 16 − 9 = 7 are girls. Including Kavya, 8 girls are in the top 17, leaving 20 − 8 = 12 girls behind her."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Among six boxes P, Q, R, S, T, and U of distinct weights: Q is heavier than P, P is heavier than R, S is heavier than Q, T is lighter than R, and U is lighter than T. Which box is the third heaviest?",
+    "options": [
+      "R",
+      "Q",
+      "S",
+      "P"
+    ],
+    "correctIndex": 3,
+    "explanation": "Strict weight order from heaviest to lightest: S > Q > P > R > T > U. The third heaviest box is P."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "In a row of 40 students facing North, Anu is 13th from the left and Dev is 18th from the right. If Tara sits exactly midway between Anu and Dev, what is Tara's rank from the RIGHT end?",
+    "options": [
+      "23rd",
+      "18th",
+      "22nd",
+      "24th"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dev's rank from the left = 40 − 18 + 1 = 23rd. Midway between 13th and 23rd is (13 + 23)/2 = 18th from the left. Therefore Tara's rank from the right = 40 − 18 + 1 = 23rd."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "In a row of 30 children facing North, when Megha shifts 5 places to her right, her new position becomes 16th from the right end. What was her ORIGINAL position from the left end?",
+    "options": [
+      "11th",
+      "10th",
+      "9th",
+      "20th"
+    ],
+    "correctIndex": 1,
+    "explanation": "Her new position from the left = 30 − 16 + 1 = 15th. Since she moved 5 places right to reach 15th, her original position from the left was 15 − 5 = 10th."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Statements: All dogs are mammals. All mammals are animals. Conclusions: (I) All dogs are animals. (II) All animals are dogs. Which conclusion(s) logically follow?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "correctIndex": 0,
+    "explanation": "By transitivity, Dogs ⊆ Mammals ⊆ Animals, so all dogs are animals (I follows). Animals can include non-dogs, so II does not follow."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Statements: No cat is a bird. All parrots are birds. Conclusions: (I) No cat is a parrot. (II) No parrot is a cat. Which conclusion(s) logically follow?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "correctIndex": 1,
+    "explanation": "Since parrots are completely inside birds and birds are completely disjoint from cats, cats and parrots share no members. Both I and II follow."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Statements: Some cars are electric vehicles. All electric vehicles are quiet. Conclusions: (I) Some cars are quiet. (II) All cars are quiet. Which conclusion(s) logically follow?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "correctIndex": 3,
+    "explanation": "The cars that are electric must also be quiet, so some cars are quiet (I follows). Nothing forces all cars to be quiet (II does not follow)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Statements: Some tables are chairs. Some chairs are desks. Conclusions: (I) Some tables are desks. (II) All desks are chairs. Which conclusion(s) logically follow?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "correctIndex": 1,
+    "explanation": "The chairs shared with tables need not overlap with the chairs shared with desks, so neither I nor II necessarily follows."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Statements: All apples are fruits. No fruit is a vegetable. Conclusions: (I) No apple is a vegetable. (II) Some vegetables are apples. Which conclusion(s) logically follow?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "correctIndex": 1,
+    "explanation": "Apples lie entirely inside fruits, which do not overlap vegetables. So no apple is a vegetable (I follows), directly contradicting II."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Statements: Some doctors are singers. No singer is lazy. Conclusions: (I) Some doctors are not lazy. (II) No doctor is lazy. Which conclusion(s) logically follow?",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "correctIndex": 3,
+    "explanation": "The doctors who are singers cannot be lazy, so some doctors are not lazy (I follows). Other doctors could still be lazy (II does not follow)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Statements: All writers are readers. Some writers are poets. Conclusions: (I) Some poets are readers. (II) Some readers are poets. Which conclusion(s) logically follow?",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "correctIndex": 1,
+    "explanation": "The writers who are poets must also be readers because all writers are readers. Therefore some poets are readers and some readers are poets (both follow)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Statements: No metal is plastic. Some plastics are bottles. Conclusions: (I) Some bottles are not metal. (II) All bottles are plastic. Which conclusion(s) logically follow?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "correctIndex": 1,
+    "explanation": "The bottles that are plastic cannot be metal, so some bottles are not metal (I follows). Other bottles could be non-plastic, so II does not follow."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Statements: All squares are rectangles. Some rhombuses are squares. Conclusions: (I) All rhombuses are rectangles. (II) Some rhombuses are rectangles. Which conclusion(s) logically follow?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "correctIndex": 2,
+    "explanation": "The rhombuses that are squares must be rectangles (II follows). Non-square rhombuses need not be rectangles (I does not follow)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Statements: No river is a mountain. Some mountains are snowy. Conclusions: (I) Some rivers are snowy. (II) Some snowy things are not rivers. Which conclusion(s) logically follow?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "correctIndex": 3,
+    "explanation": "The snowy mountains cannot be rivers, so some snowy things are not rivers (II follows). Rivers need not be snowy (I does not follow)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Statements: Some books are novels. Some novels are thick. Conclusions: (I) Some books are thick. (II) No book is thick. Which conclusion(s) logically follow?",
+    "options": [
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "correctIndex": 0,
+    "explanation": "Neither conclusion follows alone because books and thick items may or may not overlap. However, \"Some books are thick\" and \"No book is thick\" form a contradictory pair, so either I or II must follow."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Statements: Some poets are not singers. All singers are artists. Conclusions: (I) Some poets are not artists. (II) All artists are singers. Which conclusion(s) logically follow?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "correctIndex": 2,
+    "explanation": "A poet who is not a singer could still be a non-singing artist, so I does not follow. Also artists can include non-singers, so II does not follow. Thus neither follows."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Statements: All coins are metal. Some tokens are not metal. Conclusions: (I) Some tokens are not coins. (II) No coin is a token. Which conclusion(s) logically follow?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "correctIndex": 2,
+    "explanation": "The tokens that are not metal cannot be coins because every coin is metal. Thus some tokens are not coins (I follows). Other tokens could be metal coins, so II does not follow."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Statements: Some athletes are swimmers. Some swimmers are medal-winners. Conclusions: (I) All athletes are medal-winners. (II) Some athletes are not medal-winners. Which conclusion(s) logically follow?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Either conclusion I or II follows",
+      "Only conclusion II follows"
+    ],
+    "correctIndex": 2,
+    "explanation": "Neither conclusion is forced on its own by the two \"some\" premises. Since \"All athletes are medal-winners\" and \"Some athletes are not medal-winners\" are exact logical opposites, either I or II must follow."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Statements: All emeralds are gems. All rubies are gems. Conclusions: (I) All emeralds are rubies. (II) Some emeralds are rubies. Which conclusion(s) logically follow?",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both emeralds and rubies are subsets of gems, but they can be completely disjoint or overlap. Thus neither I nor II necessarily follows."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Statements: No wire is copper. All copper items are conductors. Conclusions: (I) No wire is a conductor. (II) No conductor is a wire. Which conclusion(s) logically follow?",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows"
+    ],
+    "correctIndex": 0,
+    "explanation": "Non-copper conductors could still be wires! Both statements only prohibit wires from being copper, leaving non-copper conductors unrestricted. Thus neither conclusion follows."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Complete the analogy: Stethoscope : Doctor :: Telescope : ?",
+    "options": [
+      "Botanist",
+      "Economist",
+      "Architect",
+      "Astronomer"
+    ],
+    "correctIndex": 3,
+    "explanation": "A stethoscope is an instrument primarily used by a doctor, just as a telescope is primarily used by an astronomer."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Complete the analogy: India : Rupee :: Japan : ?",
+    "options": [
+      "Won",
+      "Baht",
+      "Yuan",
+      "Yen"
+    ],
+    "correctIndex": 3,
+    "explanation": "The currency of India is the Rupee; the currency of Japan is the Yen."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Complete the analogy: Cub : Lion :: Joey : ?",
+    "options": [
+      "Elephant",
+      "Kangaroo",
+      "Zebra",
+      "Horse"
+    ],
+    "correctIndex": 1,
+    "explanation": "A cub is a young lion, and a joey is a young kangaroo."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Complete the analogy: 7 : 49 :: 12 : ?",
+    "options": [
+      "156",
+      "132",
+      "144",
+      "121"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each number is paired with its square: 7² = 49, so 12² = 144."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Complete the analogy: ACE : CEG :: BDF : ?",
+    "options": [
+      "DGI",
+      "DFH",
+      "DEH",
+      "EGH"
+    ],
+    "correctIndex": 1,
+    "explanation": "Every letter shifts forward by +2: A→C, C→E, E→G. Applying +2 to BDF gives DFH."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Complete the analogy: Kelvin : Temperature :: Pascal : ?",
+    "options": [
+      "Pressure",
+      "Force",
+      "Power",
+      "Energy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kelvin is the SI unit of temperature, and Pascal is the SI unit of pressure."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Complete the analogy: 5 : 30 :: 8 : ?",
+    "options": [
+      "80",
+      "70",
+      "64",
+      "72"
+    ],
+    "correctIndex": 3,
+    "explanation": "The rule is n → n² + n (or n × (n+1)): 5 × 6 = 30, so 8 × 9 = 72."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Complete the analogy: 4 : 60 :: 5 : ?",
+    "options": [
+      "124",
+      "125",
+      "115",
+      "120"
+    ],
+    "correctIndex": 3,
+    "explanation": "The rule is n → n³ − n: 4³ − 4 = 64 − 4 = 60, so 5³ − 5 = 125 − 5 = 120."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Complete the analogy: CAT : XZG :: DOG : ?",
+    "options": [
+      "VLT",
+      "WLU",
+      "WLT",
+      "WMT"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each letter is replaced by its opposite alphabet letter (position sum = 27): D(4)→W(23), O(15)→L(12), G(7)→T(20) = WLT."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Complete the analogy: Seismology : Earthquakes :: Ornithology : ?",
+    "options": [
+      "Birds",
+      "Insects",
+      "Volcanoes",
+      "Fossils"
+    ],
+    "correctIndex": 0,
+    "explanation": "Seismology is the scientific study of earthquakes; ornithology is the scientific study of birds."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Complete the analogy: Pride : Lions :: Pod : ?",
+    "options": [
+      "Owls",
+      "Bees",
+      "Whales",
+      "Wolves"
+    ],
+    "correctIndex": 2,
+    "explanation": "A group of lions is called a pride; a group of whales (or dolphins) is called a pod."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Complete the analogy: MAN : NCQ :: PEN : ?",
+    "options": [
+      "QHQ",
+      "RFP",
+      "QGQ",
+      "QGP"
+    ],
+    "correctIndex": 2,
+    "explanation": "Letters shift by +1, +2, and +3 respectively: P(+1)→Q, E(+2)→G, N(+3)→Q, giving QGQ."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Complete the analogy: 3 : 25 :: 7 : ?",
+    "options": [
+      "81",
+      "144",
+      "121",
+      "64"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each prime is mapped to the square of the next consecutive prime: after 3 is 5 (5² = 25); after 7 is 11 (11² = 121)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Complete the analogy: 246 : 48 :: 352 : ?",
+    "options": [
+      "25",
+      "10",
+      "36",
+      "30"
+    ],
+    "correctIndex": 3,
+    "explanation": "The second number is the product of the digits of the first: 2×4×6 = 48, so 3×5×2 = 30."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Complete the analogy: Anemometer : Wind Speed :: Barometer : ?",
+    "options": [
+      "Rainfall",
+      "Altitude",
+      "Humidity",
+      "Atmospheric Pressure"
+    ],
+    "correctIndex": 3,
+    "explanation": "An anemometer measures wind speed, whereas a barometer measures atmospheric pressure."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the odd one out: Mars, Moon, Venus, Jupiter",
+    "options": [
+      "Moon",
+      "Jupiter",
+      "Venus",
+      "Mars"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mars, Venus, and Jupiter are planets orbiting the Sun; the Moon is Earth's natural satellite."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the odd one out: Iron, Oxygen, Copper, Aluminium",
+    "options": [
+      "Copper",
+      "Iron",
+      "Aluminium",
+      "Oxygen"
+    ],
+    "correctIndex": 3,
+    "explanation": "Iron, Copper, and Aluminium are metals, whereas Oxygen is a non-metallic gas."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the odd number out: 56, 42, 72, 63",
+    "options": [
+      "42",
+      "63",
+      "56",
+      "72"
+    ],
+    "correctIndex": 3,
+    "explanation": "42 (7×6), 56 (7×8), and 63 (7×9) are all multiples of 7. 72 is not divisible by 7."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the odd letter out: A, E, G, I",
+    "options": [
+      "E",
+      "A",
+      "G",
+      "I"
+    ],
+    "correctIndex": 2,
+    "explanation": "A, E, and I are vowels, whereas G is a consonant."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "easy",
+    "questionText": "Find the odd one out: Carrot, Radish, Tomato, Beetroot",
+    "options": [
+      "Beetroot",
+      "Carrot",
+      "Tomato",
+      "Radish"
+    ],
+    "correctIndex": 2,
+    "explanation": "Carrot, radish, and beetroot are edible root vegetables growing underground; tomato is a fruit growing above ground."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the odd number out: 64, 144, 125, 216",
+    "options": [
+      "64",
+      "216",
+      "144",
+      "125"
+    ],
+    "correctIndex": 2,
+    "explanation": "64 = 4³, 125 = 5³, and 216 = 6³ are perfect cubes. 144 = 12² is a perfect square, not a cube."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the odd letter group out: BDF, HJL, TVY, MOQ",
+    "options": [
+      "BDF",
+      "HJL",
+      "MOQ",
+      "TVY"
+    ],
+    "correctIndex": 3,
+    "explanation": "BDF, HJL, and MOQ each have letter gaps of (+2, +2). TVY has gaps of (+2, +3)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the odd number out: 135, 243, 461, 351",
+    "options": [
+      "461",
+      "351",
+      "135",
+      "243"
+    ],
+    "correctIndex": 0,
+    "explanation": "The digit sums of 135 (1+3+5), 243 (2+4+3), and 351 (3+5+1) are all 9. The digit sum of 461 is 4+6+1 = 11."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the odd one out among these Indian cities: Surat, Mumbai, Kochi, Indore",
+    "options": [
+      "Kochi",
+      "Indore",
+      "Mumbai",
+      "Surat"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mumbai is a state capital (Maharashtra), whereas Surat, Kochi, and Indore are not state capitals."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "medium",
+    "questionText": "Find the odd letter pair out: AZ, GR, CX, KP",
+    "options": [
+      "GR",
+      "CX",
+      "KP",
+      "AZ"
+    ],
+    "correctIndex": 0,
+    "explanation": "In AZ, CX, and KP, the two letters are opposite in the alphabet (position sum = 27). For GR, G(7) + R(18) = 25 ≠ 27."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the odd number out: 47, 57, 53, 61",
+    "options": [
+      "53",
+      "47",
+      "57",
+      "61"
+    ],
+    "correctIndex": 2,
+    "explanation": "47, 53, and 61 are prime numbers. 57 = 3 × 19 is composite."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the odd number out: 7, 26, 63, 126",
+    "options": [
+      "26",
+      "126",
+      "63",
+      "7"
+    ],
+    "correctIndex": 1,
+    "explanation": "7 = 2³ − 1, 26 = 3³ − 1, and 63 = 4³ − 1 follow n³ − 1. 126 = 5³ + 1 breaks the pattern (expected 124)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the odd letter group out: ACE, BFI, DHL, EIM",
+    "options": [
+      "BFI",
+      "EIM",
+      "ACE",
+      "DHL"
+    ],
+    "correctIndex": 0,
+    "explanation": "In ACE (+2,+2), DHL (+4,+4), and EIM (+4,+4), the middle letter is exactly halfway between the first and last letters. In BFI (+4,+3), the gaps are unequal."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the odd number pair out: 3–10, 5–26, 7–48, 6–37",
+    "options": [
+      "6–37",
+      "7–48",
+      "5–26",
+      "3–10"
+    ],
+    "correctIndex": 1,
+    "explanation": "In 3–10, 5–26, and 6–37, the second number equals n² + 1. For 7, 7² + 1 = 50, not 48 (48 = 7² − 1)."
+  },
+  {
+    "topicId": "apt-reasoning",
+    "difficulty": "hard",
+    "questionText": "Find the odd unit out: Kelvin, Newton, Ampere, Candela",
+    "options": [
+      "Kelvin",
+      "Ampere",
+      "Candela",
+      "Newton"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kelvin (temperature), Ampere (electric current), and Candela (luminous intensity) are SI base units. Newton (force) is an SI derived unit."
+  }
+]

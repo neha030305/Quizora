@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the sum of the first 50 positive integers?",
+    "options": [
+      "1,300",
+      "1,225",
+      "1,275",
+      "1,325"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sum of first n positive integers = n(n + 1)/2 = 50 × 51 / 2 = 25 × 51 = 1,275."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the difference between the place value and the face value of the digit 7 in 47,295?",
+    "options": [
+      "6,993",
+      "7,007",
+      "6,997",
+      "6,930"
+    ],
+    "correctIndex": 0,
+    "explanation": "Place value of 7 in 47,295 is 7,000 and its face value is 7. Difference = 7,000 − 7 = 6,993."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the sum of the first 20 odd positive integers?",
+    "options": [
+      "441",
+      "420",
+      "380",
+      "400"
+    ],
+    "correctIndex": 3,
+    "explanation": "The sum of the first n odd positive integers is n². For n = 20, sum = 20² = 400."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the sum of the first 25 even positive integers?",
+    "options": [
+      "675",
+      "650",
+      "600",
+      "625"
+    ],
+    "correctIndex": 1,
+    "explanation": "The sum of the first n even positive integers is n(n + 1) = 25 × 26 = 650."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "Which fraction in lowest terms is equal to the recurring decimal 0.363636…?",
+    "options": [
+      "4/11",
+      "9/25",
+      "3/8",
+      "5/11"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let x = 0.3636… Then 100x = 36.3636… Subtracting gives 99x = 36, so x = 36/99 = 4/11."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the sum of the squares of the first 15 natural numbers (1² + 2² + … + 15²)?",
+    "options": [
+      "1,360",
+      "1,240",
+      "1,180",
+      "1,200"
+    ],
+    "correctIndex": 1,
+    "explanation": "Using n(n + 1)(2n + 1)/6 with n = 15: 15 × 16 × 31 / 6 = 40 × 31 = 1,240."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Find the value of 1³ + 2³ + 3³ + … + 10³.",
+    "options": [
+      "2,500",
+      "3,240",
+      "3,025",
+      "2,825"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sum of first n cubes = [n(n + 1)/2]². For n = 10: (10 × 11 / 2)² = 55² = 3,025."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Express the recurring decimal 0.2777… (where only 7 repeats) as a fraction in simplest form.",
+    "options": [
+      "27/99",
+      "1/4",
+      "7/25",
+      "5/18"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let x = 0.2777… Then 10x = 2.777… and 100x = 27.777… Subtracting gives 90x = 25, so x = 25/90 = 5/18."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "The sum of the digits of a two-digit number is 9. When its digits are reversed, the number decreases by 45. What is the original number?",
+    "options": [
+      "54",
+      "81",
+      "63",
+      "72"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let the number be 10a + b. Given a + b = 9 and (10a + b) − (10b + a) = 9(a − b) = 45 ⇒ a − b = 5. Solving gives a = 7, b = 2, so the number is 72."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "How many times does the digit 5 appear when writing all integers from 1 to 100 inclusive?",
+    "options": [
+      "18",
+      "20",
+      "19",
+      "21"
+    ],
+    "correctIndex": 1,
+    "explanation": "5 appears in the units place 10 times (5, 15, …, 95) and in the tens place 10 times (50, 51, …, 59). Total occurrences = 10 + 10 = 20."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the decimal (base-10) equivalent of the binary number 1101101₂?",
+    "options": [
+      "107",
+      "109",
+      "111",
+      "105"
+    ],
+    "correctIndex": 1,
+    "explanation": "1101101₂ = 1×64 + 1×32 + 0×16 + 1×8 + 1×4 + 0×2 + 1×1 = 64 + 32 + 8 + 4 + 1 = 109."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "How many individual digits are printed to number the pages of a book from page 1 to page 300 inclusive?",
+    "options": [
+      "795",
+      "801",
+      "792",
+      "789"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pages 1–9: 9 × 1 = 9 digits. Pages 10–99: 90 × 2 = 180 digits. Pages 100–300: 201 × 3 = 603 digits. Total = 9 + 180 + 603 = 792."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What is the sum of all three-digit positive integers that are divisible by 7?",
+    "options": [
+      "69,846",
+      "71,330",
+      "70,441",
+      "70,336"
+    ],
+    "correctIndex": 3,
+    "explanation": "The smallest is 105 and the largest is 994. Count n = (994 − 105)/7 + 1 = 128. Sum = (128/2) × (105 + 994) = 64 × 1,099 = 70,336."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "How many three-digit positive integers contain at least one digit equal to 7?",
+    "options": [
+      "243",
+      "261",
+      "271",
+      "252"
+    ],
+    "correctIndex": 3,
+    "explanation": "Total three-digit numbers = 900. Numbers with NO digit 7: 8 choices for hundreds (1–9 except 7) × 9 for tens × 9 for units = 648. Therefore, 900 − 648 = 252."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "How is the decimal number 219 written in base 7?",
+    "options": [
+      "432₇",
+      "423₇",
+      "342₇",
+      "441₇"
+    ],
+    "correctIndex": 0,
+    "explanation": "Divide repeatedly by 7: 219 = 7×31 + 2; 31 = 7×4 + 3; 4 = 7×0 + 4. Reading remainders bottom-to-top gives 432₇. Check: 4×49 + 3×7 + 2 = 196 + 21 + 2 = 219."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "If the five-digit number 4∗672 is divisible by 3, what is the smallest possible digit ∗ can represent?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "correctIndex": 1,
+    "explanation": "A number is divisible by 3 iff the sum of its digits is divisible by 3. Sum = 4 + ∗ + 6 + 7 + 2 = 19 + ∗. The smallest digit making 19 + ∗ a multiple of 3 is ∗ = 2 (sum = 21)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "For what single digit ∗ is the five-digit number 7351∗ divisible by 8?",
+    "options": [
+      "2",
+      "6",
+      "4",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "A number is divisible by 8 iff its last three digits form a multiple of 8. Checking 51∗: 512 = 8 × 64, so ∗ = 2."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "How many integers between 1 and 200 inclusive are divisible by 6?",
+    "options": [
+      "36",
+      "34",
+      "33",
+      "32"
+    ],
+    "correctIndex": 2,
+    "explanation": "The count of multiples of 6 from 1 to 200 is ⌊200 / 6⌋ = 33 (from 6 up to 198)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the largest three-digit positive integer divisible by 12?",
+    "options": [
+      "988",
+      "984",
+      "996",
+      "992"
+    ],
+    "correctIndex": 2,
+    "explanation": "999 ÷ 12 = 83 remainder 3. Subtracting the remainder gives 999 − 3 = 996 (= 12 × 83)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the smallest four-digit positive integer divisible by 11?",
+    "options": [
+      "1,011",
+      "1,001",
+      "1,012",
+      "1,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "1000 ÷ 11 = 90 remainder 10. Adding (11 − 10) = 1 gives 1,001 (= 11 × 91)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "If the five-digit number 5a67b is divisible by 72, what is the value of a + b?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "11"
+    ],
+    "correctIndex": 2,
+    "explanation": "Since 72 = 8 × 9 with gcd(8, 9) = 1, 5a67b must be divisible by both 8 and 9. Last three digits 67b divisible by 8 gives b = 2 (672 = 8 × 84). Digit sum 5 + a + 6 + 7 + 2 = 20 + a divisible by 9 gives a = 7. Thus a + b = 9."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "If the six-digit number 6x45y2 is divisible by 88, what is the maximum possible value of (x + y)?",
+    "options": [
+      "15",
+      "11",
+      "13",
+      "9"
+    ],
+    "correctIndex": 2,
+    "explanation": "For divisibility by 88 = 8 × 11: 5y2 divisible by 8 requires y ∈ {1, 5, 9}. For divisibility by 11, (6 + 4 + y) − (x + 5 + 2) = 3 + y − x ≡ 0 (mod 11). Testing y = 1 ⇒ x = 4 (x+y=5); y = 5 ⇒ x = 8 (x+y=13); y = 9 ⇒ x = 1 (x+y=10). Maximum x + y = 13."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "How many integers from 1 to 300 inclusive are divisible by 3 or 5?",
+    "options": [
+      "140",
+      "120",
+      "160",
+      "150"
+    ],
+    "correctIndex": 0,
+    "explanation": "By inclusion–exclusion: ⌊300/3⌋ + ⌊300/5⌋ − ⌊300/15⌋ = 100 + 60 − 20 = 140."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the least positive integer that must be added to 4,327 to make it divisible by 19?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "14"
+    ],
+    "correctIndex": 1,
+    "explanation": "4,327 = 19 × 227 + 14. To reach the next multiple of 19, add 19 − 14 = 5 (giving 4,332 = 19 × 228)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Any six-digit number formed by repeating a three-digit number twice (such as 472,472) is always divisible by:",
+    "options": [
+      "1,001",
+      "999",
+      "1,011",
+      "1,111"
+    ],
+    "correctIndex": 0,
+    "explanation": "abcabc = 1000 × abc + abc = 1,001 × abc. Since 1,001 = 7 × 11 × 13, it is always divisible by 1,001 (and hence by 7, 11, and 13)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "If the six-digit number 5x73y2 is divisible by 99, what is the value of (2x + y)?",
+    "options": [
+      "16",
+      "19",
+      "10",
+      "13"
+    ],
+    "correctIndex": 3,
+    "explanation": "For divisibility by 99 = 9 × 11: (1) Digit sum = 17 + x + y ≡ 0 (mod 9) ⇒ x + y = 10. (2) Alternating sum = (5 + 7 + y) − (x + 3 + 2) = 7 + y − x ≡ 0 (mod 11). Solving uniquely over digits 0–9 gives x = 3, y = 7. Therefore 2x + y = 13."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "How many integers from 1 to 1,000 inclusive are divisible by at least one of 2, 3, or 5?",
+    "options": [
+      "766",
+      "700",
+      "734",
+      "733"
+    ],
+    "correctIndex": 2,
+    "explanation": "By inclusion–exclusion: ⌊1000/2⌋ + ⌊1000/3⌋ + ⌊1000/5⌋ − ⌊1000/6⌋ − ⌊1000/10⌋ − ⌊1000/15⌋ + ⌊1000/30⌋ = 500 + 333 + 200 − 166 − 100 − 66 + 33 = 734."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "How many integers between 1 and 500 inclusive are divisible by both 4 and 6, but NOT divisible by 8?",
+    "options": [
+      "20",
+      "22",
+      "21",
+      "19"
+    ],
+    "correctIndex": 2,
+    "explanation": "Divisible by both 4 and 6 means divisible by lcm(4, 6) = 12 (⌊500/12⌋ = 41 numbers). Those also divisible by 8 are multiples of lcm(12, 8) = 24 (⌊500/24⌋ = 20 numbers). So 41 − 20 = 21."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "The expression 4⁶¹ + 4⁶² + 4⁶³ + 4⁶⁴ is divisible by which of the following prime numbers?",
+    "options": [
+      "17",
+      "19",
+      "13",
+      "11"
+    ],
+    "correctIndex": 0,
+    "explanation": "Factor out 4⁶¹: 4⁶¹(1 + 4 + 16 + 64) = 4⁶¹ × 85 = 4⁶¹ × 5 × 17. Among the choices, it is divisible by 17."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "How many prime numbers are there between 1 and 50?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "correctIndex": 1,
+    "explanation": "The primes from 1 to 50 are: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, and 47 — a total of 15 primes."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the sum of the first five prime numbers?",
+    "options": [
+      "29",
+      "27",
+      "26",
+      "28"
+    ],
+    "correctIndex": 3,
+    "explanation": "The first five prime numbers are 2, 3, 5, 7, and 11. Their sum is 2 + 3 + 5 + 7 + 11 = 28."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "How many positive factors (divisors) does 180 have?",
+    "options": [
+      "16",
+      "12",
+      "20",
+      "18"
+    ],
+    "correctIndex": 3,
+    "explanation": "180 = 2² × 3² × 5¹. Number of positive factors = (2 + 1)(2 + 1)(1 + 1) = 3 × 3 × 2 = 18."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "Which of the following numbers is prime?",
+    "options": [
+      "99",
+      "97",
+      "91",
+      "87"
+    ],
+    "correctIndex": 1,
+    "explanation": "87 = 3 × 29, 91 = 7 × 13, and 99 = 9 × 11 are all composite. 97 has no prime factors ≤ √97 (< 10), so 97 is prime."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the sum of all positive factors of 24?",
+    "options": [
+      "54",
+      "60",
+      "64",
+      "56"
+    ],
+    "correctIndex": 1,
+    "explanation": "Factors of 24 are 1, 2, 3, 4, 6, 8, 12, and 24. Their sum = 1 + 2 + 3 + 4 + 6 + 8 + 12 + 24 = 60."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "How many positive EVEN factors does 360 have?",
+    "options": [
+      "18",
+      "20",
+      "16",
+      "24"
+    ],
+    "correctIndex": 0,
+    "explanation": "360 = 2³ × 3² × 5¹. An even factor must contain at least one 2 (3 choices: 2¹, 2², 2³), along with (2 + 1) = 3 choices for 3 and (1 + 1) = 2 choices for 5. Total = 3 × 3 × 2 = 18."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "How many positive ODD factors does 720 have?",
+    "options": [
+      "9",
+      "5",
+      "8",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "720 = 2⁴ × 3² × 5¹. Ignoring the power of 2, the odd factors come from 3² × 5¹, giving (2 + 1)(1 + 1) = 6 odd factors."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "How many total prime factors (counted with multiplicity) does 12⁴ × 15³ have?",
+    "options": [
+      "17",
+      "15",
+      "18",
+      "21"
+    ],
+    "correctIndex": 2,
+    "explanation": "12⁴ = (2² × 3)⁴ = 2⁸ × 3⁴ and 15³ = (3 × 5)³ = 3³ × 5³. Product = 2⁸ × 3⁷ × 5³. Sum of exponents = 8 + 7 + 3 = 18."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the sum of all positive divisors of 200?",
+    "options": [
+      "465",
+      "420",
+      "450",
+      "480"
+    ],
+    "correctIndex": 0,
+    "explanation": "200 = 2³ × 5². Sum of divisors = (1 + 2 + 4 + 8)(1 + 5 + 25) = 15 × 31 = 465."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the smallest positive integer by which 540 must be multiplied to obtain a perfect square?",
+    "options": [
+      "6",
+      "15",
+      "10",
+      "30"
+    ],
+    "correctIndex": 1,
+    "explanation": "540 = 2² × 3³ × 5¹. To make all prime exponents even, we need one more 3 and one more 5: 3 × 5 = 15 (giving 8,100 = 90²)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the smallest positive integer by which 180 must be multiplied to obtain a perfect cube?",
+    "options": [
+      "300",
+      "150",
+      "75",
+      "30"
+    ],
+    "correctIndex": 1,
+    "explanation": "180 = 2² × 3² × 5¹. To make each exponent a multiple of 3, multiply by 2¹ × 3¹ × 5² = 2 × 3 × 25 = 150 (giving 27,000 = 30³)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "How many positive factors of 3,600 are perfect squares?",
+    "options": [
+      "15",
+      "12",
+      "8",
+      "9"
+    ],
+    "correctIndex": 1,
+    "explanation": "3,600 = 2⁴ × 3² × 5². For a factor to be a perfect square, all exponents must be even: 2 ∈ {0, 2, 4} (3 ways), 3 ∈ {0, 2} (2 ways), 5 ∈ {0, 2} (2 ways). Total = 3 × 2 × 2 = 12."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What is the highest power of 3 that divides 100! (100 factorial)?",
+    "options": [
+      "48",
+      "45",
+      "49",
+      "47"
+    ],
+    "correctIndex": 0,
+    "explanation": "By Legendre’s formula: ⌊100/3⌋ + ⌊100/9⌋ + ⌊100/27⌋ + ⌊100/81⌋ = 33 + 11 + 3 + 1 = 48."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "How many positive integers less than or equal to 120 are coprime to 120?",
+    "options": [
+      "30",
+      "40",
+      "32",
+      "36"
+    ],
+    "correctIndex": 2,
+    "explanation": "120 = 2³ × 3 × 5. By Euler’s totient formula: φ(120) = 120 × (1 − 1/2)(1 − 1/3)(1 − 1/5) = 120 × (1/2) × (2/3) × (4/5) = 32."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "In how many ways can 210 be expressed as a product of two coprime positive integers (ignoring order)?",
+    "options": [
+      "8",
+      "4",
+      "16",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "210 = 2 × 3 × 5 × 7 has k = 4 distinct prime factors. For an unordered coprime pair (a, b) with ab = n, each prime power goes wholly to a or b, giving 2^(k−1) = 2³ = 8 ways."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the HCF (GCD) of 48, 72, and 120?",
+    "options": [
+      "12",
+      "24",
+      "18",
+      "36"
+    ],
+    "correctIndex": 1,
+    "explanation": "48 = 2⁴ × 3, 72 = 2³ × 3², 120 = 2³ × 3 × 5. Taking the lowest power of each common prime: HCF = 2³ × 3 = 24."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the LCM of 15, 20, and 35?",
+    "options": [
+      "420",
+      "350",
+      "210",
+      "480"
+    ],
+    "correctIndex": 0,
+    "explanation": "15 = 3 × 5, 20 = 2² × 5, 35 = 5 × 7. Taking the highest power of every prime: LCM = 2² × 3 × 5 × 7 = 420."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "The HCF and LCM of two numbers are 18 and 216 respectively. If one of the numbers is 54, what is the other number?",
+    "options": [
+      "64",
+      "84",
+      "72",
+      "78"
+    ],
+    "correctIndex": 2,
+    "explanation": "Product of two numbers = HCF × LCM. So the other number = (18 × 216) / 54 = 18 × 4 = 72."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the LCM of the fractions 2/3, 4/9, and 8/15?",
+    "options": [
+      "8/3",
+      "2/45",
+      "8/15",
+      "4/3"
+    ],
+    "correctIndex": 0,
+    "explanation": "LCM of fractions = LCM(numerators) / HCF(denominators) = LCM(2, 4, 8) / HCF(3, 9, 15) = 8/3."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the HCF (GCD) of the fractions 6/7, 9/14, and 15/28?",
+    "options": [
+      "1/14",
+      "9/28",
+      "3/7",
+      "3/28"
+    ],
+    "correctIndex": 3,
+    "explanation": "HCF of fractions = HCF(numerators) / LCM(denominators) = HCF(6, 9, 15) / LCM(7, 14, 28) = 3/28."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Find the greatest number that divides 127 and 178 leaving remainders 7 and 10 respectively.",
+    "options": [
+      "36",
+      "24",
+      "12",
+      "18"
+    ],
+    "correctIndex": 1,
+    "explanation": "The required number divides both (127 − 7) = 120 and (178 − 10) = 168. HCF(120, 168) = 24."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the smallest four-digit positive integer that is exactly divisible by 12, 18, and 24?",
+    "options": [
+      "1,008",
+      "1,024",
+      "1,080",
+      "1,044"
+    ],
+    "correctIndex": 0,
+    "explanation": "LCM(12, 18, 24) = 72. Dividing 1,000 by 72 gives 13 remainder 64. Next multiple = 1,000 + (72 − 64) = 1,008 (= 72 × 14)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "How many unordered pairs of positive integers have a sum of 216 and an HCF of 27?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Write the numbers as 27a and 27b with gcd(a, b) = 1. Then 27(a + b) = 216 ⇒ a + b = 8. The coprime unordered pairs are (1, 7) and (3, 5), giving 2 pairs: (27, 189) and (81, 135)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the least positive integer that leaves a remainder of 5 when divided by 8, 12, 15, and 20?",
+    "options": [
+      "125",
+      "245",
+      "115",
+      "120"
+    ],
+    "correctIndex": 0,
+    "explanation": "LCM(8, 12, 15, 20) = 120. Adding the common remainder 5 yields 120 + 5 = 125."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Two positive integers are in the ratio 3 : 4 and their LCM is 180. What is the sum of the two numbers?",
+    "options": [
+      "120",
+      "90",
+      "135",
+      "105"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let the numbers be 3k and 4k. Since gcd(3, 4) = 1, LCM = 12k = 180 ⇒ k = 15. The numbers are 45 and 60, and their sum is 105."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What is the least multiple of 7 that leaves a remainder of 4 when divided by 6, 9, 15, and 18?",
+    "options": [
+      "274",
+      "364",
+      "454",
+      "184"
+    ],
+    "correctIndex": 1,
+    "explanation": "LCM(6, 9, 15, 18) = 90, so the number has the form 90k + 4. We need 90k + 4 ≡ 0 (mod 7) ⇒ 6k + 4 ≡ 0 (mod 7) ⇒ 6k ≡ 3 (mod 7) ⇒ k ≡ 4 (mod 7). Setting k = 4 gives 90(4) + 4 = 364."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Find the smallest positive integer that leaves remainders 2, 4, and 6 when divided by 5, 7, and 9 respectively.",
+    "options": [
+      "318",
+      "282",
+      "312",
+      "315"
+    ],
+    "correctIndex": 2,
+    "explanation": "Notice that (divisor − remainder) = 3 in every case (5 − 2 = 7 − 4 = 9 − 6 = 3). So the number is LCM(5, 7, 9) − 3 = 315 − 3 = 312."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What is the greatest four-digit integer that leaves a remainder of 3 when divided by 15, 24, and 36?",
+    "options": [
+      "9,363",
+      "9,723",
+      "9,717",
+      "9,720"
+    ],
+    "correctIndex": 1,
+    "explanation": "LCM(15, 24, 36) = 360. The largest four-digit multiple of 360 is 360 × 27 = 9,720. Adding the remainder 3 gives 9,723."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Three runners start together from the same point on a 600 m circular track running in the same direction at 4 m/s, 6 m/s, and 10 m/s. After how many minutes will all three first meet again at the starting point?",
+    "options": [
+      "10",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctIndex": 2,
+    "explanation": "Their lap times are 600/4 = 150 s, 600/6 = 100 s, and 600/10 = 60 s. They next meet at the starting point after LCM(150, 100, 60) = 300 seconds = 5 minutes."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the remainder when 3⁴ is divided by 7?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "3⁴ = 81. Dividing 81 by 7 gives 81 = 7 × 11 + 4, so the remainder is 4."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the remainder when 17 × 23 is divided by 6?",
+    "options": [
+      "1",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "17 ≡ 5 ≡ −1 (mod 6) and 23 ≡ 5 ≡ −1 (mod 6). Therefore 17 × 23 ≡ (−1)(−1) = 1 (mod 6)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "When a positive integer N is divided by 35, the remainder is 19. What is the remainder when N is divided by 7?",
+    "options": [
+      "4",
+      "2",
+      "5",
+      "3"
+    ],
+    "correctIndex": 2,
+    "explanation": "Write N = 35q + 19 = 7(5q + 2) + 5. Since 7 divides 35, the remainder is simply 19 mod 7 = 5."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the remainder when 2¹⁰ is divided by 5?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "2⁴ = 16 ≡ 1 (mod 5). So 2¹⁰ = (2⁴)² × 2² ≡ 1² × 4 = 4 (mod 5)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the remainder when 3⁵⁰ is divided by 11?",
+    "options": [
+      "9",
+      "3",
+      "5",
+      "1"
+    ],
+    "correctIndex": 3,
+    "explanation": "By Fermat’s Little Theorem, since 11 is prime, 3¹⁰ ≡ 1 (mod 11). Thus 3⁵⁰ = (3¹⁰)⁵ ≡ 1⁵ = 1 (mod 11)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the remainder when 5²⁰⁰ is divided by 7?",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "5"
+    ],
+    "correctIndex": 1,
+    "explanation": "By Fermat’s Little Theorem, 5⁶ ≡ 1 (mod 7). Since 200 = 6 × 33 + 2, 5²⁰⁰ ≡ 5² = 25 ≡ 4 (mod 7)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the remainder when 1! + 2! + 3! + … + 100! is divided by 12?",
+    "options": [
+      "6",
+      "7",
+      "3",
+      "9"
+    ],
+    "correctIndex": 3,
+    "explanation": "For every n ≥ 4, n! contains 4 × 3 = 12 and is divisible by 12. Only the first three terms matter: 1! + 2! + 3! = 1 + 2 + 6 = 9, so the remainder is 9."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the remainder when 17²³ is divided by 18?",
+    "options": [
+      "16",
+      "17",
+      "1",
+      "0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Since 17 ≡ −1 (mod 18), 17²³ ≡ (−1)²³ = −1 ≡ 17 (mod 18)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the remainder when 7⁸⁴ is divided by 342?",
+    "options": [
+      "49",
+      "341",
+      "7",
+      "1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Notice that 7³ = 343 ≡ 1 (mod 342). Therefore 7⁸⁴ = (7³)²⁸ ≡ 1²⁸ = 1 (mod 342)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "When a positive integer N is divided by 13, the remainder is 9. What is the remainder when N² is divided by 13?",
+    "options": [
+      "4",
+      "8",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Since N ≡ 9 (mod 13), N² ≡ 9² = 81 (mod 13). Dividing 81 by 13 gives 81 = 13 × 6 + 3, so the remainder is 3."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What is the remainder when 3¹⁰⁰ is divided by 14?",
+    "options": [
+      "3",
+      "1",
+      "11",
+      "9"
+    ],
+    "correctIndex": 2,
+    "explanation": "Since gcd(3, 14) = 1 and φ(14) = 6, Euler’s theorem gives 3⁶ ≡ 1 (mod 14). Because 100 = 6 × 16 + 4, 3¹⁰⁰ ≡ 3⁴ = 81 ≡ 11 (mod 14)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What are the last two digits of 7²⁰²⁵?",
+    "options": [
+      "01",
+      "49",
+      "43",
+      "07"
+    ],
+    "correctIndex": 3,
+    "explanation": "Since 7⁴ = 2,401 ≡ 1 (mod 100) and 2,025 = 4 × 506 + 1, we have 7²⁰²⁵ = (7⁴)⁵⁰⁶ × 7¹ ≡ 1 × 7 = 07 (mod 100)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Using Wilson’s theorem, what is the remainder when 15! is divided by 17?",
+    "options": [
+      "16",
+      "2",
+      "15",
+      "1"
+    ],
+    "correctIndex": 3,
+    "explanation": "By Wilson’s theorem, since 17 is prime, 16! ≡ −1 ≡ 16 (mod 17). Since 16! = 16 × 15! ≡ (−1) × 15! (mod 17), we get −15! ≡ −1 ⇒ 15! ≡ 1 (mod 17)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What is the remainder when (19³⁷ + 29³⁷) is divided by 24?",
+    "options": [
+      "23",
+      "12",
+      "1",
+      "0"
+    ],
+    "correctIndex": 3,
+    "explanation": "Notice that 19 ≡ −5 (mod 24) and 29 ≡ +5 (mod 24). Since 37 is odd, 19³⁷ + 29³⁷ ≡ (−5)³⁷ + 5³⁷ = 0 (mod 24)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What is the smallest positive integer x satisfying the congruence 7x ≡ 5 (mod 19)?",
+    "options": [
+      "17",
+      "11",
+      "7",
+      "3"
+    ],
+    "correctIndex": 0,
+    "explanation": "We need 7x = 19k + 5. The smallest non-negative integer k for which 19k + 5 is divisible by 7 is k = 6, giving 7x = 119 ⇒ x = 17."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the unit digit of 3⁴⁷?",
+    "options": [
+      "1",
+      "7",
+      "9",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Powers of 3 cycle mod 10 with period 4: 3, 9, 7, 1. Since 47 = 4 × 11 + 3, the unit digit matches 3³, which is 7."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the unit digit of 8²⁵?",
+    "options": [
+      "4",
+      "6",
+      "2",
+      "8"
+    ],
+    "correctIndex": 3,
+    "explanation": "Powers of 8 cycle mod 10 with period 4: 8, 4, 2, 6. Since 25 ≡ 1 (mod 4), the unit digit is 8¹ = 8."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the unit digit of 4⁶²?",
+    "options": [
+      "2",
+      "8",
+      "6",
+      "4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Powers of 4 end in 4 for odd exponents and 6 for even exponents. Since 62 is even, the unit digit is 6."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the unit digit of 9⁹⁹?",
+    "options": [
+      "9",
+      "3",
+      "1",
+      "7"
+    ],
+    "correctIndex": 0,
+    "explanation": "Powers of 9 end in 9 for odd exponents and 1 for even exponents. Since 99 is odd, the unit digit is 9."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the unit digit of the product 23 × 47 × 89 × 51?",
+    "options": [
+      "7",
+      "3",
+      "9",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Multiply only the unit digits: 3 × 7 = 21 → 1; 1 × 9 = 9; 9 × 1 = 9. The unit digit is 9."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the unit digit of 17³⁵ + 13²²?",
+    "options": [
+      "0",
+      "2",
+      "6",
+      "4"
+    ],
+    "correctIndex": 1,
+    "explanation": "17³⁵ ends like 7³⁵: 35 ≡ 3 (mod 4) ⇒ 7³ ends in 3. 13²² ends like 3²²: 22 ≡ 2 (mod 4) ⇒ 3² = 9. Sum ends in 3 + 9 = 12 → unit digit 2."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the unit digit of 2⁵¹ × 3⁴³ × 7¹⁹?",
+    "options": [
+      "4",
+      "8",
+      "2",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "2⁵¹ ≡ 2³ = 8 (mod 10), 3⁴³ ≡ 3³ ≡ 7 (mod 10), and 7¹⁹ ≡ 7³ ≡ 3 (mod 10). Product: 8 × 7 × 3 = 168 → unit digit 8."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the unit digit of 7⁹⁵ − 3⁵⁸?",
+    "options": [
+      "8",
+      "2",
+      "4",
+      "6"
+    ],
+    "correctIndex": 2,
+    "explanation": "7⁹⁵: 95 ≡ 3 (mod 4) ⇒ ends in 3. 3⁵⁸: 58 ≡ 2 (mod 4) ⇒ ends in 9. Borrowing 10: (13 − 9) = 4."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the unit digit of the sum 1! + 2! + 3! + … + 50!?",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "9"
+    ],
+    "correctIndex": 1,
+    "explanation": "For all n ≥ 5, n! ends in 0. So only 1! + 2! + 3! + 4! = 1 + 2 + 6 + 24 = 33 affects the unit digit, which is 3."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What is the unit digit of 3^(4⁵)?",
+    "options": [
+      "7",
+      "1",
+      "3",
+      "9"
+    ],
+    "correctIndex": 1,
+    "explanation": "Powers of 3 cycle mod 10 with period 4. Since the exponent 4⁵ is a multiple of 4 (4⁵ ≡ 0 mod 4), 3^(4⁵) has the same unit digit as 3⁴ = 81, which is 1."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What is the unit digit of 1³ + 2³ + 3³ + … + 17³?",
+    "options": [
+      "7",
+      "9",
+      "3",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sum of first n cubes = [n(n + 1)/2]². For n = 17, 17 × 18 / 2 = 153. Its square ends with 3² = 9."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What is the unit digit of 2^(3⁴) + 7^(5²)?",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "For 2^(3⁴): 3⁴ = 81 ≡ 1 (mod 4) ⇒ ends in 2¹ = 2. For 7^(5²): 5² = 25 ≡ 1 (mod 4) ⇒ ends in 7¹ = 7. Sum ends in 2 + 7 = 9."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the 20th term of the arithmetic progression 7, 11, 15, 19, …?",
+    "options": [
+      "81",
+      "79",
+      "83",
+      "87"
+    ],
+    "correctIndex": 2,
+    "explanation": "Here a = 7 and d = 4. Using aₙ = a + (n − 1)d: a₂₀ = 7 + 19 × 4 = 7 + 76 = 83."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "Find the sum of the first 15 terms of the arithmetic progression 5, 8, 11, 14, …",
+    "options": [
+      "405",
+      "375",
+      "360",
+      "390"
+    ],
+    "correctIndex": 3,
+    "explanation": "Here a = 5, d = 3, n = 15. Using Sₙ = (n/2)[2a + (n − 1)d] = (15/2)[10 + 42] = (15/2)(52) = 390."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the 6th term of the geometric progression 3, 6, 12, 24, …?",
+    "options": [
+      "48",
+      "72",
+      "192",
+      "96"
+    ],
+    "correctIndex": 3,
+    "explanation": "Here a = 3 and r = 2. Using aₙ = ar^(n−1): a₆ = 3 × 2⁵ = 3 × 32 = 96."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the sum to infinity of the geometric series 12 + 6 + 3 + 1.5 + …?",
+    "options": [
+      "21",
+      "36",
+      "18",
+      "24"
+    ],
+    "correctIndex": 3,
+    "explanation": "Here a = 12 and r = 1/2 (|r| < 1). Sum to infinity = a / (1 − r) = 12 / (1 − 1/2) = 24."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "If 14, x, and 38 are in arithmetic progression, what is the value of x?",
+    "options": [
+      "28",
+      "24",
+      "25",
+      "26"
+    ],
+    "correctIndex": 3,
+    "explanation": "In an AP, the middle term is the arithmetic mean of its neighbours: x = (14 + 38)/2 = 26."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Which term of the arithmetic progression 21, 18, 15, … is −81?",
+    "options": [
+      "36th",
+      "33rd",
+      "34th",
+      "35th"
+    ],
+    "correctIndex": 3,
+    "explanation": "Here a = 21, d = −3. Set 21 + (n − 1)(−3) = −81 ⇒ −3(n − 1) = −102 ⇒ n − 1 = 34 ⇒ n = 35."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the sum of the first 6 terms of the geometric progression 2, 6, 18, 54, …?",
+    "options": [
+      "486",
+      "728",
+      "624",
+      "729"
+    ],
+    "correctIndex": 1,
+    "explanation": "Here a = 2, r = 3, n = 6. S₆ = a(r⁶ − 1)/(r − 1) = 2(729 − 1)/2 = 728."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Three numbers are in arithmetic progression. Their sum is 24 and their product is 440. What is the largest of the three numbers?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let the numbers be a − d, a, a + d. Sum = 3a = 24 ⇒ a = 8. Product = 8(64 − d²) = 440 ⇒ 64 − d² = 55 ⇒ d² = 9 ⇒ d = ±3. The numbers are 5, 8, 11, so the largest is 11."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "In a geometric progression, the 3rd term is 20 and the 6th term is 160. What is the first term?",
+    "options": [
+      "4",
+      "10",
+      "5",
+      "2.5"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dividing a₆ by a₃ gives r³ = 160/20 = 8 ⇒ r = 2. Substituting into ar² = 20 gives 4a = 20 ⇒ a = 5."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "The 4th term of an AP is 14 and its 10th term is 32. What is the sum of its first 12 terms?",
+    "options": [
+      "240",
+      "270",
+      "258",
+      "252"
+    ],
+    "correctIndex": 2,
+    "explanation": "6d = 32 − 14 = 18 ⇒ d = 3. Then a = 14 − 3(3) = 5. Sum S₁₂ = (12/2)[2(5) + 11(3)] = 6 × 43 = 258."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "The sum to infinity of a geometric progression is 16, and the sum of the squares of all its terms is 128. What is its common ratio?",
+    "options": [
+      "1/2",
+      "2/3",
+      "1/4",
+      "1/3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Given a/(1 − r) = 16 and a²/(1 − r²) = 128. Dividing the second equation by the first gives a/(1 + r) = 8. Taking the ratio (1 − r)/(1 + r) = 8/16 = 1/2 gives 2 − 2r = 1 + r ⇒ r = 1/3."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "If the sum of the first n terms of an arithmetic progression is Sₙ = 3n² + 5n, what is its 10th term?",
+    "options": [
+      "62",
+      "65",
+      "59",
+      "56"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 10th term is a₁₀ = S₁₀ − S₉ = (3×100 + 5×10) − (3×81 + 5×9) = 350 − 288 = 62."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "A ball is dropped from a height of 60 m and rebounds to 2/3 of its previous height on each bounce. What is the total vertical distance it travels before coming to rest?",
+    "options": [
+      "300 m",
+      "240 m",
+      "180 m",
+      "360 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "Initial drop = 60 m. Subsequent up-and-down rebounds form 2 × (40 + 40×2/3 + …) = 2 × [40 / (1 − 2/3)] = 2 × 120 = 240 m. Total distance = 60 + 240 = 300 m."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Three positive numbers are in geometric progression. Their sum is 21 and their product is 216. What is the largest number?",
+    "options": [
+      "16",
+      "9",
+      "10",
+      "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let the numbers be a/r, a, ar. Product = a³ = 216 ⇒ a = 6. Sum: 6/r + 6 + 6r = 21 ⇒ r + 1/r = 5/2 ⇒ r = 2 (or 1/2). The numbers are 3, 6, and 12; the largest is 12."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Evaluate the telescoping sum: 1/2 + 1/6 + 1/12 + 1/20 + … + 1/90.",
+    "options": [
+      "8/9",
+      "10/11",
+      "4/5",
+      "9/10"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each term is 1/[k(k + 1)] = 1/k − 1/(k + 1) for k = 1 to 9. The series telescopes to (1 − 1/2) + (1/2 − 1/3) + … + (1/9 − 1/10) = 1 − 1/10 = 9/10."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "Solve for x: 5x − 8 = 2x + 13.",
+    "options": [
+      "5",
+      "8",
+      "6",
+      "7"
+    ],
+    "correctIndex": 3,
+    "explanation": "Subtract 2x and add 8 on both sides: 3x = 21 ⇒ x = 7."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the sum of the roots of the quadratic equation 2x² − 10x + 7 = 0?",
+    "options": [
+      "7/2",
+      "−5",
+      "10",
+      "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "For ax² + bx + c = 0, sum of roots = −b/a = −(−10)/2 = 5."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the product of the roots of the quadratic equation 3x² + 8x − 15 = 0?",
+    "options": [
+      "5",
+      "−15",
+      "−5",
+      "−8/3"
+    ],
+    "correctIndex": 2,
+    "explanation": "For ax² + bx + c = 0, product of roots = c/a = −15/3 = −5."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "Solve for x: (x + 4)/3 = (x − 2)/2.",
+    "options": [
+      "14",
+      "12",
+      "10",
+      "16"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cross-multiply: 2(x + 4) = 3(x − 2) ⇒ 2x + 8 = 3x − 6 ⇒ x = 14."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the discriminant of the quadratic equation x² − 6x + 5 = 0?",
+    "options": [
+      "20",
+      "12",
+      "56",
+      "16"
+    ],
+    "correctIndex": 3,
+    "explanation": "Discriminant D = b² − 4ac = (−6)² − 4(1)(5) = 36 − 20 = 16."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Solve the simultaneous equations: 2x + 5y = 26 and 3x − 2y = 1. What is the value of x + y?",
+    "options": [
+      "9",
+      "8",
+      "6",
+      "7"
+    ],
+    "correctIndex": 3,
+    "explanation": "Multiply the first equation by 2 and the second by 5: 4x + 10y = 52 and 15x − 10y = 5. Adding gives 19x = 57 ⇒ x = 3, so y = 4. Thus x + y = 7."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Which quadratic equation has roots 3 and −5?",
+    "options": [
+      "x² + 2x + 15 = 0",
+      "x² + 2x − 15 = 0",
+      "x² − 8x + 15 = 0",
+      "x² − 2x − 15 = 0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sum of roots = 3 + (−5) = −2, product = 3 × (−5) = −15. Equation: x² − (sum)x + (product) = x² + 2x − 15 = 0."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "For what value of k does the system 4x + ky = 12 and 2x + 3y = 5 have no solution?",
+    "options": [
+      "4",
+      "3",
+      "6",
+      "9"
+    ],
+    "correctIndex": 2,
+    "explanation": "A linear system has no solution when a₁/a₂ = b₁/b₂ ≠ c₁/c₂. Here 4/2 = k/3 ⇒ k = 6 (and 4/2 = 2 ≠ 12/5)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "If α and β are the roots of x² − 5x + 6 = 0, what is the value of α² + β²?",
+    "options": [
+      "11",
+      "25",
+      "19",
+      "13"
+    ],
+    "correctIndex": 3,
+    "explanation": "Here α + β = 5 and αβ = 6. Therefore α² + β² = (α + β)² − 2αβ = 25 − 12 = 13."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the positive difference between the two roots of 2x² − 7x + 3 = 0?",
+    "options": [
+      "5/2",
+      "2",
+      "3/2",
+      "7/2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Factoring: (2x − 1)(x − 3) = 0, so roots are 1/2 and 3. Positive difference = 3 − 1/2 = 5/2."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the minimum value of the quadratic expression x² − 8x + 25 for real x?",
+    "options": [
+      "12",
+      "7",
+      "9",
+      "16"
+    ],
+    "correctIndex": 2,
+    "explanation": "Complete the square: x² − 8x + 25 = (x − 4)² + 9. Since (x − 4)² ≥ 0, the minimum value is 9 (attained at x = 4)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "If α and β are the roots of x² − 6x + 4 = 0, what is the value of α³ + β³?",
+    "options": [
+      "144",
+      "120",
+      "216",
+      "168"
+    ],
+    "correctIndex": 0,
+    "explanation": "Here α + β = 6 and αβ = 4. Using α³ + β³ = (α + β)³ − 3αβ(α + β) = 6³ − 3(4)(6) = 216 − 72 = 144."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "If one root of the quadratic equation x² − 12x + k = 0 is twice the other, what is the value of k?",
+    "options": [
+      "32",
+      "24",
+      "36",
+      "27"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let the roots be r and 2r. Sum: 3r = 12 ⇒ r = 4, so the roots are 4 and 8. Product: k = 4 × 8 = 32."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "If 1/x + 1/y = 5/6 and 1/x − 1/y = 1/6, what is the value of x + y?",
+    "options": [
+      "4",
+      "7",
+      "5",
+      "6"
+    ],
+    "correctIndex": 2,
+    "explanation": "Adding the equations gives 2/x = 6/6 = 1 ⇒ x = 2. Subtracting gives 2/y = 4/6 = 2/3 ⇒ y = 3. Hence x + y = 5."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What is the sum of the positive real roots of the equation x⁴ − 13x² + 36 = 0?",
+    "options": [
+      "5",
+      "13",
+      "6",
+      "4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let u = x². The equation becomes u² − 13u + 36 = (u − 4)(u − 9) = 0, so x² = 4 or 9. The real roots are ±2 and ±3. The sum of the positive roots is 2 + 3 = 5."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "For what value of m does the quadratic equation x² − 2(m + 1)x + (m² + 7) = 0 have equal real roots?",
+    "options": [
+      "6",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 2,
+    "explanation": "For equal roots, discriminant D = 0: 4(m + 1)² − 4(m² + 7) = 0 ⇒ m² + 2m + 1 − m² − 7 = 0 ⇒ 2m = 6 ⇒ m = 3."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "Using an algebraic identity, evaluate 103 × 97.",
+    "options": [
+      "9,981",
+      "10,009",
+      "9,991",
+      "9,999"
+    ],
+    "correctIndex": 2,
+    "explanation": "(100 + 3)(100 − 3) = 100² − 3² = 10,000 − 9 = 9,991."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "Using the identity (a − b)² = a² − 2ab + b², evaluate 98².",
+    "options": [
+      "9,604",
+      "9,504",
+      "9,608",
+      "9,804"
+    ],
+    "correctIndex": 0,
+    "explanation": "Write 98² = (100 − 2)² = 100² − 2(100)(2) + 2² = 10,000 − 400 + 4 = 9,604."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "If a + b = 10 and a − b = 4, what is the value of ab?",
+    "options": [
+      "25",
+      "21",
+      "18",
+      "24"
+    ],
+    "correctIndex": 1,
+    "explanation": "Using 4ab = (a + b)² − (a − b)² = 10² − 4² = 100 − 16 = 84 ⇒ ab = 84 / 4 = 21."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the value of (8.5)² − (1.5)²?",
+    "options": [
+      "70",
+      "74.5",
+      "72",
+      "68"
+    ],
+    "correctIndex": 0,
+    "explanation": "Using a² − b² = (a + b)(a − b) = (8.5 + 1.5)(8.5 − 1.5) = 10 × 7 = 70."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "If a + b = 9 and ab = 20, what is the value of a² + b²?",
+    "options": [
+      "39",
+      "49",
+      "41",
+      "61"
+    ],
+    "correctIndex": 2,
+    "explanation": "a² + b² = (a + b)² − 2ab = 81 − 40 = 41."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "If x − 1/x = 3, what is the value of x³ − 1/x³?",
+    "options": [
+      "27",
+      "36",
+      "30",
+      "18"
+    ],
+    "correctIndex": 1,
+    "explanation": "Using (x − 1/x)³ = x³ − 1/x³ − 3(x − 1/x): 27 = x³ − 1/x³ − 9 ⇒ x³ − 1/x³ = 36."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "If a + b + c = 0 and abc = −6, what is the value of a³ + b³ + c³?",
+    "options": [
+      "−6",
+      "0",
+      "18",
+      "−18"
+    ],
+    "correctIndex": 3,
+    "explanation": "When a + b + c = 0, the identity gives a³ + b³ + c³ = 3abc = 3 × (−6) = −18."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "If a + b + c = 10 and ab + bc + ca = 31, what is the value of a² + b² + c²?",
+    "options": [
+      "38",
+      "42",
+      "36",
+      "69"
+    ],
+    "correctIndex": 0,
+    "explanation": "Using (a + b + c)² = a² + b² + c² + 2(ab + bc + ca): 100 = a² + b² + c² + 62 ⇒ a² + b² + c² = 38."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Simplify: (1.2³ + 0.8³) ÷ (1.2² − 1.2 × 0.8 + 0.8²).",
+    "options": [
+      "1.6",
+      "2.4",
+      "2",
+      "0.4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Using (a³ + b³)/(a² − ab + b²) = a + b, the expression simplifies to 1.2 + 0.8 = 2."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "If x² + 1/x² = 23 and x > 0, what is the value of x + 1/x?",
+    "options": [
+      "4",
+      "5",
+      "√21",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "(x + 1/x)² = x² + 1/x² + 2 = 23 + 2 = 25. Since x > 0, x + 1/x = 5."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "If x + 1/x = 3, what is the value of x⁴ + 1/x⁴?",
+    "options": [
+      "45",
+      "49",
+      "51",
+      "47"
+    ],
+    "correctIndex": 3,
+    "explanation": "x² + 1/x² = 3² − 2 = 7. Squaring again: x⁴ + 1/x⁴ = 7² − 2 = 47."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "If x + 1/x = 3, what is the value of x⁵ + 1/x⁵?",
+    "options": [
+      "117",
+      "123",
+      "126",
+      "129"
+    ],
+    "correctIndex": 1,
+    "explanation": "x² + 1/x² = 7 and x³ + 1/x³ = 3³ − 3(3) = 18. Using (x² + 1/x²)(x³ + 1/x³) = (x⁵ + 1/x⁵) + (x + 1/x): 7 × 18 = x⁵ + 1/x⁵ + 3 ⇒ x⁵ + 1/x⁵ = 126 − 3 = 123."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "For real numbers a, b, and c, if (a − 3)² + (b + 4)² + (c − 5)² = 0, what is the value of a² + b² + c²?",
+    "options": [
+      "12",
+      "48",
+      "36",
+      "50"
+    ],
+    "correctIndex": 3,
+    "explanation": "A sum of real squares equals zero iff each square is zero: a = 3, b = −4, c = 5. Hence a² + b² + c² = 9 + 16 + 25 = 50."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "If a + b + c = 6 and a² + b² + c² = 14, what is the value of (a − b)² + (b − c)² + (c − a)²?",
+    "options": [
+      "6",
+      "4",
+      "12",
+      "8"
+    ],
+    "correctIndex": 0,
+    "explanation": "First, 2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²) = 36 − 14 = 22 ⇒ ab + bc + ca = 11. Then (a − b)² + (b − c)² + (c − a)² = 2(a² + b² + c² − ab − bc − ca) = 2(14 − 11) = 6."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the value of 27^(2/3)?",
+    "options": [
+      "9",
+      "6",
+      "18",
+      "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "27^(2/3) = (27^(1/3))² = 3² = 9."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the value of log₂(64)?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "Since 2⁶ = 64, log₂(64) = 6."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "Simplify: √48 + √27 − √12.",
+    "options": [
+      "3√3",
+      "5√3",
+      "7√3",
+      "6√3"
+    ],
+    "correctIndex": 1,
+    "explanation": "√48 = 4√3, √27 = 3√3, and √12 = 2√3. Combining: (4 + 3 − 2)√3 = 5√3."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "Evaluate (16/81)^(−3/4).",
+    "options": [
+      "9/4",
+      "4/9",
+      "8/27",
+      "27/8"
+    ],
+    "correctIndex": 3,
+    "explanation": "Invert the fraction to make the exponent positive: (81/16)^(3/4) = [(81/16)^(1/4)]³ = (3/2)³ = 27/8."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the value of log₁₀(0.001)?",
+    "options": [
+      "3",
+      "−3",
+      "−4",
+      "−2"
+    ],
+    "correctIndex": 1,
+    "explanation": "0.001 = 10⁻³, so log₁₀(0.001) = −3."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Which expression equals 1 / (√5 + √3) after rationalizing the denominator?",
+    "options": [
+      "√5 − √3",
+      "(√5 + √3)/2",
+      "(√5 − √3)/4",
+      "(√5 − √3)/2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Multiply numerator and denominator by (√5 − √3): (√5 − √3) / [(√5)² − (√3)²] = (√5 − √3) / (5 − 3) = (√5 − √3)/2."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "If 9^(x−1) = 27^(x−2), what is the value of x?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rewrite with base 3: 3^(2x−2) = 3^(3x−6). Equating exponents: 2x − 2 = 3x − 6 ⇒ x = 4."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Evaluate: log₃(27) + log₂(1/8) + log₅(1).",
+    "options": [
+      "1",
+      "0",
+      "−1",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "log₃(27) = 3, log₂(1/8) = −3, and log₅(1) = 0. Their sum is 3 + (−3) + 0 = 0."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Solve for x > 2: log₂(x) + log₂(x − 2) = 3.",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "Combine logs: log₂[x(x − 2)] = 3 ⇒ x(x − 2) = 2³ = 8 ⇒ x² − 2x − 8 = (x − 4)(x + 2) = 0. Since x > 2, x = 4."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Which of the following numbers is the greatest?",
+    "options": [
+      "√2",
+      "⁴√4",
+      "³√3",
+      "⁶√6"
+    ],
+    "correctIndex": 2,
+    "explanation": "Raise each number to the 12th power (LCM of 2, 3, 4, 6): (√2)¹² = 2⁶ = 64, (³√3)¹² = 3⁴ = 81, (⁴√4)¹² = 4³ = 64, (⁶√6)¹² = 6² = 36. Thus ³√3 is greatest."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Simplify the nested radical √(7 + 4√3).",
+    "options": [
+      "2 + √3",
+      "1 + 2√3",
+      "2 + 2√3",
+      "3 + √3"
+    ],
+    "correctIndex": 0,
+    "explanation": "Write 7 + 4√3 = 4 + 3 + 2(2)(√3) = (2 + √3)². Taking the positive square root gives 2 + √3."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Given log₁₀(2) = 0.3010 and log₁₀(3) = 0.4771, what is the value of log₁₀(72)?",
+    "options": [
+      "2.1582",
+      "1.7781",
+      "1.9030",
+      "1.8572"
+    ],
+    "correctIndex": 3,
+    "explanation": "72 = 8 × 9 = 2³ × 3². So log₁₀(72) = 3 log₁₀(2) + 2 log₁₀(3) = 3(0.3010) + 2(0.4771) = 0.9030 + 0.9542 = 1.8572."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What is the value of log₄(9) × log₃(16)?",
+    "options": [
+      "6",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctIndex": 2,
+    "explanation": "By change of base: (log 9 / log 4) × (log 16 / log 3) = (2 log 3 / 2 log 2) × (4 log 2 / log 3) = 4."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "If 2ˣ = 3ʸ = 6^(−z) (with x, y, z ≠ 0), what is the value of 1/x + 1/y + 1/z?",
+    "options": [
+      "0",
+      "2",
+      "−1",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let 2ˣ = 3ʸ = 6^(−z) = k. Then 2 = k^(1/x), 3 = k^(1/y), and 6 = k^(−1/z). Since 2 × 3 = 6, k^(1/x + 1/y) = k^(−1/z), so 1/x + 1/y + 1/z = 0."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "If x = 1 + √2, what is the value of x² − 2x + 3?",
+    "options": [
+      "5",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "From x − 1 = √2, square both sides: x² − 2x + 1 = 2 ⇒ x² − 2x = 1. Therefore x² − 2x + 3 = 1 + 3 = 4."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the area of a trapezium whose parallel sides measure 12 cm and 18 cm and whose height is 7 cm?",
+    "options": [
+      "112 cm²",
+      "105 cm²",
+      "210 cm²",
+      "98 cm²"
+    ],
+    "correctIndex": 1,
+    "explanation": "Area = (1/2) × (a + b) × h = (1/2) × (12 + 18) × 7 = 15 × 7 = 105 cm²."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the total surface area of a cube with edge length 6 cm?",
+    "options": [
+      "216 cm²",
+      "256 cm²",
+      "144 cm²",
+      "196 cm²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Total surface area of a cube = 6a² = 6 × 6² = 6 × 36 = 216 cm²."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the volume of a cuboid measuring 12 cm × 8 cm × 5 cm?",
+    "options": [
+      "520 cm³",
+      "460 cm³",
+      "420 cm³",
+      "480 cm³"
+    ],
+    "correctIndex": 3,
+    "explanation": "Volume = length × breadth × height = 12 × 8 × 5 = 480 cm³."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "Using π = 22/7, what is the circumference of a circle with diameter 21 cm?",
+    "options": [
+      "66 cm",
+      "44 cm",
+      "88 cm",
+      "132 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Circumference = πd = (22/7) × 21 = 22 × 3 = 66 cm."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the area of an equilateral triangle with side length 8 cm?",
+    "options": [
+      "32√3 cm²",
+      "24√3 cm²",
+      "16√3 cm²",
+      "8√3 cm²"
+    ],
+    "correctIndex": 2,
+    "explanation": "Area = (√3 / 4) × a² = (√3 / 4) × 64 = 16√3 cm²."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Using π = 22/7, find the area of a sector of a circle of radius 14 cm with a central angle of 90°.",
+    "options": [
+      "308 cm²",
+      "132 cm²",
+      "154 cm²",
+      "176 cm²"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sector area = (θ/360°) × πr² = (90/360) × (22/7) × 196 = (1/4) × 616 = 154 cm²."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Using π = 22/7, what is the volume of a right circular cone of radius 7 cm and height 12 cm?",
+    "options": [
+      "616 cm³",
+      "924 cm³",
+      "462 cm³",
+      "1,848 cm³"
+    ],
+    "correctIndex": 0,
+    "explanation": "Volume = (1/3)πr²h = (1/3) × (22/7) × 49 × 12 = 22 × 7 × 4 = 616 cm³."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Using π = 22/7, what is the total surface area of a solid hemisphere of radius 7 cm?",
+    "options": [
+      "462 cm²",
+      "308 cm²",
+      "440 cm²",
+      "616 cm²"
+    ],
+    "correctIndex": 0,
+    "explanation": "TSA of solid hemisphere = 3πr² = 3 × (22/7) × 7² = 3 × 154 = 462 cm²."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the length of the longest pole that can fit inside a rectangular room measuring 12 m × 4 m × 3 m?",
+    "options": [
+      "14 m",
+      "13 m",
+      "11 m",
+      "15 m"
+    ],
+    "correctIndex": 1,
+    "explanation": "Space diagonal = √(l² + b² + h²) = √(12² + 4² + 3²) = √(144 + 16 + 9) = √169 = 13 m."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Using π = 22/7, find the curved surface area of a cylinder with base radius 7 cm and height 15 cm.",
+    "options": [
+      "770 cm²",
+      "550 cm²",
+      "660 cm²",
+      "620 cm²"
+    ],
+    "correctIndex": 2,
+    "explanation": "CSA = 2πrh = 2 × (22/7) × 7 × 15 = 44 × 15 = 660 cm²."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Two concentric circles have radii 10 cm and 6 cm. What is the area of the ring between them (in terms of π)?",
+    "options": [
+      "80π cm²",
+      "36π cm²",
+      "64π cm²",
+      "48π cm²"
+    ],
+    "correctIndex": 2,
+    "explanation": "Area of ring = π(R² − r²) = π(10² − 6²) = π(100 − 36) = 64π cm²."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "A solid lead sphere of radius 3 cm is melted and recast into small solid spheres each of radius 0.5 cm. How many small spheres are formed?",
+    "options": [
+      "216",
+      "108",
+      "36",
+      "144"
+    ],
+    "correctIndex": 0,
+    "explanation": "Volume scales as r³. Number of spheres = (R/r)³ = (3 / 0.5)³ = 6³ = 216."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "If the length of a rectangle is increased by 25% and its breadth is decreased by 20%, what is the net change in its area?",
+    "options": [
+      "5% decrease",
+      "5% increase",
+      "No change (0%)",
+      "10% decrease"
+    ],
+    "correctIndex": 2,
+    "explanation": "New area factor = 1.25 × 0.80 = 1.00. Therefore, there is no change (0%) in area."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "What is the volume of metal in a hollow cylindrical pipe of length 10 cm, outer radius 5 cm, and inner radius 3 cm (in terms of π)?",
+    "options": [
+      "120π cm³",
+      "160π cm³",
+      "180π cm³",
+      "200π cm³"
+    ],
+    "correctIndex": 1,
+    "explanation": "Volume = π(R² − r²)h = π(25 − 9) × 10 = 160π cm³."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Three solid metal cubes of edges 3 cm, 4 cm, and 5 cm are melted to form a single cube. What is the edge length of the new cube?",
+    "options": [
+      "6 cm",
+      "7 cm",
+      "8 cm",
+      "12 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Total volume = 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 cm³. Edge of new cube = ∛216 = 6 cm."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "A right circular cylinder and a right circular cone have equal base radii and equal volumes. What is the ratio of the height of the cylinder to the height of the cone?",
+    "options": [
+      "3 : 1",
+      "1 : 2",
+      "1 : 3",
+      "2 : 3"
+    ],
+    "correctIndex": 2,
+    "explanation": "Equating volumes: πr²H = (1/3)πr²h ⇒ H / h = 1/3, so the ratio is 1 : 3."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the sum of the interior angles of a hexagon (6-sided polygon)?",
+    "options": [
+      "900°",
+      "540°",
+      "600°",
+      "720°"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sum of interior angles of an n-gon = (n − 2) × 180° = (6 − 2) × 180° = 720°."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the complement of an angle measuring 37°?",
+    "options": [
+      "53°",
+      "143°",
+      "63°",
+      "43°"
+    ],
+    "correctIndex": 0,
+    "explanation": "Complementary angles sum to 90°. Complement = 90° − 37° = 53°."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "A right-angled triangle has legs of lengths 9 cm and 12 cm. What is the length of its hypotenuse?",
+    "options": [
+      "16 cm",
+      "15 cm",
+      "18 cm",
+      "14 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "By the Pythagorean theorem: c = √(9² + 12²) = √(81 + 144) = √225 = 15 cm."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the measure of each exterior angle of a regular octagon (8-sided polygon)?",
+    "options": [
+      "135°",
+      "45°",
+      "60°",
+      "36°"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each exterior angle of a regular n-gon is 360° / n = 360° / 8 = 45°."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Each interior angle of a regular polygon measures 150°. How many sides does the polygon have?",
+    "options": [
+      "15",
+      "10",
+      "12",
+      "11"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each exterior angle = 180° − 150° = 30°. Number of sides n = 360° / 30° = 12 (a dodecagon)."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the distance between the points A(2, 3) and B(10, 9) in the coordinate plane?",
+    "options": [
+      "9 units",
+      "8 units",
+      "12 units",
+      "10 units"
+    ],
+    "correctIndex": 3,
+    "explanation": "Distance = √[(10 − 2)² + (9 − 3)²] = √(8² + 6²) = √(64 + 36) = √100 = 10 units."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "A chord of a circle of radius 10 cm is at a perpendicular distance of 8 cm from the centre. What is the length of the chord?",
+    "options": [
+      "6 cm",
+      "16 cm",
+      "14 cm",
+      "12 cm"
+    ],
+    "correctIndex": 3,
+    "explanation": "Half the chord = √(r² − d²) = √(10² − 8²) = √36 = 6 cm. Full chord length = 2 × 6 = 12 cm."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "The interior angles of a triangle are in the ratio 2 : 3 : 4. What is the measure of the largest angle?",
+    "options": [
+      "80°",
+      "90°",
+      "60°",
+      "72°"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sum of ratio parts = 2 + 3 + 4 = 9. Largest angle = (4/9) × 180° = 80°."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the area of the triangle with vertices (0, 0), (6, 0), and (2, 5)?",
+    "options": [
+      "12 sq units",
+      "15 sq units",
+      "30 sq units",
+      "20 sq units"
+    ],
+    "correctIndex": 1,
+    "explanation": "Base along the x-axis has length 6, and height is the y-coordinate 5. Area = (1/2) × 6 × 5 = 15 sq units."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "In a cyclic quadrilateral ABCD, ∠A = (2x + 15)° and opposite angle ∠C = (3x − 10)°. What is the measure of ∠A?",
+    "options": [
+      "85°",
+      "90°",
+      "95°",
+      "75°"
+    ],
+    "correctIndex": 0,
+    "explanation": "Opposite angles of a cyclic quadrilateral are supplementary: (2x + 15) + (3x − 10) = 180 ⇒ 5x + 5 = 180 ⇒ x = 35. Therefore ∠A = 2(35) + 15 = 85°."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Two circles of radii 9 cm and 4 cm touch each other externally. What is the length of their direct common tangent?",
+    "options": [
+      "10 cm",
+      "15 cm",
+      "12 cm",
+      "13 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "For two externally touching circles of radii R and r, distance between centres d = R + r = 13. Direct common tangent = √[d² − (R − r)²] = 2√(Rr) = 2√(9 × 4) = 2 × 6 = 12 cm."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Two similar triangles have areas 36 cm² and 81 cm². If a side of the smaller triangle is 8 cm, what is the length of the corresponding side of the larger triangle?",
+    "options": [
+      "12 cm",
+      "10 cm",
+      "16 cm",
+      "18 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ratio of areas = square of ratio of sides: (side ratio)² = 81/36 = 9/4 ⇒ side ratio = 3/2. Corresponding side = 8 × (3/2) = 12 cm."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "A convex polygon has exactly 35 diagonals. How many sides does it have?",
+    "options": [
+      "10",
+      "12",
+      "11",
+      "9"
+    ],
+    "correctIndex": 0,
+    "explanation": "Number of diagonals = n(n − 3)/2 = 35 ⇒ n(n − 3) = 70 ⇒ n² − 3n − 70 = (n − 10)(n + 7) = 0. So n = 10."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the value of ⁷P₂ (permutations of 7 distinct items taken 2 at a time)?",
+    "options": [
+      "42",
+      "36",
+      "21",
+      "49"
+    ],
+    "correctIndex": 0,
+    "explanation": "⁷P₂ = 7! / (7 − 2)! = 7 × 6 = 42."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "What is the value of ⁸C₃ (combinations of 8 distinct items taken 3 at a time)?",
+    "options": [
+      "48",
+      "336",
+      "64",
+      "56"
+    ],
+    "correctIndex": 3,
+    "explanation": "⁸C₃ = (8 × 7 × 6) / (3 × 2 × 1) = 336 / 6 = 56."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "How many distinct arrangements can be formed using all the letters of the word LEVEL?",
+    "options": [
+      "120",
+      "60",
+      "24",
+      "30"
+    ],
+    "correctIndex": 3,
+    "explanation": "LEVEL has 5 letters with L repeating twice and E repeating twice: 5! / (2! × 2!) = 120 / 4 = 30."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "How many three-digit numbers can be formed using the digits 1, 2, 3, 4, and 5 without repetition?",
+    "options": [
+      "100",
+      "125",
+      "60",
+      "24"
+    ],
+    "correctIndex": 2,
+    "explanation": "We choose and arrange 3 digits from 5: ⁵P₃ = 5 × 4 × 3 = 60."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "How many distinct arrangements can be made using all the letters of the word BANANA?",
+    "options": [
+      "120",
+      "60",
+      "30",
+      "720"
+    ],
+    "correctIndex": 1,
+    "explanation": "BANANA has 6 letters: A appears 3 times, N appears 2 times, and B appears once. Arrangements = 6! / (3! × 2!) = 720 / 12 = 60."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "In how many ways can 4 boys and 3 girls sit in a row if all 3 girls must sit together?",
+    "options": [
+      "720",
+      "144",
+      "5,040",
+      "120"
+    ],
+    "correctIndex": 0,
+    "explanation": "Treat the 3 girls as a single block. Arrange 4 boys + 1 block = 5 items in 5! = 120 ways, and arrange the 3 girls within the block in 3! = 6 ways. Total = 120 × 6 = 720."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "From 6 men and 4 women, in how many ways can a committee of 4 be formed containing exactly 2 men and 2 women?",
+    "options": [
+      "120",
+      "72",
+      "60",
+      "90"
+    ],
+    "correctIndex": 3,
+    "explanation": "Choose 2 men from 6 in ⁶C₂ = 15 ways and 2 women from 4 in ⁴C₂ = 6 ways. Total = 15 × 6 = 90."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "In how many distinct ways can 6 beads of different colours be strung on a necklace (where flipped arrangements are identical)?",
+    "options": [
+      "360",
+      "720",
+      "60",
+      "120"
+    ],
+    "correctIndex": 2,
+    "explanation": "For a necklace, both rotations and reflections are equivalent: (n − 1)! / 2 = 5! / 2 = 120 / 2 = 60."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "How many three-digit even numbers can be formed from the digits 1, 2, 3, 4, 5, and 6 without repetition?",
+    "options": [
+      "72",
+      "90",
+      "48",
+      "60"
+    ],
+    "correctIndex": 3,
+    "explanation": "The units digit must be even (2, 4, or 6): 3 choices. The remaining two digits are chosen and arranged from the remaining 5 digits in 5 × 4 = 20 ways. Total = 3 × 20 = 60."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Given 10 points in a plane of which exactly 4 are collinear (and no other 3 are collinear), how many distinct triangles can be formed?",
+    "options": [
+      "120",
+      "112",
+      "124",
+      "116"
+    ],
+    "correctIndex": 3,
+    "explanation": "Total triples = ¹⁰C₃ = 120. Subtract degenerate triples chosen from the 4 collinear points: ⁴C₃ = 4. Number of triangles = 120 − 4 = 116."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "In how many ways can the letters of the word ORANGE be arranged so that all the vowels (O, A, E) stay together?",
+    "options": [
+      "120",
+      "144",
+      "288",
+      "72"
+    ],
+    "correctIndex": 1,
+    "explanation": "Treat the 3 vowels (O, A, E) as one unit. Arrange 4 units (R, N, G, and [OAE]) in 4! = 24 ways, and arrange the 3 vowels inside the unit in 3! = 6 ways. Total = 24 × 6 = 144."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "In how many ways can 7 identical chocolates be distributed among 3 children so that each child receives at least 1 chocolate?",
+    "options": [
+      "36",
+      "21",
+      "12",
+      "15"
+    ],
+    "correctIndex": 3,
+    "explanation": "By stars and bars for positive integer solutions (x₁ + x₂ + x₃ = 7, xᵢ ≥ 1): C(n − 1, k − 1) = ⁶C₂ = 15."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Four letters are placed at random into four addressed envelopes. In how many ways can EVERY letter be placed into the wrong envelope (derangement)?",
+    "options": [
+      "8",
+      "6",
+      "9",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "Using the derangement formula Dₙ = n!(1 − 1/1! + 1/2! − … + (−1)ⁿ/n!): D₄ = 24(1 − 1 + 1/2 − 1/6 + 1/24) = 12 − 4 + 1 = 9."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "A student must choose 5 questions out of 8 on an exam, with the rule that Question 1 and Question 2 cannot BOTH be chosen. In how many ways can the selection be made?",
+    "options": [
+      "28",
+      "36",
+      "42",
+      "32"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total ways without restriction = ⁸C₅ = 56. Ways containing BOTH Q1 and Q2 = ⁶C₃ = 20. Subtracting gives 56 − 20 = 36 ways."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "One card is drawn at random from a standard 52-card deck. What is the probability that it is a face card (Jack, Queen, or King)?",
+    "options": [
+      "3/26",
+      "1/13",
+      "3/13",
+      "4/13"
+    ],
+    "correctIndex": 2,
+    "explanation": "There are 3 face cards in each of the 4 suits, giving 12 face cards in total. Probability = 12/52 = 3/13."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "A single fair six-sided die is rolled. What is the probability of rolling a prime number?",
+    "options": [
+      "1/6",
+      "1/2",
+      "1/3",
+      "2/3"
+    ],
+    "correctIndex": 1,
+    "explanation": "The prime numbers on a die are 2, 3, and 5 (3 outcomes out of 6). Probability = 3/6 = 1/2."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "easy",
+    "questionText": "A bag contains 4 red, 6 blue, and 5 green marbles. If one marble is picked at random, what is the probability that it is NOT blue?",
+    "options": [
+      "2/5",
+      "3/5",
+      "2/3",
+      "4/15"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total marbles = 4 + 6 + 5 = 15. Non-blue marbles = 4 + 5 = 9. Probability = 9/15 = 3/5."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Two fair six-sided dice are rolled simultaneously. What is the probability that the product of the two numbers is even?",
+    "options": [
+      "1/2",
+      "2/3",
+      "3/4",
+      "5/6"
+    ],
+    "correctIndex": 2,
+    "explanation": "The product is odd only when both dice show odd numbers: 3 × 3 = 9 outcomes. P(even product) = 1 − 9/36 = 27/36 = 3/4."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Four fair coins are tossed simultaneously. What is the probability of getting exactly 2 heads?",
+    "options": [
+      "5/16",
+      "3/8",
+      "1/4",
+      "1/2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total outcomes = 2⁴ = 16. Favourable outcomes = ⁴C₂ = 6. Probability = 6/16 = 3/8."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "An integer is chosen at random from 1 to 100 inclusive. What is the probability that it is divisible by 3 or 5?",
+    "options": [
+      "47/100",
+      "53/100",
+      "49/100",
+      "43/100"
+    ],
+    "correctIndex": 0,
+    "explanation": "Multiples of 3: ⌊100/3⌋ = 33. Multiples of 5: ⌊100/5⌋ = 20. Multiples of 15: ⌊100/15⌋ = 6. By inclusion–exclusion: 33 + 20 − 6 = 47, so P = 47/100."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "Two cards are drawn at random without replacement from a standard 52-card deck. What is the probability that both are Aces?",
+    "options": [
+      "1/221",
+      "1/132",
+      "2/221",
+      "1/169"
+    ],
+    "correctIndex": 0,
+    "explanation": "P(both Aces) = (4/52) × (3/51) = (1/13) × (1/17) = 1/221."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "medium",
+    "questionText": "What is the probability that a randomly selected leap year contains 53 Sundays?",
+    "options": [
+      "3/7",
+      "2/7",
+      "1/7",
+      "2/5"
+    ],
+    "correctIndex": 1,
+    "explanation": "A leap year has 366 days = 52 full weeks + 2 extra consecutive days. Out of the 7 possible day-pairs (Sun–Mon, Mon–Tue, …, Sat–Sun), 2 include Sunday, giving probability 2/7."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "A bag contains 5 red and 4 black balls. Two balls are drawn at random without replacement. What is the probability that they are of different colours?",
+    "options": [
+      "5/18",
+      "20/81",
+      "4/9",
+      "5/9"
+    ],
+    "correctIndex": 3,
+    "explanation": "Favourable ways = ⁵C₁ × ⁴C₁ = 20. Total ways = ⁹C₂ = 36. Probability = 20/36 = 5/9."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Two students A and B independently solve a problem with probabilities 1/3 and 2/5 respectively. What is the probability that the problem gets solved by at least one of them?",
+    "options": [
+      "2/15",
+      "3/5",
+      "2/5",
+      "11/15"
+    ],
+    "correctIndex": 1,
+    "explanation": "P(neither solves) = (1 − 1/3)(1 − 2/5) = (2/3)(3/5) = 2/5. Therefore P(at least one solves) = 1 − 2/5 = 3/5."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Two fair six-sided dice are rolled. Given that the sum of the two dice is 8, what is the probability that at least one die shows 3?",
+    "options": [
+      "2/5",
+      "3/5",
+      "1/3",
+      "1/5"
+    ],
+    "correctIndex": 0,
+    "explanation": "Outcomes with sum 8 are (2,6), (3,5), (4,4), (5,3), (6,2) — 5 equally likely outcomes. Two of them — (3,5) and (5,3) — contain a 3. Probability = 2/5."
+  },
+  {
+    "topicId": "apt-algebra-math",
+    "difficulty": "hard",
+    "questionText": "Box I contains 2 red and 3 blue balls, while Box II contains 4 red and 1 blue ball. One box is picked at random and a ball drawn from it turns out to be red. What is the probability it came from Box II?",
+    "options": [
+      "1/3",
+      "3/5",
+      "2/3",
+      "4/5"
+    ],
+    "correctIndex": 2,
+    "explanation": "By Bayes’ theorem: P(R|I) = 2/5 and P(R|II) = 4/5. Since P(I) = P(II) = 1/2, P(II|R) = (4/5) / (2/5 + 4/5) = 4/6 = 2/3."
+  }
+]

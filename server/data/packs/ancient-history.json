@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which prehistoric site in Madhya Pradesh is world-famous for its rock shelters and ancient cave paintings?",
+    "options": [
+      "Bhimbetka",
+      "Hallur",
+      "Burzahom",
+      "Chirand"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Bhimbetka rock shelters in Raisen district, Madhya Pradesh, preserve rock art spanning from the Mesolithic to the historic period and form a UNESCO World Heritage Site."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Who is regarded as the 'Father of Indian Prehistory' for discovering the first Palaeolithic stone tool in India in 1863?",
+    "options": [
+      "John Marshall",
+      "Robert Bruce Foote",
+      "Mortimer Wheeler",
+      "Alexander Cunningham"
+    ],
+    "correctIndex": 1,
+    "explanation": "British geologist Robert Bruce Foote discovered a Palaeolithic hand-axe at Pallavaram near Madras (Chennai) in 1863, launching prehistoric archaeology in India."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which Neolithic site in Jammu and Kashmir is famous for pit-dwellings and the burial of domestic dogs alongside their masters?",
+    "options": [
+      "Gufkral",
+      "Burzahom",
+      "Daojali Hading",
+      "Mehrgarh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Excavations at Burzahom near Srinagar revealed underground pit-dwellings to survive cold winters and unique burials where dogs were interred with humans."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which tiny, finely retouched stone tools are the hallmark of the Mesolithic period in India?",
+    "options": [
+      "Celts",
+      "Hand-axes",
+      "Microliths",
+      "Choppers"
+    ],
+    "correctIndex": 2,
+    "explanation": "Microliths—small blades typically 1 to 5 cm long—were hafted onto wood or bone shafts to make composite arrows, spears, and sickles during the Mesolithic age."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which early Neolithic settlement in Balochistan (modern Pakistan) provides some of the earliest evidence of farming and mud-brick houses in South Asia?",
+    "options": [
+      "Ahar",
+      "Mehrgarh",
+      "Ropar",
+      "Daimabad"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mehrgarh, located on the Bolan River plain, shows continuous occupation from around 7000 BCE with early cultivation of wheat and barley and domestication of cattle, sheep, and goats."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which was the very first metal used by humans in the Indian subcontinent during the Chalcolithic period?",
+    "options": [
+      "Silver",
+      "Tin",
+      "Iron",
+      "Copper"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Chalcolithic (Copper-Stone) Age began when communities learned to smelt copper while continuing to rely heavily on stone implements."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Mesolithic site in Rajasthan has yielded the earliest archaeological evidence of animal domestication in India?",
+    "options": [
+      "Langhnaj",
+      "Bagor",
+      "Sarai Nahar Rai",
+      "Adamgarh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bagor in Bhilwara district, Rajasthan (along with Adamgarh in Madhya Pradesh), provides early Mesolithic evidence of domesticated sheep, goats, and cattle dating to around 5000 BCE."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "At which Neolithic site in Bihar were numerous tools and ornaments made of deer antler (bone) prominently discovered?",
+    "options": [
+      "Chirand",
+      "Piklihal",
+      "Koldihwa",
+      "Mahagara"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chirand, situated near the confluence of the Ghaghara and Ganga rivers in Saran district, is noted for its rich assemblage of Neolithic bone and antler tools."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which archaeological site in the Belan Valley of Uttar Pradesh is celebrated for early evidence of rice cultivation?",
+    "options": [
+      "Koldihwa",
+      "Paisra",
+      "Brahmagiri",
+      "Sanganakallu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Koldihwa (along with Lahuradewa in Sant Kabir Nagar) in Uttar Pradesh has yielded ancient charred rice grains and rice husk impressions embedded in pottery."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which was the largest settlement of the Chalcolithic Jorwe culture in Maharashtra, known for its distinctive bronze hoard?",
+    "options": [
+      "Inamgaon",
+      "Nevasa",
+      "Navdatoli",
+      "Daimabad"
+    ],
+    "correctIndex": 3,
+    "explanation": "Daimabad on the Pravara River was the largest Jorwe culture site and yielded a famous bronze hoard featuring a chariot, elephant, rhinoceros, and buffalo."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "The South Indian Neolithic sites of Utnur, Piklihal, and Kodekal are especially famous for what distinctive archaeological feature?",
+    "options": [
+      "Megalithic dolmens",
+      "Ash mounds",
+      "Ring wells",
+      "Copper hoards"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ash mounds in Karnataka and Andhra Pradesh were formed by the periodic ceremonial burning of accumulated cattle dung in Neolithic pastoral pens."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Chalcolithic culture of southeastern Rajasthan included a major copper-smelting center locally known as 'Tambavati' (city of copper)?",
+    "options": [
+      "Ahar-Banas culture",
+      "Savalda culture",
+      "Kayatha culture",
+      "Malwa culture"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Ahar-Banas culture flourished around 2100–1500 BCE near Udaipur; Ahar was locally known as Tambavati because its inhabitants actively smelted copper from nearby Aravalli ores."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "At which major Chalcolithic site on the Narmada River did excavations uncover the richest sequence of the Malwa culture, including varied domesticated grains and painted pottery?",
+    "options": [
+      "Jorwe",
+      "Burzahom",
+      "Navdatoli",
+      "Utnur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Excavated by H. D. Sankalia, Navdatoli (opposite Maheshwar in Madhya Pradesh) yielded circular and rectangular wattle-and-daub huts, abundant grains, and fine buff-slipped painted Malwa ware."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which prehistoric site in Maharashtra has yielded a rich Lower Palaeolithic sequence overlaid by Acheulian artifacts in the Kukdi River basin?",
+    "options": [
+      "Didwana",
+      "Bori",
+      "Patne",
+      "Hathnora"
+    ],
+    "correctIndex": 1,
+    "explanation": "Excavations at Bori near Pune uncovered early Acheulian stone tools associated with volcanic ash (tephra) deposits, sparking major debate over the antiquity of early hominins in India."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "The only known fossilized skull fragment of an archaic hominin ('Narmada Man') in India was discovered in 1982 at which site?",
+    "options": [
+      "Attirampakkam",
+      "Hathnora",
+      "Pallavaram",
+      "Hunsgi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Geologist Arun Sonakia discovered the Hathnora hominin calvaria in the Narmada Valley of Madhya Pradesh, widely classified as Homo erectus or archaic Homo sapiens."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "At which Upper Palaeolithic site in Maharashtra were engraved ostrich eggshell pieces discovered, reflecting early symbolic expression?",
+    "options": [
+      "Patne",
+      "Renigunta",
+      "Baghor",
+      "Belan Valley"
+    ],
+    "correctIndex": 0,
+    "explanation": "Patne in Jalgaon district yielded ostrich eggshell fragments with geometric cross-hatched engravings and beads dated to roughly 25,000 BCE."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "In the Jorwe culture of Maharashtra, how were dead children typically buried?",
+    "options": [
+      "Inside two urns placed mouth-to-mouth beneath house floors",
+      "Inside painted wooden coffins facing east",
+      "In large stone cists outside the village",
+      "Cremated and scattered in rivers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jorwe people buried adults in extended pits north-to-south—often cutting off the feet—while infants and children were placed in twin earthen urns beneath the house floor."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "The distinctive 'Soan culture' of the Lower Palaeolithic period in the northwestern subcontinent is primarily characterized by which tool type?",
+    "options": [
+      "Polished triangular axes",
+      "Pressure-flaked arrowheads",
+      "Bifacial leaf-shaped points",
+      "Pebble choppers and chopping tools"
+    ],
+    "correctIndex": 3,
+    "explanation": "Named after the Soan River valley in Punjab (Pakistan), the Soan industry is dominated by heavy unifacial and bifacial chopper-chopping tools struck from river pebbles."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which archaeologist supervised the excavation of Mohenjo-daro in 1922?",
+    "options": [
+      "Daya Ram Sahni",
+      "N. G. Majumdar",
+      "R. D. Banerji",
+      "S. R. Rao"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rakhaldas Banerji began systematic excavations at Mohenjo-daro in Larkana district, Sindh in 1922, shortly after Daya Ram Sahni excavated Harappa."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "On the bank of which river was the ancient city of Harappa situated?",
+    "options": [
+      "Sutlej",
+      "Ravi",
+      "Indus",
+      "Beas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Harappa stood on the left bank of the Ravi River in Punjab (Pakistan), whereas Mohenjo-daro lay along the Indus River in Sindh."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "The famous bronze figurine of the 'Dancing Girl' was unearthed from which Indus Valley site?",
+    "options": [
+      "Kalibangan",
+      "Mohenjo-daro",
+      "Lothal",
+      "Harappa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cast using the lost-wax (cire perdue) technique, the 10.5 cm bronze 'Dancing Girl' statue was discovered at Mohenjo-daro in 1926."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "What standard ratio did Harappan baked bricks typically follow in length, breadth, and thickness?",
+    "options": [
+      "5 : 3 : 1",
+      "4 : 2 : 1",
+      "3 : 2 : 1",
+      "2 : 1 : 1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Across the entire Indus Valley region, baked bricks adhered remarkably to a standardized 4:2:1 ratio, ensuring uniform masonry and bonding."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which soft stone was most commonly carved to manufacture Indus Valley seals?",
+    "options": [
+      "Obsidian",
+      "Sandstone",
+      "Granite",
+      "Steatite"
+    ],
+    "correctIndex": 3,
+    "explanation": "Most Harappan seals were carved from steatite (soapstone), which was easy to carve when soft and then hardened by firing."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "In which style was the Indus Valley script generally written?",
+    "options": [
+      "Left to right only",
+      "Top to bottom vertically",
+      "Boustrophedon (right to left, alternating lines)",
+      "Spiral clockwise"
+    ],
+    "correctIndex": 2,
+    "explanation": "Evidence from overlapping signs and spacing shows the undeciphered Harappan script ran right to left on single lines and alternated direction (boustrophedon) on multi-line inscriptions."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Harappan site in Gujarat yielded a stone fortification wall and possible fossilized horse bones according to excavator J. P. Joshi?",
+    "options": [
+      "Kuntasi",
+      "Rangpur",
+      "Desalpur",
+      "Surkotada"
+    ],
+    "correctIndex": 3,
+    "explanation": "Surkotada in Kutch district had a fortified citadel and lower town joined together, and J. P. Joshi reported skeletal remains identified by some scholars as horse bones—though experts remain divided."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Indus Valley site in Haryana revealed a terracotta model of a plough?",
+    "options": [
+      "Bhirrana",
+      "Banawali",
+      "Rakhigarhi",
+      "Mitathal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Excavations at Banawali in Fatehabad district, Haryana uncovered a well-preserved terracotta toy plough and radial street patterns, along with high-quality barley grains."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which major Harappan trade commodity, prized for making royal jewelry in Mesopotamia, was primarily sourced from Shortugai in Afghanistan?",
+    "options": [
+      "Carnelian",
+      "Turquoise",
+      "Ivory",
+      "Lapis lazuli"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shortugai in northern Afghanistan functioned as a Harappan trading outpost near the Badakhshan mines to procure deep-blue lapis lazuli."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "In Mesopotamian texts, which intermediary trading port situated in modern Bahrain connected Harappan ships with Ur?",
+    "options": [
+      "Susa",
+      "Dilmun",
+      "Bactria",
+      "Magan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Akkadian cuneiform records mention three trade regions: Dilmun (Bahrain), Magan (Oman, a copper source), and Meluhha (the Indus Valley)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "At which Indus Valley site were 'fire altars' lined with bricks discovered inside both residential houses and a raised citadel platform?",
+    "options": [
+      "Kot Diji",
+      "Chanhudaro",
+      "Mohenjo-daro",
+      "Kalibangan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kalibangan in Rajasthan (and also Lothal in Gujarat) contained rectangular and oval clay-lined fire altars containing ash and charcoal, suggesting ritual fire worship."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "The steatite seal known as the 'Pashupati Seal' depicts a three-faced seated horned figure surrounded by which four animals?",
+    "options": [
+      "Elephant, tiger, rhinoceros, and buffalo",
+      "Lion, bear, monkey, and crocodile",
+      "Unicorn, camel, elephant, and wolf",
+      "Bull, horse, lion, and deer"
+    ],
+    "correctIndex": 0,
+    "explanation": "Found at Mohenjo-daro, the Pashupati seal shows an elephant and tiger to the figure's right, a rhinoceros and buffalo to the left, and two antelopes/deer beneath the throne."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Harappan city was renowned as a specialized industrial center for bead-making, shell bangles, and weight manufacturing?",
+    "options": [
+      "Chanhudaro",
+      "Sutkagendor",
+      "Manda",
+      "Alamgirpur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Excavations at Chanhudaro in Sindh uncovered extensive bead-making workshops, drills, furnace remains, and raw carnelian nodules—earning it comparisons to an industrial town."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "What was the southernmost known major outpost of the Harappan Civilization?",
+    "options": [
+      "Lothal",
+      "Prabhas Patan",
+      "Daimabad",
+      "Bhagatrav"
+    ],
+    "correctIndex": 2,
+    "explanation": "Daimabad on the Pravara River in Maharashtra marks the southernmost extension of the Harappan cultural sphere, while Manda (Jammu) is the northernmost, Alamgirpur (UP) the easternmost, and Sutkagendor (Makran) the westernmost."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which standardized unit of binary progression did the Harappans predominantly use for their cubical chert weights?",
+    "options": [
+      "Multiples of 16",
+      "Multiples of 12",
+      "Multiples of 10",
+      "Multiples of 6"
+    ],
+    "correctIndex": 0,
+    "explanation": "Harappan chert weights followed a binary sequence (1, 2, 4, 8, 16, 32, 64) for lower weights and a decimal ratio above 160—with 16 serving as the standard base unit that echoed in Indian currency until the 20th century."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which scholar first proposed the 'Aryan invasion' theory of Indus Valley decline partly based on unburied skeletons found in the upper levels of Mohenjo-daro?",
+    "options": [
+      "Gregory Possehl",
+      "B. B. Lal",
+      "Mortimer Wheeler",
+      "V. Gordon Childe"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mortimer Wheeler famously declared 'Indra stands accused' based on unburied skeletons in Mohenjo-daro, though later osteological and chronological analyses discredited a mass military massacre."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which cemetery at Harappa provides distinctive evidence of wooden coffin burials and a separate late-Harappan burial tradition known as Cemetery H?",
+    "options": [
+      "Cemetery R-37 and Cemetery H",
+      "Cemetery L-4 and Cemetery D",
+      "Cemetery S-1 and Cemetery M",
+      "Cemetery K-12 and Cemetery B"
+    ],
+    "correctIndex": 0,
+    "explanation": "Harappa contains two key burial zones: R-37 from the Mature Harappan phase (including a rare deodar wooden coffin burial) and Cemetery H from the Late Harappan phase with painted funerary urns."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Harappan site in Kutch, Gujarat, is known for a remarkable system of 16 rock-cut reservoirs designed to harvest seasonal rainwater?",
+    "options": [
+      "Dholavira",
+      "Padri",
+      "Rojdi",
+      "Desalpur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Located on the arid island of Khadir Bet in the Rann of Kutch, Dholavira channeled two seasonal streams (Manhar and Mansar) into interconnected stone-cut reservoirs."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which material was used by Harappans for crafting long barrel-shaped beads traded widely to Mesopotamian elites?",
+    "options": [
+      "Amethyst",
+      "Carnelian",
+      "Quartz crystal",
+      "Emerald"
+    ],
+    "correctIndex": 1,
+    "explanation": "Etched and long barrel-shaped carnelian beads, heated and drilled with ernestite/chert micro-drills at Lothal and Chanhudaro, were prestige exports found even in the Royal Tombs of Ur."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Harappan site discovered near Hisar, Haryana, has yielded stratified remains showing a pre-Harappan phase dated earlier than 6000 BCE in some reports?",
+    "options": [
+      "Farmana",
+      "Siswal",
+      "Kunal",
+      "Bhirrana"
+    ],
+    "correctIndex": 3,
+    "explanation": "Excavations by the Archaeological Survey of India at Bhirrana in Fatehabad district revealed continuous occupation from Hakra Ware pit-dwellings through the Early and Mature Harappan phases."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "How many mandalas (books) are contained in the Rigveda?",
+    "options": [
+      "12",
+      "8",
+      "10",
+      "18"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Rigveda comprises 10 mandalas containing 1,028 hymns (suktas), with mandalas 2 through 7 forming the oldest 'Family Books'."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which Veda contains spells, charms, and hymns dealing with healing, daily life, and protection against disease?",
+    "options": [
+      "Yajurveda",
+      "Rigveda",
+      "Samaveda",
+      "Atharvaveda"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Atharvaveda preserves folk traditions, medicinal knowledge, magical formulas, and household rites outside the main sacrificial canon."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which Vedic deity acted as the sacred fire intermediary carrying sacrificial offerings from humans to the gods?",
+    "options": [
+      "Varuna",
+      "Vayu",
+      "Surya",
+      "Agni"
+    ],
+    "correctIndex": 3,
+    "explanation": "Agni received about 200 hymns in the Rigveda—second only to Indra—and mediated between the earthly hearth and the heavenly realm."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "What term did the Rigvedic Aryans use for the wealth-measuring cow, literally meaning 'search for cows' when referring to war?",
+    "options": [
+      "Dakshina",
+      "Nishka",
+      "Bali",
+      "Gavishthi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because Rigvedic society was predominantly pastoral, cattle were the primary measure of wealth, and 'gavishthi' (desire/search for cows) served as the word for battle."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which Yajurveda recension mixes prose explanatory formulas with sacrificial verses?",
+    "options": [
+      "Krishna (Black) Yajurveda",
+      "Shaunaka recension",
+      "Shukla (White) Yajurveda",
+      "Kauthuma recension"
+    ],
+    "correctIndex": 0,
+    "explanation": "Krishna (Black) Yajurveda interleaves prose Brahmana-like explanations with ritual mantras, while Shukla (White) Yajurveda cleanly separates the mantras from the prose."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "In which Upanishad does the famous dialogue between young Nachiketa and Yama (Lord of Death) appear?",
+    "options": [
+      "Katha Upanishad",
+      "Kena Upanishad",
+      "Brihadaranyaka Upanishad",
+      "Chandogya Upanishad"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Katha Upanishad narrates Nachiketa's journey to the abode of Yama, where he rejects worldly wealth in favor of knowledge of the immortal Self (Atman)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which ancient Rigvedic tribal assembly admitted women participants and is considered the oldest folk assembly of the Aryans?",
+    "options": [
+      "Vidatha",
+      "Sabha",
+      "Gana",
+      "Samiti"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Vidatha functioned as a multipurpose religious, military, and redistributive tribal assembly in which both men and women took part."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Rigvedic river, praised as 'Naditama' (best of all rivers), is identified by many scholars with the Ghaggar-Hakra channel?",
+    "options": [
+      "Saraswati",
+      "Sindhu",
+      "Shutudri",
+      "Yamuna"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Rigveda extols the Saraswati as a mighty, sacred river flowing between the Yamuna and the Shutudri (Sutlej), before later texts describe it drying up."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "In the Vedic sacrificial system, what was the role of the 'Udgatri' priest?",
+    "options": [
+      "Performing manual oblations from the Yajurveda",
+      "Reciting hymns from the Rigveda",
+      "Chanting melodies from the Samaveda",
+      "Supervising the entire sacrifice silently"
+    ],
+    "correctIndex": 2,
+    "explanation": "Four specialized priests conducted major Vedic yajnas: Hotri (Rigveda), Udgatri (Samaveda chants), Adhvaryu (Yajurveda manual rites), and Brahman (overall supervisor)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which monumental prose text attached to the Shukla Yajurveda describes detailed rituals including the earliest account of the Great Flood and the eastwards march of Videgha Mathava?",
+    "options": [
+      "Aitareya Brahmana",
+      "Shatapatha Brahmana",
+      "Taittiriya Brahmana",
+      "Gopatha Brahmana"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Shatapatha Brahmana records both the legend of Manu saved by a fish and the expansion of Vedic farming settlements into the eastern Gangetic plain (Videha)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which iron-bearing archaeological pottery phase closely correlates with the Later Vedic period in the Upper Gangetic plain (c. 1000–600 BCE)?",
+    "options": [
+      "Painted Grey Ware (PGW)",
+      "Black-and-Red Ware",
+      "Russet Coated Painted Ware",
+      "Ochre Coloured Pottery (OCP)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Painted Grey Ware sites like Hastinapura, Atranjikhera, and Ahichchhatra show settled agriculture, iron tools, and early urban traits matching Later Vedic texts."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "What did the Vedic deity Varuna specifically uphold as the cosmic and moral order of the universe?",
+    "options": [
+      "Rita",
+      "Maya",
+      "Moksha",
+      "Ahimsa"
+    ],
+    "correctIndex": 0,
+    "explanation": "Varuna was the guardian of Rita—the universal law governing both the natural cycle of cosmos and moral truth in human conduct."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which royal Vedic ritual involved releasing a consecrated horse to roam freely for a year to assert imperial sovereignty?",
+    "options": [
+      "Vajapeya",
+      "Agni-shtoma",
+      "Rajasuya",
+      "Ashvamedha"
+    ],
+    "correctIndex": 3,
+    "explanation": "In the Ashvamedha sacrifice, any ruler who stopped the wandering horse had to fight the king's army; uncontested territory came under the sacrificer's suzerainty."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which ancient inscription from around 1400 BCE in Asia Minor (Turkey) invokes the Vedic gods Indra, Mitra, Varuna, and Nasatya as treaty witnesses?",
+    "options": [
+      "Persepolis inscription",
+      "Naqsh-e Rustam inscription",
+      "Boghazkoi inscription",
+      "Behistun inscription"
+    ],
+    "correctIndex": 2,
+    "explanation": "Discovered at Hattusa (Boghazkoi), the Mitanni–Hittite treaty invokes four Indo-Aryan deities nearly identical to those in the Rigveda."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Upanishad contains the oldest systematic statement of the four Ashramas (stages of life)?",
+    "options": [
+      "Mandukya Upanishad",
+      "Prashna Upanishad",
+      "Jabala Upanishad",
+      "Isha Upanishad"
+    ],
+    "correctIndex": 2,
+    "explanation": "While the Chandogya Upanishad mentions three stages, the Jabala Upanishad explicitly lays out all four Ashramas: Brahmacharya, Grihastha, Vanaprastha, and Sannyasa."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which philosophical hymn in the tenth mandala of the Rigveda expresses profound skepticism about the origin of the universe ('Even He who sits in highest heaven may not know')?",
+    "options": [
+      "Nasadiya Sukta",
+      "Devi Sukta",
+      "Purusha Sukta",
+      "Hiranyagarbha Sukta"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Nasadiya Sukta (Rigveda 10.129) wonders whether creation emerged from being or non-being and closes with remarkable intellectual humility."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "In the Later Vedic administration described in the Shatapatha Brahmana, who were the 'Ratnins'?",
+    "options": [
+      "Wandering forest ascetics exempt from tribute",
+      "Foreign horse traders from Bactria",
+      "Village headmen responsible for measuring pastureland",
+      "High court officials and queenly dignitaries at whose houses the king offered oblations"
+    ],
+    "correctIndex": 3,
+    "explanation": "During the Rajasuya coronation, the king visited the homes of twelve 'Ratnins' (jewels of the state)—including the Senani, Purohita, Gramani, and chief queen—to secure their allegiance."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which river in modern Punjab corresponds to the Rigvedic name 'Vipasha'?",
+    "options": [
+      "Chenab",
+      "Jhelum",
+      "Ravi",
+      "Beas"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Rigvedic river names map as Vitasta (Jhelum), Askini (Chenab), Parushni (Ravi), Vipasha (Beas), and Shutudri (Sutlej)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which early Buddhist text provides the most famous canonical list of the sixteen Mahajanapadas?",
+    "options": [
+      "Anguttara Nikaya",
+      "Mahavamsa",
+      "Sutta Nipata",
+      "Dhammapada"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Anguttara Nikaya (along with the Jain Bhagavati Sutra) enumerates the sixteen great territorial states of 6th-century BCE northern India."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Who was the first prominent ruler of the Haryanka dynasty who expanded Magadha through marriage alliances and conquered Anga?",
+    "options": [
+      "Ajatashatru",
+      "Udayin",
+      "Shishunaga",
+      "Bimbisara"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bimbisara (r. c. 544–492 BCE), a contemporary of Buddha and Mahavira, strengthened Magadha via alliances with Kosala, Vaishali, and Madra and annexed Anga."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which capital city did King Udayin found at the strategic confluence of the Ganga and Son rivers?",
+    "options": [
+      "Champa",
+      "Rajagriha",
+      "Vaishali",
+      "Pataliputra"
+    ],
+    "correctIndex": 3,
+    "explanation": "Building upon his father Ajatashatru's fort at Pataligrama, Udayin formally shifted the Magadhan capital from Rajagriha to Pataliputra (modern Patna)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "In 326 BCE, Alexander the Great fought the fierce Battle of the Hydaspes against King Porus on the banks of which river?",
+    "options": [
+      "Indus",
+      "Beas",
+      "Jhelum",
+      "Chenab"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Hydaspes was the Greek name for the Jhelum River, where Alexander defeated Porus's war-elephant army before marching eastward to the Beas (Hyphasis)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which mighty ruler of the Nanda dynasty was known in Greek accounts as 'Agrammes' or 'Xandrames'?",
+    "options": [
+      "Mahapadma Nanda",
+      "Panduka",
+      "Dhana Nanda",
+      "Kalashoka"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dhana Nanda was the last Nanda ruler of Magadha, whose vast army alarmed Alexander's troops at the Beas River before he was overthrown by Chandragupta Maurya."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which two lethal siege weapons did Ajatashatru deploy during his sixteen-year war against the Vajji (Lichchhavi) confederacy?",
+    "options": [
+      "Trebuchets and Greek fire",
+      "Rathamusala and Mahashilakantaka",
+      "Catapult bombs and iron towers",
+      "Chariot rams and poisoned darts"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jain sources credit Ajatashatru with inventing the Mahashilakantaka (stone-throwing engine) and Rathamusala (bladed chariot) to defeat Vaishali."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which powerful Mahajanapada had two capitals—Ujjayini in the north and Mahishmati in the south?",
+    "options": [
+      "Vatsa",
+      "Avanti",
+      "Chedi",
+      "Matsya"
+    ],
+    "correctIndex": 1,
+    "explanation": "Divided by the Vindhya range, Avanti (modern western Madhya Pradesh) was Magadha's fiercest rival until the Shishunaga dynasty finally annexed it."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Achaemenid Persian emperor annexed the Indus region around 518 BCE, turning it into his wealthiest twentieth satrapy?",
+    "options": [
+      "Artaxerxes II",
+      "Darius I",
+      "Xerxes",
+      "Cyrus II"
+    ],
+    "correctIndex": 1,
+    "explanation": "Darius I's Behistun and Persepolis inscriptions mention Hindush (the lower Indus valley), which reportedly paid a massive tribute of 360 talents of gold dust annually."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which script used in northwestern India evolved directly from the Aramaic script introduced during Persian Achaemenid rule?",
+    "options": [
+      "Siddham",
+      "Brahmi",
+      "Grantha",
+      "Kharoshthi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kharoshthi was written from right to left like Aramaic and was used in Ashoka's northwestern edicts at Shahbazgarhi and Mansehra as well as Indo-Greek coins."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Mahajanapada was governed as a republican confederacy (Gana-Sangha) centered around Vaishali?",
+    "options": [
+      "Vajji",
+      "Magadha",
+      "Surasena",
+      "Kosala"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Vajji confederacy united eight clans—most prominently the Lichchhavis, Videhas, and Jnatrikas—and reached decisions collectively in an assembly."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which ruler overthrew the last Haryanka king Nagadashaka and shifted Magadha's capital to Vaishali before his successor returned it to Pataliputra?",
+    "options": [
+      "Udayana",
+      "Pradyota",
+      "Shishunaga",
+      "Prasenajit"
+    ],
+    "correctIndex": 2,
+    "explanation": "Shishunaga established his eponymous dynasty around 413 BCE, annexed Avanti, and moved the capital to Vaishali before Kalashoka shifted it back permanently to Pataliputra."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which ancient Indian Sanskrit drama by Bhasa immortalizes the romantic elopement of King Udayana of Vatsa and Princess Vasavadatta of Avanti?",
+    "options": [
+      "Malavikagnimitram",
+      "Nagananda",
+      "Svapnavasavadattam",
+      "Ratnavali"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bhasa's 'Svapnavasavadattam' portrays the political intrigue between Kaushambi (Vatsa) and Ujjayini (Avanti) during the 6th century BCE."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Nanda founder is hailed in the Puranas as 'Sarva-kshatrantaka' (uprooter of all Kshatriyas) and 'Ekrat' (sole sovereign)?",
+    "options": [
+      "Mahapadma Nanda",
+      "Dhana Nanda",
+      "Bimbisara",
+      "Udayin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mahapadma Nanda conquered rival kingdoms including the Ikshvakus, Panchalas, Kasis, and Kalinga, building the first truly subcontinental pre-Mauryan empire."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "In 6th-century BCE India, what were 'Nishka' and 'Satamana'?",
+    "options": [
+      "Royal spies overseeing trade routes",
+      "Agricultural tax assessments",
+      "Early metallic weights and punch-marked currency units",
+      "Guild leaders of urban artisans"
+    ],
+    "correctIndex": 2,
+    "explanation": "Archaeology of the NBPW phase reveals silver and copper punch-marked coins alongside textual references to metallic standards like Nishka, Satamana, and Karshapana."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which king of Taxila surrendered peacefully to Alexander the Great in 326 BCE and aided his campaign against Porus?",
+    "options": [
+      "Sopeithes",
+      "Oxyartes",
+      "Ambhi (Omphis)",
+      "Abhisara"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ambhi of Taxila formed an alliance with Alexander to counter his rival Porus of the Paurava kingdom."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which ancient inscription of King Kharavela of Kalinga notes that a Nanda king had excavated an irrigation canal in Kalinga and carried away a sacred Jina image?",
+    "options": [
+      "Nasik inscription",
+      "Rabatak inscription",
+      "Nanaghat inscription",
+      "Hathigumpha inscription"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Hathigumpha inscription at Udayagiri hills (Odisha) credits Mahapadma Nanda (Nandaraja) with digging a canal three centuries before Kharavela's time."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "In which modern country is Lumbini, the birthplace of Siddhartha Gautama (Buddha), located?",
+    "options": [
+      "Sri Lanka",
+      "Nepal",
+      "Bhutan",
+      "India"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lumbini lies in Rupandehi district of southern Nepal, confirmed by Emperor Ashoka's Rummindei Pillar inscription erected there."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which symbol in early aniconic Buddhist art represented Buddha's Enlightenment at Bodh Gaya?",
+    "options": [
+      "Empty footprint",
+      "Wheel",
+      "Bodhi Tree",
+      "Lotus"
+    ],
+    "correctIndex": 2,
+    "explanation": "Before human depictions emerged, artists used symbols: Lotus/Bull for birth, Horse for renunciation, Bodhi Tree for enlightenment, Wheel for first sermon, and Stupa for Mahaparinirvana."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "At what age did Siddhartha Gautama leave his palace in Kapilavastu during the 'Mahabhinishkramana' (Great Renunciation)?",
+    "options": [
+      "25 years",
+      "40 years",
+      "29 years",
+      "35 years"
+    ],
+    "correctIndex": 2,
+    "explanation": "Siddhartha renounced worldly life at age 29, attained enlightenment at 35 under the Bodhi tree, and passed away at age 80."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which famous Buddhist university in modern Bihar was founded by Pala king Dharmapala in the late 8th century?",
+    "options": [
+      "Vikramshila",
+      "Pushpagiri",
+      "Vallabhi",
+      "Taxila"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dharmapala established Vikramshila (near Bhagalpur, Bihar), which became a premier center for Tantric (Vajrayana) Buddhist learning until destroyed around 1200 CE."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which Pitaka of the Tripitaka compiles the disciplinary rules governing Buddhist monks and nuns in the Sangha?",
+    "options": [
+      "Sutta Pitaka",
+      "Abhidhamma Pitaka",
+      "Dhammapada",
+      "Vinaya Pitaka"
+    ],
+    "correctIndex": 3,
+    "explanation": "Compiled largely by Upali at the First Buddhist Council, the Vinaya Pitaka codifies monastic conduct, ordination procedures, and daily community discipline."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "What is the name of the famous collection of folk tales describing the previous births of Gautama Buddha?",
+    "options": [
+      "Therigatha",
+      "Jatakas",
+      "Divyavadana",
+      "Milinda Panha"
+    ],
+    "correctIndex": 1,
+    "explanation": "The over 500 Jataka stories depict Buddha's earlier lives as humans and animals practicing virtues like generosity and compassion."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which king presided as patron of the Second Buddhist Council held at Vaishali in 383 BCE?",
+    "options": [
+      "Ajatashatru",
+      "Kalashoka",
+      "Kanishka",
+      "Ashoka"
+    ],
+    "correctIndex": 1,
+    "explanation": "Held a century after Buddha's death under Sabakami's presidency, the Second Council saw the first schism between Sthaviravadins and Mahasanghikas."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Who was the very first woman to be ordained into the Buddhist Sangha (Bhikkhuni order)?",
+    "options": [
+      "Yashodhara",
+      "Ambapali",
+      "Sujata",
+      "Mahaprajapati Gautami"
+    ],
+    "correctIndex": 3,
+    "explanation": "With Ananda's persuasion, Buddha admitted his foster mother and aunt Mahaprajapati Gautami into the monastic order at Vaishali."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "In Mahayana Buddhism, which compassionate Bodhisattva holds a lotus flower and embodies infinite mercy?",
+    "options": [
+      "Maitreya",
+      "Avalokiteshvara (Padmapani)",
+      "Manjushri",
+      "Vajrapani"
+    ],
+    "correctIndex": 1,
+    "explanation": "Avalokiteshvara, depicted famously in Cave 1 of Ajanta holding a blue lotus (Padmapani), vows not to enter final nirvana until all sentient beings are liberated."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Buddhist philosopher founded the 'Madhyamaka' (Middle Way) school asserting the doctrine of Shunyata (emptiness)?",
+    "options": [
+      "Nagarjuna",
+      "Dignaga",
+      "Asanga",
+      "Vasubandhu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nagarjuna (c. 2nd century CE), author of Mulamadhyamakakarika, argued that all phenomena lack inherent independent existence (svabhava)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Who chaired the Fourth Buddhist Council convened by Kanishka at Kundalavana in Kashmir?",
+    "options": [
+      "Moggaliputta Tissa",
+      "Vasumitra",
+      "Sabakami",
+      "Mahakassapa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vasumitra served as president and celebrated poet Ashvaghosha as vice-president at the Fourth Council, which compiled the Mahavibhasha commentary in Sanskrit."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which ancient university in modern Gujarat functioned as the foremost center of Hinayana (Theravada) Buddhist studies from the 5th to 12th centuries?",
+    "options": [
+      "Vallabhi",
+      "Somapura",
+      "Jagaddala",
+      "Odantapuri"
+    ],
+    "correctIndex": 0,
+    "explanation": "Supported by the Maitraka dynasty, Vallabhi rivaled Nalanda in secular subjects like administration and economics as well as Hinayana Buddhist theology."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "What is the Buddhist doctrine of 'Pratityasamutpada'?",
+    "options": [
+      "Dependent origination (everything arises from causes and conditions)",
+      "Liberation solely through severe fasting",
+      "Divine creation of the cosmos by Brahma",
+      "Immutability of the eternal soul"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pratityasamutpada explains the 12-linked chain of causation showing how ignorance and craving produce suffering, and how ceasing the cause ends suffering."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which text contains the poetic verses composed by enlightened early Buddhist nuns recounting their spiritual liberation?",
+    "options": [
+      "Itivuttaka",
+      "Udana",
+      "Therigatha",
+      "Theragatha"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Therigatha ('Verses of the Elder Nuns') in the Khuddaka Nikaya is one of the world's oldest surviving anthologies of women's spiritual literature."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which celebrated Mahayana monk from Nalanda authored the 'Bodhicharyavatara' (Guide to the Bodhisattva's Way of Life)?",
+    "options": [
+      "Dharmakirti",
+      "Atisha Dipankara",
+      "Shantideva",
+      "Kamalashila"
+    ],
+    "correctIndex": 2,
+    "explanation": "In the 8th century CE, Shantideva composed Bodhicharyavatara, treasured in Tibetan Buddhism for its lucid verses on cultivating Bodhichitta (awakening mind)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "During the reign of which dynasty was the famous monastery of Odantapuri founded in Bihar?",
+    "options": [
+      "Pala dynasty",
+      "Sena dynasty",
+      "Maurya dynasty",
+      "Gupta dynasty"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gopala, founder of the Pala dynasty in the mid-8th century, established Odantapuri near Bihar Sharif; its architecture inspired Tibet's first Buddhist monastery at Samye."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Buddhist school founded by Asanga and Vasubandhu is known as 'Yogacara' or 'Vijnanavada'?",
+    "options": [
+      "Consciousness-only idealism",
+      "Materialist skepticism",
+      "Pure devotionalism",
+      "Realist atomic pluralism"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vijnanavada maintains that external objects have no existence independent of the perceiving mind (Chitta-matra / Consciousness-only)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "In Buddhist monastic practice, what was 'Pavarana'?",
+    "options": [
+      "A pilgrimage tax levied on lay donors",
+      "The ceremony of shaving the head before ordination",
+      "A confessional assembly at the end of the rainy-season retreat (Vassa)",
+      "The annual vow of silence during winter"
+    ],
+    "correctIndex": 2,
+    "explanation": "At the conclusion of the monsoon Vassa retreat, monks gathered for Pavarana to invite criticism from peers regarding any breaches of discipline seen, heard, or suspected."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which future Buddha is venerated across both Theravada and Mahayana traditions as the coming teacher in a future age?",
+    "options": [
+      "Samantabhadra",
+      "Amitabha",
+      "Maitreya",
+      "Ksitigarbha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Maitreya currently resides in Tushita heaven awaiting rebirth on earth when the teachings of Shakyamuni Buddha have been forgotten."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which 11th-century abbot of Vikramshila traveled to Tibet at the invitation of its king and sparked a major revival of Tibetan Buddhism?",
+    "options": [
+      "Padmasambhava",
+      "Kumarajiva",
+      "Bodhidharma",
+      "Atisha Dipankara"
+    ],
+    "correctIndex": 3,
+    "explanation": "Born in Bengal, Atisha Dipankara Shrijnana spent his final years reforming Tibetan monastic discipline and authoring 'A Lamp for the Path to Enlightenment'."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Who was the 1st Tirthankara and legendary founder of Jainism?",
+    "options": [
+      "Parshvanatha",
+      "Mahavira",
+      "Rishabhanatha (Adinatha)",
+      "Neminatha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rishabhanatha is revered as the first of the 24 Tirthankaras, and his name even appears in early Vedic literature and the Bhagavata Purana."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "What was the childhood name of Vardhamana Mahavira's father, head of the Jnatrika clan at Kundagrama?",
+    "options": [
+      "Siddhartha",
+      "Bimbisara",
+      "Shuddhodana",
+      "Chetaka"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mahavira was born around 540 BCE (traditionally 599 BCE) to Siddhartha, chief of the Jnatrika Kshatriya clan, and Trishala, sister of Lichchhavi leader Chetaka."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "In which language were the earliest surviving Shvetambara Jain canonical texts (Agamas) composed?",
+    "options": [
+      "Sanskrit",
+      "Apabhramsha",
+      "Pali",
+      "Ardhamagadhi Prakrit"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mahavira preached in Ardhamagadhi Prakrit so common people could readily grasp his message, unlike elitist Sanskrit."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "In the ancient Jain tradition, which two major sects split largely over monastic clothing and the role of women in attaining liberation?",
+    "options": [
+      "Shvetambara and Digambara",
+      "Theravada and Vajrayana",
+      "Shaiva and Vaishnava",
+      "Hinayana and Mahayana"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shvetambaras wear white robes and accept that women can achieve Kevalajnana/moksha, whereas Digambara ('sky-clad') monks practice complete nudity."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which 23rd Tirthankara lived in Varanasi about 250 years before Mahavira and is symbolized by a hooded serpent?",
+    "options": [
+      "Ajitanatha",
+      "Parshvanatha",
+      "Shantinatha",
+      "Mallinatha"
+    ],
+    "correctIndex": 1,
+    "explanation": "Parshvanatha taught the four vows (Chaturyama)—truth, non-violence, non-stealing, and non-possession—to which Mahavira later added celibacy (Brahmacharya)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Where was the Second Jain Council convened in 512 CE to finally commit the Shvetambara Agamas to writing?",
+    "options": [
+      "Rajagriha",
+      "Pataliputra",
+      "Vallabhi",
+      "Mathura"
+    ],
+    "correctIndex": 2,
+    "explanation": "Presided over by Devardhi Kshamashramana, the Second Jain Council at Vallabhi in Gujarat edited and recorded the surviving canon."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which severe Jain spiritual vow involves peacefully giving up food and water toward the end of life?",
+    "options": [
+      "Samayika",
+      "Pratikramana",
+      "Upavas",
+      "Sallekhana (Santhara)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sallekhana is practiced voluntarily with full awareness when age, terminal illness, or famine prevents normal spiritual discipline."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "What does the Jain doctrine of 'Syadvada' literally express?",
+    "options": [
+      "Sevenfold conditional predication ('may be' / from a certain standpoint)",
+      "Eternal rebirth without liberation",
+      "Worship of celestial planetary spirits",
+      "Absolute denial of physical matter"
+    ],
+    "correctIndex": 0,
+    "explanation": "Working alongside Anekantavada, Syadvada (Saptabhangi Naya) qualifies every philosophical statement with 'syat' (in a certain respect) to avoid dogmatic extremes."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which ancient Indian materialist school rejected the Vedas, soul, karma, and afterlife, recognizing only direct sensory perception (Pratyaksha)?",
+    "options": [
+      "Sankhya",
+      "Vaisheshika",
+      "Mimamsa",
+      "Charvaka (Lokayata)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Attributed to Brihaspati and Charvaka, the Lokayata school championed empirical observation and a worldly ethic free from priestly ritual."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Who led the migration of Jain monks to Shravanabelagola in Karnataka during a devastating twelve-year famine in Magadha?",
+    "options": [
+      "Sthulabhadra",
+      "Kundakunda",
+      "Bhadrabahu",
+      "Hemachandra"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bhadrabahu migrated south around 300 BCE (traditionally accompanied by Chandragupta Maurya), while Sthulabhadra remained in Pataliputra."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "What are the 'Three Jewels' (Triratna) of Jainism required for attaining liberation?",
+    "options": [
+      "Silence, Fasting, Pilgrimage",
+      "Devotion, Sacrifice, Charity",
+      "Right Faith, Right Knowledge, Right Conduct",
+      "Right Speech, Right Livelihood, Right Mindfulness"
+    ],
+    "correctIndex": 2,
+    "explanation": "Samyak Darshana (Right Faith), Samyak Jnana (Right Knowledge), and Samyak Charitra (Right Conduct) form the triple core of Jain ethics."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Jain term signifies the state of total karmic particles being halted from flowing into the soul?",
+    "options": [
+      "Bandha",
+      "Samvara",
+      "Nirjara",
+      "Asrava"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jain Tattvas trace liberation through Asrava (influx), Bandha (bondage), Samvara (stoppage of karmic influx), and Nirjara (shedding accumulated karma)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which famous 1st-century CE Digambara philosopher composed 'Samayasara', a seminal treatise on the pure nature of the soul?",
+    "options": [
+      "Umasvati",
+      "Kundakunda",
+      "Jinasena",
+      "Haribhadra"
+    ],
+    "correctIndex": 1,
+    "explanation": "Acharya Kundakunda from South India distinguished between the ultimate standpoint (Nishchaya Naya) and conventional standpoint (Vyavahara Naya)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which great Sanskrit scholar-monk authored 'Tattvarthasutra', the only Jain philosophical text accepted as authoritative by both Shvetambaras and Digambaras?",
+    "options": [
+      "Akalanka",
+      "Umasvati",
+      "Yashovijaya",
+      "Siddhasena Divakara"
+    ],
+    "correctIndex": 1,
+    "explanation": "Written in concise aphorisms around the 2nd–5th century CE, Umasvati's Tattvarthasutra synthesized Jain metaphysics, cosmology, and ethics."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which Greek general did Chandragupta Maurya defeat around 305 BCE to acquire territories in modern Afghanistan and Balochistan?",
+    "options": [
+      "Seleucus Nicator",
+      "Lysimachus",
+      "Antigonus",
+      "Ptolemy I"
+    ],
+    "correctIndex": 0,
+    "explanation": "Following the treaty with Seleucus Nicator, Chandragupta gained Arachosia, Gedrosia, and Paropamisadae in exchange for 500 war elephants and a matrimonial alliance."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "In which modern state is the famous Ashokan lion capital pillar of Sarnath located?",
+    "options": [
+      "Madhya Pradesh",
+      "Bihar",
+      "Odisha",
+      "Uttar Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "India's national emblem adapts the polished sandstone four-lion capital discovered at Sarnath near Varanasi, where Buddha gave his first sermon."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which Buddhist monk is traditionally credited with converting Emperor Ashoka to Buddhism after the Kalinga War?",
+    "options": [
+      "Mahinda",
+      "Nagasena",
+      "Moggaliputta Tissa",
+      "Upagupta"
+    ],
+    "correctIndex": 3,
+    "explanation": "According to the Divyavadana and northern Buddhist traditions, the monk Upagupta initiated Ashoka into the Dhamma and guided him on pilgrimages."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which ancient lake in Gujarat was constructed by Chandragupta Maurya's governor Pushyagupta for irrigation?",
+    "options": [
+      "Pushkar Lake",
+      "Sudarshana Lake",
+      "Chilika Lake",
+      "Vembanad Lake"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rudradaman I's Junagadh inscription records that Sudarshana Lake was built under Chandragupta Maurya, fitted with canals under Ashoka, and later repaired by Rudradaman and Skandagupta."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which Ashokan Minor Rock Edict explicitly identifies the emperor by his personal name 'Ashoka' rather than only 'Devanampiya Piyadasi'?",
+    "options": [
+      "Dhauli",
+      "Bairat",
+      "Sanchi",
+      "Maski"
+    ],
+    "correctIndex": 3,
+    "explanation": "Maski (Karnataka)—along with Gujjara, Nittur, and Udegolam—explicitly spells out the personal name 'Ashoka' linking it to 'Devanampiya'."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Whom did Emperor Ashoka dispatch to Sri Lanka to spread the teachings of Buddhism?",
+    "options": [
+      "Mahendra and Sanghamitra",
+      "Moggaliputta and Majjhantika",
+      "Sona and Uttara",
+      "Upagupta and Ananda"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ashoka sent his son Mahendra and daughter Sanghamitra to the court of King Devanampiya Tissa in Sri Lanka along with a sapling of the Bodhi Tree."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which special class of Mauryan officers did Ashoka appoint in his 14th regnal year to promote moral conduct, religious harmony, and welfare across the empire?",
+    "options": [
+      "Pradeshikas",
+      "Rajukas",
+      "Dhamma Mahamattas",
+      "Yuktas"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mentioned in Major Rock Edict V, Dhamma Mahamattas worked across sects, prisoners, and border tribes to propagate moral conduct and social harmony."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "In Kautilya's 'Saptanga' theory of statecraft, which seven elements compose a sovereign kingdom?",
+    "options": [
+      "North, South, East, West, Sky, Earth, Ocean",
+      "King, Priest, Army, Merchants, Peasants, Craftsmen, Slaves",
+      "Swami, Amatya, Janapada, Durga, Kosha, Danda, Mitra",
+      "Gold, Silver, Grain, Elephants, Horses, Chariots, Ships"
+    ],
+    "correctIndex": 2,
+    "explanation": "The seven organs of state in the Arthashastra are ruler (Swami), minister (Amatya), territory/population (Janapada), fort (Durga), treasury (Kosha), army (Danda), and ally (Mitra)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Mauryan officer supervised royal agricultural lands worked by state laborers and collected sharecropping revenue?",
+    "options": [
+      "Akshapataladhyaksha",
+      "Sitadhyaksha",
+      "Shulkadhyaksha",
+      "Panyadhyaksha"
+    ],
+    "correctIndex": 1,
+    "explanation": "In the Arthashastra, 'Sita' referred to revenue from crown lands overseen by the Sitadhyaksha, distinct from 'Bhaga' paid by independent peasant villages."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Ashokan inscription explicitly mentions the emperor's pilgrimage to Lumbini and reduces the village's land tax from one-sixth to one-eighth?",
+    "options": [
+      "Nigali Sagar Edict",
+      "Rummindei Pillar Edict",
+      "Kandahar Edict",
+      "Barabar Cave inscription"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Rummindei Pillar Edict confirms Ashoka exempted Lumbini from 'bali' (religious tribute) and lowered 'bhaga' to one-eighth in honor of Buddha's birthplace."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which rock-cut caves carved in Bihar were donated by Ashoka and his grandson Dasharatha to monks of the Ajivika sect?",
+    "options": [
+      "Ajanta and Ellora caves",
+      "Barabar and Nagarjuni caves",
+      "Kanheri and Karla caves",
+      "Udayagiri and Khandagiri caves"
+    ],
+    "correctIndex": 1,
+    "explanation": "The polished granite interiors of Lomas Rishi, Sudama, and Karna Chaupar caves in the Barabar hills mark the earliest surviving rock-cut architecture in India."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "What did Ashoka prohibit in Major Rock Edict I?",
+    "options": [
+      "Maritime trade beyond Tamralipti",
+      "Animal slaughter for royal feasts and festive gatherings (samajas)",
+      "Over-taxation of grain merchants",
+      "Construction of wooden palaces"
+    ],
+    "correctIndex": 1,
+    "explanation": "Edict I restricts animal killing, cutting the royal kitchen's daily tally down to two peacocks and one deer while discouraging wasteful animal sacrifices."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "In which languages was Ashoka's bilingual inscription at Shar-i-Kuna (Kandahar, Afghanistan) written?",
+    "options": [
+      "Prakrit and Syriac",
+      "Sanskrit and Persian",
+      "Greek and Aramaic",
+      "Pali and Kharoshthi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Located in the far northwestern frontier, the Kandahar edict addressed local Hellenistic and Iranian populations directly in Greek and Aramaic."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "According to Megasthenes' 'Indica', how many committees managed the municipal administration of Pataliputra?",
+    "options": [
+      "Four committees of six members",
+      "Five committees of seven members",
+      "Six committees of five members",
+      "Three committees of ten members"
+    ],
+    "correctIndex": 2,
+    "explanation": "Megasthenes described a 30-member municipal board split into six 5-member committees covering industry, foreigners, births/deaths, trade, manufactured goods, and sales taxes."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Ashokan edict carries the famous declaration 'All men are my children' ('Save munise paja mama')?",
+    "options": [
+      "Major Rock Edict II",
+      "Minor Rock Edict I",
+      "Separate Kalinga Edict I (Dhauli/Jaugada)",
+      "Pillar Edict VII"
+    ],
+    "correctIndex": 2,
+    "explanation": "In the two Separate Rock Edicts replacing Edicts XI–XIII at Kalinga, Ashoka urged officials to treat newly conquered subjects with paternal justice and impartiality."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "In the Mauryan administration, what was the specific function of the 'Sannidhata'?",
+    "options": [
+      "Chief Treasurer and custodian of state storehouses",
+      "Chief criminal judge",
+      "Commander of elephant cavalry",
+      "Head of the espionage network"
+    ],
+    "correctIndex": 0,
+    "explanation": "Working alongside the Samaharta (collector-general), the Sannidhata safeguarded cash, grain, gems, and weapons in royal vaults."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Ashokan edict explicitly lists seven Buddhist scriptures recommended for regular study by monks and lay devotees?",
+    "options": [
+      "Sanchi Schism Edict",
+      "Bhabru (Bairat) Edict",
+      "Topra Pillar Edict",
+      "Rampurva Pillar Edict"
+    ],
+    "correctIndex": 1,
+    "explanation": "Found in Rajasthan, the Bhabru edict addresses the Sangha with humility and enumerates revered Dhamma texts including the Munigatha and Laghulovada."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "In Kautilya's 'Arthashastra', what were the secret police/spies referred to collectively as?",
+    "options": [
+      "Sthanikas",
+      "Gudhapurushas",
+      "Amatyas",
+      "Gopas"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Arthashastra divides Gudhapurushas into Samstha (stationary agents at one post) and Sanchara (wandering spies disguised as monks, traders, or physicians)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which ancient Indian stone sculpture discovered at Didarganj near Patna exemplifies the mirror-smooth 'Mauryan polish'?",
+    "options": [
+      "Bodhisattva of Mathura",
+      "Trimurti of Elephanta",
+      "Nataraja bronze",
+      "Chauri-bearer (Yakshini)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Carved from Chunar sandstone, the Didarganj Yakshini holding a fly-whisk demonstrates mastery of naturalistic drapery and radiant surface polish."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Mauryan ruler reportedly requested the Seleucid king Antiochus I to send him sweet wine, dried figs, and a Greek philosopher?",
+    "options": [
+      "Brihadratha",
+      "Ashoka",
+      "Chandragupta Maurya",
+      "Bindusara"
+    ],
+    "correctIndex": 3,
+    "explanation": "According to Greek writer Athenaeus, Antiochus I agreed to supply Bindusara with wine and figs, but politely declined to send a sophist, stating Greek law forbade selling philosophers."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which Kushan emperor ruled from twin capitals at Purushapura (Peshawar) and Mathura and convened the Fourth Buddhist Council in Kashmir?",
+    "options": [
+      "Vasudeva I",
+      "Kujula Kadphises",
+      "Kanishka",
+      "Huvishka"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kanishka (r. c. 78–102 CE) ruled a vast empire stretching from Central Asia to Mathura and patronized Mahayana Buddhism, Gandhara art, and scholars like Ashvaghosha and Charaka."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which great Sanskrit poet and playwright in Kanishka's court authored 'Buddhacharita', the earliest surviving Sanskrit biography of Buddha?",
+    "options": [
+      "Dandin",
+      "Bhasa",
+      "Kalidasa",
+      "Ashvaghosha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ashvaghosha composed the epic kavya Buddhacharita as well as Saundarananda and the Sanskrit drama Sariputraprakarana."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which celebrated ancient Indian physician associated with Kanishka's court authored a foundational Ayurvedic treatise on internal medicine, diagnosis, and medical ethics?",
+    "options": [
+      "Dhanvantari",
+      "Sushruta",
+      "Vagbhata",
+      "Charaka"
+    ],
+    "correctIndex": 3,
+    "explanation": "Charaka refined earlier Ayurvedic treatises into the Charaka Samhita, laying foundational principles of diagnosis, herbal medicine, and medical ethics."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which city served as the chief capital of the Satavahana dynasty in Maharashtra?",
+    "options": [
+      "Ujjayini",
+      "Pratishthana (Paithan)",
+      "Madurai",
+      "Amaravati"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Satavahanas ruled the Deccan from Pratishthana on the Godavari River (modern Paithan) and maintained a major eastern center at Dhanyakataka (Amaravati)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which Sangam-era Tamil epic by Ilango Adigal narrates the tragic story of Kannagi and her husband Kovalan?",
+    "options": [
+      "Silappadikaram",
+      "Thirukkural",
+      "Manimekalai",
+      "Tolkappiyam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Set across the Chola, Pandya, and Chera capitals, Silappadikaram is revered as the foremost of the Five Great Epics of Tamil literature."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which celebrated Pandya-era port city on the southeastern coast was famous in Sangam poetry for pearl fishing?",
+    "options": [
+      "Korkai",
+      "Muziris",
+      "Puhar (Kaveripattinam)",
+      "Arikamedu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Korkai near the mouth of the Tamirabarani River was the premier Pandyan pearl-diving port before silting shifted trade to Kayal."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which two major sculptural schools flourished in northern India during the Kushan period?",
+    "options": [
+      "Sarnath and Deogarh schools",
+      "Chola and Pallava schools",
+      "Gandhara and Mathura schools",
+      "Amaravati and Pala schools"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gandhara used grey schist with Greco-Roman realism, while Mathura used spotted red sandstone drawing on indigenous yaksha traditions to create early Buddha images."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which famous pillar erected at Besnagar (Vidisha) by the Indo-Greek ambassador Heliodorus honors Lord Vasudeva (Vishnu)?",
+    "options": [
+      "Mehrauli Iron Pillar",
+      "Garuda Pillar",
+      "Allahabad Pillar",
+      "Bhitari Pillar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Around 113 BCE, Heliodorus—ambassador of Indo-Greek king Antialcidas to the Shunga court—inscribed his devotion as a Bhagavata on the Garuda Pillar."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Who composed the 'Mahabhashya', the monumental commentary on Panini's grammar, while serving as a priest at Pushyamitra Shunga's Ashvamedha sacrifices?",
+    "options": [
+      "Amarasimha",
+      "Patanjali",
+      "Katyayana",
+      "Bhartrihari"
+    ],
+    "correctIndex": 1,
+    "explanation": "Patanjali's Mahabhashya also records historical details such as Greek (Yavana) sieges of Saketa and Madhyamika."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Satavahana king compiled the famous anthology of 700 Prakrit love poems titled 'Gatha Saptashati'?",
+    "options": [
+      "Hala",
+      "Yajna Sri Satakarni",
+      "Simuka",
+      "Pulumayi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Composed in Maharashtri Prakrit, Hala's Gatha Saptashati vividly portrays rural Deccan life, seasons, love, and village customs."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Indo-Parthian ruler is famously linked by early Christian legend to the arrival of Apostle St. Thomas in India around 52 CE?",
+    "options": [
+      "Nahapana",
+      "Azes I",
+      "Maues",
+      "Gondophernes"
+    ],
+    "correctIndex": 3,
+    "explanation": "The apocryphal Acts of Thomas names Gondophernes (Guduvhara), verified historically by the Takht-i-Bahi inscription in modern Pakistan."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Chera port on the Malabar coast (modern Pattanam/Kodungallur area) served as the busiest hub for Roman spice trade?",
+    "options": [
+      "Tamralipti",
+      "Barygaza",
+      "Muziris",
+      "Kaveripattinam"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pliny the Elder and the Periplus of the Erythraean Sea describe Roman merchant ships exchanging gold bullion and wine for black pepper at Muziris."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which ancient Tamil treatise by Tolkappiyar is the oldest surviving work of Tamil grammar and poetics?",
+    "options": [
+      "Ettuthogai",
+      "Kalittogai",
+      "Pattuppattu",
+      "Tolkappiyam"
+    ],
+    "correctIndex": 3,
+    "explanation": "Attributed to the Second Sangam, Tolkappiyam covers phonology, morphology, and the classical Akam (interior/love) and Puram (exterior/heroism) poetic landscape theory."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Satavahana queen issued the Nanaghat inscription commemorating her husband Satakarni I's grand Vedic sacrifices?",
+    "options": [
+      "Gautami Balashri",
+      "Mahadevi",
+      "Prabhavatigupta",
+      "Naganika"
+    ],
+    "correctIndex": 3,
+    "explanation": "Naganika acted as regent for her minor sons and listed monumental royal land, cow, and coin donations on the walls of the Nanaghat cave pass."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which monumental trilingual/Bactrian inscription discovered in Afghanistan in 1993 establishes the full genealogy of Kushan ruler Kanishka?",
+    "options": [
+      "Taxila copper-plate",
+      "Mora well inscription",
+      "Kura inscription",
+      "Rabatak inscription"
+    ],
+    "correctIndex": 3,
+    "explanation": "Written in Bactrian using Greek script, the Rabatak inscription lists Kanishka's lineage (Kujula Kadphises → Vima Taktu → Vima Kadphises → Kanishka) and the extent of his empire into Pataliputra."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Satavahana ruler's coins depict double-masted sailing ships, highlighting the dynasty's flourishing maritime commerce?",
+    "options": [
+      "Vashishthiputra Pulumayi",
+      "Satakarni II",
+      "Simuka",
+      "Yajna Sri Satakarni"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lead and potin coins of Yajna Sri Satakarni (late 2nd century CE) carry ship motifs underscoring active coastal and Southeast Asian trade."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "What was the distinctive metal composition of most everyday coinage issued by the Satavahanas?",
+    "options": [
+      "Brass and nickel",
+      "Lead and potin",
+      "Pure electrum",
+      "Platinum alloy"
+    ],
+    "correctIndex": 1,
+    "explanation": "While gold circulated under the Kushans, Satavahana rulers predominantly minted coins in lead, potin (a copper-tin-lead alloy), and copper alongside some silver issues."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Greek merchant handbook from the 1st century CE gives detailed descriptions of Indian ports like Barygaza (Bharuch), Sopara, and Muziris?",
+    "options": [
+      "Bibliotheca Historica",
+      "Naturalis Historia",
+      "Geographia",
+      "Periplus of the Erythraean Sea"
+    ],
+    "correctIndex": 3,
+    "explanation": "Written by an anonymous Alexandrian sailor, the Periplus charts winds, trade goods, and political rulers along the Red Sea and Indian Ocean littoral."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which famous Buddhist-era stupa in Andhra Pradesh, rebuilt and encased in white limestone slabs under the Satavahanas, featured lively narrative reliefs of Buddha's life?",
+    "options": [
+      "Amaravati Stupa",
+      "Piprahwa Stupa",
+      "Sanchi Stupa",
+      "Bharhut Stupa"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amaravati (Dhanyakataka) developed a distinct sculptural school known for dynamic, densely populated white-marble reliefs celebrating devotees and Jataka tales."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "In Sangam-era political terminology, which Chola king built the Grand Anicut (Kallanai) dam across the Kaveri River and fought the Battle of Venni?",
+    "options": [
+      "Nedunjeliyan",
+      "Elara",
+      "Senguttuvan",
+      "Karikala"
+    ],
+    "correctIndex": 3,
+    "explanation": "Karikala Chola consolidated Chola hegemony over Pandyas and Cheras at Venni and constructed the stone barrage at Kallanai to irrigate the Kaveri delta."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Who was the first Gupta ruler to adopt the grand imperial title 'Maharajadhiraja' (King of Kings)?",
+    "options": [
+      "Sri Gupta",
+      "Ghatotkacha",
+      "Chandragupta I",
+      "Samudragupta"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chandragupta I (r. 319–335 CE) launched the Gupta Era in 319–320 CE and elevated the dynasty's status through his marriage to Lichchhavi princess Kumaradevi."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which celebrated Sanskrit dramatist and poet, author of 'Abhijnanashakuntalam' and 'Meghaduta', adorned the court of Chandragupta II?",
+    "options": [
+      "Kalidasa",
+      "Bharavi",
+      "Banabhatta",
+      "Bhavabhuti"
+    ],
+    "correctIndex": 0,
+    "explanation": "Regarded as the supreme poet of classical Sanskrit, Kalidasa crafted three iconic plays and epics such as Raghuvamsha and Kumarasambhava."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which brilliant Gupta-era astronomer and mathematician wrote 'Aryabhatiya', proposing that the Earth rotates on its axis and explaining eclipses scientifically?",
+    "options": [
+      "Aryabhata",
+      "Bhaskara I",
+      "Varahamihira",
+      "Brahmagupta"
+    ],
+    "correctIndex": 0,
+    "explanation": "Writing at age 23 in 499 CE at Kusumapura (Pataliputra), Aryabhata calculated pi to roughly 3.1416 and explained lunar and solar eclipses via shadows."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which Gupta-era sandstone temple at Deogarh (Uttar Pradesh) is one of the earliest surviving examples of a structural stone temple with a Shikhara?",
+    "options": [
+      "Dashavatara Temple",
+      "Tigawa Temple",
+      "Bhitargaon Temple",
+      "Nachna Kuthara Temple"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dedicated to Vishnu, the early-6th-century Dashavatara Temple features famed carved panels such as Gajendra Moksha and Vishnu reclining on Sheshanaga."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "What name was given to the widely circulated high-purity gold coins issued by the Gupta emperors?",
+    "options": [
+      "Karshapana",
+      "Tanka",
+      "Rupaka",
+      "Dinara"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Guptas issued India's largest series of artistic gold coins called Dinaras (silver coins were called Rupakas), depicting kings hunting, playing the veena, or sacrificing."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Who authored the 'Panchatantra', the celebrated Sanskrit collection of animal fables written during the Gupta period?",
+    "options": [
+      "Shudraka",
+      "Amarasimha",
+      "Dandin",
+      "Vishnu Sharma"
+    ],
+    "correctIndex": 3,
+    "explanation": "Structured as engaging moral and political instruction for young princes, the Panchatantra traveled widely through Persian, Arabic, and European translations."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Sanskrit play by Shudraka breaks convention by portraying a humble Brahmin merchant Charudatta and a courtesan Vasantasena instead of royal heroes?",
+    "options": [
+      "Malavikagnimitram",
+      "Kiratarjuniya",
+      "Vikramorvashiyam",
+      "Mrichchhakatika"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mrichchhakatika ('The Little Clay Cart') stands out for its vivid depiction of urban street life, thieves, corrupt judges, and political rebellion in Ujjayini."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which encyclopedic Gupta-era scholar wrote 'Brihat Samhita' and 'Panchasiddhantika', synthesizing five astronomical systems?",
+    "options": [
+      "Varahamihira",
+      "Aryabhata",
+      "Sushruta",
+      "Nagarjuna"
+    ],
+    "correctIndex": 0,
+    "explanation": "A member of Ujjain's renowned intellectual circle, Varahamihira covered astronomy, astrology, meteorology, metallurgy, and architecture."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which important structural brick temple near Kanpur (Uttar Pradesh) survives from the Gupta period with fine terracotta panels?",
+    "options": [
+      "Eran Temple",
+      "Bhitargaon Temple",
+      "Udayagiri Cave 5",
+      "Sanchi Temple 17"
+    ],
+    "correctIndex": 1,
+    "explanation": "Built around the 5th century CE, Bhitargaon is the oldest surviving Hindu terracotta-and-brick temple with a tall pyramidal tower and vaulted arch."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which inscription in Madhya Pradesh, dated 510 CE, contains the earliest dated epigraphic evidence of the practice of Sati in India?",
+    "options": [
+      "Mandsaur inscription",
+      "Eran inscription",
+      "Damodarpur copper plate",
+      "Paharpur copper plate"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Eran pillar inscription commemorates Bhanugupta's general Goparaja dying in battle against the Hunas and his wife ascending the funeral pyre."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "In the Gupta administrative hierarchy, what was a 'Bhukti' and who governed it?",
+    "options": [
+      "A royal guild led by a Shreshthi",
+      "A village governed by a Gramika",
+      "A province governed by an Uparika",
+      "A district governed by a Vishayapati"
+    ],
+    "correctIndex": 2,
+    "explanation": "The empire was divided into provinces (Bhuktis/Deshas) under Uparikas, subdivided into districts (Vishayas) under Vishayapatis, and villages under Gramikas."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Gupta ruler defeated the Shaka Western Kshatrapa ruler Rudrasimha III, ending Shaka rule in western India and earning the title 'Shakari'?",
+    "options": [
+      "Samudragupta",
+      "Chandragupta II",
+      "Budhagupta",
+      "Kumaragupta I"
+    ],
+    "correctIndex": 1,
+    "explanation": "Annexing Malwa and Gujarat around 400 CE gave Chandragupta II direct control of rich western sea ports like Bharuch and Sopara and prompted silver coin minting."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Who was the famous lexicographer in Chandragupta II's court who compiled 'Amarakosha', the classic Sanskrit thesaurus?",
+    "options": [
+      "Dhanvantari",
+      "Vararuchi",
+      "Amarasimha",
+      "Ghatakarpara"
+    ],
+    "correctIndex": 2,
+    "explanation": "Amarakosha organizes Sanskrit synonyms in memorable verse across three sections, remaining indispensable for traditional Sanskrit scholarship."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Vakataka queen, daughter of Chandragupta II, ruled effectively as regent for her minor sons for about 15–20 years?",
+    "options": [
+      "Kumaradevi",
+      "Dattadevi",
+      "Prabhavatigupta",
+      "Dhruvadevi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Prabhavatigupta issued the Poona copper-plate charter in her father's Gupta lineage style, cementing a decisive alliance between Guptas and Vakatakas."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which remarkable policy did Samudragupta apply toward the twelve defeated kings of Dakshinapatha (South India) according to the Prayag Prashasti?",
+    "options": [
+      "Forced deportation to Pataliputra",
+      "Imposition of direct Gupta Uparikas as governors",
+      "Grahana-moksha-anugraha (capture, liberation, and reinstatement under suzerainty)",
+      "Total annexation and killing of defeated kings"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unlike his policy of direct annexation (Prasabhoddharana) in Aryavarta, Samudragupta wisely restored distant southern kings as tributary allies."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Gupta and post-Gupta land-grant term denoted revenue-free villages bestowed permanently upon Brahmins?",
+    "options": [
+      "Vishti",
+      "Agrahara (Brahmadeya)",
+      "Hiranya",
+      "Udranga"
+    ],
+    "correctIndex": 1,
+    "explanation": "Agrahara charters exempted gifted villages from royal taxes and interference by regular troops, gradually decentralizing agrarian administration."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "What did the Gupta-era legal and epigraphic term 'Vishti' refer to?",
+    "options": [
+      "A trade tariff on silk imports",
+      "A royal marriage tax",
+      "Forced unpaid labor owed to the state or overlord",
+      "A grant of pastureland to herdsmen"
+    ],
+    "correctIndex": 2,
+    "explanation": "During the Gupta era, Vishti became increasingly prevalent in central and western India, often transferred alongside land grants to donees."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which monumental rock-cut relief at Udayagiri (Vidisha, Madhya Pradesh) commemorates Gupta triumph and cosmic rescue through Vishnu's Boar incarnation?",
+    "options": [
+      "Mahishasuramardini",
+      "Ganga descending on Shiva's locks",
+      "Varaha rescuing Bhudevi",
+      "Anantashayana Vishnu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Carved under Chandragupta II's patronage around 400 CE, the towering Varaha panel at Udayagiri symbolizes restoring cosmic and political order."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Gupta-era metallurgical marvel found in Bihar (now at Birmingham Museum, UK) is a 2.3-meter tall copper Buddha statue weighing about 500 kg?",
+    "options": [
+      "Sarnath Buddha",
+      "Mathura Standing Buddha",
+      "Sultanganj Buddha",
+      "Bamiyan Buddha"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cast in pure copper using the lost-wax process around the 6th–7th century CE, the Sultanganj Buddha is the largest complete surviving Indian metal sculpture of its era."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which brilliant 7th-century mathematician following the Gupta tradition formalized zero and negative numbers in 'Brahmasphutasiddhanta'?",
+    "options": [
+      "Brahmagupta",
+      "Govindasvamin",
+      "Madhava",
+      "Mahavira"
+    ],
+    "correctIndex": 0,
+    "explanation": "Writing from Bhinmal (Rajasthan) in 628 CE, Brahmagupta gave systematic arithmetic rules for zero, negative numbers, and cyclic quadrilaterals."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which city did Harshavardhana make his grand imperial capital after initially ruling from Thanesar?",
+    "options": [
+      "Pataliputra",
+      "Ujjayini",
+      "Kannauj",
+      "Valabhi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Harsha united Thanesar and the Maukhari kingdom of Kannauj after his brother-in-law Grahavarman was slain, shifting political prestige to Kannauj."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Who was the court poet who composed 'Harshacharita' (biography of Harshavardhana) and the prose romance 'Kadambari'?",
+    "options": [
+      "Banabhatta",
+      "Subandhu",
+      "Mayura",
+      "Dandin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Banabhatta wrote Harshacharita in ornate Sanskrit prose (Gadya-kavya), chronicling Harsha's rise while vividly detailing society and military marches."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which Chinese Buddhist pilgrim stayed in India for over a decade during Harshavardhana's reign and studied extensively at Nalanda?",
+    "options": [
+      "Yijing",
+      "Faxian",
+      "Xuanzang (Hiuen Tsang)",
+      "Song Yun"
+    ],
+    "correctIndex": 2,
+    "explanation": "Xuanzang traveled across India from 630 to 644 CE and recorded rich eyewitness observations in his travelogue 'Si-Yu-Ki'."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which three Sanskrit plays are traditionally attributed to Emperor Harshavardhana himself?",
+    "options": [
+      "Ratnavali, Priyadarshika, and Nagananda",
+      "Malatimadhava, Mahaviracharita, and Uttararamacharita",
+      "Venisamhara, Kiratarjuniya, and Shishupalavadha",
+      "Mudrarakshasa, Devichandraguptam, and Karpuramanjari"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ratnavali and Priyadarshika are lively royal romances, while Nagananda portrays a noble Bodhisattva sacrificing himself to save the nagas."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Along which river did Chalukya emperor Pulakeshin II halt Harshavardhana's southward military expansion around 618 CE?",
+    "options": [
+      "Godavari River",
+      "Narmada River",
+      "Krishna River",
+      "Tapi River"
+    ],
+    "correctIndex": 1,
+    "explanation": "Celebrated in Ravikirti's Aihole inscription, Pulakeshin II defeated Harsha near the Narmada, fixing the frontier between northern and Deccan empires."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "What was the famous quinquennial (every five years) charity assembly held by Harshavardhana at the confluence of the Ganga and Yamuna?",
+    "options": [
+      "Kannauj Synod",
+      "Mahamoksha Parishad at Prayaga",
+      "Sarnath Samagam",
+      "Rajagriha Conclave"
+    ],
+    "correctIndex": 1,
+    "explanation": "Witnessed by Xuanzang, Harsha distributed his accumulated royal treasury to Buddhists, Brahmins, Jains, and the poor during the sixth Prayaga assembly."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which eastern king of Gauda (Bengal) assassinated Harsha's elder brother Rajyavardhana and reportedly damaged the Bodhi Tree?",
+    "options": [
+      "Shashanka",
+      "Devagupta",
+      "Dhruvasena II",
+      "Bhaskaravarman"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shashanka of Karnasuvarna, a staunch Shaivite ruler, allied with Devagupta of Malwa against the Pushyabhuti–Maukhari alliance."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which ruler of Kamarupa (Assam) became a loyal eastern ally of Harshavardhana against Shashanka of Bengal?",
+    "options": [
+      "Grahavarman",
+      "Purnavarman",
+      "Susthitavarman",
+      "Bhaskaravarman"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bhaskaravarman dispatched an embassy under Hamsavega to Harsha and later welcomed Xuanzang to his court in Pragjyotishpura."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "How did Harshavardhana's revenue-sharing system allocate the produce of royal lands according to Xuanzang's record?",
+    "options": [
+      "One-third to temples and two-thirds to the treasury",
+      "Half to the army and half to trade guilds",
+      "Entirely to hereditary feudal lords",
+      "Four equal parts: state affairs, ministerial salaries, scholars, and religious charity"
+    ],
+    "correctIndex": 3,
+    "explanation": "Xuanzang reported that royal revenues went into four buckets: government and worship, high officials' stipends, rewarding intellects, and donations to diverse sects."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Chinese monk followed Xuanzang in the late 7th century (671–695 CE), studying for ten years at Nalanda and compiling a Sanskrit-Chinese lexicon?",
+    "options": [
+      "Faxian",
+      "Bodhiruci",
+      "Daoxin",
+      "Yijing (I-tsing)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Arriving by sea via Srivijaya and Tamralipti, Yijing meticulously recorded Buddhist monastic rules, medical practices, and campus life at Nalanda."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which city served as the capital of the Pallava dynasty throughout their classical phase?",
+    "options": [
+      "Kanchipuram",
+      "Madurai",
+      "Thanjavur",
+      "Kaveripattinam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kanchipuram ('City of a Thousand Temples') grew into a premier seat of Sanskrit, Tamil, Vedic, and temple-building culture under the Pallavas."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which great Chola emperor conquered northern Sri Lanka, the Chera and Pandya lands, and the Maldives to build Chola naval supremacy?",
+    "options": [
+      "Parantaka I",
+      "Kulottunga I",
+      "Vijayalaya",
+      "Rajaraja I"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rajaraja I (r. 985–1014 CE) conquered northern Sri Lanka, the Chera and Pandya kingdoms, and the Maldives, establishing a formidable Chola maritime empire."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Who founded the Imperial Chola line in the mid-9th century by capturing Thanjavur from the Muttaraiyars?",
+    "options": [
+      "Sundara Chola",
+      "Vijayalaya Chola",
+      "Aditya I",
+      "Rajadhiraja"
+    ],
+    "correctIndex": 1,
+    "explanation": "A former Pallava feudatory, Vijayalaya seized Thanjavur around 850 CE and built the Nishumbhasudini temple to celebrate the victory."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which famous Pallava king and scholar authored the satirical Sanskrit play 'Mattavilasa Prahasana'?",
+    "options": [
+      "Nandivarman II",
+      "Rajasimha",
+      "Mahendravarman I",
+      "Simhavishnu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mahendravarman I ('Vichitrachitta') pioneered rock-cut cave temples in Tamil Nadu, initially followed Jainism, and converted to Shaivism under Appar."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which early medieval dynasty built the celebrated rock-cut caves at Badami and early structural temples at Aihole and Pattadakal?",
+    "options": [
+      "Gangas",
+      "Early Chalukyas",
+      "Kadambas",
+      "Hoysalas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Aihole is famed as the 'Cradle of Indian Temple Architecture', while Pattadakal uniquely displays both Nagara and Dravida temple styles side by side."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which massive 7th-century Pallava open-air rock bas-relief at Mahabalipuram is carved across two giant granite boulders with a central cleft representing a sacred river?",
+    "options": [
+      "Shore relief",
+      "Descent of the Ganges (Arjuna's Penance)",
+      "Ravana shaking Kailasa",
+      "Mahishasuramardini panel"
+    ],
+    "correctIndex": 1,
+    "explanation": "Measuring roughly 29 meters by 13 meters, this open-air rock carving bursts with sculpted ascetics, elephants, nagas, and celestial beings."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Chalukya queen commissioned the majestic Virupaksha Temple at Pattadakal in memory of Vikramaditya II's victory over the Pallavas?",
+    "options": [
+      "Trailokyamahadevi",
+      "Shantala",
+      "Akkadevi",
+      "Lokamahadevi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Built by master architects imported from Kanchipuram around 740 CE, the Virupaksha Temple was inspired directly by the Pallava Kailasanatha Temple."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "What were the two primary types of rural assemblies governing local administration under the Imperial Cholas?",
+    "options": [
+      "Sabha and Samiti",
+      "Nadu and Valanadu",
+      "Ur and Sabha (Mahasabha)",
+      "Mandalam and Kottam"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 'Ur' functioned in ordinary peasant villages, while the 'Sabha' operated in Brahmadeya (Brahmin tax-free) villages via specialized committees (Variyams)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Arab merchant traveler who visited western India in 851 CE praised Rashtrakuta ruler Amoghavarsha as one of the world's four greatest kings?",
+    "options": [
+      "Al-Masudi",
+      "Ibn Khordadbeh",
+      "Al-Idrisi",
+      "Sulaiman"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sulaiman placed the 'Balhara' (Vallabharaja, i.e., Rashtrakuta emperor) alongside the Caliph of Baghdad, the Emperor of China, and the Emperor of Rome."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which medieval South Indian dynasty dominated the Madurai region before being restored to greatness by Maravarman Sundara Pandya I in the 13th century?",
+    "options": [
+      "Banas",
+      "Pandyas",
+      "Cheras",
+      "Vengi Chalukyas"
+    ],
+    "correctIndex": 1,
+    "explanation": "Known since Ashoka's edicts and Megasthenes for pearl trade, the Pandyas emerged again as a dominant South Indian power as the Cholas declined."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Rashtrakuta emperor crossed the Yamuna and sacked the imperial city of Kannauj around 915–916 CE during the reign of Pratihara Mahipala I?",
+    "options": [
+      "Krishna III",
+      "Dhruva",
+      "Indra III",
+      "Govinda III"
+    ],
+    "correctIndex": 2,
+    "explanation": "Indra III crossed the Yamuna and briefly captured Kannauj, dealing a crushing blow to Gurjara-Pratihara prestige recorded by Arab traveler Al-Masudi."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which administrative term denoted the largest territorial provincial unit in the Imperial Chola Empire?",
+    "options": [
+      "Taniyur",
+      "Mandalam",
+      "Valanadu",
+      "Kurram"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Chola realm was organized hierarchically from Mandalam (province) → Valanadu → Nadu (district) → Kurram/village."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which celebrated bilingual poet in the court of Rashtrakuta emperor Krishna III composed the Kannada epic 'Shantipurana' and received the title 'Ubhayakavichakravarti'?",
+    "options": [
+      "Janna",
+      "Sri Ponna",
+      "Adikavi Pampa",
+      "Ranna"
+    ],
+    "correctIndex": 1,
+    "explanation": "Honored with the title 'Ubhayakavichakravarti' (supreme poet in both Kannada and Sanskrit) by Rashtrakuta emperor Krishna III, Sri Ponna composed 'Shantipurana'."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which decisive 949 CE battle saw Rashtrakuta emperor Krishna III inflict a crushing defeat on the Cholas under Rajaditya, checking Chola expansion northward?",
+    "options": [
+      "Battle of Takkolam",
+      "Battle of Koppam",
+      "Battle of Thirupurambiyam",
+      "Battle of Kudal-Sangamam"
+    ],
+    "correctIndex": 0,
+    "explanation": "At Takkolam (near Arakkonam), Krishna III's Ganga allies killed Chola crown prince Rajaditya perched atop his war elephant."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which coveted North Indian city stood at the center of the two-century-long Tripartite Struggle among the Palas, Gurjara-Pratiharas, and Rashtrakutas?",
+    "options": [
+      "Indraprastha",
+      "Varanasi",
+      "Kannauj",
+      "Pataliputra"
+    ],
+    "correctIndex": 2,
+    "explanation": "Control of Kannauj symbolized imperial legitimacy over the rich Gangetic heartland from the late 8th to 10th centuries."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Who was elected king by regional chieftains around 750 CE to end political anarchy (Matsyanyaya) and found the Pala dynasty of Bengal?",
+    "options": [
+      "Gopala",
+      "Devapala",
+      "Mahipala I",
+      "Dharmapala"
+    ],
+    "correctIndex": 0,
+    "explanation": "According to the Khalimpur copper-plate inscription, Gopala was chosen to end the law of the fishes (anarchy) following Shashanka's collapse."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "easy",
+    "questionText": "Which renowned Gurjara-Pratihara emperor, devotionally titled 'Adivaraha', consolidated the largest North Indian empire of the 9th century?",
+    "options": [
+      "Vatsaraja",
+      "Nagabhata I",
+      "Mahendrapala I",
+      "Mihira Bhoja"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mihira Bhoja (r. c. 836–885 CE) checked Pala and Rashtrakuta advances, minting silver coins displaying the Boar incarnation (Adivaraha)."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which 10th-century Arab historian and traveler from Baghdad visited western India around 915 CE, referring to the Gurjara-Pratihara realm as 'al-Juzr' and praising its cavalry?",
+    "options": [
+      "Marco Polo",
+      "Al-Masudi",
+      "Al-Biruni",
+      "Ibn Battuta"
+    ],
+    "correctIndex": 1,
+    "explanation": "Writing after visiting Gujarat during Mahipala I's reign, Al-Masudi noted the Pratihara king's four formidable armies guarding each cardinal direction."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which Pala king commissioned the monumental terraced brick monastery at Paharpur (Somapura Mahavihara), now a UNESCO site in Bangladesh?",
+    "options": [
+      "Gopala",
+      "Ramapala",
+      "Dharmapala",
+      "Nayapala"
+    ],
+    "correctIndex": 2,
+    "explanation": "Somapura Mahavihara became one of the largest Buddhist monastic complexes south of the Himalayas, influencing temple plans in Myanmar and Java."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which celebrated Sanskrit dramatist and critic, author of 'Karpuramanjari' and 'Kavyamimamsa', flourished at the court of Pratihara rulers Mahendrapala I and Mahipala I?",
+    "options": [
+      "Somadeva",
+      "Bilhana",
+      "Kshemendra",
+      "Rajashekhara"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rajashekhara uniquely composed Karpuramanjari entirely in Prakrit and acted as royal guru to the Kannauj imperial court."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "medium",
+    "questionText": "Which early Gurjara-Pratihara ruler earned praise in the Gwalior inscription for bravely repulsing the 8th-century Arab advance eastward from Sindh?",
+    "options": [
+      "Rajyapala",
+      "Harichandra",
+      "Nagabhata I",
+      "Mihira Bhoja"
+    ],
+    "correctIndex": 2,
+    "explanation": "Around 738 CE, Nagabhata I defeated Umayyad Arab armies marching into Malwa and Rajasthan, establishing the dynasty's fame."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which powerful Pala emperor received an embassy from Sailendra king Balaputradeva of Sumatra requesting a grant of five villages to support monks at Nalanda?",
+    "options": [
+      "Devapala",
+      "Gopala",
+      "Dharmapala",
+      "Mahipala I"
+    ],
+    "correctIndex": 0,
+    "explanation": "Recorded in the Nalanda copper-plate charter, Devapala enthusiastically granted the villages, illustrating intense Buddhist maritime diplomacy between Bengal and Srivijaya."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which Rashtrakuta emperor became the very first southern ruler to march north, defeat both Pratihara Vatsaraja and Pala Dharmapala, and dip his banners in the Ganga?",
+    "options": [
+      "Govinda II",
+      "Krishna II",
+      "Dantidurga",
+      "Dhruva Dharavarsha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Around 786–790 CE, Dhruva initiated the classic tripartite triangle by defeating both northern contenders, though he soon withdrew back to the Deccan."
+  },
+  {
+    "topicId": "ancient-history",
+    "difficulty": "hard",
+    "questionText": "Which dynasty succeeded the Palas in 12th-century Bengal, patronizing Brahmanical orthodoxy and renowned court poets like Jayadeva (author of Gita Govinda)?",
+    "options": [
+      "Sena dynasty",
+      "Gahadavala dynasty",
+      "Paramara dynasty",
+      "Karkota dynasty"
+    ],
+    "correctIndex": 0,
+    "explanation": "Originating from Karnataka, the Sena rulers—especially Vijayasena, Ballalasena, and Lakshmanasena—shifted Bengal from Buddhist Pala patronage to Vaishnava/Shaiva scholarship."
+  }
+]
