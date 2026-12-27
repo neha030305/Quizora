@@ -93,6 +93,24 @@ export async function initDatabase(): Promise<Database> {
       rank INTEGER NOT NULL,
       FOREIGN KEY (match_id) REFERENCES matches(id) ON DELETE CASCADE
     );
+
+    CREATE TABLE IF NOT EXISTS access_codes (
+      id TEXT PRIMARY KEY,
+      code TEXT UNIQUE NOT NULL,
+      label TEXT NOT NULL,
+      max_uses INTEGER,
+      used_count INTEGER NOT NULL DEFAULT 0,
+      active INTEGER NOT NULL DEFAULT 1,
+      expires_at TEXT,
+      created_at TEXT NOT NULL
+    );
+
+    CREATE TABLE IF NOT EXISTS access_sessions (
+      token TEXT PRIMARY KEY,
+      access_code_id TEXT NOT NULL,
+      created_at TEXT NOT NULL,
+      FOREIGN KEY (access_code_id) REFERENCES access_codes(id) ON DELETE CASCADE
+    );
   `);
 
   dbInstance.run('PRAGMA foreign_keys = ON;');
@@ -1009,4 +1027,153 @@ export function getHistorySummary(filters?: { playerName?: string; topicId?: str
     // Return newest-first for table display
     attempts: [...rawAttempts].reverse(),
   };
+}
+
+export interface AccessCodeRecord {
+  id: string;
+  code: string;
+  label: string;
+  maxUses: number | null;
+  usedCount: number;
+  active: boolean;
+  expiresAt: string | null;
+  createdAt: string;
+}
+
+function generateAccessCodeString(): string {
+  const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const pick = (n: number) =>
+    Array.from({ length: n }, () => chars[crypto.randomInt(0, chars.length)]).join('');
+  return `QZ-${pick(4)}-${pick(4)}`;
+}
+
+export function listAccessCodes(): AccessCodeRecord[] {
+  const db = getDb();
+  const rows = mapRows<{
+    id: string;
+    code: string;
+    label: string;
+    max_uses: number | null;
+    used_count: number;
+    active: number;
+    expires_at: string | null;
+    created_at: string;
+  }>(db.exec('SELECT * FROM access_codes ORDER BY created_at DESC'));
+
+  return rows.map((r) => ({
+    id: r.id,
+    code: r.code,
+    label: r.label,
+    maxUses: r.max_uses === null ? null : Number(r.max_uses),
+    usedCount: Number(r.used_count),
+    active: r.active === 1,
+    expiresAt: r.expires_at,
+    createdAt: r.created_at,
+  }));
+}
+
+export function createAccessCode(input: {
+  label: string;
+  customCode?: string;
+  maxUses?: number | null;
+  expiresInDays?: number | null;
+}): AccessCodeRecord {
+  const db = getDb();
+  const id = crypto.randomUUID();
+  const code = (input.customCode?.trim().toUpperCase() || generateAccessCodeString()).replace(
+    /\s+/g,
+    '-'
+  );
+  const now = new Date();
+  const expiresAt =
+    input.expiresInDays && input.expiresInDays > 0
+      ? new Date(now.getTime() + input.expiresInDays * 86_400_000).toISOString()
+      : null;
+
+  db.run(
+    `INSERT INTO access_codes (id, code, label, max_uses, used_count, active, expires_at, created_at)
+     VALUES (?, ?, ?, ?, 0, 1, ?, ?)`,
+    [
+      id,
+      code,
+      input.label.trim().slice(0, 80) || 'Client Access',
+      input.maxUses && input.maxUses > 0 ? input.maxUses : null,
+      expiresAt,
+      now.toISOString(),
+    ]
+  );
+  persist();
+  return listAccessCodes().find((c) => c.id === id)!;
+}
+
+export function setAccessCodeActive(id: string, active: boolean): AccessCodeRecord | null {
+  const db = getDb();
+  db.run('UPDATE access_codes SET active = ? WHERE id = ?', [active ? 1 : 0, id]);
+  if (!active) {
+    db.run('DELETE FROM access_sessions WHERE access_code_id = ?', [id]);
+  }
+  persist();
+  return listAccessCodes().find((c) => c.id === id) ?? null;
+}
+
+export function deleteAccessCode(id: string): boolean {
+  const db = getDb();
+  db.run('DELETE FROM access_sessions WHERE access_code_id = ?', [id]);
+  db.run('DELETE FROM access_codes WHERE id = ?', [id]);
+  persist();
+  return true;
+}
+
+export function redeemAccessCode(rawCode: string): { token: string; label: string } {
+  const db = getDb();
+  const normalized = rawCode.trim().toUpperCase();
+  const row = listAccessCodes().find((c) => c.code.toUpperCase() === normalized);
+  if (!row) {
+    throw new Error('Invalid access code. Ask the owner for an approved invite code.');
+  }
+  if (!row.active) {
+    throw new Error('This access code has been revoked by the owner.');
+  }
+  if (row.expiresAt && new Date(row.expiresAt).getTime() < Date.now()) {
+    throw new Error('This access code has expired. Contact the owner to renew.');
+  }
+  if (row.maxUses !== null && row.usedCount >= row.maxUses) {
+    throw new Error('This access code has reached its maximum device/use limit.');
+  }
+
+  const token = crypto.randomUUID() + '.' + crypto.randomBytes(12).toString('hex');
+  db.run('UPDATE access_codes SET used_count = used_count + 1 WHERE id = ?', [row.id]);
+  db.run('INSERT INTO access_sessions (token, access_code_id, created_at) VALUES (?, ?, ?)', [
+    token,
+    row.id,
+    new Date().toISOString(),
+  ]);
+  persist();
+  return { token, label: row.label };
+}
+
+export function validateAccessToken(token: string | undefined | null): {
+  valid: boolean;
+  label?: string;
+} {
+  if (!token) return { valid: false };
+  const db = getDb();
+  const stmt = db.prepare(
+    `SELECT c.label, c.active, c.expires_at
+     FROM access_sessions s
+     JOIN access_codes c ON c.id = s.access_code_id
+     WHERE s.token = ?`
+  );
+  stmt.bind([token]);
+  let result: { valid: boolean; label?: string } = { valid: false };
+  if (stmt.step()) {
+    const r = stmt.getAsObject() as Record<string, unknown>;
+    const active = Number(r.active) === 1;
+    const expired = r.expires_at ? new Date(String(r.expires_at)).getTime() < Date.now() : false;
+    if (active && !expired) {
+      result = { valid: true, label: String(r.label) };
+    }
+  }
+  stmt.free();
+  return result;
 }

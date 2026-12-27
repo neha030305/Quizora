@@ -1,9 +1,28 @@
 import type { Server, Socket } from 'socket.io';
+import { validateAccessToken } from './db.js';
+import { isAccessRequired } from './routes/access.js';
 import { roomManager } from './services/roomManager.js';
 import { QuizConfig } from './types.js';
 
 export function registerSocketHandlers(io: Server) {
   roomManager.attachIo(io);
+
+  // Enforce owner-approved access code on WebSocket connections when ACCESS_REQUIRED=true
+  io.use((socket, next) => {
+    if (!isAccessRequired()) {
+      next();
+      return;
+    }
+    const token =
+      typeof socket.handshake.auth?.accessToken === 'string'
+        ? socket.handshake.auth.accessToken
+        : undefined;
+    if (validateAccessToken(token).valid) {
+      next();
+      return;
+    }
+    next(new Error('Access approval required. Please enter a valid invite code.'));
+  });
 
   io.on('connection', (socket: Socket) => {
     socket.on(

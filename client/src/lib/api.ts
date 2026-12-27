@@ -1,4 +1,5 @@
 import {
+  AccessCodeRecord,
   HistorySummary,
   MatchResultPayload,
   PublicQuestion,
@@ -9,6 +10,16 @@ import {
 } from '../types';
 
 const ADMIN_PIN_KEY = 'compworld_admin_pin';
+const ACCESS_TOKEN_KEY = 'compworld_access_token';
+
+export function getSavedAccessToken(): string {
+  return localStorage.getItem(ACCESS_TOKEN_KEY) ?? '';
+}
+
+export function setSavedAccessToken(token: string) {
+  if (token) localStorage.setItem(ACCESS_TOKEN_KEY, token);
+  else localStorage.removeItem(ACCESS_TOKEN_KEY);
+}
 
 export function getSavedAdminPin(): string {
   return sessionStorage.getItem(ADMIN_PIN_KEY) ?? '';
@@ -25,10 +36,15 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
   };
   const pin = getSavedAdminPin();
   if (pin) headers['x-admin-pin'] = pin;
+  const accessToken = getSavedAccessToken();
+  if (accessToken) headers['x-access-token'] = accessToken;
 
   const res = await fetch(path, { ...init, headers });
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
+    if (res.status === 401 && data.accessRequired) {
+      setSavedAccessToken('');
+    }
     throw new Error(data.error || `Request failed (${res.status})`);
   }
   return data as T;
@@ -36,6 +52,33 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
 
 export const api = {
   getSystemStatus: () => request<SystemStatus>('/api/system/status'),
+
+  getAccessStatus: () =>
+    request<{ required: boolean; unlocked: boolean; label?: string }>('/api/access/status'),
+  verifyAccessCode: (code: string) =>
+    request<{ ok: boolean; token: string; label: string }>('/api/access/verify', {
+      method: 'POST',
+      body: JSON.stringify({ code }),
+    }),
+  listAccessCodes: () =>
+    request<{ codes: AccessCodeRecord[]; accessRequired: boolean }>('/api/access/codes'),
+  createAccessCode: (body: {
+    label: string;
+    customCode?: string;
+    maxUses?: number | null;
+    expiresInDays?: number | null;
+  }) =>
+    request<{ code: AccessCodeRecord }>('/api/access/codes', {
+      method: 'POST',
+      body: JSON.stringify(body),
+    }),
+  setAccessCodeActive: (id: string, active: boolean) =>
+    request<{ code: AccessCodeRecord }>(`/api/access/codes/${id}`, {
+      method: 'PATCH',
+      body: JSON.stringify({ active }),
+    }),
+  deleteAccessCode: (id: string) =>
+    request<{ ok: boolean }>(`/api/access/codes/${id}`, { method: 'DELETE' }),
 
   getTopics: (includeSubtopics = false) =>
     request<{ topics: Topic[] }>(

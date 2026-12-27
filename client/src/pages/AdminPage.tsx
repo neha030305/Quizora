@@ -1,7 +1,10 @@
 import { useEffect, useState } from 'react';
 import {
+  Check,
   CheckCircle2,
+  Copy,
   Download,
+  KeyRound,
   Loader2,
   Lock,
   Plus,
@@ -10,7 +13,7 @@ import {
   Upload,
 } from 'lucide-react';
 import { api, getSavedAdminPin, setSavedAdminPin } from '../lib/api';
-import { QuestionRecord, SystemStatus, Topic } from '../types';
+import { AccessCodeRecord, QuestionRecord, SystemStatus, Topic } from '../types';
 
 const COLOR_OPTIONS = ['indigo', 'amber', 'cyan', 'emerald', 'sky', 'violet', 'rose', 'fuchsia'];
 const ICON_OPTIONS = [
@@ -33,10 +36,16 @@ const ICON_OPTIONS = [
 ];
 
 export function AdminPage() {
-  const [tab, setTab] = useState<'questions' | 'topics' | 'generate' | 'import'>('questions');
+  const [tab, setTab] = useState<'questions' | 'topics' | 'generate' | 'import' | 'access'>('questions');
   const [topics, setTopics] = useState<Topic[]>([]);
   const [questions, setQuestions] = useState<QuestionRecord[]>([]);
   const [status, setStatus] = useState<SystemStatus | null>(null);
+  const [accessCodes, setAccessCodes] = useState<AccessCodeRecord[]>([]);
+  const [acLabel, setAcLabel] = useState('');
+  const [acCustom, setAcCustom] = useState('');
+  const [acMaxUses, setAcMaxUses] = useState('');
+  const [acDays, setAcDays] = useState('30');
+  const [copiedId, setCopiedId] = useState<string | null>(null);
   const [pinInput, setPinInput] = useState(getSavedAdminPin());
   const [pinUnlocked, setPinUnlocked] = useState(false);
 
@@ -86,6 +95,10 @@ export function AdminPage() {
       setQuestions(qRes.questions);
       setStatus(sRes);
       if (!sRes.adminPinRequired) setPinUnlocked(true);
+      api
+        .listAccessCodes()
+        .then((ac) => setAccessCodes(ac.codes))
+        .catch(() => {});
       const firstRegular = tRes.topics.find((t) => !t.isMixed);
       if (firstRegular) {
         if (!qTopicId) setQTopicId(firstRegular.id);
@@ -230,6 +243,49 @@ export function AdminPage() {
     }
   };
 
+  const handleCreateAccessCode = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError('');
+    setBusy(true);
+    try {
+      const res = await api.createAccessCode({
+        label: acLabel,
+        customCode: acCustom || undefined,
+        maxUses: acMaxUses ? Number(acMaxUses) : null,
+        expiresInDays: acDays ? Number(acDays) : null,
+      });
+      setAccessCodes((prev) => [res.code, ...prev]);
+      setAcLabel('');
+      setAcCustom('');
+      setAcMaxUses('');
+      flash(`Created access code: ${res.code.code}`);
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const handleToggleAccessCode = async (c: AccessCodeRecord) => {
+    try {
+      const res = await api.setAccessCodeActive(c.id, !c.active);
+      setAccessCodes((prev) => prev.map((x) => (x.id === c.id ? res.code : x)));
+      flash(res.code.active ? 'Access code re-enabled.' : 'Access code revoked immediately.');
+    } catch (err) {
+      setError((err as Error).message);
+    }
+  };
+
+  const handleDeleteAccessCode = async (id: string) => {
+    try {
+      await api.deleteAccessCode(id);
+      setAccessCodes((prev) => prev.filter((x) => x.id !== id));
+      flash('Access code deleted.');
+    } catch (err) {
+      setError((err as Error).message);
+    }
+  };
+
   if (status?.adminPinRequired && !pinUnlocked) {
     return (
       <main className="mx-auto max-w-md px-4 py-16">
@@ -316,6 +372,7 @@ export function AdminPage() {
             ['topics', 'Topic Blocks'],
             ['generate', 'Generate (API / AI)'],
             ['import', 'Import / Export'],
+            ['access', 'Access Codes'],
           ] as const
         ).map(([id, label]) => (
           <button
@@ -728,6 +785,173 @@ export function AdminPage() {
           >
             <Upload className="h-4 w-4" /> Import Questions
           </button>
+        </div>
+      )}
+
+      {/* ACCESS CODES TAB */}
+      {tab === 'access' && (
+        <div className="space-y-6">
+          <div
+            className={`rounded-2xl border px-4 py-3 text-xs font-semibold ${
+              status?.accessRequired
+                ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
+                : 'border-amber-200 bg-amber-50 text-amber-900'
+            }`}
+          >
+            {status?.accessRequired ? (
+              <span>
+                <strong>Site Locked (Private Mode ON):</strong> Visitors must enter an active Access
+                Code below before accessing topics, MCQs, or multiplayer rooms.
+              </span>
+            ) : (
+              <span>
+                <strong>Private Mode is currently OFF.</strong> To block unauthorized access on
+                Render, add env var <code>ACCESS_REQUIRED=true</code> (and <code>ADMIN_PIN</code>)
+                in your Render dashboard.
+              </span>
+            )}
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-[360px_1fr]">
+            <form
+              onSubmit={handleCreateAccessCode}
+              className="space-y-3 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm"
+            >
+              <h2 className="flex items-center gap-1.5 text-base font-extrabold text-slate-900">
+                <KeyRound className="h-4 w-4 text-indigo-600" /> Generate Client Access Code
+              </h2>
+              <input
+                required
+                type="text"
+                value={acLabel}
+                onChange={(e) => setAcLabel(e.target.value)}
+                placeholder="Client / batch name (e.g. Sharma SSC)"
+                className="w-full rounded-xl border border-slate-200 px-3 py-2.5 text-sm outline-none focus:border-indigo-500"
+              />
+              <input
+                type="text"
+                value={acCustom}
+                onChange={(e) => setAcCustom(e.target.value)}
+                placeholder="Custom code (optional, auto if blank)"
+                className="w-full rounded-xl border border-slate-200 px-3 py-2.5 font-mono text-xs uppercase outline-none focus:border-indigo-500"
+              />
+              <div className="grid grid-cols-2 gap-2">
+                <div>
+                  <label className="mb-1 block text-[11px] font-bold text-slate-500">
+                    Max Uses / Devices
+                  </label>
+                  <input
+                    type="number"
+                    min={1}
+                    value={acMaxUses}
+                    onChange={(e) => setAcMaxUses(e.target.value)}
+                    placeholder="Unlimited"
+                    className="w-full rounded-xl border border-slate-200 px-3 py-2 text-xs outline-none"
+                  />
+                </div>
+                <div>
+                  <label className="mb-1 block text-[11px] font-bold text-slate-500">
+                    Valid For (Days)
+                  </label>
+                  <input
+                    type="number"
+                    min={1}
+                    value={acDays}
+                    onChange={(e) => setAcDays(e.target.value)}
+                    placeholder="Never expires"
+                    className="w-full rounded-xl border border-slate-200 px-3 py-2 text-xs outline-none"
+                  />
+                </div>
+              </div>
+              <button
+                type="submit"
+                disabled={busy}
+                className="w-full rounded-xl bg-indigo-600 py-2.5 text-sm font-bold text-white hover:bg-indigo-700"
+              >
+                Create Access Code
+              </button>
+            </form>
+
+            <div className="space-y-3">
+              {accessCodes.length === 0 ? (
+                <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center text-sm text-slate-500">
+                  No access codes created yet. Generate one on the left to grant a client access.
+                </div>
+              ) : (
+                accessCodes.map((c) => (
+                  <div
+                    key={c.id}
+                    className={`flex flex-wrap items-center justify-between gap-3 rounded-2xl border p-4 shadow-xs ${
+                      c.active ? 'border-slate-200 bg-white' : 'border-rose-200 bg-rose-50/50'
+                    }`}
+                  >
+                    <div>
+                      <div className="flex items-center gap-2">
+                        <span className="font-mono text-base font-black text-indigo-700">
+                          {c.code}
+                        </span>
+                        <button
+                          type="button"
+                          onClick={async () => {
+                            await navigator.clipboard.writeText(c.code);
+                            setCopiedId(c.id);
+                            setTimeout(() => setCopiedId(null), 1500);
+                          }}
+                          className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-bold text-slate-700 hover:bg-slate-200"
+                        >
+                          {copiedId === c.id ? (
+                            <span className="inline-flex items-center gap-1 text-emerald-700">
+                              <Check className="h-3 w-3" /> Copied
+                            </span>
+                          ) : (
+                            <span className="inline-flex items-center gap-1">
+                              <Copy className="h-3 w-3" /> Copy
+                            </span>
+                          )}
+                        </button>
+                        <span
+                          className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${
+                            c.active
+                              ? 'bg-emerald-100 text-emerald-700'
+                              : 'bg-rose-100 text-rose-700'
+                          }`}
+                        >
+                          {c.active ? 'ACTIVE' : 'REVOKED'}
+                        </span>
+                      </div>
+                      <div className="mt-1 text-xs font-semibold text-slate-600">
+                        {c.label} · Uses: {c.usedCount}/{c.maxUses ?? '∞'}
+                        {c.expiresAt
+                          ? ` · Expires ${new Date(c.expiresAt).toLocaleDateString()}`
+                          : ' · No expiry'}
+                      </div>
+                    </div>
+
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => void handleToggleAccessCode(c)}
+                        className={`rounded-xl px-3 py-1.5 text-xs font-bold ${
+                          c.active
+                            ? 'bg-amber-100 text-amber-800 hover:bg-amber-200'
+                            : 'bg-emerald-100 text-emerald-800 hover:bg-emerald-200'
+                        }`}
+                      >
+                        {c.active ? 'Revoke' : 'Re-enable'}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => void handleDeleteAccessCode(c.id)}
+                        className="rounded-lg p-1.5 text-slate-400 hover:bg-rose-50 hover:text-rose-600"
+                      >
+                        <Trash2 className="h-4 w-4" />
+                      </button>
+                    </div>
+                  </div>
+                ))
+              )}
+            </div>
+          </div>
         </div>
       )}
     </main>

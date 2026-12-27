@@ -12,6 +12,11 @@ import { questionsRouter } from './routes/questions.js';
 import { soloRouter } from './routes/solo.js';
 import { roomsRouter } from './routes/rooms.js';
 import { historyRouter } from './routes/history.js';
+import {
+  accessRouter,
+  isAccessRequired,
+  requireAccessMiddleware,
+} from './routes/access.js';
 import { createRateLimiter } from './middleware/rateLimit.js';
 import { getAiStatus } from './services/questionService.js';
 import { registerSocketHandlers } from './sockets.js';
@@ -61,6 +66,7 @@ async function bootstrap() {
     res.json({
       ...getAiStatus(),
       adminPinRequired: Boolean(process.env.ADMIN_PIN?.trim()),
+      accessRequired: isAccessRequired(),
     });
   });
 
@@ -80,14 +86,15 @@ async function bootstrap() {
   });
 
   app.use('/api', apiLimiter);
+  app.use('/api/access', accessRouter);
   app.use('/api/solo/start', quizStartLimiter);
   app.use('/api/questions/generate', generateLimiter);
 
-  app.use('/api/topics', topicsRouter);
-  app.use('/api/questions', questionsRouter);
-  app.use('/api/solo', soloRouter);
-  app.use('/api/rooms', roomsRouter);
-  app.use('/api/history', historyRouter);
+  app.use('/api/topics', requireAccessMiddleware, topicsRouter);
+  app.use('/api/questions', requireAccessMiddleware, questionsRouter);
+  app.use('/api/solo', requireAccessMiddleware, soloRouter);
+  app.use('/api/rooms', requireAccessMiddleware, roomsRouter);
+  app.use('/api/history', requireAccessMiddleware, historyRouter);
 
   registerSocketHandlers(io);
 

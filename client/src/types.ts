@@ -174,4 +174,16 @@ export interface SystemStatus {
   openaiConfigured: boolean;
   aiEnabled: boolean;
   adminPinRequired: boolean;
+  accessRequired?: boolean;
+}
+
+export interface AccessCodeRecord {
+  id: string;
+  code: string;
+  label: string;
+  maxUses: number | null;
+  usedCount: number;
+  active: boolean;
+  expiresAt: string | null;
+  createdAt: string;
 }
