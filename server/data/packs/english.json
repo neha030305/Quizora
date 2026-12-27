@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Choose the correct article: 'He is ___ honest man who never tells a lie.'",
+    "options": [
+      "no article",
+      "an",
+      "a",
+      "the"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Honest' begins with a silent 'h' and a vowel sound, so the indefinite article 'an' is used."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Fill in the correct article: 'She graduated from ___ university in London last year.'",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 1,
+    "explanation": "'University' begins with the consonant sound /juː/, so 'a' is used instead of 'an'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Choose the correct verb form: 'The sun ___ in the east and sets in the west.'",
+    "options": [
+      "rising",
+      "rise",
+      "rises",
+      "rose"
+    ],
+    "correctIndex": 2,
+    "explanation": "Universal truths and permanent facts are expressed in the simple present tense; singular 'sun' takes 'rises'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Select the correct preposition: 'The cat jumped ___ the table to catch the mouse.'",
+    "options": [
+      "between",
+      "into",
+      "onto",
+      "among"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Onto' indicates movement toward a surface from another place, whereas 'into' indicates movement inside."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Identify the part of speech of the marked word: 'She runs very *quickly* every morning.'",
+    "options": [
+      "Adjective",
+      "Conjunction",
+      "Adverb",
+      "Noun"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Quickly' modifies the verb 'runs' by describing how the action is performed, making it an adverb."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Choose the correct pronoun: 'Rohan and ___ went to the library after class.'",
+    "options": [
+      "me",
+      "mine",
+      "myself",
+      "I"
+    ],
+    "correctIndex": 3,
+    "explanation": "The pronoun is part of the compound subject of the verb 'went', so the nominative form 'I' is required."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Fill in the blank with the right verb: 'Everyone in the class ___ submitted the assignment.'",
+    "options": [
+      "were",
+      "have",
+      "are",
+      "has"
+    ],
+    "correctIndex": 3,
+    "explanation": "Indefinite pronouns like 'everyone' are grammatically singular and take the singular verb 'has'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Choose the correct preposition: 'He has been living in Delhi ___ 2018.'",
+    "options": [
+      "for",
+      "from",
+      "by",
+      "since"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Since' is used with a specific starting point in time (2018), while 'for' is used with a duration."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Choose the correct preposition: 'We waited for the train ___ two hours.'",
+    "options": [
+      "since",
+      "during",
+      "for",
+      "from"
+    ],
+    "correctIndex": 2,
+    "explanation": "'For' expresses a period or duration of time, such as 'two hours'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Select the correct conjunction: 'Work hard ___ you will fail the examination.'",
+    "options": [
+      "although",
+      "because",
+      "unless",
+      "otherwise"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Otherwise' expresses the negative consequence of not doing what is mentioned in the first clause."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Choose the correct comparative form: 'Mount Everest is ___ than K2.'",
+    "options": [
+      "high",
+      "more high",
+      "highest",
+      "higher"
+    ],
+    "correctIndex": 3,
+    "explanation": "One-syllable adjectives like 'high' form the comparative by adding '-er', especially before 'than'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Convert to passive voice: 'The gardener waters the plants every evening.'",
+    "options": [
+      "The plants are watered by the gardener every evening.",
+      "The plants are being watered by the gardener every evening.",
+      "The plants have been watered by the gardener every evening.",
+      "The plants were watered by the gardener every evening."
+    ],
+    "correctIndex": 0,
+    "explanation": "A simple present active sentence converts to passive using 'is/are + past participle' ('are watered')."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Choose the correct question tag: 'She speaks French fluently, ___?'",
+    "options": [
+      "didn't she",
+      "doesn't she",
+      "isn't she",
+      "does she"
+    ],
+    "correctIndex": 1,
+    "explanation": "A positive statement in the simple present with 'speaks' takes the negative question tag 'doesn't she'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Fill in the correct phrasal verb: 'Never ___ your dreams even when things get tough.'",
+    "options": [
+      "give up",
+      "give in",
+      "give away",
+      "give off"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Give up' means to stop trying or abandon something, fitting the context of dreams."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Choose the correct tense: 'Look! The children ___ in the park right now.'",
+    "options": [
+      "play",
+      "played",
+      "are playing",
+      "have played"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Look!' and 'right now' signal an action happening at the moment of speaking, requiring present continuous."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Select the correct article: '___ Ganga is considered a sacred river in India.'",
+    "options": [
+      "No article",
+      "A",
+      "An",
+      "The"
+    ],
+    "correctIndex": 3,
+    "explanation": "The definite article 'the' is always used before the names of rivers."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Choose the correct verb: 'The news ___ broadcast on all major channels.'",
+    "options": [
+      "were",
+      "have been",
+      "are",
+      "was"
+    ],
+    "correctIndex": 3,
+    "explanation": "'News' ends in '-s' but is an uncountable singular noun, so it takes the singular verb 'was'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Select the correct preposition: 'Divide the sweets ___ the two brothers.'",
+    "options": [
+      "within",
+      "among",
+      "across",
+      "between"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Between' is used when referring to two persons or things; 'among' is used for more than two."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Fill in the blank: 'If it rains tomorrow, we ___ the picnic.'",
+    "options": [
+      "had cancelled",
+      "will cancel",
+      "would cancel",
+      "cancel"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a first conditional sentence expressing a real future possibility, the main clause uses 'will + base verb'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Identify the part of speech of the marked word: 'She bought a *wooden* chair at the market.'",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adverb",
+      "Adjective"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Wooden' describes the material of the noun 'chair', so it functions as an adjective."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Convert to indirect speech: He said, 'I am busy today.'",
+    "options": [
+      "He said that he has been busy that day.",
+      "He told that he was busy yesterday.",
+      "He said that he was busy that day.",
+      "He said that he is busy today."
+    ],
+    "correctIndex": 2,
+    "explanation": "With a past reporting verb ('said'), 'am' changes to 'was' and 'today' shifts to 'that day'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "easy",
+    "questionText": "Choose the correct preposition: 'The child is afraid ___ the dark.'",
+    "options": [
+      "from",
+      "by",
+      "with",
+      "of"
+    ],
+    "correctIndex": 3,
+    "explanation": "The adjective 'afraid' is always followed by the preposition 'of'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Identify the error: 'She is senior than me by three years in the company.'",
+    "options": [
+      "She is",
+      "senior than",
+      "me by three years",
+      "in the company"
+    ],
+    "correctIndex": 1,
+    "explanation": "Latin comparatives like 'senior', 'junior', 'superior', and 'inferior' take 'to' rather than 'than'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Choose the correct verb: 'The teacher, along with her students, ___ attending the seminar.'",
+    "options": [
+      "have been",
+      "were",
+      "are",
+      "is"
+    ],
+    "correctIndex": 3,
+    "explanation": "When subjects are joined by 'along with', the verb agrees with the first subject ('The teacher'), which is singular."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Choose the correct verb: 'Either the manager or his assistants ___ responsible for the error.'",
+    "options": [
+      "is",
+      "was",
+      "are",
+      "has been"
+    ],
+    "correctIndex": 2,
+    "explanation": "With 'either...or', the verb agrees with the nearer subject ('assistants'), which is plural."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Fill in the correct phrasal verb: 'The meeting was ___ due to heavy rain.'",
+    "options": [
+      "called on",
+      "called off",
+      "called up",
+      "called out"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Call off' means to cancel a scheduled event or meeting."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Choose the correct preposition: 'I prefer tea ___ coffee in the morning.'",
+    "options": [
+      "to",
+      "than",
+      "over",
+      "from"
+    ],
+    "correctIndex": 0,
+    "explanation": "The verb 'prefer' takes the preposition 'to' when comparing two nouns or gerunds."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Select the correct verb form: 'By the time we reached the station, the train ___.'",
+    "options": [
+      "left",
+      "was leaving",
+      "has left",
+      "had left"
+    ],
+    "correctIndex": 3,
+    "explanation": "When two past actions happen sequentially, the earlier action takes the past perfect tense ('had left')."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank: 'If I ___ a bird, I would fly across the oceans.'",
+    "options": [
+      "was",
+      "had been",
+      "were",
+      "am"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unreal or hypothetical present conditions take the subjunctive form 'were' regardless of the subject."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Choose the correct preposition: 'The committee will look ___ the matter immediately.'",
+    "options": [
+      "after",
+      "at",
+      "into",
+      "for"
+    ],
+    "correctIndex": 2,
+    "explanation": "The phrasal verb 'look into' means to investigate or examine a problem carefully."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Convert to passive voice: 'They have completed the bridge ahead of schedule.'",
+    "options": [
+      "The bridge was completed ahead of schedule.",
+      "The bridge has been completed ahead of schedule.",
+      "The bridge had been completed ahead of schedule.",
+      "The bridge is completed ahead of schedule."
+    ],
+    "correctIndex": 1,
+    "explanation": "Present perfect active ('have completed') becomes 'has/have been + past participle' in passive voice."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Convert to indirect speech: She said to me, 'Where do you live?'",
+    "options": [
+      "She told me where I lived.",
+      "She asked me where I lived.",
+      "She asked me where did I live.",
+      "She asked me where I live."
+    ],
+    "correctIndex": 1,
+    "explanation": "In reported wh-questions, word order becomes declarative (no 'did') and the tense shifts back from simple present to simple past."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Identify the error: 'He gave me an important advice before the interview.'",
+    "options": [
+      "an important advice",
+      "before the",
+      "He gave me",
+      "interview"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Advice' is an uncountable noun and cannot take the indefinite article 'an'; use 'a piece of important advice' or drop 'an'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Choose the correct verb: 'Bread and butter ___ his favourite breakfast.'",
+    "options": [
+      "were",
+      "have been",
+      "are",
+      "is"
+    ],
+    "correctIndex": 3,
+    "explanation": "When two nouns represent a single combined idea or dish, they take a singular verb ('is')."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Select the correct preposition: 'You must abstain ___ smoking in public places.'",
+    "options": [
+      "of",
+      "with",
+      "by",
+      "from"
+    ],
+    "correctIndex": 3,
+    "explanation": "The verb 'abstain' is followed by the preposition 'from' to mean refraining from something."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Choose the correct phrasal verb: 'We had to ___ the trip until next month.'",
+    "options": [
+      "put off",
+      "put up",
+      "put out",
+      "put on"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Put off' means to postpone or delay an event to a later time."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Identify the error: 'She is one of the best players who has ever played for India.'",
+    "options": [
+      "who has ever played",
+      "one of the",
+      "best players",
+      "She is"
+    ],
+    "correctIndex": 0,
+    "explanation": "The relative pronoun 'who' refers to the plural noun 'players', so the verb must be 'have' instead of 'has'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Choose the correct option: 'I look forward to ___ you soon.'",
+    "options": [
+      "meeting",
+      "met",
+      "meet",
+      "have met"
+    ],
+    "correctIndex": 0,
+    "explanation": "In the phrase 'look forward to', 'to' is a preposition, so it must be followed by a gerund ('meeting')."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Fill in the correct article: 'He is ___ European citizen working in Mumbai.'",
+    "options": [
+      "an",
+      "no article",
+      "the",
+      "a"
+    ],
+    "correctIndex": 3,
+    "explanation": "'European' begins with the consonant sound /j/, so it takes the article 'a'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Choose the correct verb: 'A number of students ___ absent from the lecture yesterday.'",
+    "options": [
+      "were",
+      "was",
+      "has been",
+      "is"
+    ],
+    "correctIndex": 0,
+    "explanation": "'A number of' means 'several' and takes a plural verb ('were'), unlike 'the number of', which is singular."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Choose the correct preposition: 'The suspect was found guilty ___ theft.'",
+    "options": [
+      "of",
+      "with",
+      "in",
+      "for"
+    ],
+    "correctIndex": 0,
+    "explanation": "The adjective 'guilty' takes the preposition 'of' before the crime or offence."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Fill in the correct preposition: 'Employees must abide ___ the company rules.'",
+    "options": [
+      "by",
+      "to",
+      "with",
+      "at"
+    ],
+    "correctIndex": 0,
+    "explanation": "The fixed phrasal verb 'abide by' means to accept or follow a rule, decision, or agreement."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Choose the correct question tag: 'Let us go for a walk, ___?'",
+    "options": [
+      "aren't we",
+      "don't we",
+      "will we",
+      "shall we"
+    ],
+    "correctIndex": 3,
+    "explanation": "Proposals beginning with 'Let us' (or 'Let's') always take the question tag 'shall we?'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Select the correct phrasal verb: 'A fire ___ in the warehouse shortly after midnight.'",
+    "options": [
+      "broke into",
+      "broke off",
+      "broke down",
+      "broke out"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Break out' is used when something sudden and dangerous like a fire, war, or epidemic begins."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Identify the error: 'He returned back from Bengaluru early this morning.'",
+    "options": [
+      "morning",
+      "early this",
+      "He returned back",
+      "from Bengaluru"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Return' already means 'come back', so using 'back' with it is redundant (tautological)."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Choose the correct tense: 'It is high time we ___ preparing for the final exams.'",
+    "options": [
+      "will start",
+      "start",
+      "have started",
+      "started"
+    ],
+    "correctIndex": 3,
+    "explanation": "After expressions like 'it is high time' and 'it is about time', the simple past tense ('started') is used."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "medium",
+    "questionText": "Convert to passive voice: 'Please keep off the grass.'",
+    "options": [
+      "You are requested to keep off the grass.",
+      "You are ordered to keep off the grass.",
+      "Let the grass be kept off.",
+      "The grass should be kept off."
+    ],
+    "correctIndex": 0,
+    "explanation": "Imperative sentences starting with 'please' convert to passive using 'You are requested to...'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Identify the error: 'No sooner had the train arrived at the platform when the passengers rushed in.'",
+    "options": [
+      "No sooner had",
+      "the passengers rushed in",
+      "the train arrived",
+      "at the platform when"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correlative pair is 'No sooner... than', not 'No sooner... when'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Identify the error: 'Hardly had I stepped out of the house than it began to pour.'",
+    "options": [
+      "it began to pour",
+      "the house than",
+      "stepped out of",
+      "Hardly had I"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Hardly' and 'scarcely' are paired with 'when' or 'before', not 'than'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Choose the correct form: 'Had she studied harder, she ___ the examination.'",
+    "options": [
+      "had passed",
+      "will pass",
+      "would pass",
+      "would have passed"
+    ],
+    "correctIndex": 3,
+    "explanation": "This is an inverted third conditional ('Had she studied' = 'If she had studied'), requiring 'would have + past participle'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Identify the error: 'Walking along the road, a speeding car hit him.'",
+    "options": [
+      "Walking along",
+      "a speeding car",
+      "hit him",
+      "the road"
+    ],
+    "correctIndex": 0,
+    "explanation": "This is a dangling modifier because it implies the car was walking along the road; rewrite as 'While he was walking along the road, a speeding car hit him.'"
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Choose the correct verb: 'The number of applicants for the post ___ risen sharply this year.'",
+    "options": [
+      "has",
+      "have",
+      "are",
+      "were"
+    ],
+    "correctIndex": 0,
+    "explanation": "'The number of + plural noun' refers to a single numerical figure and always takes a singular verb ('has')."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Fill in the blank: 'Seldom ___ such a brilliant performance on this stage.'",
+    "options": [
+      "we did see",
+      "we saw",
+      "we have seen",
+      "have we seen"
+    ],
+    "correctIndex": 3,
+    "explanation": "Negative or restrictive adverbs like 'seldom', 'never', and 'rarely' at the beginning of a sentence require subject-auxiliary inversion."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Convert to passive voice: 'Who taught you French?'",
+    "options": [
+      "By whom were French taught to you?",
+      "By whom is French taught to you?",
+      "By whom was French taught to you?",
+      "Who was French taught by you?"
+    ],
+    "correctIndex": 2,
+    "explanation": "Simple past questions beginning with 'Who' become 'By whom + was/were + subject + past participle' in passive voice."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Choose the correct option: 'The jury ___ divided in their opinions regarding the verdict.'",
+    "options": [
+      "were",
+      "is",
+      "was",
+      "has been"
+    ],
+    "correctIndex": 0,
+    "explanation": "When a collective noun like 'jury' refers to members acting individually (shown by 'their opinions'), it takes a plural verb ('were')."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Identify the error: 'Scarcely does the teacher enter the room than the students stand up.'",
+    "options": [
+      "Scarcely does",
+      "the students stand up",
+      "the teacher enter",
+      "the room than"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Scarcely' takes 'when' as its correlative conjunction, never 'than'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Fill in the blank: 'The CEO demanded that the report ___ submitted by Friday.'",
+    "options": [
+      "was",
+      "is",
+      "will be",
+      "be"
+    ],
+    "correctIndex": 3,
+    "explanation": "After verbs of demand or requirement ('demand', 'insist', 'suggest'), English uses the mandative subjunctive with the bare infinitive 'be'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Identify the error: 'The furnitures in the newly renovated office look very modern.'",
+    "options": [
+      "The furnitures",
+      "in the newly",
+      "look very modern",
+      "renovated office"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Furniture' is an uncountable noun with no plural form 'furnitures'; it also takes the singular verb 'looks'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Convert to indirect speech: The teacher said, 'Water boils at 100 degrees Celsius.'",
+    "options": [
+      "The teacher said that water boils at 100 degrees Celsius.",
+      "The teacher told that water has boiled at 100 degrees Celsius.",
+      "The teacher asked whether water boils at 100 degrees Celsius.",
+      "The teacher said that water boiled at 100 degrees Celsius."
+    ],
+    "correctIndex": 0,
+    "explanation": "Universal truths and scientific facts do not undergo backshift in tense in indirect speech."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Identify the error: 'Lest you should not miss the flight, leave for the airport early.'",
+    "options": [
+      "Lest you",
+      "should not miss",
+      "leave for the airport early",
+      "the flight"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Lest' already carries a negative meaning ('for fear that'), so using 'not' after it creates a double negative; use 'should miss'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Choose the correct preposition: 'He complied ___ every instruction issued by the court.'",
+    "options": [
+      "with",
+      "by",
+      "to",
+      "upon"
+    ],
+    "correctIndex": 0,
+    "explanation": "The verb 'comply' always collocates with the preposition 'with'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Choose the correct phrasal verb: 'The opposition demanded that the minister ___ down after the scandal.'",
+    "options": [
+      "look",
+      "step",
+      "put",
+      "turn"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Step down' means to resign from an important position or office."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Identify the error: 'Many a soldier have sacrificed their life for the nation.'",
+    "options": [
+      "for the nation",
+      "Many a soldier",
+      "have sacrificed",
+      "their life"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Many a + singular noun' always takes a singular verb ('has sacrificed') and singular pronoun ('his')."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Choose the correct option: 'Between you and ___, this proposal is unlikely to pass.'",
+    "options": [
+      "me",
+      "I",
+      "myself",
+      "mine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pronouns following a preposition like 'between' must be in the objective case ('me'), not the nominative case ('I')."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Convert to passive voice: 'People believe that he is a genius.'",
+    "options": [
+      "It is believed that he is a genius.",
+      "It was believed that he is a genius.",
+      "People are believed that he is a genius.",
+      "He is believed by people to be genius."
+    ],
+    "correctIndex": 0,
+    "explanation": "Impersonal reporting structures in simple present convert cleanly using 'It is believed that...'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Identify the error: 'Unless you do not apologise, he will not forgive you.'",
+    "options": [
+      "he will not",
+      "do not apologise",
+      "Unless you",
+      "forgive you"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Unless' means 'if not', so combining it with 'do not' creates a double negative; write 'Unless you apologise'."
+  },
+  {
+    "topicId": "eng-grammar",
+    "difficulty": "hard",
+    "questionText": "Choose the correct option: 'Not only the principal ___ the teachers were present at the ceremony.'",
+    "options": [
+      "as well",
+      "or else",
+      "and",
+      "but also"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correlative conjunction 'not only' is always paired with 'but also', and the verb agrees with the nearer subject ('teachers')."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct synonym of 'Benevolent':",
+    "options": [
+      "Strict",
+      "Cruel",
+      "Kind",
+      "Selfish"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Benevolent' means well-meaning and kindly, matching 'Kind'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct synonym of 'Candid':",
+    "options": [
+      "Frank",
+      "Nervous",
+      "Polite",
+      "Secretive"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Candid' means truthful, straightforward, and frank."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct synonym of 'Diligent':",
+    "options": [
+      "Lazy",
+      "Careless",
+      "Shy",
+      "Hardworking"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Diligent' describes someone who shows persistent, careful effort—i.e., hardworking."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct synonym of 'Fragile':",
+    "options": [
+      "Heavy",
+      "Sturdy",
+      "Delicate",
+      "Flexible"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Fragile' means easily broken or damaged, synonymous with 'Delicate'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct synonym of 'Hostile':",
+    "options": [
+      "Cheerful",
+      "Unfriendly",
+      "Friendly",
+      "Calm"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Hostile' means showing opposition or unfriendliness toward someone or something."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct synonym of 'Reluctant':",
+    "options": [
+      "Unwilling",
+      "Prompt",
+      "Joyful",
+      "Eager"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Reluctant' means hesitant or unwilling to do something."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct synonym of 'Timid':",
+    "options": [
+      "Shy",
+      "Loud",
+      "Bold",
+      "Angry"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Timid' refers to a lack of courage or confidence, similar to 'Shy'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct antonym of 'Ancient':",
+    "options": [
+      "Old",
+      "Classic",
+      "Modern",
+      "Historic"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Ancient' means very old or from the distant past; its opposite is 'Modern'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct antonym of 'Artificial':",
+    "options": [
+      "Plastic",
+      "Synthetic",
+      "Fake",
+      "Natural"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Artificial' means human-made rather than occurring in nature, so its antonym is 'Natural'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct antonym of 'Generous':",
+    "options": [
+      "Noble",
+      "Charitable",
+      "Stingy",
+      "Helpful"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Generous' means willing to give freely; 'Stingy' means reluctant to give or spend."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct antonym of 'Humble':",
+    "options": [
+      "Modest",
+      "Quiet",
+      "Simple",
+      "Arrogant"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Humble' means having a modest view of one's importance; the opposite is 'Arrogant'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct antonym of 'Permanent':",
+    "options": [
+      "Lasting",
+      "Solid",
+      "Fixed",
+      "Temporary"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Permanent' means enduring forever, whereas 'Temporary' means lasting only for a limited period."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct antonym of 'Vacant':",
+    "options": [
+      "Open",
+      "Occupied",
+      "Empty",
+      "Blank"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Vacant' means empty or unused, making 'Occupied' its direct antonym."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct antonym of 'Transparent':",
+    "options": [
+      "Opaque",
+      "Smooth",
+      "Clear",
+      "Bright"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Transparent' allows light to pass through; 'Opaque' blocks light completely."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "What is the meaning of the idiom 'A piece of cake'?",
+    "options": [
+      "A shared meal",
+      "A delicious dessert",
+      "Something very easy to do",
+      "A small reward"
+    ],
+    "correctIndex": 2,
+    "explanation": "'A piece of cake' refers to a task that is extremely simple or effortless."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "What is the meaning of the idiom 'Break the ice'?",
+    "options": [
+      "Leave a party early",
+      "Cause an argument",
+      "Melt frozen water",
+      "Initiate friendly conversation"
+    ],
+    "correctIndex": 3,
+    "explanation": "'To break the ice' means to relieve tension and start a conversation in a social setting."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "What is the meaning of the idiom 'Once in a blue moon'?",
+    "options": [
+      "Every night",
+      "Very rarely",
+      "Every full moon",
+      "Suddenly"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Once in a blue moon' describes an event that happens very infrequently."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "What is the meaning of the idiom 'Spill the beans'?",
+    "options": [
+      "Waste food",
+      "Start a fight",
+      "Tell a joke",
+      "Reveal a secret"
+    ],
+    "correctIndex": 3,
+    "explanation": "'To spill the beans' means to disclose secret or confidential information."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "What is the meaning of the idiom 'Under the weather'?",
+    "options": [
+      "Enjoying rain",
+      "Travelling far",
+      "Being confused",
+      "Feeling slightly unwell"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Under the weather' is a common idiom meaning feeling mildly ill or low in energy."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Fill in the blank: 'The ___ student always completed his homework before the deadline.'",
+    "options": [
+      "punctual",
+      "absent",
+      "careless",
+      "negligent"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Punctual' describes someone who arrives or finishes tasks on time."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Fill in the blank: 'Clean drinking water is ___ for good health.'",
+    "options": [
+      "harmful",
+      "essential",
+      "optional",
+      "trivial"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Essential' means absolutely necessary, fitting the importance of clean water for health."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "easy",
+    "questionText": "Choose the correct synonym of 'Brief':",
+    "options": [
+      "Vague",
+      "Concise",
+      "Complicated",
+      "Lengthy"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Brief' means short in duration or expression, synonymous with 'Concise'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of 'Alleviate':",
+    "options": [
+      "Ignore",
+      "Create",
+      "Relieve",
+      "Worsen"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Alleviate' means to make suffering, pain, or a problem less severe—synonymous with 'Relieve'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of 'Ambiguous':",
+    "options": [
+      "Accurate",
+      "Unclear",
+      "Clear",
+      "Certain"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Ambiguous' means open to more than one interpretation and therefore unclear."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of 'Augment':",
+    "options": [
+      "Reduce",
+      "Increase",
+      "Delay",
+      "Cancel"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Augment' means to make something greater by adding to it, i.e., to increase."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of 'Erudite':",
+    "options": [
+      "Scholarly",
+      "Ignorant",
+      "Clumsy",
+      "Greedy"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Erudite' describes someone who possesses deep knowledge gained through study ('Scholarly')."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of 'Exonerate':",
+    "options": [
+      "Arrest",
+      "Acquit",
+      "Blame",
+      "Punish"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Exonerate' means to absolve someone from blame or fault, synonymous with 'Acquit'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of 'Lethargic':",
+    "options": [
+      "Alert",
+      "Energetic",
+      "Sluggish",
+      "Swift"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Lethargic' means affected by sluggishness, drowsiness, or lack of energy."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of 'Meticulous':",
+    "options": [
+      "Careless",
+      "Reckless",
+      "Thorough",
+      "Hasty"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Meticulous' means showing great attention to detail; very careful and thorough."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of 'Pragmatic':",
+    "options": [
+      "Practical",
+      "Idealistic",
+      "Foolish",
+      "Rebellious"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Pragmatic' means dealing with things sensibly and realistically ('Practical')."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct antonym of 'Benign':",
+    "options": [
+      "Favourable",
+      "Gentle",
+      "Malignant",
+      "Harmless"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Benign' means gentle or harmless (especially in medicine); its opposite is 'Malignant'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct antonym of 'Conceal':",
+    "options": [
+      "Cover",
+      "Reveal",
+      "Guard",
+      "Hide"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Conceal' means to keep secret or hidden; 'Reveal' means to make known."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct antonym of 'Frugal':",
+    "options": [
+      "Extravagant",
+      "Economical",
+      "Careful",
+      "Thrifty"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Frugal' means economical and sparing with money; 'Extravagant' means spending excessively."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct antonym of 'Loquacious':",
+    "options": [
+      "Fluent",
+      "Chatty",
+      "Talkative",
+      "Reticent"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Loquacious' means very talkative; 'Reticent' means reserved or inclined to stay silent."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct antonym of 'Obscure':",
+    "options": [
+      "Dim",
+      "Renowned",
+      "Hidden",
+      "Vague"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Obscure' means not well known or unclear; its opposite is 'Renowned' (famous)."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct antonym of 'Spurious':",
+    "options": [
+      "False",
+      "Genuine",
+      "Fake",
+      "Bogus"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Spurious' means false or counterfeit; the opposite is 'Genuine'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct antonym of 'Zenith':",
+    "options": [
+      "Apex",
+      "Nadir",
+      "Summit",
+      "Peak"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Zenith' refers to the highest point; 'Nadir' refers to the lowest point."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "What is the meaning of the idiom 'Burn the midnight oil'?",
+    "options": [
+      "Waste electricity",
+      "Study or work late into the night",
+      "Cause a fire accident",
+      "Sleep early"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Burn the midnight oil' means working or studying late into the night, recalling oil lamps."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "What is the meaning of the idiom 'Hit the nail on the head'?",
+    "options": [
+      "Describe something with exact accuracy",
+      "Argue aggressively",
+      "Hurt oneself while working",
+      "Start a construction project"
+    ],
+    "correctIndex": 0,
+    "explanation": "It means stating the exact truth or identifying the core issue precisely."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "What is the meaning of the idiom 'Let the cat out of the bag'?",
+    "options": [
+      "Accidentally reveal a secret",
+      "Escape from danger",
+      "Free a pet",
+      "Make a mess"
+    ],
+    "correctIndex": 0,
+    "explanation": "It refers to carelessly disclosing something that was meant to stay confidential."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "What is the meaning of the idiom 'Through thick and thin'?",
+    "options": [
+      "During winter and summer",
+      "Under all circumstances, good or bad",
+      "In narrow and wide places",
+      "Slowly and steadily"
+    ],
+    "correctIndex": 1,
+    "explanation": "It means remaining loyal and supportive through both easy and difficult times."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "What is the meaning of the idiom 'A blessing in disguise'?",
+    "options": [
+      "A secret charity",
+      "Something good that initially seemed bad",
+      "A hidden treasure",
+      "An unexpected visitor"
+    ],
+    "correctIndex": 1,
+    "explanation": "It describes a misfortune that unexpectedly turns out to have a positive outcome."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank: 'The diplomat made a ___ speech to avoid offending either country.'",
+    "options": [
+      "tactful",
+      "reckless",
+      "provocative",
+      "blunt"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Tactful' means showing sensitivity and skill in dealing with delicate issues."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank: 'Due to ___ evidence, the court dismissed the case immediately.'",
+    "options": [
+      "abundant",
+      "insufficient",
+      "compelling",
+      "irrefutable"
+    ],
+    "correctIndex": 1,
+    "explanation": "A court dismisses a case when the evidence is 'insufficient' (not enough to prove the charge)."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank: 'Her ___ attitude helped the team recover swiftly after the setback.'",
+    "options": [
+      "resilient",
+      "cynical",
+      "apathetic",
+      "defeatist"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Resilient' means able to withstand or bounce back quickly from difficult conditions."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank: 'The witness gave a ___ account of the events that convinced the judge.'",
+    "options": [
+      "biased",
+      "vague",
+      "credible",
+      "fabricated"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Credible' means believable and trustworthy, fitting an account that convinced a judge."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of 'Tenacious':",
+    "options": [
+      "Hesitant",
+      "Indifferent",
+      "Weak",
+      "Persistent"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Tenacious' means holding firmly to a purpose or principle; determined and persistent."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Choose the correct synonym of 'Acrimonious':",
+    "options": [
+      "Bitter",
+      "Generous",
+      "Harmonious",
+      "Cheerful"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Acrimonious' refers to speech or debate that is angry and bitter."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Choose the correct synonym of 'Capricious':",
+    "options": [
+      "Reliable",
+      "Steady",
+      "Fickle",
+      "Predictable"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Capricious' describes sudden, unaccountable changes of mood or behaviour—synonymous with 'Fickle'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Choose the correct synonym of 'Magnanimous':",
+    "options": [
+      "Vindictive",
+      "Petty",
+      "Noble",
+      "Stingy"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Magnanimous' means generous or forgiving, especially toward a rival—synonymous with 'Noble'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Choose the correct synonym of 'Obfuscate':",
+    "options": [
+      "Confuse",
+      "Illuminate",
+      "Clarify",
+      "Simplify"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Obfuscate' means to render obscure, unclear, or unintelligible—to confuse deliberately."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Choose the correct synonym of 'Perfidy':",
+    "options": [
+      "Bravery",
+      "Treachery",
+      "Honesty",
+      "Loyalty"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Perfidy' means deceitfulness, untrustworthiness, or betrayal of trust ('Treachery')."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Choose the correct synonym of 'Recalcitrant':",
+    "options": [
+      "Cooperative",
+      "Defiant",
+      "Docile",
+      "Obedient"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Recalcitrant' describes an obstinately uncooperative or defiant attitude toward authority."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Choose the correct synonym of 'Sycophant':",
+    "options": [
+      "Flatterer",
+      "Critic",
+      "Mentor",
+      "Rebel"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Sycophant' refers to a person who acts obsequiously toward someone powerful to gain advantage—a flatterer."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Choose the correct antonym of 'Esoteric':",
+    "options": [
+      "Cryptic",
+      "Obscure",
+      "Commonplace",
+      "Arcane"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Esoteric' means understood by only a small specialised group; 'Commonplace' means widely known or ordinary."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Choose the correct antonym of 'Ephemeral':",
+    "options": [
+      "Transient",
+      "Fleeting",
+      "Brief",
+      "Perpetual"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Ephemeral' means lasting for a very short time; 'Perpetual' means continuing forever."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Choose the correct antonym of 'Fastidious':",
+    "options": [
+      "Careless",
+      "Fussy",
+      "Punctilious",
+      "Demanding"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Fastidious' means excessively concerned about accuracy and detail; 'Careless' is its opposite."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Choose the correct antonym of 'Parsimonious':",
+    "options": [
+      "Thrifty",
+      "Miserly",
+      "Frugal",
+      "Munificent"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Parsimonious' means extremely unwilling to spend money; 'Munificent' means remarkably generous."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Choose the correct antonym of 'Sagacious':",
+    "options": [
+      "Foolish",
+      "Judicious",
+      "Shrewd",
+      "Astute"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Sagacious' means having keen mental discernment and wisdom; the opposite is 'Foolish'."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Choose the correct antonym of 'Venerate':",
+    "options": [
+      "Despise",
+      "Respect",
+      "Honour",
+      "Revere"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Venerate' means to regard with great respect; 'Despise' means to feel contempt for."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "What is the meaning of the idiom 'A white elephant'?",
+    "options": [
+      "An unexpected windfall",
+      "A costly possession that is useless",
+      "A rare royal gift",
+      "A symbol of peace"
+    ],
+    "correctIndex": 1,
+    "explanation": "A 'white elephant' is something expensive to maintain that provides little or no practical value."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "What is the meaning of the idiom 'Hobson's choice'?",
+    "options": [
+      "A risky gamble",
+      "An apparent choice with no real alternative",
+      "A wise business decision",
+      "A difficult moral dilemma"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Hobson's choice' means a free choice in which only one thing is actually offered ('take it or leave it')."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "What is the meaning of the idiom 'To bell the cat'?",
+    "options": [
+      "To avoid confrontation",
+      "To undertake a dangerous task for the common good",
+      "To train a pet",
+      "To expose a harmless prank"
+    ],
+    "correctIndex": 1,
+    "explanation": "Drawn from Aesop's fable, 'to bell the cat' means volunteering to perform a perilous task."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "What is the meaning of the idiom 'To rest on one's laurels'?",
+    "options": [
+      "To celebrate a birthday",
+      "To sleep outdoors",
+      "To be complacent due to past achievements",
+      "To retire early"
+    ],
+    "correctIndex": 2,
+    "explanation": "It means relying on past success without making further effort to improve."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "What is the meaning of the idiom 'A Pyrrhic victory'?",
+    "options": [
+      "A moral defeat",
+      "A victory won at an excessive cost",
+      "A victory achieved by deceit",
+      "An effortless triumph"
+    ],
+    "correctIndex": 1,
+    "explanation": "Named after King Pyrrhus, it refers to a win that inflicts such a heavy toll that it amounts to defeat."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Fill in the blank: 'The regulator criticised the bank for its ___ lending practices that fuelled the crisis.'",
+    "options": [
+      "prudent",
+      "impetuous",
+      "judicious",
+      "cautious"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Impetuous' means acting rashly without thought or care, fitting reckless lending practices."
+  },
+  {
+    "topicId": "eng-vocab",
+    "difficulty": "hard",
+    "questionText": "Fill in the blank: 'His ___ tone during the condolence meeting struck everyone as deeply insensitive.'",
+    "options": [
+      "sombre",
+      "solemn",
+      "empathetic",
+      "flippant"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Flippant' means not showing a serious or respectful attitude, which contrasts sharply with a condolence meeting."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'Fear of heights':",
+    "options": [
+      "Acrophobia",
+      "Nyctophobia",
+      "Hydrophobia",
+      "Agoraphobia"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Acrophobia' derives from Greek 'akron' (summit/height) and 'phobos' (fear)."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'Fear of water':",
+    "options": [
+      "Aerophobia",
+      "Pyrophobia",
+      "Hydrophobia",
+      "Photophobia"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Hydrophobia' refers to an irrational fear of water (also historically associated with rabies)."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'Government by the people':",
+    "options": [
+      "Monarchy",
+      "Autocracy",
+      "Democracy",
+      "Oligarchy"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Democracy' comes from Greek 'demos' (people) and 'kratos' (power or rule)."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'Government by a single ruler with absolute power':",
+    "options": [
+      "Anarchy",
+      "Aristocracy",
+      "Autocracy",
+      "Democracy"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Autocracy' is a system of government in which one person possesses absolute power."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'The scientific study of birds':",
+    "options": [
+      "Ornithology",
+      "Entomology",
+      "Herpetology",
+      "Ichthyology"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Ornithology' is the branch of zoology concerned with the study of birds."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'The scientific study of insects':",
+    "options": [
+      "Mycology",
+      "Botany",
+      "Ornithology",
+      "Entomology"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Entomology' comes from Greek 'entomon' (insect) and refers to the study of insects."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'A person who loves humankind and works for its welfare':",
+    "options": [
+      "Misogynist",
+      "Egoist",
+      "Philanthropist",
+      "Misanthrope"
+    ],
+    "correctIndex": 2,
+    "explanation": "A 'philanthropist' promotes the welfare of others, typically through charitable acts or donations."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'A person who does not believe in the existence of God':",
+    "options": [
+      "Theist",
+      "Agnostic",
+      "Fatalist",
+      "Atheist"
+    ],
+    "correctIndex": 3,
+    "explanation": "An 'atheist' denies or lacks belief in the existence of God, whereas an 'agnostic' considers it unknown."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'A person who never drinks alcohol':",
+    "options": [
+      "Glutton",
+      "Epicure",
+      "Teetotaller",
+      "Gourmet"
+    ],
+    "correctIndex": 2,
+    "explanation": "A 'teetotaller' completely abstains from alcoholic beverages."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'A person who walks on foot':",
+    "options": [
+      "Chauffeur",
+      "Pedestrian",
+      "Equine",
+      "Aviator"
+    ],
+    "correctIndex": 1,
+    "explanation": "A 'pedestrian' is a person travelling on foot, especially on a road or pavement."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'A person who is new to a profession or activity':",
+    "options": [
+      "Novice",
+      "Veteran",
+      "Virtuoso",
+      "Mentor"
+    ],
+    "correctIndex": 0,
+    "explanation": "A 'novice' is a beginner with little or no experience in a field."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'The killing of a human being by another':",
+    "options": [
+      "Homicide",
+      "Regicide",
+      "Suicide",
+      "Genocide"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Homicide' is the general term for the killing of one human being by another."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'The life story of a person written by someone else':",
+    "options": [
+      "Biography",
+      "Autobiography",
+      "Epitaph",
+      "Bibliography"
+    ],
+    "correctIndex": 0,
+    "explanation": "A 'biography' is written by another author, while an 'autobiography' is self-written."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'One who looks on the bright side of things':",
+    "options": [
+      "Fatalist",
+      "Pessimist",
+      "Optimist",
+      "Cynic"
+    ],
+    "correctIndex": 2,
+    "explanation": "An 'optimist' habitually expects favourable outcomes and sees the positive side."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "One-word substitution for 'Handwriting that cannot be read easily':",
+    "options": [
+      "Illegible",
+      "Inaudible",
+      "Illiterate",
+      "Eligible"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Illegible' means unreadable due to poor writing or fading; 'eligible' means qualified."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "Choose the correctly spelt word meaning 'without doubt or certainly':",
+    "options": [
+      "Definetly",
+      "Definately",
+      "Definitely",
+      "Definatly"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Definitely' comes from 'finite' and retains the letter 'i'—never 'a' or 'e' after 'n'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "Choose the correctly spelt word meaning 'to divide or keep apart':",
+    "options": [
+      "Seperete",
+      "Seperate",
+      "Separate",
+      "Separete"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Separate' has 'a' in the middle ('a rat' inside separate), not 'e'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "Choose the correctly spelt word meaning 'a group appointed to perform a specific function':",
+    "options": [
+      "Comittee",
+      "Comitee",
+      "Committee",
+      "Commitee"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Committee' contains three pairs of double letters: double 'm', double 't', and double 'e'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "Choose the correctly spelt word meaning 'a space completely empty of matter':",
+    "options": [
+      "Vaccum",
+      "Vacuum",
+      "Vacuume",
+      "Vacum"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Vacuum' is spelt with a single 'c' and double 'u'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "Choose the correctly spelt word meaning 'to represent something as larger than it really is':",
+    "options": [
+      "Exaggerete",
+      "Exaggarate",
+      "Exaggerate",
+      "Exagerate"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Exaggerate' is spelt with a double 'g' and ends in '-erate'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "easy",
+    "questionText": "Choose the correctly spelt word meaning 'the inner sense of right and wrong':",
+    "options": [
+      "Concience",
+      "Conscence",
+      "Consience",
+      "Conscience"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Conscience' is formed from 'con' + 'science', keeping the silent 'c'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'Fear of open or crowded public spaces':",
+    "options": [
+      "Xenophobia",
+      "Agoraphobia",
+      "Photophobia",
+      "Acrophobia"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Agoraphobia' comes from Greek 'agora' (marketplace/open space) and 'phobos' (fear)."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'Fear or dislike of foreigners or strangers':",
+    "options": [
+      "Homophobia",
+      "Cynophobia",
+      "Xenophobia",
+      "Bibliophobia"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Xenophobia' derives from Greek 'xenos' meaning stranger or foreigner."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'An uncontrollable urge to steal items':",
+    "options": [
+      "Megalomania",
+      "Dipsomania",
+      "Pyromania",
+      "Kleptomania"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Kleptomania' is a compulsive impulse to steal, typically without economic need."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'An obsessive desire to set things on fire':",
+    "options": [
+      "Kleptomania",
+      "Bibliomania",
+      "Nymphomania",
+      "Pyromania"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Pyromania' comes from Greek 'pyr' (fire) and denotes an irresistible urge to start fires."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'Government by a small, powerful group of people':",
+    "options": [
+      "Theocracy",
+      "Anarchy",
+      "Oligarchy",
+      "Plutocracy"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Oligarchy' means rule by the few (from Greek 'oligos', meaning few)."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'Government by religious leaders claiming divine authority':",
+    "options": [
+      "Autocracy",
+      "Democracy",
+      "Theocracy",
+      "Bureaucracy"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Theocracy' comes from Greek 'theos' (god) and 'kratos' (rule)."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'The killing of a king or monarch':",
+    "options": [
+      "Matricide",
+      "Patricide",
+      "Fratricide",
+      "Regicide"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Regicide' derives from Latin 'rex' (king) and '-cide' (killing)."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'The killing of one's own brother or sister':",
+    "options": [
+      "Patricide",
+      "Parricide",
+      "Infanticide",
+      "Fratricide"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Fratricide' refers to killing one's brother (or sibling), from Latin 'frater' (brother)."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'The deliberate killing of a large group or ethnic population':",
+    "options": [
+      "Genocide",
+      "Suicide",
+      "Regicide",
+      "Homicide"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Genocide' refers to the intentional destruction of a national, ethnic, racial, or religious group."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'The study of the origin and history of words':",
+    "options": [
+      "Ethnology",
+      "Epigraphy",
+      "Etymology",
+      "Entomology"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Etymology' traces the roots, origins, and historical evolution of words."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'The study of human societies, cultures, and evolution':",
+    "options": [
+      "Sociology",
+      "Anthropology",
+      "Geology",
+      "Archaeology"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Anthropology' comes from Greek 'anthropos' (human) and studies humanity across time and cultures."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'The collection and study of coins and medals':",
+    "options": [
+      "Calligraphy",
+      "Numismatics",
+      "Philately",
+      "Cartography"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Numismatics' is the study or collection of currency, coins, tokens, and medals."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'The collection and study of postage stamps':",
+    "options": [
+      "Lexicography",
+      "Numismatics",
+      "Taxidermy",
+      "Philately"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Philately' specifically denotes the hobby and study of postage stamps and postal history."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'A person who draws or makes maps':",
+    "options": [
+      "Calligrapher",
+      "Lexicographer",
+      "Cartographer",
+      "Choreographer"
+    ],
+    "correctIndex": 2,
+    "explanation": "A 'cartographer' designs and produces maps and charts."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'A person who compiles dictionaries':",
+    "options": [
+      "Bibliophile",
+      "Stenographer",
+      "Cartographer",
+      "Lexicographer"
+    ],
+    "correctIndex": 3,
+    "explanation": "A 'lexicographer' writes, edits, and compiles dictionaries."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'A person who hates women':",
+    "options": [
+      "Altruist",
+      "Misanthrope",
+      "Misogynist",
+      "Misogamist"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Misogynist' derives from Greek 'misein' (to hate) and 'gyne' (woman)."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'A person able to use both hands with equal skill':",
+    "options": [
+      "Ambidextrous",
+      "Ambiguous",
+      "Amphibious",
+      "Ambivalent"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Ambidextrous' literally means 'right-handed on both sides'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'A supposed remedy for all diseases or troubles':",
+    "options": [
+      "Placebo",
+      "Narcotic",
+      "Panacea",
+      "Antidote"
+    ],
+    "correctIndex": 2,
+    "explanation": "A 'panacea' is a mythical or proposed universal cure for every ailment."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'An inscription written on a tombstone in memory of the dead':",
+    "options": [
+      "Epilogue",
+      "Prologue",
+      "Eulogy",
+      "Epitaph"
+    ],
+    "correctIndex": 3,
+    "explanation": "An 'epitaph' is the brief text inscribed on a grave or monument honouring the deceased."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "One-word substitution for 'A speech delivered without prior preparation':",
+    "options": [
+      "Monologue",
+      "Soliloquy",
+      "Oration",
+      "Extempore"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Extempore' describes an impromptu speech spoken without advance notes or rehearsal."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "Choose the correctly spelt word meaning 'a period of one thousand years':",
+    "options": [
+      "Millenium",
+      "Millennium",
+      "Milennium",
+      "Millenniam"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Millennium' is spelt with double 'l' and double 'n'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "Choose the correctly spelt word meaning 'keeping something in proper working condition':",
+    "options": [
+      "Maintainance",
+      "Maintenance",
+      "Maintanance",
+      "Maintenence"
+    ],
+    "correctIndex": 1,
+    "explanation": "Although derived from 'maintain', 'maintenance' changes the middle to '-ten-'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "Choose the correctly spelt word meaning 'a special right or advantage granted to someone':",
+    "options": [
+      "Priviledge",
+      "Privilege",
+      "Privelege",
+      "Privilage"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Privilege' has no letter 'd' and uses 'i' before 'l' and 'e' after 'l'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "Choose the correctly spelt word meaning 'an event or happening':",
+    "options": [
+      "Occurrence",
+      "Occurrance",
+      "Occurence",
+      "Ocurrence"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Occurrence' has double 'c', double 'r', and ends in '-ence'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "medium",
+    "questionText": "Choose the correctly spelt word meaning 'causing trouble in a playful way':",
+    "options": [
+      "Mischeivous",
+      "Mischievious",
+      "Mischevous",
+      "Mischievous"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Mischievous' has only three syllables and ends in '-vous' (no extra 'i' before '-ous')."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'Fear of darkness or the night':",
+    "options": [
+      "Nyctophobia",
+      "Claustrophobia",
+      "Photophobia",
+      "Aerophobia"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Nyctophobia' comes from Greek 'nyx' (night) and 'phobos' (fear)."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'Fear of books':",
+    "options": [
+      "Bibliophobia",
+      "Bibliomania",
+      "Logophobia",
+      "Graphophobia"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Bibliophobia' is the fear or hatred of books, contrasting with 'bibliomania' (excessive love of books)."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'An obsession with possessing books':",
+    "options": [
+      "Kleptomania",
+      "Bibliomania",
+      "Megalomania",
+      "Bibliophobia"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Bibliomania' denotes an extreme passion for collecting and owning books."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'A delusion of grandeur or obsessive desire for power':",
+    "options": [
+      "Dipsomania",
+      "Megalomania",
+      "Pyromania",
+      "Melancholia"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Megalomania' comes from Greek 'megas' (great) and describes an obsession with power or self-importance."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'Government controlled by the wealthy class':",
+    "options": [
+      "Plutocracy",
+      "Gerontocracy",
+      "Oligarchy",
+      "Ochlocracy"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Plutocracy' derives from Greek 'ploutos' (wealth), referring to rule by the rich."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'Government by old or elderly people':",
+    "options": [
+      "Plutocracy",
+      "Autocracy",
+      "Gerontocracy",
+      "Theocracy"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Gerontocracy' derives from Greek 'geron' (old man) and describes rule by elders."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'Government by the mob or disorderly crowd':",
+    "options": [
+      "Democracy",
+      "Ochlocracy",
+      "Oligarchy",
+      "Anarchy"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Ochlocracy' comes from Greek 'ochlos' (mob), meaning mob rule."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'The killing of one's own wife':",
+    "options": [
+      "Uxorcide",
+      "Sororicide",
+      "Matricide",
+      "Fratricide"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Uxorcide' derives from Latin 'uxor' meaning wife."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'The killing of one's own father':",
+    "options": [
+      "Matricide",
+      "Regicide",
+      "Patricide",
+      "Infanticide"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Patricide' comes from Latin 'pater' (father) and means murdering one's father."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'The scientific study of earthquakes':",
+    "options": [
+      "Volcanology",
+      "Meteorology",
+      "Seismology",
+      "Petrology"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Seismology' studies earthquakes and the propagation of seismic waves through the Earth."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'The scientific study of ageing and the problems of older adults':",
+    "options": [
+      "Paediatrics",
+      "Gerontology",
+      "Pathology",
+      "Oncology"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Gerontology' examines the social, psychological, and biological aspects of ageing."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'A person who sleeps and walks around while asleep':",
+    "options": [
+      "Somniloquist",
+      "Insomniac",
+      "Hypochondriac",
+      "Somnambulist"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Somnambulist' combines Latin 'somnus' (sleep) and 'ambulare' (to walk)."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'A person who attacks cherished beliefs or traditional institutions':",
+    "options": [
+      "Martyr",
+      "Ascetic",
+      "Iconoclast",
+      "Stoic"
+    ],
+    "correctIndex": 2,
+    "explanation": "An 'iconoclast' challenges widely held beliefs, conventions, or established institutions."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'The art of preserving and mounting animal skins to make them appear lifelike':",
+    "options": [
+      "Topography",
+      "Epigraphy",
+      "Taxidermy",
+      "Calligraphy"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Taxidermy' comes from Greek 'taxis' (arrangement) and 'derma' (skin)."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "One-word substitution for 'Passing off another person's work or ideas as one's own':",
+    "options": [
+      "Nepotism",
+      "Plagiarism",
+      "Parody",
+      "Vandalism"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Plagiarism' is the dishonest appropriation of someone else's writing or ideas without attribution."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "Choose the correctly spelt word meaning 'an administrative system operated by officials':",
+    "options": [
+      "Bureacracy",
+      "Bureaucracy",
+      "Bureaocracy",
+      "Burocracy"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Bureaucracy' keeps the French spelling 'bureau' followed by '-cracy'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "Choose the correctly spelt word meaning 'a person who sets up and runs a business':",
+    "options": [
+      "Entrapreneur",
+      "Entreprener",
+      "Entreprenuer",
+      "Entrepreneur"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Entrepreneur' ends in '-eneur', with 'e' before 'u' in the final syllable."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "Choose the correctly spelt word meaning 'a feeling of awkwardness or shame':",
+    "options": [
+      "Embarrasment",
+      "Emberrassment",
+      "Embarrassment",
+      "Embarassment"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Embarrassment' contains both a double 'r' and a double 's'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "Choose the correctly spelt word meaning 'a form with printed questions for a survey':",
+    "options": [
+      "Questionaire",
+      "Questionnaire",
+      "Questonnaire",
+      "Questionnair"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Questionnaire' keeps double 'n' and ends in '-aire'."
+  },
+  {
+    "topicId": "eng-oneword",
+    "difficulty": "hard",
+    "questionText": "Choose the correctly spelt word meaning 'to take the place of something older':",
+    "options": [
+      "Supersed",
+      "Supercede",
+      "Supersede",
+      "Suprcede"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Supersede' is the only standard English verb of its kind spelt with '-sede' rather than '-cede'."
+  }
+]

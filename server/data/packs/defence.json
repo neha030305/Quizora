@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "When is Indian Navy Day celebrated every year?",
+    "options": [
+      "October 8",
+      "December 4",
+      "January 15",
+      "February 1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Indian Navy Day is observed on December 4 to commemorate Operation Trident, the 1971 naval missile boat attack on Karachi harbour."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "On which date is Indian Air Force Day observed annually?",
+    "options": [
+      "September 15",
+      "November 4",
+      "December 16",
+      "October 8"
+    ],
+    "correctIndex": 3,
+    "explanation": "Indian Air Force Day is celebrated on October 8 each year, marking the official establishment of the Air Force on October 8, 1932."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "What is the official motto of the Indian Army?",
+    "options": [
+      "Touch the Sky with Glory",
+      "Service Before Self",
+      "We Protect",
+      "Duty Unto Death"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Indian Army's motto is 'Service Before Self' (Seva Paramo Dharma), reflecting selfless commitment to the nation."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Indian Coast Guard Day is celebrated every year on which date?",
+    "options": [
+      "March 10",
+      "April 9",
+      "December 1",
+      "February 1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Indian Coast Guard Day is observed on February 1, commemorating the raising of the interim Coast Guard on February 1, 1977."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the Western Naval Command of the Indian Navy located?",
+    "options": [
+      "Mumbai",
+      "Karwar",
+      "Kochi",
+      "Visakhapatnam"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Western Naval Command is headquartered at Mumbai, Maharashtra, and oversees India's western maritime frontier in the Arabian Sea."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the Eastern Naval Command located?",
+    "options": [
+      "Chennai",
+      "Kolkata",
+      "Visakhapatnam",
+      "Sri Vijaya Puram"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Eastern Naval Command is headquartered at Visakhapatnam, Andhra Pradesh, covering operations across the Bay of Bengal."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Which city hosts the headquarters of the Southern Naval Command, the training command of the Indian Navy?",
+    "options": [
+      "Goa",
+      "Kochi",
+      "Mumbai",
+      "Thiruvananthapuram"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Southern Naval Command is headquartered at Kochi, Kerala, and serves as the principal training command of the Indian Navy."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Where is the Indian Military Academy (IMA) located?",
+    "options": [
+      "Pune",
+      "Chennai",
+      "Gaya",
+      "Dehradun"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Indian Military Academy, established in 1932 to train Gentleman Cadets for commissioning into the Indian Army, is located in Dehradun, Uttarakhand."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "In which state is the Indian Naval Academy (INA) situated at Ezhimala?",
+    "options": [
+      "Kerala",
+      "Tamil Nadu",
+      "Karnataka",
+      "Andhra Pradesh"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Indian Naval Academy is located at Ezhimala in Kannur district, Kerala, and is the largest naval academy in Asia."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Where is the Air Force Academy (AFA) of India located?",
+    "options": [
+      "Bengaluru",
+      "Jodhpur",
+      "Dundigal, Hyderabad",
+      "Pune"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Air Force Academy, the premier training centre for Indian Air Force pilots and ground duty officers, is situated at Dundigal near Hyderabad, Telangana."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Which rank in the Indian Navy is equivalent to a Colonel in the Indian Army?",
+    "options": [
+      "Commander",
+      "Captain",
+      "Commodore",
+      "Lieutenant Commander"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Captain in the Indian Navy is equivalent to a Colonel in the Indian Army and a Group Captain in the Indian Air Force."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Which rank in the Indian Air Force is equivalent to a Major in the Indian Army?",
+    "options": [
+      "Flight Lieutenant",
+      "Wing Commander",
+      "Group Captain",
+      "Squadron Leader"
+    ],
+    "correctIndex": 3,
+    "explanation": "A Squadron Leader in the Indian Air Force corresponds to a Major in the Indian Army and a Lieutenant Commander in the Indian Navy."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Which Central Armed Police Force (CAPF) guards India's borders with Pakistan and Bangladesh?",
+    "options": [
+      "Border Security Force (BSF)",
+      "Indo-Tibetan Border Police (ITBP)",
+      "Sashastra Seema Bal (SSB)",
+      "Central Industrial Security Force (CISF)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Raised on December 1, 1965, the Border Security Force (BSF) is tasked with guarding India's international borders with Pakistan and Bangladesh."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Which is India's highest military decoration for valour in the presence of the enemy (wartime)?",
+    "options": [
+      "Ashoka Chakra",
+      "Maha Vir Chakra",
+      "Param Vir Chakra",
+      "Vir Chakra"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Param Vir Chakra (PVC) is India's highest wartime gallantry award, instituted on January 26, 1950 with effect from August 15, 1947."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Which is India's highest peacetime gallantry award?",
+    "options": [
+      "Kirti Chakra",
+      "Ashoka Chakra",
+      "Shaurya Chakra",
+      "Sena Medal"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Ashoka Chakra is India's highest peacetime military decoration for valour, courageous action, or self-sacrifice away from the battlefield."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Who was the first recipient of the Param Vir Chakra?",
+    "options": [
+      "Havildar Abdul Hamid",
+      "Captain Vikram Batra",
+      "Second Lieutenant Arun Khetarpal",
+      "Major Somnath Sharma"
+    ],
+    "correctIndex": 3,
+    "explanation": "Major Somnath Sharma of the 4th Battalion, Kumaon Regiment, was posthumously awarded India's first Param Vir Chakra for the Battle of Badgam in November 1947."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Who became the first Indian Army officer to be promoted to the five-star rank of Field Marshal?",
+    "options": [
+      "Sam Manekshaw",
+      "K.M. Cariappa",
+      "Kodandera Subayya Thimayya",
+      "K. Sundarji"
+    ],
+    "correctIndex": 0,
+    "explanation": "General Sam Manekshaw was promoted to Field Marshal on January 1, 1973 for his leadership in the 1971 Indo-Pakistan War, becoming the first Indian officer to hold the rank."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Who is the only officer in the history of the Indian Air Force to be promoted to the five-star rank of Marshal of the Air Force?",
+    "options": [
+      "Subroto Mukerjee",
+      "Pratap Chandra Lal",
+      "Arjan Singh",
+      "Dilbagh Singh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Arjan Singh was honoured with the five-star rank of Marshal of the Indian Air Force in 2002 for his distinguished leadership, including the 1965 war."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Kargil Vijay Diwas is observed every year on which date?",
+    "options": [
+      "May 11",
+      "July 26",
+      "August 15",
+      "December 16"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kargil Vijay Diwas is observed on July 26 to mark the completion of Operation Vijay in 1999, when Indian forces recaptured strategic peaks in Kargil."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Armed Forces Flag Day is celebrated annually in India on which date?",
+    "options": [
+      "January 14",
+      "October 27",
+      "November 19",
+      "December 7"
+    ],
+    "correctIndex": 3,
+    "explanation": "Observed since 1949 on December 7, Armed Forces Flag Day honours India's military personnel and collects funds for the welfare of veterans and their families."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Which Central Armed Police Force is entrusted with guarding India's borders with Nepal and Bhutan?",
+    "options": [
+      "Sashastra Seema Bal (SSB)",
+      "Assam Rifles",
+      "Border Security Force (BSF)",
+      "Central Reserve Police Force (CRPF)"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Sashastra Seema Bal (SSB), raised in 1963, guards the open international borders shared with Nepal and Bhutan."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "easy",
+    "questionText": "Personnel of the National Security Guard (NSG) are popularly known by which nickname?",
+    "options": [
+      "Red Berets",
+      "Garud Commandos",
+      "Black Cats",
+      "MARCOS"
+    ],
+    "correctIndex": 2,
+    "explanation": "NSG commandos are called 'Black Cats' because of their black uniforms and black cat insignia; the force was formed in 1984 for counter-terrorism operations."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "What is the English translation of the Indian Navy motto 'Sham No Varunah'?",
+    "options": [
+      "Victory Through Sea Power",
+      "May the Lord of Water be auspicious unto us",
+      "Omnipresent Omnipotent Security",
+      "Strength's Origin is in Knowledge"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adopted from the Taittiriya Upanishad, 'Sham No Varunah' invokes Varuna, the Vedic deity of water and oceans, wishing protection and auspiciousness."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "The Indian Air Force motto 'Nabhah Sparsham Deeptam' (Touch the Sky with Glory) is derived from which ancient text?",
+    "options": [
+      "Rigveda",
+      "Arthashastra",
+      "Ramayana",
+      "Bhagavad Gita"
+    ],
+    "correctIndex": 3,
+    "explanation": "The IAF motto is taken from Chapter 11, Verse 24 of the Bhagavad Gita, spoken by Arjuna upon witnessing Lord Krishna's cosmic form."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Where is the headquarters of the Northern Command of the Indian Army located?",
+    "options": [
+      "Udhampur",
+      "Srinagar",
+      "Chandimandir",
+      "Leh"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Northern Command, responsible for operations in Jammu & Kashmir and Ladakh, is headquartered at Udhampur."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Which city is the headquarters of the Eastern Command of the Indian Army?",
+    "options": [
+      "Guwahati",
+      "Shillong",
+      "Kolkata",
+      "Tezpur"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Eastern Command is headquartered at Fort William in Kolkata, West Bengal, covering India's eastern and northeastern borders."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Where is the headquarters of the South Western Command of the Indian Army?",
+    "options": [
+      "Jodhpur",
+      "Jaipur",
+      "Bikaner",
+      "Gandhinagar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Raised in 2005, the South Western Command (Sapta Shakti Command) is headquartered at Jaipur, Rajasthan."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Where is the Central Command of the Indian Army headquartered?",
+    "options": [
+      "Bareilly",
+      "Kanpur",
+      "Jabalpur",
+      "Lucknow"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Central Command (Surya Command) of the Indian Army has its headquarters in Lucknow, Uttar Pradesh."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Where is the Army Training Command (ARTRAC) headquartered?",
+    "options": [
+      "Shimla",
+      "Mhow",
+      "Dehradun",
+      "Pune"
+    ],
+    "correctIndex": 0,
+    "explanation": "ARTRAC, the non-operational functional command overseeing doctrine and training for the Indian Army, is headquartered at Shimla, Himachal Pradesh."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Which city hosts the Maintenance Command of the Indian Air Force?",
+    "options": [
+      "Kanpur",
+      "Nasik",
+      "Nagpur",
+      "Coimbatore"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Maintenance Command of the Indian Air Force, responsible for aircraft repair, overhaul, and logistics, is headquartered at Nagpur, Maharashtra."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Where is the Training Command of the Indian Air Force located?",
+    "options": [
+      "Hyderabad",
+      "Bengaluru",
+      "Chennai",
+      "Mysuru"
+    ],
+    "correctIndex": 1,
+    "explanation": "Headquartered in Bengaluru, Karnataka, the IAF Training Command directs flying and ground training institutions across the country."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Where is the Eastern Air Command of the Indian Air Force headquartered?",
+    "options": [
+      "Guwahati",
+      "Tezpur",
+      "Bagdogra",
+      "Shillong"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Eastern Air Command is headquartered at Nonglyer in Shillong, Meghalaya, safeguarding India's eastern airspace."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "The Defence Services Staff College (DSSC) is located at which place?",
+    "options": [
+      "Wellington, Tamil Nadu",
+      "Khadakwasla, Maharashtra",
+      "Mhow, Madhya Pradesh",
+      "Secunderabad, Telangana"
+    ],
+    "correctIndex": 0,
+    "explanation": "DSSC, a tri-service institution training mid-career officers from the Army, Navy, Air Force, and friendly foreign nations, is situated at Wellington in the Nilgiris, Tamil Nadu."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Where is the National Defence College (NDC), India's apex strategic leadership institution, located?",
+    "options": [
+      "Pune",
+      "Hyderabad",
+      "New Delhi",
+      "Gurugram"
+    ],
+    "correctIndex": 2,
+    "explanation": "Established in 1960, the National Defence College (NDC) is situated on Tees January Marg in New Delhi and trains senior military and civil officers in national security."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "In which city is the Rashtriya Indian Military College (RIMC), founded in 1922, located?",
+    "options": [
+      "Ajmer",
+      "Dehradun",
+      "Chail",
+      "Belagavi"
+    ],
+    "correctIndex": 1,
+    "explanation": "RIMC is an inter-services Category 'A' feeder school in Dehradun, Uttarakhand, established in 1922 to prepare young cadets for the National Defence Academy."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "The Indian Coast Guard operates under the administrative control of which Union Ministry?",
+    "options": [
+      "Ministry of Home Affairs",
+      "Ministry of Ports, Shipping and Waterways",
+      "Ministry of External Affairs",
+      "Ministry of Defence"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike CAPFs such as BSF and CRPF (under the Ministry of Home Affairs), the Indian Coast Guard is an armed force of the Union under the Ministry of Defence."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Which Indian Navy rank is equivalent to an Air Marshal in the Indian Air Force?",
+    "options": [
+      "Vice Admiral",
+      "Rear Admiral",
+      "Admiral",
+      "Commodore"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vice Admiral (Navy), Air Marshal (Air Force), and Lieutenant General (Army) are equivalent three-star ranks."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Which Indian Air Force rank corresponds to a Brigadier in the Indian Army?",
+    "options": [
+      "Group Captain",
+      "Air Vice Marshal",
+      "Air Commodore",
+      "Wing Commander"
+    ],
+    "correctIndex": 2,
+    "explanation": "Brigadier (Army), Commodore (Navy), and Air Commodore (Air Force) are equivalent one-star ranks."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Which is the oldest paramilitary force in India, raised in 1835 as the Cachar Levy?",
+    "options": [
+      "Central Reserve Police Force",
+      "Assam Rifles",
+      "Border Security Force",
+      "Indo-Tibetan Border Police"
+    ],
+    "correctIndex": 1,
+    "explanation": "Assam Rifles, raised in 1835 as the Cachar Levy and headquartered in Shillong, is India's oldest paramilitary force and guards the India–Myanmar border."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Raised in October 1962, the Indo-Tibetan Border Police (ITBP) primarily guards which international border?",
+    "options": [
+      "India–Myanmar border",
+      "India–Pakistan border",
+      "India–Bangladesh border",
+      "India–China border"
+    ],
+    "correctIndex": 3,
+    "explanation": "ITBP was created on October 24, 1962 during the Sino-Indian conflict to guard India's high-altitude border with China from Karakoram Pass to Jachep La."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Where is the headquarters of the Andaman and Nicobar Command, India's first tri-service theatre command?",
+    "options": [
+      "Sri Vijaya Puram (Port Blair)",
+      "Car Nicobar",
+      "Visakhapatnam",
+      "Kavaratti"
+    ],
+    "correctIndex": 0,
+    "explanation": "Established in 2001, the Andaman and Nicobar Command (ANC) is headquartered at Sri Vijaya Puram (formerly Port Blair) and integrates Army, Navy, Air Force, and Coast Guard units."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Which department within the Ministry of Defence is headed by the Chief of Defence Staff (CDS)?",
+    "options": [
+      "Department of Defence Production",
+      "Department of Defence",
+      "Department of Military Affairs",
+      "Department of Ex-Servicemen Welfare"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Department of Military Affairs (DMA) was created as the fifth department of the Ministry of Defence and is headed by the CDS as its Secretary."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Who succeeded General Bipin Rawat as India's second Chief of Defence Staff (CDS) in September 2022?",
+    "options": [
+      "General Manoj Mukund Naravane",
+      "General Anil Chauhan",
+      "General Manoj Pande",
+      "General Upendra Dwivedi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Former Eastern Army Commander General Anil Chauhan took charge as India's second CDS on September 30, 2022."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Who is the only Indian Air Force officer ever awarded the Param Vir Chakra?",
+    "options": [
+      "Wing Commander Abhinandan Varthaman",
+      "Group Captain Rakesh Sharma",
+      "Squadron Leader Ajjamada Boppayya Devayya",
+      "Flying Officer Nirmal Jit Singh Sekhon"
+    ],
+    "correctIndex": 3,
+    "explanation": "Flying Officer Nirmal Jit Singh Sekhon (18 Squadron) received the PVC posthumously for defending Srinagar airfield in a Folland Gnat against six Pakistani Sabre jets in December 1971."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Vijay Diwas, observed on December 16, commemorates India's decisive military victory in which war?",
+    "options": [
+      "1971 Indo-Pakistan War",
+      "1965 Indo-Pakistan War",
+      "1999 Kargil War",
+      "1947–48 Kashmir War"
+    ],
+    "correctIndex": 0,
+    "explanation": "On December 16, 1971, Pakistani forces signed the Instrument of Surrender in Dhaka, ending the war and leading to the creation of Bangladesh."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Who designed the Param Vir Chakra medal?",
+    "options": [
+      "M.F. Husain",
+      "Nandalal Bose",
+      "Savitri Khanolkar",
+      "Raja Ravi Varma"
+    ],
+    "correctIndex": 2,
+    "explanation": "Savitri Khanolkar (born Eva Yvonne Maday-de-Maros) designed the Param Vir Chakra, featuring four replicas of Indra's Vajra surrounding the State Emblem."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "medium",
+    "questionText": "Who became the first woman officer to be promoted to the rank of Air Marshal in the Indian Air Force?",
+    "options": [
+      "Punita Arora",
+      "Padma Bandopadhyay",
+      "Avani Chaturvedi",
+      "Mithali Madhumita"
+    ],
+    "correctIndex": 1,
+    "explanation": "Padma Bandopadhyay became the first woman Air Marshal in the Indian Air Force in 2004, serving as Director General Medical Services (Air)."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "Where is the headquarters of the Central Air Command of the Indian Air Force located?",
+    "options": [
+      "Lucknow",
+      "Kanpur",
+      "Gwalior",
+      "Prayagraj"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Central Air Command is headquartered at Bamrauli in Prayagraj (formerly Allahabad), Uttar Pradesh."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "Where is the headquarters of the South Western Air Command of the Indian Air Force?",
+    "options": [
+      "Gandhinagar",
+      "Jodhpur",
+      "Jamnagar",
+      "Pune"
+    ],
+    "correctIndex": 0,
+    "explanation": "The South Western Air Command (SWAC) is headquartered at Gandhinagar, Gujarat, covering airspace over Rajasthan, Gujarat, and Maharashtra."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "Which city hosts the headquarters of the Southern Command of the Indian Army?",
+    "options": [
+      "Bengaluru",
+      "Secunderabad",
+      "Pune",
+      "Chennai"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Southern Command, the oldest and geographically largest operational command of the Indian Army, is headquartered in Pune, Maharashtra."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "Which Central Armed Police Force has the motto 'Shaurya – Dridhata – Karma Nishtha' (Valour – Steadfastness – Commitment)?",
+    "options": [
+      "BSF",
+      "ITBP",
+      "CISF",
+      "SSB"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Indo-Tibetan Border Police (ITBP) carries the motto 'Shaurya – Dridhata – Karma Nishtha', reflecting its service in extreme Himalayan terrain."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "What is the English meaning of the Indian Coast Guard motto 'Vayam Rakshamah'?",
+    "options": [
+      "Duty Unto Death",
+      "Protection and Security",
+      "Service and Loyalty",
+      "We Protect"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Vayam Rakshamah' is Sanskrit for 'We Protect', reflecting the Coast Guard's mandate over India's maritime zones and Exclusive Economic Zone."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "Who became the first Indian Commander-in-Chief of the Indian Army on January 15, 1949?",
+    "options": [
+      "K.M. Cariappa",
+      "Sam Manekshaw",
+      "Rajendrasinhji Jadeja",
+      "K.S. Thimayya"
+    ],
+    "correctIndex": 0,
+    "explanation": "General (later Field Marshal) K.M. Cariappa took over from General Sir Francis Bucher on January 15, 1949—the day now celebrated as Army Day."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "Who was the first Indian officer to serve as Chief of the Naval Staff (CNS)?",
+    "options": [
+      "Admiral A.K. Chatterji",
+      "Admiral S.M. Nanda",
+      "Vice Admiral Ram Dass Katari",
+      "Admiral Bhaskar Sadashiv Soman"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vice Admiral Ram Dass Katari assumed office on April 22, 1958, becoming the first Indian Chief of the Naval Staff."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "Who became the first Indian officer to serve as Chief of the Air Staff in April 1954?",
+    "options": [
+      "Air Marshal Aspy Engineer",
+      "Air Marshal Subroto Mukerjee",
+      "Marshal of the Air Force Arjan Singh",
+      "Air Chief Marshal P.C. Lal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Air Marshal Subroto Mukerjee, widely regarded as the 'Father of the Indian Air Force', became the first Indian Chief of the Air Staff on April 1, 1954."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "Where is the Indian Army's High Altitude Warfare School (HAWS) located?",
+    "options": [
+      "Leh",
+      "Siachen",
+      "Tawang",
+      "Gulmarg"
+    ],
+    "correctIndex": 3,
+    "explanation": "Established in 1948, HAWS is situated in Gulmarg, Jammu & Kashmir, training soldiers in snow-craft, mountaineering, and high-altitude combat."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "The Counter-Insurgency and Jungle Warfare School (CIJWS) is situated at Vairengte in which state?",
+    "options": [
+      "Mizoram",
+      "Assam",
+      "Manipur",
+      "Nagaland"
+    ],
+    "correctIndex": 0,
+    "explanation": "CIJWS at Vairengte in Mizoram is known for its motto 'Fight the guerrilla like a guerrilla' and trains Indian and foreign troops in jungle warfare."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "What is the maximum upper age limit for holding the office of Chief of Defence Staff (CDS) in India?",
+    "options": [
+      "62 years",
+      "64 years",
+      "65 years",
+      "67 years"
+    ],
+    "correctIndex": 2,
+    "explanation": "Service chiefs retire at 62 years (or 3 years in office), whereas the CDS can serve up to a maximum age of 65 years."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "In which year was India's Strategic Forces Command (SFC) created to manage the country's nuclear arsenal?",
+    "options": [
+      "1999",
+      "2003",
+      "2007",
+      "2010"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Strategic Forces Command (SFC), part of the Nuclear Command Authority, was established on January 4, 2003 to operationalise India's nuclear triad."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "What was the original name of the Central Reserve Police Force (CRPF) when it was raised in 1939?",
+    "options": [
+      "Imperial Armed Constabulary",
+      "Special Reserve Police",
+      "British Indian Police Force",
+      "Crown Representative's Police"
+    ],
+    "correctIndex": 3,
+    "explanation": "The CRPF came into existence on July 27, 1939 as the Crown Representative's Police and was renamed CRPF by an Act of Parliament in December 1949."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "Which force operates under the dual control of the Indian Army (operational) and the Ministry of Home Affairs (administrative)?",
+    "options": [
+      "Assam Rifles",
+      "ITBP",
+      "BSF",
+      "CISF"
+    ],
+    "correctIndex": 0,
+    "explanation": "Assam Rifles is unique for its dual control structure: administrative control rests with the Ministry of Home Affairs while operational control lies with the Indian Army."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "How many soldiers in total have been awarded the Param Vir Chakra since its inception?",
+    "options": [
+      "18",
+      "20",
+      "21",
+      "24"
+    ],
+    "correctIndex": 2,
+    "explanation": "A total of 21 personnel have received the Param Vir Chakra (14 posthumously); in 2023, 21 unnamed islands of Andaman & Nicobar were named after them."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "Who is the only Indian soldier to receive the Param Vir Chakra for bravery during a United Nations peacekeeping mission (Congo, 1961)?",
+    "options": [
+      "Major Shaitan Singh",
+      "Captain Gurbachan Singh Salaria",
+      "Naib Subedar Bana Singh",
+      "Rifleman Sanjay Kumar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Captain Gurbachan Singh Salaria (3/1 Gorkha Rifles) was posthumously awarded the PVC for his action in Elisabethville, Katanga, Congo on December 5, 1961."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "Infantry Day (October 27) commemorates which historic event of 1947?",
+    "options": [
+      "Signing of the Shimla Agreement",
+      "Surrender of Junagadh",
+      "Formation of the Kumaon Regiment",
+      "Airlift of the Sikh Regiment to Srinagar"
+    ],
+    "correctIndex": 3,
+    "explanation": "On October 27, 1947, the 1st Battalion of the Sikh Regiment was airlifted to Srinagar airfield to repel tribal raiders invading Jammu & Kashmir."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "Where is the College of Defence Management (CDM), which trains senior officers in defence management and systems analysis, located?",
+    "options": [
+      "Secunderabad",
+      "Pune",
+      "Bengaluru",
+      "New Delhi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Established in 1970, the College of Defence Management (CDM) is situated in Secunderabad, Telangana."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "Armed Forces Veterans Day, observed on January 14, marks the retirement anniversary of which military leader?",
+    "options": [
+      "Field Marshal Sam Manekshaw",
+      "General K.S. Thimayya",
+      "Field Marshal K.M. Cariappa",
+      "Marshal of the Air Force Arjan Singh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Observed since 2016, January 14 honours the retirement of India's first Commander-in-Chief, Field Marshal K.M. Cariappa, on January 14, 1953."
+  },
+  {
+    "topicId": "def-armed-forces",
+    "difficulty": "hard",
+    "questionText": "How many commands does the Indian Army currently have in total (including its training command)?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Indian Army has 7 commands: 6 operational commands (Northern, Western, Eastern, Southern, Central, South Western) and 1 training command (ARTRAC, Shimla)."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "Who is widely revered as the 'Missile Man of India' for leading the Integrated Guided Missile Development Programme?",
+    "options": [
+      "Dr. Vikram Sarabhai",
+      "Dr. Homi J. Bhabha",
+      "Dr. A.P.J. Abdul Kalam",
+      "Dr. Satish Dhawan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dr. A.P.J. Abdul Kalam spearheaded India's IGMDP at DRDO during the 1980s and 1990s, overseeing missiles such as Agni and Prithvi."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "In which year was the Defence Research and Development Organisation (DRDO) founded?",
+    "options": [
+      "1958",
+      "1962",
+      "1969",
+      "1950"
+    ],
+    "correctIndex": 0,
+    "explanation": "DRDO was formed in 1958 by merging the Technical Development Establishment, the Directorate of Technical Development and Production, and the Defence Science Organisation."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "The name of the BrahMos supersonic cruise missile is derived from which two rivers?",
+    "options": [
+      "Bhagirathi and Moscva",
+      "Beas and Moselle",
+      "Brahmani and Missouri",
+      "Brahmaputra and Moskva"
+    ],
+    "correctIndex": 3,
+    "explanation": "BrahMos is a portmanteau formed from India's Brahmaputra River and Russia's Moskva River."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "What is the name of India's indigenous single-engine Light Combat Aircraft (LCA)?",
+    "options": [
+      "Dhruv",
+      "Tejas",
+      "Marut",
+      "Prachand"
+    ],
+    "correctIndex": 1,
+    "explanation": "HAL Tejas is India's 4.5-generation delta-wing multirole Light Combat Aircraft, replacing legacy MiG-21 squadrons in the Indian Air Force."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "From which country did India acquire 36 Rafale omnirole fighter jets?",
+    "options": [
+      "France",
+      "United Kingdom",
+      "Sweden",
+      "Israel"
+    ],
+    "correctIndex": 0,
+    "explanation": "India signed a 2016 inter-governmental agreement with France to procure 36 Rafale fighter aircraft manufactured by Dassault Aviation."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "What is the name of India's first indigenously built nuclear-powered ballistic missile submarine (SSBN)?",
+    "options": [
+      "INS Kalvari",
+      "INS Chakra",
+      "INS Arihant",
+      "INS Sindhughosh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Commissioned in 2016, INS Arihant is India's first indigenous SSBN, completing the country's nuclear triad."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "Which shipyard constructed India's indigenous aircraft carrier INS Vikrant (IAC-1)?",
+    "options": [
+      "Mazagon Dock Shipbuilders, Mumbai",
+      "Garden Reach Shipbuilders, Kolkata",
+      "Hindustan Shipyard, Visakhapatnam",
+      "Cochin Shipyard Limited, Kochi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cochin Shipyard Limited (CSL) in Kochi, Kerala, built INS Vikrant (IAC-1), making India one of the few nations capable of designing and building aircraft carriers."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "What is the name of India's indigenous Main Battle Tank (MBT) developed by DRDO?",
+    "options": [
+      "Bhishma",
+      "Arjun",
+      "Ajeya",
+      "Karna"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Arjun Main Battle Tank, armed with a 120 mm rifled gun, was developed by DRDO's CVRDE for the Indian Army."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "What category of missile is the DRDO-developed 'Astra'?",
+    "options": [
+      "Beyond-Visual-Range Air-to-Air Missile",
+      "Submarine-Launched Ballistic Missile",
+      "Surface-to-Surface Cruise Missile",
+      "Anti-Ship Torpedo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Astra is an all-weather, indigenous Beyond-Visual-Range Air-to-Air Missile (BVRAAM) designed to engage highly manoeuvrable supersonic aerial targets."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "Which indigenous Multi-Barrel Rocket Launcher (MBRL) system is named after the bow of Lord Shiva?",
+    "options": [
+      "Smerch",
+      "Grad",
+      "Pinaka",
+      "Trishul"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pinaka, developed by DRDO's ARDE, is an indigenous MBRL system capable of saturating enemy positions with rapid salvos."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "India procured the S-400 Triumf long-range air defence missile system from which country?",
+    "options": [
+      "United States",
+      "Israel",
+      "France",
+      "Russia"
+    ],
+    "correctIndex": 3,
+    "explanation": "India signed a deal in 2018 with Russia for five squadrons of the S-400 Triumf air defence system, known in IAF service as Sudarshan Chakra."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "What is the official name of India's indigenous Light Combat Helicopter (LCH) designed for high-altitude warfare?",
+    "options": [
+      "Rudra",
+      "Prachand",
+      "Chetak",
+      "Saras"
+    ],
+    "correctIndex": 1,
+    "explanation": "HAL LCH Prachand is the world's only attack helicopter capable of landing and taking off at altitudes above 5,000 metres, including the Siachen Glacier."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of DRDO located?",
+    "options": [
+      "New Delhi",
+      "Hyderabad",
+      "Bengaluru",
+      "Pune"
+    ],
+    "correctIndex": 0,
+    "explanation": "DRDO is headquartered at DRDO Bhawan in New Delhi and operates a network of over 40 laboratories across India."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "What type of missile is India's indigenous 'Nirbhay'?",
+    "options": [
+      "Anti-tank guided missile",
+      "Short-range surface-to-air missile",
+      "Long-range subsonic cruise missile",
+      "Anti-radiation air-to-surface missile"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nirbhay is an all-weather, long-range subsonic cruise missile with a strike range of about 1,000 km developed by DRDO."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "The AH-64E Apache attack helicopters operated by the Indian Air Force and Army are manufactured in which country?",
+    "options": [
+      "Russia",
+      "France",
+      "Germany",
+      "United States"
+    ],
+    "correctIndex": 3,
+    "explanation": "The AH-64E Apache is manufactured by Boeing in the United States and equipped with advanced target-acquisition sensors and Hellfire missiles."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "Which modified Kiev-class aircraft carrier (formerly Admiral Gorshkov) was commissioned into the Indian Navy in 2013?",
+    "options": [
+      "INS Viraat",
+      "INS Vikramaditya",
+      "INS Vishal",
+      "INS Jalashwa"
+    ],
+    "correctIndex": 1,
+    "explanation": "INS Vikramaditya, formerly the Soviet carrier Admiral Gorshkov, was refurbished in Russia and commissioned into the Indian Navy in November 2013."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "Which medium-range mobile surface-to-air missile (SAM) was developed under India's IGMDP?",
+    "options": [
+      "Akash",
+      "Prithvi",
+      "Nag",
+      "Shaurya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Akash is an indigenous medium-range mobile SAM system capable of intercepting multiple aerial threats simultaneously within about 25–30 km."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "Under Project 75, the six Kalvari-class diesel-electric submarines were built in India at which shipyard?",
+    "options": [
+      "Cochin Shipyard Limited",
+      "Goa Shipyard Limited",
+      "Mazagon Dock Shipbuilders Limited",
+      "Hindustan Shipyard Limited"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mazagon Dock Shipbuilders Limited (MDL) in Mumbai constructed all six Kalvari-class submarines—Kalvari, Khanderi, Karanj, Vela, Vagir, and Vagsheer."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "Which heavy twin-engine air superiority fighter of Russian origin is licence-built in India by HAL?",
+    "options": [
+      "MiG-29",
+      "Mirage 2000",
+      "Jaguar",
+      "Su-30MKI"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Sukhoi Su-30MKI forms the backbone of the Indian Air Force fighter fleet and is licence-produced by HAL at its Nashik division."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "Dr. A.P.J. Abdul Kalam Island (formerly Wheeler Island), India's missile testing facility, lies off the coast of which state?",
+    "options": [
+      "Andhra Pradesh",
+      "Odisha",
+      "Tamil Nadu",
+      "West Bengal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located about 10 km off the coast of Odisha in the Bay of Bengal, Abdul Kalam Island hosts DRDO's Integrated Test Range launch pad for long-range missiles."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "Which short-range surface-to-surface ballistic missile was the first missile developed under the IGMDP?",
+    "options": [
+      "Prithvi",
+      "Agni-I",
+      "Akash",
+      "BrahMos"
+    ],
+    "correctIndex": 0,
+    "explanation": "Prithvi, a liquid-fuelled short-range ballistic missile, was first test-fired in February 1988 as the pioneering missile of India's IGMDP."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "easy",
+    "questionText": "What was the codename of India's 2019 Anti-Satellite (ASAT) missile test?",
+    "options": [
+      "Mission Divyastra",
+      "Operation Smiling Buddha",
+      "Mission Shakti",
+      "Operation Sankalp"
+    ],
+    "correctIndex": 2,
+    "explanation": "Conducted on March 27, 2019, Mission Shakti destroyed a live low-Earth-orbit satellite using an interceptor missile, making India the fourth nation with ASAT capability."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "In which year was India's Integrated Guided Missile Development Programme (IGMDP) formally approved?",
+    "options": [
+      "1974",
+      "1991",
+      "1988",
+      "1983"
+    ],
+    "correctIndex": 3,
+    "explanation": "IGMDP was sanctioned by the Government of India in July 1983 to achieve self-reliance in missile technology and was formally completed in 2008."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "Which five missiles comprised India's original IGMDP (remembered by the acronym PATNA)?",
+    "options": [
+      "Prithvi, Agni, Astra, Nirbhay, Akash",
+      "Prithvi, Agni, Trishul, Nag, Akash",
+      "Pralay, Agni, Trishul, Nag, Astra",
+      "Prithvi, Astra, Trishul, Nirbhay, Akash"
+    ],
+    "correctIndex": 1,
+    "explanation": "IGMDP encompassed five distinct missile systems: Prithvi (SRBM), Agni (IRBM/technology demonstrator), Trishul (short-range SAM), Nag (ATGM), and Akash (medium-range SAM)."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "Which Indian ballistic missile is a three-stage solid-fuel intercontinental-class missile with a range exceeding 5,000 km?",
+    "options": [
+      "Agni-V",
+      "Agni-III",
+      "Agni-IV",
+      "Agni-Prime"
+    ],
+    "correctIndex": 0,
+    "explanation": "Agni-V is a canisterised, road-mobile, three-stage solid-propellant ballistic missile with a range of over 5,000 km."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "What does 'MIRV' stand for in the context of the March 2024 Mission Divyastra test of Agni-V?",
+    "options": [
+      "Multi-Impact Rocket Velocity",
+      "Medium-Range Interceptor Radar Vehicle",
+      "Multiple Independently Targetable Re-entry Vehicle",
+      "Mobile Integrated Rocket Variant"
+    ],
+    "correctIndex": 2,
+    "explanation": "MIRV technology allows a single ballistic missile to carry several nuclear warheads and direct each to a separate target independently."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "What is the primary operational role of India's indigenous 'Rudram-I' missile?",
+    "options": [
+      "Destroying low-flying helicopters",
+      "Engaging deeply buried bunkers",
+      "Intercepting ballistic missiles in space",
+      "Suppressing enemy radars and air defence sites"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rudram-I is India's first indigenous Anti-Radiation Missile (ARM), designed to detect and neutralise enemy radar, tracking, and communication systems."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "What type of indigenous missile system is DRDO's 'Pralay'?",
+    "options": [
+      "Subsonic land-attack cruise missile",
+      "Quasi-ballistic short-range surface-to-surface missile",
+      "Ship-launched anti-submarine missile",
+      "Air-to-air interceptor missile"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pralay is a solid-propellant, canisterised quasi-ballistic surface-to-surface missile with a range of 150–500 km capable of mid-flight manoeuvres to evade interceptors."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "What is the name of the helicopter-launched variant of the Nag anti-tank missile developed for the Indian Army?",
+    "options": [
+      "Helina",
+      "Kaveri",
+      "Abhyas",
+      "Sagarika"
+    ],
+    "correctIndex": 0,
+    "explanation": "Helina (Helicopter-launched Nag) is deployed on the ALH Rudra for the Indian Army; the equivalent Indian Air Force variant is called Dhruvastra."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "India's DRDO jointly developed the Barak-8 (MRSAM/LRSAM) air defence missile system with which country?",
+    "options": [
+      "France",
+      "Russia",
+      "Israel",
+      "Japan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Barak-8 was co-developed by DRDO and Israel Aerospace Industries (IAI) to defend naval vessels and ground bases against aircraft, helicopters, and missiles."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "What is the typical cruising speed of the BrahMos supersonic cruise missile?",
+    "options": [
+      "Mach 0.8 to 0.9",
+      "Mach 1.2 to 1.5",
+      "Mach 5.5 to 6.0",
+      "Mach 2.8 to 3.0"
+    ],
+    "correctIndex": 3,
+    "explanation": "Powered by a liquid-fuel ramjet engine, BrahMos flies at nearly three times the speed of sound (Mach 2.8–3.0)."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "Which second Arihant-class nuclear-powered ballistic missile submarine (SSBN) was commissioned into the Indian Navy in August 2024?",
+    "options": [
+      "INS Vagir",
+      "INS Arighat",
+      "INS Vela",
+      "INS Khanderi"
+    ],
+    "correctIndex": 1,
+    "explanation": "INS Arighat (S3), India's second indigenous nuclear-powered ballistic missile submarine, was commissioned at Visakhapatnam on August 29, 2024."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "The Kalvari-class submarines built under Project 75 are based on which French submarine design?",
+    "options": [
+      "Scorpene-class",
+      "Barracuda-class",
+      "Type 209",
+      "Kilo-class"
+    ],
+    "correctIndex": 0,
+    "explanation": "Project 75 submarines were built with technology transfer from France's Naval Group (formerly DCNS) based on the diesel-electric Scorpene design."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "Where is the Tata–Airbus final assembly line for the C-295 military transport aircraft located?",
+    "options": [
+      "Nagpur, Maharashtra",
+      "Bengaluru, Karnataka",
+      "Vadodara, Gujarat",
+      "Hyderabad, Telangana"
+    ],
+    "correctIndex": 2,
+    "explanation": "The C-295 Final Assembly Line at Vadodara, Gujarat, is India's first private-sector military aircraft manufacturing facility, producing 40 of 56 contracted aircraft."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "India's indigenous 'Netra' AEW&C (Airborne Early Warning and Control) radar system is mounted on which aircraft platform?",
+    "options": [
+      "Airbus A320",
+      "Boeing 737",
+      "Ilyushin Il-76",
+      "Embraer ERJ-145"
+    ],
+    "correctIndex": 3,
+    "explanation": "Developed by DRDO's Centre for Airborne Systems (CABS), the Netra AEW&C dorsal radar is integrated onto Brazilian-built Embraer ERJ-145 jets."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "What is the primary function of the DRDO-developed 'Swathi' system used by the Indian Army?",
+    "options": [
+      "Submarine sonar detection",
+      "Weapon Locating Radar (WLR)",
+      "Laser-guided tank sight",
+      "Satellite communication terminal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Swathi is an indigenous mobile Weapon Locating Radar developed by LRDE and BEL that tracks incoming artillery shells, mortars, and rockets to pinpoint enemy firing positions."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "The indigenous 'Rajendra' Phased Array Radar serves as the primary tracking radar for which missile system?",
+    "options": [
+      "Akash",
+      "Prithvi",
+      "BrahMos",
+      "Nirbhay"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rajendra is a Passive Electronically Scanned Array (PESA) radar capable of tracking up to 64 targets and guiding up to 12 Akash missiles simultaneously."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "In the context of Indian Army artillery, what is 'Dhanush'?",
+    "options": [
+      "A 120 mm mortar",
+      "A self-propelled air defence gun",
+      "A 155 mm / 45-calibre towed howitzer",
+      "A multi-barrel rocket system"
+    ],
+    "correctIndex": 2,
+    "explanation": "Developed by Ordnance Factory Board (now Advanced Weapons and Equipment India), the Dhanush howitzer is an indigenous upgraded 155 mm/45-calibre derivative of the Bofors FH-77B."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "Which aerospace manufacturer produces the Rafale fighter aircraft?",
+    "options": [
+      "Saab",
+      "Airbus",
+      "Lockheed Martin",
+      "Dassault Aviation"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Rafale twin-engine omnirole fighter is designed and built by Dassault Aviation of France."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "What is the name of the indigenous 25-tonne light tank developed by DRDO and Larsen & Toubro for high-altitude operations?",
+    "options": [
+      "Bhishma",
+      "Zorawar",
+      "Garuda",
+      "Kalyani"
+    ],
+    "correctIndex": 1,
+    "explanation": "Named after the 19th-century Dogra general Zorawar Singh Kahluria, the Zorawar light tank is designed for rapid deployment in steep terrain such as eastern Ladakh."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "Which class of stealth guided-missile frigates is being built for the Indian Navy under Project 17A?",
+    "options": [
+      "Nilgiri-class",
+      "Talwar-class",
+      "Kolkata-class",
+      "Kamorta-class"
+    ],
+    "correctIndex": 0,
+    "explanation": "Project 17A comprises seven Nilgiri-class stealth frigates constructed jointly by Mazagon Dock Shipbuilders (Mumbai) and Garden Reach Shipbuilders (Kolkata)."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "Which class of stealth guided-missile destroyers belongs to Project 15B of the Indian Navy?",
+    "options": [
+      "Shivalik-class",
+      "Delhi-class",
+      "Visakhapatnam-class",
+      "Rajput-class"
+    ],
+    "correctIndex": 2,
+    "explanation": "Project 15B includes four Visakhapatnam-class destroyers: INS Visakhapatnam, INS Mormugao, INS Imphal, and INS Surat."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "Which long-range maritime patrol and anti-submarine warfare aircraft does the Indian Navy operate from Boeing?",
+    "options": [
+      "C-130J Super Hercules",
+      "Il-38SD",
+      "Dornier Do-228",
+      "P-8I Neptune"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Boeing P-8I Neptune (Indian variant of the P-8A Poseidon) performs long-range maritime reconnaissance, anti-submarine warfare, and surface strike missions."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "Where is DRDO's premier missile development centre, the Defence Research and Development Laboratory (DRDL), located?",
+    "options": [
+      "Bengaluru",
+      "Hyderabad",
+      "Pune",
+      "Chandipur"
+    ],
+    "correctIndex": 1,
+    "explanation": "Located at Kanchanbagh in Hyderabad, Telangana, DRDL led the development of India's iconic IGMDP missiles alongside Research Centre Imarat (RCI)."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "What is the naval ship-launched ballistic missile variant of the Prithvi family called?",
+    "options": [
+      "Dhanush",
+      "Prahaar",
+      "K-15",
+      "Varunastra"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dhanush is a stabilised, ship-launched variant of the Prithvi ballistic missile deployed on Sukanya-class offshore patrol vessels."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "What is the name of India's first nuclear missile tracking and ocean surveillance ship built by Hindustan Shipyard Limited?",
+    "options": [
+      "INS Sagardhwani",
+      "INS Sandhayak",
+      "INS Dhruv",
+      "INS Nistar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Commissioned in September 2021, INS Dhruv (VC 11184) is India's first missile-tracking vessel designed to track long-range ballistic missiles and satellites."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "medium",
+    "questionText": "Which tandem-rotor heavy-lift helicopter manufactured by Boeing is operated by the Indian Air Force?",
+    "options": [
+      "Mi-26",
+      "Super Puma",
+      "MH-60R Seahawk",
+      "CH-47F Chinook"
+    ],
+    "correctIndex": 3,
+    "explanation": "The CH-47F(I) Chinook provides high-altitude heavy-lift logistics, transporting artillery guns and engineering equipment in mountainous border sectors."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "Which canisterised tactical land-based missile is derived from the submarine-launched K-15 (Sagarika) missile?",
+    "options": [
+      "Nirbhay",
+      "Shaurya",
+      "Prahaar",
+      "Pralay"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shaurya is a two-stage solid-propellant tactical surface-to-surface missile serving as the land-based counterpart to the K-15 Sagarika SLBM."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "What is the approximate operational range of India's nuclear-capable submarine-launched ballistic missile K-4?",
+    "options": [
+      "3,500 km",
+      "750 km",
+      "1,500 km",
+      "6,000 km"
+    ],
+    "correctIndex": 0,
+    "explanation": "Named in honour of Dr. Kalam, the K-4 SLBM provides Arihant-class submarines with an intermediate range of approximately 3,500 km."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "Which two interceptor missiles form the exo-atmospheric and endo-atmospheric layers of India's two-tier Ballistic Missile Defence (BMD) programme?",
+    "options": [
+      "Akash and Trishul",
+      "Astra and Rudram",
+      "PAD (Pradyumna) and AAD (Ashwin)",
+      "QRSAM and MRSAM"
+    ],
+    "correctIndex": 2,
+    "explanation": "India's BMD shield pairs Prithvi Air Defence (PAD/Pradyumna) for high-altitude exo-atmospheric interception with Advanced Air Defence (AAD/Ashwin) for lower-altitude endo-atmospheric interception."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "In DRDO's naval weapons development, what does the acronym 'SMART' stand for?",
+    "options": [
+      "Submarine Mounted Anti-Radar Technology",
+      "Stealth Maritime Acoustic Reconnaissance Torpedo",
+      "Surface-to-Marine Automated Rocket Thruster",
+      "Supersonic Missile Assisted Release of Torpedo"
+    ],
+    "correctIndex": 3,
+    "explanation": "SMART carries a lightweight anti-submarine torpedo aboard a supersonic missile, dramatically extending standoff anti-submarine strike range."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "How many rockets can a single standard Pinaka Mk-I launcher fire in a 44-second salvo?",
+    "options": [
+      "8 rockets",
+      "12 rockets",
+      "16 rockets",
+      "24 rockets"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each Pinaka Mk-I launcher pod carries 12 rockets and can fire the entire salvo within 44 seconds to neutralise a large target zone."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "Which autonomous agency under the Ministry of Defence designed the Light Combat Aircraft (LCA) Tejas?",
+    "options": [
+      "Aeronautical Development Agency (ADA)",
+      "Hindustan Aeronautics Limited (HAL)",
+      "Gas Turbine Research Establishment (GTRE)",
+      "National Aerospace Laboratories (NAL)"
+    ],
+    "correctIndex": 0,
+    "explanation": "While HAL manufactures the Tejas aircraft, its design and development were led by the Aeronautical Development Agency (ADA) in Bengaluru."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "Which DRDO laboratory in Pune developed the Pinaka rocket system and the ATAGS 155 mm howitzer?",
+    "options": [
+      "CVRDE",
+      "NSTL",
+      "ARDE",
+      "TBRL"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Armament Research and Development Establishment (ARDE) in Pashan, Pune, specialises in conventional armaments including Pinaka and ATAGS."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "Where is DRDO's Electronics and Radar Development Establishment (LRDE), maker of the Rajendra and Swathi radars, situated?",
+    "options": [
+      "Hyderabad",
+      "Visakhapatnam",
+      "Pune",
+      "Bengaluru"
+    ],
+    "correctIndex": 3,
+    "explanation": "LRDE is located in Bengaluru, Karnataka, and leads design and development of India's military radars and electronic surveillance systems."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "Which city is home to the Gas Turbine Research Establishment (GTRE), which developed the indigenous Kaveri jet engine?",
+    "options": [
+      "Dehradun",
+      "Bengaluru",
+      "Chennai",
+      "Kanpur"
+    ],
+    "correctIndex": 1,
+    "explanation": "GTRE in Bengaluru focuses on research and development of gas turbine aero engines and propulsion systems for Indian military aircraft."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "Where is the Combat Vehicles Research and Development Establishment (CVRDE), developer of the Arjun MBT, located?",
+    "options": [
+      "Avadi, Chennai",
+      "Jabalpur, Madhya Pradesh",
+      "Medak, Telangana",
+      "Ahmednagar, Maharashtra"
+    ],
+    "correctIndex": 0,
+    "explanation": "CVRDE is located at Avadi near Chennai, Tamil Nadu, adjacent to the Heavy Vehicles Factory (HVF) that manufactures armoured fighting vehicles."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "Both INS Vikrant and INS Vikramaditya operate fixed-wing fighter jets using which launch-and-recovery configuration abbreviated 'STOBAR'?",
+    "options": [
+      "Surface-to-Ocean Ballistic Assisted Release",
+      "Short Take-Off and Balanced Aerial Refuelling",
+      "Short Take-Off But Arrested Recovery",
+      "Ski-Jump Thrust Over Balanced Arrestor Rail"
+    ],
+    "correctIndex": 2,
+    "explanation": "STOBAR aircraft carriers use a curved ski-jump ramp for short take-offs and deck-mounted arrestor wires to bring landing fighters to a rapid halt."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "The K9 Vajra-T 155 mm tracked self-propelled howitzer built by L&T in Gujarat is derived from a system designed in which country?",
+    "options": [
+      "Sweden",
+      "France",
+      "Israel",
+      "South Korea"
+    ],
+    "correctIndex": 3,
+    "explanation": "L&T manufactures the K9 Vajra-T at Hazira, Gujarat, under technology transfer from South Korea's Hanwha Defence (based on the K9 Thunder)."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "What type of fuel-cell technology powers DRDO's indigenous Air-Independent Propulsion (AIP) system developed by NMRL for conventional submarines?",
+    "options": [
+      "Alkaline Fuel Cell (AFC)",
+      "Phosphoric Acid Fuel Cell (PAFC)",
+      "Solid Oxide Fuel Cell (SOFC)",
+      "Direct Methanol Fuel Cell (DMFC)"
+    ],
+    "correctIndex": 1,
+    "explanation": "DRDO's Naval Materials Research Laboratory (NMRL) in Ambernath developed a Phosphoric Acid Fuel Cell (PAFC) AIP system to greatly extend submarine underwater endurance."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "Which class of Anti-Submarine Warfare (ASW) stealth corvettes was constructed by GRSE Kolkata under Project 28?",
+    "options": [
+      "Kamorta-class",
+      "Kora-class",
+      "Veer-class",
+      "Khukri-class"
+    ],
+    "correctIndex": 0,
+    "explanation": "Project 28 delivered four Kamorta-class ASW corvettes—INS Kamorta, INS Kadmatt, INS Kiltan, and INS Kavaratti—with high indigenous content."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "The Phalcon AWACS operated by the Indian Air Force integrates an Israeli radar system onto which aircraft airframe?",
+    "options": [
+      "Boeing 767",
+      "C-17 Globemaster III",
+      "Ilyushin Il-76",
+      "Airbus A330"
+    ],
+    "correctIndex": 2,
+    "explanation": "India's Phalcon AWACS mounts the Israeli EL/W-2090 phased-array radar dome atop Russian-origin Ilyushin Il-76 heavy transport aircraft."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "What was the former Royal Navy name of the aircraft carrier INS Viraat, which served the Indian Navy from 1987 to 2017?",
+    "options": [
+      "HMS Hercules",
+      "HMS Ark Royal",
+      "HMS Invincible",
+      "HMS Hermes"
+    ],
+    "correctIndex": 3,
+    "explanation": "INS Viraat was formerly the Centaur-class carrier HMS Hermes, which had served as the Royal Navy's flagship during the 1982 Falklands War."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "Which Majestic-class warship, originally laid down as HMS Hercules, served as India's first aircraft carrier from 1961 to 1997?",
+    "options": [
+      "INS Mysore",
+      "INS Vikrant",
+      "INS Delhi",
+      "INS Viraat"
+    ],
+    "correctIndex": 1,
+    "explanation": "Purchased from the UK and commissioned on March 4, 1961, the original INS Vikrant (R11) played a pivotal role in the 1971 naval blockade of East Pakistan."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "What is the operational range bracket of the new-generation canisterised Agni-Prime (Agni-P) ballistic missile?",
+    "options": [
+      "1,000 to 2,000 km",
+      "300 to 700 km",
+      "3,000 to 4,000 km",
+      "5,000 to 8,000 km"
+    ],
+    "correctIndex": 0,
+    "explanation": "Agni-Prime is a lighter, more manoeuvrable two-stage solid-fuel MRBM with a range of 1,000–2,000 km, designed to replace older Agni-I/II variants."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "What is the designated role of the DRDO-developed 'ABHYAS' aerial platform?",
+    "options": [
+      "High-altitude solar communication relay",
+      "Stealth combat drone",
+      "High-speed Expendable Aerial Target (HEAT)",
+      "Anti-submarine hovering UAV"
+    ],
+    "correctIndex": 2,
+    "explanation": "Developed by ADE Bengaluru, ABHYAS is a compact, gas-turbine-powered High-speed Expendable Aerial Target used to test and validate surface-to-air and air-to-air missile systems."
+  },
+  {
+    "topicId": "def-missiles-tech",
+    "difficulty": "hard",
+    "questionText": "Where is DRDO's Naval Science and Technological Laboratory (NSTL), developer of the Varunastra heavyweight torpedo, located?",
+    "options": [
+      "Kochi",
+      "Mumbai",
+      "Karwar",
+      "Visakhapatnam"
+    ],
+    "correctIndex": 3,
+    "explanation": "NSTL in Visakhapatnam, Andhra Pradesh, develops underwater weapons and stealth hydrodynamic designs, including Varunastra and the Shyena lightweight torpedo."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Yudh Abhyas' is a bilateral Army exercise conducted between India and which country?",
+    "options": [
+      "United States",
+      "United Kingdom",
+      "France",
+      "Japan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Initiated in 2004, Yudh Abhyas is an annual bilateral Army exercise between India and the United States aimed at improving interoperability."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Surya Kiran' is a joint military exercise conducted between India and which neighbouring country?",
+    "options": [
+      "Bhutan",
+      "Bangladesh",
+      "Nepal",
+      "Sri Lanka"
+    ],
+    "correctIndex": 2,
+    "explanation": "Surya Kiran is a biennial/annual battalion-level joint Army exercise alternating between India and Nepal focusing on jungle warfare and disaster relief."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Garuda' is a bilateral Air Force exercise held between India and which nation?",
+    "options": [
+      "Indonesia",
+      "France",
+      "Russia",
+      "United States"
+    ],
+    "correctIndex": 1,
+    "explanation": "Garuda is a bilateral Air Force exercise between the Indian Air Force and the French Air and Space Force."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Hand-in-Hand' is a bilateral Army exercise between India and which country?",
+    "options": [
+      "Mongolia",
+      "Vietnam",
+      "Myanmar",
+      "China"
+    ],
+    "correctIndex": 3,
+    "explanation": "Exercise Hand-in-Hand is a bilateral counter-terrorism military exercise conducted between the armies of India and China."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Indra' is a bilateral military exercise conducted between India and which country?",
+    "options": [
+      "Russia",
+      "Kazakhstan",
+      "Uzbekistan",
+      "Kyrgyzstan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Indra began as a bilateral naval exercise with Russia in 2003 and expanded to include India's first joint tri-service bilateral exercise in 2017."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Mitra Shakti' is a joint Army exercise between India and which country?",
+    "options": [
+      "Maldives",
+      "Nepal",
+      "Sri Lanka",
+      "Thailand"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mitra Shakti is an annual joint Army exercise between India and Sri Lanka focused on counter-insurgency and sub-conventional operations."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'SLINEX' is a bilateral naval exercise conducted between India and which nation?",
+    "options": [
+      "Singapore",
+      "Sri Lanka",
+      "Seychelles",
+      "Somalia"
+    ],
+    "correctIndex": 1,
+    "explanation": "SLINEX stands for Sri Lanka–India Naval Exercise, aimed at enhancing maritime cooperation and interoperability between the two navies."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'SIMBEX' is one of India's longest-running continuous bilateral naval exercises, held with which country?",
+    "options": [
+      "Sweden",
+      "South Korea",
+      "South Africa",
+      "Singapore"
+    ],
+    "correctIndex": 3,
+    "explanation": "Started in 1994, SIMBEX (Singapore–India Maritime Bilateral Exercise) is conducted between the Indian Navy and the Republic of Singapore Navy."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Sampriti' is a joint Army exercise conducted between India and which neighbour?",
+    "options": [
+      "Bangladesh",
+      "Nepal",
+      "Myanmar",
+      "Sri Lanka"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sampriti is a bilateral defence cooperation exercise alternating between India and Bangladesh to strengthen counter-terrorism and tactical synergy."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Shakti' is a bilateral Army exercise between India and which European country?",
+    "options": [
+      "Germany",
+      "United Kingdom",
+      "France",
+      "Italy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Exercise Shakti is the biennial joint Army exercise between India and France; Garuda is their Air Force exercise."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Dharma Guardian' is a joint Army exercise conducted between India and which country?",
+    "options": [
+      "Australia",
+      "Japan",
+      "Singapore",
+      "Thailand"
+    ],
+    "correctIndex": 1,
+    "explanation": "Initiated in 2018, Dharma Guardian is an annual military exercise between the Indian Army and the Japan Ground Self-Defense Force."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Operation Meghdoot' (April 1984) was launched by the Indian Armed Forces to secure control of which glacier?",
+    "options": [
+      "Gangotri Glacier",
+      "Zemu Glacier",
+      "Baltoro Glacier",
+      "Siachen Glacier"
+    ],
+    "correctIndex": 3,
+    "explanation": "Launched on April 13, 1984, Operation Meghdoot secured the strategic Saltoro Ridge and Siachen Glacier, establishing the world's highest battlefield."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Operation Ganga' (2022) was launched by India to evacuate its citizens from which conflict-hit nation?",
+    "options": [
+      "Ukraine",
+      "Sudan",
+      "Yemen",
+      "Israel"
+    ],
+    "correctIndex": 0,
+    "explanation": "Operation Ganga evacuated thousands of Indian nationals—mostly students—from Ukraine via neighbouring Romania, Hungary, Poland, and Slovakia in early 2022."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Operation Kaveri' (2023) was carried out to evacuate Indian nationals from which country?",
+    "options": [
+      "Libya",
+      "Ethiopia",
+      "Sudan",
+      "Somalia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Launched in April 2023 amid fierce fighting in Sudan, Operation Kaveri used Indian Navy ships (including INS Sumedha) and IAF aircraft to evacuate citizens."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Operation Ajay' (October 2023) was launched by India to facilitate the return of citizens from which country?",
+    "options": [
+      "Iran",
+      "Israel",
+      "Lebanon",
+      "Egypt"
+    ],
+    "correctIndex": 1,
+    "explanation": "Operation Ajay arranged special charter flights and naval readiness to repatriate Indians wishing to return from Israel following the outbreak of conflict in October 2023."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Operation Dost' (February 2023) was India's search-and-rescue earthquake relief mission sent to which two countries?",
+    "options": [
+      "Iran and Iraq",
+      "Morocco and Libya",
+      "Afghanistan and Pakistan",
+      "Türkiye and Syria"
+    ],
+    "correctIndex": 3,
+    "explanation": "India deployed NDRF teams, field hospitals, and relief supplies to Türkiye and Syria under Operation Dost after devastating earthquakes struck in February 2023."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Operation Vijay' (1999) was the codename for the Indian Army's campaign during which conflict?",
+    "options": [
+      "Kargil War",
+      "1971 Indo-Pakistan War",
+      "1965 Indo-Pakistan War",
+      "Siachen conflict"
+    ],
+    "correctIndex": 0,
+    "explanation": "Operation Vijay (1999) cleared Pakistani infiltrators from strategic heights in Kargil, Dras, and Batalik; an earlier Operation Vijay (1961) liberated Goa."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Operation Rahat' (2015) evacuated over 4,600 Indians and nearly 2,000 foreign nationals from which country?",
+    "options": [
+      "Iraq",
+      "Libya",
+      "Yemen",
+      "Syria"
+    ],
+    "correctIndex": 2,
+    "explanation": "During the 2015 Yemeni civil war, the Indian Armed Forces and Air India evacuated Indian and foreign citizens from Aden, Sana'a, and Al Hudaydah under Operation Rahat."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Operation Cactus' (1988) was a rapid Indian military intervention that foiled a coup in which nation?",
+    "options": [
+      "Mauritius",
+      "Maldives",
+      "Sri Lanka",
+      "Seychelles"
+    ],
+    "correctIndex": 1,
+    "explanation": "In November 1988, Indian paratroopers and Navy vessels intervened within hours to defeat mercenaries attempting to overthrow President Maumoon Abdul Gayoom of the Maldives."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Operation Maitri' (2015) was a joint rescue and humanitarian relief mission launched by India in which country?",
+    "options": [
+      "Sri Lanka",
+      "Bangladesh",
+      "Bhutan",
+      "Nepal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Following the devastating April 2015 earthquake in Nepal, India launched Operation Maitri deploying Army, IAF, and NDRF teams for rescue and medical relief."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "easy",
+    "questionText": "'Operation Devi Shakti' (2021) evacuated Indian citizens and vulnerable partners from which country?",
+    "options": [
+      "Afghanistan",
+      "Iraq",
+      "Kuwait",
+      "Ukraine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Launched in August 2021 after the Taliban takeover of Kabul, Operation Devi Shakti airlifted Indians, Afghan Sikhs, and Hindus to safety."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Vajra Prahar' is a joint Special Forces military exercise between India and which country?",
+    "options": [
+      "Israel",
+      "Russia",
+      "United States",
+      "France"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vajra Prahar brings together Indian Army Para Special Forces and U.S. Army Special Forces for joint counter-terrorism and special operations training."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Cope India' is a bilateral Air Force exercise conducted between India and which nation?",
+    "options": [
+      "Australia",
+      "United States",
+      "United Kingdom",
+      "Singapore"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cope India is a recurring bilateral exercise between the Indian Air Force and the United States Air Force featuring fighter combat and airlift drills."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Tiger Triumph' is a bilateral tri-service amphibious and HADR exercise conducted by India with which country?",
+    "options": [
+      "Japan",
+      "Russia",
+      "Australia",
+      "United States"
+    ],
+    "correctIndex": 3,
+    "explanation": "First held in 2019 off Visakhapatnam and Kakinada, Tiger Triumph involves the Army, Navy, and Air Force of both India and the United States."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Veer Guardian', inaugurated in January 2023, is a bilateral Air Force exercise between India and which country?",
+    "options": [
+      "Japan",
+      "South Korea",
+      "France",
+      "Australia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Veer Guardian 2023 marked the first bilateral fighter exercise between the Indian Air Force and the Japan Air Self-Defense Force (JASDF)."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'JIMEX' is a bilateral maritime exercise conducted between India and which nation?",
+    "options": [
+      "Jordan",
+      "Jamaica",
+      "Japan",
+      "Germany"
+    ],
+    "correctIndex": 2,
+    "explanation": "JIMEX stands for Japan–India Maritime Exercise, launched in 2012 to strengthen naval cooperation and Indo-Pacific maritime security."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Garuda Shakti' is a joint Special Forces / Army exercise between India and which country?",
+    "options": [
+      "France",
+      "Indonesia",
+      "Malaysia",
+      "Thailand"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike Garuda (Air Force) and Shakti (Army) with France, the combined name 'Garuda Shakti' denotes the bilateral Army exercise between India and Indonesia."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Samudra Shakti' is a bilateral naval exercise conducted between India and which country?",
+    "options": [
+      "Sri Lanka",
+      "Bangladesh",
+      "Maldives",
+      "Indonesia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Samudra Shakti pairs the Indian Navy with the Indonesian Navy to strengthen maritime interoperability and humanitarian assistance readiness."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Dustlik' is a bilateral Army exercise between India and which Central Asian country?",
+    "options": [
+      "Uzbekistan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Tajikistan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Exercise Dustlik ('Friendship') is an annual joint field training exercise between the Indian Army and the Armed Forces of Uzbekistan."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'KAZIND' is a joint military exercise conducted between India and which nation?",
+    "options": [
+      "Kyrgyzstan",
+      "Kuwait",
+      "Kazakhstan",
+      "Kenya"
+    ],
+    "correctIndex": 2,
+    "explanation": "Originally initiated as 'Prabal Dostyk' in 2016, the India–Kazakhstan joint exercise was renamed KAZIND in 2018."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Nomadic Elephant' is a joint Army exercise conducted between India and which country?",
+    "options": [
+      "Thailand",
+      "Mongolia",
+      "Myanmar",
+      "Cambodia"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nomadic Elephant is an annual bilateral training exercise alternating between India and Mongolia, focusing on counter-insurgency and UN peacekeeping tasks."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Khanjar' is a bilateral Special Forces exercise conducted between India and which Central Asian nation?",
+    "options": [
+      "Kazakhstan",
+      "Uzbekistan",
+      "Turkmenistan",
+      "Kyrgyzstan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Initiated in 2011, Exercise Khanjar brings together Special Forces of India and Kyrgyzstan to practise high-altitude and counter-terrorism operations."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Ajeya Warrior' is a joint Army exercise between India and which country?",
+    "options": [
+      "United Kingdom",
+      "United States",
+      "France",
+      "Australia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ajeya Warrior is a biennial joint military exercise between the Indian Army and the British Army focusing on urban and semi-urban operations."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Konkan' is a bilateral naval exercise conducted between India and which country?",
+    "options": [
+      "France",
+      "Oman",
+      "United Kingdom",
+      "Portugal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Initiated in 2004, Exercise Konkan pairs the Indian Navy with the Royal Navy of the United Kingdom."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Indradhanush' is a bilateral Air Force exercise between India and which nation?",
+    "options": [
+      "Russia",
+      "United Kingdom",
+      "Israel",
+      "Japan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Indradhanush ('Rainbow') is a bilateral air exercise between the Indian Air Force and the Royal Air Force (RAF) of the United Kingdom."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Harimau Shakti' is a joint Army exercise conducted between India and which country?",
+    "options": [
+      "Indonesia",
+      "Philippines",
+      "Brunei",
+      "Malaysia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Harimau Shakti ('Tiger Power') is an annual bilateral Army exercise between India and Malaysia emphasizing jungle and sub-conventional warfare."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Maitree' is a bilateral Army exercise conducted between India and which country?",
+    "options": [
+      "Thailand",
+      "Sri Lanka",
+      "Bangladesh",
+      "Nepal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Exercise Maitree is a joint military exercise held since 2006 between the Indian Army and the Royal Thai Army."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Ekuverin' (meaning 'Friends' in Dhivehi) is a joint Army exercise between India and which country?",
+    "options": [
+      "Seychelles",
+      "Mauritius",
+      "Maldives",
+      "Sri Lanka"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ekuverin is an annual bilateral Army exercise between the Indian Army and the Maldives National Defence Force."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'AUSINDEX' is a biennial bilateral naval exercise conducted between India and which country?",
+    "options": [
+      "Austria",
+      "Australia",
+      "Azerbaijan",
+      "Argentina"
+    ],
+    "correctIndex": 1,
+    "explanation": "Launched in 2015, AUSINDEX stands for Australia–India Maritime Exercise, strengthening naval coordination in the Indo-Pacific."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Pitch Black' is a biennial multilateral air combat exercise hosted by which country's air force?",
+    "options": [
+      "United States",
+      "United Kingdom",
+      "France",
+      "Australia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Exercise Pitch Black is hosted by the Royal Australian Air Force (RAAF), primarily from Darwin and Tindal bases in northern Australia."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'RIMPAC' (Rim of the Pacific), the world's largest international maritime warfare exercise, is hosted biennially by which navy?",
+    "options": [
+      "United States Navy",
+      "Royal Australian Navy",
+      "Japan Maritime Self-Defense Force",
+      "Indian Navy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hosted biennially by the U.S. Pacific Fleet around Hawaii (Pearl Harbor), RIMPAC regularly brings together more than 25 participating nations."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Milan' is a biennial multilateral naval exercise hosted by which country?",
+    "options": [
+      "Italy",
+      "Indonesia",
+      "India",
+      "Singapore"
+    ],
+    "correctIndex": 2,
+    "explanation": "Started in 1995 in the Andaman and Nicobar Islands, Milan is the Indian Navy's flagship multilateral naval exercise, now hosted at Visakhapatnam."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Operation Indravati' (March 2024) was launched by India to evacuate its citizens from which Caribbean country?",
+    "options": [
+      "Cuba",
+      "Haiti",
+      "Jamaica",
+      "Barbados"
+    ],
+    "correctIndex": 1,
+    "explanation": "Amid escalating gang violence in Haiti in March 2024, India evacuated stranded citizens to the neighbouring Dominican Republic under Operation Indravati."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Operation Sadbhavana' is an Indian Army welfare and civic-action initiative primarily carried out in which region?",
+    "options": [
+      "Andaman and Nicobar Islands",
+      "Arunachal Pradesh and Sikkim",
+      "Rajasthan border districts",
+      "Jammu & Kashmir and Ladakh"
+    ],
+    "correctIndex": 3,
+    "explanation": "Launched in 1998, Operation Sadbhavana supports schools, healthcare, and community infrastructure in Jammu & Kashmir and Ladakh to build goodwill."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Operation Safed Sagar' (1999) was the codename for which service's role during the Kargil War?",
+    "options": [
+      "Indian Air Force",
+      "Indian Navy",
+      "Indian Coast Guard",
+      "National Security Guard"
+    ],
+    "correctIndex": 0,
+    "explanation": "Operation Safed Sagar saw Indian Air Force fighters—especially Mirage 2000s using laser-guided bombs—provide high-altitude air support to recapture Kargil peaks."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "medium",
+    "questionText": "'Operation Trident' (December 4, 1971) was an audacious Indian Navy missile boat attack targeting which harbour?",
+    "options": [
+      "Chittagong harbour",
+      "Gwadar harbour",
+      "Karachi harbour",
+      "Colombo harbour"
+    ],
+    "correctIndex": 2,
+    "explanation": "Using Soviet-origin Osa-class missile boats, Operation Trident struck Karachi harbour and fuel tanks on December 4, 1971—now celebrated as Indian Navy Day."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "In which year did the naval exercise 'Malabar' originally begin as a bilateral drill between India and the United States?",
+    "options": [
+      "1988",
+      "1992",
+      "1999",
+      "2005"
+    ],
+    "correctIndex": 1,
+    "explanation": "Malabar began in 1992 as a bilateral India–US naval exercise in the Indian Ocean before later expanding into a four-nation Quad maritime exercise."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "Which country became a permanent third member of the Malabar naval exercise in 2015?",
+    "options": [
+      "Australia",
+      "Singapore",
+      "France",
+      "Japan"
+    ],
+    "correctIndex": 3,
+    "explanation": "After occasional guest participation earlier, Japan became a permanent member of Malabar in 2015; Australia rejoined permanently in 2020."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'Bongosagar' is a bilateral naval exercise conducted between India and which neighbouring nation?",
+    "options": [
+      "Bangladesh",
+      "Myanmar",
+      "Sri Lanka",
+      "Thailand"
+    ],
+    "correctIndex": 0,
+    "explanation": "Launched in 2019 in the northern Bay of Bengal, Bongosagar strengthens maritime security coordination between the Indian Navy and Bangladesh Navy."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'VINBAX' is a bilateral Army field training exercise between India and which Southeast Asian country?",
+    "options": [
+      "Brunei",
+      "Cambodia",
+      "Vietnam",
+      "Laos"
+    ],
+    "correctIndex": 2,
+    "explanation": "VINBAX stands for Vietnam–India Bilateral Army Exercise, focusing heavily on engineering and medical contingencies for UN peacekeeping operations."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'Lamitiye', meaning 'Friendship' in Creole, is a biennial joint military exercise between India and which island nation?",
+    "options": [
+      "Mauritius",
+      "Seychelles",
+      "Madagascar",
+      "Comoros"
+    ],
+    "correctIndex": 1,
+    "explanation": "Conducted since 2001, Exercise Lamitiye pairs the Indian Army with the Seychelles Defence Forces to enhance cooperation in semi-urban and maritime environments."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'Al Nagah' (Army) and 'Naseem-Al-Bahr' (Navy) are bilateral military exercises between India and which Gulf country?",
+    "options": [
+      "Qatar",
+      "Bahrain",
+      "Kuwait",
+      "Oman"
+    ],
+    "correctIndex": 3,
+    "explanation": "Oman conducts all three service-level exercises with India: Al Nagah (Army), Naseem-Al-Bahr (Navy), and Eastern Bridge (Air Force)."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'Desert Cyclone' (Army, launched January 2024) and 'Zayed Talwar' (Navy) are bilateral exercises between India and which country?",
+    "options": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Egypt",
+      "Jordan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Held in Rajasthan in January 2024, Desert Cyclone marked the inaugural joint Army exercise between India and the United Arab Emirates."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'Sada Tanseeq', inaugurated in Rajasthan in January 2024, is the first-ever joint Army exercise between India and which nation?",
+    "options": [
+      "Qatar",
+      "Oman",
+      "Saudi Arabia",
+      "Egypt"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sada Tanseeq brought together the Indian Army and the Royal Saudi Land Forces at Mahajan Field Firing Range in Rajasthan in January–February 2024."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'Exercise Cyclone' is a bilateral Special Forces exercise conducted between India and which country?",
+    "options": [
+      "Morocco",
+      "Egypt",
+      "Israel",
+      "Sudan"
+    ],
+    "correctIndex": 1,
+    "explanation": "First conducted at Jaisalmer, Rajasthan in January 2023, Exercise Cyclone deepens Special Forces cooperation between India and Egypt."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "What major milestone did 'Tarang Shakti' (2024) represent for the Indian Air Force?",
+    "options": [
+      "First joint exercise with NATO command",
+      "First carrier-based air exercise in the Pacific",
+      "First night-only stealth bomber exercise",
+      "First multinational air exercise hosted by the IAF"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hosted across Sulur and Jodhpur in August–September 2024, Tarang Shakti was the largest and first multinational air exercise ever hosted by the Indian Air Force."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'IBSAMAR' is a trilateral maritime exercise involving the navies of India, Brazil, and which third country?",
+    "options": [
+      "South Africa",
+      "Singapore",
+      "Seychelles",
+      "Spain"
+    ],
+    "correctIndex": 0,
+    "explanation": "IBSAMAR stands for India–Brazil–South Africa Maritime exercise, reflecting naval cooperation among the three IBSA Dialogue Forum democracies."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'DOSTI' is a trilateral Coast Guard exercise conducted among India, Maldives, and which third nation?",
+    "options": [
+      "Bangladesh",
+      "Mauritius",
+      "Sri Lanka",
+      "Seychelles"
+    ],
+    "correctIndex": 2,
+    "explanation": "Initiated in 1991 between India and the Maldives, DOSTI expanded in 2012 to include Sri Lanka as a trilateral Coast Guard exercise."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'SITMEX' is a trilateral maritime exercise involving Singapore, India, and which third country?",
+    "options": [
+      "Sri Lanka",
+      "Thailand",
+      "Tanzania",
+      "Taiwan"
+    ],
+    "correctIndex": 1,
+    "explanation": "First held in 2019 in the Andaman Sea, SITMEX stands for Singapore–India–Thailand Maritime Exercise."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'Exercise La Perouse' is a multilateral naval exercise in the Indian Ocean led by which country?",
+    "options": [
+      "United Kingdom",
+      "Australia",
+      "Japan",
+      "France"
+    ],
+    "correctIndex": 3,
+    "explanation": "Named after the 18th-century French naval explorer, Exercise La Perouse is led by the French Navy with participation from India, US, Japan, Australia, and others."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'Khaan Quest' is an annual multilateral peacekeeping military exercise hosted by which country?",
+    "options": [
+      "Mongolia",
+      "Kazakhstan",
+      "Thailand",
+      "South Korea"
+    ],
+    "correctIndex": 0,
+    "explanation": "Co-sponsored with the U.S. Indo-Pacific Command, Khaan Quest is hosted by the Mongolian Armed Forces and includes regular Indian Army participation."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'Operation Polo' (September 1948) was the Indian military action that integrated which princely state into India?",
+    "options": [
+      "Junagadh",
+      "Travancore",
+      "Hyderabad",
+      "Manipur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Conducted from September 13 to 17, 1948 under Major General J.N. Chaudhuri, Operation Polo ended the Nizam's rule and integrated Hyderabad into the Indian Union."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'Operation Pawan' (1987) was launched by the Indian Peace Keeping Force (IPKF) in which country?",
+    "options": [
+      "Maldives",
+      "Sri Lanka",
+      "Bangladesh",
+      "Bhutan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Operation Pawan was carried out in October 1987 by the IPKF to seize control of the Jaffna Peninsula from the LTTE under the Indo–Sri Lanka Accord."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'Operation Karuna' (May 2023) was India's humanitarian relief operation sent to Myanmar after which cyclone?",
+    "options": [
+      "Cyclone Biparjoy",
+      "Cyclone Amphan",
+      "Cyclone Fani",
+      "Cyclone Mocha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under Operation Karuna, Indian Navy vessels INS Shivalik, INS Kamorta, INS Savitri, and INS Gharial delivered emergency aid to Myanmar following Cyclone Mocha."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'Operation Samudra Setu' (2020) was the Indian Navy's repatriation mission conducted in response to which crisis?",
+    "options": [
+      "COVID-19 pandemic",
+      "Yemen civil war",
+      "Sri Lankan economic crisis",
+      "Indian Ocean tsunami"
+    ],
+    "correctIndex": 0,
+    "explanation": "Launched in May 2020 as part of the Vande Bharat Mission, Operation Samudra Setu repatriated nearly 4,000 stranded Indian citizens by sea from Maldives, Sri Lanka, and Iran."
+  },
+  {
+    "topicId": "def-exercises",
+    "difficulty": "hard",
+    "questionText": "'Operation Sankalp' (launched June 2019) is the Indian Navy's maritime security mission originally focused on which strategic region?",
+    "options": [
+      "South China Sea",
+      "Strait of Malacca",
+      "Persian Gulf and Gulf of Oman",
+      "Bay of Bengal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Initiated after attacks on merchant vessels in June 2019, Operation Sankalp ensures the safe passage of Indian-flagged ships through the Persian Gulf and Gulf of Oman."
+  }
+]

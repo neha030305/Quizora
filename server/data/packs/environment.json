@@ -1,0 +1,2602 @@
+[
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which term describes the variety of genes within a single species?",
+    "options": [
+      "Genetic diversity",
+      "Ecosystem diversity",
+      "Beta diversity",
+      "Community diversity"
+    ],
+    "correctIndex": 0,
+    "explanation": "Genetic diversity refers to variation in the genetic makeup among individuals within the same species, enabling adaptation to changing environments."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which Indian national park is famously known as the first home of the reintroduced African cheetahs in 2022?",
+    "options": [
+      "Bandhavgarh National Park",
+      "Ranthambore National Park",
+      "Kuno National Park",
+      "Pench National Park"
+    ],
+    "correctIndex": 2,
+    "explanation": "Eight cheetahs from Namibia were released into Kuno National Park in Madhya Pradesh in September 2022 under Project Cheetah."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which type of conservation involves protecting species within their natural habitats?",
+    "options": [
+      "Ex-situ conservation",
+      "Cryopreservation",
+      "Captive breeding",
+      "In-situ conservation"
+    ],
+    "correctIndex": 3,
+    "explanation": "In-situ conservation preserves organisms inside their natural ecosystems, such as national parks, wildlife sanctuaries, and biosphere reserves."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which of the following is an example of ex-situ conservation?",
+    "options": [
+      "Biosphere reserve",
+      "Sacred grove",
+      "Seed bank",
+      "Wildlife sanctuary"
+    ],
+    "correctIndex": 2,
+    "explanation": "Seed banks preserve genetic material outside the species' natural habitat, making them a classic example of ex-situ conservation."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which national park in Assam is world-famous for sheltering the largest population of the greater one-horned rhinoceros?",
+    "options": [
+      "Raimona National Park",
+      "Nameri National Park",
+      "Dibru-Saikhowa National Park",
+      "Kaziranga National Park"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kaziranga National Park, a UNESCO World Heritage Site in Assam, hosts about two-thirds of the world's greater one-horned rhinoceroses."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which Indian state is the only natural habitat of the Asiatic lion in the world?",
+    "options": [
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Maharashtra"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Asiatic lion survives naturally only in the Gir Forest landscape of Gujarat, making it a critical conservation stronghold."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "What is the National Aquatic Animal of India?",
+    "options": [
+      "Gangetic river dolphin",
+      "Dugong",
+      "Olive Ridley turtle",
+      "Saltwater crocodile"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Gangetic river dolphin (Platanista gangetica) was declared India's National Aquatic Animal in 2009 to aid its conservation."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which scientist first coined the concept of 'biodiversity hotspots'?",
+    "options": [
+      "Norman Myers",
+      "Charles Elton",
+      "E. O. Wilson",
+      "Ernst Haeckel"
+    ],
+    "correctIndex": 0,
+    "explanation": "British ecologist Norman Myers introduced the biodiversity hotspot concept in 1988 to prioritize regions rich in endemic species under severe threat."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "In which year was Project Elephant launched in India?",
+    "options": [
+      "1992",
+      "1973",
+      "1986",
+      "2002"
+    ],
+    "correctIndex": 0,
+    "explanation": "Project Elephant was launched in 1992 by the Ministry of Environment and Forests to protect elephants, their habitats, and migratory corridors."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which floating national park in Manipur is the only natural habitat of the Sangai (brow-antlered deer)?",
+    "options": [
+      "Keibul Lamjao National Park",
+      "Namdapha National Park",
+      "Murlen National Park",
+      "Intanki National Park"
+    ],
+    "correctIndex": 0,
+    "explanation": "Keibul Lamjao National Park, located on Loktak Lake in Manipur, features floating biomass mats called phumdis and shelters the endangered Sangai."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which mangrove forest in India and Bangladesh is the largest contiguous mangrove ecosystem in the world?",
+    "options": [
+      "Sundarbans",
+      "Pichavaram",
+      "Bhitarkanika",
+      "Coringa"
+    ],
+    "correctIndex": 0,
+    "explanation": "Spread across the Ganges-Brahmaputra-Meghna delta, the Sundarbans is the world's largest mangrove forest and a habitat for the Royal Bengal Tiger."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the International Union for Conservation of Nature (IUCN) located?",
+    "options": [
+      "Nairobi, Kenya",
+      "Geneva, Switzerland",
+      "Gland, Switzerland",
+      "Paris, France"
+    ],
+    "correctIndex": 2,
+    "explanation": "IUCN, founded in 1948, is headquartered in Gland, Switzerland, and maintains the Red List of Threatened Species."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which symbiotic algae live inside coral tissues and give reef-building corals their vibrant colours?",
+    "options": [
+      "Kelp",
+      "Zooxanthellae",
+      "Cyanobacteria",
+      "Diatoms"
+    ],
+    "correctIndex": 1,
+    "explanation": "Corals depend on photosynthetic dinoflagellates called zooxanthellae; thermal stress causes corals to expel them, resulting in coral bleaching."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which invasive floating aquatic weed is notoriously known as the 'Terror of Bengal'?",
+    "options": [
+      "Lantana camara",
+      "Water hyacinth",
+      "Parthenium hysterophorus",
+      "Prosopis juliflora"
+    ],
+    "correctIndex": 1,
+    "explanation": "Water hyacinth (Eichhornia crassipes) grows rapidly in stagnant waters, depletes dissolved oxygen, and chokes aquatic ecosystems."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which wildlife reserve in India was the first to be designated as a Biosphere Reserve in 1986?",
+    "options": [
+      "Nanda Devi",
+      "Sundarbans",
+      "Gulf of Mannar",
+      "Nilgiri"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Nilgiri Biosphere Reserve, spanning parts of Tamil Nadu, Kerala, and Karnataka in the Western Ghats, became India's first biosphere reserve in 1986."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Species found exclusively in a single defined geographic area and nowhere else naturally are called:",
+    "options": [
+      "Endemic species",
+      "Cosmopolitan species",
+      "Pioneer species",
+      "Exotic species"
+    ],
+    "correctIndex": 0,
+    "explanation": "Endemic species are naturally restricted to a specific location, such as the Nilgiri tahr in the Western Ghats."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which Indian state is famous for the mass nesting (arribada) of Olive Ridley sea turtles at Gahirmatha beach?",
+    "options": [
+      "Goa",
+      "Tamil Nadu",
+      "Kerala",
+      "Odisha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gahirmatha Marine Sanctuary in Odisha is the world's largest nesting rookery for vulnerable Olive Ridley sea turtles."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which bird sanctuary in Rajasthan is a UNESCO World Heritage Site formerly known as Bharatpur Bird Sanctuary?",
+    "options": [
+      "Desert National Park",
+      "Tal Chhapar Sanctuary",
+      "Sariska Tiger Reserve",
+      "Keoladeo National Park"
+    ],
+    "correctIndex": 3,
+    "explanation": "Keoladeo National Park in Bharatpur is a famous man-made wetland that attracts thousands of migratory waterfowl every winter."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which animal is famously known as the 'sea cow' and feeds primarily on seagrass in India's Palk Bay?",
+    "options": [
+      "Dugong",
+      "Gangetic dolphin",
+      "Fin whale",
+      "Leatherback turtle"
+    ],
+    "correctIndex": 0,
+    "explanation": "The dugong is a vulnerable herbivorous marine mammal; India notified its first Dugong Conservation Reserve in Tamil Nadu's Palk Bay."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "At what temperature are gametes and seeds typically stored in liquid nitrogen during cryopreservation?",
+    "options": [
+      "-196 °C",
+      "-20 °C",
+      "-80 °C",
+      "-4 °C"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cryopreservation suspends biological activity at -196 °C in liquid nitrogen, allowing long-term ex-situ storage of genetic material."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which national park in Ladakh is widely regarded as the 'Snow Leopard Capital of India'?",
+    "options": [
+      "Kishtwar National Park",
+      "Dachigam National Park",
+      "Hemis National Park",
+      "Valley of Flowers National Park"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hemis National Park in Ladakh is India's largest national park and supports one of the highest densities of snow leopards globally."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "easy",
+    "questionText": "Which organisms are widely used as bio-indicators of clean air because they are highly sensitive to sulphur dioxide?",
+    "options": [
+      "Earthworms",
+      "Lichens",
+      "Cacti",
+      "Ferns"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lichens absorb water and nutrients directly from the air and die off in elevated SO2 concentrations, making them reliable air-quality bio-indicators."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "What is the term for a species whose presence has a disproportionately large effect on its ecosystem relative to its abundance?",
+    "options": [
+      "Umbrella species",
+      "Indicator species",
+      "Flagship species",
+      "Keystone species"
+    ],
+    "correctIndex": 3,
+    "explanation": "Coined by Robert Paine, a keystone species—such as sea otters or ochre sea stars—maintains the structure and balance of an ecological community."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which two quantitative criteria must a region meet to qualify as a global biodiversity hotspot under Conservation International?",
+    "options": [
+      "At least 500 endemic plants and 50% forest cover",
+      "At least 1,000 endemic mammals and 60% habitat loss",
+      "At least 2,000 endemic birds and 80% rainfall decline",
+      "At least 1,500 endemic vascular plants and 70% loss of original habitat"
+    ],
+    "correctIndex": 3,
+    "explanation": "A hotspot must harbour at least 1,500 vascular plant species as endemics and have lost at least 70% of its original primary vegetation."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "How many global biodiversity hotspots lie wholly or partly within Indian territory?",
+    "options": [
+      "Six",
+      "Two",
+      "Four",
+      "Eight"
+    ],
+    "correctIndex": 2,
+    "explanation": "India encompasses parts of four hotspots: the Himalaya, Indo-Burma, Sundalands (Nicobar Islands), and the Western Ghats-Sri Lanka hotspot."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "In R. H. Whittaker's classification, what does 'beta diversity' measure?",
+    "options": [
+      "Total species richness in a single microhabitat",
+      "Genetic variation within a breeding population",
+      "Turnover or change in species composition between two ecosystems",
+      "Total species richness across an entire continent"
+    ],
+    "correctIndex": 2,
+    "explanation": "Beta diversity compares the similarity or species turnover across distinct habitats along an environmental gradient."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which veterinary painkiller was primarily responsible for the catastrophic decline of Gyps vultures across South Asia in the 1990s?",
+    "options": [
+      "Paracetamol",
+      "Diclofenac",
+      "Meloxicam",
+      "Aspirin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Diclofenac caused fatal kidney failure in vultures scavenging livestock carcasses; India banned its veterinary use in 2006, promoting safe meloxicam instead."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which national park in Jammu and Kashmir is the last stronghold of the critically endangered Hangul (Kashmir stag)?",
+    "options": [
+      "Hemis National Park",
+      "Salim Ali National Park",
+      "Dachigam National Park",
+      "Kazinag National Park"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dachigam National Park near Srinagar protects the only viable population of the Kashmir stag (Cervus hanglu), launched under Project Hangul in 1970."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "In which year was India's Project Crocodile launched with assistance from UNDP and FAO?",
+    "options": [
+      "1981",
+      "1972",
+      "1975",
+      "1991"
+    ],
+    "correctIndex": 2,
+    "explanation": "Project Crocodile started in 1975 to conserve the gharial, mugger, and saltwater crocodile through captive breeding and habitat protection."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which adaptation helps mangrove plants breathe oxygen in waterlogged, anaerobic coastal soils?",
+    "options": [
+      "Sunken stomata",
+      "Pneumatophores",
+      "Thick succulent stems",
+      "Shallow fibrous bulbs"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pneumatophores are specialized aerial roots growing vertically upward out of anoxic mud to absorb oxygen directly from the atmosphere."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "By what regional name are sacred groves traditionally known in Meghalaya?",
+    "options": [
+      "Orans",
+      "Devarakadu",
+      "Law Kyntang",
+      "Kovil Kadu"
+    ],
+    "correctIndex": 2,
+    "explanation": "In Meghalaya, community-protected sacred forests are known as Law Kyntang or Law Lyngdoh, while Rajasthan uses Orans and Karnataka uses Devarakadu."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "What is the current IUCN Red List conservation status of the Great Indian Bustard?",
+    "options": [
+      "Critically Endangered",
+      "Near Threatened",
+      "Endangered",
+      "Vulnerable"
+    ],
+    "correctIndex": 0,
+    "explanation": "With fewer than 150 individuals remaining mainly in Rajasthan's Desert National Park, the Great Indian Bustard is listed as Critically Endangered."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which island archipelago in India is formed predominantly of coral atolls?",
+    "options": [
+      "Andaman Islands",
+      "Lakshadweep",
+      "Nicobar Islands",
+      "Diu Island"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lakshadweep consists of coral atolls built on submarine ridges, whereas Andaman and Nicobar mainly feature fringing and barrier reefs."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which transition zone between two diverse biological communities typically displays higher species richness due to the 'edge effect'?",
+    "options": [
+      "Ecotone",
+      "Biome",
+      "Ecotype",
+      "Benthos"
+    ],
+    "correctIndex": 0,
+    "explanation": "An ecotone—such as an estuary or marsh—blends species from adjacent ecosystems and often supports unique edge species."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which Indian biosphere reserve is the largest in terms of total geographical area?",
+    "options": [
+      "Gulf of Mannar",
+      "Sundarbans",
+      "Nanda Devi",
+      "Rann of Kutch"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Great Rann of Kutch Biosphere Reserve in Gujarat covers about 12,454 sq km, making it India's largest biosphere reserve by area."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which IUCN Red List category denotes a species that survives only in cultivation, captivity, or as a naturalized population outside its past range?",
+    "options": [
+      "Extinct",
+      "Critically Endangered",
+      "Extinct in the Wild",
+      "Data Deficient"
+    ],
+    "correctIndex": 2,
+    "explanation": "Extinct in the Wild (EW) applies when exhaustive surveys fail to record any individuals within the species' historical natural habitat."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which scheme was launched in the Union Budget 2023–24 to promote mangrove plantation along India's coastline and salt pan lands?",
+    "options": [
+      "MISHTI",
+      "Amrit Dharohar",
+      "CAMPA",
+      "Project Sagarmala"
+    ],
+    "correctIndex": 0,
+    "explanation": "MISHTI (Mangrove Initiative for Shoreline Habitats & Tangible Incomes) integrates MGNREGS and CAMPA funds for coastal mangrove restoration."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "What is the IUCN Red List status of the snow leopard after its 2017 reassessment?",
+    "options": [
+      "Endangered",
+      "Critically Endangered",
+      "Vulnerable",
+      "Near Threatened"
+    ],
+    "correctIndex": 2,
+    "explanation": "In 2017, IUCN reclassified the snow leopard from Endangered to Vulnerable, though it remains threatened by poaching and climate change."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which tiger reserve in Andhra Pradesh is India's largest tiger reserve by total area?",
+    "options": [
+      "Sundarbans",
+      "Simlipal",
+      "Manas",
+      "Nagarjunsagar-Srisailam"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nagarjunsagar-Srisailam Tiger Reserve spans over 3,700 sq km across the Nallamala hills in Andhra Pradesh, making it India's largest notified tiger reserve."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which endemic primate of the Western Ghats is closely associated with Silent Valley National Park in Kerala?",
+    "options": [
+      "Hoolock gibbon",
+      "Lion-tailed macaque",
+      "Golden langur",
+      "Capped langur"
+    ],
+    "correctIndex": 1,
+    "explanation": "The endangered lion-tailed macaque thrives in the undisturbed evergreen rainforests of Silent Valley National Park in Kerala."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which term describes a species selected to act as an ambassador or symbol to rally public support for a conservation campaign?",
+    "options": [
+      "Ruderal species",
+      "Invasive species",
+      "Flagship species",
+      "Sere species"
+    ],
+    "correctIndex": 2,
+    "explanation": "Flagship species—like the Royal Bengal Tiger or Giant Panda—are charismatic organisms used to attract funding and awareness for habitat protection."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which international programme monitors the illegal killing of elephants across designated sites in Asia and Africa?",
+    "options": [
+      "CITES-FLOW",
+      "SECURE",
+      "TRAFFIC-ELE",
+      "MIKE"
+    ],
+    "correctIndex": 3,
+    "explanation": "MIKE (Monitoring the Illegal Killing of Elephants) was established under CITES to track poaching trends and inform law-enforcement responses."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "In which year was India's Project Snow Leopard launched to strengthen high-altitude ecosystem conservation?",
+    "options": [
+      "2009",
+      "2005",
+      "2001",
+      "2014"
+    ],
+    "correctIndex": 0,
+    "explanation": "Project Snow Leopard was launched in 2009 to adopt an inclusive, landscape-level approach to conserving Himalayan biodiversity."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which botanical feature allows mangrove seeds to germinate while still attached to the parent tree?",
+    "options": [
+      "Parthenocarpy",
+      "Apomixis",
+      "Vivipary",
+      "Stratification"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vivipary gives mangrove propagules a survival advantage in salty, tidal mud by enabling rapid rooting once they drop from the parent plant."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Roughly what percentage of the world's recorded biodiversity is found in India despite occupying only about 2.4% of global land area?",
+    "options": [
+      "18–20%",
+      "1–2%",
+      "7–8%",
+      "25–30%"
+    ],
+    "correctIndex": 2,
+    "explanation": "India is one of the 17 megadiverse countries, hosting roughly 7–8% of all recorded plant and animal species on Earth."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which species was used as the flagship success story for restoring hard-ground swamps in Kanha National Park, Madhya Pradesh?",
+    "options": [
+      "Hog deer",
+      "Chinkara",
+      "Musk deer",
+      "Barasingha"
+    ],
+    "correctIndex": 3,
+    "explanation": "Targeted grassland management rescued the hard-ground barasingha (swamp deer) from near extinction in Kanha, making it the park's official mascot."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "medium",
+    "questionText": "Which protected area in Assam has the highest density of one-horned rhinoceroses in the world?",
+    "options": [
+      "Pobitora Wildlife Sanctuary",
+      "Orang National Park",
+      "Manas National Park",
+      "Laokhowa Wildlife Sanctuary"
+    ],
+    "correctIndex": 0,
+    "explanation": "Though compact at about 38.8 sq km, Pobitora Wildlife Sanctuary holds over 100 greater one-horned rhinos, the highest density globally."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which two legal categories of protected areas were added to India's Wildlife (Protection) Act, 1972 through its 2002 Amendment?",
+    "options": [
+      "Conservation Reserves and Community Reserves",
+      "Sacred Groves and Wetland Complexes",
+      "Botanical Gardens and Marine Parks",
+      "Biosphere Reserves and Eco-Sensitive Zones"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 2002 Amendment introduced Conservation Reserves (state-owned buffer areas) and Community Reserves (private/community lands) to expand participatory conservation."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "In Alexander von Humboldt's species-area relationship equation S = cA^z, what typical range does the slope value 'z' take for mainland regions?",
+    "options": [
+      "0.1 to 0.2",
+      "0.6 to 1.2",
+      "1.5 to 2.0",
+      "2.5 to 3.0"
+    ],
+    "correctIndex": 0,
+    "explanation": "For continental areas, z usually lies between 0.1 and 0.2; for large oceanic islands, steeper slopes of 0.6 to 1.2 are observed."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which ecogeographical rule states that endothermic animals in colder climates tend to have shorter ears, tails, and limbs to conserve heat?",
+    "options": [
+      "Allen's rule",
+      "Bergmann's rule",
+      "Gause's principle",
+      "Gloger's rule"
+    ],
+    "correctIndex": 0,
+    "explanation": "Allen's rule explains how reduced appendages lower surface-area-to-volume ratios in cold regions, whereas Bergmann's rule addresses overall body size."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which Indian mangrove wetland in Odisha is the second-largest mangrove ecosystem in India and hosts saltwater crocodiles?",
+    "options": [
+      "Bhitarkanika",
+      "Muthupet",
+      "Pichavaram",
+      "Vembanad"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bhitarkanika National Park along the Brahmani-Baitarani delta is India's second-largest mangrove forest and a prime saltwater crocodile breeding site."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which statutory body was established in 2006 under the Wildlife (Protection) Act to oversee Project Tiger?",
+    "options": [
+      "Central Zoo Authority",
+      "Wildlife Institute of India",
+      "Animal Welfare Board of India",
+      "National Tiger Conservation Authority"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 2006 Amendment gave statutory backing to the National Tiger Conservation Authority (NTCA) to strengthen tiger reserve governance."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "What does 'M-STrIPES', used extensively in India's tiger reserves, stand for?",
+    "options": [
+      "Multi-Sensor Tracking for Regional Indian Predator Ecology Survey",
+      "Mapping Software for Tiger Ranges and Indian Protected Ecosystems",
+      "Mobile Surveillance Tool for Reserves and Integrated Patrol Enforcement",
+      "Monitoring System for Tigers - Intensive Protection and Ecological Status"
+    ],
+    "correctIndex": 3,
+    "explanation": "M-STrIPES is a GPS-based mobile patrolling and ecological monitoring software developed by WII and NTCA to combat poaching and track wildlife."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which traditional name denotes community-protected sacred groves in Kerala?",
+    "options": [
+      "Sarna",
+      "Devrai",
+      "Kavu",
+      "Oran"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sacred groves are called Kavu in Kerala, Devrai in Maharashtra, Sarna in Jharkhand/Bihar, and Oran in Rajasthan."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which critically endangered mammal of Assam's tall wet grasslands is the world's smallest wild suid?",
+    "options": [
+      "Indian wild ass",
+      "Pygmy hog",
+      "Malabar civet",
+      "Nilgiri marten"
+    ],
+    "correctIndex": 1,
+    "explanation": "The pygmy hog (Porcula salvania), now mainly found in Manas National Park, is the smallest wild pig species and a key indicator of healthy tall grasslands."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which Indian national park in Arunachal Pradesh is uniquely home to four big cat species: tiger, leopard, snow leopard, and clouded leopard?",
+    "options": [
+      "Namdapha National Park",
+      "Kaziranga National Park",
+      "Manas National Park",
+      "Mouling National Park"
+    ],
+    "correctIndex": 0,
+    "explanation": "Namdapha National Park spans elevations from tropical lowlands to alpine peaks, allowing four big cat species to coexist within one reserve."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which coral reef zone structure separates it from the mainland coast by a deep, wide lagoon?",
+    "options": [
+      "Patch reef",
+      "Fringing reef",
+      "Atoll",
+      "Barrier reef"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike fringing reefs that hug the shoreline, barrier reefs such as the Great Barrier Reef are separated from the coast by a deep lagoon."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which IUCN framework complements the Red List by assessing a species' recovery progress and conservation impact?",
+    "options": [
+      "Green Status of Species",
+      "Blue Index of Habitats",
+      "Emerald Ecosystem Protocol",
+      "Amber Recovery Metric"
+    ],
+    "correctIndex": 0,
+    "explanation": "The IUCN Green Status of Species measures how close a species is to being fully ecologically functional across its range and credits conservation gains."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which biosphere reserve in India became a 'mixed' UNESCO World Heritage Site in 2016?",
+    "options": [
+      "Nanda Devi",
+      "Khangchendzonga",
+      "Great Nicobar",
+      "Pachmarhi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Khangchendzonga National Park in Sikkim is India's only mixed UNESCO World Heritage Site, recognized for both natural and cultural significance."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which country hosts the only surviving wild population of the Asiatic cheetah (Acinonyx jubatus venaticus)?",
+    "options": [
+      "Saudi Arabia",
+      "Oman",
+      "Kazakhstan",
+      "Iran"
+    ],
+    "correctIndex": 3,
+    "explanation": "The critically endangered Asiatic cheetah persists in tiny numbers only in arid regions of central Iran, which is why India sourced African cheetahs."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which river sanctuary spanning Madhya Pradesh, Rajasthan, and Uttar Pradesh is the primary stronghold of the critically endangered gharial?",
+    "options": [
+      "Coringa Wildlife Sanctuary",
+      "Vikramshila Gangetic Dolphin Sanctuary",
+      "National Chambal Sanctuary",
+      "Gahirmatha Marine Sanctuary"
+    ],
+    "correctIndex": 2,
+    "explanation": "The National Chambal Sanctuary protects pristine sandy riverbanks essential for gharial nesting and hosts the majority of its wild population."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which invasive South American weed, originally introduced as an ornamental hedge in British India, severely degrades dry deciduous forest understories?",
+    "options": [
+      "Prosopis juliflora",
+      "Lantana camara",
+      "Eichhornia crassipes",
+      "Mikania micrantha"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lantana camara forms dense thickets that outcompete native grasses, reduce herbivore forage, and alter forest fire regimes."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which Indian plant patent case famously overturned a US patent on antifungal properties in 2005 after India proved traditional knowledge?",
+    "options": [
+      "Neem case",
+      "Turmeric wound-healing case",
+      "Basmati rice case",
+      "Ashwagandha case"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 2005, the European Patent Office revoked a neem-based fungicide patent following a biopiracy challenge demonstrating centuries-old Indian prior art."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "What is the key ecological distinction between a 'core zone' and a 'buffer zone' in a UNESCO Biosphere Reserve?",
+    "options": [
+      "Core allows limited grazing; buffer bans all human presence",
+      "Core is strictly protected with minimal disturbance; buffer allows research, education, and limited sustainable use",
+      "Core permits commercial forestry; buffer permits research only",
+      "Core is reserved for tourism; buffer is used for mining"
+    ],
+    "correctIndex": 1,
+    "explanation": "UNESCO Biosphere Reserves follow a three-zone model: strictly protected core, managed buffer for low-impact activities, and transition zone for sustainable development."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which term describes a species whose conservation automatically protects numerous other co-occurring species requiring the same large habitat?",
+    "options": [
+      "Umbrella species",
+      "Edge species",
+      "Pioneer species",
+      "Invasive species"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because umbrella species like tigers or elephants need vast territories, conserving their habitat indirectly shields thousands of smaller organisms."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which global biodiversity hotspot includes India's Nicobar Islands, distinct from the Andaman Islands which fall under the Indo-Burma hotspot?",
+    "options": [
+      "Himalaya",
+      "Western Ghats",
+      "Wallace's Line",
+      "Sundalands"
+    ],
+    "correctIndex": 3,
+    "explanation": "Biogeographically, the Nicobar group belongs to the Sundalands hotspot across the Ten Degree Channel, while the Andaman Islands form part of Indo-Burma."
+  },
+  {
+    "topicId": "env-biodiversity",
+    "difficulty": "hard",
+    "questionText": "Which species is listed in Schedule I of India's Wildlife (Protection) Act despite having an IUCN status of 'Least Concern'?",
+    "options": [
+      "Blackbuck",
+      "Rhesus macaque",
+      "Wild boar",
+      "Nilgai"
+    ],
+    "correctIndex": 0,
+    "explanation": "The blackbuck (Antilope cervicapra) is globally Least Concern due to stable populations in India, yet enjoys India's highest legal protection under Schedule I."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "Which gas contributes the largest share to human-caused global warming?",
+    "options": [
+      "Nitrous oxide",
+      "Carbon dioxide",
+      "Sulphur hexafluoride",
+      "Helium"
+    ],
+    "correctIndex": 1,
+    "explanation": "Carbon dioxide (CO2) from fossil fuel combustion and deforestation accounts for the largest share of anthropogenic radiative forcing."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "Which layer of the atmosphere contains the beneficial ozone layer that blocks harmful UV-B radiation?",
+    "options": [
+      "Troposphere",
+      "Thermosphere",
+      "Mesosphere",
+      "Stratosphere"
+    ],
+    "correctIndex": 3,
+    "explanation": "Roughly 90% of atmospheric ozone resides in the stratosphere between 15 and 35 km altitude, shielding life from ultraviolet-B rays."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "What unit is used to measure the total column thickness of ozone in the atmosphere?",
+    "options": [
+      "Decibel",
+      "Dobson Unit",
+      "Becquerel",
+      "Sievert"
+    ],
+    "correctIndex": 1,
+    "explanation": "One Dobson Unit (DU) corresponds to a layer of pure ozone 0.01 mm thick at standard temperature and pressure; levels below 220 DU signify an ozone hole."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "On which date is the International Day for the Preservation of the Ozone Layer (World Ozone Day) observed?",
+    "options": [
+      "June 5",
+      "April 22",
+      "February 2",
+      "September 16"
+    ],
+    "correctIndex": 3,
+    "explanation": "September 16 marks the anniversary of the signing of the Montreal Protocol in 1987 to phase out ozone-depleting substances."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "In which year was the Paris Agreement on climate change adopted?",
+    "options": [
+      "1997",
+      "2015",
+      "2009",
+      "2021"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Paris Agreement was adopted by 196 parties at COP21 in December 2015 and entered into force in November 2016."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "By what target year has India pledged to achieve net-zero greenhouse gas emissions under its Panchamrit commitments?",
+    "options": [
+      "2050",
+      "2080",
+      "2060",
+      "2070"
+    ],
+    "correctIndex": 3,
+    "explanation": "At COP26 in Glasgow (2021), India announced a five-point Panchamrit pledge including reaching net-zero emissions by 2070."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "Which international treaty of 1971 promotes the conservation and wise use of wetlands?",
+    "options": [
+      "Basel Convention",
+      "Ramsar Convention",
+      "Bonn Convention",
+      "Minamata Convention"
+    ],
+    "correctIndex": 1,
+    "explanation": "Signed in Ramsar, Iran, in 1971, the Ramsar Convention protects Wetlands of International Importance; World Wetlands Day is observed on February 2."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "Where is the headquarters of the United Nations Environment Programme (UNEP) located?",
+    "options": [
+      "Geneva, Switzerland",
+      "Nairobi, Kenya",
+      "Bonn, Germany",
+      "Vienna, Austria"
+    ],
+    "correctIndex": 1,
+    "explanation": "Created after the 1972 Stockholm Conference, UNEP is headquartered in Nairobi, Kenya, making it the first UN agency based in the Global South."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "Which landmark Indian law was enacted in 1972 to protect wild animals, birds, and plants?",
+    "options": [
+      "Air Act",
+      "Forest (Conservation) Act",
+      "Wildlife (Protection) Act",
+      "Biological Diversity Act"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Wildlife (Protection) Act, 1972 created a framework of protected areas and schedules safeguarding India's wild flora and fauna."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "In which year was the Water (Prevention and Control of Pollution) Act enacted in India?",
+    "options": [
+      "1972",
+      "1974",
+      "1980",
+      "1986"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Water Act, 1974 was India's first major pollution-control statute and led to the establishment of the Central and State Pollution Control Boards."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "Which Indian city hosts the headquarters of the International Solar Alliance (ISA)?",
+    "options": [
+      "New Delhi",
+      "Gandhinagar",
+      "Gurugram",
+      "Bengaluru"
+    ],
+    "correctIndex": 2,
+    "explanation": "Co-launched by India and France at COP21 in Paris (2015), the International Solar Alliance has its secretariat in Gurugram, Haryana."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "What is the primary goal of the Paris Agreement regarding the rise in global average temperature above pre-industrial levels?",
+    "options": [
+      "Keep it below 4 °C",
+      "Limit it to 3 °C",
+      "Hold well below 2 °C and pursue efforts to limit it to 1.5 °C",
+      "Keep it strictly at 0.5 °C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Parties commit to nationally determined contributions (NDCs) to hold warming well below 2 °C and strive to cap it at 1.5 °C."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "Which greenhouse gas is the most abundant naturally occurring heat-trapping gas in Earth's atmosphere?",
+    "options": [
+      "Methane",
+      "Carbon dioxide",
+      "Water vapour",
+      "Ozone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Water vapour naturally accounts for the largest share of Earth's greenhouse effect, amplifying warming triggered by long-lived gases like CO2."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "Which Indian statutory body handles civil cases specifically relating to environmental protection and forest conservation?",
+    "options": [
+      "Central Vigilance Commission",
+      "Central Water Commission",
+      "National Biodiversity Authority",
+      "National Green Tribunal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Established under the NGT Act, 2010, the National Green Tribunal provides speedy environmental justice with a target disposal period of six months."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "Which international agreement specifically regulates the international trade in endangered wild plants and animals?",
+    "options": [
+      "Stockholm Convention",
+      "CITES",
+      "Rotterdam Convention",
+      "Vienna Convention"
+    ],
+    "correctIndex": 1,
+    "explanation": "CITES (1973, Washington Convention) categorizes species under Appendices I, II, and III to prevent commercial trade from threatening survival."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "Which report, published in 1987 by the Brundtland Commission, popularized the modern definition of sustainable development?",
+    "options": [
+      "Silent Spring",
+      "Limits to Growth",
+      "Our Common Future",
+      "Agenda 21"
+    ],
+    "correctIndex": 2,
+    "explanation": "Our Common Future defined sustainable development as meeting present needs without compromising future generations' ability to meet their own."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "In which year was India's Forest (Conservation) Act enacted to restrict diversion of forest land for non-forest use?",
+    "options": [
+      "1992",
+      "1974",
+      "1986",
+      "1980"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Forest (Conservation) Act, 1980 required prior central government approval before converting forest land to non-forestry purposes."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "Which natural surface has the highest albedo, reflecting most incoming solar radiation back into space?",
+    "options": [
+      "Fresh snow",
+      "Open ocean water",
+      "Tropical rainforest",
+      "Dark asphalt"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fresh snow reflects 80–90% of sunlight (albedo 0.8–0.9); melting snow exposes darker surfaces, creating a positive warming feedback loop."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "What does the acronym UNFCCC stand for?",
+    "options": [
+      "United Nations Fund for Climate Control",
+      "Universal Network for Climate Conservation",
+      "United Nations Framework Convention on Climate Change",
+      "United Nations Forum on Carbon Commitments"
+    ],
+    "correctIndex": 2,
+    "explanation": "Adopted at the 1992 Rio Earth Summit, the UNFCCC provides the overarching treaty framework for annual COP climate negotiations."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "Which gas emitted by ruminant livestock digestion and flooded rice paddies is a potent short-lived greenhouse gas?",
+    "options": [
+      "Argon",
+      "Methane",
+      "Sulphur dioxide",
+      "Carbon monoxide"
+    ],
+    "correctIndex": 1,
+    "explanation": "Methane (CH4) has an atmospheric lifetime of roughly 12 years but traps far more heat per molecule than CO2 over a 20- or 100-year horizon."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "Which international treaty adopted in 2013 targets global reductions in mercury emissions and releases?",
+    "options": [
+      "Ramsar Convention",
+      "Basel Convention",
+      "Kyoto Protocol",
+      "Minamata Convention"
+    ],
+    "correctIndex": 3,
+    "explanation": "Named after Minamata City in Japan, the Minamata Convention on Mercury entered into force in 2017 to protect health and ecosystems from mercury."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "easy",
+    "questionText": "In which year was India's Air (Prevention and Control of Pollution) Act originally passed?",
+    "options": [
+      "1974",
+      "1988",
+      "1981",
+      "1995"
+    ],
+    "correctIndex": 2,
+    "explanation": "Enacted in 1981 to implement decisions from the 1972 Stockholm Conference, the Air Act was later amended in 1987 to include noise pollution."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "What is the primary goal of the 2016 Kigali Amendment to the Montreal Protocol?",
+    "options": [
+      "Ban all carbon dioxide emissions from aviation",
+      "Phase down the production and use of hydrofluorocarbons (HFCs)",
+      "Eliminate lead in automotive gasoline",
+      "Restrict transboundary shipment of plastic waste"
+    ],
+    "correctIndex": 1,
+    "explanation": "Although HFCs do not deplete the ozone layer, they are potent greenhouse gases with high Global Warming Potential; Kigali phases them down."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which three 'Rio Conventions' emerged from the 1992 UN Conference on Environment and Development (Earth Summit)?",
+    "options": [
+      "Ramsar, CITES, and CMS",
+      "Basel, Rotterdam, and Stockholm",
+      "Vienna, Montreal, and Kigali",
+      "UNFCCC, CBD, and UNCCD"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 1992 Rio Earth Summit birthed UNFCCC (climate), CBD (biodiversity), and UNCCD (combatting desertification)."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which synthetic greenhouse gas used in electrical switchgear has the highest Global Warming Potential (GWP) among IPCC-tracked gases?",
+    "options": [
+      "Carbon dioxide (CO2)",
+      "Sulphur hexafluoride (SF6)",
+      "Methane (CH4)",
+      "Nitrous oxide (N2O)"
+    ],
+    "correctIndex": 1,
+    "explanation": "SF6 has a 100-year GWP exceeding 23,500 times that of CO2 and persists in the atmosphere for thousands of years."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "One tradable carbon credit or offset typically represents the reduction or removal of how much greenhouse gas?",
+    "options": [
+      "1 metric tonne of CO2 equivalent",
+      "1 kilogram of CO2",
+      "100 kilograms of methane",
+      "10 metric tonnes of CO2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard global carbon markets denominate one credit as 1 metric tonne of carbon dioxide equivalent (tCO2e) avoided or sequestered."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which Article of the Constitution of India directs the State to protect and improve the environment and safeguard forests and wildlife?",
+    "options": [
+      "Article 40",
+      "Article 44",
+      "Article 50",
+      "Article 48A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Added by the 42nd Constitutional Amendment Act of 1976, Article 48A (DPSP) mandates state protection of the environment, forests, and wildlife."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which Fundamental Duty obliges every Indian citizen to protect and improve the natural environment including forests, lakes, rivers, and wildlife?",
+    "options": [
+      "Article 51A(a)",
+      "Article 51A(c)",
+      "Article 51A(g)",
+      "Article 51A(e)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 51A(g) was inserted by the 42nd Amendment Act of 1976, pairing citizens' environmental duty with the State's mandate under Article 48A."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "At which UN Climate Change Conference (COP) was the creation of a 'Loss and Damage Fund' first formally agreed upon?",
+    "options": [
+      "COP21 Paris",
+      "COP27 Sharm el-Sheikh",
+      "COP24 Katowice",
+      "COP26 Glasgow"
+    ],
+    "correctIndex": 1,
+    "explanation": "COP27 (2022) in Egypt agreed to establish a Loss and Damage Fund for climate-vulnerable nations; COP28 in Dubai operationalized it."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which protocol under the Convention on Biological Diversity governs the safe transfer, handling, and use of Living Modified Organisms (LMOs)?",
+    "options": [
+      "Nagoya Protocol",
+      "Cartagena Protocol",
+      "Kyoto Protocol",
+      "Bonn Convention"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adopted in 2000, the Cartagena Protocol on Biosafety regulates transboundary movement of genetically modified organisms to protect biodiversity."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "What is the primary focus of the Nagoya Protocol (2010)?",
+    "options": [
+      "Fair and equitable sharing of benefits from genetic resources",
+      "Reduction of black carbon emissions",
+      "Control of hazardous waste exports",
+      "Phase-out of mercury in gold mining"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Nagoya Protocol on Access and Benefit Sharing (ABS) ensures countries and Indigenous communities receive fair benefits from genetic resources."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "What does the term 'blue carbon' specifically refer to?",
+    "options": [
+      "Carbon captured and stored by coastal and marine ecosystems",
+      "Soot deposited on polar glaciers",
+      "Carbon stored in coal and petroleum reserves",
+      "Carbon released by deep-sea hydrothermal vents"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mangroves, tidal marshes, and seagrass meadows sequester blue carbon at rates per unit area far exceeding those of terrestrial forests."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which international treaty controls the transboundary movements of hazardous wastes and their disposal?",
+    "options": [
+      "Aarhus Convention",
+      "Stockholm Convention",
+      "Rotterdam Convention",
+      "Basel Convention"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adopted in 1989, the Basel Convention prevents wealthy nations from dumping hazardous and electronic wastes in developing countries."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which treaty targets the elimination or restriction of Persistent Organic Pollutants (POPs), originally known as the 'Dirty Dozen'?",
+    "options": [
+      "Minamata Convention",
+      "Stockholm Convention",
+      "Bonn Convention",
+      "Vienna Convention"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Stockholm Convention (2001, effective 2004) addresses toxic, long-lasting chemicals such as DDT, PCBs, and dioxins that bioaccumulate."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "In which year was India's Biological Diversity Act enacted, establishing a three-tier institutional structure?",
+    "options": [
+      "1992",
+      "2002",
+      "1998",
+      "2010"
+    ],
+    "correctIndex": 1,
+    "explanation": "India's Biological Diversity Act, 2002 created the National Biodiversity Authority (Chennai), State Biodiversity Boards, and local Biodiversity Management Committees."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Under India's Panchamrit targets announced at COP26, how much non-fossil energy capacity does India aim to reach by 2030?",
+    "options": [
+      "175 GW",
+      "300 GW",
+      "500 GW",
+      "400 GW"
+    ],
+    "correctIndex": 2,
+    "explanation": "India committed to 500 GW of non-fossil electricity capacity and meeting 50% of its energy requirements from renewables by 2030."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which iconic climate graph plots continuous atmospheric CO2 measurements taken at the Mauna Loa Observatory in Hawaii since 1958?",
+    "options": [
+      "Kuznets Curve",
+      "Keeling Curve",
+      "Lorenz Curve",
+      "Oxygen Sag Curve"
+    ],
+    "correctIndex": 1,
+    "explanation": "Started by Charles David Keeling, the Keeling Curve reveals both seasonal vegetation cycles and the steady upward climb of atmospheric CO2."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "What is 'ocean acidification' primarily caused by?",
+    "options": [
+      "Discharge of industrial sulphuric acid directly into oceans",
+      "Dissolution of excess atmospheric CO2 forming carbonic acid in seawater",
+      "Thermal expansion raising salt concentration",
+      "Breakdown of plastic bottles releasing hydrochloric acid"
+    ],
+    "correctIndex": 1,
+    "explanation": "Oceans absorb about a quarter of human CO2 emissions; resulting carbonic acid lowers pH and reduces carbonate ions needed by corals and shellfish."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "How many National Missions comprise India's National Action Plan on Climate Change (NAPCC), launched in 2008?",
+    "options": [
+      "Five",
+      "Eight",
+      "Six",
+      "Twelve"
+    ],
+    "correctIndex": 1,
+    "explanation": "NAPCC comprises eight missions covering solar, energy efficiency, sustainable habitat, water, Himalayan ecosystems, Green India, agriculture, and strategic knowledge."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "What is the headline '30 by 30' goal of the Kunming-Montreal Global Biodiversity Framework adopted in 2022?",
+    "options": [
+      "Conserve at least 30% of Earth's land and 30% of oceans by 2030",
+      "Plant 30 billion trees across 30 nations",
+      "Double wildlife tourism by 30% in 30 parks",
+      "Cut carbon emissions by 30% using 30 technologies"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adopted at CBD COP15 in December 2022, the Kunming-Montreal framework replaced the Aichi Targets with a landmark 30 by 30 conservation pledge."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which global treaty of 1979 focuses specifically on conserving migratory species of wild animals across national borders?",
+    "options": [
+      "Basel Convention",
+      "Ramsar Convention",
+      "Bonn Convention (CMS)",
+      "Kyoto Protocol"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Convention on the Conservation of Migratory Species (CMS), signed in Bonn, Germany, coordinates protection for avian, marine, and terrestrial migrants."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which two Indian laws are famously excluded from the jurisdiction of the National Green Tribunal (NGT)?",
+    "options": [
+      "Water Act and Air Act",
+      "EPA 1986 and Biodiversity Act 2002",
+      "Wildlife (Protection) Act 1972 and Indian Forest Act 1927",
+      "Forest Conservation Act 1980 and Public Liability Insurance Act 1991"
+    ],
+    "correctIndex": 2,
+    "explanation": "NGT's Schedule I covers seven environmental laws but excludes the Wildlife (Protection) Act, 1972 and the Indian Forest Act, 1927."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Under India's Compensatory Afforestation Fund Act (CAMPA) of 2016, what percentage of funds goes to the State Compensatory Afforestation Fund?",
+    "options": [
+      "90%",
+      "75%",
+      "50%",
+      "100%"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Act distributes compensatory afforestation monies in a 90:10 ratio, allocating 90% to the State Funds and 10% to the National Fund."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which principle enshrined in the UNFCCC states that all nations must act on climate change, but developed nations bear greater historical responsibility?",
+    "options": [
+      "Precautionary Principle",
+      "Polluter Pays Principle",
+      "Common But Differentiated Responsibilities (CBDR)",
+      "Subsidiarity Principle"
+    ],
+    "correctIndex": 2,
+    "explanation": "CBDR-RC acknowledges differing historical emissions and economic capabilities between Annex I developed nations and developing countries."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which mechanism under the 1997 Kyoto Protocol allowed developed countries to earn emission-reduction credits by funding clean projects in developing countries?",
+    "options": [
+      "Clean Development Mechanism (CDM)",
+      "Loss and Damage Facility",
+      "Green Climate Fund",
+      "Carbon Border Adjustment Mechanism"
+    ],
+    "correctIndex": 0,
+    "explanation": "CDM was one of Kyoto's three flexible market mechanisms—alongside Joint Implementation and Emissions Trading—generating Certified Emission Reductions (CERs)."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which international panel, established in 1988 by WMO and UNEP, assesses the scientific basis of climate change?",
+    "options": [
+      "IPCC",
+      "IUCN",
+      "WWF",
+      "GEF"
+    ],
+    "correctIndex": 0,
+    "explanation": "Headquartered in Geneva, the Intergovernmental Panel on Climate Change (IPCC) does not conduct original research but synthesizes peer-reviewed climate science."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "medium",
+    "questionText": "Which industrial disaster served as the key trigger for enacting India's Environment (Protection) Act, 1986?",
+    "options": [
+      "Chernobyl nuclear disaster",
+      "Minamata mercury crisis",
+      "Bhopal Gas Tragedy of 1984",
+      "London Great Smog"
+    ],
+    "correctIndex": 2,
+    "explanation": "Enacted as an umbrella law in the wake of the 1984 Bhopal Gas Tragedy, the EPA 1986 empowers the Centre to regulate all forms of pollution."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "Under which Constitutional Article was India's Environment (Protection) Act, 1986 enacted to implement international conference decisions?",
+    "options": [
+      "Article 253",
+      "Article 252",
+      "Article 263",
+      "Article 249"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 253 empowers Parliament to enact laws nationwide to give effect to international agreements, such as the 1972 Stockholm Conference."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "Which global treaty establishes a 'Prior Informed Consent' (PIC) procedure for international trade in certain hazardous chemicals and pesticides?",
+    "options": [
+      "Rotterdam Convention",
+      "Basel Convention",
+      "Stockholm Convention",
+      "Minamata Convention"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adopted in 1998, the Rotterdam Convention helps importing nations make informed decisions before accepting shipments of restricted chemicals."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "At COP28 in Dubai (2023), what milestone outcome occurred under the Paris Agreement's five-year review cycle?",
+    "options": [
+      "Elimination of all coal plants by 2025",
+      "Conclusion of the first Global Stocktake calling for transitioning away from fossil fuels",
+      "Abolition of Article 6 carbon markets",
+      "Withdrawal of developing countries from NDC reporting"
+    ],
+    "correctIndex": 1,
+    "explanation": "The first Global Stocktake acknowledged nations are off track for 1.5 °C and called for transitioning away from fossil fuels in energy systems."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "What was the headline climate finance target (NCQG) agreed at COP29 in Baku (2024) for developed countries to mobilize annually for developing nations by 2035?",
+    "options": [
+      "$300 billion per year",
+      "$200 billion per year",
+      "$100 billion per year",
+      "$1 trillion per year"
+    ],
+    "correctIndex": 0,
+    "explanation": "COP29 set a New Collective Quantified Goal (NCQG) of at least $300 billion annually by 2035 from developed countries, within a broader $1.3 trillion call."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "Which Article of the Paris Agreement establishes rules for voluntary international cooperation through carbon markets and ITMOs?",
+    "options": [
+      "Article 2",
+      "Article 6",
+      "Article 9",
+      "Article 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 6 enables bilateral/multilateral transfers of Internationally Transferred Mitigation Outcomes (ITMOs) while preventing double counting."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "Which two Indian Ramsar sites are currently listed on the Montreux Record of wetlands facing ecological change?",
+    "options": [
+      "Vembanad Lake and Harike Wetland",
+      "Chilika Lake and Kolleru Lake",
+      "Sambhar Lake and Wular Lake",
+      "Keoladeo National Park and Loktak Lake"
+    ],
+    "correctIndex": 3,
+    "explanation": "Keoladeo National Park (Rajasthan) and Loktak Lake (Manipur) remain on the Montreux Record; Chilika Lake was removed in 2002."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "In stratospheric ozone depletion, what crucial catalytic role do Polar Stratospheric Clouds (PSCs) play during the Antarctic winter?",
+    "options": [
+      "They permanently absorb UV-C rays replacing ozone",
+      "They trap CO2 and release pure oxygen",
+      "Their ice crystal surfaces convert inactive chlorine reservoirs into reactive radicals",
+      "They block methane from rising into the stratosphere"
+    ],
+    "correctIndex": 2,
+    "explanation": "PSC surfaces facilitate heterogeneous chemical reactions that release active chlorine radicals when spring sunlight returns, triggering rapid ozone loss."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "What is the correct sequential order of the four statutory stages under India's Environmental Impact Assessment (EIA) Notification, 2006?",
+    "options": [
+      "Scoping -> Appraisal -> Screening -> Public Consultation",
+      "Public Consultation -> Screening -> Scoping -> Appraisal",
+      "Screening -> Scoping -> Public Consultation -> Appraisal",
+      "Appraisal -> Scoping -> Public Consultation -> Screening"
+    ],
+    "correctIndex": 2,
+    "explanation": "EIA 2006 evaluates Category B projects starting with Screening, followed by Scoping (Terms of Reference), Public Consultation, and expert Appraisal."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "Under India's EIA Notification, 2006, which authority grants environmental clearance to Category A projects?",
+    "options": [
+      "State Environment Impact Assessment Authority (SEIAA)",
+      "District Collector Committee",
+      "State Pollution Control Board",
+      "Ministry of Environment, Forest and Climate Change (MoEFCC)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Category A projects are appraised by the Central Expert Appraisal Committee and cleared by MoEFCC, while Category B goes to state-level SEIAAs."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "What key change did the Wild Life (Protection) Amendment Act, 2022 make to the number of Schedules in the 1972 Act?",
+    "options": [
+      "Merged all animal and plant lists into a single schedule",
+      "Expanded them from four schedules to eight",
+      "Rationalized them from six schedules down to four",
+      "Abolished all schedules in favour of state lists"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 2022 Amendment reduced the Act's schedules from six to four and inserted a dedicated schedule implementing CITES obligations."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "Which EU trade policy mechanism puts a carbon price on imports of steel, cement, aluminium, and fertilizers to prevent 'carbon leakage'?",
+    "options": [
+      "Emissions Trading Directive",
+      "Carbon Border Adjustment Mechanism (CBAM)",
+      "Green Taxonomy Act",
+      "REPowerEU Tariff"
+    ],
+    "correctIndex": 1,
+    "explanation": "CBAM levels the playing field between EU producers facing carbon costs and imports from jurisdictions without equivalent carbon pricing."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "Which body prepares the local People's Biodiversity Register (PBR) under India's Biological Diversity Act, 2002?",
+    "options": [
+      "National Biodiversity Authority",
+      "Forest Survey of India",
+      "Biodiversity Management Committee (BMC)",
+      "Zoological Survey of India"
+    ],
+    "correctIndex": 2,
+    "explanation": "Local-body BMCs compile PBRs documenting biological resources and associated traditional knowledge to guard against biopiracy and support benefit sharing."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "Which amendment to India's Energy Conservation Act in 2022 empowered the central government to launch the Carbon Credit Trading Scheme (CCTS)?",
+    "options": [
+      "Environment Protection Amendment Act",
+      "Air Act Amendment",
+      "Energy Conservation (Amendment) Act, 2022",
+      "Electricity Tariff Amendment"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 2022 amendment enabled a domestic carbon market framework administered with technical support from the Bureau of Energy Efficiency (BEE)."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "What distinguishes 'black carbon' (soot) from CO2 in climate dynamics?",
+    "options": [
+      "It remains inert in the stratosphere for over 500 years",
+      "It warms the atmosphere by directly absorbing sunlight and lowers snow albedo, with a lifetime of only days to weeks",
+      "It cools Earth's surface by destroying clouds",
+      "It is emitted exclusively by volcanic eruptions"
+    ],
+    "correctIndex": 1,
+    "explanation": "Black carbon is a short-lived climate pollutant produced by incomplete combustion; reducing it delivers rapid climate and air-quality co-benefits."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "Where is the Secretariat of the Green Climate Fund (GCF), established at COP16 in Cancun (2010), located?",
+    "options": [
+      "Nairobi, Kenya",
+      "Washington, D.C., USA",
+      "Bonn, Germany",
+      "Songdo (Incheon), South Korea"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Green Climate Fund operates as an operating entity of the UNFCCC financial mechanism and is headquartered in Songdo, South Korea."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "What was the target year and updated headline PM reduction goal of India's National Clean Air Programme (NCAP)?",
+    "options": [
+      "10% reduction by 2025 (base 2015)",
+      "20% reduction by 2030 (base 2020)",
+      "75% reduction by 2028 (base 2019)",
+      "Up to 40% reduction in PM concentrations by 2026 (base 2017–18)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Launched in 2019 across non-attainment cities, NCAP's original 20–30% target by 2024 was revised upward to up to 40% reduction by 2026."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "Which global coalition launched at the 2023 G20 Summit in New Delhi accelerates sustainable biofuels adoption?",
+    "options": [
+      "International Solar Alliance",
+      "Coalition for Disaster Resilient Infrastructure",
+      "Global Biofuel Alliance",
+      "Global Methane Pledge"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spearheaded by India, Brazil, and the United States, the Global Biofuel Alliance promotes global biofuel standards and market expansion."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "Under India's Forest Rights Act, 2006, which local democratic body has the statutory authority to initiate claims for Individual and Community Forest Rights?",
+    "options": [
+      "Divisional Forest Officer",
+      "Zila Parishad",
+      "Gram Sabha",
+      "State Cabinet"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Gram Sabha verifies and passes resolutions determining forest-dwelling rights, strengthening grassroots forest governance."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "What does the phrase 'Land Degradation Neutrality' (LDN) aim to achieve under the UN Convention to Combat Desertification (UNCCD)?",
+    "options": [
+      "Convert all deserts into irrigated farmland",
+      "Ban all urban construction globally",
+      "Balance any land degradation with equivalent restoration so healthy land resources remain stable or increase",
+      "Restrict agricultural land use strictly to polar latitudes"
+    ],
+    "correctIndex": 2,
+    "explanation": "LDN, embedded in SDG Target 15.3, encourages avoiding, reducing, and reversing land degradation by 2030."
+  },
+  {
+    "topicId": "env-climate-acts",
+    "difficulty": "hard",
+    "questionText": "What is the maximum time limit within which an aggrieved party can appeal an order of the National Green Tribunal (NGT) to the Supreme Court of India?",
+    "options": [
+      "30 days",
+      "60 days",
+      "90 days",
+      "180 days"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Section 22 of the NGT Act, 2010, appeals against tribunal awards lie directly with the Supreme Court within 90 days."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Itai-Itai disease, characterized by severe bone pain and softening, is caused by chronic poisoning from which metal?",
+    "options": [
+      "Mercury",
+      "Cadmium",
+      "Arsenic",
+      "Lead"
+    ],
+    "correctIndex": 1,
+    "explanation": "First reported in Toyama Prefecture, Japan, Itai-Itai disease resulted from cadmium-contaminated rice and river water from mining runoff."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Blue Baby Syndrome (methemoglobinemia) in infants is linked to high levels of which contaminant in drinking water?",
+    "options": [
+      "Sulphates",
+      "Fluorides",
+      "Chlorides",
+      "Nitrates"
+    ],
+    "correctIndex": 3,
+    "explanation": "Excess nitrates from agricultural fertilizer runoff convert to nitrites in infants' bodies, impairing haemoglobin's ability to carry oxygen."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Which of the following is NOT one of the eight pollutants monitored under India's National Air Quality Index (AQI)?",
+    "options": [
+      "PM2.5",
+      "Lead (Pb)",
+      "Ammonia (NH3)",
+      "Carbon dioxide (CO2)"
+    ],
+    "correctIndex": 3,
+    "explanation": "India's AQI tracks PM10, PM2.5, NO2, SO2, CO, O3, NH3, and Pb—but excludes CO2, which is a greenhouse gas rather than a criteria air pollutant."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Below which pH value is rainfall scientifically classified as 'acid rain'?",
+    "options": [
+      "5.6",
+      "6.5",
+      "7.0",
+      "4.0"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unpolluted rainwater is slightly acidic (~5.6 pH) from dissolved atmospheric CO2; rainfall below 5.6 indicates added sulphuric or nitric acid."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Which two primary gaseous pollutants combine with atmospheric moisture to form the major acids in acid rain?",
+    "options": [
+      "SO2 and NOx",
+      "O3 and CFCs",
+      "NH3 and CO2",
+      "CO and CH4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sulphur dioxide and nitrogen oxides oxidize in the atmosphere into sulphuric acid (H2SO4) and nitric acid (HNO3)."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Which heavy metalloid causes Blackfoot disease and skin hyperkeratosis through contaminated groundwater?",
+    "options": [
+      "Copper",
+      "Chromium",
+      "Zinc",
+      "Arsenic"
+    ],
+    "correctIndex": 3,
+    "explanation": "Long-term ingestion of arsenic-laced groundwater causes severe peripheral vascular damage (Blackfoot disease), common in parts of the Ganga-Brahmaputra basin."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Which size fraction of airborne particulate matter is fine enough to penetrate deep into lung alveoli and enter the bloodstream?",
+    "options": [
+      "PM100",
+      "PM10",
+      "PM50",
+      "PM2.5"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fine particles with aerodynamic diameter of 2.5 micrometres or less (PM2.5) bypass upper-airway defenses and pose severe cardiovascular risks."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "What is the progressive increase in the concentration of a persistent toxic substance at successively higher trophic levels of a food chain called?",
+    "options": [
+      "Eutrophication",
+      "Bioremediation",
+      "Bioleaching",
+      "Biomagnification"
+    ],
+    "correctIndex": 3,
+    "explanation": "Biomagnification concentrates non-biodegradable, fat-soluble toxins such as DDT and methylmercury in apex predators like raptors and large fish."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Excessive fluoride concentration in drinking water causes which chronic health condition?",
+    "options": [
+      "Silicosis",
+      "Asbestosis",
+      "Skeletal and dental fluorosis",
+      "Byssinosis"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fluoride levels above 1.5 mg/L mottles tooth enamel and causes brittle, painful bone deformities known as skeletal fluorosis."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Which toxic gas binds to haemoglobin with over 200 times greater affinity than oxygen, causing suffocation?",
+    "options": [
+      "Nitrogen",
+      "Carbon dioxide",
+      "Carbon monoxide",
+      "Hydrogen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Incomplete combustion emits carbon monoxide (CO), which forms carboxyhemoglobin and sharply reduces oxygen delivery to tissues."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Which standard colour-coded bin is used in Indian hospitals to dispose of contaminated recyclable plastic wastes like IV tubes and catheters?",
+    "options": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "White"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under India's Biomedical Waste Management Rules, red bins collect contaminated recyclable plastics, while yellow is for anatomical and soiled waste."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "What is the approximate permissible daytime noise limit in a designated 'Silence Zone' (near hospitals and schools) in India?",
+    "options": [
+      "50 dB",
+      "65 dB",
+      "75 dB",
+      "30 dB"
+    ],
+    "correctIndex": 0,
+    "explanation": "Noise Pollution Rules, 2000 cap Silence Zones at 50 dB during daytime (6 am–10 pm) and 40 dB at night."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Which radioactive indoor air pollutant seeps naturally from underlying soil and rocks into poorly ventilated basements?",
+    "options": [
+      "Radon",
+      "Neon",
+      "Ozone",
+      "Krypton"
+    ],
+    "correctIndex": 0,
+    "explanation": "Radon gas is a decay product of uranium in soil and bedrock and represents the second-leading cause of lung cancer after smoking."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Which air-pollution control device uses electrostatic charges to capture more than 99% of fly-ash particulates in coal power plants?",
+    "options": [
+      "Electrostatic precipitator",
+      "Catalytic converter",
+      "Cyclone separator",
+      "Venturi tube"
+    ],
+    "correctIndex": 0,
+    "explanation": "An electrostatic precipitator ionizes passing ash particles so they adhere to oppositely charged collection plates before flue gas exits the stack."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "What is the term for plastic fragments smaller than 5 millimetres that accumulate widely in oceans and food webs?",
+    "options": [
+      "Macroplastics",
+      "Elastomers",
+      "Bioplastics",
+      "Microplastics"
+    ],
+    "correctIndex": 3,
+    "explanation": "Microplastics originate either directly from microbeads and pellets or from the weathering breakdown of larger plastic debris."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Which pesticide famously caused eggshell thinning in bald eagles and peregrine falcons through biomagnification?",
+    "options": [
+      "Glyphosate",
+      "DDT",
+      "Atrazine",
+      "Malathion"
+    ],
+    "correctIndex": 1,
+    "explanation": "Highlighted in Rachel Carson's Silent Spring (1962), DDT disrupted calcium metabolism in birds of prey, leading to fragile eggshells."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Which unit is used to express sound intensity levels on a logarithmic scale?",
+    "options": [
+      "Decibel",
+      "Pascal",
+      "Lumen",
+      "Hertz"
+    ],
+    "correctIndex": 0,
+    "explanation": "The decibel (dB) scale is logarithmic: an increase of 10 dB represents a tenfold increase in sound intensity."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Which occupational lung disease results from inhaling cotton dust in textile mills?",
+    "options": [
+      "Bagassosis",
+      "Silicosis",
+      "Asbestosis",
+      "Byssinosis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Byssinosis ('brown lung') affects textile workers exposed to raw cotton dust, whereas bagassosis arises from sugarcane dust."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Which form of hydrogen is produced by splitting water through electrolysis powered solely by renewable electricity?",
+    "options": [
+      "Grey hydrogen",
+      "Brown hydrogen",
+      "Blue hydrogen",
+      "Green hydrogen"
+    ],
+    "correctIndex": 3,
+    "explanation": "Green hydrogen generates virtually zero lifecycle carbon emissions, unlike grey hydrogen made from natural gas via steam methane reforming."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "Which emission-control standard did India adopt nationwide from April 1, 2020, skipping BS-V?",
+    "options": [
+      "BS-IV",
+      "BS-VI",
+      "BS-III",
+      "Euro-IV"
+    ],
+    "correctIndex": 1,
+    "explanation": "India jumped directly from BS-IV to BS-VI norms in 2020, slashing permissible fuel sulphur content from 50 ppm down to 10 ppm."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "easy",
+    "questionText": "What is the commonly used earthworm species in vermicomposting to convert organic waste into nutrient-rich manure?",
+    "options": [
+      "Eisenia fetida",
+      "Pheretima posthuma",
+      "Hirudinaria",
+      "Nereis"
+    ],
+    "correctIndex": 0,
+    "explanation": "Eisenia fetida (the red wiggler) thrives in high-organic decaying matter and rapidly processes kitchen and farm waste into vermicompost."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "How does classical (London) smog chemically differ from photochemical (Los Angeles) smog?",
+    "options": [
+      "London smog forms in tropical oceans; Los Angeles smog forms in polar regions",
+      "London smog occurs only in summer heat; Los Angeles smog occurs in winter fog",
+      "London smog consists purely of methane; Los Angeles smog consists of radon",
+      "London smog is reducing and sulphurous; Los Angeles smog is oxidizing with ozone and PAN"
+    ],
+    "correctIndex": 3,
+    "explanation": "Classical smog mixes cool humid air, smoke, and SO2 (reducing), whereas photochemical smog forms via sunlight acting on NOx and VOCs (oxidizing)."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which of the following is classified as a secondary air pollutant?",
+    "options": [
+      "Carbon monoxide",
+      "Peroxyacetyl nitrate (PAN)",
+      "Sulphur dioxide",
+      "Nitric oxide"
+    ],
+    "correctIndex": 1,
+    "explanation": "Secondary pollutants like ozone and PAN are not emitted directly; they form through chemical reactions among primary pollutants in the atmosphere."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which statement accurately compares Chemical Oxygen Demand (COD) with Biochemical Oxygen Demand (BOD) for a polluted water sample?",
+    "options": [
+      "COD is always lower than BOD",
+      "COD and BOD are always identically zero",
+      "BOD measures metals while COD measures bacteria",
+      "COD is greater than or equal to BOD"
+    ],
+    "correctIndex": 3,
+    "explanation": "COD uses strong chemical oxidants (like potassium dichromate) to oxidize both biodegradable and non-biodegradable organics, so COD >= BOD."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "At what standard temperature is the classic five-day Biochemical Oxygen Demand (BOD5) incubation test conducted?",
+    "options": [
+      "5 °C",
+      "20 °C",
+      "37 °C",
+      "10 °C"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard BOD5 measures the oxygen consumed by aerobic microbes over 5 days in the dark at 20 °C to ensure consistent comparisons."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "What happens to the dissolved oxygen (DO) holding capacity of river water as water temperature rises?",
+    "options": [
+      "It remains unchanged",
+      "It increases exponentially",
+      "It decreases",
+      "It doubles every 10 °C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gas solubility drops in warmer water; thermal pollution therefore squeezes aquatic organisms simultaneously with low DO and higher metabolic demand."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which bacterial consortium, developed by TERI in India, is deployed to biodegrade marine oil spills?",
+    "options": [
+      "Bacillus thuringiensis",
+      "Methanococcus",
+      "Azotobacter",
+      "Oilzapper"
+    ],
+    "correctIndex": 3,
+    "explanation": "Oilzapper blends five hydrocarbon-degrading bacterial strains immobilized on a carrier material to convert crude oil into harmless CO2 and water."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which group of noble metals acts as active catalysts inside a three-way automotive catalytic converter?",
+    "options": [
+      "Iron, copper, and tin",
+      "Lead, zinc, and nickel",
+      "Platinum, palladium, and rhodium",
+      "Gold, silver, and mercury"
+    ],
+    "correctIndex": 2,
+    "explanation": "Platinum, palladium, and rhodium catalyze oxidation of CO and hydrocarbons and reduction of NOx; leaded fuel irreversibly poisons them."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "What is the key operational difference between pyrolysis and incineration of municipal solid waste?",
+    "options": [
+      "Pyrolysis burns waste underwater; incineration uses UV light",
+      "Pyrolysis decomposes waste thermally in the absence of oxygen; incineration burns it with excess oxygen",
+      "Pyrolysis releases pure oxygen; incineration produces hydrogen only",
+      "Incineration requires no heat; pyrolysis happens below freezing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pyrolysis yields syngas, bio-oil, and biochar without direct combustion, whereas incineration burns waste in oxygen and risks emitting dioxins."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which term describes the deterioration of marble monuments such as the Taj Mahal when acid rain turns calcium carbonate into calcium sulphate?",
+    "options": [
+      "Algal fouling",
+      "Eutrophication",
+      "Carbonization",
+      "Marble cancer"
+    ],
+    "correctIndex": 3,
+    "explanation": "Atmospheric SO2 reacting with moisture turns bright marble (CaCO3) into flaky, yellowish gypsum (CaSO4), a phenomenon dubbed marble cancer."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which plant species is famous as a hyperaccumulator capable of phytoextracting arsenic from contaminated soils?",
+    "options": [
+      "Water hyacinth",
+      "Chinese brake fern (Pteris vittata)",
+      "Eucalyptus",
+      "Teak"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pteris vittata accumulates exceptionally high concentrations of arsenic in its fronds, enabling cost-effective phytoremediation of polluted land."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Who coined the term 'acid rain' in 1852 while studying industrial pollution in Manchester, England?",
+    "options": [
+      "Rachel Carson",
+      "Robert Angus Smith",
+      "Svante Arrhenius",
+      "Eugene Odum"
+    ],
+    "correctIndex": 1,
+    "explanation": "Scottish chemist Robert Angus Smith linked coal-burning sulphur emissions to acidic precipitation in industrial British towns."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which plastic-eating resin code number identifies PET (polyethylene terephthalate), widely used for clear beverage bottles?",
+    "options": [
+      "Code 7",
+      "Code 6",
+      "Code 3",
+      "Code 1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Resin Identification Code 1 designates PET, which is among the most widely recycled plastics; Code 3 is PVC and Code 6 is polystyrene."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Under India's E-Waste (Management) Rules, 2022, which regulatory principle requires manufacturers to take responsibility for end-of-life collection and recycling?",
+    "options": [
+      "Sovereign Immunity",
+      "Caveat Emptor",
+      "Extended Producer Responsibility (EPR)",
+      "Prior Appropriation"
+    ],
+    "correctIndex": 2,
+    "explanation": "EPR legally binds electronics producers to meet annual recycling targets via registered recyclers and tradable EPR certificates."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "What is the key biological difference between bioaccumulation and biomagnification?",
+    "options": [
+      "Bioaccumulation occurs only in plants; biomagnification occurs only in bacteria",
+      "They describe identical processes inside ocean sediments",
+      "Bioaccumulation removes toxins; biomagnification destroys plastics",
+      "Bioaccumulation happens within a single organism over time; biomagnification increases across trophic levels"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bioaccumulation tracks uptake exceeding excretion inside one organism's lifetime, driving biomagnification upward through the food chain."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which toxic pollutants are specifically captured from industrial flue gas using wet limestone scrubbers (Flue Gas Desulphurization)?",
+    "options": [
+      "Carbon monoxide",
+      "Sulphur dioxide (SO2)",
+      "Methane",
+      "Ozone"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wet FGD sprays a calcium carbonate slurry through flue gas, reacting with SO2 to form gypsum and drastically cutting acid-rain precursors."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which indoor air pollutant is commonly emitted from pressed-wood furniture, particleboard, and adhesives?",
+    "options": [
+      "Formaldehyde",
+      "Sulphur hexafluoride",
+      "Neon",
+      "Radon"
+    ],
+    "correctIndex": 0,
+    "explanation": "Formaldehyde is a volatile organic compound (VOC) off-gassed by urea-formaldehyde resins used in plywood and carpeting, causing eye and airway irritation."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "What is the primary chemical process used to convert vegetable oils or used cooking oil into biodiesel?",
+    "options": [
+      "Polymerization",
+      "Transesterification",
+      "Galvanization",
+      "Sublimation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Transesterification reacts triglycerides with methanol or ethanol in the presence of a catalyst to yield fatty acid methyl esters (biodiesel) and glycerol."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "What do scientists call the harmful coastal algal blooms—often driven by dinoflagellates—that release neurotoxins killing fish and shellfish?",
+    "options": [
+      "Red tides",
+      "White tides",
+      "Black currents",
+      "Blue blooms"
+    ],
+    "correctIndex": 0,
+    "explanation": "Red tides (harmful algal blooms) occur when nutrient-rich warm waters trigger explosive growth of toxin-producing dinoflagellates like Karenia brevis."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "What is the theoretical maximum efficiency (Betz limit) of any horizontal-axis wind turbine extracting energy from wind?",
+    "options": [
+      "25.0%",
+      "42.5%",
+      "59.3%",
+      "92.0%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Formulated by Albert Betz in 1919, no wind turbine can capture more than 16/27 (59.3%) of the kinetic energy in an unobstructed wind stream."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which date marked the nationwide ban on identified single-use plastic items with low utility and high littering potential in India?",
+    "options": [
+      "January 1, 2020",
+      "June 5, 2021",
+      "October 2, 2023",
+      "July 1, 2022"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under the Plastic Waste Management Amendment Rules, India prohibited selected single-use plastic items (such as straws, cutlery, and earbuds sticks) from July 1, 2022."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which averaging period is used to calculate sub-index scores for Carbon Monoxide (CO) and Ozone (O3) under India's National AQI?",
+    "options": [
+      "Annual average",
+      "1-hour average",
+      "24-hour average",
+      "8-hour average"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike the other six AQI pollutants measured over 24 hours, CO and O3 are evaluated using an 8-hour averaging period due to acute short-term health impacts."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which microorganism engineered by Indian-American scientist Ananda Chakrabarty became the first living organism granted a US patent in 1980 for breaking down oil spills?",
+    "options": [
+      "Escherichia coli",
+      "Pseudomonas putida",
+      "Saccharomyces cerevisiae",
+      "Clostridium botulinum"
+    ],
+    "correctIndex": 1,
+    "explanation": "Diamond v. Chakrabarty (1980) upheld the patentability of a genetically modified Pseudomonas putida strain engineered to degrade crude oil components."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "What is the main focus of a 'circular economy' model compared to the traditional linear 'take-make-dispose' economy?",
+    "options": [
+      "Increasing single-use packaging output",
+      "Eliminating waste by keeping products and materials in continuous reuse, repair, and recycling loops",
+      "Exporting municipal waste to offshore islands",
+      "Replacing all metals with fossil-based plastics"
+    ],
+    "correctIndex": 1,
+    "explanation": "Championed by frameworks like the Ellen MacArthur Foundation, circular economies decouple growth from finite resource extraction."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which government of India initiative promotes setting up Compressed Biogas (CBG) plants from agricultural residue and municipal waste?",
+    "options": [
+      "SATAT",
+      "UJALA",
+      "SAUBHAGYA",
+      "KUSUM"
+    ],
+    "correctIndex": 0,
+    "explanation": "SATAT (Sustainable Alternative Towards Affordable Transportation) encourages entrepreneurs to supply compressed biogas to oil marketing companies."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "medium",
+    "questionText": "Which liquid generated when rainwater percolates downward through buried landfill waste poses a severe threat to groundwater?",
+    "options": [
+      "Brine",
+      "Syngas",
+      "Slurry",
+      "Leachate"
+    ],
+    "correctIndex": 3,
+    "explanation": "Modern sanitary landfills install impermeable clay and geomembrane liners with collection pipes to trap toxic leachate before it reaches aquifers."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "In the classic Streeter-Phelps oxygen sag curve downstream of a sewage outfall, which zone exhibits the lowest dissolved oxygen concentration?",
+    "options": [
+      "Zone of degradation",
+      "Zone of recovery",
+      "Zone of active decomposition (septic zone)",
+      "Zone of clean water"
+    ],
+    "correctIndex": 2,
+    "explanation": "During active decomposition, microbial respiration outpaces atmospheric reaeration, plunging DO to its critical minimum before gradual recovery."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "Which organic mercury chemical species was actually responsible for the neurological devastation observed in Minamata disease?",
+    "options": [
+      "Methylmercury",
+      "Elemental mercury vapour",
+      "Mercuric chloride",
+      "Mercuric oxide"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bacteria in marine sediments methylated discharged inorganic mercury into lipid-soluble methylmercury, which biomagnified dramatically in shellfish and fish."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "What is the maximum acceptable limit for nitrate (as NO3) in drinking water set by the Bureau of Indian Standards (BIS IS 10500) with no relaxation?",
+    "options": [
+      "10 mg/L",
+      "25 mg/L",
+      "75 mg/L",
+      "45 mg/L"
+    ],
+    "correctIndex": 3,
+    "explanation": "BIS IS 10500 strictly caps nitrate at 45 mg/L with no permissible relaxation because excess nitrates pose immediate methemoglobinemia risks to infants."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "Which four key chemical properties enable a pollutant to undergo biomagnification across trophic levels?",
+    "options": [
+      "Acidic, rapidly excreted, polar, and heavy",
+      "Water-soluble, biodegradable, volatile, and inert",
+      "Reactive, short-lived, gaseous, and inorganic",
+      "Persistent, mobile, fat-soluble, and biologically active"
+    ],
+    "correctIndex": 3,
+    "explanation": "To magnify up food chains, a contaminant must resist breakdown, travel easily, dissolve in lipid tissues rather than being excreted, and alter physiology."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "Which in-situ bioremediation technique injects compressed air beneath the water table to boost oxygen for microbial degradation of groundwater plumes?",
+    "options": [
+      "Landfarming",
+      "Biosparging",
+      "Biopiling",
+      "Windrow composting"
+    ],
+    "correctIndex": 1,
+    "explanation": "Biosparging aerates saturated subsurface zones in place, whereas bioventing supplies air to unsaturated soil above the water table."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "Which phytoremediation mechanism relies on plant roots secreting enzymes or absorbing and enzymatically breaking down organic contaminants inside tissues?",
+    "options": [
+      "Phytomining",
+      "Phytoextraction",
+      "Phytodegradation",
+      "Phytostabilization"
+    ],
+    "correctIndex": 2,
+    "explanation": "Phytodegradation (phytotransformation) chemically breaks down pollutants such as herbicides or solvents into less toxic molecules."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "Which extremely toxic, unintended organochlorine by-products are released during incomplete, low-temperature incineration of PVC plastics?",
+    "options": [
+      "Chlorofluorocarbons",
+      "Dioxins and furans",
+      "Silicates",
+      "Phosphates"
+    ],
+    "correctIndex": 1,
+    "explanation": "High-temperature controlled incineration (>850 °C) with rapid flue-gas quenching is needed to avoid forming persistent, carcinogenic dioxins and furans."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "What is the Indian National AQI numerical range corresponding to the 'Severe' air-quality category?",
+    "options": [
+      "401–500",
+      "201–300",
+      "301–400",
+      "501–700"
+    ],
+    "correctIndex": 0,
+    "explanation": "India's six AQI bands are Good (0–50), Satisfactory (51–100), Moderate (101–200), Poor (201–300), Very Poor (301–400), and Severe (401–500)."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "What distinguishes 'blue hydrogen' from 'green hydrogen' in industrial decarbonization?",
+    "options": [
+      "Blue hydrogen is extracted from ocean algae",
+      "Blue hydrogen uses fossil fuels with Carbon Capture and Storage (CCS)",
+      "Blue hydrogen produces twice as much methane",
+      "Blue hydrogen requires nuclear fusion reactors"
+    ],
+    "correctIndex": 1,
+    "explanation": "Blue hydrogen relies on steam methane reforming paired with CCS to trap most process CO2, offering a transitional lower-carbon pathway."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "Which renewable ocean technology exploits the temperature difference between warm tropical surface seawater and cold deep ocean water?",
+    "options": [
+      "Tidal barrage",
+      "Oscillating water column",
+      "OTEC (Ocean Thermal Energy Conversion)",
+      "Salinity gradient osmosis"
+    ],
+    "correctIndex": 2,
+    "explanation": "OTEC requires a temperature differential of at least ~20 °C between surface and deep (~1,000 m) water to drive a low-boiling working fluid turbine."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "What is the biological test indicator 'Most Probable Number (MPN)' primarily used to estimate in drinking-water quality monitoring?",
+    "options": [
+      "Fecal coliform bacterial contamination",
+      "Radioactive isotopes",
+      "Synthetic detergent concentration",
+      "Dissolved heavy metals"
+    ],
+    "correctIndex": 0,
+    "explanation": "MPN statistically estimates viable coliform bacteria (like E. coli), serving as a proxy for disease-causing enteric pathogens."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "What does 'Earth Overshoot Day' represent each year?",
+    "options": [
+      "The anniversary of the first Earth Summit",
+      "The peak date of global CO2 emissions",
+      "The day polar ice reaches maximum winter thickness",
+      "The calendar date when humanity's ecological demand exceeds Earth's regenerative capacity for that year"
+    ],
+    "correctIndex": 3,
+    "explanation": "Calculated by the Global Footprint Network, any resource consumption beyond Earth Overshoot Day operates in an annual ecological deficit."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "Which radiation-resistant bacterium is widely studied for potential bioremediation of mixed radioactive and heavy-metal waste sites?",
+    "options": [
+      "Vibrio cholerae",
+      "Rhizobium leguminosarum",
+      "Thermus aquaticus",
+      "Deinococcus radiodurans"
+    ],
+    "correctIndex": 3,
+    "explanation": "Capable of surviving radiation doses thousands of times lethal to humans, Deinococcus radiodurans rapidly repairs shattered DNA strands."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "Which biodegradable bioplastic polymer is commonly synthesized from fermented corn starch or sugarcane?",
+    "options": [
+      "PLA (Polylactic acid)",
+      "PS (Polystyrene)",
+      "PVC (Polyvinyl chloride)",
+      "PTFE (Teflon)"
+    ],
+    "correctIndex": 0,
+    "explanation": "PLA is compostable under industrial high-temperature composting facilities, though it degrades very slowly in open marine environments."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "Which endocrine-disrupting chemical formerly common in rigid polycarbonate bottles and epoxy can linings has raised major human health concerns?",
+    "options": [
+      "Sodium benzoate",
+      "Bisphenol A (BPA)",
+      "Ascorbic acid",
+      "Potassium sorbate"
+    ],
+    "correctIndex": 1,
+    "explanation": "BPA mimics oestrogen and can leach from heated polycarbonate plastics and receipt coatings, prompting widespread BPA-free replacements."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "Under India's Biomedical Waste Management Rules, which colour-coded container is mandated for discarded metal sharps such as needles and scalpels?",
+    "options": [
+      "Yellow",
+      "White (translucent, puncture-proof)",
+      "Red",
+      "Black"
+    ],
+    "correctIndex": 1,
+    "explanation": "White puncture-proof, leak-proof containers prevent needlestick injuries and isolate sharps for autoclaving or shredding prior to final recycling."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "Which emergency framework enforced by the Commission for Air Quality Management (CAQM) triggers staged restrictions in Delhi-NCR based on AQI severity?",
+    "options": [
+      "National Green Protocol",
+      "Graded Response Action Plan (GRAP)",
+      "Clean Air Tariff Matrix",
+      "Zero-Emission Corridors Act"
+    ],
+    "correctIndex": 1,
+    "explanation": "GRAP escalates interventions across four stages—Poor, Very Poor, Severe, and Severe+—including construction bans and truck entry limits."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "In Life Cycle Assessment (LCA), what does a 'cradle-to-grave' analysis evaluate?",
+    "options": [
+      "Total environmental impacts from raw material extraction through production, use, and end-of-life disposal",
+      "Only final landfill disposal costs",
+      "Only factory assembly energy",
+      "Only retail packaging recyclability"
+    ],
+    "correctIndex": 0,
+    "explanation": "LCA quantifies resource inputs and emissions across all life stages; circular 'cradle-to-cradle' variants aim to feed end-of-life materials back as new inputs."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "Which precious metals are recovered in highest economic value through 'urban mining' of discarded printed circuit boards (PCBs)?",
+    "options": [
+      "Aluminium and iron",
+      "Sodium and potassium",
+      "Gold, copper, and palladium",
+      "Magnesium and calcium"
+    ],
+    "correctIndex": 2,
+    "explanation": "Circuit boards contain metal concentrations far richer than typical mined ore, making responsible e-waste recycling both economically and ecologically vital."
+  },
+  {
+    "topicId": "env-pollution",
+    "difficulty": "hard",
+    "questionText": "In India, what target percentage of ethanol blending in petrol (E20) was advanced to the Ethanol Supply Year 2025–26?",
+    "options": [
+      "10%",
+      "5%",
+      "20%",
+      "35%"
+    ],
+    "correctIndex": 2,
+    "explanation": "India achieved E10 ahead of schedule and brought forward its E20 blending goal from 2030 to 2025–26 to cut crude imports and tailpipe emissions."
+  }
+]
