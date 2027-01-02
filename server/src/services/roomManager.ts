@@ -1,6 +1,6 @@
 import crypto from 'node:crypto';
 import type { Server } from 'socket.io';
-import { getTopicById, saveMatchHistory } from '../db.js';
+import { getTopicById, logActivity, saveMatchHistory } from '../db.js';
 import {
   MatchResultPayload,
   QuestionRecord,
@@ -159,6 +159,23 @@ class RoomManager {
     };
   }
 
+  getActiveRoomsSnapshot() {
+    return Array.from(this.rooms.values())
+      .filter((r) => r.status !== 'cancelled')
+      .map((r) => ({
+        code: r.code,
+        topicName: r.topicName,
+        status: r.status,
+        playerCount: r.players.length,
+        connectedCount: r.players.filter((p) => p.socketId !== null).length,
+        maxPlayers: r.config.maxPlayers ?? MAX_PLAYERS_DEFAULT,
+        creatorName: r.players.find((p) => p.isCreator)?.displayName ?? 'Host',
+        players: r.players.map((p) => p.displayName).slice(0, 15),
+        questionCount: r.config.questionCount,
+        createdAt: r.createdAt,
+      }));
+  }
+
   createRoom(params: {
     socketId: string;
     displayName: string;
@@ -221,6 +238,13 @@ class RoomManager {
     };
 
     this.rooms.set(code, room);
+    logActivity({
+      eventType: 'room_create',
+      actor: room.players[0].displayName,
+      topicName: room.topicName,
+      roomCode: code,
+      details: `${cleanConfig.questionCount} Qs · max ${cleanConfig.maxPlayers} players`,
+    });
     return {
       room: this.toPublicState(room),
       playerId,
@@ -316,6 +340,13 @@ class RoomManager {
     });
 
     this.emitRoomState(room);
+    logActivity({
+      eventType: 'room_join',
+      actor: cleanName,
+      topicName: room.topicName,
+      roomCode: room.code,
+      details: `${room.players.length}/${maxPlayers} in room`,
+    });
     return {
       room: this.toPublicState(room),
       playerId,
@@ -422,6 +453,13 @@ class RoomManager {
     room.questions = questions;
     room.note = note;
     room.status = 'countdown';
+    logActivity({
+      eventType: 'room_start',
+      actor: room.players.find((p) => p.isCreator)?.displayName ?? 'Creator',
+      topicName: room.topicName,
+      roomCode: room.code,
+      details: `${room.players.length} players · ${questions.length} Qs`,
+    });
     room.players.forEach((p) => {
       p.ready = p.isCreator;
       p.answers = {};
@@ -581,6 +619,13 @@ class RoomManager {
     }
 
     this.emitRoomState(room);
+    logActivity({
+      eventType: 'room_finish',
+      actor: leaderboard[0]?.displayName ?? 'Winner',
+      topicName: room.topicName,
+      roomCode: room.code,
+      details: `${leaderboard.length} players · Winner: ${leaderboard[0]?.displayName ?? '-'} (${leaderboard[0]?.totalScore ?? 0} pts)`,
+    });
     this.io?.to(room.code).emit('room:finished', result);
   }
 

@@ -197,3 +197,43 @@ export interface BrandingConfig {
   accent: BrandAccent;
   contactNote: string;
 }
+
+export type ActivityEventType =
+  | 'site_visit'
+  | 'code_redeemed'
+  | 'solo_start'
+  | 'solo_finish'
+  | 'room_create'
+  | 'room_join'
+  | 'room_start'
+  | 'room_finish';
+
+export interface ActivityLogRecord {
+  id: string;
+  eventType: ActivityEventType;
+  actor: string;
+  topicName: string;
+  roomCode: string;
+  details: string;
+  createdAt: string;
+}
+
+export interface ActiveRoomSnapshot {
+  code: string;
+  topicName: string;
+  status: RoomStatus;
+  playerCount: number;
+  connectedCount: number;
+  maxPlayers: number;
+  creatorName: string;
+  players: string[];
+  questionCount: number;
+  createdAt: string;
+}
+
+export interface ActivityOverview {
+  activeRooms: ActiveRoomSnapshot[];
+  counts: Record<string, number>;
+  logs: ActivityLogRecord[];
+  adminPinRequired: boolean;
+}

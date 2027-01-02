@@ -1,4 +1,5 @@
-import { Route, Routes } from 'react-router-dom';
+import { useEffect } from 'react';
+import { Route, Routes, useLocation } from 'react-router-dom';
 import { Header } from './components/Header';
 import { AccessGate } from './components/AccessGate';
 import { HomePage } from './pages/HomePage';
@@ -9,8 +10,34 @@ import { RoomPage } from './pages/RoomPage';
 import { HistoryPage } from './pages/HistoryPage';
 import { MistakesPage } from './pages/MistakesPage';
 import { AdminPage } from './pages/AdminPage';
+import { api } from './lib/api';
+import { getSavedPlayerName } from './lib/utils';
 
 export default function App() {
+  const { pathname } = useLocation();
+
+  // Log one silent visit ping per browser session (excludes /admin so owner visits aren't counted)
+  useEffect(() => {
+    if (pathname.startsWith('/admin')) return;
+    if (sessionStorage.getItem('compworld_visit_logged')) return;
+    sessionStorage.setItem('compworld_visit_logged', '1');
+    api
+      .pingVisit({
+        page: pathname,
+        playerName: getSavedPlayerName() || undefined,
+        referrer: document.referrer
+          ? (() => {
+              try {
+                return new URL(document.referrer).hostname;
+              } catch {
+                return '';
+              }
+            })()
+          : undefined,
+      })
+      .catch(() => {});
+  }, [pathname]);
+
   return (
     <div className="min-h-screen">
       <Header />

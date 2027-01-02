@@ -1,5 +1,6 @@
 import {
   AccessCodeRecord,
+  ActivityOverview,
   BrandingConfig,
   HistorySummary,
   MatchResultPayload,
@@ -62,6 +63,15 @@ export const api = {
     }),
   resetBranding: () =>
     request<{ branding: BrandingConfig }>('/api/branding', { method: 'DELETE' }),
+
+  pingVisit: (body: { page: string; playerName?: string; referrer?: string }) =>
+    request<{ ok: boolean }>('/api/activity/visit', {
+      method: 'POST',
+      body: JSON.stringify(body),
+    }),
+  getActivityOverview: () => request<ActivityOverview>('/api/activity/overview'),
+  clearActivityLogs: () =>
+    request<{ ok: boolean }>('/api/activity/logs', { method: 'DELETE' }),
 
   getAccessStatus: () =>
     request<{ required: boolean; unlocked: boolean; label?: string }>('/api/access/status'),

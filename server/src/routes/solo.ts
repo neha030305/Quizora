@@ -1,7 +1,7 @@
 import crypto from 'node:crypto';
 import { Router } from 'express';
 import { z } from 'zod';
-import { getTopicById, saveMatchHistory } from '../db.js';
+import { getTopicById, logActivity, saveMatchHistory } from '../db.js';
 import { selectQuizQuestions, stripAnswers } from '../services/questionService.js';
 import { scoreMatch } from '../services/scoring.js';
 import { QuestionRecord, QuizConfig } from '../types.js';
@@ -72,6 +72,13 @@ soloRouter.post('/start', async (req, res) => {
       questions,
       startedAt: now,
       endsAt,
+    });
+
+    logActivity({
+      eventType: 'solo_start',
+      actor: parsed.data.displayName.trim() || 'Player',
+      topicName: topic.name,
+      details: `${questions.length} Qs · ${parsed.data.config.difficulty}`,
     });
 
     res.json({
@@ -151,6 +158,16 @@ soloRouter.post('/submit', (req, res) => {
   }
 
   soloSessions.delete(session.id);
+
+  const row = leaderboard[0];
+  if (row) {
+    logActivity({
+      eventType: 'solo_finish',
+      actor: row.displayName,
+      topicName: session.topicName,
+      details: `Score ${row.totalScore} (${row.correctCount}/${row.totalQuestions}, ${row.accuracyPct}%)`,
+    });
+  }
 
   res.json({
     matchId: session.id,

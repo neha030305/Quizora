@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import {
+  Activity,
   Check,
   CheckCircle2,
   Copy,
@@ -9,15 +10,25 @@ import {
   Lock,
   Palette,
   Plus,
+  RefreshCw,
   RotateCcw,
   Sparkles,
   Trash2,
   Trophy,
   Upload,
+  Users,
 } from 'lucide-react';
 import { api, getSavedAdminPin, setSavedAdminPin } from '../lib/api';
 import { BRAND_ACCENT_STYLES, useBranding } from '../lib/branding';
-import { AccessCodeRecord, BrandAccent, BrandingConfig, QuestionRecord, SystemStatus, Topic } from '../types';
+import {
+  AccessCodeRecord,
+  ActivityOverview,
+  BrandAccent,
+  BrandingConfig,
+  QuestionRecord,
+  SystemStatus,
+  Topic,
+} from '../types';
 
 const COLOR_OPTIONS = ['indigo', 'amber', 'cyan', 'emerald', 'sky', 'violet', 'rose', 'fuchsia'];
 const ICON_OPTIONS = [
@@ -41,8 +52,10 @@ const ICON_OPTIONS = [
 
 export function AdminPage() {
   const { branding, setBrandingLocal } = useBranding();
-  const [tab, setTab] = useState<'questions' | 'topics' | 'generate' | 'import' | 'access' | 'branding'>('questions');
+  const [tab, setTab] = useState<'questions' | 'topics' | 'generate' | 'import' | 'access' | 'branding' | 'activity'>('questions');
   const [brandDraft, setBrandDraft] = useState<BrandingConfig>(branding);
+  const [activity, setActivity] = useState<ActivityOverview | null>(null);
+  const [activityLoading, setActivityLoading] = useState(false);
   const [topics, setTopics] = useState<Topic[]>([]);
   const [questions, setQuestions] = useState<QuestionRecord[]>([]);
   const [status, setStatus] = useState<SystemStatus | null>(null);
@@ -108,6 +121,10 @@ export function AdminPage() {
       api
         .listAccessCodes()
         .then((ac) => setAccessCodes(ac.codes))
+        .catch(() => {});
+      api
+        .getActivityOverview()
+        .then((ov) => setActivity(ov))
         .catch(() => {});
       const firstRegular = tRes.topics.find((t) => !t.isMixed);
       if (firstRegular) {
@@ -327,6 +344,30 @@ export function AdminPage() {
     }
   };
 
+  const refreshActivity = async () => {
+    setActivityLoading(true);
+    setError('');
+    try {
+      const ov = await api.getActivityOverview();
+      setActivity(ov);
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setActivityLoading(false);
+    }
+  };
+
+  const handleClearActivity = async () => {
+    if (!confirm('Clear all recorded activity logs?')) return;
+    try {
+      await api.clearActivityLogs();
+      await refreshActivity();
+      flash('Activity logs cleared.');
+    } catch (err) {
+      setError((err as Error).message);
+    }
+  };
+
   if (status?.adminPinRequired && !pinUnlocked) {
     return (
       <main className="mx-auto max-w-md px-4 py-16">
@@ -415,6 +456,7 @@ export function AdminPage() {
             ['import', 'Import / Export'],
             ['access', 'Access Codes'],
             ['branding', 'Branding'],
+            ['activity', 'Live Activity'],
           ] as const
         ).map(([id, label]) => (
           <button
@@ -1162,6 +1204,164 @@ export function AdminPage() {
                 </div>
               )}
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* OWNER-ONLY LIVE ACTIVITY TAB */}
+      {tab === 'activity' && (
+        <div className="space-y-6">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 className="flex items-center gap-2 text-lg font-extrabold text-slate-900">
+                <Activity className="h-5 w-5 text-emerald-600" /> Owner-Only Live Activity
+              </h2>
+              <p className="text-xs text-slate-500">
+                Only visible inside <code>/admin</code> (locked behind your <code>ADMIN_PIN</code>).
+                Regular players and clients cannot see this.
+              </p>
+            </div>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => void refreshActivity()}
+                disabled={activityLoading}
+                className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-3.5 py-2 text-xs font-bold text-white hover:bg-indigo-700 disabled:opacity-60"
+              >
+                <RefreshCw className={`h-3.5 w-3.5 ${activityLoading ? 'animate-spin' : ''}`} />
+                Refresh
+              </button>
+              <button
+                type="button"
+                onClick={() => void handleClearActivity()}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-bold text-rose-700 hover:bg-rose-100"
+              >
+                <Trash2 className="h-3.5 w-3.5" /> Clear Logs
+              </button>
+            </div>
+          </div>
+
+          {/* Summary KPI Counters */}
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+            {[
+              ['Live Rooms', activity?.activeRooms.length ?? 0, 'text-emerald-700'],
+              ['Site Visits', activity?.counts.site_visit ?? 0, 'text-indigo-700'],
+              ['Code Unlocks', activity?.counts.code_redeemed ?? 0, 'text-amber-700'],
+              ['Solo Starts', activity?.counts.solo_start ?? 0, 'text-sky-700'],
+              ['Solo Finishes', activity?.counts.solo_finish ?? 0, 'text-emerald-700'],
+              ['Rooms Created', activity?.counts.room_create ?? 0, 'text-violet-700'],
+            ].map(([label, val, cls]) => (
+              <div key={String(label)} className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs">
+                <div className="text-[11px] font-bold uppercase tracking-wide text-slate-500">
+                  {label}
+                </div>
+                <div className={`mt-1 font-mono text-2xl font-black ${cls}`}>{val}</div>
+              </div>
+            ))}
+          </div>
+
+          {/* Active Live Rooms */}
+          <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h3 className="mb-3 flex items-center gap-2 text-sm font-extrabold uppercase tracking-wide text-slate-700">
+              <Users className="h-4 w-4 text-emerald-600" /> Active Multiplayer Rooms Right Now
+            </h3>
+            {!activity?.activeRooms.length ? (
+              <p className="text-sm text-slate-500">No rooms are active right now.</p>
+            ) : (
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {activity.activeRooms.map((r) => (
+                  <div key={r.code} className="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-4">
+                    <div className="flex items-center justify-between">
+                      <span className="font-mono text-base font-black text-indigo-700">
+                        Room {r.code}
+                      </span>
+                      <span className="rounded-full bg-white px-2 py-0.5 text-[10px] font-bold uppercase text-emerald-700 shadow-xs">
+                        {r.status}
+                      </span>
+                    </div>
+                    <div className="mt-1 text-xs font-bold text-slate-800">
+                      {r.topicName} · {r.questionCount} Qs
+                    </div>
+                    <div className="mt-0.5 text-xs text-slate-600">
+                      Creator: {r.creatorName} · Players: {r.connectedCount}/{r.playerCount} (max{' '}
+                      {r.maxPlayers})
+                    </div>
+                    {r.players.length > 0 && (
+                      <div className="mt-2 truncate text-[11px] text-slate-500">
+                        In room: {r.players.join(', ')}
+                        {r.playerCount > r.players.length ? ` +${r.playerCount - r.players.length} more` : ''}
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {/* Activity Log Feed */}
+          <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
+            <div className="border-b border-slate-100 px-5 py-3.5 text-sm font-extrabold text-slate-900">
+              Recent Activity Feed ({activity?.logs.length ?? 0} latest events)
+            </div>
+            {!activity?.logs.length ? (
+              <div className="p-8 text-center text-sm text-slate-500">
+                No activity recorded yet. Visits, code unlocks, solo quizzes, and room games will
+                appear here live!
+              </div>
+            ) : (
+              <div className="max-h-[480px] overflow-x-auto overflow-y-auto">
+                <table className="w-full min-w-[680px] text-left text-xs">
+                  <thead className="sticky top-0 bg-slate-50 text-[10px] font-bold uppercase tracking-wider text-slate-500">
+                    <tr>
+                      <th className="px-4 py-2.5">Time</th>
+                      <th className="px-3 py-2.5">Event</th>
+                      <th className="px-3 py-2.5">Who / Client</th>
+                      <th className="px-3 py-2.5">Topic / Room</th>
+                      <th className="px-4 py-2.5">Details</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100">
+                    {activity.logs.map((log) => {
+                      const badgeCls =
+                        log.eventType === 'code_redeemed'
+                          ? 'bg-amber-100 text-amber-800'
+                          : log.eventType.endsWith('finish')
+                            ? 'bg-emerald-100 text-emerald-700'
+                            : log.eventType.startsWith('room_')
+                              ? 'bg-violet-100 text-violet-700'
+                              : log.eventType === 'solo_start'
+                                ? 'bg-sky-100 text-sky-700'
+                                : 'bg-slate-100 text-slate-700';
+                      return (
+                        <tr key={log.id} className="hover:bg-slate-50/70">
+                          <td className="px-4 py-2.5 font-mono text-[11px] text-slate-500">
+                            {new Date(log.createdAt).toLocaleString([], {
+                              month: 'short',
+                              day: 'numeric',
+                              hour: '2-digit',
+                              minute: '2-digit',
+                            })}
+                          </td>
+                          <td className="px-3 py-2.5">
+                            <span className={`rounded-full px-2 py-0.5 text-[10px] font-bold uppercase ${badgeCls}`}>
+                              {log.eventType.replace('_', ' ')}
+                            </span>
+                          </td>
+                          <td className="px-3 py-2.5 font-bold text-slate-800">
+                            {log.actor || 'Visitor'}
+                          </td>
+                          <td className="px-3 py-2.5 text-slate-600">
+                            {log.topicName}
+                            {log.roomCode ? ` (Room ${log.roomCode})` : ''}
+                          </td>
+                          <td className="px-4 py-2.5 text-slate-600">{log.details}</td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            )}
           </div>
         </div>
       )}

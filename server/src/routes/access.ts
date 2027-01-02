@@ -5,6 +5,7 @@ import {
   createAccessCode,
   deleteAccessCode,
   listAccessCodes,
+  logActivity,
   redeemAccessCode,
   setAccessCodeActive,
   validateAccessToken,
@@ -68,6 +69,11 @@ accessRouter.post('/verify', (req, res) => {
   }
   try {
     const session = redeemAccessCode(parsed.data.code);
+    logActivity({
+      eventType: 'code_redeemed',
+      actor: session.label,
+      details: `Unlocked with code ${parsed.data.code.trim().toUpperCase()}`,
+    });
     res.json({ ok: true, token: session.token, label: session.label });
   } catch (err) {
     res.status(403).json({ error: (err as Error).message });

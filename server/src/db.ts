@@ -116,6 +116,16 @@ export async function initDatabase(): Promise<Database> {
       key TEXT PRIMARY KEY,
       value TEXT NOT NULL
     );
+
+    CREATE TABLE IF NOT EXISTS activity_logs (
+      id TEXT PRIMARY KEY,
+      event_type TEXT NOT NULL,
+      actor TEXT NOT NULL DEFAULT '',
+      topic_name TEXT NOT NULL DEFAULT '',
+      room_code TEXT NOT NULL DEFAULT '',
+      details TEXT NOT NULL DEFAULT '',
+      created_at TEXT NOT NULL
+    );
   `);
 
   dbInstance.run('PRAGMA foreign_keys = ON;');
@@ -1248,4 +1258,107 @@ export function resetBranding(): BrandingConfig {
   db.run('DELETE FROM app_settings WHERE key LIKE "brand_%"');
   persist();
   return getBrandingDefaults();
+}
+
+export type ActivityEventType =
+  | 'site_visit'
+  | 'code_redeemed'
+  | 'solo_start'
+  | 'solo_finish'
+  | 'room_create'
+  | 'room_join'
+  | 'room_start'
+  | 'room_finish';
+
+export interface ActivityLogRecord {
+  id: string;
+  eventType: ActivityEventType;
+  actor: string;
+  topicName: string;
+  roomCode: string;
+  details: string;
+  createdAt: string;
+}
+
+export function logActivity(entry: {
+  eventType: ActivityEventType;
+  actor?: string;
+  topicName?: string;
+  roomCode?: string;
+  details?: string;
+}) {
+  try {
+    const db = getDb();
+    db.run(
+      `INSERT INTO activity_logs (id, event_type, actor, topic_name, room_code, details, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?)`,
+      [
+        crypto.randomUUID(),
+        entry.eventType,
+        (entry.actor ?? '').trim().slice(0, 60),
+        (entry.topicName ?? '').trim().slice(0, 80),
+        (entry.roomCode ?? '').trim().slice(0, 12),
+        (entry.details ?? '').trim().slice(0, 200),
+        new Date().toISOString(),
+      ]
+    );
+    // Keep only the latest 500 activity entries so DB stays compact
+    db.run(
+      `DELETE FROM activity_logs
+       WHERE id NOT IN (
+         SELECT id FROM activity_logs ORDER BY created_at DESC LIMIT 500
+       )`
+    );
+    persist();
+  } catch (err) {
+    console.error('[DB] logActivity error:', (err as Error).message);
+  }
+}
+
+export function getActivityLogs(limit = 150): {
+  logs: ActivityLogRecord[];
+  counts: Record<string, number>;
+} {
+  const db = getDb();
+  const safeLimit = Math.max(1, Math.min(500, limit));
+  const rows = mapRows<{
+    id: string;
+    event_type: ActivityEventType;
+    actor: string;
+    topic_name: string;
+    room_code: string;
+    details: string;
+    created_at: string;
+  }>(
+    db.exec(
+      `SELECT * FROM activity_logs ORDER BY created_at DESC LIMIT ${safeLimit}`
+    )
+  );
+
+  const countRows = mapRows<{ event_type: string; cnt: number }>(
+    db.exec('SELECT event_type, COUNT(*) as cnt FROM activity_logs GROUP BY event_type')
+  );
+  const counts: Record<string, number> = {};
+  for (const r of countRows) {
+    counts[r.event_type] = Number(r.cnt);
+  }
+
+  return {
+    logs: rows.map((r) => ({
+      id: r.id,
+      eventType: r.event_type,
+      actor: r.actor,
+      topicName: r.topic_name,
+      roomCode: r.room_code,
+      details: r.details,
+      createdAt: r.created_at,
+    })),
+    counts,
+  };
+}
+
+export function clearActivityLogs(): void {
+  const db = getDb();
+  db.run('DELETE FROM activity_logs');
+  persist();
 }
