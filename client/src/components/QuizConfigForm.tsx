@@ -161,11 +161,11 @@ export function QuizConfigForm({
               <Users className="h-3 w-3" /> Max Players
             </label>
             <select
-              value={config.maxPlayers ?? 8}
+              value={config.maxPlayers ?? 50}
               onChange={(e) => update('maxPlayers', Number(e.target.value))}
               className="w-full rounded-xl border border-slate-200 bg-white px-2.5 py-2.5 text-sm font-bold text-slate-800 outline-none focus:border-indigo-500"
             >
-              {[2, 4, 6, 8, 12, 20].map((m) => (
+              {[2, 4, 8, 12, 20, 30, 50, 100, 150, 200].map((m) => (
                 <option key={m} value={m}>
                   {m} ppl
                 </option>

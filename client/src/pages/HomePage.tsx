@@ -81,7 +81,7 @@ export function HomePage() {
           <div className="grid grid-cols-2 gap-3 text-center sm:w-64">
             <div className="rounded-2xl bg-white/15 p-4 backdrop-blur">
               <Users className="mx-auto h-6 w-6 text-amber-300" />
-              <div className="mt-1 text-xl font-black">Up to 8</div>
+              <div className="mt-1 text-xl font-black">Up to 200</div>
               <div className="text-[11px] font-medium text-indigo-100">Players / Room</div>
             </div>
             <div className="rounded-2xl bg-white/15 p-4 backdrop-blur">

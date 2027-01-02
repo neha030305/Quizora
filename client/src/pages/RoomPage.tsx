@@ -408,7 +408,7 @@ export function RoomPage() {
             />
           </div>
 
-          <div className="mt-6 space-y-2 text-left">
+          <div className="mt-6 max-h-[320px] space-y-2 overflow-y-auto pr-1 text-left">
             {progress.map((p) => (
               <div
                 key={p.id}
@@ -485,7 +485,7 @@ export function RoomPage() {
           <span className="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wide text-slate-500">
             <Users className="h-3.5 w-3.5 text-indigo-500" /> Live:
           </span>
-          {progress.map((p) => (
+          {progress.slice(0, 10).map((p) => (
             <span
               key={p.id}
               className={`rounded-full px-2.5 py-1 text-xs font-semibold ${
@@ -497,6 +497,11 @@ export function RoomPage() {
               {p.displayName}: {p.submitted ? 'Done ✓' : `${p.answeredCount}/${questions.length}`}
             </span>
           ))}
+          {progress.length > 10 && (
+            <span className="rounded-full bg-indigo-50 px-2.5 py-1 text-xs font-bold text-indigo-700">
+              +{progress.length - 10} more ({progress.filter((p) => p.submitted).length} done)
+            </span>
+          )}
         </div>
       )}
 

@@ -218,7 +218,7 @@ export function RoomLobby({
           </div>
         </div>
 
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <div className="grid max-h-[340px] grid-cols-1 gap-3 overflow-y-auto pr-1 sm:grid-cols-2">
           {room.players.map((p) => {
             const isMe = p.id === currentPlayerId;
             const isReady = p.isCreator || Boolean(p.ready);

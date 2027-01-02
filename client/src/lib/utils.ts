@@ -5,7 +5,7 @@ export const DEFAULT_CONFIG = {
   negativeMarking: 0.25 as const,
   speedBonus: true,
   source: 'bank' as const,
-  maxPlayers: 8,
+  maxPlayers: 50,
 };
 
 export function formatTime(totalSeconds: number): string {

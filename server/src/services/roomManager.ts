@@ -40,6 +40,7 @@ export interface Room {
   endsAt: number | null;
   countdownTimer?: NodeJS.Timeout;
   matchTimer?: NodeJS.Timeout;
+  progressThrottleTimer?: NodeJS.Timeout;
   lastResult?: MatchResultPayload;
 }
 
@@ -64,7 +65,8 @@ export interface PublicRoomState {
   maxPlayers: number;
 }
 
-const MAX_PLAYERS_DEFAULT = 8;
+const MAX_PLAYERS_DEFAULT = 50;
+const MAX_PLAYERS_LIMIT = 200;
 
 class RoomManager {
   private rooms = new Map<string, Room>();
@@ -111,6 +113,10 @@ class RoomManager {
   }
 
   private emitProgress(room: Room) {
+    if (room.progressThrottleTimer) {
+      clearTimeout(room.progressThrottleTimer);
+      room.progressThrottleTimer = undefined;
+    }
     this.io?.to(room.code).emit('room:progress', {
       players: room.players.map((p) => ({
         id: p.id,
@@ -122,6 +128,15 @@ class RoomManager {
       })),
       totalQuestions: room.questions.length,
     });
+  }
+
+  // Throttle progress broadcasts to avoid flooding large 50-200 student rooms
+  private scheduleProgressEmit(room: Room) {
+    if (room.progressThrottleTimer) return;
+    room.progressThrottleTimer = setTimeout(() => {
+      room.progressThrottleTimer = undefined;
+      this.emitProgress(room);
+    }, 500);
   }
 
   getRoom(code: string): Room | undefined {
@@ -170,7 +185,10 @@ class RoomManager {
         : 0.25) as QuizConfig['negativeMarking'],
       speedBonus: Boolean(params.config.speedBonus),
       source: params.config.source || 'bank',
-      maxPlayers: Math.max(2, Math.min(20, Number(params.config.maxPlayers) || MAX_PLAYERS_DEFAULT)),
+      maxPlayers: Math.max(
+        2,
+        Math.min(MAX_PLAYERS_LIMIT, Number(params.config.maxPlayers) || MAX_PLAYERS_DEFAULT)
+      ),
     };
 
     const room: Room = {
@@ -338,7 +356,10 @@ class RoomManager {
         : 0.25) as QuizConfig['negativeMarking'],
       speedBonus: Boolean(next.speedBonus),
       source: 'bank',
-      maxPlayers: Math.max(2, Math.min(20, Number(next.maxPlayers) || MAX_PLAYERS_DEFAULT)),
+      maxPlayers: Math.max(
+        2,
+        Math.min(MAX_PLAYERS_LIMIT, Number(next.maxPlayers) || MAX_PLAYERS_DEFAULT)
+      ),
     };
     this.emitRoomState(room);
   }
@@ -468,7 +489,7 @@ class RoomManager {
       (params.selectedIndex >= 0 && params.selectedIndex <= 3)
     ) {
       player.answers[params.questionId] = params.selectedIndex;
-      this.emitProgress(room);
+      this.scheduleProgressEmit(room);
     }
   }
 
@@ -493,6 +514,10 @@ class RoomManager {
     if (room.matchTimer) {
       clearTimeout(room.matchTimer);
       room.matchTimer = undefined;
+    }
+    if (room.progressThrottleTimer) {
+      clearTimeout(room.progressThrottleTimer);
+      room.progressThrottleTimer = undefined;
     }
 
     const now = Date.now();
