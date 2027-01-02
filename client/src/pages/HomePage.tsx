@@ -2,11 +2,13 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Bookmark, KeyRound, Loader2, Search, Sparkles, Trophy, Users } from 'lucide-react';
 import { api } from '../lib/api';
+import { useBranding } from '../lib/branding';
 import { getSavedMistakes } from '../lib/utils';
 import { Topic } from '../types';
 import { TopicCard } from '../components/TopicCard';
 
 export function HomePage() {
+  const { accentStyle } = useBranding();
   const [topics, setTopics] = useState<Topic[]>([]);
   const [query, setQuery] = useState('');
   const [loading, setLoading] = useState(true);
@@ -30,7 +32,9 @@ export function HomePage() {
   return (
     <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
       {/* Hero Banner */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-600 via-violet-600 to-fuchsia-600 p-6 text-white shadow-xl shadow-indigo-200/60 sm:p-10">
+      <section
+        className={`relative overflow-hidden rounded-3xl bg-gradient-to-br p-6 text-white shadow-xl sm:p-10 ${accentStyle.hero}`}
+      >
         <div className="relative z-10 flex flex-col justify-between gap-6 md:flex-row md:items-center">
           <div className="max-w-xl">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-xs font-bold uppercase tracking-wider">

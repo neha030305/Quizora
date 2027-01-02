@@ -2,11 +2,13 @@ import { ReactNode, useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { KeyRound, Loader2, Lock } from 'lucide-react';
 import { api, setSavedAccessToken } from '../lib/api';
+import { useBranding } from '../lib/branding';
 import { reconnectSocketWithToken } from '../lib/socket';
 
 export function AccessGate({ children }: { children: ReactNode }) {
   const { pathname } = useLocation();
   const isAdminRoute = pathname.startsWith('/admin');
+  const { branding, accentStyle } = useBranding();
 
   const [checking, setChecking] = useState(true);
   const [locked, setLocked] = useState(false);
@@ -66,15 +68,25 @@ export function AccessGate({ children }: { children: ReactNode }) {
   return (
     <main className="mx-auto flex min-h-[80vh] max-w-md items-center px-4 py-12">
       <div className="w-full rounded-3xl border border-slate-200 bg-white p-7 shadow-xl sm:p-9">
-        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-lg shadow-indigo-200">
-          <Lock className="h-7 w-7" />
-        </div>
+        {branding.logoUrl ? (
+          <img
+            src={branding.logoUrl}
+            alt={branding.appName}
+            className="mx-auto h-16 w-16 rounded-2xl object-cover shadow-lg"
+          />
+        ) : (
+          <div
+            className={`mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br text-white shadow-lg ${accentStyle.logoBg}`}
+          >
+            <Lock className="h-7 w-7" />
+          </div>
+        )}
 
         <h1 className="mt-5 text-center text-2xl font-black tracking-tight text-slate-900">
-          Private Access Required
+          {branding.appName}
         </h1>
         <p className="mt-2 text-center text-sm text-slate-500">
-          Enter the approved invite / license code provided by the owner to unlock CompWorld.
+          Private access required. Enter the approved invite code provided by the owner to unlock.
         </p>
 
         <form onSubmit={handleUnlock} className="mt-6 space-y-4">
@@ -96,16 +108,22 @@ export function AccessGate({ children }: { children: ReactNode }) {
           <button
             type="submit"
             disabled={submitting}
-            className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 py-3.5 text-sm font-extrabold text-white shadow-lg shadow-indigo-200 transition hover:scale-[1.01] disabled:opacity-60"
+            className={`inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r py-3.5 text-sm font-extrabold text-white shadow-lg transition hover:scale-[1.01] disabled:opacity-60 ${accentStyle.button}`}
           >
             {submitting ? (
               <Loader2 className="h-4 w-4 animate-spin" />
             ) : (
               <KeyRound className="h-4 w-4" />
             )}
-            Unlock CompWorld
+            Unlock {branding.appName}
           </button>
         </form>
+
+        {branding.contactNote && (
+          <p className="mt-5 border-t border-slate-100 pt-4 text-center text-xs font-medium text-slate-500">
+            {branding.contactNote}
+          </p>
+        )}
       </div>
     </main>
   );

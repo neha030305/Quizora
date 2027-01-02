@@ -1,10 +1,12 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { BarChart3, Bookmark, KeyRound, Moon, Sun, Trophy } from 'lucide-react';
+import { useBranding } from '../lib/branding';
 
 export function Header() {
   const { pathname } = useLocation();
   const isQuiz = pathname.startsWith('/quiz');
+  const { branding, accentStyle } = useBranding();
   const [dark, setDark] = useState(() => document.documentElement.classList.contains('dark'));
 
   const toggleTheme = () => {
@@ -21,12 +23,24 @@ export function Header() {
           to="/"
           className="group flex items-center gap-2.5 text-slate-900 transition hover:opacity-90"
         >
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-md shadow-indigo-200 transition group-hover:scale-105">
-            <Trophy className="h-5 w-5" />
-          </span>
+          {branding.logoUrl ? (
+            <img
+              src={branding.logoUrl}
+              alt={branding.appName}
+              className="h-10 w-10 rounded-xl object-cover shadow-md transition group-hover:scale-105"
+            />
+          ) : (
+            <span
+              className={`flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br text-white shadow-md transition group-hover:scale-105 ${accentStyle.logoBg}`}
+            >
+              <Trophy className="h-5 w-5" />
+            </span>
+          )}
           <div className="leading-tight">
-            <div className="text-lg font-extrabold tracking-tight">CompWorld</div>
-            <div className="text-[11px] font-medium text-slate-500">Competitive Quiz Arena</div>
+            <div className="text-lg font-extrabold tracking-tight">{branding.appName}</div>
+            {branding.tagline && (
+              <div className="text-[11px] font-medium text-slate-500">{branding.tagline}</div>
+            )}
           </div>
         </Link>
 

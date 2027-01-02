@@ -7,13 +7,17 @@ import {
   KeyRound,
   Loader2,
   Lock,
+  Palette,
   Plus,
+  RotateCcw,
   Sparkles,
   Trash2,
+  Trophy,
   Upload,
 } from 'lucide-react';
 import { api, getSavedAdminPin, setSavedAdminPin } from '../lib/api';
-import { AccessCodeRecord, QuestionRecord, SystemStatus, Topic } from '../types';
+import { BRAND_ACCENT_STYLES, useBranding } from '../lib/branding';
+import { AccessCodeRecord, BrandAccent, BrandingConfig, QuestionRecord, SystemStatus, Topic } from '../types';
 
 const COLOR_OPTIONS = ['indigo', 'amber', 'cyan', 'emerald', 'sky', 'violet', 'rose', 'fuchsia'];
 const ICON_OPTIONS = [
@@ -36,7 +40,9 @@ const ICON_OPTIONS = [
 ];
 
 export function AdminPage() {
-  const [tab, setTab] = useState<'questions' | 'topics' | 'generate' | 'import' | 'access'>('questions');
+  const { branding, setBrandingLocal } = useBranding();
+  const [tab, setTab] = useState<'questions' | 'topics' | 'generate' | 'import' | 'access' | 'branding'>('questions');
+  const [brandDraft, setBrandDraft] = useState<BrandingConfig>(branding);
   const [topics, setTopics] = useState<Topic[]>([]);
   const [questions, setQuestions] = useState<QuestionRecord[]>([]);
   const [status, setStatus] = useState<SystemStatus | null>(null);
@@ -95,6 +101,10 @@ export function AdminPage() {
       setQuestions(qRes.questions);
       setStatus(sRes);
       if (!sRes.adminPinRequired) setPinUnlocked(true);
+      api
+        .getBranding()
+        .then((br) => setBrandDraft(br.branding))
+        .catch(() => {});
       api
         .listAccessCodes()
         .then((ac) => setAccessCodes(ac.codes))
@@ -286,6 +296,37 @@ export function AdminPage() {
     }
   };
 
+  const handleSaveBranding = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError('');
+    setBusy(true);
+    try {
+      const res = await api.updateBranding(brandDraft);
+      setBrandingLocal(res.branding);
+      setBrandDraft(res.branding);
+      flash('White-label branding updated live!');
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const handleResetBranding = async () => {
+    setError('');
+    setBusy(true);
+    try {
+      const res = await api.resetBranding();
+      setBrandingLocal(res.branding);
+      setBrandDraft(res.branding);
+      flash('Branding reset to defaults.');
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  };
+
   if (status?.adminPinRequired && !pinUnlocked) {
     return (
       <main className="mx-auto max-w-md px-4 py-16">
@@ -373,6 +414,7 @@ export function AdminPage() {
             ['generate', 'Generate (API / AI)'],
             ['import', 'Import / Export'],
             ['access', 'Access Codes'],
+            ['branding', 'Branding'],
           ] as const
         ).map(([id, label]) => (
           <button
@@ -949,6 +991,175 @@ export function AdminPage() {
                     </div>
                   </div>
                 ))
+              )}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* WHITE-LABEL BRANDING TAB */}
+      {tab === 'branding' && (
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_360px]">
+          <form
+            onSubmit={handleSaveBranding}
+            className="space-y-4 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm"
+          >
+            <div>
+              <h2 className="flex items-center gap-2 text-lg font-extrabold text-slate-900">
+                <Palette className="h-5 w-5 text-indigo-600" /> White-Label Branding
+              </h2>
+              <p className="text-xs text-slate-500">
+                Rebrand this app for any coaching center or creator instantly — no rebuild needed.
+                Changes also apply to the Private Access Gate screen.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div>
+                <label className="mb-1 block text-xs font-bold uppercase text-slate-600">
+                  Brand / Institute Name
+                </label>
+                <input
+                  required
+                  type="text"
+                  maxLength={60}
+                  value={brandDraft.appName}
+                  onChange={(e) => setBrandDraft({ ...brandDraft, appName: e.target.value })}
+                  placeholder="e.g. Sharma SSC Academy"
+                  className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-semibold outline-none focus:border-indigo-500"
+                />
+              </div>
+              <div>
+                <label className="mb-1 block text-xs font-bold uppercase text-slate-600">
+                  Tagline
+                </label>
+                <input
+                  type="text"
+                  maxLength={80}
+                  value={brandDraft.tagline}
+                  onChange={(e) => setBrandDraft({ ...brandDraft, tagline: e.target.value })}
+                  placeholder="e.g. Daily Live Quiz Arena"
+                  className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm outline-none focus:border-indigo-500"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label className="mb-1 block text-xs font-bold uppercase text-slate-600">
+                Logo URL (Optional)
+              </label>
+              <input
+                type="text"
+                maxLength={400}
+                value={brandDraft.logoUrl}
+                onChange={(e) => setBrandDraft({ ...brandDraft, logoUrl: e.target.value })}
+                placeholder="https://example.com/logo.png (leave blank for Trophy icon)"
+                className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm outline-none focus:border-indigo-500"
+              />
+            </div>
+
+            <div>
+              <label className="mb-2 block text-xs font-bold uppercase text-slate-600">
+                Accent Theme
+              </label>
+              <div className="grid grid-cols-3 gap-2 sm:grid-cols-6">
+                {(Object.keys(BRAND_ACCENT_STYLES) as BrandAccent[]).map((key) => {
+                  const st = BRAND_ACCENT_STYLES[key];
+                  const active = brandDraft.accent === key;
+                  return (
+                    <button
+                      key={key}
+                      type="button"
+                      onClick={() => setBrandDraft({ ...brandDraft, accent: key })}
+                      className={`flex flex-col items-center gap-1.5 rounded-xl border-2 p-2 text-xs font-bold transition ${
+                        active
+                          ? 'border-slate-900 bg-slate-50 shadow-xs'
+                          : 'border-slate-200 hover:border-slate-300'
+                      }`}
+                    >
+                      <span className={`h-6 w-6 rounded-full ${st.swatch}`} />
+                      <span>{st.label}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div>
+              <label className="mb-1 block text-xs font-bold uppercase text-slate-600">
+                Contact / Help Note (Shown on Access Gate)
+              </label>
+              <input
+                type="text"
+                maxLength={160}
+                value={brandDraft.contactNote}
+                onChange={(e) => setBrandDraft({ ...brandDraft, contactNote: e.target.value })}
+                placeholder="e.g. Need an access code? WhatsApp +91 98765 43210"
+                className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm outline-none focus:border-indigo-500"
+              />
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3 pt-2">
+              <button
+                type="submit"
+                disabled={busy}
+                className="rounded-xl bg-indigo-600 px-6 py-2.5 text-sm font-extrabold text-white shadow hover:bg-indigo-700 disabled:opacity-60"
+              >
+                Save & Apply Live
+              </button>
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() => void handleResetBranding()}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold text-slate-600 hover:bg-slate-50"
+              >
+                <RotateCcw className="h-3.5 w-3.5" /> Reset Defaults
+              </button>
+            </div>
+          </form>
+
+          {/* Live Preview Card */}
+          <div className="space-y-4">
+            <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+              <div className="mb-3 text-xs font-bold uppercase tracking-wide text-slate-500">
+                Live Preview
+              </div>
+              <div className="flex items-center gap-3 rounded-2xl border border-slate-100 bg-slate-50 p-3">
+                {brandDraft.logoUrl ? (
+                  <img
+                    src={brandDraft.logoUrl}
+                    alt="Preview"
+                    className="h-10 w-10 rounded-xl object-cover"
+                  />
+                ) : (
+                  <span
+                    className={`flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br text-white ${BRAND_ACCENT_STYLES[brandDraft.accent].logoBg}`}
+                  >
+                    <Trophy className="h-5 w-5" />
+                  </span>
+                )}
+                <div>
+                  <div className="text-base font-extrabold text-slate-900">
+                    {brandDraft.appName || 'CompWorld'}
+                  </div>
+                  <div className="text-[11px] text-slate-500">
+                    {brandDraft.tagline || 'Competitive Quiz Arena'}
+                  </div>
+                </div>
+              </div>
+
+              <div
+                className={`mt-4 rounded-2xl bg-gradient-to-br p-5 text-white ${BRAND_ACCENT_STYLES[brandDraft.accent].hero}`}
+              >
+                <div className="text-lg font-black">{brandDraft.appName || 'CompWorld'}</div>
+                <div className="mt-1 text-xs text-white/90">
+                  {brandDraft.tagline || 'Pick a Topic. Challenge Your Friends.'}
+                </div>
+              </div>
+              {brandDraft.contactNote && (
+                <div className="mt-3 text-center text-[11px] text-slate-500">
+                  {brandDraft.contactNote}
+                </div>
               )}
             </div>
           </div>

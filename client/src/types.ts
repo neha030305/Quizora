@@ -187,3 +187,13 @@ export interface AccessCodeRecord {
   expiresAt: string | null;
   createdAt: string;
 }
+
+export type BrandAccent = 'indigo' | 'emerald' | 'rose' | 'amber' | 'sky' | 'violet';
+
+export interface BrandingConfig {
+  appName: string;
+  tagline: string;
+  logoUrl: string;
+  accent: BrandAccent;
+  contactNote: string;
+}

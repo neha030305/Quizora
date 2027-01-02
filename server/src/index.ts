@@ -17,6 +17,7 @@ import {
   isAccessRequired,
   requireAccessMiddleware,
 } from './routes/access.js';
+import { brandingRouter } from './routes/branding.js';
 import { createRateLimiter } from './middleware/rateLimit.js';
 import { getAiStatus } from './services/questionService.js';
 import { registerSocketHandlers } from './sockets.js';
@@ -86,6 +87,7 @@ async function bootstrap() {
   });
 
   app.use('/api', apiLimiter);
+  app.use('/api/branding', brandingRouter);
   app.use('/api/access', accessRouter);
   app.use('/api/solo/start', quizStartLimiter);
   app.use('/api/questions/generate', generateLimiter);

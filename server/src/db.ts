@@ -111,6 +111,11 @@ export async function initDatabase(): Promise<Database> {
       created_at TEXT NOT NULL,
       FOREIGN KEY (access_code_id) REFERENCES access_codes(id) ON DELETE CASCADE
     );
+
+    CREATE TABLE IF NOT EXISTS app_settings (
+      key TEXT PRIMARY KEY,
+      value TEXT NOT NULL
+    );
   `);
 
   dbInstance.run('PRAGMA foreign_keys = ON;');
@@ -1176,4 +1181,71 @@ export function validateAccessToken(token: string | undefined | null): {
   }
   stmt.free();
   return result;
+}
+
+export type BrandAccent = 'indigo' | 'emerald' | 'rose' | 'amber' | 'sky' | 'violet';
+
+export interface BrandingConfig {
+  appName: string;
+  tagline: string;
+  logoUrl: string;
+  accent: BrandAccent;
+  contactNote: string;
+}
+
+const VALID_ACCENTS: BrandAccent[] = ['indigo', 'emerald', 'rose', 'amber', 'sky', 'violet'];
+
+export function getBrandingDefaults(): BrandingConfig {
+  const envAccent = (process.env.APP_ACCENT?.trim().toLowerCase() ?? 'indigo') as BrandAccent;
+  return {
+    appName: process.env.APP_NAME?.trim() || 'CompWorld',
+    tagline: process.env.APP_TAGLINE?.trim() || 'Competitive Quiz Arena',
+    logoUrl: process.env.APP_LOGO_URL?.trim() || '',
+    accent: VALID_ACCENTS.includes(envAccent) ? envAccent : 'indigo',
+    contactNote: process.env.SUPPORT_CONTACT?.trim() || '',
+  };
+}
+
+export function getBranding(): BrandingConfig {
+  const db = getDb();
+  const defaults = getBrandingDefaults();
+  const rows = mapRows<{ key: string; value: string }>(
+    db.exec('SELECT key, value FROM app_settings WHERE key LIKE "brand_%"')
+  );
+  const map = new Map(rows.map((r) => [r.key, r.value]));
+
+  const accentCandidate = (map.get('brand_accent') ?? defaults.accent) as BrandAccent;
+  return {
+    appName: map.get('brand_name') ?? defaults.appName,
+    tagline: map.get('brand_tagline') ?? defaults.tagline,
+    logoUrl: map.get('brand_logo_url') ?? defaults.logoUrl,
+    accent: VALID_ACCENTS.includes(accentCandidate) ? accentCandidate : defaults.accent,
+    contactNote: map.get('brand_contact_note') ?? defaults.contactNote,
+  };
+}
+
+export function updateBranding(input: Partial<BrandingConfig>): BrandingConfig {
+  const db = getDb();
+  const stmt = db.prepare(
+    'INSERT OR REPLACE INTO app_settings (key, value) VALUES (?, ?)'
+  );
+  if (input.appName !== undefined) stmt.run(['brand_name', input.appName.trim().slice(0, 60)]);
+  if (input.tagline !== undefined) stmt.run(['brand_tagline', input.tagline.trim().slice(0, 80)]);
+  if (input.logoUrl !== undefined) stmt.run(['brand_logo_url', input.logoUrl.trim().slice(0, 400)]);
+  if (input.accent !== undefined && VALID_ACCENTS.includes(input.accent)) {
+    stmt.run(['brand_accent', input.accent]);
+  }
+  if (input.contactNote !== undefined) {
+    stmt.run(['brand_contact_note', input.contactNote.trim().slice(0, 160)]);
+  }
+  stmt.free();
+  persist();
+  return getBranding();
+}
+
+export function resetBranding(): BrandingConfig {
+  const db = getDb();
+  db.run('DELETE FROM app_settings WHERE key LIKE "brand_%"');
+  persist();
+  return getBrandingDefaults();
 }

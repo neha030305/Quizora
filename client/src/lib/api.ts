@@ -1,5 +1,6 @@
 import {
   AccessCodeRecord,
+  BrandingConfig,
   HistorySummary,
   MatchResultPayload,
   PublicQuestion,
@@ -52,6 +53,15 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
 
 export const api = {
   getSystemStatus: () => request<SystemStatus>('/api/system/status'),
+
+  getBranding: () => request<{ branding: BrandingConfig }>('/api/branding'),
+  updateBranding: (body: Partial<BrandingConfig>) =>
+    request<{ branding: BrandingConfig }>('/api/branding', {
+      method: 'PUT',
+      body: JSON.stringify(body),
+    }),
+  resetBranding: () =>
+    request<{ branding: BrandingConfig }>('/api/branding', { method: 'DELETE' }),
 
   getAccessStatus: () =>
     request<{ required: boolean; unlocked: boolean; label?: string }>('/api/access/status'),
