@@ -8,7 +8,7 @@ import { reconnectSocketWithToken } from '../lib/socket';
 export function AccessGate({ children }: { children: ReactNode }) {
   const { pathname } = useLocation();
   const isAdminRoute = pathname.startsWith('/admin');
-  const { branding, accentStyle } = useBranding();
+  const { branding } = useBranding();
 
   const [checking, setChecking] = useState(true);
   const [locked, setLocked] = useState(false);
@@ -75,9 +75,7 @@ export function AccessGate({ children }: { children: ReactNode }) {
             className="mx-auto h-16 w-16 rounded-2xl object-cover shadow-lg"
           />
         ) : (
-          <div
-            className={`mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br text-white shadow-lg ${accentStyle.logoBg}`}
-          >
+          <div className="brand-gradient mx-auto flex h-14 w-14 items-center justify-center rounded-2xl shadow-lg">
             <Lock className="h-7 w-7" />
           </div>
         )}
@@ -108,7 +106,7 @@ export function AccessGate({ children }: { children: ReactNode }) {
           <button
             type="submit"
             disabled={submitting}
-            className={`inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r py-3.5 text-sm font-extrabold text-white shadow-lg transition hover:scale-[1.01] disabled:opacity-60 ${accentStyle.button}`}
+            className="brand-gradient inline-flex w-full items-center justify-center gap-2 rounded-2xl py-3.5 text-sm font-extrabold shadow-lg transition hover:scale-[1.01] disabled:opacity-60"
           >
             {submitting ? (
               <Loader2 className="h-4 w-4 animate-spin" />

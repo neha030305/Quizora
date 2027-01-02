@@ -1193,17 +1193,35 @@ export function validateAccessToken(token: string | undefined | null): {
   return result;
 }
 
-export type BrandAccent = 'indigo' | 'emerald' | 'rose' | 'amber' | 'sky' | 'violet';
+export type BrandAccent =
+  | 'indigo'
+  | 'emerald'
+  | 'rose'
+  | 'amber'
+  | 'sky'
+  | 'violet'
+  | 'monochrome'
+  | 'custom';
 
 export interface BrandingConfig {
   appName: string;
   tagline: string;
   logoUrl: string;
   accent: BrandAccent;
+  customHex: string;
   contactNote: string;
 }
 
-const VALID_ACCENTS: BrandAccent[] = ['indigo', 'emerald', 'rose', 'amber', 'sky', 'violet'];
+const VALID_ACCENTS: BrandAccent[] = [
+  'indigo',
+  'emerald',
+  'rose',
+  'amber',
+  'sky',
+  'violet',
+  'monochrome',
+  'custom',
+];
 
 export function getBrandingDefaults(): BrandingConfig {
   const envAccent = (process.env.APP_ACCENT?.trim().toLowerCase() ?? 'indigo') as BrandAccent;
@@ -1212,6 +1230,7 @@ export function getBrandingDefaults(): BrandingConfig {
     tagline: process.env.APP_TAGLINE?.trim() || 'Competitive Quiz Arena',
     logoUrl: process.env.APP_LOGO_URL?.trim() || '',
     accent: VALID_ACCENTS.includes(envAccent) ? envAccent : 'indigo',
+    customHex: process.env.APP_COLOR_HEX?.trim() || '#111827',
     contactNote: process.env.SUPPORT_CONTACT?.trim() || '',
   };
 }
@@ -1230,6 +1249,7 @@ export function getBranding(): BrandingConfig {
     tagline: map.get('brand_tagline') ?? defaults.tagline,
     logoUrl: map.get('brand_logo_url') ?? defaults.logoUrl,
     accent: VALID_ACCENTS.includes(accentCandidate) ? accentCandidate : defaults.accent,
+    customHex: map.get('brand_custom_hex') ?? defaults.customHex,
     contactNote: map.get('brand_contact_note') ?? defaults.contactNote,
   };
 }
@@ -1244,6 +1264,9 @@ export function updateBranding(input: Partial<BrandingConfig>): BrandingConfig {
   if (input.logoUrl !== undefined) stmt.run(['brand_logo_url', input.logoUrl.trim().slice(0, 400)]);
   if (input.accent !== undefined && VALID_ACCENTS.includes(input.accent)) {
     stmt.run(['brand_accent', input.accent]);
+  }
+  if (input.customHex !== undefined && /^#[0-9a-fA-F]{6}$/.test(input.customHex.trim())) {
+    stmt.run(['brand_custom_hex', input.customHex.trim()]);
   }
   if (input.contactNote !== undefined) {
     stmt.run(['brand_contact_note', input.contactNote.trim().slice(0, 160)]);

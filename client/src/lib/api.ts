@@ -54,6 +54,11 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
 
 export const api = {
   getSystemStatus: () => request<SystemStatus>('/api/system/status'),
+  verifyAdminPin: (pin: string) =>
+    request<{ ok: boolean; required: boolean }>('/api/system/verify-pin', {
+      method: 'POST',
+      body: JSON.stringify({ pin }),
+    }),
 
   getBranding: () => request<{ branding: BrandingConfig }>('/api/branding'),
   updateBranding: (body: Partial<BrandingConfig>) =>

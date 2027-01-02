@@ -5,26 +5,68 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
+:root {
+  --brand-primary: #4f46e5;
+  --brand-secondary: #7c3aed;
+  --brand-glow-1: rgba(79, 70, 229, 0.11);
+  --brand-glow-2: rgba(124, 58, 237, 0.08);
+  --brand-contrast: #ffffff;
+}
+
 @layer base {
   body {
     font-family: var(--font-sans);
-    background-image: radial-gradient(circle at 12% 8%, rgba(99, 102, 241, 0.08), transparent 36%),
-      radial-gradient(circle at 88% 12%, rgba(16, 185, 129, 0.07), transparent 34%),
-      radial-gradient(circle at 50% 92%, rgba(244, 63, 94, 0.05), transparent 40%);
+    background-image:
+      radial-gradient(circle at 12% 8%, var(--brand-glow-1), transparent 38%),
+      radial-gradient(circle at 88% 12%, var(--brand-glow-2), transparent 34%),
+      radial-gradient(circle at 50% 92%, var(--brand-glow-1), transparent 42%);
     min-height: 100vh;
     transition: background-color 0.2s ease, color 0.2s ease;
   }
 
+  .brand-gradient {
+    background-image: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+    color: var(--brand-contrast);
+  }
+
+  .brand-solid {
+    background-color: var(--brand-primary);
+    color: var(--brand-contrast);
+  }
+
+  html.dark .brand-gradient,
+  html.dark .brand-solid {
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14);
+  }
+
   html.dark body {
-    background-color: #0b1120;
+    background-color: #0a0f1c;
     color: #e2e8f0;
-    background-image: radial-gradient(circle at 12% 8%, rgba(99, 102, 241, 0.16), transparent 38%),
-      radial-gradient(circle at 88% 12%, rgba(16, 185, 129, 0.1), transparent 34%);
+    background-image:
+      radial-gradient(circle at 12% 8%, var(--brand-glow-1), transparent 40%),
+      radial-gradient(circle at 88% 12%, var(--brand-glow-2), transparent 36%);
   }
 
   html.dark header {
-    background-color: rgba(15, 23, 42, 0.88) !important;
+    background-color: rgba(15, 23, 42, 0.9) !important;
     border-color: rgba(51, 65, 85, 0.75) !important;
+  }
+
+  /* Crisp dark-mode header nav pills instead of harsh pastel boxes */
+  html.dark header nav a {
+    background-color: rgba(30, 41, 59, 0.85) !important;
+    border-color: rgba(71, 85, 105, 0.7) !important;
+    color: #e2e8f0 !important;
+  }
+
+  html.dark header nav a:hover {
+    background-color: rgba(51, 65, 85, 0.95) !important;
+  }
+
+  html.dark header nav button {
+    background-color: rgba(30, 41, 59, 0.85) !important;
+    border-color: rgba(71, 85, 105, 0.7) !important;
+    color: #e2e8f0 !important;
   }
 
   html.dark .bg-white {

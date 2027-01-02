@@ -1,6 +1,7 @@
 import 'dotenv/config';
 import express from 'express';
 import http from 'node:http';
+import crypto from 'node:crypto';
 import cors from 'cors';
 import path from 'node:path';
 import fs from 'node:fs';
@@ -70,6 +71,24 @@ async function bootstrap() {
       adminPinRequired: Boolean(process.env.ADMIN_PIN?.trim()),
       accessRequired: isAccessRequired(),
     });
+  });
+
+  // Strictly verify Admin PIN server-side using constant-time comparison
+  app.post('/api/system/verify-pin', (req, res) => {
+    const expected = process.env.ADMIN_PIN?.trim();
+    if (!expected) {
+      res.json({ ok: true, required: false });
+      return;
+    }
+    const provided = String(req.body?.pin ?? '').trim();
+    const a = Buffer.from(provided);
+    const b = Buffer.from(expected);
+    const match = a.length === b.length && crypto.timingSafeEqual(a, b);
+    if (!match) {
+      res.status(401).json({ ok: false, error: 'Incorrect Admin PIN.' });
+      return;
+    }
+    res.json({ ok: true, required: true });
   });
 
   const quizStartLimiter = createRateLimiter({

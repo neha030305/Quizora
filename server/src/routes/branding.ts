@@ -23,7 +23,13 @@ const brandingSchema = z.object({
       'Logo URL must start with https://, http://, or /'
     )
     .optional(),
-  accent: z.enum(['indigo', 'emerald', 'rose', 'amber', 'sky', 'violet']).optional(),
+  accent: z
+    .enum(['indigo', 'emerald', 'rose', 'amber', 'sky', 'violet', 'monochrome', 'custom'])
+    .optional(),
+  customHex: z
+    .string()
+    .regex(/^#[0-9a-fA-F]{6}$/, 'Custom color must be a valid hex color like #111827')
+    .optional(),
   contactNote: z.string().max(160).optional(),
 });
 

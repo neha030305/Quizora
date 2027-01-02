@@ -188,13 +188,22 @@ export interface AccessCodeRecord {
   createdAt: string;
 }
 
-export type BrandAccent = 'indigo' | 'emerald' | 'rose' | 'amber' | 'sky' | 'violet';
+export type BrandAccent =
+  | 'indigo'
+  | 'emerald'
+  | 'rose'
+  | 'amber'
+  | 'sky'
+  | 'violet'
+  | 'monochrome'
+  | 'custom';
 
 export interface BrandingConfig {
   appName: string;
   tagline: string;
   logoUrl: string;
   accent: BrandAccent;
+  customHex: string;
   contactNote: string;
 }
 

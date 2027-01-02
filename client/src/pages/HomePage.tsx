@@ -8,7 +8,7 @@ import { Topic } from '../types';
 import { TopicCard } from '../components/TopicCard';
 
 export function HomePage() {
-  const { accentStyle } = useBranding();
+  const { palette } = useBranding();
   const [topics, setTopics] = useState<Topic[]>([]);
   const [query, setQuery] = useState('');
   const [loading, setLoading] = useState(true);
@@ -32,9 +32,7 @@ export function HomePage() {
   return (
     <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
       {/* Hero Banner */}
-      <section
-        className={`relative overflow-hidden rounded-3xl bg-gradient-to-br p-6 text-white shadow-xl sm:p-10 ${accentStyle.hero}`}
-      >
+      <section className="brand-gradient relative overflow-hidden rounded-3xl p-6 shadow-xl sm:p-10">
         <div className="relative z-10 flex flex-col justify-between gap-6 md:flex-row md:items-center">
           <div className="max-w-xl">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-xs font-bold uppercase tracking-wider">
@@ -46,7 +44,7 @@ export function HomePage() {
               <br />
               Challenge Your Friends.
             </h1>
-            <p className="mt-3 text-sm text-indigo-100 sm:text-base">
+            <p className="mt-3 text-sm opacity-90 sm:text-base">
               Choose a subject block to practice alone, or create a private room with a 6-digit
               code just like Ludo King Friends — with an overall timer, negative marking, speed
               bonuses, and full answer explanations.
@@ -54,14 +52,15 @@ export function HomePage() {
             <div className="mt-5 flex flex-wrap gap-3">
               <Link
                 to="/join"
-                className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-extrabold text-indigo-700 shadow-lg transition hover:scale-[1.02] hover:bg-indigo-50"
+                className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-extrabold shadow-lg transition hover:scale-[1.02] hover:bg-slate-50"
+                style={{ color: palette.primary === '#ffffff' ? '#0f172a' : palette.primary }}
               >
                 <KeyRound className="h-4 w-4" />
                 Join Room with Code
               </Link>
               <a
                 href="#topics"
-                className="inline-flex items-center gap-2 rounded-xl bg-white/15 px-5 py-3 text-sm font-bold text-white ring-1 ring-white/30 transition hover:bg-white/25"
+                className="inline-flex items-center gap-2 rounded-xl bg-white/15 px-5 py-3 text-sm font-bold ring-1 ring-white/30 transition hover:bg-white/25"
               >
                 <Trophy className="h-4 w-4" />
                 Browse Topic Blocks
@@ -82,12 +81,12 @@ export function HomePage() {
             <div className="rounded-2xl bg-white/15 p-4 backdrop-blur">
               <Users className="mx-auto h-6 w-6 text-amber-300" />
               <div className="mt-1 text-xl font-black">Up to 200</div>
-              <div className="text-[11px] font-medium text-indigo-100">Players / Room</div>
+              <div className="text-[11px] font-medium opacity-85">Players / Room</div>
             </div>
             <div className="rounded-2xl bg-white/15 p-4 backdrop-blur">
               <Trophy className="mx-auto h-6 w-6 text-emerald-300" />
               <div className="mt-1 text-xl font-black">Live</div>
-              <div className="text-[11px] font-medium text-indigo-100">Final Results Sheet</div>
+              <div className="text-[11px] font-medium opacity-85">Final Results Sheet</div>
             </div>
           </div>
         </div>

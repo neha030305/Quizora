@@ -8,6 +8,7 @@ import {
   KeyRound,
   Loader2,
   Lock,
+  LogOut,
   Palette,
   Plus,
   RefreshCw,
@@ -17,9 +18,15 @@ import {
   Trophy,
   Upload,
   Users,
+  Wand2,
 } from 'lucide-react';
 import { api, getSavedAdminPin, setSavedAdminPin } from '../lib/api';
-import { BRAND_ACCENT_STYLES, useBranding } from '../lib/branding';
+import {
+  BRAND_ACCENT_STYLES,
+  extractDominantColorFromImage,
+  getBrandPalette,
+  useBranding,
+} from '../lib/branding';
 import {
   AccessCodeRecord,
   ActivityOverview,
@@ -67,6 +74,11 @@ export function AdminPage() {
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [pinInput, setPinInput] = useState(getSavedAdminPin());
   const [pinUnlocked, setPinUnlocked] = useState(false);
+  const [checkingAuth, setCheckingAuth] = useState(true);
+  const [pinError, setPinError] = useState('');
+  const [pinBusy, setPinBusy] = useState(false);
+  const [detectingColor, setDetectingColor] = useState(false);
+  const [colorHint, setColorHint] = useState('');
 
   const [filterTopic, setFilterTopic] = useState('all');
   const [search, setSearch] = useState('');
@@ -113,7 +125,6 @@ export function AdminPage() {
       setTopics(tRes.topics);
       setQuestions(qRes.questions);
       setStatus(sRes);
-      if (!sRes.adminPinRequired) setPinUnlocked(true);
       api
         .getBranding()
         .then((br) => setBrandDraft(br.branding))
@@ -136,10 +147,133 @@ export function AdminPage() {
     }
   };
 
+  // Verify Admin PIN server-side BEFORE showing any admin panel controls or data
   useEffect(() => {
-    void loadAll();
+    let active = true;
+    const bootstrapAuth = async () => {
+      try {
+        const sRes = await api.getSystemStatus();
+        if (!active) return;
+        setStatus(sRes);
+
+        if (!sRes.adminPinRequired) {
+          setPinUnlocked(true);
+          setCheckingAuth(false);
+          await loadAll();
+          return;
+        }
+
+        const saved = getSavedAdminPin();
+        if (saved) {
+          try {
+            const verify = await api.verifyAdminPin(saved);
+            if (!active) return;
+            if (verify.ok) {
+              setPinUnlocked(true);
+              setCheckingAuth(false);
+              await loadAll();
+              return;
+            }
+          } catch {
+            if (!active) return;
+            setSavedAdminPin('');
+            setPinInput('');
+          }
+        }
+        setPinUnlocked(false);
+      } catch (err) {
+        if (!active) return;
+        setPinError((err as Error).message);
+      } finally {
+        if (active) setCheckingAuth(false);
+      }
+    };
+    void bootstrapAuth();
+    return () => {
+      active = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useEffect(() => {
+    if (pinUnlocked && !checkingAuth) {
+      void loadAll();
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [filterTopic]);
+
+  const handleUnlockAdmin = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const candidate = pinInput.trim();
+    if (!candidate) {
+      setPinError('Please enter your Admin PIN.');
+      return;
+    }
+    setPinBusy(true);
+    setPinError('');
+    try {
+      const res = await api.verifyAdminPin(candidate);
+      if (!res.ok) {
+        setPinError('Incorrect Admin PIN.');
+        return;
+      }
+      setSavedAdminPin(candidate);
+      setPinUnlocked(true);
+      await loadAll();
+    } catch (err) {
+      setSavedAdminPin('');
+      setPinUnlocked(false);
+      setPinError((err as Error).message || 'Incorrect Admin PIN.');
+    } finally {
+      setPinBusy(false);
+    }
+  };
+
+  const handleLockAdmin = () => {
+    setSavedAdminPin('');
+    setPinInput('');
+    setPinUnlocked(false);
+    setPinError('');
+    setActivity(null);
+    setAccessCodes([]);
+  };
+
+  const handleAutoDetectLogoColor = async () => {
+    setColorHint('');
+    if (!brandDraft.logoUrl.trim()) {
+      setColorHint('Paste a Logo URL first, then click Auto-Match.');
+      return;
+    }
+    setDetectingColor(true);
+    try {
+      const result = await extractDominantColorFromImage(brandDraft.logoUrl);
+      if (!result) {
+        setColorHint(
+          'This logo host blocks automatic color reading (CORS). Click "B&W" for black-and-white logos or pick a color manually below.'
+        );
+        return;
+      }
+      if (result.isMonochrome) {
+        setBrandDraft((prev) => ({
+          ...prev,
+          accent: 'monochrome',
+          customHex: '#111827',
+        }));
+        setColorHint('Detected a black & white logo — switched theme to B&W.');
+        flash('Detected B&W logo! Click "Save & Apply Live" to publish.');
+      } else {
+        setBrandDraft((prev) => ({
+          ...prev,
+          accent: 'custom',
+          customHex: result.hex,
+        }));
+        setColorHint(`Matched dominant logo color: ${result.hex}`);
+        flash(`Matched logo color ${result.hex}! Click "Save & Apply Live" to publish.`);
+      }
+    } finally {
+      setDetectingColor(false);
+    }
+  };
 
   const flash = (msg: string) => {
     setNotice(msg);
@@ -368,32 +502,58 @@ export function AdminPage() {
     }
   };
 
+  if (checkingAuth) {
+    return (
+      <main className="mx-auto flex min-h-[60vh] max-w-md items-center justify-center px-4">
+        <div className="flex items-center gap-2 text-sm font-semibold text-slate-500">
+          <Loader2 className="h-5 w-5 animate-spin" style={{ color: 'var(--brand-primary)' }} />
+          Verifying admin access...
+        </div>
+      </main>
+    );
+  }
+
   if (status?.adminPinRequired && !pinUnlocked) {
     return (
       <main className="mx-auto max-w-md px-4 py-16">
-        <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-lg">
-          <Lock className="mx-auto h-10 w-10 text-indigo-600" />
-          <h1 className="mt-3 text-center text-xl font-black text-slate-900">
+        <form
+          onSubmit={handleUnlockAdmin}
+          className="rounded-3xl border border-slate-200 bg-white p-8 shadow-lg"
+        >
+          <div className="brand-gradient mx-auto flex h-12 w-12 items-center justify-center rounded-2xl shadow-md">
+            <Lock className="h-6 w-6" />
+          </div>
+          <h1 className="mt-4 text-center text-xl font-black text-slate-900">
             Admin PIN Required
           </h1>
+          <p className="mt-1 text-center text-xs text-slate-500">
+            Enter your server <code>ADMIN_PIN</code> to unlock owner controls.
+          </p>
           <input
             type="password"
+            autoFocus
             value={pinInput}
-            onChange={(e) => setPinInput(e.target.value)}
-            placeholder="Enter ADMIN_PIN"
-            className="mt-5 w-full rounded-xl border border-slate-200 px-4 py-3 text-center text-base font-bold outline-none focus:border-indigo-500"
-          />
-          <button
-            type="button"
-            onClick={() => {
-              setSavedAdminPin(pinInput);
-              setPinUnlocked(true);
+            onChange={(e) => {
+              setPinInput(e.target.value);
+              if (pinError) setPinError('');
             }}
-            className="mt-4 w-full rounded-xl bg-indigo-600 py-3 text-sm font-bold text-white"
+            placeholder="Enter ADMIN_PIN"
+            className="mt-5 w-full rounded-xl border border-slate-200 px-4 py-3 text-center text-base font-bold outline-none focus:border-slate-500"
+          />
+          {pinError && (
+            <div className="mt-3 rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-center text-xs font-semibold text-rose-700">
+              {pinError}
+            </div>
+          )}
+          <button
+            type="submit"
+            disabled={pinBusy}
+            className="brand-gradient mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl py-3 text-sm font-bold shadow-md disabled:opacity-60"
           >
+            {pinBusy && <Loader2 className="h-4 w-4 animate-spin" />}
             Unlock Admin
           </button>
-        </div>
+        </form>
       </main>
     );
   }
@@ -424,14 +584,24 @@ export function AdminPage() {
           <span className="rounded-full bg-indigo-50 px-3 py-1 text-xs font-bold text-indigo-700">
             {questions.length} MCQs Loaded
           </span>
+          {status?.adminPinRequired && (
+            <button
+              type="button"
+              onClick={handleLockAdmin}
+              className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-bold text-slate-700 transition hover:bg-slate-50"
+            >
+              <LogOut className="h-3.5 w-3.5" /> Lock Admin
+            </button>
+          )}
         </div>
       </div>
 
       {status && !status.adminPinRequired && (
-        <div className="rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-xs font-semibold text-amber-900">
-          <strong>Security reminder:</strong> <code>ADMIN_PIN</code> is not set in{' '}
-          <code>server/.env</code>. Set it before deploying publicly on GitHub/Railway/Render so
-          only you can add, edit, or delete topics and questions.
+        <div className="rounded-xl border border-rose-300 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-900">
+          <strong>Admin password is NOT enabled on this server:</strong> <code>ADMIN_PIN</code> is
+          not set, so anyone visiting <code>/admin</code> can enter without a password. Add{' '}
+          <code>ADMIN_PIN=your-secret-pin</code> in <strong>Render Dashboard → Environment</strong>{' '}
+          (or <code>server/.env</code>) and redeploy to lock it immediately.
         </div>
       )}
 
@@ -465,7 +635,7 @@ export function AdminPage() {
             onClick={() => setTab(id)}
             className={`rounded-xl px-4 py-2 text-sm font-bold transition ${
               tab === id
-                ? 'bg-indigo-600 text-white shadow-sm'
+                ? 'brand-solid shadow-sm'
                 : 'bg-white text-slate-600 ring-1 ring-slate-200 hover:bg-slate-50'
             }`}
           >
@@ -1090,21 +1260,42 @@ export function AdminPage() {
               <label className="mb-1 block text-xs font-bold uppercase text-slate-600">
                 Logo URL (Optional)
               </label>
-              <input
-                type="text"
-                maxLength={400}
-                value={brandDraft.logoUrl}
-                onChange={(e) => setBrandDraft({ ...brandDraft, logoUrl: e.target.value })}
-                placeholder="https://example.com/logo.png (leave blank for Trophy icon)"
-                className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm outline-none focus:border-indigo-500"
-              />
+              <div className="flex flex-col gap-2 sm:flex-row">
+                <input
+                  type="text"
+                  maxLength={400}
+                  value={brandDraft.logoUrl}
+                  onChange={(e) => {
+                    setBrandDraft({ ...brandDraft, logoUrl: e.target.value });
+                    if (colorHint) setColorHint('');
+                  }}
+                  placeholder="https://example.com/logo.png (leave blank for Trophy icon)"
+                  className="flex-1 rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm outline-none focus:border-slate-500"
+                />
+                <button
+                  type="button"
+                  disabled={detectingColor}
+                  onClick={() => void handleAutoDetectLogoColor()}
+                  className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-xs font-bold text-slate-800 transition hover:bg-slate-100 disabled:opacity-60"
+                >
+                  {detectingColor ? (
+                    <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                  ) : (
+                    <Wand2 className="h-3.5 w-3.5" />
+                  )}
+                  Auto-Match Logo
+                </button>
+              </div>
+              {colorHint && (
+                <p className="mt-1.5 text-[11px] font-semibold text-amber-700">{colorHint}</p>
+              )}
             </div>
 
             <div>
               <label className="mb-2 block text-xs font-bold uppercase text-slate-600">
-                Accent Theme
+                Website Theme Color
               </label>
-              <div className="grid grid-cols-3 gap-2 sm:grid-cols-6">
+              <div className="grid grid-cols-4 gap-2 sm:grid-cols-8">
                 {(Object.keys(BRAND_ACCENT_STYLES) as BrandAccent[]).map((key) => {
                   const st = BRAND_ACCENT_STYLES[key];
                   const active = brandDraft.accent === key;
@@ -1113,17 +1304,64 @@ export function AdminPage() {
                       key={key}
                       type="button"
                       onClick={() => setBrandDraft({ ...brandDraft, accent: key })}
-                      className={`flex flex-col items-center gap-1.5 rounded-xl border-2 p-2 text-xs font-bold transition ${
+                      className={`flex flex-col items-center gap-1.5 rounded-xl border-2 p-2 text-[11px] font-bold transition ${
                         active
                           ? 'border-slate-900 bg-slate-50 shadow-xs'
                           : 'border-slate-200 hover:border-slate-300'
                       }`}
                     >
-                      <span className={`h-6 w-6 rounded-full ${st.swatch}`} />
+                      <span
+                        className={`h-6 w-6 rounded-full ${key === 'custom' ? '' : st.swatch}`}
+                        style={
+                          key === 'custom'
+                            ? { backgroundColor: brandDraft.customHex || '#4f46e5' }
+                            : undefined
+                        }
+                      />
                       <span>{st.label}</span>
                     </button>
                   );
                 })}
+              </div>
+
+              <div className="mt-3 flex flex-wrap items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-3">
+                <input
+                  type="color"
+                  aria-label="Custom Brand Color"
+                  value={
+                    /^#[0-9a-fA-F]{6}$/.test(brandDraft.customHex)
+                      ? brandDraft.customHex
+                      : '#4f46e5'
+                  }
+                  onChange={(e) =>
+                    setBrandDraft({
+                      ...brandDraft,
+                      accent: 'custom',
+                      customHex: e.target.value,
+                    })
+                  }
+                  className="h-9 w-12 cursor-pointer rounded-lg border border-slate-300 bg-white p-0.5"
+                />
+                <div className="flex flex-1 flex-col gap-0.5">
+                  <span className="text-[11px] font-bold text-slate-700">
+                    Custom Hex Color (matches any exact logo color)
+                  </span>
+                  <input
+                    type="text"
+                    maxLength={7}
+                    value={brandDraft.customHex}
+                    onChange={(e) => {
+                      const val = e.target.value;
+                      setBrandDraft({
+                        ...brandDraft,
+                        accent: /^#[0-9a-fA-F]{6}$/.test(val) ? 'custom' : brandDraft.accent,
+                        customHex: val,
+                      });
+                    }}
+                    placeholder="#111827"
+                    className="w-32 rounded-lg border border-slate-200 bg-white px-2.5 py-1 font-mono text-xs font-bold uppercase outline-none focus:border-slate-500"
+                  />
+                </div>
               </div>
             </div>
 
@@ -1145,7 +1383,7 @@ export function AdminPage() {
               <button
                 type="submit"
                 disabled={busy}
-                className="rounded-xl bg-indigo-600 px-6 py-2.5 text-sm font-extrabold text-white shadow hover:bg-indigo-700 disabled:opacity-60"
+                className="brand-gradient rounded-xl px-6 py-2.5 text-sm font-extrabold shadow transition hover:opacity-95 disabled:opacity-60"
               >
                 Save & Apply Live
               </button>
@@ -1161,50 +1399,58 @@ export function AdminPage() {
           </form>
 
           {/* Live Preview Card */}
-          <div className="space-y-4">
-            <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
-              <div className="mb-3 text-xs font-bold uppercase tracking-wide text-slate-500">
-                Live Preview
-              </div>
-              <div className="flex items-center gap-3 rounded-2xl border border-slate-100 bg-slate-50 p-3">
-                {brandDraft.logoUrl ? (
-                  <img
-                    src={brandDraft.logoUrl}
-                    alt="Preview"
-                    className="h-10 w-10 rounded-xl object-cover"
-                  />
-                ) : (
-                  <span
-                    className={`flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br text-white ${BRAND_ACCENT_STYLES[brandDraft.accent].logoBg}`}
-                  >
-                    <Trophy className="h-5 w-5" />
-                  </span>
-                )}
-                <div>
-                  <div className="text-base font-extrabold text-slate-900">
-                    {brandDraft.appName || 'CompWorld'}
+          {(() => {
+            const previewPalette = getBrandPalette(brandDraft.accent, brandDraft.customHex);
+            const previewBg = {
+              backgroundImage: `linear-gradient(135deg, ${previewPalette.primary}, ${previewPalette.secondary})`,
+              color: previewPalette.contrast,
+            };
+            return (
+              <div className="space-y-4">
+                <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+                  <div className="mb-3 text-xs font-bold uppercase tracking-wide text-slate-500">
+                    Live Preview
                   </div>
-                  <div className="text-[11px] text-slate-500">
-                    {brandDraft.tagline || 'Competitive Quiz Arena'}
+                  <div className="flex items-center gap-3 rounded-2xl border border-slate-100 bg-slate-50 p-3">
+                    {brandDraft.logoUrl ? (
+                      <img
+                        src={brandDraft.logoUrl}
+                        alt="Preview"
+                        className="h-10 w-10 rounded-xl bg-white object-cover ring-1 ring-slate-200"
+                      />
+                    ) : (
+                      <span
+                        className="flex h-10 w-10 items-center justify-center rounded-xl"
+                        style={previewBg}
+                      >
+                        <Trophy className="h-5 w-5" />
+                      </span>
+                    )}
+                    <div>
+                      <div className="text-base font-extrabold text-slate-900">
+                        {brandDraft.appName || 'CompWorld'}
+                      </div>
+                      <div className="text-[11px] text-slate-500">
+                        {brandDraft.tagline || 'Competitive Quiz Arena'}
+                      </div>
+                    </div>
                   </div>
-                </div>
-              </div>
 
-              <div
-                className={`mt-4 rounded-2xl bg-gradient-to-br p-5 text-white ${BRAND_ACCENT_STYLES[brandDraft.accent].hero}`}
-              >
-                <div className="text-lg font-black">{brandDraft.appName || 'CompWorld'}</div>
-                <div className="mt-1 text-xs text-white/90">
-                  {brandDraft.tagline || 'Pick a Topic. Challenge Your Friends.'}
+                  <div className="mt-4 rounded-2xl p-5 shadow-sm" style={previewBg}>
+                    <div className="text-lg font-black">{brandDraft.appName || 'CompWorld'}</div>
+                    <div className="mt-1 text-xs opacity-90">
+                      {brandDraft.tagline || 'Pick a Topic. Challenge Your Friends.'}
+                    </div>
+                  </div>
+                  {brandDraft.contactNote && (
+                    <div className="mt-3 text-center text-[11px] text-slate-500">
+                      {brandDraft.contactNote}
+                    </div>
+                  )}
                 </div>
               </div>
-              {brandDraft.contactNote && (
-                <div className="mt-3 text-center text-[11px] text-slate-500">
-                  {brandDraft.contactNote}
-                </div>
-              )}
-            </div>
-          </div>
+            );
+          })()}
         </div>
       )}
 
